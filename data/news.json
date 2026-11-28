@@ -1,6 +1,333 @@
 {
  "stories": [
   {
+   "id": "3e565e679dcf",
+   "title": "GTA 6 Another Life walkthrough",
+   "first_seen": "2026-11-28T23:20:48Z",
+   "updated": "2026-11-28T23:31:06Z",
+   "items": [
+    {
+     "id": "3e565e679dcf",
+     "src": "vgc",
+     "src_name": "VGC",
+     "outlet": "",
+     "group": "media",
+     "weight": 70,
+     "alert": true,
+     "title": "GTA 6 Another Life walkthrough",
+     "url": "https://www.videogameschronicle.com/guide/gta-6-another-life-walkthrough/",
+     "ts": "2026-11-28T23:14:55Z",
+     "summary": "How to complete Another Life in GTA 6"
+    },
+    {
+     "id": "64af99fb8751",
+     "src": "gnews_en",
+     "src_name": "Google News EN",
+     "outlet": "Video Games Chronicle",
+     "group": "media",
+     "weight": 70,
+     "alert": true,
+     "title": "GTA 6 Another Life walkthrough",
+     "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBaQ3liX0IycndMUFh0YkJ4ZzIwSVdGaExoXzRmdlVWbTU5S0lfdFFzX3NYOXBuUUt5TmhxaGh2MnhOQmx6YkNXRlhoQlNSUXRBYllqWEdOLTlLSGNCTk9EYTBXUzVtS3VOdVVlYmhmalJFRXAwZDgya2xtZ2toZw?oc=5",
+     "ts": "2026-11-28T23:14:55Z",
+     "summary": ""
+    }
+   ],
+   "tags": [],
+   "score": 78,
+   "level": "PROBABLE",
+   "alerted": "",
+   "status": "new",
+   "ai_fail": 2,
+   "ai_error": "ValueError: нет полей: title_ru"
+  },
+  {
+   "id": "751c236870e4",
+   "title": "Here's Why the Real Bull Case for Take-Two Interactive Comes After the Launch of Grand Theft Auto VI (GTA 6).",
+   "first_seen": "2026-11-28T23:01:18Z",
+   "updated": "2026-11-28T23:31:06Z",
+   "items": [
+    {
+     "id": "751c236870e4",
+     "src": "gnews_en",
+     "src_name": "Google News EN",
+     "outlet": "The Motley Fool",
+     "group": "media",
+     "weight": 50,
+     "alert": true,
+     "title": "Here's Why the Real Bull Case for Take-Two Interactive Comes After the Launch of Grand Theft Auto VI (GTA 6).",
+     "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPUUhNOGI4Z2dyVW41M2V3SjBMTldNV0RRZDEteC1QOEFKRVdUUnJzcnlPQVozXzRVbDhNdlZjNFNOZU9SbFg3YWpKOGFEOV9qSWE3eVhDcWZPMmlhUmZhSTducGt1UGZNRUVkbWpweW8tQkFzYjY1aWd6ZEp1anpuSVc5MnNudmowcTh0NXJ6TFg5QU1QQTZ0eDgweU1JcWU3SlJFLXAwX3FmeUtPMHZTUmliMXNUejN1QmpCMWhiNk5IZ3A0bEVXQXJBVWg1dXNrZm1UdUNIM2VFcFVYU0JmUjFWWQ?oc=5",
+     "ts": "2026-11-28T22:47:02Z",
+     "summary": ""
+    },
+    {
+     "id": "bf72deac33ea",
+     "src": "gnews_en",
+     "src_name": "Google News EN",
+     "outlet": "The Globe and Mail",
+     "group": "media",
+     "weight": 50,
+     "alert": true,
+     "title": "Here's Why the Real Bull Case for Take-Two Interactive Comes After the Launch of Grand Theft Auto VI (GTA 6).",
+     "url": "https://news.google.com/rss/articles/CBMimgJBVV95cUxOVHJEdVY2dGtqNWN1TzQ3VXZFalg4bTJhSmY2a0dLQ1lGWDFCUWZSS1VvdHlsUmdIMUZiXzZNQVRXX1h1UU5yRFN2SGRMcDdLbVBoNEhDMUQxcXA0ZU9wWUc3RlNWb1N6OEROZVZScUxrSms3LUpVS2VvaFpRQWU5SFB1N2prMHI3UzBseU1aRU9ldkdaRmhLLXFPa3RIcEdtZC15bWVmNUl0NURCdjVoQW5yNEdJQ2ZnejMyQ214U1k1b2U2bVA4RmJpcTVUTFAxRFNOYUloQ0J6bDZWU0hzb25uenZZUEhoVWJzYWVEd1E4NHdHbWZGMW1mN0RCVnNUOVFiaHFXZ2FUM2NqeWJ4YmdNeHFhcFhkQmc?oc=5",
+     "ts": "2026-11-28T23:16:27Z",
+     "summary": ""
+    }
+   ],
+   "tags": [
+    "Take-Two"
+   ],
+   "score": 73,
+   "level": "PROBABLE",
+   "alerted": "yellow",
+   "status": "new",
+   "ai": {
+    "title_ru": "Почему главные деньги Take-Two — после выхода GTA 6",
+    "summary": "По данным The Motley Fool, главный рост Take-Two ожидается после релиза GTA 6. Издание считает, что основные доходы придут от продаж, микротранзакций и будущих расширений.",
+    "idea": "Коротко объясняем, почему пик прибыли Take-Two — после 19 ноября: продажи, онлайн и будущие DLC. Зрителю важно понять, что запуск — только начало.",
+    "hook": "Думаешь, пик Take-Two — 19 ноября? Самое интересное начнётся потом.",
+    "stars": 3,
+    "scale": 5,
+    "model": "GigaChat-3-Ultra",
+    "at": "2026-11-28T23:01:22Z"
+   },
+   "msg_id": 2537
+  },
+  {
+   "id": "5abee6a45ec2",
+   "title": "Employees at GTA 6 developer Rockstar Games reject union",
+   "first_seen": "2026-11-28T23:31:06Z",
+   "updated": "2026-11-28T23:31:06Z",
+   "items": [
+    {
+     "id": "5abee6a45ec2",
+     "src": "gnews_en",
+     "src_name": "Google News EN",
+     "outlet": "NewsNation",
+     "group": "media",
+     "weight": 50,
+     "alert": true,
+     "title": "Employees at GTA 6 developer Rockstar Games reject union",
+     "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOTzcwYzhqV051c2ZqSy1JQkZPa3pVdUhGa2V6VFR4am9CckJXQ190clBoYXdFemxFV1JsV1JZS1gxZ2dmRTdCb0VCWTdRZ0FEYW9oU0IxOEVtR3RxVGFQamE5dDE0R1pPdTN0SnBmYXB6empfUFZBb1UtMG1LWENuU014ZE5jcC1TOUp5QUw2U1c5VEVWOWVFM2lLRDZraW_SAZ8BQVVfeXFMTk83MGM4aldOdXNmakstSUJGT2t6VXVIRmtlelRUeGpvQnJCV0NfdHJQaGF3RXpsRVdSbFdSWUtYMWdnZkU3Qm9FQlk3UWdBRGFvaFNCMThFbUd0cVRhUGphOXQxNEdaT3UzdEpwZmFwenpqX1BWQW9VLTBtS1hDblNNeGROY3AtUzlKeUFMNlNXOVRFVjllRTNpS0Q2a2lv?oc=5",
+     "ts": "2026-11-28T15:35:50Z",
+     "summary": ""
+    }
+   ],
+   "tags": [],
+   "score": 50,
+   "level": "PROBABLE",
+   "alerted": "",
+   "status": "new"
+  },
+  {
+   "id": "8e60f3945fca",
+   "title": "GTA 6 Review - An Astounding, Impossible New Bar For Video Games",
+   "first_seen": "2026-11-28T23:31:06Z",
+   "updated": "2026-11-28T23:31:06Z",
+   "items": [
+    {
+     "id": "8e60f3945fca",
+     "src": "gnews_en",
+     "src_name": "Google News EN",
+     "outlet": "IMDb",
+     "group": "media",
+     "weight": 50,
+     "alert": true,
+     "title": "GTA 6 Review - An Astounding, Impossible New Bar For Video Games",
+     "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBkMUxwMmpmOGYwbmRsTjFnWV9GNEFCcjVTcldJZ2ZoWUhFRDF3OTNqaHVFX2h4Q0NGRUcxWEhtbkZuVF9OZFVVOF9yWUFuWlgwNWdKTG04QUtfdWVYNWxYTnBNRzE?oc=5",
+     "ts": "2026-11-28T18:44:46Z",
+     "summary": ""
+    }
+   ],
+   "tags": [],
+   "score": 50,
+   "level": "PROBABLE",
+   "alerted": "",
+   "status": "new"
+  },
+  {
+   "id": "0691073f402a",
+   "title": "Starting From Zero FULL QUEST GTA 6",
+   "first_seen": "2026-11-28T23:31:06Z",
+   "updated": "2026-11-28T23:31:06Z",
+   "items": [
+    {
+     "id": "0691073f402a",
+     "src": "gnews_en",
+     "src_name": "Google News EN",
+     "outlet": "YouTube",
+     "group": "media",
+     "weight": 50,
+     "alert": true,
+     "title": "Starting From Zero FULL QUEST GTA 6",
+     "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE13UVNBRW9LRkY2SVdtSWpUcEhrSEIwaHl1Qmpjb0pmZ1ZVb29kQm5ndnJkdHNCbHh3d0dZRjYxSnU2QQ?oc=5",
+     "ts": "2026-11-28T19:56:18Z",
+     "summary": ""
+    }
+   ],
+   "tags": [],
+   "score": 50,
+   "level": "PROBABLE",
+   "alerted": "",
+   "status": "new"
+  },
+  {
+   "id": "ba36606d7d06",
+   "title": "While Everyone Plays GTA 6, She's Playing NFL! 😂 #NFL #GTA6 #GameDay",
+   "first_seen": "2026-11-28T23:31:06Z",
+   "updated": "2026-11-28T23:31:06Z",
+   "items": [
+    {
+     "id": "ba36606d7d06",
+     "src": "gnews_en",
+     "src_name": "Google News EN",
+     "outlet": "NewsBreak: Local News & Alerts",
+     "group": "media",
+     "weight": 50,
+     "alert": true,
+     "title": "While Everyone Plays GTA 6, She's Playing NFL! 😂 #NFL #GTA6 #GameDay",
+     "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQX0oyRjVZUTFaYzNqc09oMUMxVWFabU1YazdpX1JTMTd2eURRNW9zWXRma3Z1M3cyQUkwRHp0amREX2xtOHl1Y0xwYXd5bnpkMkN3MHhGMlJWUDBEVzZ1SmJnM0pSVUh5Ny1xMlJSVE92WE1LLWR1U19SbFdERTVQZ2d4T1ZQV0ZsbmhTY1pKMmM2SmV0U2xHVUZqOFh3bHdDMEpXR1JFUjZtMDl4MXdndkFVbGxSa05pVnJ4QWRYVko3U0hqSWNn?oc=5",
+     "ts": "2026-11-28T20:23:01Z",
+     "summary": ""
+    }
+   ],
+   "tags": [],
+   "score": 50,
+   "level": "PROBABLE",
+   "alerted": "",
+   "status": "new"
+  },
+  {
+   "id": "4cefe655b138",
+   "title": "6 Big Foot Movies To Watch After Meeting ‘GTA VI’s Skunk Ape",
+   "first_seen": "2026-11-28T23:31:06Z",
+   "updated": "2026-11-28T23:31:06Z",
+   "items": [
+    {
+     "id": "4cefe655b138",
+     "src": "gnews_en",
+     "src_name": "Google News EN",
+     "outlet": "JustWatch",
+     "group": "media",
+     "weight": 50,
+     "alert": true,
+     "title": "6 Big Foot Movies To Watch After Meeting ‘GTA VI’s Skunk Ape",
+     "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE0xTHlBSkVyZHRjaE9GMTlzYjY2ZmRfQjdWUGo0aW5zdUpvc01UVGhiU2U4bFVYam53S0pjU3UwZ2dxbVhuQ1RobXZraEJsZ3lNMHY0NEhuWVRmMk53Q1AtVV9DYzNKWllqbDU0cmxVNW1XdEc3aTNJ?oc=5",
+     "ts": "2026-11-28T21:39:21Z",
+     "summary": ""
+    }
+   ],
+   "tags": [],
+   "score": 50,
+   "level": "PROBABLE",
+   "alerted": "",
+   "status": "new"
+  },
+  {
+   "id": "db6ef7097f80",
+   "title": "GTA 6 physical launch sales: what UK, Spain and France show",
+   "first_seen": "2026-11-28T23:31:06Z",
+   "updated": "2026-11-28T23:31:06Z",
+   "items": [
+    {
+     "id": "db6ef7097f80",
+     "src": "gnews_en",
+     "src_name": "Google News EN",
+     "outlet": "NeoTeo",
+     "group": "media",
+     "weight": 50,
+     "alert": true,
+     "title": "GTA 6 physical launch sales: what UK, Spain and France show",
+     "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNRGRnVlE0YS1rU3FNRVdNVm9zcUdNa0ZfQl9VdVJ3MHFZeDFTenhIdUl3ZE9yUUpnaWRKY2R0RF9WdmVNVnBuMzQ4MHhSQV9CY3E5U1M4bmdZR2U5V2JPbE9rdExjeE90YllWUS1paGNkTkc3NGNsZThwV1JGT0dHWWxVUDZ1am0xUlpz?oc=5",
+     "ts": "2026-11-28T23:22:42Z",
+     "summary": ""
+    }
+   ],
+   "tags": [],
+   "score": 50,
+   "level": "PROBABLE",
+   "alerted": "",
+   "status": "new"
+  },
+  {
+   "id": "49a85bbe00fd",
+   "title": "With GTA VI and Zelda, 2026 in Gaming has Been the Year AAA Studios Struck Back",
+   "first_seen": "2026-11-28T23:31:06Z",
+   "updated": "2026-11-28T23:31:06Z",
+   "items": [
+    {
+     "id": "49a85bbe00fd",
+     "src": "gnews_en",
+     "src_name": "Google News EN",
+     "outlet": "Comic Book Resources",
+     "group": "media",
+     "weight": 50,
+     "alert": true,
+     "title": "With GTA VI and Zelda, 2026 in Gaming has Been the Year AAA Studios Struck Back",
+     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1ranpNM2xtVlFqY2U0SDZPUFFQRzJjRVJzbXFfRWdlVXdPUV83NDBBZnZWV2VTRXRmTHlMV3poUDByUTBJejlEdHl3NTNoazA2cXliTFhENzJHVjBuTER2MlJwaFZlMklaVXpvaldYbHU?oc=5",
+     "ts": "2026-11-28T23:23:55Z",
+     "summary": ""
+    }
+   ],
+   "tags": [],
+   "score": 50,
+   "level": "PROBABLE",
+   "alerted": "",
+   "status": "new"
+  },
+  {
+   "id": "0e388827c3a3",
+   "title": "GTA 6 compared to real-life Miami Beach and Florida Keys locations",
+   "first_seen": "2026-11-28T23:31:06Z",
+   "updated": "2026-11-28T23:31:06Z",
+   "items": [
+    {
+     "id": "0e388827c3a3",
+     "src": "gnews_en",
+     "src_name": "Google News EN",
+     "outlet": "GameGPU",
+     "group": "media",
+     "weight": 50,
+     "alert": true,
+     "title": "GTA 6 compared to real-life Miami Beach and Florida Keys locations",
+     "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxORWJJTllaWUNMbDFJTEVnOEdXOWNIcjdzQXBRaktyZFNkRk95MmFWM0Z0OFZCTUNBTS1LRDBrbFdrTDdKOW9ndXowS3Bscl9Hd1A0T0xLRHduRmliY1FhQzQtZWFObENxbDVLaEJlOWRYeUtpb1ZlZGRqSWUzYk9FTFdjT1QySnExV3BBR2lHTi1DZ2RuNElGZ0VERQ?oc=5",
+     "ts": "2026-11-28T23:24:15Z",
+     "summary": ""
+    }
+   ],
+   "tags": [],
+   "score": 50,
+   "level": "PROBABLE",
+   "alerted": "",
+   "status": "new"
+  },
+  {
+   "id": "fc60305b6280",
+   "title": "GTA 6 сравнили с реальными локациями Майами-Бич и Флорида-Кис",
+   "first_seen": "2026-11-28T23:31:06Z",
+   "updated": "2026-11-28T23:31:06Z",
+   "items": [
+    {
+     "id": "fc60305b6280",
+     "src": "gnews_ru",
+     "src_name": "Google News RU",
+     "outlet": "GameGPU",
+     "group": "media_ru",
+     "weight": 40,
+     "alert": true,
+     "title": "GTA 6 сравнили с реальными локациями Майами-Бич и Флорида-Кис",
+     "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNcDI1Y0ZjZmdySzl1LU1kbkdkREtEVE9YaWZidWM3eEwxU1FiRFctU0prSkNOMHBaSGUycGcxdkpySjRwaDJkTUpxMzVIaTJtSGJFVndET2lXWXgxN3dBd1NYNHRzLXhwTzlzM19vSEhPd19JTmJuMVp2T2RXelZ1dDZ2ZjUxSHRZazhRWVJtN3BXUUFUaG5B?oc=5",
+     "ts": "2026-11-28T23:24:15Z",
+     "summary": ""
+    }
+   ],
+   "tags": [],
+   "score": 40,
+   "level": "PROBABLE",
+   "alerted": "",
+   "status": "new"
+  },
+  {
    "id": "0722ee033999",
    "title": "Jailbroken PS5 Pro Runs GTA 6 at 4K/120 fps, but Latency and Cut Visuals Raise Questions",
    "first_seen": "2026-11-28T23:20:48Z",
@@ -75,34 +402,6 @@
     "at": "2026-11-28T23:20:51Z"
    },
    "msg_id": 2538
-  },
-  {
-   "id": "3e565e679dcf",
-   "title": "GTA 6 Another Life walkthrough",
-   "first_seen": "2026-11-28T23:20:48Z",
-   "updated": "2026-11-28T23:20:48Z",
-   "items": [
-    {
-     "id": "3e565e679dcf",
-     "src": "vgc",
-     "src_name": "VGC",
-     "outlet": "",
-     "group": "media",
-     "weight": 70,
-     "alert": true,
-     "title": "GTA 6 Another Life walkthrough",
-     "url": "https://www.videogameschronicle.com/guide/gta-6-another-life-walkthrough/",
-     "ts": "2026-11-28T23:14:55Z",
-     "summary": "How to complete Another Life in GTA 6"
-    }
-   ],
-   "tags": [],
-   "score": 70,
-   "level": "PROBABLE",
-   "alerted": "",
-   "status": "new",
-   "ai_fail": 1,
-   "ai_error": "ValueError: нет полей: title_ru"
   },
   {
    "id": "d5a6e9908fc8",
@@ -419,45 +718,6 @@
    "level": "PROBABLE",
    "alerted": "",
    "status": "new"
-  },
-  {
-   "id": "751c236870e4",
-   "title": "Here's Why the Real Bull Case for Take-Two Interactive Comes After the Launch of Grand Theft Auto VI (GTA 6).",
-   "first_seen": "2026-11-28T23:01:18Z",
-   "updated": "2026-11-28T23:01:18Z",
-   "items": [
-    {
-     "id": "751c236870e4",
-     "src": "gnews_en",
-     "src_name": "Google News EN",
-     "outlet": "The Motley Fool",
-     "group": "media",
-     "weight": 50,
-     "alert": true,
-     "title": "Here's Why the Real Bull Case for Take-Two Interactive Comes After the Launch of Grand Theft Auto VI (GTA 6).",
-     "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPUUhNOGI4Z2dyVW41M2V3SjBMTldNV0RRZDEteC1QOEFKRVdUUnJzcnlPQVozXzRVbDhNdlZjNFNOZU9SbFg3YWpKOGFEOV9qSWE3eVhDcWZPMmlhUmZhSTducGt1UGZNRUVkbWpweW8tQkFzYjY1aWd6ZEp1anpuSVc5MnNudmowcTh0NXJ6TFg5QU1QQTZ0eDgweU1JcWU3SlJFLXAwX3FmeUtPMHZTUmliMXNUejN1QmpCMWhiNk5IZ3A0bEVXQXJBVWg1dXNrZm1UdUNIM2VFcFVYU0JmUjFWWQ?oc=5",
-     "ts": "2026-11-28T22:47:02Z",
-     "summary": ""
-    }
-   ],
-   "tags": [
-    "Take-Two"
-   ],
-   "score": 65,
-   "level": "PROBABLE",
-   "alerted": "yellow",
-   "status": "new",
-   "ai": {
-    "title_ru": "Почему главные деньги Take-Two — после выхода GTA 6",
-    "summary": "По данным The Motley Fool, главный рост Take-Two ожидается после релиза GTA 6. Издание считает, что основные доходы придут от продаж, микротранзакций и будущих расширений.",
-    "idea": "Коротко объясняем, почему пик прибыли Take-Two — после 19 ноября: продажи, онлайн и будущие DLC. Зрителю важно понять, что запуск — только начало.",
-    "hook": "Думаешь, пик Take-Two — 19 ноября? Самое интересное начнётся потом.",
-    "stars": 3,
-    "scale": 5,
-    "model": "GigaChat-3-Ultra",
-    "at": "2026-11-28T23:01:22Z"
-   },
-   "msg_id": 2537
   },
   {
    "id": "350d3ccb8fea",
@@ -137350,41 +137610,15 @@
    "level": "PROBABLE",
    "alerted": "",
    "status": "new"
-  },
-  {
-   "id": "4a9363eddc43",
-   "title": "Пользователи поделились инструкцией по запуску игры GTA VI в 60 кадрах на Xbox Series X",
-   "first_seen": "2026-11-21T23:31:01Z",
-   "updated": "2026-11-21T23:31:01Z",
-   "items": [
-    {
-     "id": "4a9363eddc43",
-     "src": "gnews_ru",
-     "src_name": "Google News RU",
-     "outlet": "GameGPU",
-     "group": "media_ru",
-     "weight": 40,
-     "alert": true,
-     "title": "Пользователи поделились инструкцией по запуску игры GTA VI в 60 кадрах на Xbox Series X",
-     "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQMHlNSjVkUG5aUDY0U0ZPelZsVmJXc1pQQmdwbUF5eklVaEtDcnBmeEV4MTZNeFFVN1AyVldRX05GenplNWRDNnBxOE9aaU1Na2VLX0w4aFVtWThTeDh2RS1PUllHVmF0MFJFbV90NFJ1cXowVVZfLUQ0dWxzZnVzc1U3cnBGUE1kaWdMaHlQWFk5YWF2ajJxamRYRW9vQ0R5cTFCWi1hLTdIRUJkSmUyV0NrNEd6Rzgy?oc=5",
-     "ts": "2026-11-21T22:59:17Z",
-     "summary": ""
-    }
-   ],
-   "tags": [],
-   "score": 40,
-   "level": "PROBABLE",
-   "alerted": "",
-   "status": "new"
   }
  ],
  "meta": {
   "started": "2026-10-14T06:27:48Z",
-  "last_run": "2026-11-28T23:20:53Z",
+  "last_run": "2026-11-28T23:31:10Z",
   "last_log": [
    "rockstar_site: 0/0",
-   "gnews_en: 99/100",
-   "gnews_ru: 99/100",
+   "gnews_en: 98/100",
+   "gnews_ru: 98/100",
    "gamesbeat: 1/10",
    "vgc: 9/10",
    "insider_gaming: 6/10",
