@@ -1,6 +1,46 @@
 {
  "stories": [
   {
+   "id": "31de0c0bc21b",
+   "title": "GTA 6 Hits $3.79B Launch Sales Amid Leaks, Price & Malware",
+   "first_seen": "2026-11-28T21:31:04Z",
+   "updated": "2026-11-28T21:31:04Z",
+   "items": [
+    {
+     "id": "31de0c0bc21b",
+     "src": "gnews_en",
+     "src_name": "Google News EN",
+     "outlet": "theoptimist.news",
+     "group": "media",
+     "weight": 50,
+     "alert": true,
+     "title": "GTA 6 Hits $3.79B Launch Sales Amid Leaks, Price & Malware",
+     "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFB2OFdKUUFVMjlwOGxodmxFVnNUWGR4c1ZhNkZLOFltUXZBRDY0VDAyTHhuNHVaYTlaSEhxYlRtTUpMbEl3YTdNaW9UOEVUNGx6SWlocFhRZXR0cWVWTThsU1FjUWdxRGtTZ1d6amVjemh2LVktdEJYU1luaw?oc=5",
+     "ts": "2026-11-28T21:25:02Z",
+     "summary": ""
+    }
+   ],
+   "tags": [
+    "слив",
+    "цена/издания"
+   ],
+   "score": 65,
+   "level": "SPECULATION",
+   "alerted": "yellow",
+   "status": "new",
+   "ai": {
+    "title_ru": "Слив: GTA 6 за 3,79 млрд $ на старте — что с ценой и изданиями",
+    "summary": "По данным theoptimist.news, предполагаемые стартовые продажи GTA 6 оцениваются в 3,79 млрд долларов на фоне сливов. В материале упоминаются обсуждения цены и изданий, но официальных данных от Rockstar нет.",
+    "idea": "Разбираем громкий слив: откуда цифра 3,79 млрд $ и что она значит для цены и изданий. Зрителю важно понять, где факты, а где шум.",
+    "hook": "3,79 миллиарда на старте GTA 6 — реально или очередной слив?",
+    "stars": 4,
+    "scale": 5,
+    "model": "GigaChat-3-Ultra",
+    "at": "2026-11-28T21:31:08Z"
+   },
+   "msg_id": 2536
+  },
+  {
    "id": "488718353683",
    "title": "GTA VI Has a Hidden OG Vice City Achievement Reference",
    "first_seen": "2026-11-28T21:01:09Z",
@@ -138162,63 +138202,11 @@
     "at": "2026-11-21T21:40:57Z"
    },
    "msg_id": 1873
-  },
-  {
-   "id": "842dbe62480d",
-   "title": "GTA 6 Dunk Robbery Guide: Lost Vista Pills and Scattered Pines Crystal",
-   "first_seen": "2026-11-21T21:31:03Z",
-   "updated": "2026-11-21T21:31:03Z",
-   "items": [
-    {
-     "id": "842dbe62480d",
-     "src": "gtaboom",
-     "src_name": "GTA Boom",
-     "outlet": "",
-     "group": "fansite",
-     "weight": 45,
-     "alert": true,
-     "title": "GTA 6 Dunk Robbery Guide: Lost Vista Pills and Scattered Pines Crystal",
-     "url": "https://www.gtaboom.com/gta-6-dunk-robbery-guide-ce47",
-     "ts": "2026-11-21T21:26:48Z",
-     "summary": "Finish Slam Dunk to get Dunk's two robbery tips, then find the pills at Lost Vista and the crystal at Scattered Pines."
-    }
-   ],
-   "tags": [],
-   "score": 45,
-   "level": "PROBABLE",
-   "alerted": "",
-   "status": "new"
-  },
-  {
-   "id": "5a216168b5ca",
-   "title": "GTA 6 Moses Vehicle Theft Guide: All Five Cars and Where to Find Them",
-   "first_seen": "2026-11-21T21:31:03Z",
-   "updated": "2026-11-21T21:31:03Z",
-   "items": [
-    {
-     "id": "5a216168b5ca",
-     "src": "gtaboom",
-     "src_name": "GTA Boom",
-     "outlet": "",
-     "group": "fansite",
-     "weight": 45,
-     "alert": true,
-     "title": "GTA 6 Moses Vehicle Theft Guide: All Five Cars and Where to Find Them",
-     "url": "https://www.gtaboom.com/gta-6-moses-vehicle-theft-guide-2d3f",
-     "ts": "2026-11-21T21:27:48Z",
-     "summary": "Find all five of Moses' vehicles in Chapter 2, from the Futo in a dock lockup to the Bandito at a swamp racetrack."
-    }
-   ],
-   "tags": [],
-   "score": 45,
-   "level": "PROBABLE",
-   "alerted": "",
-   "status": "new"
   }
  ],
  "meta": {
   "started": "2026-10-14T06:27:48Z",
-  "last_run": "2026-11-28T21:25:31Z",
+  "last_run": "2026-11-28T21:31:09Z",
   "last_log": [
    "rockstar_site: 0/0",
    "gnews_en: 99/100",
@@ -138226,7 +138214,7 @@
    "gamesbeat: 1/10",
    "vgc: 8/10",
    "insider_gaming: 7/10",
-   "ign: 1/20",
+   "ign: 0/20",
    "eurogamer: 5/100",
    "dexerto_gta: 8/50",
    "rockstarintel: 10/10",
