@@ -1,6 +1,415 @@
 {
  "stories": [
   {
+   "id": "d935e71cf2b1",
+   "title": "An unofficial port of GTA VI based on RAZDA4A XEN Wave 11 has been launched on Radeon RX 9070 XT at 52 FPS",
+   "first_seen": "2026-11-28T14:40:50Z",
+   "updated": "2026-11-28T16:50:49Z",
+   "items": [
+    {
+     "id": "d935e71cf2b1",
+     "src": "gnews_en",
+     "src_name": "Google News EN",
+     "outlet": "GameGPU",
+     "group": "media",
+     "weight": 50,
+     "alert": true,
+     "title": "An unofficial port of GTA VI based on RAZDA4A XEN Wave 11 has been launched on Radeon RX 9070 XT at 52 FPS",
+     "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOd3B6Qm1qdnVuVk13Sm5TdjJGMGdEZ0Q1UTJzSzdKd09jeTkxWG1qQlN1TDlQTXU0WTB6VmZBVTBxdVRIM3lRRnR5My1XMnZiNkd1eWRHSmhUd2NWQllpSmZ0VVBBcDlGY2UxaDRnWWdLQ3NiUmFaVkJmU3czUDJtRVJLcU02V3h2MlpFeFAxU1Q2VjdxcUM4MWlZdWk2b2dtUlMtM2EyaTltcE5OR056OEQ2UVJEbEdlMTRMTGNWaWJjV0RlcUJB?oc=5",
+     "ts": "2026-11-28T14:33:07Z",
+     "summary": ""
+    },
+    {
+     "id": "fbaadcb8252a",
+     "src": "gnews_ru",
+     "src_name": "Google News RU",
+     "outlet": "GameGPU",
+     "group": "media_ru",
+     "weight": 40,
+     "alert": true,
+     "title": "Неофициальный порт GTA VI на базе RAZDA4A XEN Wave 11 запустили на Radeon RX 9070 XT при 52 FPS",
+     "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQRS1EaTlFRmJQMVM3enI4a194ZG9EWm0zcEV3OWFjel94OUtGTWVwSS1CX2ZKVkpzS29RT1FPZlZYVGhxWWFIeWVoM1lEYXcxN3dJcDJQYl9QVEEyNkxhZC1DR1M4MkNVcng3UVJudnp6Yll5YzYtTWxSNERwXzRfdXV5c2pSLXFiUWYzZnMweVNmVEk1dld5QzVqVU1Ob2xrWUhITDVIeFZ6M2RCS1ZRSllWeDhMdkJHR1A0X0pHMGZrQU0?oc=5",
+     "ts": "2026-11-28T14:33:07Z",
+     "summary": ""
+    }
+   ],
+   "tags": [],
+   "score": 50,
+   "level": "PROBABLE",
+   "alerted": "",
+   "status": "new"
+  },
+  {
+   "id": "975d67be4295",
+   "title": "Утечка Xbox GDK поможет создателям неофициального ПК-порта GTA 6",
+   "first_seen": "2026-11-28T00:50:52Z",
+   "updated": "2026-11-28T16:50:49Z",
+   "items": [
+    {
+     "id": "975d67be4295",
+     "src": "gnews_ru",
+     "src_name": "Google News RU",
+     "outlet": "Techora.ru",
+     "group": "media_ru",
+     "weight": 40,
+     "alert": true,
+     "title": "Утечка Xbox GDK поможет создателям неофициального ПК-порта GTA 6",
+     "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQSGZHT1B4X0NTRjJPN1FELW1YOVd3dk1TY25lcEN5ZkNxaWtzRmFsaXpZSFM2eHZ0Mmp6YVpNdWhyRnUySFBVSUJWT25SSmtoc05VY2N6T2F6OGtyeUhxODljRXFtN1hobk5uUHVHbzJKZWg5eUhON0RzVWJ1RXpzallnaDNYdXhpdGZsR1hpLTk?oc=5",
+     "ts": "2026-11-28T00:35:06Z",
+     "summary": ""
+    },
+    {
+     "id": "1751a59bfd2f",
+     "src": "gnews_ru",
+     "src_name": "Google News RU",
+     "outlet": "ВКонтакте",
+     "group": "media_ru",
+     "weight": 40,
+     "alert": true,
+     "title": "Разработчики неофициального проекта VIctory, который позволяет запускать GTA 6 на ПК до выхода официальной версии, продолжают улучшать производительность и добавлять... 2026",
+     "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1iWnJBZlVvT3ZQV1B3dDFtOWRTaDlIbHFoVlRfMVllUmllXzRibmo4Nm5JY1Ffc1lFRDg0VVJHLTRhWUs3UF9UXw?oc=5",
+     "ts": "2026-11-28T03:17:20Z",
+     "summary": ""
+    },
+    {
+     "id": "7cca88f7a8ac",
+     "src": "gnews_ru",
+     "src_name": "Google News RU",
+     "outlet": "Клуб DNS",
+     "group": "media_ru",
+     "weight": 40,
+     "alert": true,
+     "title": "В сеть утек закрытый инструментарий Xbox — он может ускорить перенос GTA VI на ПК",
+     "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1fYW1YVlNaNE5fN2dYUWk0bTFUY3VfOXhqaE1BTlI3SUZzMlUyWHlLWTI3ZEZ6MUNvaTBraDhYSmR3RU45ckRyVTRld2dTQdIBqgFBVV95cUxQMnJmUDUtVXRLR1gzRWZMVEFPMHJBY0Y0RTdfRVZ3ZnFxcjRLOHhZaFdFSnZ6RWIwSHI3Q0N3elE5blhYbC1QOExFX0RfOU50aHlERUtpcC1OTVlJQWFyaFhISmMyWXFUV3RlWEVqd09xQVU5Sk9uRkxYcnBLN0lxbmIxN1NnUldKbmI0WkVwYzhNUTVCZGJla1M1UHVzOGVwa1hBdGpVMEtOdw?oc=5",
+     "ts": "2026-11-28T05:21:50Z",
+     "summary": ""
+    }
+   ],
+   "tags": [
+    "ПК",
+    "дата/перенос",
+    "слив"
+   ],
+   "score": 71,
+   "level": "PROBABLE",
+   "alerted": "dup",
+   "status": "new"
+  },
+  {
+   "id": "7cff06d27044",
+   "title": "GTA 6: где найти Grotti Dolce Vita RSX — полный гайд",
+   "first_seen": "2026-11-28T16:50:49Z",
+   "updated": "2026-11-28T16:50:49Z",
+   "items": [
+    {
+     "id": "7cff06d27044",
+     "src": "gnews_ru",
+     "src_name": "Google News RU",
+     "outlet": "games.gg",
+     "group": "media_ru",
+     "weight": 40,
+     "alert": true,
+     "title": "GTA 6: где найти Grotti Dolce Vita RSX — полный гайд",
+     "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQY084UDNmeHN2bkdOdzJDbEI2VFFEYjVscmlyZXQ3NXh4QlltYW0wWDc4VV9hWlZodUZ2RXZfQy14SmVLdUlyTm9HdTlYWmtwT3V0dlVBWnk1a2JIU1lSMHBOOUVWcUhaaEFzWHlCOHNyUzBNZDg5TGh6Tk9UMnJrcmtpeEIxeWNLQWJHMEM5cXZPOUVYTnRwQ2xzVFEwaVRiNXBvLTYta2RiS0oyM09lOF9XWk5BdmFOOENJVHJ4ZHBhZU0?oc=5",
+     "ts": "2026-11-27T22:59:11Z",
+     "summary": ""
+    }
+   ],
+   "tags": [],
+   "score": 40,
+   "level": "PROBABLE",
+   "alerted": "",
+   "status": "new"
+  },
+  {
+   "id": "abf9c115e111",
+   "title": "GTA 6: где найти Pfister Class Act Comet — гайд",
+   "first_seen": "2026-11-28T16:50:49Z",
+   "updated": "2026-11-28T16:50:49Z",
+   "items": [
+    {
+     "id": "abf9c115e111",
+     "src": "gnews_ru",
+     "src_name": "Google News RU",
+     "outlet": "games.gg",
+     "group": "media_ru",
+     "weight": 40,
+     "alert": true,
+     "title": "GTA 6: где найти Pfister Class Act Comet — гайд",
+     "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNemNZTEpONTdkWV8wei1wX1BQbzhhWXdielgwVFB2S3hpWG82OWFiVlQtd3BmS1VmekotNFRmTk5ESXhFQUVkNXBxUXhpRFVLbnFvbGpHcUtSQnlQRzVWZExtMmlDMFVzSm9seldjbFFVYmtydzJNMS03S2tkVHJBQnpRTmNLbEhVMWFYWDM4R1VGWHN5Z2FIdHNibUJUMTBSUklKdFN1ZFhEMmE5VHY0LVBrdXFZQm5yODNkN2swclAwaTZaVVE?oc=5",
+     "ts": "2026-11-27T23:17:13Z",
+     "summary": ""
+    }
+   ],
+   "tags": [],
+   "score": 40,
+   "level": "PROBABLE",
+   "alerted": "",
+   "status": "new"
+  },
+  {
+   "id": "fe2e8d3671eb",
+   "title": "Granforma Tsunami Zorrusso в GTA 6: где найти авто",
+   "first_seen": "2026-11-28T16:50:49Z",
+   "updated": "2026-11-28T16:50:49Z",
+   "items": [
+    {
+     "id": "fe2e8d3671eb",
+     "src": "gnews_ru",
+     "src_name": "Google News RU",
+     "outlet": "games.gg",
+     "group": "media_ru",
+     "weight": 40,
+     "alert": true,
+     "title": "Granforma Tsunami Zorrusso в GTA 6: где найти авто",
+     "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNNTRlQzhtUldHZWtZckNkaXJhUThmalltc3AxX3RuSVpRQlA5LWJESFk3Qy1wU28yV0ZRSnpadkJYdk55S0xxV0tKLVhSZldwUjdGSzNDUnBHSGVkbUVXLXRqbUZSSGcxbU03aEhQdElVYWV6T01MeHVOXzlvLTE1OFBlUGpwcWlLeWJQSkh5bFNDMlB1R09JZUhQNEFPQjQzVTdPRHVxTk9PU0tWNW5yRTNHaWljWjZLX3RRell1RGR0U0Mtck1Zb0x3?oc=5",
+     "ts": "2026-11-27T23:25:11Z",
+     "summary": ""
+    }
+   ],
+   "tags": [],
+   "score": 40,
+   "level": "PROBABLE",
+   "alerted": "",
+   "status": "new"
+  },
+  {
+   "id": "8bb622c87da3",
+   "title": "GTA 6: где найти Pegassi Splattered Vitello — гайд",
+   "first_seen": "2026-11-28T16:50:49Z",
+   "updated": "2026-11-28T16:50:49Z",
+   "items": [
+    {
+     "id": "8bb622c87da3",
+     "src": "gnews_ru",
+     "src_name": "Google News RU",
+     "outlet": "games.gg",
+     "group": "media_ru",
+     "weight": 40,
+     "alert": true,
+     "title": "GTA 6: где найти Pegassi Splattered Vitello — гайд",
+     "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNVTVMOTlqWFM2OE93NjVFZnRXaFUwY0h6Q1JMZVRJYmlwaFcwcHJIRFlCZ0laalJveHc4czdQajZiOURsWGVqQURvRHN6OWxxZHRZeXpCTU5OX2pVRlJXY3o5SUFiX21uRkZzSkFJTE81ZXZ1TEh4UWdVcC1OTmVrTk0yM1Rya0sxOWVTcDV1RmVBRkt0SVdwWGdsLUhVb1FiSlBzY3pZRk0xckZWTk0yTm5adW1sck5IUnVJUTJ3d1ZCUFpfSzFMUjRR?oc=5",
+     "ts": "2026-11-27T23:31:12Z",
+     "summary": ""
+    },
+    {
+     "id": "9e9e34e6fc81",
+     "src": "gnews_ru",
+     "src_name": "Google News RU",
+     "outlet": "games.gg",
+     "group": "media_ru",
+     "weight": 40,
+     "alert": true,
+     "title": "GTA 6: где найти Pegassi Gold Rope Infernus — гайд",
+     "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQRTRDeWltMDUzSWhHQkRYcExoVzM4MUFlUjRNRUFlanF1SGh6X1FaSzBqYWMyMDdORFZjUUxtNjctamEyN1J1Z3BoX0FoU3F2VFBMWDRRdFA1MWo0dmhYYzJ3S3JMMFZDeHBPd2xxbHI2NTEyMzlwUmNYa2QwWVd6a192Z2lOTlQyWnRNbGV2SDNlSWRhNVl1MWdaNTVVaV9MaXBWMVlGSnRCV01SdlYzRmlKOGJreFg5bHFDOXdtOWVNOHExN3JaeGd3?oc=5",
+     "ts": "2026-11-27T23:45:12Z",
+     "summary": ""
+    }
+   ],
+   "tags": [],
+   "score": 40,
+   "level": "PROBABLE",
+   "alerted": "",
+   "status": "new"
+  },
+  {
+   "id": "e1cbffa0a79b",
+   "title": "Is GTA 6 'Too Woke'? How a Female Lead Sparked a Toxic Gaming Culture War",
+   "first_seen": "2026-11-28T16:50:49Z",
+   "updated": "2026-11-28T16:50:49Z",
+   "items": [
+    {
+     "id": "e1cbffa0a79b",
+     "src": "gnews_en",
+     "src_name": "Google News EN",
+     "outlet": "AOL.com",
+     "group": "media",
+     "weight": 50,
+     "alert": true,
+     "title": "Is GTA 6 'Too Woke'? How a Female Lead Sparked a Toxic Gaming Culture War",
+     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5tX1dWay12UkFRZXE0OXB2T2tfbzk3OGhkbk5JQk9wSFllWkhjN05zZlJEQTFySmlvUU50S2ZZZlpMQkxxTHIwYl92VHJ2cHZpUE1uX0tHZ1lDWTI5YkN5alpOZkxycDg1UlpTM21iODliQTQ?oc=5",
+     "ts": "2026-11-28T13:25:25Z",
+     "summary": ""
+    }
+   ],
+   "tags": [],
+   "score": 50,
+   "level": "PROBABLE",
+   "alerted": "",
+   "status": "new"
+  },
+  {
+   "id": "c8b9db952710",
+   "title": "\"GTA 6\" Characters Vs. The Actors Who Play Them In Real Life",
+   "first_seen": "2026-11-28T16:50:49Z",
+   "updated": "2026-11-28T16:50:49Z",
+   "items": [
+    {
+     "id": "c8b9db952710",
+     "src": "gnews_en",
+     "src_name": "Google News EN",
+     "outlet": "AOL.com",
+     "group": "media",
+     "weight": 50,
+     "alert": true,
+     "title": "\"GTA 6\" Characters Vs. The Actors Who Play Them In Real Life",
+     "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE00WTZtYjc4clA5dVE0Ml83LVMzZVRRbmxXSm8tNHBBd0I0bHBaekVkUm1lYnVleEZ5d0NXN0lkUjkxRFBsN0lyUUQyc3pHNGhPdkxjcTRBb05WNkxOZzIzUWtzZjVCTm5IZW1OY0lWZWZlR2p6NURmRjdR?oc=5",
+     "ts": "2026-11-28T16:16:02Z",
+     "summary": ""
+    }
+   ],
+   "tags": [],
+   "score": 50,
+   "level": "PROBABLE",
+   "alerted": "",
+   "status": "new"
+  },
+  {
+   "id": "08987495200c",
+   "title": "GTA 6's Long Development Cycle Even Made Rockstar Question If It Would Ever Launch",
+   "first_seen": "2026-11-28T16:50:49Z",
+   "updated": "2026-11-28T16:50:49Z",
+   "items": [
+    {
+     "id": "08987495200c",
+     "src": "gnews_en",
+     "src_name": "Google News EN",
+     "outlet": "Polygon.com",
+     "group": "media",
+     "weight": 50,
+     "alert": true,
+     "title": "GTA 6's Long Development Cycle Even Made Rockstar Question If It Would Ever Launch",
+     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE8zNTczaUJhR0Y2RXhNR2N5TWdPbmVnQTZJZDNidEhybFNUdXlNOTFYWUpLQ0lNVlRXLU9GYm1SNUtJZktra1lmX25FbWlKWFBJOHlqVjNQWVppOWJvWDhjdTUzZlM3NENwMFE?oc=5",
+     "ts": "2026-11-28T16:40:06Z",
+     "summary": ""
+    }
+   ],
+   "tags": [],
+   "score": 50,
+   "level": "PROBABLE",
+   "alerted": "",
+   "status": "new"
+  },
+  {
+   "id": "264e5a5add1a",
+   "title": "Rockstar Takedown Wipes 3,007 GitHub Repos of Unofficial GTA 6 PC Port",
+   "first_seen": "2026-11-28T16:50:49Z",
+   "updated": "2026-11-28T16:50:49Z",
+   "items": [
+    {
+     "id": "264e5a5add1a",
+     "src": "gnews_en",
+     "src_name": "Google News EN",
+     "outlet": "Daily Voice Of Asia",
+     "group": "media",
+     "weight": 50,
+     "alert": true,
+     "title": "Rockstar Takedown Wipes 3,007 GitHub Repos of Unofficial GTA 6 PC Port",
+     "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOcmNkMVFtN05jZnJwMDVBV1l2YlZNUklpcEtucUtESEVLYWhjdzRMeUJwaF9HZFZsQjFxVnVGdEJtd0o3V2dOTFNnVkRyRTBLT2s2ZGkyWGNvR01taEtkUFBmdDFJXzZCUXpoMGhURUNheE52M2dxZzU0YmhLZjIxY05SRWJBZDQxRkIyVlJRN2pRa3gzU202cC1FdGIxZGlxTGxBSDRUeTQ?oc=5",
+     "ts": "2026-11-28T16:40:43Z",
+     "summary": ""
+    }
+   ],
+   "tags": [
+    "ПК"
+   ],
+   "score": 65,
+   "level": "PROBABLE",
+   "alerted": "dup",
+   "status": "new"
+  },
+  {
+   "id": "5a2b68147611",
+   "title": "GTA 6 Sends Carly Rae Jepsen Into The UK Top 30 As Its Soundtrack Takes Over The Charts",
+   "first_seen": "2026-11-28T16:50:49Z",
+   "updated": "2026-11-28T16:50:49Z",
+   "items": [
+    {
+     "id": "5a2b68147611",
+     "src": "gnews_en",
+     "src_name": "Google News EN",
+     "outlet": "That Eric Alper",
+     "group": "media",
+     "weight": 50,
+     "alert": true,
+     "title": "GTA 6 Sends Carly Rae Jepsen Into The UK Top 30 As Its Soundtrack Takes Over The Charts",
+     "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQSTc4R3ZhVEhaY0xSZnc1a3B6ZFM2NUstWEFRc2NHeU1JRzVnY3VGbDltWnBOWkJJcDdiYnRJQ1FJUHJCc0w1eVpfb19Cbl9FVUZXd2x0ZElPdWw5eGtwQ0lNTHpjTmVKMEtFV0hpRGtndTB1UGVBdGFuNUtfNFFmekVYYm9YOTRGYWJFV01Wa0V1RU5KWk1TWWlJTnJLMld0WGg0czhtY3ZDWjRBQlpyOGhLNjIwYmRDLXNHZEpjWnVhXzQ2SmF3Sg?oc=5",
+     "ts": "2026-11-28T16:41:35Z",
+     "summary": ""
+    }
+   ],
+   "tags": [],
+   "score": 50,
+   "level": "PROBABLE",
+   "alerted": "",
+   "status": "new"
+  },
+  {
+   "id": "e33b8e4b836a",
+   "title": "GTA VI’s Radio Top 10 No. 1 Hits: One Ruled for 13 Weeks",
+   "first_seen": "2026-11-28T16:50:49Z",
+   "updated": "2026-11-28T16:50:49Z",
+   "items": [
+    {
+     "id": "e33b8e4b836a",
+     "src": "gnews_en",
+     "src_name": "Google News EN",
+     "outlet": "Parade Magazine",
+     "group": "media",
+     "weight": 50,
+     "alert": true,
+     "title": "GTA VI’s Radio Top 10 No. 1 Hits: One Ruled for 13 Weeks",
+     "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNSFhiR3NWdW1MMWpabE1nT1B0SURMUkY2eFg4WnA3N3JwME9FZzJlZi1waEp5N3I1WkhEMmd4bncxbC1UejBwOS1hUERmanNDVUpYZXJPT3c0blMtY3cwenp2U3g4b3A1eFFRLWxNLVFhc1p3WU4xSGVlbTluVUY5NXF0WQ?oc=5",
+     "ts": "2026-11-28T16:43:00Z",
+     "summary": ""
+    }
+   ],
+   "tags": [],
+   "score": 50,
+   "level": "PROBABLE",
+   "alerted": "",
+   "status": "new"
+  },
+  {
+   "id": "77325a0eb5fe",
+   "title": "Justice Watched GTA VI For 8 Hours A Day, Story Rewrites Changed It All",
+   "first_seen": "2026-11-28T16:50:49Z",
+   "updated": "2026-11-28T16:50:49Z",
+   "items": [
+    {
+     "id": "77325a0eb5fe",
+     "src": "rockstarintel",
+     "src_name": "Rockstar INTEL",
+     "outlet": "",
+     "group": "fansite",
+     "weight": 55,
+     "alert": true,
+     "title": "Justice Watched GTA VI For 8 Hours A Day, Story Rewrites Changed It All",
+     "url": "https://rockstarintel.com/justice-watched-gta-vi-for-8-hours-a-day-story-rewrites-changed-it-all/",
+     "ts": "2026-11-28T16:43:28Z",
+     "summary": "Electronic music duo Justice have revealed more behind the scenes details of the GTA VI original score that they created. Fans are loving the music so much tracks are taking over many music charts across the world. How did it all come together though? Well, Gaspard Augé and Xavier de Rosnay of Justice appeared on [...] The post Justice Watched GTA VI For 8 Hours A Day, Story Rewrites Changed It All appeared first on RockstarINTEL ."
+    }
+   ],
+   "tags": [
+    "анонс"
+   ],
+   "score": 70,
+   "level": "PROBABLE",
+   "alerted": "yellow",
+   "status": "new",
+   "ai": {
+    "title_ru": "Justice рассказали о работе над музыкой GTA 6: 8 часов в день",
+    "summary": "Электронный дуэт Justice раскрыл детали создания саундтрека GTA 6: они смотрели игру по 8 часов в день, а переделки сюжета меняли музыку. По словам Gaspard Augé и Xavier de Rosnay, треки уже возглавляют мировые чарты.",
+    "idea": "Показать, как музыка Justice «подстраивалась» под сюжет GTA 6: кадры геймплея + их цитаты. Зрителю интересно, как звук менялся из-за сюжета и почему треки уже в топах.",
+    "hook": "Justice смотрели GTA 6 по 8 часов в день — и переписывали музыку из-за сюжета.",
+    "stars": 4,
+    "scale": 5,
+    "model": "GigaChat-3-Ultra",
+    "at": "2026-11-28T16:50:53Z"
+   },
+   "msg_id": 2518
+  },
+  {
    "id": "f18a4e8a5a04",
    "title": "‘Grand Theft Auto VI’ Soundtrack Debuts at No. 1 in Australia as ‘Flower In A Hurricane’ Hits Top 5",
    "first_seen": "2026-11-28T07:50:51Z",
@@ -2462,32 +2871,6 @@
      "title": "Travis Scott Opens GTA VI Deluxe Soundtrack With \"Burn This Sh*t Down\"",
      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQNDhNVEtWRE84SUN5OXN1aHR3UkZzcEJIOGN0YzhJS2ZScVhQMVZUcHZwQnVYMmVydG5pQWFWUzlrTlYyaVRUVFN0Y2FZbzg2bWNDbnE3c3pERnpvb2FLQWprQklzTjBGZDM4M1ZJbDFpc0hucExmSERfZjN1QVFkcFdMd0lpQy03Sk9VeDczODNRT1p2eFltNk43QmZVX01RSndsVkhDWm9aaWYxTXdGVVZ5WnFIejYw?oc=5",
      "ts": "2026-11-28T14:41:44Z",
-     "summary": ""
-    }
-   ],
-   "tags": [],
-   "score": 50,
-   "level": "PROBABLE",
-   "alerted": "",
-   "status": "new"
-  },
-  {
-   "id": "d935e71cf2b1",
-   "title": "An unofficial port of GTA VI based on RAZDA4A XEN Wave 11 has been launched on Radeon RX 9070 XT at 52 FPS",
-   "first_seen": "2026-11-28T14:40:50Z",
-   "updated": "2026-11-28T14:40:50Z",
-   "items": [
-    {
-     "id": "d935e71cf2b1",
-     "src": "gnews_en",
-     "src_name": "Google News EN",
-     "outlet": "GameGPU",
-     "group": "media",
-     "weight": 50,
-     "alert": true,
-     "title": "An unofficial port of GTA VI based on RAZDA4A XEN Wave 11 has been launched on Radeon RX 9070 XT at 52 FPS",
-     "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOd3B6Qm1qdnVuVk13Sm5TdjJGMGdEZ0Q1UTJzSzdKd09jeTkxWG1qQlN1TDlQTXU0WTB6VmZBVTBxdVRIM3lRRnR5My1XMnZiNkd1eWRHSmhUd2NWQllpSmZ0VVBBcDlGY2UxaDRnWWdLQ3NiUmFaVkJmU3czUDJtRVJLcU02V3h2MlpFeFAxU1Q2VjdxcUM4MWlZdWk2b2dtUlMtM2EyaTltcE5OR056OEQ2UVJEbEdlMTRMTGNWaWJjV0RlcUJB?oc=5",
-     "ts": "2026-11-28T14:33:07Z",
      "summary": ""
     }
    ],
@@ -6275,48 +6658,6 @@
    "score": 50,
    "level": "PROBABLE",
    "alerted": "",
-   "status": "new"
-  },
-  {
-   "id": "975d67be4295",
-   "title": "Утечка Xbox GDK поможет создателям неофициального ПК-порта GTA 6",
-   "first_seen": "2026-11-28T00:50:52Z",
-   "updated": "2026-11-28T05:50:50Z",
-   "items": [
-    {
-     "id": "975d67be4295",
-     "src": "gnews_ru",
-     "src_name": "Google News RU",
-     "outlet": "Techora.ru",
-     "group": "media_ru",
-     "weight": 40,
-     "alert": true,
-     "title": "Утечка Xbox GDK поможет создателям неофициального ПК-порта GTA 6",
-     "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQSGZHT1B4X0NTRjJPN1FELW1YOVd3dk1TY25lcEN5ZkNxaWtzRmFsaXpZSFM2eHZ0Mmp6YVpNdWhyRnUySFBVSUJWT25SSmtoc05VY2N6T2F6OGtyeUhxODljRXFtN1hobk5uUHVHbzJKZWg5eUhON0RzVWJ1RXpzallnaDNYdXhpdGZsR1hpLTk?oc=5",
-     "ts": "2026-11-28T00:35:06Z",
-     "summary": ""
-    },
-    {
-     "id": "1751a59bfd2f",
-     "src": "gnews_ru",
-     "src_name": "Google News RU",
-     "outlet": "ВКонтакте",
-     "group": "media_ru",
-     "weight": 40,
-     "alert": true,
-     "title": "Разработчики неофициального проекта VIctory, который позволяет запускать GTA 6 на ПК до выхода официальной версии, продолжают улучшать производительность и добавлять... 2026",
-     "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1iWnJBZlVvT3ZQV1B3dDFtOWRTaDlIbHFoVlRfMVllUmllXzRibmo4Nm5JY1Ffc1lFRDg0VVJHLTRhWUs3UF9UXw?oc=5",
-     "ts": "2026-11-28T03:17:20Z",
-     "summary": ""
-    }
-   ],
-   "tags": [
-    "ПК",
-    "слив"
-   ],
-   "score": 63,
-   "level": "SPECULATION",
-   "alerted": "dup",
    "status": "new"
   },
   {
@@ -138865,171 +139206,15 @@
    "level": "PROBABLE",
    "alerted": "",
    "status": "new"
-  },
-  {
-   "id": "4c3369833724",
-   "title": "GTA 6 La Cascara Motel safe code: How to find and open the safe",
-   "first_seen": "2026-11-21T15:01:10Z",
-   "updated": "2026-11-21T16:50:49Z",
-   "items": [
-    {
-     "id": "4c3369833724",
-     "src": "vgc",
-     "src_name": "VGC",
-     "outlet": "",
-     "group": "media",
-     "weight": 70,
-     "alert": true,
-     "title": "GTA 6 La Cascara Motel safe code: How to find and open the safe",
-     "url": "https://www.videogameschronicle.com/guide/gta-6-la-cascara-motel-safe-code-how-to-find-and-open-the-safe/",
-     "ts": "2026-11-21T14:59:03Z",
-     "summary": "Here's the La Cascara Motel safe code"
-    },
-    {
-     "id": "51b889c6ebe8",
-     "src": "vgc",
-     "src_name": "VGC",
-     "outlet": "",
-     "group": "media",
-     "weight": 70,
-     "alert": true,
-     "title": "GTA 6 Brooks Boatworks safe code and location: How to find and open the safe",
-     "url": "https://www.videogameschronicle.com/guide/gta-6-brooks-boatworks-safe-code-and-location-how-to-find-and-open-the-safe/",
-     "ts": "2026-11-21T16:36:11Z",
-     "summary": "Here's the code for the safe in Brooks Boatworks"
-    },
-    {
-     "id": "ef859be7791a",
-     "src": "gnews_en",
-     "src_name": "Google News EN",
-     "outlet": "PC Gamer",
-     "group": "media",
-     "weight": 65,
-     "alert": true,
-     "title": "Here's the La Cascara Motel safe code in GTA 6",
-     "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQSmozTXRKVFkySUlXbno0bGx4UjRCbkc4OEl0R0kzbzV0UUpRUkdBT3RZbEJlbU1MeEhXMl9aRG1yQjNISFJ5SkFVLVVnMjNya1I2S2hjdVV6WFB2b0tOcEt4RzBPeW9sd2lCc04ycHBvOFJJbTdFSHhwLXo3Vm8yb3BHTWI4dlE?oc=5",
-     "ts": "2026-11-21T16:36:30Z",
-     "summary": ""
-    }
-   ],
-   "tags": [],
-   "score": 78,
-   "level": "PROBABLE",
-   "alerted": "yellow",
-   "status": "new",
-   "ai": {
-    "title_ru": "🔓 Код от сейфа в мотеле La Cascara — где найти и открыть",
-    "summary": "По данным VGC, в GTA 6 есть сейф в мотеле La Cascara с фиксированным кодом. Рассказываем, где найти комбинацию и как открыть сейф.",
-    "idea": "Короткий гайд: быстрый маршрут к подсказке и открытие сейфа в мотеле La Cascara. Зрителю — готовое решение без долгих поисков.",
-    "hook": "Нужен код от сейфа в La Cascara Motel? Показываю, где его взять и открыть.",
-    "stars": 3,
-    "scale": 5,
-    "model": "GigaChat-3-Ultra",
-    "at": "2026-11-21T15:01:14Z"
-   },
-   "msg_id": 1822
-  },
-  {
-   "id": "25178372013c",
-   "title": "Bill Maher roasts GTA 6 with brutal joke about ICE",
-   "first_seen": "2026-11-21T16:31:04Z",
-   "updated": "2026-11-21T16:50:49Z",
-   "items": [
-    {
-     "id": "25178372013c",
-     "src": "gnews_en",
-     "src_name": "Google News EN",
-     "outlet": "The Independent",
-     "group": "media",
-     "weight": 50,
-     "alert": true,
-     "title": "Bill Maher roasts GTA 6 with brutal joke about ICE",
-     "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQZzF6QXdzdGZsQWdHYVNZY3VnbXZjaHQ1Z1RHcWhMT0c5UFNHY2V5YWR3VF9WaVMzTGdEX3BDMFZLZE9qSWN3b25xbGtHbndfbElEVjV3cVRkTFp3aDVUVlRUY3l3ZE5aRVhKeWxsQmZZbG1RaXV4UGFXYjZyVXR6SVJPQXRfbDlUZGptRmowUzZHTHY0bzJEdzExU3o?oc=5",
-     "ts": "2026-11-21T15:34:00Z",
-     "summary": ""
-    },
-    {
-     "id": "3e3a3fdd5638",
-     "src": "gnews_en",
-     "src_name": "Google News EN",
-     "outlet": "Yahoo",
-     "group": "media",
-     "weight": 50,
-     "alert": true,
-     "title": "Bill Maher roasts GTA 6 with brutal joke about ICE",
-     "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOMWVaOUhVZndrMVE3YmtjSXdfdDEwU21vcXA2Zk5NWUJSenUzYnZxNlZaalBWX3B2YXEySzltZU5BZWVOOU5jVDZmcE1QeEtsTzhBMEVVeWJreW1Odnl3dWVUMThXdWswQmZ6WGVHYjZGQ1dtWTFoRGlfRGVZbEgwZm1DaE5SdVc5ekRWdEdWdw?oc=5",
-     "ts": "2026-11-21T15:34:36Z",
-     "summary": ""
-    }
-   ],
-   "tags": [],
-   "score": 58,
-   "level": "PROBABLE",
-   "alerted": "",
-   "status": "new",
-   "ai_fail": 1,
-   "ai_error": "URLError: <urlopen error _ssl.c:1063: The handshake operation timed out>"
-  },
-  {
-   "id": "3298e6a8a4da",
-   "title": "‘Everything from industrial to scruffy to decadent to dangerous. We get to design all of that’ — GTA 6 devs share the process of crafting every individual NPC and the world they inhabit",
-   "first_seen": "2026-11-21T16:50:49Z",
-   "updated": "2026-11-21T16:50:49Z",
-   "items": [
-    {
-     "id": "3298e6a8a4da",
-     "src": "gnews_en",
-     "src_name": "Google News EN",
-     "outlet": "TechRadar",
-     "group": "media",
-     "weight": 50,
-     "alert": true,
-     "title": "‘Everything from industrial to scruffy to decadent to dangerous. We get to design all of that’ — GTA 6 devs share the process of crafting every individual NPC and the world they inhabit",
-     "url": "https://news.google.com/rss/articles/CBMiuAJBVV95cUxQem16ZGhPX2QwMEVJQy16eGlsVUJaSnR3ZWJwenFKQjlqTEZHYWtHNFdFUmJVVUF6MzFRdlJQbkxtLVdOcTdvR2tEemRNSEUyZnFEMEJLNTFDSm13ZlNXcHAydTZRbTN6U09JUzNMZnN2dC1jWTNWQl8xTnB0NFFXVl9SSWNNNjlCejZOX2VvdHVmbllOMGFYSlRvc25wTkIwejdlbmJXYlBBMkRtSFQ0Wm5Zamh2Nldxc3N2OUJUbjd4ZWhkZ3BFUGpjbjQtT0ttd0wzVUdXYmd6R1A2SDdWazktS1FUSUwwbnBIaHBYblEwUkpmczRJczRjdnI3VjVSWllmSllIMXQzUUVRc3ZoQnBNZ05lRmRBQXdjYmZlUElQN0Y1MzlPZUdZTlNfS3IzcUphN25tVjQ?oc=5",
-     "ts": "2026-11-21T16:00:00Z",
-     "summary": ""
-    }
-   ],
-   "tags": [],
-   "score": 50,
-   "level": "PROBABLE",
-   "alerted": "",
-   "status": "new"
-  },
-  {
-   "id": "001e9044ee76",
-   "title": "GTA 6: 600 000 анимаций и уникальный дизайн для каждого NPC",
-   "first_seen": "2026-11-21T16:50:49Z",
-   "updated": "2026-11-21T16:50:49Z",
-   "items": [
-    {
-     "id": "001e9044ee76",
-     "src": "gnews_ru",
-     "src_name": "Google News RU",
-     "outlet": "Techora.ru",
-     "group": "media_ru",
-     "weight": 40,
-     "alert": true,
-     "title": "GTA 6: 600 000 анимаций и уникальный дизайн для каждого NPC",
-     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9lLUZJSVdFRlUyTnlpMldoLWZfMDB1dWU5OVBMeFRkMG5zRm9ta0hGSldlUEp3aTl0ZzN3WG53RHB4N0tuRjBzdnZHUGZETmEybnRmcFlsMjF2TzB5MEc5N3JyN1B4blUxM1pXMQ?oc=5",
-     "ts": "2026-11-21T16:35:12Z",
-     "summary": ""
-    }
-   ],
-   "tags": [],
-   "score": 40,
-   "level": "PROBABLE",
-   "alerted": "",
-   "status": "new"
   }
  ],
  "meta": {
   "started": "2026-10-14T06:27:48Z",
-  "last_run": "2026-11-28T16:40:54Z",
+  "last_run": "2026-11-28T16:50:53Z",
   "last_log": [
    "rockstar_site: 0/0",
-   "gnews_en: 96/100",
-   "gnews_ru: 98/100",
+   "gnews_en: 98/100",
+   "gnews_ru: 99/100",
    "gamesbeat: 2/10",
    "vgc: 8/10",
    "insider_gaming: 5/10",
