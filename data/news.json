@@ -1,6 +1,110 @@
 {
  "stories": [
   {
+   "id": "0722ee033999",
+   "title": "Jailbroken PS5 Pro Runs GTA 6 at 4K/120 fps, but Latency and Cut Visuals Raise Questions",
+   "first_seen": "2026-11-28T23:20:48Z",
+   "updated": "2026-11-28T23:20:48Z",
+   "items": [
+    {
+     "id": "0722ee033999",
+     "src": "gnews_en",
+     "src_name": "Google News EN",
+     "outlet": "BigGo Finance",
+     "group": "media",
+     "weight": 50,
+     "alert": true,
+     "title": "Jailbroken PS5 Pro Runs GTA 6 at 4K/120 fps, but Latency and Cut Visuals Raise Questions",
+     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE14YUI0ZzZ5d1B2bE41ZG51R0JJWUxWUWpGek40VTN5TWZKdHFSY2VuaHV5THkxc1cwLTNSME1iaUN5SGNsZThjUWhpeC15bUNZbHQ2dmxWS0pzSmJpckhDRXlHdmM1NGpmLWpIRkJaOEZnLVo3MVE?oc=5",
+     "ts": "2026-11-28T22:25:00Z",
+     "summary": ""
+    }
+   ],
+   "tags": [],
+   "score": 50,
+   "level": "PROBABLE",
+   "alerted": "",
+   "status": "new"
+  },
+  {
+   "id": "1ea415873a39",
+   "title": "GTA 6 Ocean Beach walkthrough",
+   "first_seen": "2026-11-28T23:20:48Z",
+   "updated": "2026-11-28T23:20:48Z",
+   "items": [
+    {
+     "id": "1ea415873a39",
+     "src": "gnews_en",
+     "src_name": "Google News EN",
+     "outlet": "Video Games Chronicle",
+     "group": "media",
+     "weight": 70,
+     "alert": true,
+     "title": "GTA 6 Ocean Beach walkthrough",
+     "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9fY29mZW9VZG5NdWFYTm9YbC11SkY0X2ZHYVQ5STA2SEZReEpBMWhKbVhoMFRsLU1URDJjd0pIOUx4V28wLVFUa3hOdTdob25pck1fckM1eXYxNTBmZkpERk5YcDZDUnZWU3M4NXJQX3RUbnIteVlYUG5iTmM?oc=5",
+     "ts": "2026-11-28T23:14:52Z",
+     "summary": ""
+    },
+    {
+     "id": "e24144354bf1",
+     "src": "vgc",
+     "src_name": "VGC",
+     "outlet": "",
+     "group": "media",
+     "weight": 70,
+     "alert": true,
+     "title": "GTA 6 Ocean Beach walkthrough",
+     "url": "https://www.videogameschronicle.com/guide/gta-6-ocean-beach-walkthrough/",
+     "ts": "2026-11-28T23:14:52Z",
+     "summary": "How to complete Ocean Beach in GTA 6"
+    }
+   ],
+   "tags": [],
+   "score": 78,
+   "level": "PROBABLE",
+   "alerted": "yellow",
+   "status": "new",
+   "ai": {
+    "title_ru": "Пробег по Ocean Beach в GTA 6: что показали",
+    "summary": "Video Games Chronicle опубликовали видеопроход Ocean Beach в GTA 6 и инструкцию, как пройти район. В материалах — маршрут, ориентиры и советы по навигации.",
+    "idea": "Карта сверху: отмечаем чекпоинты и тайминги — зрителю нужен быстрый маршрут без лишних кругов.",
+    "hook": "Быстрый и безопасный проход Ocean Beach в GTA 6 — смотри тайминги.",
+    "stars": 3,
+    "scale": 5,
+    "model": "GigaChat-3-Ultra",
+    "at": "2026-11-28T23:20:51Z"
+   },
+   "msg_id": 2538
+  },
+  {
+   "id": "3e565e679dcf",
+   "title": "GTA 6 Another Life walkthrough",
+   "first_seen": "2026-11-28T23:20:48Z",
+   "updated": "2026-11-28T23:20:48Z",
+   "items": [
+    {
+     "id": "3e565e679dcf",
+     "src": "vgc",
+     "src_name": "VGC",
+     "outlet": "",
+     "group": "media",
+     "weight": 70,
+     "alert": true,
+     "title": "GTA 6 Another Life walkthrough",
+     "url": "https://www.videogameschronicle.com/guide/gta-6-another-life-walkthrough/",
+     "ts": "2026-11-28T23:14:55Z",
+     "summary": "How to complete Another Life in GTA 6"
+    }
+   ],
+   "tags": [],
+   "score": 70,
+   "level": "PROBABLE",
+   "alerted": "",
+   "status": "new",
+   "ai_fail": 1,
+   "ai_error": "ValueError: нет полей: title_ru"
+  },
+  {
    "id": "d5a6e9908fc8",
    "title": "GTA 6 Finally Solves GTA 5's Biggest Crisis",
    "first_seen": "2026-11-28T23:10:49Z",
@@ -137272,88 +137376,23 @@
    "level": "PROBABLE",
    "alerted": "",
    "status": "new"
-  },
-  {
-   "id": "b31fdd339ff7",
-   "title": "La locura por «Grand Theft Auto VI» podría poner en peligro los matrimonios, según revela un asesor de relaciones",
-   "first_seen": "2026-11-21T23:20:49Z",
-   "updated": "2026-11-21T23:20:49Z",
-   "items": [
-    {
-     "id": "b31fdd339ff7",
-     "src": "gnews_en",
-     "src_name": "Google News EN",
-     "outlet": "Fox News",
-     "group": "media",
-     "weight": 50,
-     "alert": true,
-     "title": "La locura por «Grand Theft Auto VI» podría poner en peligro los matrimonios, según revela un asesor de relaciones",
-     "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPa2VNREhLM3RubE9SMEFwdURTMHlRTGJXSk1YeExBaTgwQ3NKMm10ZFlUU2RJOGNFTXNtMmxSWHJEZjFpczBQYjhSTHc4UXJQWmJRRl9zMFNCX2Q1UE9Tc2RzcmI2SXliUUJrN3RpMENVMkNicFN2UERIeG9INnF5dkRQcmwwSkhSTk1DWE10MEVHVUNZTUZOMEZGbEFCbWhRa0U0eXVvQUQ5VmRld3gyLWVPdUd3cUpQOFZr?oc=5",
-     "ts": "2026-11-21T20:53:49Z",
-     "summary": ""
-    }
-   ],
-   "tags": [],
-   "score": 50,
-   "level": "PROBABLE",
-   "alerted": "",
-   "status": "new"
-  },
-  {
-   "id": "8f7938e84dd5",
-   "title": "Grand Theft AFC: Buffalo Bills vs.Miami Dolphins | Official GTA 6 Trailer",
-   "first_seen": "2026-11-21T23:20:49Z",
-   "updated": "2026-11-21T23:20:49Z",
-   "items": [
-    {
-     "id": "8f7938e84dd5",
-     "src": "gnews_en",
-     "src_name": "Google News EN",
-     "outlet": "Buffalo Bills",
-     "group": "media",
-     "weight": 50,
-     "alert": true,
-     "title": "Grand Theft AFC: Buffalo Bills vs.Miami Dolphins | Official GTA 6 Trailer",
-     "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPZ3pMTDFtUElmMzVJQi1NSzRtenZ3V283TGN4YV82R1QtQ2wwYmRxa1BIZVAxQTNuWDRnTjlTQUhfRVZ2bkdjWVBlTnhMak1RZ01NZ292M2NLNTdzTGdJVjUzakRyRDExZGtQUm9TTEk4RWZBUnQzc0QxTWRUeDdkcC1wU21NSjR6aUNzVHdZSVp3cHFYRi1FV3BFNHB1eWYtRC03dVlxc1c?oc=5",
-     "ts": "2026-11-21T23:03:35Z",
-     "summary": ""
-    }
-   ],
-   "tags": [
-    "трейлер"
-   ],
-   "score": 65,
-   "level": "PROBABLE",
-   "alerted": "yellow",
-   "status": "new",
-   "ai": {
-    "title_ru": "❗️GTA 6 в НФЛ: трейлер Buffalo Bills vs Dolphins",
-    "summary": "Вышел официальный трейлер Grand Theft AFC: Buffalo Bills vs. Miami Dolphins, приуроченный к матчу НФЛ. В ролике используются элементы мира GTA 6. Опубликовала видео сама команда Buffalo Bills.",
-    "idea": "Сравнение кадров из трейлера с реальными моментами матча: ищем пасхалки GTA 6. Зрителю интересно, сколько деталей Rockstar спрятали в ролике.",
-    "hook": "GTA 6 теперь в НФЛ — смотрим трейлер Buffalo Bills и ищем пасхалки.",
-    "stars": 4,
-    "scale": 5,
-    "model": "GigaChat-3-Ultra",
-    "at": "2026-11-21T23:20:52Z"
-   },
-   "msg_id": 1881
   }
  ],
  "meta": {
   "started": "2026-10-14T06:27:48Z",
-  "last_run": "2026-11-28T23:10:49Z",
+  "last_run": "2026-11-28T23:20:53Z",
   "last_log": [
    "rockstar_site: 0/0",
    "gnews_en: 99/100",
-   "gnews_ru: 98/100",
+   "gnews_ru: 99/100",
    "gamesbeat: 1/10",
-   "vgc: 8/10",
+   "vgc: 9/10",
    "insider_gaming: 6/10",
    "ign: 1/20",
    "eurogamer: 5/100",
    "dexerto_gta: 8/50",
    "rockstarintel: 10/10",
-   "gtaboom: 24/30",
+   "gtaboom: 23/30",
    "⚠️ reddit: HTTP Error 404: Not Found",
    "tg_gtavistar: 5/14",
    "tg_gta6deluxe: 7/7",
