@@ -1,6 +1,84 @@
 {
  "stories": [
   {
+   "id": "55f24b2c4cbe",
+   "title": "GTA VI modders are now targeting low-end GPUs, already hitting 16 FPS on GTX 1650 without RT cores",
+   "first_seen": "2026-11-29T17:50:45Z",
+   "updated": "2026-11-29T17:50:45Z",
+   "items": [
+    {
+     "id": "55f24b2c4cbe",
+     "src": "gnews_en",
+     "src_name": "Google News EN",
+     "outlet": "VideoCardz.com",
+     "group": "media",
+     "weight": 50,
+     "alert": true,
+     "title": "GTA VI modders are now targeting low-end GPUs, already hitting 16 FPS on GTX 1650 without RT cores",
+     "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPOURxMzVFUXlhdi1LODVJeVE5a1RKei1XczNBSTFlSHV2S1p1d0J0ajRZbG5KYUY2T1k5TXlhSmtfU1N2N1Q5WktuOUlzcTBJbGtYTUZ5eGdiakxTMkFONGc2aVVpQmVDdXNUTi1sX2lELXM0NFdhalY0aEE2dFhhNGFaNlJYY2trWDVfV2M5SXhLU281TFlQeGR3c3F1TnJEQUdmRjRyTzV6MHlVNUFYeFM4UnNoZXdLeUg0U0ZHMUQzXzA?oc=5",
+     "ts": "2026-11-29T17:39:03Z",
+     "summary": ""
+    }
+   ],
+   "tags": [],
+   "score": 50,
+   "level": "PROBABLE",
+   "alerted": "",
+   "status": "new"
+  },
+  {
+   "id": "92b9591708d7",
+   "title": "GTA 6’s Launch Feels “Surreal,” Says Co-Studio Head: “We’re in a Little Bit of Disbelief”",
+   "first_seen": "2026-11-29T17:50:45Z",
+   "updated": "2026-11-29T17:50:45Z",
+   "items": [
+    {
+     "id": "92b9591708d7",
+     "src": "gnews_en",
+     "src_name": "Google News EN",
+     "outlet": "GamingBolt",
+     "group": "media",
+     "weight": 50,
+     "alert": true,
+     "title": "GTA 6’s Launch Feels “Surreal,” Says Co-Studio Head: “We’re in a Little Bit of Disbelief”",
+     "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQYU9ZQm5fRnJOY0F3SHlxckZtS2NKQU84Q25Daklud0hMSTRpOGZYcEtUZU5xZGxWOW9uY3FyVTBOS2JnZ0hjMHdMZm93cVdxX3owbXY1UU82NHZ3U3RrS0J5RWpjQXdSbnFWZXZRWWU5R1R4dUVJeHAtMlFQZ1Y2aHRwaU1FWEFRR090Rm5jXzFEMi1aSDcxOVMzbDVrNFR4Q2MyTjBCU210bnI2YnFwekEwdEg?oc=5",
+     "ts": "2026-11-29T17:43:23Z",
+     "summary": ""
+    }
+   ],
+   "tags": [],
+   "score": 50,
+   "level": "PROBABLE",
+   "alerted": "",
+   "status": "new"
+  },
+  {
+   "id": "e314884718c6",
+   "title": "Энтузиаст из Китая запустил GTA 6 на Android-смартфоне через эмулятор Windows",
+   "first_seen": "2026-11-29T17:50:45Z",
+   "updated": "2026-11-29T17:50:45Z",
+   "items": [
+    {
+     "id": "e314884718c6",
+     "src": "gnews_ru",
+     "src_name": "Google News RU",
+     "outlet": "iPhones.ru",
+     "group": "media_ru",
+     "weight": 40,
+     "alert": true,
+     "title": "Энтузиаст из Китая запустил GTA 6 на Android-смартфоне через эмулятор Windows",
+     "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOMFNNLVAtX3RhZmJrcURqcXYwV0ZsMk5tbFFGdHBNdWFTcTBqaFlhNTctbkowMTYtNWMwRUxUdHJheGRwaUtueHpwNFVkZ1U3eW13X2U2TjJiQi1GZlVYcGN4SncyNmNPYVZ5aXA2VlgxcGFjOTJ0NFhBcEs4N3NSR2pCSUt6QkkzQUU3RHZidzBRUHkteU14Y3pRVUxSeUYzSFA5RDd0NXk2Q3FGZi1v?oc=5",
+     "ts": "2026-11-29T17:47:27Z",
+     "summary": ""
+    }
+   ],
+   "tags": [],
+   "score": 40,
+   "level": "PROBABLE",
+   "alerted": "",
+   "status": "new"
+  },
+  {
    "id": "690e6bb74c62",
    "title": "Все 61 чит-код для GTA 6 и как их разблокировать",
    "first_seen": "2026-11-29T17:40:45Z",
@@ -134095,18 +134173,18 @@
  ],
  "meta": {
   "started": "2026-10-14T06:27:48Z",
-  "last_run": "2026-11-29T17:40:51Z",
+  "last_run": "2026-11-29T17:50:45Z",
   "last_log": [
    "rockstar_site: 0/2",
    "gnews_en: 100/100",
-   "gnews_ru: 98/100",
+   "gnews_ru: 99/100",
    "gamesbeat: 1/10",
    "vgc: 9/10",
    "insider_gaming: 4/10",
    "ign: 2/20",
    "eurogamer: 3/100",
    "dexerto_gta: 2/50",
-   "rockstarintel: 6/10",
+   "rockstarintel: 5/10",
    "gtaboom: 16/30",
    "⚠️ reddit: HTTP Error 404: Not Found",
    "tg_gtavistar: 3/13",
