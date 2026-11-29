@@ -1,6 +1,84 @@
 {
  "stories": [
   {
+   "id": "de8958f925da",
+   "title": "GTA 6 - Nagasaki Rudolph Tao Unique Leonida Man Boat Location",
+   "first_seen": "2026-11-29T09:01:09Z",
+   "updated": "2026-11-29T09:01:09Z",
+   "items": [
+    {
+     "id": "de8958f925da",
+     "src": "gnews_en",
+     "src_name": "Google News EN",
+     "outlet": "YouTube",
+     "group": "media",
+     "weight": 50,
+     "alert": true,
+     "title": "GTA 6 - Nagasaki Rudolph Tao Unique Leonida Man Boat Location",
+     "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTFBtRlNzYlBmU2lQRVVJMEZLSS05cHNuRDdXUXhyVXVDMHVkWTd4dXdUaGZ0NjQ3Rnk0QS1ubl9SaDVXUQ?oc=5",
+     "ts": "2026-11-29T01:15:04Z",
+     "summary": ""
+    }
+   ],
+   "tags": [],
+   "score": 50,
+   "level": "PROBABLE",
+   "alerted": "",
+   "status": "new"
+  },
+  {
+   "id": "8469db4823d3",
+   "title": "Carly Rae Jepsen on GTA 6 making her 2015 song go viral",
+   "first_seen": "2026-11-29T09:01:09Z",
+   "updated": "2026-11-29T09:01:09Z",
+   "items": [
+    {
+     "id": "8469db4823d3",
+     "src": "gnews_en",
+     "src_name": "Google News EN",
+     "outlet": "BBC",
+     "group": "media",
+     "weight": 50,
+     "alert": true,
+     "title": "Carly Rae Jepsen on GTA 6 making her 2015 song go viral",
+     "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1mbUY5dlVGVXJXZy1FeE83UFFpT2tSaXZ2WlhWNXB0ZWdsbXJjR05sY09hTUwyT29kVVAzb3hXVFJ3b3o4R3BBQ1VsVmVzNTFELUF0MTNKMlk?oc=5",
+     "ts": "2026-11-29T07:14:54Z",
+     "summary": ""
+    }
+   ],
+   "tags": [],
+   "score": 50,
+   "level": "PROBABLE",
+   "alerted": "",
+   "status": "new"
+  },
+  {
+   "id": "6ac3c1e085a5",
+   "title": "Heard That Vietnamese Song in ‘GTA VI’? Meet the 90s Icon Behind It—and the Local DJ Remixing That Entire Era",
+   "first_seen": "2026-11-29T09:01:09Z",
+   "updated": "2026-11-29T09:01:09Z",
+   "items": [
+    {
+     "id": "6ac3c1e085a5",
+     "src": "gnews_en",
+     "src_name": "Google News EN",
+     "outlet": "Vietcetera",
+     "group": "media",
+     "weight": 50,
+     "alert": true,
+     "title": "Heard That Vietnamese Song in ‘GTA VI’? Meet the 90s Icon Behind It—and the Local DJ Remixing That Entire Era",
+     "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPdVBpOTFrbUw3ZTllSVpSX2RVZElMbVZHUktZckc5NVVMTkhHZ0VpTWVLVGx0NjVDdHpYX2NRUlpuTl85Z1daWGdNWXV6WEF0aTZFQ1Z5dnM0NWd5TnRfa3VOajhTVVUyTWY4V01oamFnUjJOMjV6U1hvQlBoQXNONnpyci02Wjd3T1NtRE1kTW1DZ0lMZDJPVXZXZGV1MEV1MWQtdzBtaXJqMXR4cWItdWZhUHVyTzdQaEM5UEtnWDEzNHJLR1E1emJhMEtZQW5EN3fSAdIBQVVfeXFMT3VQaTkxa21MN2U5ZUlaUl9kVWRJTG1WR1JLWXJHOTVVTE5IR2dFaU1lS1RsdDY1Q3R6WF9jUVJabk5fOWdXWlhnTVl1elhBdGk2RUNWeXZzNDVneU50X2t1Tmo4U1VVMk1mOFdNaGphZ1IyTjI1elNYb0JQaEFzTjZ6cnItNlo3d09TbURNZE1tQ2dJTGQyT1V2V2RldTBFdTFkLXcwbWlyajF0eHFiLXVmYVB1ck83UGhDOVBLZ1gxMzRyS0dRNXpiYTBLWUFuRDd3?oc=5",
+     "ts": "2026-11-29T07:27:32Z",
+     "summary": ""
+    }
+   ],
+   "tags": [],
+   "score": 50,
+   "level": "PROBABLE",
+   "alerted": "",
+   "status": "new"
+  },
+  {
    "id": "b90628e45672",
    "title": "GTA 6 scams: What 27,416 detections mean for players",
    "first_seen": "2026-11-29T08:50:49Z",
@@ -136723,10 +136801,10 @@
  ],
  "meta": {
   "started": "2026-10-14T06:27:48Z",
-  "last_run": "2026-11-29T08:50:49Z",
+  "last_run": "2026-11-29T09:01:09Z",
   "last_log": [
-   "rockstar_site: 0/1",
-   "gnews_en: 98/100",
+   "⚠️ rockstar_site: HTTP Error 429: Too Many Requests",
+   "gnews_en: 99/100",
    "gnews_ru: 100/100",
    "gamesbeat: 1/10",
    "vgc: 9/10",
