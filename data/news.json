@@ -1,6 +1,45 @@
 {
  "stories": [
   {
+   "id": "5f77c1cfccf1",
+   "title": "Project GTAC porters achieved 66 FPS in 4K on an RTX 2070 in GTA VI.",
+   "first_seen": "2026-11-29T04:10:48Z",
+   "updated": "2026-11-29T04:20:44Z",
+   "items": [
+    {
+     "id": "5f77c1cfccf1",
+     "src": "gnews_ru",
+     "src_name": "Google News RU",
+     "outlet": "GameGPU",
+     "group": "media_ru",
+     "weight": 40,
+     "alert": true,
+     "title": "Авторы порта Project GTAC добились 66 FPS в 4K на RTX 2070 в GTA VI",
+     "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOVVAxMzFqelhHQzVONXYtYV80MkY3VFkzVEQza0ZpU3I2b0xxLUJHdW5KUHE1Y2w3NUJ0eFBnMHRtdjRsYzc4ZlQtajN1TDhzcjMxWEJnVXQ5b2ZKdmRHcEZta2dQczZoUks5bW1naS0tWXpMa28yWnd4M1gwTHg1UzFlcjBrMkZvellzVktkTk03T1FiZDVLQW5KLW4?oc=5",
+     "ts": "2026-11-29T03:54:00Z",
+     "summary": ""
+    },
+    {
+     "id": "4289e75ced53",
+     "src": "gnews_en",
+     "src_name": "Google News EN",
+     "outlet": "GameGPU",
+     "group": "media",
+     "weight": 50,
+     "alert": true,
+     "title": "Project GTAC porters achieved 66 FPS in 4K on an RTX 2070 in GTA VI.",
+     "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQLTFHSFUzTlZuRkJmRFJaRmFFN1JFVnViZlBraXB6N05MaTFndTgydUdIakotM09YRlp0UkpuZjE5amtwR19QcXVoTGptYVQ5M0lxRkQ1NGhhY3gtUm9DcS1jbWk2OWdJeUtpSGhYZzBla2o2aFNaUUM0X0hfeUE4bkRFZEh1VnBJaEdhSFIyencyZHVJd0JKQUpLbW8yZVMy?oc=5",
+     "ts": "2026-11-29T03:54:00Z",
+     "summary": ""
+    }
+   ],
+   "tags": [],
+   "score": 50,
+   "level": "PROBABLE",
+   "alerted": "",
+   "status": "new"
+  },
+  {
    "id": "3fd3854d760c",
    "title": "GTA 6 frame rate on PS5 Pro was increased from 60 to 120 FPS after hacking the game.",
    "first_seen": "2026-11-28T20:20:44Z",
@@ -104,32 +143,6 @@
    "score": 60,
    "level": "PROBABLE",
    "alerted": "dup",
-   "status": "new"
-  },
-  {
-   "id": "5f77c1cfccf1",
-   "title": "Авторы порта Project GTAC добились 66 FPS в 4K на RTX 2070 в GTA VI",
-   "first_seen": "2026-11-29T04:10:48Z",
-   "updated": "2026-11-29T04:10:48Z",
-   "items": [
-    {
-     "id": "5f77c1cfccf1",
-     "src": "gnews_ru",
-     "src_name": "Google News RU",
-     "outlet": "GameGPU",
-     "group": "media_ru",
-     "weight": 40,
-     "alert": true,
-     "title": "Авторы порта Project GTAC добились 66 FPS в 4K на RTX 2070 в GTA VI",
-     "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOVVAxMzFqelhHQzVONXYtYV80MkY3VFkzVEQza0ZpU3I2b0xxLUJHdW5KUHE1Y2w3NUJ0eFBnMHRtdjRsYzc4ZlQtajN1TDhzcjMxWEJnVXQ5b2ZKdmRHcEZta2dQczZoUks5bW1naS0tWXpMa28yWnd4M1gwTHg1UzFlcjBrMkZvellzVktkTk03T1FiZDVLQW5KLW4?oc=5",
-     "ts": "2026-11-29T03:54:00Z",
-     "summary": ""
-    }
-   ],
-   "tags": [],
-   "score": 40,
-   "level": "PROBABLE",
-   "alerted": "",
    "status": "new"
   },
   {
@@ -137956,7 +137969,7 @@
  ],
  "meta": {
   "started": "2026-10-14T06:27:48Z",
-  "last_run": "2026-11-29T04:10:48Z",
+  "last_run": "2026-11-29T04:20:44Z",
   "last_log": [
    "rockstar_site: 0/0",
    "gnews_en: 98/100",
