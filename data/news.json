@@ -1,6 +1,88 @@
 {
  "stories": [
   {
+   "id": "764adc1d15ab",
+   "title": "В GTA 6 нашли 60 видов птиц",
+   "first_seen": "2026-11-29T01:40:43Z",
+   "updated": "2026-11-29T01:40:43Z",
+   "items": [
+    {
+     "id": "764adc1d15ab",
+     "src": "gnews_ru",
+     "src_name": "Google News RU",
+     "outlet": "Новости Узбекистана — Upl.uz",
+     "group": "media_ru",
+     "weight": 40,
+     "alert": true,
+     "title": "В GTA 6 нашли 60 видов птиц",
+     "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5rQjliSVIzOTJhLXJiRk5jemIxdFZjOUVTVVBUeG5feS1abENMWVA2ZnZCOGFacDBPSmszRlJkUzEwYXdrX2hWQXZXLWgyYzNqUmc?oc=5",
+     "ts": "2026-11-28T19:45:18Z",
+     "summary": ""
+    }
+   ],
+   "tags": [],
+   "score": 40,
+   "level": "PROBABLE",
+   "alerted": "",
+   "status": "new"
+  },
+  {
+   "id": "ce4bdf9d5bee",
+   "title": "GTA VI Is Exactly One Month Away. The Final Trailer Looks Awesome",
+   "first_seen": "2026-11-29T01:40:43Z",
+   "updated": "2026-11-29T01:40:43Z",
+   "items": [
+    {
+     "id": "ce4bdf9d5bee",
+     "src": "gnews_en",
+     "src_name": "Google News EN",
+     "outlet": "Motor1.com",
+     "group": "media",
+     "weight": 50,
+     "alert": true,
+     "title": "GTA VI Is Exactly One Month Away. The Final Trailer Looks Awesome",
+     "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5uQldTX3N3ZkxGN3J0cTBxbkZkc2cxT3dXY2gxdWhqRGdZeVBSZlZpb2tLZlpOTVMwYnFIQTJvOXZaV1pXdC1lNTA3YU9TeExJMGw0SllqR0l5M3RURnNCQmN6bFhnNjFRVDZlNERndEhuRk5Va3Nn?oc=5",
+     "ts": "2026-11-28T23:33:22Z",
+     "summary": ""
+    }
+   ],
+   "tags": [
+    "трейлер"
+   ],
+   "score": 65,
+   "level": "PROBABLE",
+   "alerted": "",
+   "status": "new",
+   "ai_fail": 1,
+   "ai_error": "ValueError: нет полей: title_ru"
+  },
+  {
+   "id": "8e9048ff576d",
+   "title": "Rockstar animated every GTA VI item interaction three times: “It was a massive pain”",
+   "first_seen": "2026-11-29T01:40:43Z",
+   "updated": "2026-11-29T01:40:43Z",
+   "items": [
+    {
+     "id": "8e9048ff576d",
+     "src": "gnews_en",
+     "src_name": "Google News EN",
+     "outlet": "Notebookcheck",
+     "group": "media",
+     "weight": 50,
+     "alert": true,
+     "title": "Rockstar animated every GTA VI item interaction three times: “It was a massive pain”",
+     "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNdE1DQWc4T1dBWktMT0VyZ0ZWUExkMVFtZ3hOUGdQNG5vQjJhYjZ2VUVyRmlqUFhQR2JPQmtacTJhdVhhY3VEOHVHLTFFWVVSS2ZaSlRqZjM1ZjBhTnJzUDJIT1NsdW1panlWZUdldzRVYTZtOUgyS0lwbDZYNU9pZWJRT0QydHFqQ3FiS0hldXhsSVQ4Zjc0dXRmWTFHdmZ1QmdWTUYyUFhQNVlOcEpPZmNJSFo5R1F3M1NILVRubS1KVGVf?oc=5",
+     "ts": "2026-11-29T01:32:00Z",
+     "summary": ""
+    }
+   ],
+   "tags": [],
+   "score": 50,
+   "level": "PROBABLE",
+   "alerted": "",
+   "status": "new"
+  },
+  {
    "id": "f19e422bab11",
    "title": "GTA 6 PC Port at 60 FPS: Manifold Traders Put the Odds at 65 Percent",
    "first_seen": "2026-11-28T17:50:45Z",
@@ -137339,105 +137421,14 @@
    "level": "PROBABLE",
    "alerted": "",
    "status": "new"
-  },
-  {
-   "id": "6b997d99fc6a",
-   "title": "Zelda: Ocarina of Time Metacritic user rating sinks in response to GTA 6 review bombing",
-   "first_seen": "2026-11-21T21:20:52Z",
-   "updated": "2026-11-22T01:40:43Z",
-   "items": [
-    {
-     "id": "6b997d99fc6a",
-     "src": "gnews_en",
-     "src_name": "Google News EN",
-     "outlet": "Notebookcheck",
-     "group": "media",
-     "weight": 50,
-     "alert": true,
-     "title": "Zelda: Ocarina of Time Metacritic user rating sinks in response to GTA 6 review bombing",
-     "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOS2x1REJ2YzJJYUhvWk1rakNQZXowQjMtY185cGRCZWV4TW44aC1oNjVPSEo4Rmc3ZmpTTENEZFFSbEkzeF9ENEVsUHJUckF1bFdMT1VLRDQ4WElxREtQMkVKVkUyUUJpMFZSRUY2RGRJMDFSRFNJYUFEbzJFWkpYelV3ZmtDaWRvRFNqb3hMNEJZSk9laWg2RkU3QS1VZFNIZWJmSGFERlBOMWpkbzNCXzdNVWRKN2VwTlhSSzZVajJNYUtYeEcyTXJmNA?oc=5",
-     "ts": "2026-11-21T21:11:00Z",
-     "summary": ""
-    },
-    {
-     "id": "d1e235d12bd6",
-     "src": "gnews_en",
-     "src_name": "Google News EN",
-     "outlet": "Mezha.net",
-     "group": "media",
-     "weight": 50,
-     "alert": true,
-     "title": "Zelda: Ocarina of Time Remake User Score Falls Amid GTA 6 Review-Bombing Dispute",
-     "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNM3pyMy1XcEVBWFE0ZFl1NFJEa0JhZHAxNG9UUUFlUHZBZTlLaTdBeUNhOXExLWJISktGdnJzYl9kVXlKdXZwbDJjbnRCUnBkcjdGQkF0VVJ2VWpNNWlwcnJrVDJVWnJsV1paZ3JUSmR2bHNSeVQ4aXJKVXhSUW0zX0V3?oc=5",
-     "ts": "2026-11-21T21:23:57Z",
-     "summary": ""
-    }
-   ],
-   "tags": [],
-   "score": 58,
-   "level": "PROBABLE",
-   "alerted": "late",
-   "status": "new"
-  },
-  {
-   "id": "5e90c5a52732",
-   "title": "Фанаты GTA 6 обвиняют Rockstar в том, что компания обвела иллюстрацию художницы-фурри и использовала её в качестве наклейки на кастомном... 2026",
-   "first_seen": "2026-11-22T01:40:43Z",
-   "updated": "2026-11-22T01:40:43Z",
-   "items": [
-    {
-     "id": "5e90c5a52732",
-     "src": "gnews_ru",
-     "src_name": "Google News RU",
-     "outlet": "VK",
-     "group": "media_ru",
-     "weight": 40,
-     "alert": true,
-     "title": "Фанаты GTA 6 обвиняют Rockstar в том, что компания обвела иллюстрацию художницы-фурри и использовала её в качестве наклейки на кастомном... 2026",
-     "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE9aSEdDSHFHenJkX0ZqUDZNZjc4NFVqR1pvcTdOQXhSSHpPT0d0VjdXRHFfdUpyeDdHc3Z3X0UwWnFEeV9KeFFsdmdn?oc=5",
-     "ts": "2026-11-21T18:45:57Z",
-     "summary": ""
-    }
-   ],
-   "tags": [],
-   "score": 40,
-   "level": "PROBABLE",
-   "alerted": "",
-   "status": "new"
-  },
-  {
-   "id": "9e2f33ed335a",
-   "title": "GTA VI Vs Girlfriends: The Ongoing Rivalry Between Women And Their Boyfriends’ Hobbies",
-   "first_seen": "2026-11-22T01:40:43Z",
-   "updated": "2026-11-22T01:40:43Z",
-   "items": [
-    {
-     "id": "9e2f33ed335a",
-     "src": "gnews_en",
-     "src_name": "Google News EN",
-     "outlet": "Her Campus",
-     "group": "media",
-     "weight": 50,
-     "alert": true,
-     "title": "GTA VI Vs Girlfriends: The Ongoing Rivalry Between Women And Their Boyfriends’ Hobbies",
-     "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOSTVIUEl3ZENid3dzYUNlSEFCaEZTQjZPRk5ScDI1SXBmUVY1RXJfWVV1SENjQ0lUeDhabFhqNjQ4OU1ZRVFDQ1FIZ3U3bmx6NC01NXBvaXlJUDlvRXRtQ29Ec0N5NTBwSFdLTXhOSmR4M0tfNDlyRWU4QV93NkhLQUZnOF9hYnUtYjFETlRqY1h1VWt3Q2FLY1VOLUJtTVZFQ0xBNTRNMWt5RnZ1dGZRM2tmUmVyRGQtb0c1UEFfVHJGWWMzWW5ZTg?oc=5",
-     "ts": "2026-11-22T01:03:16Z",
-     "summary": ""
-    }
-   ],
-   "tags": [],
-   "score": 50,
-   "level": "PROBABLE",
-   "alerted": "",
-   "status": "new"
   }
  ],
  "meta": {
   "started": "2026-10-14T06:27:48Z",
-  "last_run": "2026-11-29T01:31:01Z",
+  "last_run": "2026-11-29T01:40:46Z",
   "last_log": [
    "rockstar_site: 0/0",
-   "gnews_en: 99/100",
+   "gnews_en: 98/100",
    "gnews_ru: 99/100",
    "gamesbeat: 1/10",
    "vgc: 9/10",
