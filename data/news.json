@@ -1,10 +1,114 @@
 {
  "stories": [
   {
+   "id": "9038f84373a5",
+   "title": "How to Complete the Ocean Beach Mission in GTA 6",
+   "first_seen": "2026-11-30T09:40:50Z",
+   "updated": "2026-11-30T09:40:51Z",
+   "items": [
+    {
+     "id": "9038f84373a5",
+     "src": "gtaboom",
+     "src_name": "GTA Boom",
+     "outlet": "",
+     "group": "fansite",
+     "weight": 45,
+     "alert": true,
+     "title": "How to Complete the Ocean Beach Mission in GTA 6",
+     "url": "https://www.gtaboom.com/gta-6-ocean-beach-walkthrough-2468",
+     "ts": "2026-11-30T09:31:22Z",
+     "summary": "In Ocean Beach, turn right off the Y Hotel’s seventh floor elevator for Suite 701, then grab the glasses inside and join Lucia on the balcony."
+    },
+    {
+     "id": "34140f983ea8",
+     "src": "gtaboom",
+     "src_name": "GTA Boom",
+     "outlet": "",
+     "group": "fansite",
+     "weight": 45,
+     "alert": true,
+     "title": "How to Complete the Watch It Mission in GTA 6",
+     "url": "https://www.gtaboom.com/gta-6-watch-it-walkthrough-9591",
+     "ts": "2026-11-30T09:36:27Z",
+     "summary": "To finish Watch It, take the Cruda garage ramps to the top floor, escape with Dre’Quan, change at Nola, then meet Royce Jones at Doight d’Or."
+    }
+   ],
+   "tags": [],
+   "score": 45,
+   "level": "PROBABLE",
+   "alerted": "",
+   "status": "new"
+  },
+  {
+   "id": "ee72343ff944",
+   "title": "How to Complete Too Much Baggage in GTA 6",
+   "first_seen": "2026-11-30T09:40:51Z",
+   "updated": "2026-11-30T09:40:51Z",
+   "items": [
+    {
+     "id": "ee72343ff944",
+     "src": "gtaboom",
+     "src_name": "GTA Boom",
+     "outlet": "",
+     "group": "fansite",
+     "weight": 45,
+     "alert": true,
+     "title": "How to Complete Too Much Baggage in GTA 6",
+     "url": "https://www.gtaboom.com/gta-6-too-much-baggage-walkthrough-4b80",
+     "ts": "2026-11-30T09:36:18Z",
+     "summary": "Hitch the first baggage trailer and back it onto the second hitch, then use the loading-bay fire doors to reach the restroom beside security."
+    }
+   ],
+   "tags": [
+    "трейлер"
+   ],
+   "score": 60,
+   "level": "PROBABLE",
+   "alerted": "yellow",
+   "status": "new",
+   "ai": {
+    "title_ru": "Прохождение Too Much Baggage в GTA 6: как прицепить трейлер",
+    "summary": "По данным GTA Boom, в миссии Too Much Baggage нужно прицепить первый трейлер с багажом и задним ходом подцепить второй. Затем через двери с огнём в зоне погрузки пройти к туалету у охраны.",
+    "idea": "Короткий туториал: как правильно прицепить оба трейлера и куда идти после погрузки. Зрителю важно не застрять на шаге с прицепами.",
+    "hook": "Застрял на трейлерах в Too Much Baggage? Смотри, как прицепить оба.",
+    "stars": 3,
+    "scale": 5,
+    "model": "GigaChat-3-Ultra",
+    "at": "2026-11-30T09:40:59Z"
+   },
+   "msg_id": 2585
+  },
+  {
+   "id": "32235565b17f",
+   "title": "GTA VI quickly drains the DualSense’s battery due to its use of adaptive triggers",
+   "first_seen": "2026-11-30T09:40:51Z",
+   "updated": "2026-11-30T09:40:51Z",
+   "items": [
+    {
+     "id": "32235565b17f",
+     "src": "gnews_en",
+     "src_name": "Google News EN",
+     "outlet": "Instant Gaming News",
+     "group": "media",
+     "weight": 50,
+     "alert": true,
+     "title": "GTA VI quickly drains the DualSense’s battery due to its use of adaptive triggers",
+     "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPMV9kdjJ6OGtDbU9Uc1NWeUIwSk4xVkdTY2t5N09IWXJOaFVZT3Bud25jSm1RdHl5SGxJQnBOYzNtVlRaWGVqT2pKX1hmdU1SQm5iMUJVVXdFdnBNNXhyaXpfRmpzNXo0STEwVDJkUFZYVDZhVnZpTHAxb29PRnRaVlZCNXlSbFBfS3RKY0VfaEx2MXdnbmh5bjExT2poSmRiRm9zUURtQmVERVYteFh2bjVMSFdDcHhKd21mRnlaQW4tbl8xVHpndVlIYw?oc=5",
+     "ts": "2026-11-30T09:36:45Z",
+     "summary": ""
+    }
+   ],
+   "tags": [],
+   "score": 50,
+   "level": "PROBABLE",
+   "alerted": "",
+   "status": "new"
+  },
+  {
    "id": "4fcd59111109",
    "title": "Red Dead Redemption 2 Reaches New Steam Player Peak as Rockstar Fans Await GTA 6 PC Port",
    "first_seen": "2026-11-29T19:20:48Z",
-   "updated": "2026-11-30T09:31:07Z",
+   "updated": "2026-11-30T09:40:50Z",
    "items": [
     {
      "id": "4fcd59111109",
@@ -291,6 +395,32 @@
      "url": "https://www.eurogamer.net/red-dead-redemption-2-steam-peak-concurrent-record-grand-theft-auto-6",
      "ts": "2026-11-30T09:25:50Z",
      "summary": "The focus might be on Grand Theft Auto 6 at the moment, but Red Dead Redemption 2 just broke its all-time peak concurrent player record on Steam. Read more"
+    },
+    {
+     "id": "7f9331507ac1",
+     "src": "gnews_en",
+     "src_name": "Google News EN",
+     "outlet": "PC Guide",
+     "group": "media",
+     "weight": 50,
+     "alert": true,
+     "title": "Hacker used fake Claude code skills to spread malware to more than 480 GitHub repos, including GTA 6 PC ports",
+     "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQUWRWS2Y2TUNkZDZBbFVobWlQakdraFJ1cW1LSjZHVnRNNk1zc2N6NzlkQXA0NUdiS0VDWnZoMVh2a1V5VERDcE9VTVNzMDJiaGVlM3NJeDZVRlgyaUhlaXlJb3lNWUIzNk1tYnJzUTQzVm1mbnUybkRYbDREZkQyMG82Q1NranUyVFBnNDhLNldvOEFyd0o0UWJHWUI2c2pzVlRkSHBWZFBDVi1NUlZLWWFTUjdYU001OWVlbFhtYXRmWl9LWDNzOHROY01rcFlZVV91WQ?oc=5",
+     "ts": "2026-11-30T09:31:51Z",
+     "summary": ""
+    },
+    {
+     "id": "bd345ba88a55",
+     "src": "gnews_ru",
+     "src_name": "Google News RU",
+     "outlet": "www.championat.ru",
+     "group": "media_ru",
+     "weight": 40,
+     "alert": true,
+     "title": "Red Dead Redemption 2 поставила рекорд онлайна в Steam — благодаря GTA 6",
+     "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOdnhpQmhpYTNvdTR1djVuSnZCUTJXd0d3UGZIMVZCRHFYVnlnbk9sbWw3TzdYTWFia2xfX3BUWlEwb0lWbWptNlBuUU1jMGI4MHdLbDgzVWpHeUFSenY0QV9OUklDNEgzTkdQektaaFZGeGliQmNlRzFGb2MzZjhkWDFmQUNXR2VNSmpLdTh5aGFzV2hOM0hiNUtwZ0JCdUtEMXBSMVhDeHI2dFBoa2FwZ3dvNEJpUVJaRkNCMHdXUDdlcGF3?oc=5",
+     "ts": "2026-11-30T09:34:05Z",
+     "summary": ""
     }
    ],
    "tags": [
@@ -301,6 +431,237 @@
    "level": "HIGH CONFIDENCE",
    "alerted": "dup",
    "status": "new"
+  },
+  {
+   "id": "14ea8a425975",
+   "title": "GTA 6 buzz prompts cop caution against real-life imitation, scams",
+   "first_seen": "2026-11-29T20:10:49Z",
+   "updated": "2026-11-30T09:40:50Z",
+   "items": [
+    {
+     "id": "14ea8a425975",
+     "src": "gnews_en",
+     "src_name": "Google News EN",
+     "outlet": "The Times of India",
+     "group": "media",
+     "weight": 50,
+     "alert": true,
+     "title": "GTA 6 buzz prompts cop caution against real-life imitation, scams",
+     "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPdm1ITFJ2X3pzamM3ZFd0a1VhMGdVYnQ1dTBUSTU2LW1HeWcxNlEzajlUUjM2NHdxelVwV3FpOWVScUY3RFJYbjlEd2xXbm1RVUV6SlF5OTRrWVI1SmhJNXItWmlCdFNNYnpxQmZIMTdQSURaWUZsTWItN01IUFFqemprd3kyX2thSnVIM3dUNnNSdmdIVUFVX0lXMThlVl9pRDFMeVkzU3lJVEdDYXdrcGlkd2h5RnZxem93YXRKMjNkUk1ITnlPc2o3Wk1hVkdvR25UUndR0gHbAUFVX3lxTFAtRjE3azlKRXphREx3a1hrZjE2OEdSVzk1MHQ3VC1OV1pCLXp3SU9kSl9tcjl2OUJNR05aVVZLUGp1azBYMXdMMVZpQUpHV2tramdOQi1PMmdWQjJiOFBoYTNxMmd4b0NSbDI1VFZRbmVPanVGZ0Z2dXRxR3VOclZ5dVk3U3lzUEtadE9BMGZabHhFZnZlNlF3Q1ItdHktNnBUYXZkMWJvZTNqb2pjbEFxOENDY2ZEaW12U1JTOUl3alZYa1dnaWtxODAxdGNKZXllbWNDMjI1VDgwNA?oc=5",
+     "ts": "2026-11-29T19:13:00Z",
+     "summary": ""
+    },
+    {
+     "id": "216dd55ea02b",
+     "src": "gnews_en",
+     "src_name": "Google News EN",
+     "outlet": "The Times of India",
+     "group": "media",
+     "weight": 50,
+     "alert": true,
+     "title": "GTA 6 buzz prompts cop caution against real-life imitation, scams | Kolkata News",
+     "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPdm1ITFJ2X3pzamM3ZFd0a1VhMGdVYnQ1dTBUSTU2LW1HeWcxNlEzajlUUjM2NHdxelVwV3FpOWVScUY3RFJYbjlEd2xXbm1RVUV6SlF5OTRrWVI1SmhJNXItWmlCdFNNYnpxQmZIMTdQSURaWUZsTWItN01IUFFqemprd3kyX2thSnVIM3dUNnNSdmdIVUFVX0lXMThlVl9pRDFMeVkzU3lJVEdDYXdrcGlkd2h5RnZxem93YXRKMjNkUk1ITnlPc2o3Wk1hVkdvR25UUndR?oc=5",
+     "ts": "2026-11-30T08:19:00Z",
+     "summary": ""
+    }
+   ],
+   "tags": [],
+   "score": 50,
+   "level": "PROBABLE",
+   "alerted": "",
+   "status": "new"
+  },
+  {
+   "id": "fc6931dc69be",
+   "title": "Thuram reveals GTA VI tribute to Lucia behind Genoa celebration as he moves past Combin",
+   "first_seen": "2026-11-30T09:40:50Z",
+   "updated": "2026-11-30T09:40:50Z",
+   "items": [
+    {
+     "id": "fc6931dc69be",
+     "src": "gnews_en",
+     "src_name": "Google News EN",
+     "outlet": "SempreInter.com",
+     "group": "media",
+     "weight": 50,
+     "alert": true,
+     "title": "Thuram reveals GTA VI tribute to Lucia behind Genoa celebration as he moves past Combin",
+     "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOenpsY1dIM2VpN3NTME1kenZ1ZkNQemdnaURueWVnOTFhWnJUVGRpQ0tZUTRYM2ZYUXNCX2FCY1E3eFJULUtXa3ZZV3FTNGpIclRCVURROGFNMHZ2TDB4WU1PWG5GQzdIdHNEbFR1STV3eFhVSFQyWjhQWGY2aWU5MG9pdmE3a1RIUDNWdWVwcjhRdw?oc=5",
+     "ts": "2026-11-30T09:29:50Z",
+     "summary": ""
+    }
+   ],
+   "tags": [
+    "анонс"
+   ],
+   "score": 65,
+   "level": "PROBABLE",
+   "alerted": "dup",
+   "status": "new"
+  },
+  {
+   "id": "1c5a7d28ba32",
+   "title": "GTA 6 Making Gainz Walkthrough From Getting Nate’s Attention to Meeting Jason",
+   "first_seen": "2026-11-30T09:40:50Z",
+   "updated": "2026-11-30T09:40:50Z",
+   "items": [
+    {
+     "id": "1c5a7d28ba32",
+     "src": "gtaboom",
+     "src_name": "GTA Boom",
+     "outlet": "",
+     "group": "fansite",
+     "weight": 45,
+     "alert": true,
+     "title": "GTA 6 Making Gainz Walkthrough From Getting Nate’s Attention to Meeting Jason",
+     "url": "https://www.gtaboom.com/gta-6-making-gainz-walkthrough-e03a",
+     "ts": "2026-11-30T09:31:07Z",
+     "summary": "In GTA 6’s Making Gainz, Jason is at the bottom of the steps across from Ajax Gym, and you take control of him for the drive back to Raul’s."
+    }
+   ],
+   "tags": [],
+   "score": 45,
+   "level": "PROBABLE",
+   "alerted": "",
+   "status": "new"
+  },
+  {
+   "id": "7f7c86450561",
+   "title": "GTA 6 Party Hard Walkthrough and Megamundo Rescue Guide",
+   "first_seen": "2026-11-30T09:40:50Z",
+   "updated": "2026-11-30T09:40:50Z",
+   "items": [
+    {
+     "id": "7f7c86450561",
+     "src": "gtaboom",
+     "src_name": "GTA Boom",
+     "outlet": "",
+     "group": "fansite",
+     "weight": 45,
+     "alert": true,
+     "title": "GTA 6 Party Hard Walkthrough and Megamundo Rescue Guide",
+     "url": "https://www.gtaboom.com/gta-6-party-hard-walkthrough-87ad",
+     "ts": "2026-11-30T09:31:42Z",
+     "summary": "In Party Hard, climb out of the shaft through the vent, find Petra and César in Meeting Room 1, then choose Kick and pull Andrés into the helicopter."
+    }
+   ],
+   "tags": [],
+   "score": 45,
+   "level": "PROBABLE",
+   "alerted": "",
+   "status": "new"
+  },
+  {
+   "id": "d272a88c4048",
+   "title": "GTA 6 has surpassed 53 million units sold in one week, already close to becoming an all-time Top 10 best-selling game",
+   "first_seen": "2026-11-30T09:40:50Z",
+   "updated": "2026-11-30T09:40:50Z",
+   "items": [
+    {
+     "id": "d272a88c4048",
+     "src": "gnews_en",
+     "src_name": "Google News EN",
+     "outlet": "TweakTown",
+     "group": "media",
+     "weight": 50,
+     "alert": true,
+     "title": "GTA 6 has surpassed 53 million units sold in one week, already close to becoming an all-time Top 10 best-selling game",
+     "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxQZ3drZzVXTnZYc3pOUktEOHd1VUJjUmsyd3hxZmE1Um80dUxmU0lfR1lXTldCNjF1VXpLRkdZUkc1SmszNVQ4NnZkNklnNUwzYWhIdlNpWEk0Mjd1QmlUWGVSNkl5aThUNlliX0FXT0RZSExCbnEtREEtLXNHU1FzNXhILVEzcnZWaTAySjRFcTRKbnhJM2Z1dzM3b3h1R3JZUnplTUxGZnp2MXVIMk5qOUpCUEZDUDVzaVdSYkFHR010d1FHNFJiVWxvWDlWckRJLS0xQmFGdm5qUGlLcDFzS1BkeGUzcmI4V2pCQkRMV3o0Qkw4LVhvaQ?oc=5",
+     "ts": "2026-11-30T09:32:16Z",
+     "summary": ""
+    }
+   ],
+   "tags": [],
+   "score": 50,
+   "level": "PROBABLE",
+   "alerted": "",
+   "status": "new"
+  },
+  {
+   "id": "a0ad6e5bdeb1",
+   "title": "GTA 6 Pay Abe’s Fee Walkthrough for BuckMe and Raul’s Next Call",
+   "first_seen": "2026-11-30T09:40:50Z",
+   "updated": "2026-11-30T09:40:50Z",
+   "items": [
+    {
+     "id": "a0ad6e5bdeb1",
+     "src": "gtaboom",
+     "src_name": "GTA Boom",
+     "outlet": "",
+     "group": "fansite",
+     "weight": 45,
+     "alert": true,
+     "title": "GTA 6 Pay Abe’s Fee Walkthrough for BuckMe and Raul’s Next Call",
+     "url": "https://www.gtaboom.com/gta-6-pay-abes-fee-walkthrough-1145",
+     "ts": "2026-11-30T09:32:16Z",
+     "summary": "In GTA 6, pay Lucretia Law Group the $75,000 as Lucia by selecting Mr. Gonzalez’s Fee under Payment Requests in BuckMe."
+    }
+   ],
+   "tags": [
+    "цена/издания"
+   ],
+   "score": 60,
+   "level": "PROBABLE",
+   "alerted": "",
+   "status": "new",
+   "ai_fail": 1,
+   "ai_error": "ValueError: нет полей: title_ru"
+  },
+  {
+   "id": "8a7460861955",
+   "title": "GTA 6 Photo/Shoot Walkthrough",
+   "first_seen": "2026-11-30T09:40:50Z",
+   "updated": "2026-11-30T09:40:50Z",
+   "items": [
+    {
+     "id": "8a7460861955",
+     "src": "gtaboom",
+     "src_name": "GTA Boom",
+     "outlet": "",
+     "group": "fansite",
+     "weight": 45,
+     "alert": true,
+     "title": "GTA 6 Photo/Shoot Walkthrough",
+     "url": "https://www.gtaboom.com/gta-6-photo-shoot-walkthrough-9a33",
+     "ts": "2026-11-30T09:35:28Z",
+     "summary": "In Photo/Shoot, follow in Jason’s helicopter until prompted to switch to Lucia’s bike, then tail the lead car carrying Dre’Quan to the junkyard."
+    }
+   ],
+   "tags": [],
+   "score": 45,
+   "level": "PROBABLE",
+   "alerted": "",
+   "status": "new"
+  },
+  {
+   "id": "10a129e2e3ea",
+   "title": "How to Complete the Pool Day in GTA 6",
+   "first_seen": "2026-11-30T09:40:50Z",
+   "updated": "2026-11-30T09:40:50Z",
+   "items": [
+    {
+     "id": "10a129e2e3ea",
+     "src": "gtaboom",
+     "src_name": "GTA Boom",
+     "outlet": "",
+     "group": "fansite",
+     "weight": 45,
+     "alert": true,
+     "title": "How to Complete the Pool Day in GTA 6",
+     "url": "https://www.gtaboom.com/gta-6-pool-day-walkthrough-a87b",
+     "ts": "2026-11-30T09:35:52Z",
+     "summary": "To finish Pool Day in GTA 6, order Lucia’s $36 Tequila Sunrise, use the Focus prompts by the pool, then walk to the beach for Valentina’s call."
+    }
+   ],
+   "tags": [
+    "цена/издания"
+   ],
+   "score": 60,
+   "level": "PROBABLE",
+   "alerted": "",
+   "status": "new",
+   "ai_fail": 1,
+   "ai_error": "ValueError: нет полей: title_ru"
   },
   {
    "id": "c3990dfabdb4",
@@ -6830,32 +7191,6 @@
    ],
    "tags": [],
    "score": 40,
-   "level": "PROBABLE",
-   "alerted": "",
-   "status": "new"
-  },
-  {
-   "id": "14ea8a425975",
-   "title": "GTA 6 buzz prompts cop caution against real-life imitation, scams",
-   "first_seen": "2026-11-29T20:10:49Z",
-   "updated": "2026-11-29T20:10:49Z",
-   "items": [
-    {
-     "id": "14ea8a425975",
-     "src": "gnews_en",
-     "src_name": "Google News EN",
-     "outlet": "The Times of India",
-     "group": "media",
-     "weight": 50,
-     "alert": true,
-     "title": "GTA 6 buzz prompts cop caution against real-life imitation, scams",
-     "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPdm1ITFJ2X3pzamM3ZFd0a1VhMGdVYnQ1dTBUSTU2LW1HeWcxNlEzajlUUjM2NHdxelVwV3FpOWVScUY3RFJYbjlEd2xXbm1RVUV6SlF5OTRrWVI1SmhJNXItWmlCdFNNYnpxQmZIMTdQSURaWUZsTWItN01IUFFqemprd3kyX2thSnVIM3dUNnNSdmdIVUFVX0lXMThlVl9pRDFMeVkzU3lJVEdDYXdrcGlkd2h5RnZxem93YXRKMjNkUk1ITnlPc2o3Wk1hVkdvR25UUndR0gHbAUFVX3lxTFAtRjE3azlKRXphREx3a1hrZjE2OEdSVzk1MHQ3VC1OV1pCLXp3SU9kSl9tcjl2OUJNR05aVVZLUGp1azBYMXdMMVZpQUpHV2tramdOQi1PMmdWQjJiOFBoYTNxMmd4b0NSbDI1VFZRbmVPanVGZ0Z2dXRxR3VOclZ5dVk3U3lzUEtadE9BMGZabHhFZnZlNlF3Q1ItdHktNnBUYXZkMWJvZTNqb2pjbEFxOENDY2ZEaW12U1JTOUl3alZYa1dnaWtxODAxdGNKZXllbWNDMjI1VDgwNA?oc=5",
-     "ts": "2026-11-29T19:13:00Z",
-     "summary": ""
-    }
-   ],
-   "tags": [],
-   "score": 50,
    "level": "PROBABLE",
    "alerted": "",
    "status": "new"
@@ -130436,11 +130771,11 @@
  ],
  "meta": {
   "started": "2026-10-14T06:27:48Z",
-  "last_run": "2026-11-30T09:31:14Z",
+  "last_run": "2026-11-30T09:41:00Z",
   "last_log": [
    "rockstar_site: 0/3",
-   "gnews_en: 95/100",
-   "gnews_ru: 95/100",
+   "gnews_en: 98/100",
+   "gnews_ru: 97/100",
    "gamesbeat: 0/10",
    "vgc: 6/10",
    "insider_gaming: 3/10",
@@ -130448,7 +130783,7 @@
    "eurogamer: 3/100",
    "dexerto_gta: 2/50",
    "rockstarintel: 4/10",
-   "gtaboom: 20/30",
+   "gtaboom: 28/30",
    "⚠️ reddit: HTTP Error 404: Not Found",
    "tg_gtavistar: 2/13",
    "tg_gta6deluxe: 8/8",
