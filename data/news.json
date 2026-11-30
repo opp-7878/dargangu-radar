@@ -1,6 +1,69 @@
 {
  "stories": [
   {
+   "id": "bda686b03de1",
+   "title": "Женатый фанат GTA VI объяснил геймерам, как отучить девушек ревновать к Лусии",
+   "first_seen": "2026-11-30T19:01:13Z",
+   "updated": "2026-11-30T19:01:13Z",
+   "items": [
+    {
+     "id": "bda686b03de1",
+     "src": "gnews_ru",
+     "src_name": "Google News RU",
+     "outlet": "iXBT.games",
+     "group": "media_ru",
+     "weight": 45,
+     "alert": true,
+     "title": "Женатый фанат GTA VI объяснил геймерам, как отучить девушек ревновать к Лусии",
+     "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPYWdKb3ZmaEtveHZGMnZBam0zaXMtV2RZQ1FYTTZPWGdfTVE2YWdlTmlYdzNnWFJYV21mYlFtaVN4aGJoWnc5SWVweEx2dkpwdXR3ZlZKR0w2VnBlVG9WODF2eWcwZUZMMmtGcWQ5ZmFJMDMzTEs1eUNkTlNOOXFqaGxtVEl0LVN5TkZocHhsVUMtNXVzbFJ2SjdQREZUVzZXdVdMQ0RqVTJyd0ZURC1HZkpWcFU2eE3SAbwBQVVfeXFMTkIzN21qRndNbkxvak0wSndGcWVGSHVMbk9GeC1pRlZXM2NSQVBnZTlmam02NTd5RFN1c2VQTXoxWnQyQ3dVSGh0QV9BYUtqNmRHTVhZTGxqVERvN3BnN0gtNUtsOVJJeG5Qc0lyUHBxdVVGdF9ieFMwTWhMUkl1X1JsLVR2UDhtVnNvdzFWYWt1V242RHhEdDJvSW1zY1FGalhkU25sdW03c2s2akdYUEFldjB2d25idjdUd24?oc=5",
+     "ts": "2026-11-30T17:45:00Z",
+     "summary": ""
+    }
+   ],
+   "tags": [],
+   "score": 45,
+   "level": "PROBABLE",
+   "alerted": "",
+   "status": "new"
+  },
+  {
+   "id": "fa06876fa8e1",
+   "title": "GTA 6 All Safe Codes: Every Safe Combination and Location",
+   "first_seen": "2026-11-30T19:01:13Z",
+   "updated": "2026-11-30T19:01:13Z",
+   "items": [
+    {
+     "id": "fa06876fa8e1",
+     "src": "vgc",
+     "src_name": "VGC",
+     "outlet": "",
+     "group": "media",
+     "weight": 70,
+     "alert": true,
+     "title": "GTA 6 All Safe Codes: Every Safe Combination and Location",
+     "url": "https://www.videogameschronicle.com/guide/gta-6-safe-codes-every-safe-combination-location/",
+     "ts": "2026-11-30T18:57:21Z",
+     "summary": "Here's all of the safe codes in GTA 6"
+    }
+   ],
+   "tags": [],
+   "score": 70,
+   "level": "PROBABLE",
+   "alerted": "yellow",
+   "status": "new",
+   "ai": {
+    "title_ru": "🔐 Все коды от сейфов в GTA 6: где искать и что внутри",
+    "summary": "По данным VGC, в GTA 6 уже известны все коды от сейфов, их комбинации и места расположения. Издание собрало полный список сейфов и кодов для игроков.",
+    "idea": "Короткий гайд: показываем 3–5 самых выгодных сейфов на карте и быстро диктуем коды. Зрителю интересно сразу забрать лут и не тратить время на поиск.",
+    "hook": "Нужны быстрые деньги в GTA 6? Вот коды от самых жирных сейфов.",
+    "stars": 3,
+    "scale": 5,
+    "model": "GigaChat-3-Ultra",
+    "at": "2026-11-30T19:01:18Z"
+   },
+   "msg_id": 2653
+  },
+  {
    "id": "4f3fa667e2a1",
    "title": "'Grand Theft Auto 6’s Lucia Is Leading to Some Lesbian Awakenings",
    "first_seen": "2026-11-30T18:50:51Z",
@@ -127849,10 +127912,10 @@
  ],
  "meta": {
   "started": "2026-10-14T06:27:48Z",
-  "last_run": "2026-11-30T18:50:59Z",
+  "last_run": "2026-11-30T19:01:18Z",
   "last_log": [
-   "rockstar_site: 0/3",
-   "gnews_en: 100/100",
+   "⚠️ rockstar_site: HTTP Error 429: Too Many Requests",
+   "⚠️ gnews_en: HTTP Error 429: Too Many Requests",
    "gnews_ru: 99/100",
    "gamesbeat: 1/10",
    "vgc: 7/10",
