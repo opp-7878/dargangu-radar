@@ -1,6 +1,58 @@
 {
  "stories": [
   {
+   "id": "caeb427167b9",
+   "title": "Неофициальный порт GTA VI запустили на GTX 1060: всего 6-10 FPS",
+   "first_seen": "2026-11-30T15:01:13Z",
+   "updated": "2026-11-30T15:01:13Z",
+   "items": [
+    {
+     "id": "caeb427167b9",
+     "src": "gnews_ru",
+     "src_name": "Google News RU",
+     "outlet": "Techora.ru",
+     "group": "media_ru",
+     "weight": 40,
+     "alert": true,
+     "title": "Неофициальный порт GTA VI запустили на GTX 1060: всего 6-10 FPS",
+     "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBJamQtX0RNQUFEODRQM3Q0X1NOWUF3Q2VWYXEwQS1JdGktMnc1R19tTmJndko5X09iQ2IycGlWeEdIY2hzNXdQSHlOVmFyRi1yZTFoXzZkQ0IzLTBUU2xJeTVzR1lDaEktb1pTcnNLdDZpTVJWSzAtem9UV2hEZw?oc=5",
+     "ts": "2026-11-30T14:47:46Z",
+     "summary": ""
+    }
+   ],
+   "tags": [],
+   "score": 40,
+   "level": "PROBABLE",
+   "alerted": "",
+   "status": "new"
+  },
+  {
+   "id": "ba86739db855",
+   "title": "GTA VI пройдена Теперь посты будут выходить в прежнем темпе.",
+   "first_seen": "2026-11-30T15:01:13Z",
+   "updated": "2026-11-30T15:01:13Z",
+   "items": [
+    {
+     "id": "ba86739db855",
+     "src": "tg_gtavistar",
+     "src_name": "TG @GTAVIStar",
+     "outlet": "",
+     "group": "telegram_ru",
+     "weight": 45,
+     "alert": true,
+     "title": "GTA VI пройдена Теперь посты будут выходить в прежнем темпе.",
+     "url": "https://t.me/GTAVIStar/1105",
+     "ts": "2026-11-30T15:01:04Z",
+     "summary": "GTA VI пройдена Теперь посты будут выходить в прежнем темпе. А вы на каком этапе прохождения?"
+    }
+   ],
+   "tags": [],
+   "score": 45,
+   "level": "PROBABLE",
+   "alerted": "",
+   "status": "new"
+  },
+  {
    "id": "4fcd59111109",
    "title": "Red Dead Redemption 2 Reaches New Steam Player Peak as Rockstar Fans Await GTA 6 PC Port",
    "first_seen": "2026-11-29T19:20:48Z",
@@ -129021,142 +129073,14 @@
    "level": "PROBABLE",
    "alerted": "",
    "status": "new"
-  },
-  {
-   "id": "64df6347350f",
-   "title": "Clearing Up False Info About The ‘GTA 6’ Criminal Profile System",
-   "first_seen": "2026-11-23T14:40:45Z",
-   "updated": "2026-11-23T14:50:52Z",
-   "items": [
-    {
-     "id": "64df6347350f",
-     "src": "gnews_en",
-     "src_name": "Google News EN",
-     "outlet": "Forbes",
-     "group": "media",
-     "weight": 60,
-     "alert": true,
-     "title": "Clearing Up False Info About The ‘GTA 6’ Criminal Profile System",
-     "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNTkdoTkNnR1ZzZTE2dnRmRF9zaG1OT0IwM3p1cGtQRFBlcFlkVEViR3dkS1RCb294QTJkX21SQUxLR21oTkVtOEhUSVh2ZmFheTY3TmhTWE5CLVB6S091YzhzT3dnc2JHWVYyQWJ2ZU9GVWdIZ2tZRGdwNmg0Y096YTh0Q1JlZ1hvRTROTnhsUGZ5RVRxTllJaGlCU0NCNzdFOXg4LXZ6WENjcUIySEhKZW43WQ?oc=5",
-     "ts": "2026-11-23T14:34:48Z",
-     "summary": ""
-    },
-    {
-     "id": "e0bb42c3a070",
-     "src": "gnews_en",
-     "src_name": "Google News EN",
-     "outlet": "Yahoo Tech",
-     "group": "media",
-     "weight": 50,
-     "alert": true,
-     "title": "Clearing Up False Info About The ‘GTA 6’ Criminal Profile System",
-     "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQVWxqY2pDbkNLZzMyTTZvUGJ4a3l6eTFweFBBNW9YZDlHQU1YOVRLR05qYnFXWXl1M0lJNEExWDZiOVFIVi1ZV0h4Qk5iaHdwM0xLRlJaM1JHanNsVUxXVDN4Sm56bDVtUXVzZ1pNbjhPd0xWWlBMRi1jRE9qTWpIaUdYWVcyYnJBSms0?oc=5",
-     "ts": "2026-11-23T14:34:48Z",
-     "summary": ""
-    }
-   ],
-   "tags": [],
-   "score": 68,
-   "level": "PROBABLE",
-   "alerted": "yellow",
-   "status": "new",
-   "ai": {
-    "title_ru": "❗️ Forbes: система профилей в GTA 6 — что правда, а что нет",
-    "summary": "Forbes разобрал слухи о «системе криминальных профилей» в GTA 6 и назвал часть информации неверной. Издание ссылается на заявления Rockstar и доступные материалы, уточняя, что подтверждено, а что — нет. Официально Rockstar детали не раскрывала, поэтому часть слухов остаётся неподтверждённой.",
-    "idea": "Коротко отделяем миф от факта: что Forbes подтвердил, а что опроверг о «криминальных профилях». Зрителю важно не строить ожидания на фейках перед релизом.",
-    "hook": "Forbes разобрал мифы о «криминальных профилях» в GTA 6 — вот что правда.",
-    "stars": 3,
-    "scale": 5,
-    "model": "GigaChat-3-Ultra",
-    "at": "2026-11-23T14:40:58Z"
-   },
-   "msg_id": 2016
-  },
-  {
-   "id": "29228ccbd451",
-   "title": "GTA 6 — где находится военная база Mile Zero и как на неё проникнуть",
-   "first_seen": "2026-11-23T14:50:52Z",
-   "updated": "2026-11-23T14:50:52Z",
-   "items": [
-    {
-     "id": "29228ccbd451",
-     "src": "gnews_ru",
-     "src_name": "Google News RU",
-     "outlet": "Igromania.ru",
-     "group": "media_ru",
-     "weight": 40,
-     "alert": true,
-     "title": "GTA 6 — где находится военная база Mile Zero и как на неё проникнуть",
-     "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPZDc4bURYQU9DcUM2SlZibmJ3ejl2Z29Td0d2d3g4eHdudzJRR1JIT2dKR285NThjYmhpamtfQ25UbVp4ZFp0WVFGRU9zcHlPRzU1S3o2cFhieHJmaGh1VElLQ25tQmMyTHFtOUlmWnhGWDY2RjRUMDA4N0s4YlJWNHkwMHZfdXNvaF9kVkdOUQ?oc=5",
-     "ts": "2026-11-23T14:40:17Z",
-     "summary": ""
-    }
-   ],
-   "tags": [],
-   "score": 40,
-   "level": "PROBABLE",
-   "alerted": "",
-   "status": "new"
-  },
-  {
-   "id": "aaac9e5bc26c",
-   "title": "GTA 6's First Official Post-Release Update Has A Catch",
-   "first_seen": "2026-11-23T14:50:52Z",
-   "updated": "2026-11-23T14:50:52Z",
-   "items": [
-    {
-     "id": "aaac9e5bc26c",
-     "src": "gnews_en",
-     "src_name": "Google News EN",
-     "outlet": "Polygon.com",
-     "group": "media",
-     "weight": 50,
-     "alert": true,
-     "title": "GTA 6's First Official Post-Release Update Has A Catch",
-     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNNnk1YUFqZF9PU1R3bHg2dzRjeEc4UUtiX2toUWszZjNSVGMwNjM2YXFIYzBiOWxHY1hldzhzQlBlYjlObVNFb1Naa25tTXFMeXNiN2lEeWV2d1BzLW1HdXpHNEVGOTNyQjhzTm92U2J6NnZBV2ZHN3hkLXc2ZjNvYUFZM3RXNGVNc2tyTEsxTGhQSTczNzFGZEpqSG1yNHJFQnc?oc=5",
-     "ts": "2026-11-23T14:41:35Z",
-     "summary": ""
-    }
-   ],
-   "tags": [],
-   "score": 50,
-   "level": "PROBABLE",
-   "alerted": "",
-   "status": "new"
-  },
-  {
-   "id": "d722ce57e8ae",
-   "title": "Фанат получил платиновый трофей в GTA 6 за 50–70 часов",
-   "first_seen": "2026-11-23T14:50:52Z",
-   "updated": "2026-11-23T14:50:52Z",
-   "items": [
-    {
-     "id": "d722ce57e8ae",
-     "src": "gnews_ru",
-     "src_name": "Google News RU",
-     "outlet": "Techora.ru",
-     "group": "media_ru",
-     "weight": 40,
-     "alert": true,
-     "title": "Фанат получил платиновый трофей в GTA 6 за 50–70 часов",
-     "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBBNS1jV0hXRk5UQWdSUnVHYS1XYmlxV3RBV2dPR2NsMjBKYllucjRwZzJrMFpzdUVndVVPTm5wbk8wOXUxYWUzSThfRC1nMGNWX29jUW5zSmFrSDhvMU1mNUVyUVdDU0VoNUFEWFJNRzBpVUZaVENheUxvVUZsdw?oc=5",
-     "ts": "2026-11-23T14:43:40Z",
-     "summary": ""
-    }
-   ],
-   "tags": [],
-   "score": 40,
-   "level": "PROBABLE",
-   "alerted": "",
-   "status": "new"
   }
  ],
  "meta": {
   "started": "2026-10-14T06:27:48Z",
-  "last_run": "2026-11-30T14:50:50Z",
+  "last_run": "2026-11-30T15:01:13Z",
   "last_log": [
-   "rockstar_site: 0/3",
-   "gnews_en: 100/100",
+   "⚠️ rockstar_site: HTTP Error 429: Too Many Requests",
+   "⚠️ gnews_en: HTTP Error 429: Too Many Requests",
    "gnews_ru: 97/100",
    "gamesbeat: 1/10",
    "vgc: 7/10",
@@ -129167,7 +129091,7 @@
    "rockstarintel: 5/10",
    "gtaboom: 29/30",
    "⚠️ reddit: HTTP Error 404: Not Found",
-   "tg_gtavistar: 7/11",
+   "tg_gtavistar: 8/11",
    "tg_gta6deluxe: 9/9",
    "tg_gta6_m: 0/1",
    "tg_gta6newsdaily: 2/18"
