@@ -132467,66 +132467,14 @@
    "level": "PROBABLE",
    "alerted": "",
    "status": "new"
-  },
-  {
-   "id": "c029cc73117b",
-   "title": "‘Grand Theft Auto VI’ marks a turning point for the series",
-   "first_seen": "2026-11-23T02:01:16Z",
-   "updated": "2026-11-23T02:01:16Z",
-   "items": [
-    {
-     "id": "c029cc73117b",
-     "src": "gnews_en",
-     "src_name": "Google News EN",
-     "outlet": "Semafor",
-     "group": "media",
-     "weight": 50,
-     "alert": true,
-     "title": "‘Grand Theft Auto VI’ marks a turning point for the series",
-     "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNQk9XRWhJRlRsTzlfeF8zM003WDhtRnVMQ09CN3FLcGkwVHhQY0xiT0IwYlVwQXZkZGRxai1vRHBtTjU1bXo1TVVpdU5CTm9QUkREQ3B0emlQWGswVUh1bVh6N1FMZDh2WDFiV3lZQ245RHZTNEtSNGcwNFk2ZVpFbFlnWXFROF9zLWwwTTRJUW8zYkNJWmlnc3dOemZNX0Rs?oc=5",
-     "ts": "2026-11-23T01:41:00Z",
-     "summary": ""
-    }
-   ],
-   "tags": [],
-   "score": 50,
-   "level": "PROBABLE",
-   "alerted": "",
-   "status": "new"
-  },
-  {
-   "id": "24f56c963074",
-   "title": "GTA 6's Alex Jones radio host ranting about MOBY DICK, and it's completely unhinged. Rockstar really understands American talk radio. HOW DID WE GET HERE? 😭 Writer: Oliver",
-   "first_seen": "2026-11-23T02:01:16Z",
-   "updated": "2026-11-23T02:01:16Z",
-   "items": [
-    {
-     "id": "24f56c963074",
-     "src": "gnews_en",
-     "src_name": "Google News EN",
-     "outlet": "X",
-     "group": "media",
-     "weight": 50,
-     "alert": true,
-     "title": "GTA 6's Alex Jones radio host ranting about MOBY DICK, and it's completely unhinged. Rockstar really understands American talk radio. HOW DID WE GET HERE? 😭 Writer: Oliver",
-     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE8tSE5ZSXpvMmVFb0p4b3BlNlF3NjVvMUNmUnl3ajJBS0d6b0FzMEtNOTJzZUFLcWV6eG9RSldsc1lvc3E0TE9TYndqd284cW9rYVo1VGpUOVVfbXMyUjA0NGVNeTRBMzBSeU1nMw?oc=5",
-     "ts": "2026-11-23T02:00:00Z",
-     "summary": ""
-    }
-   ],
-   "tags": [],
-   "score": 50,
-   "level": "PROBABLE",
-   "alerted": "",
-   "status": "new"
   }
  ],
  "meta": {
   "started": "2026-10-14T06:27:48Z",
-  "last_run": "2026-11-30T01:50:45Z",
+  "last_run": "2026-11-30T02:01:16Z",
   "last_log": [
-   "rockstar_site: 0/3",
-   "gnews_en: 99/100",
+   "⚠️ rockstar_site: HTTP Error 429: Too Many Requests",
+   "⚠️ gnews_en: HTTP Error 429: Too Many Requests",
    "gnews_ru: 97/100",
    "gamesbeat: 0/10",
    "vgc: 6/10",
