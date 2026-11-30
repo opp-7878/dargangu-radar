@@ -1,6 +1,32 @@
 {
  "stories": [
   {
+   "id": "c561329b039b",
+   "title": "Новенькая подборка крутых тачек в GTA VI Забираем себе любую.",
+   "first_seen": "2026-11-30T12:01:19Z",
+   "updated": "2026-11-30T12:01:19Z",
+   "items": [
+    {
+     "id": "c561329b039b",
+     "src": "tg_gtavistar",
+     "src_name": "TG @GTAVIStar",
+     "outlet": "",
+     "group": "telegram_ru",
+     "weight": 45,
+     "alert": true,
+     "title": "Новенькая подборка крутых тачек в GTA VI Забираем себе любую.",
+     "url": "https://t.me/GTAVIStar/1094",
+     "ts": "2026-11-30T11:56:30Z",
+     "summary": "Новенькая подборка крутых тачек в GTA VI Забираем себе любую. 6️⃣ GTA VI News 💝 💬 Наш чат"
+    }
+   ],
+   "tags": [],
+   "score": 45,
+   "level": "PROBABLE",
+   "alerted": "",
+   "status": "new"
+  },
+  {
    "id": "4fcd59111109",
    "title": "Red Dead Redemption 2 Reaches New Steam Player Peak as Rockstar Fans Await GTA 6 PC Port",
    "first_seen": "2026-11-29T19:20:48Z",
@@ -129442,11 +129468,11 @@
  ],
  "meta": {
   "started": "2026-10-14T06:27:48Z",
-  "last_run": "2026-11-30T11:51:09Z",
+  "last_run": "2026-11-30T12:01:19Z",
   "last_log": [
    "rockstar_site: 0/3",
-   "gnews_en: 100/100",
-   "gnews_ru: 97/100",
+   "⚠️ gnews_en: HTTP Error 429: Too Many Requests",
+   "gnews_ru: 96/100",
    "gamesbeat: 0/10",
    "vgc: 8/10",
    "insider_gaming: 5/10",
@@ -129456,7 +129482,7 @@
    "rockstarintel: 5/10",
    "gtaboom: 29/30",
    "⚠️ reddit: HTTP Error 404: Not Found",
-   "tg_gtavistar: 5/15",
+   "tg_gtavistar: 6/10",
    "tg_gta6deluxe: 10/10",
    "tg_gta6_m: 0/1",
    "tg_gta6newsdaily: 2/18"
