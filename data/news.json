@@ -1,6 +1,418 @@
 {
  "stories": [
   {
+   "id": "6f5f8e703b3a",
+   "title": "GTA 6 Streaming on Steam Deck: Better Than It Has Any Right to Be",
+   "first_seen": "2026-12-01T18:10:55Z",
+   "updated": "2026-12-01T18:20:57Z",
+   "items": [
+    {
+     "id": "6f5f8e703b3a",
+     "src": "gnews_en",
+     "src_name": "Google News EN",
+     "outlet": "IGN",
+     "group": "media",
+     "weight": 70,
+     "alert": true,
+     "title": "GTA 6 Streaming on Steam Deck: Better Than It Has Any Right to Be",
+     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1fZzRDVURrYzRISHotaEhPQzEyWlRwTXEzSkM5UnE0RGNJT1BaM29HX2cwU2hYTElJYm5pLVdnTzlmRVJjaW9TV3ZXSDN6ck0yWEhzaG55UGx2WWIwUXllYWdyOGd3OVVkd1AxMDdDdWxOSGxRUXc?oc=5",
+     "ts": "2026-12-01T18:00:00Z",
+     "summary": ""
+    },
+    {
+     "id": "587fae339fcd",
+     "src": "gnews_en",
+     "src_name": "Google News EN",
+     "outlet": "IGN Nordic",
+     "group": "media",
+     "weight": 50,
+     "alert": true,
+     "title": "GTA 6 Streaming on Steam Deck: Better Than It Has Any Right to Be",
+     "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOV2RVb0pBdE1lTU15SU84YUNsU0doS2pha21wci1XTVRZdm1GM2VCZ0YwZkJaa1pleDlHRVBBSHVUdzdqSmpmRzVmZlhuYUdHQnJEbmt1YjRVLXFlNjVQaERKdXBMcjU5WWZEb3ZaZTRfOERkcDEzSWZkNVBvWlJQVnVHYUFGTGtiYVJQRGdocXdGUzNsaVdLcndFZXRvSTAtWlhHdEFYc0wzcTVnRVZmNF93b0g?oc=5",
+     "ts": "2026-12-01T18:15:11Z",
+     "summary": ""
+    }
+   ],
+   "tags": [
+    "ПК"
+   ],
+   "score": 93,
+   "level": "PROBABLE",
+   "alerted": "dup",
+   "status": "new"
+  },
+  {
+   "id": "95adb6118cc0",
+   "title": "Upstate NY man’s family wants his headstone to appear in GTA VI",
+   "first_seen": "2026-12-01T18:10:55Z",
+   "updated": "2026-12-01T18:20:57Z",
+   "items": [
+    {
+     "id": "95adb6118cc0",
+     "src": "gnews_en",
+     "src_name": "Google News EN",
+     "outlet": "Syracuse.com",
+     "group": "media",
+     "weight": 50,
+     "alert": true,
+     "title": "Upstate NY man’s family wants his headstone to appear in GTA VI",
+     "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOeFZHWDFsOEFxdnNUQXJCcDBLTFZzWHlaQ21TWnJlRDNqVUlUM1FadXFlTWdyS0g5TEFQZExWNTk4SWE4VGktQktfaWpXbDdtWF80OGR3UGtWNTl2aG5jVXZid3hxazhlWVduRmlzSy1FRUpRdDNHZ2tpWHBaZ2pzLVRic3RVMlk5QTlyQnBWRU9mYUVManhTZ0JiV0N3WFRSZW5RY3RLSXU?oc=5",
+     "ts": "2026-12-01T18:00:00Z",
+     "summary": ""
+    },
+    {
+     "id": "c64ed0ba5ec9",
+     "src": "gnews_en",
+     "src_name": "Google News EN",
+     "outlet": "NewYorkUpstate.com",
+     "group": "media",
+     "weight": 50,
+     "alert": true,
+     "title": "Upstate NY man’s family wants his headstone to appear in GTA VI",
+     "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOZm0wR1ZNOWNzVFA1Q2JvQnZDU1gwTVg3T0NLYTdvbmdoSVRPQU9DSXNkV1JKalJsZnN6c2luWUlJZHZuVzRxQVZPVUxkTk9JNzhTZFBhU1VQcldpUHFaRFh2bGZKMlUtR3BxX3pPQkN5OXNIaUN5bjBnYjhUSi1tLVg0djQ3cDlJcmNjZGpTdXZlWlIyWWZub1pDdkswUlNTdFRDNmttZWFlQjRPZWdacQ?oc=5",
+     "ts": "2026-12-01T18:00:00Z",
+     "summary": ""
+    }
+   ],
+   "tags": [],
+   "score": 58,
+   "level": "PROBABLE",
+   "alerted": "yellow",
+   "status": "new",
+   "ai": {
+    "title_ru": "Семья из Нью-Йорка просит Rockstar увековечить надгробие в GTA 6",
+    "summary": "Семья мужчины из северной части штата Нью-Йорк хочет, чтобы его надгробие появилось в GTA 6. Об этом пишут Syracuse.com и NewYorkUpstate.com.",
+    "idea": "Показать фото надгробия и кадр из Вайс-Сити, объяснив, почему это трогательно и может стать пасхалкой.",
+    "hook": "Надгробие из Нью-Йорка может стать пасхалкой в GTA 6 — вот история.",
+    "stars": 3,
+    "scale": 5,
+    "model": "GigaChat-3-Ultra",
+    "at": "2026-12-01T18:21:09Z"
+   },
+   "msg_id": 2753
+  },
+  {
+   "id": "48dc978f4116",
+   "title": "В титрах GTA 6 нашли намек на L.A. Noire 2",
+   "first_seen": "2026-12-01T10:31:04Z",
+   "updated": "2026-12-01T18:20:57Z",
+   "items": [
+    {
+     "id": "48dc978f4116",
+     "src": "gnews_ru",
+     "src_name": "Google News RU",
+     "outlet": "VK Play",
+     "group": "media_ru",
+     "weight": 40,
+     "alert": true,
+     "title": "В титрах GTA 6 нашли намек на L.A. Noire 2",
+     "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBJdmZBTUhpNkhHSjFUb0VKTkNKdnFnX3YteVhwTEVKdzdaaUpvQWtySDNiMXU0Z210dnVTbTJpelFrN2QtSUM0cnZFUFJPcmYzLWFzbUJPdTV4bzc0YjFlTy1lNUI3VWxLV2VnLWRvM2F0dV9IMGl4ckgwa1g?oc=5",
+     "ts": "2026-12-01T09:47:33Z",
+     "summary": ""
+    },
+    {
+     "id": "6499ebbaa39d",
+     "src": "gnews_ru",
+     "src_name": "Google News RU",
+     "outlet": "3DNews",
+     "group": "media_ru",
+     "weight": 40,
+     "alert": true,
+     "title": "Игроки нашли в титрах GTA VI новую надежду на L.A. Noire 2",
+     "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQaFhnR2ludU9uVk1pWlA3N2dKNUZZVkN0eDgyLVdNYzd4TTBOS084bURwSGhRWjlWRGVMbnNsN0R2M3JXU3dkMUtWZ0IyYmRCVEdoTHF3YlQtSkxKTkVsc280RzVGblphSDhPN2pGa1ltdXgyQnctMWRNUjViYUJtOEJka2hqd2JpMmF5aNIBkgFBVV95cUxPNnk3djY4aW9WMTRlNWx1dV9TUTlHcHpLM3d1MjhfWHpWbmJkU19DUExmUHZ5VUpLUURZbU5PemV6c01yT2JzZDR6R2JxSTZMXzVtd05JaEhrOV96QUw3Q19kMFZkS1h6OHd0d2ctMlM0ZUR6Vm1RTG1uV2I2WjVQUTRDZmFhRm5Hb3pOVWh2enZZQQ?oc=5",
+     "ts": "2026-12-01T16:28:00Z",
+     "summary": ""
+    }
+   ],
+   "tags": [],
+   "score": 48,
+   "level": "PROBABLE",
+   "alerted": "",
+   "status": "new"
+  },
+  {
+   "id": "10769ea626ac",
+   "title": "«Гейбу не придётся продавать яхту»: у Steam упал доход в ноябре на фоне релиза GTA VI, но аналитик успокоил игроков",
+   "first_seen": "2026-12-01T18:20:57Z",
+   "updated": "2026-12-01T18:20:57Z",
+   "items": [
+    {
+     "id": "10769ea626ac",
+     "src": "gnews_ru",
+     "src_name": "Google News RU",
+     "outlet": "iXBT.games",
+     "group": "media_ru",
+     "weight": 45,
+     "alert": true,
+     "title": "«Гейбу не придётся продавать яхту»: у Steam упал доход в ноябре на фоне релиза GTA VI, но аналитик успокоил игроков",
+     "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNdzZIWFd5RUhBMlJ3UUZiWkhWVXhYRjhJLUdjV1hvd0NXNFYyMzBBTVpLLVhKcVpoTmlIVDY5TTVWMFZ6RTRwT0szWXdkX0pxR1h1Znc3MC1hWWltLWhXdExlcnFoNHlfdGc5dVpWaUowdzZaNVJSbDhhRjZIa0R3S2ZwcTNvdDV5Y2cyX1ZBWGdBVlJ3a0JibC1lY212UGlEbjBTSjFEOUlidXBiNGM0X2MyUTJfRjZFSG1qUS0xaUNwQXZzTXM1WWtvT1ZEVDM5VXVWX0JFMnZPR1lTNDAxaW9PSm1YbjdE0gHuAUFVX3lxTE52X2RRZTcxQlVfb3M5cWdjcGt5TnZybkJvUk1yT1hDbEdTZVdfeE9nbkU4SnltSkJEaktLYkZBdUY2TC1Iby0zd0Jnbm1hZHFFNExyS0g3ZTVLSW53NzhQRlFUVXVmVWR0UldSWmhTcTZodUtnd2dHMWxtanJ1RzFzRW9Ja3RmOEY1LVBkbjd2LXFfbk4yOG1EUVFNcVdFMlpjb21XMlJ6V1ZMb2s5ekNWMjRGQjdlMXpENFBla2xPalBZVUhjaDZCRmhSQXJ1SFhFQktYS01jMHB0MUNkS045Vld1d01ZdjZQQXZkRXc?oc=5",
+     "ts": "2026-12-01T17:15:00Z",
+     "summary": ""
+    }
+   ],
+   "tags": [
+    "ПК"
+   ],
+   "score": 60,
+   "level": "PROBABLE",
+   "alerted": "dup",
+   "status": "new"
+  },
+  {
+   "id": "f06176bfb9fa",
+   "title": "Rockstar исправила любимый баг фанатов GTA VI, но они нашли новый способ «сломать» камеру, чтобы сделать вид от первого лица",
+   "first_seen": "2026-12-01T18:20:57Z",
+   "updated": "2026-12-01T18:20:57Z",
+   "items": [
+    {
+     "id": "f06176bfb9fa",
+     "src": "gnews_ru",
+     "src_name": "Google News RU",
+     "outlet": "iXBT.games",
+     "group": "media_ru",
+     "weight": 45,
+     "alert": true,
+     "title": "Rockstar исправила любимый баг фанатов GTA VI, но они нашли новый способ «сломать» камеру, чтобы сделать вид от первого лица",
+     "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPelFqS3p4SGt0S25XRGlELVItMlhoblRJbnFCUkFidEtTcGxYN2VBVFh0RFZTN2lheThJZk5haTdVbmRySWNpODFhdGt1ME9EVEZnQUdnNDdVN0tfOElPZkI1VmR5bmswaEg1ME5QaWtseE5BN3o1ZGdUbXVFNWpGUTdzQW9uQjBuNzVmclF2VnV4SEp0YnJkdEZId2tjRHRFYlNxSWVEd0dNaGZ0WVQ2alhVN1pQZEE5aFhaTEFueGE4bm1p0gHKAUFVX3lxTE1iM050VlprV0RhNm5zSUt4YVRueGMxRU5NU2R4bjVBLS1ZX0FhVW5uck9oc0F6VHJGcURyVUY1Qm56dHZ1MUltanpHQmlCcUZsVGcySnZadTkxd3RJM2pjR0tpVkxYNk5EVmhKLUZWaE12M0FFd0JXT1NiUFNSeXlwZm9fS2hsLVBQT1J1N2ZwS04tdGdVVm5JLWR1dmxnTjJLR0t6YXQwWFJHdlU0bW5KZ19xaGU1UnNQR2dYbFZaazIyRUhJZjFWd0E?oc=5",
+     "ts": "2026-12-01T17:35:00Z",
+     "summary": ""
+    }
+   ],
+   "tags": [],
+   "score": 45,
+   "level": "PROBABLE",
+   "alerted": "",
+   "status": "new"
+  },
+  {
+   "id": "25019bbf199a",
+   "title": "GTA 6’s reported graphics downgrade analyzed by Digital Foundry",
+   "first_seen": "2026-12-01T18:20:57Z",
+   "updated": "2026-12-01T18:20:57Z",
+   "items": [
+    {
+     "id": "25019bbf199a",
+     "src": "gnews_en",
+     "src_name": "Google News EN",
+     "outlet": "Notebookcheck",
+     "group": "media",
+     "weight": 50,
+     "alert": true,
+     "title": "GTA 6’s reported graphics downgrade analyzed by Digital Foundry",
+     "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQbmtMWlFpVXp2QXRsZWE5Rl94U1Y1Q0tRbTVORVJtNTN4dnhzVkc0MGxabUxJdUQtbkF1TzRuVVNoWEw1VnlTREh4bi1SQ080cmhkeFdGSzdwSGJRQV9ZR3ZiZTA2MFdxNlVLZDliR2txdk9FY25wb19WTHJBcHkxaVhwYjV6Qm5ta1hZdnhreEdibG5Oc1NOcEM2SW04THdHeTZZamVENWZEbWxW?oc=5",
+     "ts": "2026-12-01T17:39:00Z",
+     "summary": ""
+    }
+   ],
+   "tags": [],
+   "score": 50,
+   "level": "PROBABLE",
+   "alerted": "",
+   "status": "new"
+  },
+  {
+   "id": "1bc8e1b21567",
+   "title": "MGV Dubbing показала геймплей GTA VI с русской озвучкой на PlayStation 5",
+   "first_seen": "2026-12-01T18:20:57Z",
+   "updated": "2026-12-01T18:20:57Z",
+   "items": [
+    {
+     "id": "1bc8e1b21567",
+     "src": "gnews_ru",
+     "src_name": "Google News RU",
+     "outlet": "iXBT.games",
+     "group": "media_ru",
+     "weight": 45,
+     "alert": true,
+     "title": "MGV Dubbing показала геймплей GTA VI с русской озвучкой на PlayStation 5",
+     "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOLTJCZHI3cXVBQTlnMW1aTVJWLUFCWHNZbTJCTGdiZm5uWWt3a1FyNGpEVWk4bEw0UzFMaE44OU9Ib1RudzhzQUplVndGZXNHd1ZLd0FpblZZbVNCOHptMUVKM0dlY280MnU0R3dSQ1pmSlJUc2xzUGR1dWVZRWVwSG44ZXQxYjFhaXFBR2tTOURPaVVSenRGdUJvZDhONENfS0FzMGFtbklUeGRuMzhxSzVB0gG3AUFVX3lxTE5PbkROU2dQZmh0UmFzakY2bFBXaFVIZ3ZKLVNydVYwTEl0Y0xDbkt3WndoMjZPWjBiX1ZIVXlIYnU5RnIwNHNQZDJyZ2E3WmlfNGRTUnowd0lTR0dtSC0zMFBoaGpNSVVweXdWTDZpbG1GZHVIR2hoeWpCdF9aNTVEYVlmWUpSZXlWdmxnMTdNRmRhNGh0ZnEwMTlFZEQxdmhxT1FHYWJXbGN5Q1BpSGJLNXdzRDAxYw?oc=5",
+     "ts": "2026-12-01T17:49:00Z",
+     "summary": ""
+    }
+   ],
+   "tags": [
+    "геймплей"
+   ],
+   "score": 60,
+   "level": "PROBABLE",
+   "alerted": "yellow",
+   "status": "new",
+   "ai": {
+    "title_ru": "Геймплей GTA 6 с русской озвучкой на PS5 — первые кадры",
+    "summary": "MGV Dubbing показала геймплей GTA 6 с русской озвучкой на PlayStation 5. В ролике слышен полный дубляж на русском языке. Источник — публикация MGV Dubbing на iXBT.games.",
+    "idea": "Сравнение: как звучит русская озвучка в экшен-сценах GTA 6 на PS5. Зрителю интересно услышать, не ломает ли дубляж атмосферу.",
+    "hook": "Русская озвучка в GTA 6 на PS5 — как это звучит в деле?",
+    "stars": 4,
+    "scale": 5,
+    "model": "GigaChat-3-Ultra",
+    "at": "2026-12-01T18:21:06Z"
+   },
+   "msg_id": 2752
+  },
+  {
+   "id": "afbdd2512e53",
+   "title": "Activision unveils Call of Duty: Modern Warfare 4 Season 1 Reloaded",
+   "first_seen": "2026-12-01T18:20:57Z",
+   "updated": "2026-12-01T18:20:57Z",
+   "items": [
+    {
+     "id": "afbdd2512e53",
+     "src": "gamesbeat",
+     "src_name": "GamesBeat",
+     "outlet": "",
+     "group": "media",
+     "weight": 75,
+     "alert": true,
+     "title": "Activision unveils Call of Duty: Modern Warfare 4 Season 1 Reloaded",
+     "url": "https://gamesbeat.com/activision-unveils-call-of-duty-modern-warfare-4-season-1-reloaded/",
+     "ts": "2026-12-01T18:00:00Z",
+     "summary": "Is it safe for game companies to come out and see if everyone is finished playing Grand Theft Auto VI? Activision will test that... The post Activision unveils Call of Duty: Modern Warfare 4 Season 1 Reloaded appeared first on GamesBeat ."
+    }
+   ],
+   "tags": [],
+   "score": 75,
+   "level": "PROBABLE",
+   "alerted": "yellow",
+   "status": "new",
+   "ai": {
+    "title_ru": "Activision тестирует Call of Duty рядом с GTA 6",
+    "summary": "GamesBeat пишет, что Activision запускает первый сезон Call of Duty: Modern Warfare 4 Reloaded. Издание задаётся вопросом, безопасно ли выпускать релизы, когда игроки ещё не закончили GTA 6.",
+    "idea": "Сравнение календарей: Call of Duty стартует в декабре, пока GTA 6 только две недели как вышла. Показываем даты и реакцию игроков — спор в комментариях обеспечен.",
+    "hook": "Activision не боится Rockstar: Call of Duty выходит сразу после GTA 6.",
+    "stars": 3,
+    "scale": 5,
+    "model": "GigaChat-3-Ultra",
+    "at": "2026-12-01T18:21:00Z"
+   },
+   "msg_id": 2750
+  },
+  {
+   "id": "efcf0a245b3e",
+   "title": "Beer Cans, Freight Trucks, And Cop Blocking: 5 Incredible GTA 6 Heist Strats Players Have Found",
+   "first_seen": "2026-12-01T18:20:57Z",
+   "updated": "2026-12-01T18:20:57Z",
+   "items": [
+    {
+     "id": "efcf0a245b3e",
+     "src": "gnews_en",
+     "src_name": "Google News EN",
+     "outlet": "Kotaku",
+     "group": "media",
+     "weight": 65,
+     "alert": true,
+     "title": "Beer Cans, Freight Trucks, And Cop Blocking: 5 Incredible GTA 6 Heist Strats Players Have Found",
+     "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPMTNtOTJxUGUxeGUtSFNzM2JlOGdTSzhPYnU2LU9YSTVmb1lPOTJKU2FweWFnOTdoZ291Y3ZJT3A5bnl6MzVwbVc1akNRYi1sVmJsb2ZseXRLX3RvVnJYQWxrYTh2Z1BHSlZReVVrQnZaTjBsZzFZQmdYV1ptbk5XdzBJNGpsSS16QWVZNjZKZVRHcS14bEE?oc=5",
+     "ts": "2026-12-01T18:00:51Z",
+     "summary": ""
+    }
+   ],
+   "tags": [],
+   "score": 65,
+   "level": "PROBABLE",
+   "alerted": "yellow",
+   "status": "new",
+   "ai": {
+    "title_ru": "🔥 5 безумных стратегий ограблений в GTA 6",
+    "summary": "По данным Kotaku, игроки нашли пять необычных стратегий для ограблений в GTA 6: от пивных банок до блокировки полицией. В подборке — трюки с грузовиками и нестандартные способы обхода охраны.",
+    "idea": "Короткая нарезка пяти самых диких стратегий ограблений с таймером и быстрыми подписями. Зрителю интересно увидеть неочевидные трюки, которые реально работают.",
+    "hook": "Пять способов вынести куш в GTA 6, о которых ты не знал.",
+    "stars": 3,
+    "scale": 5,
+    "model": "GigaChat-3-Ultra",
+    "at": "2026-12-01T18:21:03Z"
+   },
+   "msg_id": 2751
+  },
+  {
+   "id": "fc32692afe6e",
+   "title": "GTA 6: Key Cloner Explained & How to Steal the Best Cars",
+   "first_seen": "2026-12-01T18:20:57Z",
+   "updated": "2026-12-01T18:20:57Z",
+   "items": [
+    {
+     "id": "fc32692afe6e",
+     "src": "gnews_en",
+     "src_name": "Google News EN",
+     "outlet": "Push Square",
+     "group": "media",
+     "weight": 50,
+     "alert": true,
+     "title": "GTA 6: Key Cloner Explained & How to Steal the Best Cars",
+     "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNM1dGSGJVb3lNUkxLb0FoRmlYelNYYi1rS2NFUmJ1MEFnQjRIYTU5aWJOSUxpSm1Db0RwSVdMRDA3N2FsMTFRcWV1Rk9Ec3UyVFlFRHh2X1BMbE0xdnR2djU3MDN2bk90bVU0TTU5R3NTMHd3Y2xiYzY3ZGE3RXY4OFVmb1lKTjMtWFEwdEkza2lTZjhzenc?oc=5",
+     "ts": "2026-12-01T18:10:00Z",
+     "summary": ""
+    }
+   ],
+   "tags": [],
+   "score": 50,
+   "level": "PROBABLE",
+   "alerted": "",
+   "status": "new"
+  },
+  {
+   "id": "f4f0335c87ee",
+   "title": "GTA 6 ending guide: every one of the 14-plus finales and what leads to them",
+   "first_seen": "2026-12-01T18:20:57Z",
+   "updated": "2026-12-01T18:20:57Z",
+   "items": [
+    {
+     "id": "f4f0335c87ee",
+     "src": "gnews_en",
+     "src_name": "Google News EN",
+     "outlet": "eGamers.io",
+     "group": "media",
+     "weight": 50,
+     "alert": true,
+     "title": "GTA 6 ending guide: every one of the 14-plus finales and what leads to them",
+     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQOF8yR3RBdGFVdUNmWVJ5aHM4RHd3RmZjTXhfYXdyVFBDZDd5bk5GWTF2a1VsNE1iSjlzZ256OWNXVmY0Ul94NW1RaHZPM2g4dTNaaHFOanIwdzV6NkhiSGZLd0VRZ1FvQzZNeFk5cVlwYkpHQ0lwa0dfVlMzaUpJWkZLYkpBUkhDS3hsb25hQmRtcmFYSkpYU0Zn?oc=5",
+     "ts": "2026-12-01T18:15:26Z",
+     "summary": ""
+    }
+   ],
+   "tags": [],
+   "score": 50,
+   "level": "PROBABLE",
+   "alerted": "",
+   "status": "new"
+  },
+  {
+   "id": "ceda9af79467",
+   "title": "🤪 Едем дальше: собрали новую пачку машин из GTA VI — лутаем и переоформляем на себя Тут есть Ford Raptor в американском флаге, Camaro, Jeep, Honda в леопарде, р",
+   "first_seen": "2026-12-01T18:20:57Z",
+   "updated": "2026-12-01T18:20:57Z",
+   "items": [
+    {
+     "id": "ceda9af79467",
+     "src": "tg_gta6deluxe",
+     "src_name": "TG @gta6deluxe",
+     "outlet": "",
+     "group": "telegram_ru",
+     "weight": 55,
+     "alert": true,
+     "title": "🤪 Едем дальше: собрали новую пачку машин из GTA VI — лутаем и переоформляем на себя Тут есть Ford Raptor в американском флаге, Camaro, Jeep, Honda в леопарде, р",
+     "url": "https://t.me/gta6deluxe/2557",
+     "ts": "2026-12-01T18:19:39Z",
+     "summary": "🤪 Едем дальше: собрали новую пачку машин из GTA VI — лутаем и переоформляем на себя Тут есть Ford Raptor в американском флаге, Camaro, Jeep, Honda в леопарде, розовая BMW и автодом с надувным фламинго на крыше / сохраняем себе и показываем кентам / 😀 Подписаться…"
+    }
+   ],
+   "tags": [],
+   "score": 55,
+   "level": "PROBABLE",
+   "alerted": "yellow",
+   "status": "new",
+   "ai": {
+    "title_ru": "🔥 Новые машины из GTA 6: от леопарда до автодома с фламинго",
+    "summary": "По данным Telegram-канала @gta6deluxe, собрали новую подборку машин из GTA VI: Ford Raptor с американским флагом, Camaro, Jeep, Honda в леопарде, розовая BMW и автодом с надувным фламинго на крыше. Источник предлагает «лутать и переоформлять» и делится с подписчиками.",
+    "idea": "Быстрый показ самых диких машин из сливов с крупными подписями и реакцией Даргана — зритель сразу видит детали и хочет досмотреть. Формат «топ-5 за 30 секунд» цепляет и легко расходится.",
+    "hook": "Автодом с фламинго, леопардовая Honda и розовая BMW — смотри топ машин GTA 6.",
+    "stars": 3,
+    "scale": 5,
+    "model": "GigaChat-3-Ultra",
+    "at": "2026-12-01T18:21:12Z"
+   },
+   "msg_id": 2754
+  },
+  {
    "id": "10152cad12d0",
    "title": "GTA 6 on Steam Deck? 13 Minutes of Chapter 2 Gameplay Streamed from Xbox",
    "first_seen": "2026-11-30T19:20:50Z",
@@ -438,60 +850,6 @@
      "title": "Игрок GTA 6 пытался потушить огонь в поле пожарной машиной, но ничего не вышло – сообщество нашло этому объяснение",
      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNdUdFckVZa1RTdTJpMFRCdTU4WElIUGQzM2JoOUZSVGZnVEE3TEhOUVlPMHVCWHhUSVVNanlzUjdXUVNxMVpocV81aGx6Nm5WRi00MEUwVlJPbWNicXBGaG9JLVBVWFhsdVoxbFpjVTBrWDY1SENBRUdyVFE4SWphN0ljazZCYzZFajZSY1BDdEZES3hnN0pjUTRsVFduSHBhV1FnQ3Zn?oc=5",
      "ts": "2026-12-01T17:00:00Z",
-     "summary": ""
-    }
-   ],
-   "tags": [],
-   "score": 50,
-   "level": "PROBABLE",
-   "alerted": "",
-   "status": "new"
-  },
-  {
-   "id": "6f5f8e703b3a",
-   "title": "GTA 6 Streaming on Steam Deck: Better Than It Has Any Right to Be",
-   "first_seen": "2026-12-01T18:10:55Z",
-   "updated": "2026-12-01T18:10:55Z",
-   "items": [
-    {
-     "id": "6f5f8e703b3a",
-     "src": "gnews_en",
-     "src_name": "Google News EN",
-     "outlet": "IGN",
-     "group": "media",
-     "weight": 70,
-     "alert": true,
-     "title": "GTA 6 Streaming on Steam Deck: Better Than It Has Any Right to Be",
-     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1fZzRDVURrYzRISHotaEhPQzEyWlRwTXEzSkM5UnE0RGNJT1BaM29HX2cwU2hYTElJYm5pLVdnTzlmRVJjaW9TV3ZXSDN6ck0yWEhzaG55UGx2WWIwUXllYWdyOGd3OVVkd1AxMDdDdWxOSGxRUXc?oc=5",
-     "ts": "2026-12-01T18:00:00Z",
-     "summary": ""
-    }
-   ],
-   "tags": [
-    "ПК"
-   ],
-   "score": 85,
-   "level": "PROBABLE",
-   "alerted": "dup",
-   "status": "new"
-  },
-  {
-   "id": "95adb6118cc0",
-   "title": "Upstate NY man’s family wants his headstone to appear in GTA VI",
-   "first_seen": "2026-12-01T18:10:55Z",
-   "updated": "2026-12-01T18:10:55Z",
-   "items": [
-    {
-     "id": "95adb6118cc0",
-     "src": "gnews_en",
-     "src_name": "Google News EN",
-     "outlet": "Syracuse.com",
-     "group": "media",
-     "weight": 50,
-     "alert": true,
-     "title": "Upstate NY man’s family wants his headstone to appear in GTA VI",
-     "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOeFZHWDFsOEFxdnNUQXJCcDBLTFZzWHlaQ21TWnJlRDNqVUlUM1FadXFlTWdyS0g5TEFQZExWNTk4SWE4VGktQktfaWpXbDdtWF80OGR3UGtWNTl2aG5jVXZid3hxazhlWVduRmlzSy1FRUpRdDNHZ2tpWHBaZ2pzLVRic3RVMlk5QTlyQnBWRU9mYUVManhTZ0JiV0N3WFRSZW5RY3RLSXU?oc=5",
-     "ts": "2026-12-01T18:00:00Z",
      "summary": ""
     }
    ],
@@ -9464,32 +9822,6 @@
     "at": "2026-12-01T10:40:56Z"
    },
    "msg_id": 2703
-  },
-  {
-   "id": "48dc978f4116",
-   "title": "В титрах GTA 6 нашли намек на L.A. Noire 2",
-   "first_seen": "2026-12-01T10:31:04Z",
-   "updated": "2026-12-01T10:31:04Z",
-   "items": [
-    {
-     "id": "48dc978f4116",
-     "src": "gnews_ru",
-     "src_name": "Google News RU",
-     "outlet": "VK Play",
-     "group": "media_ru",
-     "weight": 40,
-     "alert": true,
-     "title": "В титрах GTA 6 нашли намек на L.A. Noire 2",
-     "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBJdmZBTUhpNkhHSjFUb0VKTkNKdnFnX3YteVhwTEVKdzdaaUpvQWtySDNiMXU0Z210dnVTbTJpelFrN2QtSUM0cnZFUFJPcmYzLWFzbUJPdTV4bzc0YjFlTy1lNUI3VWxLV2VnLWRvM2F0dV9IMGl4ckgwa1g?oc=5",
-     "ts": "2026-12-01T09:47:33Z",
-     "summary": ""
-    }
-   ],
-   "tags": [],
-   "score": 40,
-   "level": "PROBABLE",
-   "alerted": "",
-   "status": "new"
   },
   {
    "id": "66dfd8e284e2",
@@ -121336,93 +121668,15 @@
    "level": "PROBABLE",
    "alerted": "",
    "status": "new"
-  },
-  {
-   "id": "b58ae3695ca9",
-   "title": "Релиз GTA VI ударил по посещаемости порносайтов, но затем игроки начали искать видео про автомобили и Лусию",
-   "first_seen": "2026-11-24T18:20:51Z",
-   "updated": "2026-11-24T18:20:51Z",
-   "items": [
-    {
-     "id": "b58ae3695ca9",
-     "src": "gnews_ru",
-     "src_name": "Google News RU",
-     "outlet": "iXBT.games",
-     "group": "media_ru",
-     "weight": 45,
-     "alert": true,
-     "title": "Релиз GTA VI ударил по посещаемости порносайтов, но затем игроки начали искать видео про автомобили и Лусию",
-     "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPSXlKM0tudWgxRUlSOG1nX01EYl8xR0xIelNNRngzRkdYcGxDYm1rMkFoTE5UdUV4WFdERjVkMjM0dzNJamJ0MXR0c3BCUlliYWNHQnprYXFRdUQ4eU9oSUlxWHl2NlpXWnVPbk5ESmxBREdQTlc0Y0ZhRzRzY0JZaHdUT3BKMHV6ZTZjX1V2ZUFiYXJuX1pYMnk5RE55dnlkcEF5d29rak55V2RRRG44Mnl5UDluZVp0ZW1qQzVXeVltWWd3Y0ltdWFpSy1WSkxPcGp1WXcwcGxQWElOMmxrUFJR0gHnAUFVX3lxTE5xZlhOckstbUI2T0VxamZ6NXotaHBqRDRIMGtoNE9ZRkZ6VHBvVE8xT01kNERjaEFYeDNyM2QxSng2WnY0OVhGTGZDUFNXZmJHRzdHX09wdlJYRG9wRHdqWnZPWUw5NDVZaEJhb196bGN4dlJTTmFLdGhFdUM4Ylgwa2trTkY4dElaSjBwZ3NPSXlGY25ZRmVqZXI4RFhqb1ZKRGZDWnNEMWFKLWFCbHE4bks5NFhHZHBNTEo0MVFhVlFaS2d3Zms2eWI1MFFoZnFVVTJ2Rl9PRzRKNFdJYzljTlh5N21uOA?oc=5",
-     "ts": "2026-11-24T17:58:00Z",
-     "summary": ""
-    }
-   ],
-   "tags": [],
-   "score": 45,
-   "level": "PROBABLE",
-   "alerted": "",
-   "status": "new"
-  },
-  {
-   "id": "d15f74a62920",
-   "title": "GTA 6 Performs Better on Xbox Series X Than Base PS5, Despite All of Sony's Marketing",
-   "first_seen": "2026-11-24T18:20:51Z",
-   "updated": "2026-11-24T18:20:51Z",
-   "items": [
-    {
-     "id": "d15f74a62920",
-     "src": "gnews_en",
-     "src_name": "Google News EN",
-     "outlet": "Push Square",
-     "group": "media",
-     "weight": 50,
-     "alert": true,
-     "title": "GTA 6 Performs Better on Xbox Series X Than Base PS5, Despite All of Sony's Marketing",
-     "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQMXR1bThyT3UzdnBxM3pjV3RJc1dwVm9iME1HSEZUSkgtZTNuM2xWOU9jUy1KeC1lMm1Lc3pKcUJPTkZjM1plbHpMQm1ycXlrcVpzdnJGaDBqVGk0RzAzaUtydE5UZGY4cUtqZGRHTGVBTGVISTRxaFE4eGNCbHVWaTloSnlMOGFtQWVqeWF5RlNxdUQyQ0ZzNzNJWU9iampYbW9BeF9NSXlGX1VONHhBODl1QmtnTjQ0a3d3SkN4cWs?oc=5",
-     "ts": "2026-11-24T18:00:00Z",
-     "summary": ""
-    }
-   ],
-   "tags": [],
-   "score": 50,
-   "level": "PROBABLE",
-   "alerted": "",
-   "status": "new"
-  },
-  {
-   "id": "277c40751301",
-   "title": "How to download GTA VI faster – 4 ways to boost your speed",
-   "first_seen": "2026-11-24T18:20:51Z",
-   "updated": "2026-11-24T18:20:51Z",
-   "items": [
-    {
-     "id": "277c40751301",
-     "src": "gnews_en",
-     "src_name": "Google News EN",
-     "outlet": "ZDNET",
-     "group": "media",
-     "weight": 50,
-     "alert": true,
-     "title": "How to download GTA VI faster – 4 ways to boost your speed",
-     "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPb3EyVlB5RnlqNkhtYks1VHhIWksybzA5bk5xaXF5UjZJX0NKb3k2RnNhczdSUjJON3pMalJWRVZjSUtydmFtbkJDc0xGV255aVdSNDEwUVBvdUk4ZzJvWXRJaVVIaVF0VVc1TVZfR3VKLTJLWE5SOXlJcC1aQUVsRHh3?oc=5",
-     "ts": "2026-11-24T18:09:43Z",
-     "summary": ""
-    }
-   ],
-   "tags": [],
-   "score": 50,
-   "level": "PROBABLE",
-   "alerted": "",
-   "status": "new"
   }
  ],
  "meta": {
   "started": "2026-10-14T06:27:48Z",
-  "last_run": "2026-12-01T18:10:59Z",
+  "last_run": "2026-12-01T18:21:13Z",
   "last_log": [
-   "rockstar_site: 0/4",
+   "rockstar_site: 0/5",
    "gnews_en: 99/100",
-   "gnews_ru: 97/100",
+   "gnews_ru: 99/100",
    "gamesbeat: 1/10",
    "vgc: 5/10",
    "insider_gaming: 2/10",
