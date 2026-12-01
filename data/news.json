@@ -126289,54 +126289,15 @@
    "level": "PROBABLE",
    "alerted": "late",
    "status": "new"
-  },
-  {
-   "id": "f85b255f3683",
-   "title": "GTA 6 patch 01.002.002 fixes broken autosaves and story calls that never came",
-   "first_seen": "2026-11-23T22:10:55Z",
-   "updated": "2026-11-24T04:10:48Z",
-   "items": [
-    {
-     "id": "f85b255f3683",
-     "src": "gtaboom",
-     "src_name": "GTA Boom",
-     "outlet": "",
-     "group": "fansite",
-     "weight": 45,
-     "alert": true,
-     "title": "GTA 6 Update 1.002.002 Fixes Failed Autosaves and Missing Story Calls",
-     "url": "https://www.gtaboom.com/gta-6-update-1-002-002-autosave-story-call-fixes-1b03",
-     "ts": "2026-11-23T22:00:40Z",
-     "summary": "Rockstar’s November 23 patch for Grand Theft Auto VI fixes Wanted Levels that wouldn’t clear, but Heat can still linger after you lose the cops."
-    },
-    {
-     "id": "319277380a2d",
-     "src": "gnews_en",
-     "src_name": "Google News EN",
-     "outlet": "Make Tech Easier",
-     "group": "media",
-     "weight": 50,
-     "alert": true,
-     "title": "GTA 6 patch 01.002.002 fixes broken autosaves and story calls that never came",
-     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9FXzloekJRMzJqVWJPUm92Uld3V3ZHY0RDem04YVg0RzZiODkwR3ZLNVd2LVhjUmp1b3VCX2dQRnZNV1ZfYU52YzJEaVRPS3RVS25oVG5FakdUeTJZSFo3MlVQbll5bTZQY2J6UVlMaVAyZw?oc=5",
-     "ts": "2026-11-24T01:50:43Z",
-     "summary": ""
-    }
-   ],
-   "tags": [],
-   "score": 58,
-   "level": "PROBABLE",
-   "alerted": "late",
-   "status": "new"
   }
  ],
  "meta": {
   "started": "2026-10-14T06:27:48Z",
-  "last_run": "2026-12-01T04:10:46Z",
+  "last_run": "2026-12-01T04:21:12Z",
   "last_log": [
-   "rockstar_site: 0/2",
-   "gnews_en: 98/100",
-   "gnews_ru: 97/100",
+   "⚠️ rockstar_site: HTTP Error 503: Service Unavailable",
+   "⚠️ gnews_en: HTTP Error 503: Service Unavailable",
+   "⚠️ gnews_ru: HTTP Error 503: Service Unavailable",
    "gamesbeat: 2/10",
    "vgc: 8/10",
    "insider_gaming: 3/10",
