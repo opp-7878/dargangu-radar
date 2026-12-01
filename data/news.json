@@ -1,182 +1,10 @@
 {
  "stories": [
   {
-   "id": "10152cad12d0",
-   "title": "Project GTAC announced the development of an unofficial PC port of GTA 6 with native 60 and 90 FPS.",
-   "first_seen": "2026-11-30T19:20:50Z",
-   "updated": "2026-12-01T05:30:59Z",
-   "items": [
-    {
-     "id": "10152cad12d0",
-     "src": "gnews_en",
-     "src_name": "Google News EN",
-     "outlet": "GameGPU",
-     "group": "media",
-     "weight": 50,
-     "alert": true,
-     "title": "Project GTAC announced the development of an unofficial PC port of GTA 6 with native 60 and 90 FPS.",
-     "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOVEZ3M3hmNDJvczVGdnpURlFJMWxuZTdmNVVEMVItQlpWS3ZIbWFtRnlMdlIzLS1kWEhWTzRvcXNfNjd1SkhDdDN4VGRMNm4zT2VLUmFJVmk3MWxDdjJETFptV1NHOE1hNzdYR240NmM1aGs0V0FQTGZnUEN3RkI3VlFUamk3RkF3dDBYODRXVnFTZWVNNUk2dmlNR3YycEZkd2RQMFBYN2NuUy02ZlVKdEFCYnNpLV90RjZFajFR?oc=5",
-     "ts": "2026-11-30T19:01:55Z",
-     "summary": ""
-    },
-    {
-     "id": "1c70031c6abf",
-     "src": "gnews_ru",
-     "src_name": "Google News RU",
-     "outlet": "GameGPU",
-     "group": "media_ru",
-     "weight": 40,
-     "alert": true,
-     "title": "Project GTAC заявила о подготовке неофициального ПК-порта GTA 6 с нативными 60 и 90 FPS",
-     "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNeVlxNXJ5UFRUM0xCczhfd1JLNGVFUFRveTcyZWp2V01HdFdRM24tV1dsUXFBQU5JSXJLTGtXeWJycW1palRackxjWlo4ZGN4cmw5RFRTTkpUbGIwQTRBX3BWMTJPU01sakdXUVZHd1Eyb1ZFeW5uYXI4Vm9PVmdQR081SUhiOTVFRWpsLTUzUUFXMXNuNm9Ndk1qcHp3ZDBVcmhzU280RmN4OTZ2OTEydG9YT1RZakVwUEE?oc=5",
-     "ts": "2026-11-30T19:01:55Z",
-     "summary": ""
-    },
-    {
-     "id": "36dbc7c94b7a",
-     "src": "gnews_en",
-     "src_name": "Google News EN",
-     "outlet": "GameGPU",
-     "group": "media",
-     "weight": 50,
-     "alert": true,
-     "title": "Unofficial GTA VI PC build now supports DLSS 5 at 60 FPS with MFG",
-     "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOdENyMG1HcDNCVTRiaUVNVWpxNjNGX19vS1lXbEEyVmlZNnpwSHBFcXk3amZPTnhKMUJycklZd3Q0QjFGeTFZRkFrTzNhRUwySmtfNEZHZ25BYzZoYk53UWQtTjBMRUxZLU4wb1FCRmFJTno1RDQxbzltWEJrY01qWk9DTHE0SWVfQ2FJTWxzc0ExN2hzR2xlSjh1QmJCV1BSVGdOdFZET0JwcTVYZkRiTldxRFU?oc=5",
-     "ts": "2026-11-30T19:49:22Z",
-     "summary": ""
-    },
-    {
-     "id": "2d49274328ce",
-     "src": "gnews_ru",
-     "src_name": "Google News RU",
-     "outlet": "GameGPU",
-     "group": "media_ru",
-     "weight": 40,
-     "alert": true,
-     "title": "Неофициальная сборка GTA VI для ПК получила поддержку DLSS 5 при 60 FPS с MFG",
-     "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNUFU2S0NtbDUySU9VOHIwcWNqZmtnMFRzQ1RtM09QUklCbjF3NGxVSHZsWFlCLWF0RUZmNG1LQ0VLcF9ZdUJtTkp5UW9YMng4ZU5JUzBwVnJwWVZWVG9XazVUYlg4TkxRM1BzVGh4YUE1NzBGN0RQQ1JjOVZ0S01IQXFTdWJReHNGWjJsU3BxRzIya045M3NIQmxzZllzc0tZV3NyNUVEb3Y4bTZ6Y1ZwaA?oc=5",
-     "ts": "2026-11-30T19:49:22Z",
-     "summary": ""
-    },
-    {
-     "id": "29d961000880",
-     "src": "gnews_en",
-     "src_name": "Google News EN",
-     "outlet": "GameGPU",
-     "group": "media",
-     "weight": 50,
-     "alert": true,
-     "title": "NVIDIA's Victory build for GTA VI on PC has seen its performance increase by over 60%.",
-     "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPcldCaDRRVWtXTVhYSWtLU1ZqeVN1OG9jWFIwZFFkdXY2clBRQ3RWbUFUNjJWNW5mZ1U1RjlDMXA1Yko4b3NYWTFBeVZ1V0hKQWhWSnB5Z0ttdG5lTU5tLWdQN2NXaEpNcC1YTGRvWWlNZ1EzVXJPdE5QV0RqUGtPOERJWFk5bTVleTdNbDdZSTF3dnpwWE56WDNRSEFiMkVicTBYbm1zaEYyOV9ZaUxLUWlHQXM?oc=5",
-     "ts": "2026-12-01T03:43:49Z",
-     "summary": ""
-    },
-    {
-     "id": "01e40a1df131",
-     "src": "gnews_ru",
-     "src_name": "Google News RU",
-     "outlet": "GameGPU",
-     "group": "media_ru",
-     "weight": 40,
-     "alert": true,
-     "title": "Производительность сборки VIctory NVIDIA для GTA VI на ПК выросла более чем на 60%",
-     "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOMDB6WUdzTzB4cjhyUXl0Rkw4R3hWNFFEakxOdXFyXzYtWEMzN0l2aEM2QUp0NENBaHlUX2I4NDBJMm94czYxU2VBV0dmMEY5Qks1b1V2TXBNYjNsUnJkT2FXdFNTZTh4SlNqc2ZrRHRJVjc0cDJjMVlUMktPenZ1M1dYYUwtTUktdmVpUk1mMDJPMVZaU0d6ZmRJT2ZMc2g1dXptV0RSNGc5LXh5TTUxcQ?oc=5",
-     "ts": "2026-12-01T03:43:49Z",
-     "summary": ""
-    }
-   ],
-   "tags": [
-    "ПК",
-    "анонс"
-   ],
-   "score": 65,
-   "level": "PROBABLE",
-   "alerted": "dup",
-   "status": "new"
-  },
-  {
-   "id": "e6444b34beac",
-   "title": "GTA 6: The ultimate guide to making money fast in single-player mode",
-   "first_seen": "2026-12-01T05:30:59Z",
-   "updated": "2026-12-01T05:30:59Z",
-   "items": [
-    {
-     "id": "e6444b34beac",
-     "src": "gnews_en",
-     "src_name": "Google News EN",
-     "outlet": "Red Bull",
-     "group": "media",
-     "weight": 50,
-     "alert": true,
-     "title": "GTA 6: The ultimate guide to making money fast in single-player mode",
-     "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1tME5rdXhtSzYxTGNHYXFvVXI1QW9MQldQb092LXNLMHJZNHVIYXVpUTM0SDhZenNXLVZNeHBPVERPTDg0UWlfSmM4b3ZISndvRFhlTFNJOEtDZU5JQTd3eFBOQXdHLS1XREM4cExEMGpaaDZhSjlWTDZLdw?oc=5",
-     "ts": "2026-11-30T22:36:53Z",
-     "summary": ""
-    }
-   ],
-   "tags": [],
-   "score": 50,
-   "level": "PROBABLE",
-   "alerted": "",
-   "status": "new"
-  },
-  {
-   "id": "2dec8f114022",
-   "title": "OpEd: The GTA 6 controversy that wasn’t really about GTA 6",
-   "first_seen": "2026-12-01T05:30:59Z",
-   "updated": "2026-12-01T05:30:59Z",
-   "items": [
-    {
-     "id": "2dec8f114022",
-     "src": "gnews_en",
-     "src_name": "Google News EN",
-     "outlet": "Inquirer Technology",
-     "group": "media",
-     "weight": 50,
-     "alert": true,
-     "title": "OpEd: The GTA 6 controversy that wasn’t really about GTA 6",
-     "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNeGVTVEpRNmRiYklTYm9BSWJYaVY5VEc4Mk9tU3h5U25mS3VjdUZZRV9uZGNFQ1BBdXVvNGVMVW9BRmVyMEN4bjJ0anEtc0I2eTJPRVg2TmNBdVF5N3EwX0R4bjNqWThreUlZYUcwRmRLblpJdGVOVU4xWnA2Z3RjejhuNUlUQWZCVDZjY0FnWFFQeHBwdDlpcDhTbzJuWkZu0gGgAUFVX3lxTE14ZVNUSlE2ZGJiSVNib0FJYlhpVjlURzgyT21TeHlTbmZLdWN1RllFX25kY0VDUEF1dW80ZUxVb0FGZXIwQ3huMnRqcS1zQjZ5Mk9FWDZOY0F1UXk3cTBfRHhuM2pZOGt5SVlhRzBGZEtuWkl0ZU5VTjFacDZndGN6OG41SVRBZkJUNmNjQWdYUVB4cHB0OWlwOFNvMm5aRm4?oc=5",
-     "ts": "2026-12-01T05:25:10Z",
-     "summary": ""
-    }
-   ],
-   "tags": [],
-   "score": 50,
-   "level": "PROBABLE",
-   "alerted": "",
-   "status": "new"
-  },
-  {
-   "id": "f48714622b9b",
-   "title": "GTA 6 launch pushes live-service game attention below 50% for the first time since 2019",
-   "first_seen": "2026-12-01T05:30:59Z",
-   "updated": "2026-12-01T05:30:59Z",
-   "items": [
-    {
-     "id": "f48714622b9b",
-     "src": "gnews_en",
-     "src_name": "Google News EN",
-     "outlet": "TweakTown",
-     "group": "media",
-     "weight": 50,
-     "alert": true,
-     "title": "GTA 6 launch pushes live-service game attention below 50% for the first time since 2019",
-     "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNRWVvVTZBREpqa2NLRE9VQzY3OXJhbkhobkZaU0JnX2tpdW8ydGRXMFZGR3k4alJRYnRYcjBKQTBreHROdjcyMElJT2hUYjV1b3J2MzcxdkFYemduTHQ5eXFkaXQybG5aQUg5UGlXSU1KaVFvU2trRXNBeVhxSzFtV1JzWWxKTkhUa2VRU3ljNUFaRUVRcHF1cGd4OWFkTUYtZ0RpNEFOVWNXVmdEVEJKbXhhQWNuUWtDc1FjMVZlNTNMcEhZMHp0OUxLS1ZELXZ5Qkg3SkEyQU1sY0U?oc=5",
-     "ts": "2026-12-01T05:27:01Z",
-     "summary": ""
-    }
-   ],
-   "tags": [],
-   "score": 50,
-   "level": "PROBABLE",
-   "alerted": "",
-   "status": "new"
-  },
-  {
    "id": "c2181ed868c0",
    "title": "Man Claims To Be Jason From GTA 6 After Unhinged Crime Spree",
    "first_seen": "2026-11-30T14:50:49Z",
-   "updated": "2026-12-01T05:20:45Z",
+   "updated": "2026-12-01T05:40:50Z",
    "items": [
     {
      "id": "c2181ed868c0",
@@ -502,12 +330,507 @@
      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPUmk1dW5PdUFTMkVlYXVGWUhlRjE2UF9GTTBJaW1sbFMzb1RGZjRKeVhvYXhReTdza0YxU2VsQzEyY050VnRaMnprWFRucEJ0dVdZeE4wWGhERjV6M3lIY1VIMGlUWkVMbldYZjlkc25VRktEWVVsYjZqZUZHWUdoZGpheEtVdHQ4X2hjVUZHbUlFZDBfTzZkemJ5OE40UWRaUE9raFgtT1c0QzFBTVp3QzkwS05Ud9IBvgFBVV95cUxQRFh6X21oVWtpM2dHZkh6MXhJR01YUjBFc3h1Q0ZfS1Zsa3VOektMMzB4aVk0ajFpWmpPd2Y3N3RtRkdyS1p2V0gyeGRsVTNXUXd6M0otS0RiR2FFWmN4bTM3OGdPUU1IbmpxVGdVSTlLOExrR2xWNE5IZWlra0JtejIxcnZxc1p0LTJYWTNhU1JuSUxiVHh0SGlfbjIwdGxmSGwyN2JSc0Vta2tXM0pOV0YyRWxfYkVEMXV4LUdn?oc=5",
      "ts": "2026-12-01T04:59:37Z",
      "summary": ""
+    },
+    {
+     "id": "ddf71583ae81",
+     "src": "gnews_en",
+     "src_name": "Google News EN",
+     "outlet": "WLOS",
+     "group": "media",
+     "weight": 50,
+     "alert": true,
+     "title": "Case of man accused of using GTA 6 character name for DC crime spree heads to grand jury",
+     "url": "https://news.google.com/rss/articles/CBMikANBVV95cUxPTEY1NkM5Z3E1VjFrU29sTkk1MEdNa2FmRVBBdmdFSW9rZ3AwZ05keEFDc2NPQkt5NnMtR29MWEExVE5TRDNsRHFUYTV3Vy1BcjV2dzVQbVBfMkR4OGhBX1dkbzJFVnNLQ1NFNXVmUWRvWldENUFuRTJOd3lvVjlkZXljTFFxdzdiZWVkcmJBVGFvSGUtNTRsb0JUVmZpU2dGeE1wNi1JSUNnVmlKT0xfYS05NnJwMXhTTUxpSUx3cFdnTVZ1M0pFNkN2bWJpRm0xclRDUHgzX1FNMzNVbjEtckk5cVc4QkpubEc0dFp5SmNmWUxCM1RTVmdZdXN3RXB5MWYwR1o4QVRYX0pvWWhqNGt0Y1NoQWhRbEstdmVKcEVSRXdJeUFBTmhVNkQ5aF9pM1hVYndXdktCTjMzMkZsODZwZjI5MnhCMzYzdnhSYmxWeENVeUVkV2lGSlNkd05aWXFfYks3eEtoekpnUVd6VkdYSmRFSnozTFg5dG5PSmJwMkNQNkt2U3dzZnZuUndX?oc=5",
+     "ts": "2026-12-01T02:25:33Z",
+     "summary": ""
+    },
+    {
+     "id": "ff93be05aca0",
+     "src": "gnews_en",
+     "src_name": "Google News EN",
+     "outlet": "weareiowa.com",
+     "group": "media",
+     "weight": 50,
+     "alert": true,
+     "title": "Man calling himself GTA VI character 'Jason Duval' charged in DC carjacking, home break-ins",
+     "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPNHV1X2V6eVVmaGkxUFdPVE56cEZFTVFwMVhLeE9tdk83WXd1MVRBaEJtOFNTWmM5bWFtVEFVUkJuR2VjR1FobVF2Z0V5YkhnWGVpaS1CUUNlRkUxU1UxU1NIR2Rtbmw5QmtmU0FyN01YR3VTTnZKMjNWLTFBWlh3SG00Z2Fha0plNVRZeTl2YkpGQ01ZLXIyU05pWmVNTUYyMzI5WlNPSmlMemdGdEJFb1dVeVZMRHRmN01YUGpqV21aN0RXbzJuTWt5Mm9oN181M3FR?oc=5",
+     "ts": "2026-12-01T05:31:00Z",
+     "summary": ""
     }
    ],
    "tags": [],
    "score": 90,
    "level": "PROBABLE",
    "alerted": "late",
+   "status": "new"
+  },
+  {
+   "id": "cadef8544d0e",
+   "title": "Поломанных PS5 и Xbox из‑за GTA 6 стало слишком много — Modyfikator89",
+   "first_seen": "2026-12-01T04:31:00Z",
+   "updated": "2026-12-01T05:40:50Z",
+   "items": [
+    {
+     "id": "cadef8544d0e",
+     "src": "gnews_ru",
+     "src_name": "Google News RU",
+     "outlet": "Клуб DNS",
+     "group": "media_ru",
+     "weight": 40,
+     "alert": true,
+     "title": "Поломанных PS5 и Xbox из‑за GTA 6 стало слишком много — Modyfikator89",
+     "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1yWE01YTh6WVFRM0Z5WjJ3OUx5blJVcnRXeDU5VEVxUlhuUzVFSHRGOXVIcTV4TS11RUwtZHZyeVlYemEwZ1RsVG5OV0RBUdIBrAFBVV95cUxQMGF4c2dhWDVkMVk0RE9iSDdGVUwySURjZXdNdy0tTHAyaE9HamZoNGsySWpFNkw5NDN4OEFoZEsxdDN6MzJiRm9aYVNrYmsyOHhTbEJiOXBFVG9LdkppV1FlSi1QMVZzenF6aDFxSFdWYUlaakRkdkpuQm91eWpUWlhZTW1jUldJbmIxTFBsNWVTVmVzWkZURGRiY3pMRUpGb01VTlk0SVBHakFv?oc=5",
+     "ts": "2026-12-01T03:36:26Z",
+     "summary": ""
+    },
+    {
+     "id": "d8076ca79b97",
+     "src": "gnews_ru",
+     "src_name": "Google News RU",
+     "outlet": "Клуб DNS",
+     "group": "media_ru",
+     "weight": 40,
+     "alert": true,
+     "title": "Поломанных PS5 и Xbox из‑за GTA 6 стало слишком много — Modyfikator89",
+     "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPOVRXZWYtejFNdzVNZUxsVnNZcmJaTkM5a2c3YlVPOHkxeFpoR29wblpWWWxCdURvYXZVR2dVUUZDSE9NYUdmWXhnMm5tOXdXU3dOR0F1R3hhYU9kLVY2M0pBcUJzeUNRVmJTNHBkd2FTbDY4UG1TNEJvSHdGM3BVV0F2QTRBcUJxNTJ4VDlZR1VaU21fb3htTVVyUTBpcjZkTmVwWU54ONIBrAFBVV95cUxQMGF4c2dhWDVkMVk0RE9iSDdGVUwySURjZXdNdy0tTHAyaE9HamZoNGsySWpFNkw5NDN4OEFoZEsxdDN6MzJiRm9aYVNrYmsyOHhTbEJiOXBFVG9LdkppV1FlSi1QMVZzenF6aDFxSFdWYUlaakRkdkpuQm91eWpUWlhZTW1jUldJbmIxTFBsNWVTVmVzWkZURGRiY3pMRUpGb01VTlk0SVBHakFv?oc=5",
+     "ts": "2026-12-01T03:36:26Z",
+     "summary": ""
+    },
+    {
+     "id": "be9f978b8008",
+     "src": "gnews_ru",
+     "src_name": "Google News RU",
+     "outlet": "Клуб DNS",
+     "group": "media_ru",
+     "weight": 40,
+     "alert": true,
+     "title": "Поломанных PS5 и Xbox из‑за GTA 6 стало слишком много — Modyfikator89",
+     "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQMGF4c2dhWDVkMVk0RE9iSDdGVUwySURjZXdNdy0tTHAyaE9HamZoNGsySWpFNkw5NDN4OEFoZEsxdDN6MzJiRm9aYVNrYmsyOHhTbEJiOXBFVG9LdkppV1FlSi1QMVZzenF6aDFxSFdWYUlaakRkdkpuQm91eWpUWlhZTW1jUldJbmIxTFBsNWVTVmVzWkZURGRiY3pMRUpGb01VTlk0SVBHakFv0gGsAUFVX3lxTFAwYXhzZ2FYNWQxWTRET2JIN0ZVTDJJRGNld013LS1McDJoT0dqZmg0azJJakU2TDk0M3g4QWhkSzF0M3ozMmJGb1phU2tiazI4eFNsQmI5cEVUb0t2SmlXUWVKLVAxVnN6cXpoMXFIV1ZhSVpqRGR2Sm5Cb3V5alRaWFlNbWNSV0luYjFMUGw1ZVNWZXNaRlREZGJjekxFSkZvTVVOWTRJUEdqQW8?oc=5",
+     "ts": "2026-12-01T04:25:16Z",
+     "summary": ""
+    }
+   ],
+   "tags": [],
+   "score": 40,
+   "level": "PROBABLE",
+   "alerted": "",
+   "status": "new"
+  },
+  {
+   "id": "8413b9e60a27",
+   "title": "GTA 6: Farm Fix Meth Lab | Illegal Operation Walkthrough & All Key Valuables",
+   "first_seen": "2026-11-30T22:40:53Z",
+   "updated": "2026-12-01T05:40:50Z",
+   "items": [
+    {
+     "id": "8413b9e60a27",
+     "src": "gnews_en",
+     "src_name": "Google News EN",
+     "outlet": "Mobalytics",
+     "group": "media",
+     "weight": 50,
+     "alert": true,
+     "title": "All Backroom Weed Front Robbery Key Valuables Locations - GTA 6",
+     "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQSi1Sc1dMUXFLRzkwVFZLMTdERHFvQUZQZ0Q5MHdBRHVGdWtXaTh6R1hxNURmdWFILVlJODVRaktkOXlvRFRhbnF2RURFSEVpT21JVWVaNTVEaDJSME5qWHNXRHVHQm9wTnJDQ1RNZkZwYTI5T3RkSWVkMnNTY0ZwaC1xRTBYOVBuRF8tcw?oc=5",
+     "ts": "2026-11-30T22:36:21Z",
+     "summary": ""
+    },
+    {
+     "id": "51000423e6c9",
+     "src": "gnews_en",
+     "src_name": "Google News EN",
+     "outlet": "Mobalytics",
+     "group": "media",
+     "weight": 50,
+     "alert": true,
+     "title": "All Cigar Import Front Robbery Key Valuables Locations - GTA 6",
+     "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPMGJKRmhVdzQ0MEZZbndHTTRMN2xEWWJzVW9zMHkza1VkcHRrZW1UQWdFRS1IaHg5aGt5MEJ3TTRxeVpIRDdpM2lVOFZ2Um5JdU03YWpRaGllN0pHR0R1cXkwb3diYXJtZzd3eUJnSTVXeTdVTHVQelhfXzVzR2hTQWd0ZVZtbUFucTNN?oc=5",
+     "ts": "2026-11-30T23:23:56Z",
+     "summary": ""
+    },
+    {
+     "id": "05ec1059196e",
+     "src": "gnews_en",
+     "src_name": "Google News EN",
+     "outlet": "Mobalytics",
+     "group": "media",
+     "weight": 50,
+     "alert": true,
+     "title": "All Farm Fix Meth Lab Robbery Key Valuables Locations - GTA 6",
+     "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNZHUxSmNfYWlCWEx6cF90STN4eU9raTVCZmx2NUE4cUZRb1N1OG5nVmFxMkF0dnVvWGt5N3hvc2tMMFFzRkN0TFZLYV9Xb21xN1FZWTJpLWk3VTdhZThIb01hTmR1bVZGVWhmS2hhVkNsaUg1LXRYRTdJYzF6Qk91TGZwajROSEdWYnc?oc=5",
+     "ts": "2026-12-01T01:42:23Z",
+     "summary": ""
+    },
+    {
+     "id": "b3f60333be80",
+     "src": "gnews_en",
+     "src_name": "Google News EN",
+     "outlet": "IGN",
+     "group": "media",
+     "weight": 70,
+     "alert": true,
+     "title": "GTA 6: Farm Fix Meth Lab | Illegal Operation Walkthrough & All Key Valuables",
+     "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNZDkwblpuVTd1SEdjdExjMnFpeUdxZ3hJbndFSWNwQmFPRXpYU0ZjVVRCWm42T2lhb1JiZTdGb1pIUFRqTGtKZ0pQSS1QbFduQ0xIc1VzZnBQUUhNRnpkMjBhekJoTVhZVTZQa3dDWkc2NjlsSlh4YnE0d0ZxRzd4UWIxMUt5OEtRbVFPeFdfeFBSdlNuQ0ZkdVFZczU1QXc?oc=5",
+     "ts": "2026-11-30T23:54:45Z",
+     "summary": ""
+    },
+    {
+     "id": "6967ab13a3a7",
+     "src": "gnews_en",
+     "src_name": "Google News EN",
+     "outlet": "Mobalytics",
+     "group": "media",
+     "weight": 50,
+     "alert": true,
+     "title": "All Illegal Sneaker Trade Robbery Key Valuables Locations - GTA 6",
+     "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPVktralpDVXduMzJRWjlIbXBWS01sbmJUa0d0a01YWFBzNnEyYWZrMG9ucU5taVpubS01OU1lSExIakJ0eExTUkZzWEZnTzE2c1NtaEh2SEZUOXk1ejVFSzE1MDdoT005NmtIN2EtMk9XTThzN1pDMjZSNWxzbzFwNGFlal9BRHN0RW9rUE5DMA?oc=5",
+     "ts": "2026-12-01T04:09:25Z",
+     "summary": ""
+    },
+    {
+     "id": "db3e455d1924",
+     "src": "gnews_en",
+     "src_name": "Google News EN",
+     "outlet": "Mobalytics",
+     "group": "media",
+     "weight": 50,
+     "alert": true,
+     "title": "All Irons Building Supply Robbery Key Valuables Locations - GTA 6",
+     "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNbHJqaTdwU2Y0QmVCcFNTbEs4UTNQTXRaRGY2aE9WcUFYbm1vdXlIQWc4ZzBjdE93V0ZYY1U4NXZEaVZ1ZHRNcG9YQi1BcFEyUGdua1FyekJsdGlHMV9FeHgtcUh6cVFvRUlxMm9lMEhxSHFLZHZIV3czcTlac2pPQVV0eHdfekZCWHhYRTQ2RQ?oc=5",
+     "ts": "2026-12-01T04:37:12Z",
+     "summary": ""
+    },
+    {
+     "id": "685ef195d598",
+     "src": "gnews_en",
+     "src_name": "Google News EN",
+     "outlet": "Mobalytics",
+     "group": "media",
+     "weight": 50,
+     "alert": true,
+     "title": "All La Perle Trap House Robbery Key Valuables Locations - GTA 6",
+     "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQYWxiUmJGVVZIaWpqaGV2QXlZcF9RbXB6ZEtNZ1AtUE5saDFBeWd6cjY2NEl5dFlIaVRINlBOQlFRaU1VNzh6RUlTaVM3bk9ZQ1V6QkFJZWFYUEVPYWNFWTluZ1dnZDhwSUVzemllNnRfUzdSTGY1Q2N6dThvSWJzRTlZbmYyTEhaLV9VWQ?oc=5",
+     "ts": "2026-12-01T05:29:34Z",
+     "summary": ""
+    }
+   ],
+   "tags": [],
+   "score": 78,
+   "level": "PROBABLE",
+   "alerted": "late",
+   "status": "new"
+  },
+  {
+   "id": "d02ac0ddeaf4",
+   "title": "GTA 6: All Randy’s Wish List car locations",
+   "first_seen": "2026-11-30T15:50:49Z",
+   "updated": "2026-12-01T05:40:50Z",
+   "items": [
+    {
+     "id": "d02ac0ddeaf4",
+     "src": "vgc",
+     "src_name": "VGC",
+     "outlet": "",
+     "group": "media",
+     "weight": 70,
+     "alert": true,
+     "title": "GTA 6: All Randy’s Wish List car locations",
+     "url": "https://www.videogameschronicle.com/guide/gta-6-randys-wish-list-car-locations/",
+     "ts": "2026-11-30T15:45:03Z",
+     "summary": "Where to find every car on Randy's Wish List in Grand Theft Auto 6"
+    },
+    {
+     "id": "3fbefbf4e3c5",
+     "src": "gnews_en",
+     "src_name": "Google News EN",
+     "outlet": "Video Games Chronicle",
+     "group": "media",
+     "weight": 70,
+     "alert": true,
+     "title": "GTA 6: All Randy’s Wish List car locations",
+     "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNMTM4MkotckN6dlZ5dUxSdHI0N21IWkNkd2NtU2ViZVJGYXVEYTY0RG9nR2ZaZWJJVzFuSkt2ZHh5WkxXd3VfR2gya2Z0R0pUODhGMmJwLVNTUDg1QXFhNGFiTG9vWWphYkplMGVZZ1E5MEJiM2NyczNFOGM0ZjFhWmtLbEZHUQ?oc=5",
+     "ts": "2026-11-30T15:45:03Z",
+     "summary": ""
+    },
+    {
+     "id": "0e82fc84b2a3",
+     "src": "gnews_en",
+     "src_name": "Google News EN",
+     "outlet": "YouTube",
+     "group": "media",
+     "weight": 50,
+     "alert": true,
+     "title": "Randy’s Wish List GTA 6 (ALL CARS)",
+     "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE0weTJYajd0N2RPTWg2UU51d3FHeGt1Qlg1QzM5TlNuLXNOb211NEVxLTN1Z2hGeXdVNElvRGtCZFZ2Zw?oc=5",
+     "ts": "2026-11-30T23:45:25Z",
+     "summary": ""
+    }
+   ],
+   "tags": [],
+   "score": 86,
+   "level": "PROBABLE",
+   "alerted": "yellow",
+   "status": "new",
+   "ai": {
+    "title_ru": "🔧 Где найти все машины из списка Рэнди в GTA 6",
+    "summary": "По данным VGC, опубликован гайд со всеми локациями машин из списка Рэнди в GTA 6. В материале показано, где искать каждый автомобиль для коллекции.",
+    "idea": "Короткий маршрут: старт — метка на карте — быстрый заезд к машине. Зрителю важно сэкономить время и не кататься вслепую.",
+    "hook": "Все машины Рэнди за 40 секунд — показываю точные точки на карте.",
+    "stars": 3,
+    "scale": 5,
+    "model": "GigaChat-3-Ultra",
+    "at": "2026-11-30T15:50:55Z"
+   },
+   "msg_id": 2640
+  },
+  {
+   "id": "85419dc9ac73",
+   "title": "GTA 6: как пройти Bank Jobs Ясмани совсем без убийств",
+   "first_seen": "2026-12-01T05:40:50Z",
+   "updated": "2026-12-01T05:40:50Z",
+   "items": [
+    {
+     "id": "85419dc9ac73",
+     "src": "gnews_ru",
+     "src_name": "Google News RU",
+     "outlet": "games.gg",
+     "group": "media_ru",
+     "weight": 40,
+     "alert": true,
+     "title": "GTA 6: как пройти Bank Jobs Ясмани совсем без убийств",
+     "url": "https://news.google.com/rss/articles/CBMivwJBVV95cUxOaGh0c1Bhc01ndEVacW91OWtFWkhET0JkWTBseHg3cWstQnN5bW5ZSjk5QXIzcVhwa3BFYjFpb216TzlmYnhtRndiOHYzRmx3Q1ZHdHAtcklzb0FiMzU3S1I5d083dmRsWDRnalFQNnE4cDY0WUFrNjktWXZwWEpUYk9zM3BPSEtjYWx5Rk1OQzRXMUExS1Brc2lYcTJSclExcnNXVUVtVnZGWWwwU3lid1NkVUxHbHRtRlE2ZndDNE5RUmVqOVpjQVYzMkVFSXB1VGxlQXdYTktLdjJWV19MQVFySlo4Rlg0aUJGbFNPb2h1ekxQbFdrLUl5cnRpNy11Mjl3S1h1MEFrcFhlSzhJd28zM3RlN2RJSVA2SEVBTVNhTTQ3TnFMTmhES0dnenVyenBaSW1ZNmFCUGhoLWkw?oc=5",
+     "ts": "2026-11-30T22:28:15Z",
+     "summary": ""
+    }
+   ],
+   "tags": [],
+   "score": 40,
+   "level": "PROBABLE",
+   "alerted": "",
+   "status": "new"
+  },
+  {
+   "id": "49a94c2b64f7",
+   "title": "🎮 13 часов за GTA 6 закончились для австрийца тремя переломами Мужчина провёл за игрой без перерыва почти полдня, после... 2026",
+   "first_seen": "2026-12-01T05:40:50Z",
+   "updated": "2026-12-01T05:40:50Z",
+   "items": [
+    {
+     "id": "49a94c2b64f7",
+     "src": "gnews_ru",
+     "src_name": "Google News RU",
+     "outlet": "ВКонтакте",
+     "group": "media_ru",
+     "weight": 40,
+     "alert": true,
+     "title": "🎮 13 часов за GTA 6 закончились для австрийца тремя переломами Мужчина провёл за игрой без перерыва почти полдня, после... 2026",
+     "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9aUE5mWlIycEJkOXNmTUtkSlpPVlEwV19lM19VejVkWVFnZ3Y0TDR4X0NMYm5TeEVfSGRyVmdLdDNTNWRDVGs5N1YzUzF4QQ?oc=5",
+     "ts": "2026-11-30T22:45:08Z",
+     "summary": ""
+    }
+   ],
+   "tags": [],
+   "score": 40,
+   "level": "PROBABLE",
+   "alerted": "",
+   "status": "new"
+  },
+  {
+   "id": "a5929cb09469",
+   "title": "Обновление GTA 6 вызвало сильное размытие и пикселизацию на PlayStation 5",
+   "first_seen": "2026-12-01T05:40:50Z",
+   "updated": "2026-12-01T05:40:50Z",
+   "items": [
+    {
+     "id": "a5929cb09469",
+     "src": "gnews_ru",
+     "src_name": "Google News RU",
+     "outlet": "GameGPU",
+     "group": "media_ru",
+     "weight": 40,
+     "alert": true,
+     "title": "Обновление GTA 6 вызвало сильное размытие и пикселизацию на PlayStation 5",
+     "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOdm8tT2Y5cDBpd2FTdzdwRzJ2MFN1NzZoMlVyS1F1NnVFMnJjMTNRYmY5SjNja3R3aXhuN1JuZG9VNkZTVkM2NVNiNTdaT0ZWXzFkZjVJeWx3QmcyclRZM2otVERnS2R1VENyWHpqVDJjSTM4U1RwZ1pBU2paMDRyMnJUQXloOWVxMWJqVmh5bHpkai1JdkZlcUJHUFRVT3FQY19JNHcxcw?oc=5",
+     "ts": "2026-12-01T05:36:47Z",
+     "summary": ""
+    }
+   ],
+   "tags": [],
+   "score": 40,
+   "level": "PROBABLE",
+   "alerted": "",
+   "status": "new"
+  },
+  {
+   "id": "10152cad12d0",
+   "title": "Project GTAC announced the development of an unofficial PC port of GTA 6 with native 60 and 90 FPS.",
+   "first_seen": "2026-11-30T19:20:50Z",
+   "updated": "2026-12-01T05:30:59Z",
+   "items": [
+    {
+     "id": "10152cad12d0",
+     "src": "gnews_en",
+     "src_name": "Google News EN",
+     "outlet": "GameGPU",
+     "group": "media",
+     "weight": 50,
+     "alert": true,
+     "title": "Project GTAC announced the development of an unofficial PC port of GTA 6 with native 60 and 90 FPS.",
+     "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOVEZ3M3hmNDJvczVGdnpURlFJMWxuZTdmNVVEMVItQlpWS3ZIbWFtRnlMdlIzLS1kWEhWTzRvcXNfNjd1SkhDdDN4VGRMNm4zT2VLUmFJVmk3MWxDdjJETFptV1NHOE1hNzdYR240NmM1aGs0V0FQTGZnUEN3RkI3VlFUamk3RkF3dDBYODRXVnFTZWVNNUk2dmlNR3YycEZkd2RQMFBYN2NuUy02ZlVKdEFCYnNpLV90RjZFajFR?oc=5",
+     "ts": "2026-11-30T19:01:55Z",
+     "summary": ""
+    },
+    {
+     "id": "1c70031c6abf",
+     "src": "gnews_ru",
+     "src_name": "Google News RU",
+     "outlet": "GameGPU",
+     "group": "media_ru",
+     "weight": 40,
+     "alert": true,
+     "title": "Project GTAC заявила о подготовке неофициального ПК-порта GTA 6 с нативными 60 и 90 FPS",
+     "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNeVlxNXJ5UFRUM0xCczhfd1JLNGVFUFRveTcyZWp2V01HdFdRM24tV1dsUXFBQU5JSXJLTGtXeWJycW1palRackxjWlo4ZGN4cmw5RFRTTkpUbGIwQTRBX3BWMTJPU01sakdXUVZHd1Eyb1ZFeW5uYXI4Vm9PVmdQR081SUhiOTVFRWpsLTUzUUFXMXNuNm9Ndk1qcHp3ZDBVcmhzU280RmN4OTZ2OTEydG9YT1RZakVwUEE?oc=5",
+     "ts": "2026-11-30T19:01:55Z",
+     "summary": ""
+    },
+    {
+     "id": "36dbc7c94b7a",
+     "src": "gnews_en",
+     "src_name": "Google News EN",
+     "outlet": "GameGPU",
+     "group": "media",
+     "weight": 50,
+     "alert": true,
+     "title": "Unofficial GTA VI PC build now supports DLSS 5 at 60 FPS with MFG",
+     "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOdENyMG1HcDNCVTRiaUVNVWpxNjNGX19vS1lXbEEyVmlZNnpwSHBFcXk3amZPTnhKMUJycklZd3Q0QjFGeTFZRkFrTzNhRUwySmtfNEZHZ25BYzZoYk53UWQtTjBMRUxZLU4wb1FCRmFJTno1RDQxbzltWEJrY01qWk9DTHE0SWVfQ2FJTWxzc0ExN2hzR2xlSjh1QmJCV1BSVGdOdFZET0JwcTVYZkRiTldxRFU?oc=5",
+     "ts": "2026-11-30T19:49:22Z",
+     "summary": ""
+    },
+    {
+     "id": "2d49274328ce",
+     "src": "gnews_ru",
+     "src_name": "Google News RU",
+     "outlet": "GameGPU",
+     "group": "media_ru",
+     "weight": 40,
+     "alert": true,
+     "title": "Неофициальная сборка GTA VI для ПК получила поддержку DLSS 5 при 60 FPS с MFG",
+     "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNUFU2S0NtbDUySU9VOHIwcWNqZmtnMFRzQ1RtM09QUklCbjF3NGxVSHZsWFlCLWF0RUZmNG1LQ0VLcF9ZdUJtTkp5UW9YMng4ZU5JUzBwVnJwWVZWVG9XazVUYlg4TkxRM1BzVGh4YUE1NzBGN0RQQ1JjOVZ0S01IQXFTdWJReHNGWjJsU3BxRzIya045M3NIQmxzZllzc0tZV3NyNUVEb3Y4bTZ6Y1ZwaA?oc=5",
+     "ts": "2026-11-30T19:49:22Z",
+     "summary": ""
+    },
+    {
+     "id": "29d961000880",
+     "src": "gnews_en",
+     "src_name": "Google News EN",
+     "outlet": "GameGPU",
+     "group": "media",
+     "weight": 50,
+     "alert": true,
+     "title": "NVIDIA's Victory build for GTA VI on PC has seen its performance increase by over 60%.",
+     "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPcldCaDRRVWtXTVhYSWtLU1ZqeVN1OG9jWFIwZFFkdXY2clBRQ3RWbUFUNjJWNW5mZ1U1RjlDMXA1Yko4b3NYWTFBeVZ1V0hKQWhWSnB5Z0ttdG5lTU5tLWdQN2NXaEpNcC1YTGRvWWlNZ1EzVXJPdE5QV0RqUGtPOERJWFk5bTVleTdNbDdZSTF3dnpwWE56WDNRSEFiMkVicTBYbm1zaEYyOV9ZaUxLUWlHQXM?oc=5",
+     "ts": "2026-12-01T03:43:49Z",
+     "summary": ""
+    },
+    {
+     "id": "01e40a1df131",
+     "src": "gnews_ru",
+     "src_name": "Google News RU",
+     "outlet": "GameGPU",
+     "group": "media_ru",
+     "weight": 40,
+     "alert": true,
+     "title": "Производительность сборки VIctory NVIDIA для GTA VI на ПК выросла более чем на 60%",
+     "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOMDB6WUdzTzB4cjhyUXl0Rkw4R3hWNFFEakxOdXFyXzYtWEMzN0l2aEM2QUp0NENBaHlUX2I4NDBJMm94czYxU2VBV0dmMEY5Qks1b1V2TXBNYjNsUnJkT2FXdFNTZTh4SlNqc2ZrRHRJVjc0cDJjMVlUMktPenZ1M1dYYUwtTUktdmVpUk1mMDJPMVZaU0d6ZmRJT2ZMc2g1dXptV0RSNGc5LXh5TTUxcQ?oc=5",
+     "ts": "2026-12-01T03:43:49Z",
+     "summary": ""
+    }
+   ],
+   "tags": [
+    "ПК",
+    "анонс"
+   ],
+   "score": 65,
+   "level": "PROBABLE",
+   "alerted": "dup",
+   "status": "new"
+  },
+  {
+   "id": "e6444b34beac",
+   "title": "GTA 6: The ultimate guide to making money fast in single-player mode",
+   "first_seen": "2026-12-01T05:30:59Z",
+   "updated": "2026-12-01T05:30:59Z",
+   "items": [
+    {
+     "id": "e6444b34beac",
+     "src": "gnews_en",
+     "src_name": "Google News EN",
+     "outlet": "Red Bull",
+     "group": "media",
+     "weight": 50,
+     "alert": true,
+     "title": "GTA 6: The ultimate guide to making money fast in single-player mode",
+     "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1tME5rdXhtSzYxTGNHYXFvVXI1QW9MQldQb092LXNLMHJZNHVIYXVpUTM0SDhZenNXLVZNeHBPVERPTDg0UWlfSmM4b3ZISndvRFhlTFNJOEtDZU5JQTd3eFBOQXdHLS1XREM4cExEMGpaaDZhSjlWTDZLdw?oc=5",
+     "ts": "2026-11-30T22:36:53Z",
+     "summary": ""
+    }
+   ],
+   "tags": [],
+   "score": 50,
+   "level": "PROBABLE",
+   "alerted": "",
+   "status": "new"
+  },
+  {
+   "id": "2dec8f114022",
+   "title": "OpEd: The GTA 6 controversy that wasn’t really about GTA 6",
+   "first_seen": "2026-12-01T05:30:59Z",
+   "updated": "2026-12-01T05:30:59Z",
+   "items": [
+    {
+     "id": "2dec8f114022",
+     "src": "gnews_en",
+     "src_name": "Google News EN",
+     "outlet": "Inquirer Technology",
+     "group": "media",
+     "weight": 50,
+     "alert": true,
+     "title": "OpEd: The GTA 6 controversy that wasn’t really about GTA 6",
+     "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNeGVTVEpRNmRiYklTYm9BSWJYaVY5VEc4Mk9tU3h5U25mS3VjdUZZRV9uZGNFQ1BBdXVvNGVMVW9BRmVyMEN4bjJ0anEtc0I2eTJPRVg2TmNBdVF5N3EwX0R4bjNqWThreUlZYUcwRmRLblpJdGVOVU4xWnA2Z3RjejhuNUlUQWZCVDZjY0FnWFFQeHBwdDlpcDhTbzJuWkZu0gGgAUFVX3lxTE14ZVNUSlE2ZGJiSVNib0FJYlhpVjlURzgyT21TeHlTbmZLdWN1RllFX25kY0VDUEF1dW80ZUxVb0FGZXIwQ3huMnRqcS1zQjZ5Mk9FWDZOY0F1UXk3cTBfRHhuM2pZOGt5SVlhRzBGZEtuWkl0ZU5VTjFacDZndGN6OG41SVRBZkJUNmNjQWdYUVB4cHB0OWlwOFNvMm5aRm4?oc=5",
+     "ts": "2026-12-01T05:25:10Z",
+     "summary": ""
+    }
+   ],
+   "tags": [],
+   "score": 50,
+   "level": "PROBABLE",
+   "alerted": "",
+   "status": "new"
+  },
+  {
+   "id": "f48714622b9b",
+   "title": "GTA 6 launch pushes live-service game attention below 50% for the first time since 2019",
+   "first_seen": "2026-12-01T05:30:59Z",
+   "updated": "2026-12-01T05:30:59Z",
+   "items": [
+    {
+     "id": "f48714622b9b",
+     "src": "gnews_en",
+     "src_name": "Google News EN",
+     "outlet": "TweakTown",
+     "group": "media",
+     "weight": 50,
+     "alert": true,
+     "title": "GTA 6 launch pushes live-service game attention below 50% for the first time since 2019",
+     "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNRWVvVTZBREpqa2NLRE9VQzY3OXJhbkhobkZaU0JnX2tpdW8ydGRXMFZGR3k4alJRYnRYcjBKQTBreHROdjcyMElJT2hUYjV1b3J2MzcxdkFYemduTHQ5eXFkaXQybG5aQUg5UGlXSU1KaVFvU2trRXNBeVhxSzFtV1JzWWxKTkhUa2VRU3ljNUFaRUVRcHF1cGd4OWFkTUYtZ0RpNEFOVWNXVmdEVEJKbXhhQWNuUWtDc1FjMVZlNTNMcEhZMHp0OUxLS1ZELXZ5Qkg3SkEyQU1sY0U?oc=5",
+     "ts": "2026-12-01T05:27:01Z",
+     "summary": ""
+    }
+   ],
+   "tags": [],
+   "score": 50,
+   "level": "PROBABLE",
+   "alerted": "",
    "status": "new"
   },
   {
@@ -566,45 +889,6 @@
      "title": "GTA 6: погибает ли Андреа и что с ней происходит в игре",
      "url": "https://news.google.com/rss/articles/CBMi_gJBVV95cUxPeG1IOGUzRGRjeGdQQWs1M1B6ZWxlWWc3clJlZXpwc1NuSVg1YlZsa1k2am9jQ0VTZFQzR3EtanVxYlBQY1RneXdmZldNU1lzbGJPNnpacVNqemNab0dWZXNyamJsdy1BUHU4Tmc2c3puZ1E3Vmd5dEpiQV9nV181OGM3end2U29zM0JWc3ZSWjNQRHZETUE1VjJ1aUhhamhuNDBRaGdFTkd5emdiWVZYenkzQkI0MzNzRDNsdnRYRG5pT0ViRU9vdGF4Wk1NVHNPM2s2LUEtX3NpVlF0aVFlNW0tZnFaQ2RxT1hWcnBJUkl1UXB5X28tTkhhd2FhaWtOdGthZUFrR0RrckEzRmFUQzV4VW5XSGYtdDhaTDB5VnRkVUczT2Z5alJ1TXZOYWpsbFJMS0VrYU5XN25GOEJjTnRCRFN4UXdTLXJScXI3a1Q3dkF6TGxXdG1hcXB2a0lfUHlmVVBfYmJaQnBJTkVadEVxUXdLUld6VEhVWEx3?oc=5",
      "ts": "2026-12-01T05:01:20Z",
-     "summary": ""
-    }
-   ],
-   "tags": [],
-   "score": 40,
-   "level": "PROBABLE",
-   "alerted": "",
-   "status": "new"
-  },
-  {
-   "id": "cadef8544d0e",
-   "title": "Поломанных PS5 и Xbox из‑за GTA 6 стало слишком много — Modyfikator89",
-   "first_seen": "2026-12-01T04:31:00Z",
-   "updated": "2026-12-01T05:20:44Z",
-   "items": [
-    {
-     "id": "cadef8544d0e",
-     "src": "gnews_ru",
-     "src_name": "Google News RU",
-     "outlet": "Клуб DNS",
-     "group": "media_ru",
-     "weight": 40,
-     "alert": true,
-     "title": "Поломанных PS5 и Xbox из‑за GTA 6 стало слишком много — Modyfikator89",
-     "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1yWE01YTh6WVFRM0Z5WjJ3OUx5blJVcnRXeDU5VEVxUlhuUzVFSHRGOXVIcTV4TS11RUwtZHZyeVlYemEwZ1RsVG5OV0RBUdIBrAFBVV95cUxQMGF4c2dhWDVkMVk0RE9iSDdGVUwySURjZXdNdy0tTHAyaE9HamZoNGsySWpFNkw5NDN4OEFoZEsxdDN6MzJiRm9aYVNrYmsyOHhTbEJiOXBFVG9LdkppV1FlSi1QMVZzenF6aDFxSFdWYUlaakRkdkpuQm91eWpUWlhZTW1jUldJbmIxTFBsNWVTVmVzWkZURGRiY3pMRUpGb01VTlk0SVBHakFv?oc=5",
-     "ts": "2026-12-01T03:36:26Z",
-     "summary": ""
-    },
-    {
-     "id": "d8076ca79b97",
-     "src": "gnews_ru",
-     "src_name": "Google News RU",
-     "outlet": "Клуб DNS",
-     "group": "media_ru",
-     "weight": 40,
-     "alert": true,
-     "title": "Поломанных PS5 и Xbox из‑за GTA 6 стало слишком много — Modyfikator89",
-     "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPOVRXZWYtejFNdzVNZUxsVnNZcmJaTkM5a2c3YlVPOHkxeFpoR29wblpWWWxCdURvYXZVR2dVUUZDSE9NYUdmWXhnMm5tOXdXU3dOR0F1R3hhYU9kLVY2M0pBcUJzeUNRVmJTNHBkd2FTbDY4UG1TNEJvSHdGM3BVV0F2QTRBcUJxNTJ4VDlZR1VaU21fb3htTVVyUTBpcjZkTmVwWU54ONIBrAFBVV95cUxQMGF4c2dhWDVkMVk0RE9iSDdGVUwySURjZXdNdy0tTHAyaE9HamZoNGsySWpFNkw5NDN4OEFoZEsxdDN6MzJiRm9aYVNrYmsyOHhTbEJiOXBFVG9LdkppV1FlSi1QMVZzenF6aDFxSFdWYUlaakRkdkpuQm91eWpUWlhZTW1jUldJbmIxTFBsNWVTVmVzWkZURGRiY3pMRUpGb01VTlk0SVBHakFv?oc=5",
-     "ts": "2026-12-01T03:36:26Z",
      "summary": ""
     }
    ],
@@ -924,97 +1208,6 @@
    "score": 50,
    "level": "PROBABLE",
    "alerted": "",
-   "status": "new"
-  },
-  {
-   "id": "8413b9e60a27",
-   "title": "GTA 6: Farm Fix Meth Lab | Illegal Operation Walkthrough & All Key Valuables",
-   "first_seen": "2026-11-30T22:40:53Z",
-   "updated": "2026-12-01T04:40:49Z",
-   "items": [
-    {
-     "id": "8413b9e60a27",
-     "src": "gnews_en",
-     "src_name": "Google News EN",
-     "outlet": "Mobalytics",
-     "group": "media",
-     "weight": 50,
-     "alert": true,
-     "title": "All Backroom Weed Front Robbery Key Valuables Locations - GTA 6",
-     "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQSi1Sc1dMUXFLRzkwVFZLMTdERHFvQUZQZ0Q5MHdBRHVGdWtXaTh6R1hxNURmdWFILVlJODVRaktkOXlvRFRhbnF2RURFSEVpT21JVWVaNTVEaDJSME5qWHNXRHVHQm9wTnJDQ1RNZkZwYTI5T3RkSWVkMnNTY0ZwaC1xRTBYOVBuRF8tcw?oc=5",
-     "ts": "2026-11-30T22:36:21Z",
-     "summary": ""
-    },
-    {
-     "id": "51000423e6c9",
-     "src": "gnews_en",
-     "src_name": "Google News EN",
-     "outlet": "Mobalytics",
-     "group": "media",
-     "weight": 50,
-     "alert": true,
-     "title": "All Cigar Import Front Robbery Key Valuables Locations - GTA 6",
-     "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPMGJKRmhVdzQ0MEZZbndHTTRMN2xEWWJzVW9zMHkza1VkcHRrZW1UQWdFRS1IaHg5aGt5MEJ3TTRxeVpIRDdpM2lVOFZ2Um5JdU03YWpRaGllN0pHR0R1cXkwb3diYXJtZzd3eUJnSTVXeTdVTHVQelhfXzVzR2hTQWd0ZVZtbUFucTNN?oc=5",
-     "ts": "2026-11-30T23:23:56Z",
-     "summary": ""
-    },
-    {
-     "id": "05ec1059196e",
-     "src": "gnews_en",
-     "src_name": "Google News EN",
-     "outlet": "Mobalytics",
-     "group": "media",
-     "weight": 50,
-     "alert": true,
-     "title": "All Farm Fix Meth Lab Robbery Key Valuables Locations - GTA 6",
-     "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNZHUxSmNfYWlCWEx6cF90STN4eU9raTVCZmx2NUE4cUZRb1N1OG5nVmFxMkF0dnVvWGt5N3hvc2tMMFFzRkN0TFZLYV9Xb21xN1FZWTJpLWk3VTdhZThIb01hTmR1bVZGVWhmS2hhVkNsaUg1LXRYRTdJYzF6Qk91TGZwajROSEdWYnc?oc=5",
-     "ts": "2026-12-01T01:42:23Z",
-     "summary": ""
-    },
-    {
-     "id": "b3f60333be80",
-     "src": "gnews_en",
-     "src_name": "Google News EN",
-     "outlet": "IGN",
-     "group": "media",
-     "weight": 70,
-     "alert": true,
-     "title": "GTA 6: Farm Fix Meth Lab | Illegal Operation Walkthrough & All Key Valuables",
-     "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNZDkwblpuVTd1SEdjdExjMnFpeUdxZ3hJbndFSWNwQmFPRXpYU0ZjVVRCWm42T2lhb1JiZTdGb1pIUFRqTGtKZ0pQSS1QbFduQ0xIc1VzZnBQUUhNRnpkMjBhekJoTVhZVTZQa3dDWkc2NjlsSlh4YnE0d0ZxRzd4UWIxMUt5OEtRbVFPeFdfeFBSdlNuQ0ZkdVFZczU1QXc?oc=5",
-     "ts": "2026-11-30T23:54:45Z",
-     "summary": ""
-    },
-    {
-     "id": "6967ab13a3a7",
-     "src": "gnews_en",
-     "src_name": "Google News EN",
-     "outlet": "Mobalytics",
-     "group": "media",
-     "weight": 50,
-     "alert": true,
-     "title": "All Illegal Sneaker Trade Robbery Key Valuables Locations - GTA 6",
-     "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPVktralpDVXduMzJRWjlIbXBWS01sbmJUa0d0a01YWFBzNnEyYWZrMG9ucU5taVpubS01OU1lSExIakJ0eExTUkZzWEZnTzE2c1NtaEh2SEZUOXk1ejVFSzE1MDdoT005NmtIN2EtMk9XTThzN1pDMjZSNWxzbzFwNGFlal9BRHN0RW9rUE5DMA?oc=5",
-     "ts": "2026-12-01T04:09:25Z",
-     "summary": ""
-    },
-    {
-     "id": "db3e455d1924",
-     "src": "gnews_en",
-     "src_name": "Google News EN",
-     "outlet": "Mobalytics",
-     "group": "media",
-     "weight": 50,
-     "alert": true,
-     "title": "All Irons Building Supply Robbery Key Valuables Locations - GTA 6",
-     "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNbHJqaTdwU2Y0QmVCcFNTbEs4UTNQTXRaRGY2aE9WcUFYbm1vdXlIQWc4ZzBjdE93V0ZYY1U4NXZEaVZ1ZHRNcG9YQi1BcFEyUGdua1FyekJsdGlHMV9FeHgtcUh6cVFvRUlxMm9lMEhxSHFLZHZIV3czcTlac2pPQVV0eHdfekZCWHhYRTQ2RQ?oc=5",
-     "ts": "2026-12-01T04:37:12Z",
-     "summary": ""
-    }
-   ],
-   "tags": [],
-   "score": 78,
-   "level": "PROBABLE",
-   "alerted": "late",
    "status": "new"
   },
   {
@@ -13506,56 +13699,6 @@
    "level": "PROBABLE",
    "alerted": "",
    "status": "new"
-  },
-  {
-   "id": "d02ac0ddeaf4",
-   "title": "GTA 6: All Randy’s Wish List car locations",
-   "first_seen": "2026-11-30T15:50:49Z",
-   "updated": "2026-11-30T16:01:11Z",
-   "items": [
-    {
-     "id": "d02ac0ddeaf4",
-     "src": "vgc",
-     "src_name": "VGC",
-     "outlet": "",
-     "group": "media",
-     "weight": 70,
-     "alert": true,
-     "title": "GTA 6: All Randy’s Wish List car locations",
-     "url": "https://www.videogameschronicle.com/guide/gta-6-randys-wish-list-car-locations/",
-     "ts": "2026-11-30T15:45:03Z",
-     "summary": "Where to find every car on Randy's Wish List in Grand Theft Auto 6"
-    },
-    {
-     "id": "3fbefbf4e3c5",
-     "src": "gnews_en",
-     "src_name": "Google News EN",
-     "outlet": "Video Games Chronicle",
-     "group": "media",
-     "weight": 70,
-     "alert": true,
-     "title": "GTA 6: All Randy’s Wish List car locations",
-     "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNMTM4MkotckN6dlZ5dUxSdHI0N21IWkNkd2NtU2ViZVJGYXVEYTY0RG9nR2ZaZWJJVzFuSkt2ZHh5WkxXd3VfR2gya2Z0R0pUODhGMmJwLVNTUDg1QXFhNGFiTG9vWWphYkplMGVZZ1E5MEJiM2NyczNFOGM0ZjFhWmtLbEZHUQ?oc=5",
-     "ts": "2026-11-30T15:45:03Z",
-     "summary": ""
-    }
-   ],
-   "tags": [],
-   "score": 78,
-   "level": "PROBABLE",
-   "alerted": "yellow",
-   "status": "new",
-   "ai": {
-    "title_ru": "🔧 Где найти все машины из списка Рэнди в GTA 6",
-    "summary": "По данным VGC, опубликован гайд со всеми локациями машин из списка Рэнди в GTA 6. В материале показано, где искать каждый автомобиль для коллекции.",
-    "idea": "Короткий маршрут: старт — метка на карте — быстрый заезд к машине. Зрителю важно сэкономить время и не кататься вслепую.",
-    "hook": "Все машины Рэнди за 40 секунд — показываю точные точки на карте.",
-    "stars": 3,
-    "scale": 5,
-    "model": "GigaChat-3-Ultra",
-    "at": "2026-11-30T15:50:55Z"
-   },
-   "msg_id": 2640
   },
   {
    "id": "97ab199aa966",
@@ -125791,91 +125934,11 @@
    "level": "PROBABLE",
    "alerted": "",
    "status": "new"
-  },
-  {
-   "id": "1d91648f2d56",
-   "title": "Rob Run не сдаёт позиции. Бесплатная альтернатива GTA VI остаётся одной из самых прибыльных в Steam",
-   "first_seen": "2026-11-24T05:40:47Z",
-   "updated": "2026-11-24T05:40:47Z",
-   "items": [
-    {
-     "id": "1d91648f2d56",
-     "src": "gnews_ru",
-     "src_name": "Google News RU",
-     "outlet": "iXBT.games",
-     "group": "media_ru",
-     "weight": 45,
-     "alert": true,
-     "title": "Rob Run не сдаёт позиции. Бесплатная альтернатива GTA VI остаётся одной из самых прибыльных в Steam",
-     "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNYjd2WloxUUNMVUpxUDYybVJOZmo3OU5HQmQ3VGJOYU1Bdl9GM2xSdEt0VVR5bWlQX2Q4emJpNm00dlpxWGtzTFM3QzRQZFB1dkF0bUtXNHlRbWxtLWh2WW1VTUJUXzZhaFJTM1NEdUJNRHZHUU9zcTNacjRCU3pKcUI3WVkya1l3TldWLTZWTWF2Y2Qzbm1kTC00T3lvaEZPdk1uYWZraktyaF80ajZvMEhYRnNobXpzY1V6LW1MVDIxb09lMWREZmFpRnp0ZUlBLU5fb9IB2gFBVV95cUxQVkl4LWowY1BwZmtVaVMza3l5QTVmamozTVVPZTFHYThWTGNpdVJqU1VHaXh5ODRRMGp5U0NBUHZDWk5FdWtvU1dHdlA0cDV4RDE4eXpqYk16UGg3TEVnM0dKcnlRakJOQkUzbElMREEtRzZJbVlmRmZCQU1SYXJGX2ZqbVFKVDlPNEZ4UWg0U05WeFRBMzdZNXcxTnpjU3lNN3FNeWhaZDg3Tm0wQXlRRjlzUlk4ZGxoSUJEbEN5NkRZM0RNbHluTTNISExzSXlZMk14UXI0eFRyZw?oc=5",
-     "ts": "2026-11-24T04:17:00Z",
-     "summary": ""
-    }
-   ],
-   "tags": [
-    "ПК"
-   ],
-   "score": 60,
-   "level": "PROBABLE",
-   "alerted": "dup",
-   "status": "new"
-  },
-  {
-   "id": "385b5be84a04",
-   "title": "Cybercriminals use GTA 6 as bait to drain victims' digital accounts",
-   "first_seen": "2026-11-24T05:40:47Z",
-   "updated": "2026-11-24T05:40:47Z",
-   "items": [
-    {
-     "id": "385b5be84a04",
-     "src": "gnews_en",
-     "src_name": "Google News EN",
-     "outlet": "Escudo Digital",
-     "group": "media",
-     "weight": 50,
-     "alert": true,
-     "title": "Cybercriminals use GTA 6 as bait to drain victims' digital accounts",
-     "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOV3NHLXZjdXFGbm1hV1JoX0wwNEhEb2JjN1M3TFgtV1dBX1Njb3U4R2twblJkdk9PQlc5WENnQVpOUEpEZjljU0JRZFlIY0o5cmUwVEl1WklmMHluSTEzRGlkM0xObDNzNzRJTld5OEhrWU85clZNUDBkTnlqWmo5Y0k5VjZJZzdsUEpuNWIyd2ZQNEZBY3ItQy1Gc05NU000RzlTMnNJZm1iVjc3azl3cFNJWlRBaW1KNGc?oc=5",
-     "ts": "2026-11-24T05:10:02Z",
-     "summary": ""
-    }
-   ],
-   "tags": [],
-   "score": 50,
-   "level": "PROBABLE",
-   "alerted": "",
-   "status": "new"
-  },
-  {
-   "id": "c78959657095",
-   "title": "After Leonid's closure, Rockstar Games' XCL project for GTA VI was hit.",
-   "first_seen": "2026-11-24T05:40:47Z",
-   "updated": "2026-11-24T05:40:47Z",
-   "items": [
-    {
-     "id": "c78959657095",
-     "src": "gnews_en",
-     "src_name": "Google News EN",
-     "outlet": "GameGPU",
-     "group": "media",
-     "weight": 50,
-     "alert": true,
-     "title": "After Leonid's closure, Rockstar Games' XCL project for GTA VI was hit.",
-     "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOdEtpZjhPWDMwa1VUUllqbHhnMkV0cDhTZmtpaWZTay1ManNaaTYxSjNlbXg1ZGpYZDVQUDZDSjZyaE9rc2tFMkpTVEFsb2hoWGVHMzVfM2cyZ0ZiVTlmT05vTW1PUTIyNjBEd0l1LXdlRFpBNkZZbk1UMEpnTDVXVEFXZnc1SUV4LXIzbnBtRW5zQ1pkRWZ5TXl3QjhIcUhoeFNDUEZoNzBhMVZNekNHMWpBeGtDWnRj?oc=5",
-     "ts": "2026-11-24T05:35:43Z",
-     "summary": ""
-    }
-   ],
-   "tags": [],
-   "score": 50,
-   "level": "PROBABLE",
-   "alerted": "",
-   "status": "new"
   }
  ],
  "meta": {
   "started": "2026-10-14T06:27:48Z",
-  "last_run": "2026-12-01T05:30:59Z",
+  "last_run": "2026-12-01T05:40:50Z",
   "last_log": [
    "rockstar_site: 0/2",
    "gnews_en: 98/100",
