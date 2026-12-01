@@ -1,6 +1,82 @@
 {
  "stories": [
   {
+   "id": "b8f6789839a8",
+   "title": "93% of organic GTA 6 posts on Meta were about the game or its memes, 82% of ads used it as a marketing hook",
+   "first_seen": "2026-12-01T08:10:50Z",
+   "updated": "2026-12-01T10:31:04Z",
+   "items": [
+    {
+     "id": "b8f6789839a8",
+     "src": "gnews_en",
+     "src_name": "Google News EN",
+     "outlet": "EIN News",
+     "group": "media",
+     "weight": 50,
+     "alert": true,
+     "title": "93% of organic GTA 6 posts on Meta were about the game or its memes, 82% of ads used it as a marketing hook",
+     "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQNEo1ZGw1R3JBOUZaeFdjb0tjaUpjbjAxbkNGakFpU3VDN0hVbFRJLWJGUWhWb2tDRlYyQk9XRHpkUGU0Zk1sYU1nNGNIcnc0SjU1dlNOemZwYlFSejhQejRlQTZmTGFNN1dzZExmdEs5LUJUU2lLd0ljM1dUQnk2QWlaRHM0R1VtLWN3OFEzNklYTGJaOV9vWldSNHZabGtZbzNsUzFIbXpkc19rc2d6RXIzT1N1LUlwaVhtYzJaVjZyOGVja2phQThEc1ZJS1lNT0Q0TjNJV01mX1pFSGJj?oc=5",
+     "ts": "2026-12-01T07:57:00Z",
+     "summary": ""
+    },
+    {
+     "id": "b1005f121c8d",
+     "src": "gnews_en",
+     "src_name": "Google News EN",
+     "outlet": "The National Law Review",
+     "group": "media",
+     "weight": 50,
+     "alert": true,
+     "title": "93% of organic GTA 6 posts on Meta were about the game or its memes, 82% of ads used it as a marketing hook",
+     "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQZXNsanRoSkQ5aGQtakI5M0RyZmd5d1NOOGxJNWJDZVhjUnZtMF9aMXBjdjdZSUV2SGUtSGtNa2c3R0V6RFFyek56OGZmN1AtMjdSRzJETUFTQk45LTRKU0d1YzVudVU1UmdzWkNKSVppYVlTWnNrRjlrNTVETzIwTjJON09CZUtFZHZ1Y3VPOUxnSGExelZUVEpwYkJWd0NYaklTcVZFTEJ4ejMwRjMxZA?oc=5",
+     "ts": "2026-12-01T09:13:10Z",
+     "summary": ""
+    }
+   ],
+   "tags": [],
+   "score": 58,
+   "level": "PROBABLE",
+   "alerted": "yellow",
+   "status": "new",
+   "ai": {
+    "title_ru": "GTA 6 в соцсетях: 93% постов — игра или мемы",
+    "summary": "По данным EIN News и The National Law Review, 93% органических постов о GTA 6 на Meta посвящены игре или мемам, а 82% рекламы используют её как маркетинговый крючок.",
+    "idea": "Короткий разбор цифр: сколько постов — мемы, сколько рекламы — с GTA 6. Зрителю интересно увидеть масштаб хайпа в цифрах.",
+    "hook": "93% постов о GTA 6 на Meta — это игра и мемы. Смотри цифры.",
+    "stars": 3,
+    "scale": 5,
+    "model": "GigaChat-3-Ultra",
+    "at": "2026-12-01T10:31:09Z"
+   },
+   "msg_id": 2702
+  },
+  {
+   "id": "48dc978f4116",
+   "title": "В титрах GTA 6 нашли намек на L.A. Noire 2",
+   "first_seen": "2026-12-01T10:31:04Z",
+   "updated": "2026-12-01T10:31:04Z",
+   "items": [
+    {
+     "id": "48dc978f4116",
+     "src": "gnews_ru",
+     "src_name": "Google News RU",
+     "outlet": "VK Play",
+     "group": "media_ru",
+     "weight": 40,
+     "alert": true,
+     "title": "В титрах GTA 6 нашли намек на L.A. Noire 2",
+     "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBJdmZBTUhpNkhHSjFUb0VKTkNKdnFnX3YteVhwTEVKdzdaaUpvQWtySDNiMXU0Z210dnVTbTJpelFrN2QtSUM0cnZFUFJPcmYzLWFzbUJPdTV4bzc0YjFlTy1lNUI3VWxLV2VnLWRvM2F0dV9IMGl4ckgwa1g?oc=5",
+     "ts": "2026-12-01T09:47:33Z",
+     "summary": ""
+    }
+   ],
+   "tags": [],
+   "score": 40,
+   "level": "PROBABLE",
+   "alerted": "",
+   "status": "new"
+  },
+  {
    "id": "66dfd8e284e2",
    "title": "GTA 6: от лодки Джейсона до задания Кирка — как найти Skunk Ape",
    "first_seen": "2026-12-01T10:20:50Z",
@@ -2436,32 +2512,6 @@
      "title": "Justice at Mia Mao: A Paris Night for GTA VI Music",
      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNLUxsVUE4NS1iMW1xeGp5NnBUZEs4ZUpEX3Jaa1dZZEZTdzdwRzlUMGV4SndreXd1aDFjTG4xTlpIZlN1V1VZMlJtTHJ3MDVyME1zTlJaQlF4cVQwcjFrWE9ydmk4SEgxdEtWclA5eXpvUFZjOXZJNHV0RkNNX2FFR1phb0tjTjBoNUZzdV84aVpROVYxcW82Q3Y0blRhMnRVamEwNkhnOURXdUNtYVlEU1lQOXB2VEU?oc=5",
      "ts": "2026-12-01T06:17:20Z",
-     "summary": ""
-    }
-   ],
-   "tags": [],
-   "score": 50,
-   "level": "PROBABLE",
-   "alerted": "",
-   "status": "new"
-  },
-  {
-   "id": "b8f6789839a8",
-   "title": "93% of organic GTA 6 posts on Meta were about the game or its memes, 82% of ads used it as a marketing hook",
-   "first_seen": "2026-12-01T08:10:50Z",
-   "updated": "2026-12-01T08:10:50Z",
-   "items": [
-    {
-     "id": "b8f6789839a8",
-     "src": "gnews_en",
-     "src_name": "Google News EN",
-     "outlet": "EIN News",
-     "group": "media",
-     "weight": 50,
-     "alert": true,
-     "title": "93% of organic GTA 6 posts on Meta were about the game or its memes, 82% of ads used it as a marketing hook",
-     "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQNEo1ZGw1R3JBOUZaeFdjb0tjaUpjbjAxbkNGakFpU3VDN0hVbFRJLWJGUWhWb2tDRlYyQk9XRHpkUGU0Zk1sYU1nNGNIcnc0SjU1dlNOemZwYlFSejhQejRlQTZmTGFNN1dzZExmdEs5LUJUU2lLd0ljM1dUQnk2QWlaRHM0R1VtLWN3OFEzNklYTGJaOV9vWldSNHZabGtZbzNsUzFIbXpkc19rc2d6RXIzT1N1LUlwaVhtYzJaVjZyOGVja2phQThEc1ZJS1lNT0Q0TjNJV01mX1pFSGJj?oc=5",
-     "ts": "2026-12-01T07:57:00Z",
      "summary": ""
     }
    ],
@@ -125076,416 +125126,11 @@
    "level": "PROBABLE",
    "alerted": "",
    "status": "new"
-  },
-  {
-   "id": "1da8dbf22829",
-   "title": "More than 39 million people have played GTA 6 on PlayStation alone, Sony says, as the game breaks all-time player numbers on the platform",
-   "first_seen": "2026-11-24T10:10:55Z",
-   "updated": "2026-11-24T10:29:07Z",
-   "items": [
-    {
-     "id": "1da8dbf22829",
-     "src": "eurogamer",
-     "src_name": "Eurogamer",
-     "outlet": "",
-     "group": "media",
-     "weight": 70,
-     "alert": true,
-     "title": "More than 39 million people have played GTA 6 on PlayStation alone, Sony says, as the game breaks all-time player numbers on the platform",
-     "url": "https://www.eurogamer.net/more-than-39-million-people-have-played-gta-6-on-playstation-alone-sony-says-as-the-game-breaks-all-time-player-numbers-on-the-platform",
-     "ts": "2026-11-24T10:08:20Z",
-     "summary": "Sony's revealed staggering statistics relating to the popularity of Grand Theft Auto on PlayStation 5, not least that more than 39 million unique people have played the game there. That's more than the official GTA 6 day-one sales tally of 32.5m copies across all platforms. Read more"
-    },
-    {
-     "id": "9e282daf4123",
-     "src": "gnews_en",
-     "src_name": "Google News EN",
-     "outlet": "Eurogamer.net",
-     "group": "media",
-     "weight": 50,
-     "alert": true,
-     "title": "More than 39 million people have played GTA 6 on PlayStation alone, Sony says, as the game breaks all-time player numbers on the platform",
-     "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxPTHNCVHViblJxSW1pOXV6bUl4U2lmb2RUemk2N0FNWmhWNHhISUNIU0l1LXNkeFZjekYzd25MQnpvU3BYM3hZMEM1RGdLckVWWU5sWmNmdGNtS29UUjZranhSSGQ4My1MOGgwQ0xuZ1FzX2NEdGxjQXZidmhxeGxOV0ZEVDd6Y2tQNEFBNTY0NUVxdDAtV0RNcE1RR3EzWXp0RVl0alVSS2FUSzhSVk4xelZvcUl3MlNCdnVaSldOUmlSYTl2SkVJQWNqOFU2dmJyZ1JTU3FNTHRpZ0VMSmF4azM0U00zcXlrdlI1c2hYc3NRUFE?oc=5",
-     "ts": "2026-11-24T10:08:20Z",
-     "summary": ""
-    }
-   ],
-   "tags": [
-    "анонс"
-   ],
-   "score": 93,
-   "level": "PROBABLE",
-   "alerted": "dup",
-   "status": "new"
-  },
-  {
-   "id": "6b1dd9bf907b",
-   "title": "GTA 6: How to make money fast in Chapter 2",
-   "first_seen": "2026-11-23T21:31:07Z",
-   "updated": "2026-11-24T10:29:07Z",
-   "items": [
-    {
-     "id": "6b1dd9bf907b",
-     "src": "gnews_en",
-     "src_name": "Google News EN",
-     "outlet": "Rock Paper Shotgun",
-     "group": "media",
-     "weight": 50,
-     "alert": true,
-     "title": "GTA 6: How to make money fast in Chapter 2",
-     "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5WRHhudU1SSW1qbGdlM3VwNE9aSjd0Y09vQlgyaFF0RXk1enJ6Rmlhcmd2RVY4eGVQMXU0UmhHNE05Wl92Q2dId2F3RU1TSVlNc2RPX1huUy1EX0NHWXF4UTE5Q2xJTFNfcU5NdFJzdzV4aWxaX3Yxcg?oc=5",
-     "ts": "2026-11-23T21:14:00Z",
-     "summary": ""
-    },
-    {
-     "id": "1c76bd8d4309",
-     "src": "gnews_en",
-     "src_name": "Google News EN",
-     "outlet": "Sortir à Paris",
-     "group": "media",
-     "weight": 50,
-     "alert": true,
-     "title": "GTA 6: How to Make Money Fast?",
-     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPVGRQQ1JZMjhvbTBOZ01sNXpraHp4VUd0YlNYdDFGQmt2alNiSHhacWMwdGNyRi1DX0o3MHVBaHIzWnpJcDFKQ3JOZmVqR1o5VDVQWmdnU3BxdXgyalhScXBIRjQtVlZUSmV1M1Z4UlJ1aFVYN2p1ZHFjdFJaWkRJa21feG4ya19MdnpqOFdBb19DUHhoVWhnUTQ0SldQSXNOUXZ4QXZn?oc=5",
-     "ts": "2026-11-24T09:26:18Z",
-     "summary": ""
-    }
-   ],
-   "tags": [],
-   "score": 58,
-   "level": "PROBABLE",
-   "alerted": "late",
-   "status": "new"
-  },
-  {
-   "id": "98feb0e603de",
-   "title": "UK Grand Theft Auto VI hacker gets 7-year sentence",
-   "first_seen": "2026-11-23T17:40:56Z",
-   "updated": "2026-11-24T10:29:07Z",
-   "items": [
-    {
-     "id": "98feb0e603de",
-     "src": "gnews_en",
-     "src_name": "Google News EN",
-     "outlet": "South China Morning Post",
-     "group": "media",
-     "weight": 50,
-     "alert": true,
-     "title": "UK Grand Theft Auto VI hacker gets 7-year sentence",
-     "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQMUFIX2xiV2xKNmYwcXBjR3VObjNTcklJQWZWM3VDWmVUUEFCNTN0ZGdMR28tYzNFQ05SSlg1eGR0QWtYeTlueWo3NDkzVGZiTlVYdnlMa0xZTGtraHJrQjRkcGhhTkdIVnJUalRGQVVSelBwZ2Jma0NlWjVNN3p2RnpKWGN6ekxiXzNuOFBiNWdFcURXZnJDWlhLNW5Xby00T283VlFOVWfSAagBQVVfeXFMTjBrUndxamQ3dGV1X3BTQ3lCcGgwNW5FMHAxTGhQTUY1UzB0dUdIdWNMaE5NR3VNZHpPOEVKOU0zelRuQVBIWHRqcUhMcExVQnRfYXVadjkta3pRQ1VmdkREWlhYYllVaDMzMWEzcTl2S1VDM2QzNFJVc19pTkFQMktDWG9oUlhDUDk1c0t6eWdTZGR4NVhTOVRwWlBaY3JuSFNUWEV5cEYz?oc=5",
-     "ts": "2026-11-23T17:26:00Z",
-     "summary": ""
-    },
-    {
-     "id": "f2d8546c25bd",
-     "src": "gnews_en",
-     "src_name": "Google News EN",
-     "outlet": "Tech Xplore",
-     "group": "media",
-     "weight": 50,
-     "alert": true,
-     "title": "UK 'Grand Theft Auto VI' hacker gets 7-year sentence",
-     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBNUkpmUVNXWTUwY0sxLThla2tVTWg0cmx2LWxhUXVNc3g3dXFrdzFiNmZpa21UMXpmblVKRnZ6M29xZzY0Zm5FeUM1YUQ4Mm1mRVRhTV95b3hTcE5BNzFfNFJpa3gzTE5UVnI4SWxCbUM?oc=5",
-     "ts": "2026-11-24T10:01:11Z",
-     "summary": ""
-    }
-   ],
-   "tags": [],
-   "score": 58,
-   "level": "PROBABLE",
-   "alerted": "late",
-   "status": "new"
-  },
-  {
-   "id": "155fd16a67c0",
-   "title": "'Dealer's Choice' mission choices and outcomes in GTA 6",
-   "first_seen": "2026-11-24T10:29:07Z",
-   "updated": "2026-11-24T10:29:07Z",
-   "items": [
-    {
-     "id": "155fd16a67c0",
-     "src": "gnews_en",
-     "src_name": "Google News EN",
-     "outlet": "Polygon.com",
-     "group": "media",
-     "weight": 50,
-     "alert": true,
-     "title": "'Dealer's Choice' mission choices and outcomes in GTA 6",
-     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE84SEt5VlFDS1lsTjZBSnJhQ0kxajRPWTVYWDJwc1d5NGJjazI5RkJNVTNGdHZqSW1ZT1QzQTEtSVk4anpxRHgxRDZlNUtQY0lzSWtxbEdESzVrZHJBNVdJRS16TS05YTdEdXdtOV9jZXdSdw?oc=5",
-     "ts": "2026-11-23T20:57:33Z",
-     "summary": ""
-    }
-   ],
-   "tags": [],
-   "score": 50,
-   "level": "PROBABLE",
-   "alerted": "",
-   "status": "new"
-  },
-  {
-   "id": "69a63d64b27d",
-   "title": "GTA 6 just gave PS5 its biggest single-day surge of new consoles since 2020",
-   "first_seen": "2026-11-24T10:29:07Z",
-   "updated": "2026-11-24T10:29:07Z",
-   "items": [
-    {
-     "id": "69a63d64b27d",
-     "src": "gnews_en",
-     "src_name": "Google News EN",
-     "outlet": "Notebookcheck",
-     "group": "media",
-     "weight": 50,
-     "alert": true,
-     "title": "GTA 6 just gave PS5 its biggest single-day surge of new consoles since 2020",
-     "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPT19DVzQ2LW5jSFVZRm0zN3BwV2FYTklRQTRRMnpwN2d2RFQ1R2psNi1JSTl6RzdPazYyeTQxejZvZUNpeXR2cDVsMzROLVRNNnY3ZmViTUI1Y1VYaGNXNGM2enFGb2s2UFdrUnNtZGlHbVdEM3k0T3VWems3QndWYk13c0dTUHdmYTl0ZkxZa01EelVaZ2pDWWcwVlhRcS1KUWlPaDVsYTJacllGRk9tUW9oQ1haYk5xa201bA?oc=5",
-     "ts": "2026-11-24T09:51:24Z",
-     "summary": ""
-    }
-   ],
-   "tags": [],
-   "score": 50,
-   "level": "PROBABLE",
-   "alerted": "",
-   "status": "new"
-  },
-  {
-   "id": "129c8759149b",
-   "title": "GTA VI players have found an NPC who just WON'T go down. They're calling him the \"Terminator,\" and taking him out comes with a surprisingly big cash reward. Writer: Julie",
-   "first_seen": "2026-11-24T10:29:07Z",
-   "updated": "2026-11-24T10:29:07Z",
-   "items": [
-    {
-     "id": "129c8759149b",
-     "src": "gnews_en",
-     "src_name": "Google News EN",
-     "outlet": "X",
-     "group": "media",
-     "weight": 50,
-     "alert": true,
-     "title": "GTA VI players have found an NPC who just WON'T go down. They're calling him the \"Terminator,\" and taking him out comes with a surprisingly big cash reward. Writer: Julie",
-     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9yX2RXN0U0NjZKUlpReWNnTVVpWDNPYUJ5WWtadjBKNDFBN1ppWU4xbnAxc2p6a1ZXeUJraXVzRU1VOGJfRXBjY01STGtzNGZEbk1BYmRWV1o4Mm96ZWpVdWVHNkN3WUlRamxIbg?oc=5",
-     "ts": "2026-11-24T09:52:16Z",
-     "summary": ""
-    }
-   ],
-   "tags": [],
-   "score": 50,
-   "level": "PROBABLE",
-   "alerted": "",
-   "status": "new"
-  },
-  {
-   "id": "8d2f33c23b7f",
-   "title": "Аналитик Дэвид Гибсон повысил прогноз продаж GTA VI до 60 млн за квартал",
-   "first_seen": "2026-11-24T10:29:07Z",
-   "updated": "2026-11-24T10:29:07Z",
-   "items": [
-    {
-     "id": "8d2f33c23b7f",
-     "src": "gnews_ru",
-     "src_name": "Google News RU",
-     "outlet": "Techora.ru",
-     "group": "media_ru",
-     "weight": 40,
-     "alert": true,
-     "title": "Аналитик Дэвид Гибсон повысил прогноз продаж GTA VI до 60 млн за квартал",
-     "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNaE9WR1RuN1ZmcHZXY01HVnBzUWtqZ2JodGwwUU9GNHpVTHQzX3pPLVQxRVNkOGc3WHF1Ul96RElwQTFmQzBTaU9XVnV0enNrWjVpMmlTX21yWEtNZmRXQkdidHhxRUNxRU4tNzdZaVFfakV2aEFZOVppNlBVY3Y2WUJwLV9vdFk?oc=5",
-     "ts": "2026-11-24T10:16:20Z",
-     "summary": ""
-    }
-   ],
-   "tags": [],
-   "score": 40,
-   "level": "PROBABLE",
-   "alerted": "",
-   "status": "new"
-  },
-  {
-   "id": "4b65daffb720",
-   "title": "GTA 6 Wasted or Busted: What You Lose, Including Your Pocket Cash",
-   "first_seen": "2026-11-24T10:20:58Z",
-   "updated": "2026-11-24T10:20:58Z",
-   "items": [
-    {
-     "id": "4b65daffb720",
-     "src": "gnews_en",
-     "src_name": "Google News EN",
-     "outlet": "eGamers.io",
-     "group": "media",
-     "weight": 50,
-     "alert": true,
-     "title": "GTA 6 Wasted or Busted: What You Lose, Including Your Pocket Cash",
-     "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNSFdwdTJ3RU1uSGE4X3VMUlByNVRRbW9Qang1bnpGRURMYUdUY1JnOXE2UENvaFU1NmtvZ283RkhJOEFTTGlBV01VeGdGdXlPcjZMYUFURDd4dEhfbFh3YU1nbkhUQUk0YzU1V29YMTRVcWVXU3RoaS1KQXdKb1J2ZXphS05zRVJYVVFZ?oc=5",
-     "ts": "2026-11-24T10:11:49Z",
-     "summary": ""
-    }
-   ],
-   "tags": [],
-   "score": 50,
-   "level": "PROBABLE",
-   "alerted": "",
-   "status": "new"
-  },
-  {
-   "id": "887d6c7058de",
-   "title": "UK Charts: No Disc, No Problem - GTA 6 Shoves Zelda Further Down The Ranking",
-   "first_seen": "2026-11-24T10:20:58Z",
-   "updated": "2026-11-24T10:20:58Z",
-   "items": [
-    {
-     "id": "887d6c7058de",
-     "src": "gnews_en",
-     "src_name": "Google News EN",
-     "outlet": "Nintendo Life",
-     "group": "media",
-     "weight": 50,
-     "alert": true,
-     "title": "UK Charts: No Disc, No Problem - GTA 6 Shoves Zelda Further Down The Ranking",
-     "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOeU9JYlBlZUZlNUxSR2F2S1Q2ck1heUtIT3dxZUJtNmFOZ3BFTGpwaUtrV0g0VjNwWTJrcEsycEoyTGV2NEg5NmJOckhqaWJHYlJKeFRERjl6QVViTE9tX0NTVTVrOTZXa0hscnRlalIxTFQyWXVTNVB4cjZjNjMtdTd6cm1YZnN0TUFDYkZpUHR1MG5CMTR4dzZ3TVdvTXNWN0dLZXJJMlowWEYxQThTNDJnNjc?oc=5",
-     "ts": "2026-11-24T10:15:00Z",
-     "summary": ""
-    }
-   ],
-   "tags": [],
-   "score": 50,
-   "level": "PROBABLE",
-   "alerted": "",
-   "status": "new"
-  },
-  {
-   "id": "9757a215b741",
-   "title": "Вместо GTA 6 — развитие себя: новосибирцам посоветовали не тратить деньги на игры, а вложить их в себя",
-   "first_seen": "2026-11-24T10:20:58Z",
-   "updated": "2026-11-24T10:20:58Z",
-   "items": [
-    {
-     "id": "9757a215b741",
-     "src": "gnews_ru",
-     "src_name": "Google News RU",
-     "outlet": "Om1 Новосибирск",
-     "group": "media_ru",
-     "weight": 40,
-     "alert": true,
-     "title": "Вместо GTA 6 — развитие себя: новосибирцам посоветовали не тратить деньги на игры, а вложить их в себя",
-     "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNYUJsN3VnS1VBd1pDR0lVeDZuYVVPMzFzQ2VkS0p1ZWdzV3pYSGxxc2VHY0ZfN3lHNVlBM2RSU0ZLb2dNLWcwMDc2M2JRRDZiWmtSQ1pfYmYxVzgyWWNIOUFDcE5wc0I2a1ZUQW91Z3diNlNSdXFFNzVmMXd6SVVxbEVRbDJocWZmRDJsaC1tTTVoeFBnb0hJN1M1dUNSMHFJZzBrVE5nOEdOR0ZPSmtsY29XdlJtLS1aSGhNS1dueVJQUGV3cTBsWlZuWUtJQWhGZGxfNmtlak5ScGlNM2c?oc=5",
-     "ts": "2026-11-24T10:15:00Z",
-     "summary": ""
-    }
-   ],
-   "tags": [],
-   "score": 40,
-   "level": "PROBABLE",
-   "alerted": "",
-   "status": "new"
-  },
-  {
-   "id": "cbf2d25134fe",
-   "title": "Геймер взломал GTA 6. Вот что с ним сделали власти",
-   "first_seen": "2026-11-24T10:20:57Z",
-   "updated": "2026-11-24T10:20:57Z",
-   "items": [
-    {
-     "id": "cbf2d25134fe",
-     "src": "gnews_ru",
-     "src_name": "Google News RU",
-     "outlet": "iGuides.ru",
-     "group": "media_ru",
-     "weight": 40,
-     "alert": true,
-     "title": "Геймер взломал GTA 6. Вот что с ним сделали власти",
-     "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQeUtVSFFLaVJ5TnpNcGE4RkY4cmxpYmlfUEpETzMxMGFWWjlUeEdQdzgzVlN5cmdmRzNXSkctRjE1UEswLVM3MHg5bHp6anJRVUNNMzA2Uk8wLWl1enRxa0llZDhIS1IyWl84N1lNUWZMeWhBc1BVdUV2dktNTkNvRkoyaWVzYUpxSjVYbmdR?oc=5",
-     "ts": "2026-11-24T08:30:00Z",
-     "summary": ""
-    }
-   ],
-   "tags": [],
-   "score": 40,
-   "level": "PROBABLE",
-   "alerted": "",
-   "status": "new"
-  },
-  {
-   "id": "3954218da21b",
-   "title": "GTA 6 gets surprise PlayStation Plus perk that lets you play without a PS5",
-   "first_seen": "2026-11-24T10:20:57Z",
-   "updated": "2026-11-24T10:20:57Z",
-   "items": [
-    {
-     "id": "3954218da21b",
-     "src": "gnews_en",
-     "src_name": "Google News EN",
-     "outlet": "GAMINGbible",
-     "group": "media",
-     "weight": 50,
-     "alert": true,
-     "title": "GTA 6 gets surprise PlayStation Plus perk that lets you play without a PS5",
-     "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOYXVQcWgtQXh2MEpBZ25EaUozLWt3VWl1c21ZMXBxbGNyNGhza29Ibm9pci04MGR6c0RIMmcyZjM3Rm4weUtMV2JIVE95VXdwdVlDcWFZNndKcDZuVEVnbmF1dkpCZHhkX1IzMnFPbUhUU3FpTGI1ZEVYNlN1enphcWtFUW1IWXdMVmRkcFBtYmtmZE1GRlZNc3U3ek1lenUwR0ZsdjRRTzVCcV9LMkkyTA?oc=5",
-     "ts": "2026-11-24T10:04:41Z",
-     "summary": ""
-    }
-   ],
-   "tags": [],
-   "score": 50,
-   "level": "PROBABLE",
-   "alerted": "",
-   "status": "new"
-  },
-  {
-   "id": "5d5661fcfd30",
-   "title": "GTA VI Review: The Best Stories Begin With a Wrong Turn",
-   "first_seen": "2026-11-24T10:20:57Z",
-   "updated": "2026-11-24T10:20:57Z",
-   "items": [
-    {
-     "id": "5d5661fcfd30",
-     "src": "gnews_en",
-     "src_name": "Google News EN",
-     "outlet": "WIRED Middle East",
-     "group": "media",
-     "weight": 50,
-     "alert": true,
-     "title": "GTA VI Review: The Best Stories Begin With a Wrong Turn",
-     "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOVks2LTRFRkE3ZXJpUTZSSy1hT2ZUVmtseDhkTlVmYzVha3VXYUw2ekFnbnNRanNlR19lNXp3NE1HYU1tck8wdTZocWxaUDJPZndfcFNkVGMwU2lIVTRIZHE2MnQtYWw0WEVjclhpYVhqcVlOYWFhZEpncl8tYnU5UGRzN2M2TVZo?oc=5",
-     "ts": "2026-11-24T10:07:30Z",
-     "summary": ""
-    }
-   ],
-   "tags": [],
-   "score": 50,
-   "level": "PROBABLE",
-   "alerted": "",
-   "status": "new"
-  },
-  {
-   "id": "f9c4cec71ff8",
-   "title": "Grand Theft Auto 6 fans spot north Florida landmarks in video game",
-   "first_seen": "2026-11-24T10:20:57Z",
-   "updated": "2026-11-24T10:20:57Z",
-   "items": [
-    {
-     "id": "f9c4cec71ff8",
-     "src": "gnews_en",
-     "src_name": "Google News EN",
-     "outlet": "Tallahassee Democrat",
-     "group": "media",
-     "weight": 50,
-     "alert": true,
-     "title": "Grand Theft Auto 6 fans spot north Florida landmarks in video game",
-     "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPVDBDVDRXZTVoS0NoVmhDOTB0VXBoTWNOZV9IN29aMkNvWnp3T21pN2xNSENoc2NQX0hYaU90MXdrZ29HUko5dzh6ZUtqV3FLZmRNWUFKTFlpOEFOLWxSSjdXTW1qNEdtd09OX3VTX2RLN2FGT21tWjJBdmxvc25YSUZDSjBhS0FOZzNVUGlRTnhGMmszcHJfUUU4U19ZdVA5NTBHd3B5OGhST3dEa2w0MWJZbEhHTlFLV0lmaEJGRDhrdVR6?oc=5",
-     "ts": "2026-11-24T10:10:00Z",
-     "summary": ""
-    }
-   ],
-   "tags": [],
-   "score": 50,
-   "level": "PROBABLE",
-   "alerted": "",
-   "status": "new"
   }
  ],
  "meta": {
   "started": "2026-10-14T06:27:48Z",
-  "last_run": "2026-12-01T10:20:55Z",
+  "last_run": "2026-12-01T10:31:09Z",
   "last_log": [
    "rockstar_site: 0/0",
    "gnews_en: 98/100",
