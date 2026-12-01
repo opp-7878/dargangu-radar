@@ -1,36 +1,10 @@
 {
  "stories": [
   {
-   "id": "67985e06c0d0",
-   "title": "Несмотря на критику «симулятора каблука» GTA 6, Asmongold впаял игре 9 из 10 — живите теперь с этим, хейтеры",
-   "first_seen": "2026-12-01T12:10:49Z",
-   "updated": "2026-12-01T12:10:49Z",
-   "items": [
-    {
-     "id": "67985e06c0d0",
-     "src": "gnews_ru",
-     "src_name": "Google News RU",
-     "outlet": "GoHa.Ru",
-     "group": "media_ru",
-     "weight": 40,
-     "alert": true,
-     "title": "Несмотря на критику «симулятора каблука» GTA 6, Asmongold впаял игре 9 из 10 — живите теперь с этим, хейтеры",
-     "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPRDdSb0JNWGtwVDRPLVd5VDRRN0J6ZU0zNkMwY0NXS1RoYjAxcW1rOWs5MUZVa1FlODQzYms3dXdoWVJPZnNVN0d5X1lEY3NONE1NYWlESHNEYXVrU2ZuYktQcW4xLXlMVnl4bzJmdmhNT3ctTHlTaWYzdlhGZ3VqbnpCZ0lwa2dycl9wMW1qSE5tSXdIM095c1IzRFJuV3FzVFFBT1NPd0lWdFZfNlhnZWV3U0ZNcml6cGx5TjBCdEptQVBheXB5cjln?oc=5",
-     "ts": "2026-12-01T12:04:31Z",
-     "summary": ""
-    }
-   ],
-   "tags": [],
-   "score": 40,
-   "level": "PROBABLE",
-   "alerted": "",
-   "status": "new"
-  },
-  {
    "id": "00068906a86a",
    "title": "GTA 6 Xbox Player Grinds 150 Hours Since Launch to Claim World First Mythic Achievement for 100% Completion",
    "first_seen": "2026-12-01T12:10:49Z",
-   "updated": "2026-12-01T12:10:49Z",
+   "updated": "2026-12-01T12:20:52Z",
    "items": [
     {
      "id": "00068906a86a",
@@ -44,19 +18,43 @@
      "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxObUlZNWdOejR2TmFiUEZVVlYtdl9tZmthOUJTOEpnaF91b01JUm44dExVS1BCUURMR0tqTV9MeEIyb2VVN1V5LTl0TmdhM09yRDZMLW1BcmZEcUIwZllIa0o4dG9mVlcySFhaRWhGXzdqckxKcmI5dTVEbm1LNlpITEJ4VkNrTndtRXhRVGkybHlKTkhPdDNVZXRpcnlIc2MtaVhlNGY1cHBZNjVvZ1lza01VOWM1dTNqZjEtZW12cl92Z0s2Q0E3ZXFfUFVUa29UeHRwYnAzOVlHQ25EUFVTNG1faEFET21WUm90SUlqWVZ0QQ?oc=5",
      "ts": "2026-12-01T12:05:05Z",
      "summary": ""
+    },
+    {
+     "id": "20f0c0b78222",
+     "src": "gnews_en",
+     "src_name": "Google News EN",
+     "outlet": "IGN",
+     "group": "media",
+     "weight": 70,
+     "alert": true,
+     "title": "GTA 6 Xbox Player Grinds 150 Hours Since Launch to Claim World First Mythic Achievement for 100% Completion",
+     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBvdGtha2Q5WWtYaWdHa0FQOV9USTB2S0MycjFfVUlwam01V2tacmpRV05iRzFoUmFBaUdwSXFnZmpKNm1rSlBfb1VCZURWQ2Vkc0xRV1VaalJJYWRqYTh5aEg0dzFHX09mS2pPcDlqRHIydw?oc=5",
+     "ts": "2026-12-01T11:51:36Z",
+     "summary": ""
     }
    ],
    "tags": [],
-   "score": 50,
+   "score": 78,
    "level": "PROBABLE",
-   "alerted": "",
-   "status": "new"
+   "alerted": "yellow",
+   "status": "new",
+   "ai": {
+    "title_ru": "150 часов без сна: первый в мире 100% GTA 6 на Xbox",
+    "summary": "Игрок на Xbox провёл 150 часов с момента выхода GTA 6 и первым в мире выбил мифическое достижение за 100% прохождение. Об этом сообщает IGN и IGN Pakistan.",
+    "idea": "Короткая гонка с таймером: как за 150 часов закрыть 100% GTA 6 и что именно считается «100%». Зрителю интересно увидеть темп, главные челленджи и реакцию на «мифический» ачив.",
+    "hook": "150 часов с релиза — и GTA 6 закрыта на 100%. Смотрим, как это было.",
+    "stars": 3,
+    "scale": 5,
+    "model": "GigaChat-3-Ultra",
+    "at": "2026-12-01T12:20:57Z"
+   },
+   "msg_id": 2712
   },
   {
    "id": "6596840ee424",
    "title": "Even GTA 6: The Album is breaking records after becoming the first video game soundtrack to ever top the Billboard charts",
    "first_seen": "2026-11-30T21:01:13Z",
-   "updated": "2026-12-01T12:10:48Z",
+   "updated": "2026-12-01T12:20:52Z",
    "items": [
     {
      "id": "6596840ee424",
@@ -213,6 +211,19 @@
      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxONUMtZjdORU00YU9iMjZpMF9DZmI2aFkxa003V1d2UVJWNHRMdmp3VFZMOU10d3NaSXNBbHNzLXRaLW9CR09FWEpScjc1UUlsUjFDSDJ6ZS1qZ29EMWYybld0Y2dIcUtXWURNMEdsb2dzTkxqemhDeU9jUV9INkE1QWVqWmhJc2VXdXFkd3MzSFhCaGFKblZ3eDlHSDlhcWh5eHc?oc=5",
      "ts": "2026-12-01T10:22:22Z",
      "summary": ""
+    },
+    {
+     "id": "8a58ee29ed37",
+     "src": "gnews_en",
+     "src_name": "Google News EN",
+     "outlet": "eGamers.io",
+     "group": "media",
+     "weight": 50,
+     "alert": true,
+     "title": "GTA 6 soundtrack becomes the first video game album to hit number one on the Billboard 200",
+     "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQRVNhTkRlTW1SNTZZRTE5T29Td1NyNzMzMXZJMWpmNlNNbzN1ZXBfa1BoNE1sWDRKcVlQYmVlblY5Z2F6U3RGN1BENVVwOTYxZGZab0hxeVN3bGlUUlFLQ0ozVzNJc3FzbnRpYWJRdE5fdlBNT2Y2aDVlWGdpV1NqYy1Kb1FHbmNjTWNQcllibjF1N2lmM3d1eUJtNllBQnhQbU52OWFjMWtHSGI4ajlF?oc=5",
+     "ts": "2026-12-01T12:15:23Z",
+     "summary": ""
     }
    ],
    "tags": [],
@@ -231,6 +242,123 @@
     "at": "2026-11-30T21:10:55Z"
    },
    "msg_id": 2672
+  },
+  {
+   "id": "d30fbcca9c68",
+   "title": "Угонщик в Вашингтоне представился героем GTA 6 при задержании полицией",
+   "first_seen": "2026-12-01T12:10:48Z",
+   "updated": "2026-12-01T12:20:52Z",
+   "items": [
+    {
+     "id": "d30fbcca9c68",
+     "src": "gnews_ru",
+     "src_name": "Google News RU",
+     "outlet": "Авто Mail",
+     "group": "media_ru",
+     "weight": 40,
+     "alert": true,
+     "title": "Угонщик в Вашингтоне представился героем GTA 6 при задержании полицией",
+     "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPWHhJUEZhcnoxakxFVUdJam8ycS1POHFGdHMxT3k5TUlqY1BhRnA1Rmk4cXU5RkRmUnk4NHNjYXhOYWJ4YWluUG1XbEx6N2RucUM2QW5GUVlrY1pSdll4SUFMY1lLeW93alpyWEd3d3A4akxkZmVMQzhmSkdFS2hza0xJNmdsR2czYUFuTFdPN0tRVDdNX2txbTBNR1RNdDREeTltNlJYdVBhZ0ZGRGNrZ1EtSWtQOEI4VHpheUxOc3NVa3hhak41aGJn?oc=5",
+     "ts": "2026-12-01T12:00:15Z",
+     "summary": ""
+    },
+    {
+     "id": "ffe944e8c9bf",
+     "src": "gnews_ru",
+     "src_name": "Google News RU",
+     "outlet": "Авто Mail",
+     "group": "media_ru",
+     "weight": 40,
+     "alert": true,
+     "title": "Угонщик в Вашингтоне представился героем GTA 6 при задержании полицией",
+     "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOYng5enJUTklkb01OZUtVRXgzWlV4dzk0aUpRR3hBMDk0TjhtZGZJLVVhc3VWbDJDUHl5UnBNRTFCblpVckllenhlOW9nMGN1UHdCTUJZZ2FGNUpCM1JZZmZIeTFpWXJvTDFwcWhaLVdwaXZKa3FnaldmR19qZGN3S09sSkFUTjg5ZTZOWE0tdjdSTURsdzY4MWlnRGdvUVJZNjFJTm9SczJERTQyUmlNR2VhWQ?oc=5",
+     "ts": "2026-12-01T12:00:15Z",
+     "summary": ""
+    }
+   ],
+   "tags": [],
+   "score": 40,
+   "level": "PROBABLE",
+   "alerted": "",
+   "status": "new"
+  },
+  {
+   "id": "de21f6535940",
+   "title": "Как играть в ГТА 6 после прохождения сюжета",
+   "first_seen": "2026-12-01T12:20:52Z",
+   "updated": "2026-12-01T12:20:52Z",
+   "items": [
+    {
+     "id": "de21f6535940",
+     "src": "gnews_ru",
+     "src_name": "Google News RU",
+     "outlet": "Escorenews.com",
+     "group": "media_ru",
+     "weight": 40,
+     "alert": true,
+     "title": "Как играть в ГТА 6 после прохождения сюжета",
+     "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPX2hTMTc4OW94TkFTTVg3MndaWXUtaGtsUGdac3l3UnhoV3BFbXY0MFJCQ2hwQnRxdFM0M1hPa0JnRkhtUENTUXdIX05sZmJ0VUk2YTlIdm9tOS1YVjkyRFZ5amhXelZCMG5mZ2RBQk1VWkx1YUhFTGVTckVDUzF6N0UxUjFTQjFILW5hQw?oc=5",
+     "ts": "2026-12-01T12:10:00Z",
+     "summary": ""
+    }
+   ],
+   "tags": [],
+   "score": 40,
+   "level": "PROBABLE",
+   "alerted": "",
+   "status": "new"
+  },
+  {
+   "id": "b2a27d5d4f8e",
+   "title": "GTA 6 is draining DualSense batteries abnormally fast, but these 5 tips will rectify the issue",
+   "first_seen": "2026-12-01T12:20:52Z",
+   "updated": "2026-12-01T12:20:52Z",
+   "items": [
+    {
+     "id": "b2a27d5d4f8e",
+     "src": "gnews_en",
+     "src_name": "Google News EN",
+     "outlet": "GAMINGbible",
+     "group": "media",
+     "weight": 50,
+     "alert": true,
+     "title": "GTA 6 is draining DualSense batteries abnormally fast, but these 5 tips will rectify the issue",
+     "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNQ2Znel9sanJyUkdIME5ORG9zcTU3d21jbnFqcHN6d05CMTh4eUg4a2Nmc3l6anpuTnFTc3IzMDh4aG93VlJZb2hEMDdMVjIwamdoWG1neE9FUExUem9pOWR5Uk1WRTVjUVVOb0Fjc1k0dzM1WTVJeVEwLXVzUVZuRS1RWkFiN1NIOV9lald6VUdtNHg1dmQ5VXJzUVFpdXpHRi1LelBrTUN0WkwzYjdqZEVrY0htVl9UUVBlaTBuaDZLRWs?oc=5",
+     "ts": "2026-12-01T12:10:08Z",
+     "summary": ""
+    }
+   ],
+   "tags": [],
+   "score": 50,
+   "level": "PROBABLE",
+   "alerted": "",
+   "status": "new"
+  },
+  {
+   "id": "67985e06c0d0",
+   "title": "Несмотря на критику «симулятора каблука» GTA 6, Asmongold впаял игре 9 из 10 — живите теперь с этим, хейтеры",
+   "first_seen": "2026-12-01T12:10:49Z",
+   "updated": "2026-12-01T12:10:49Z",
+   "items": [
+    {
+     "id": "67985e06c0d0",
+     "src": "gnews_ru",
+     "src_name": "Google News RU",
+     "outlet": "GoHa.Ru",
+     "group": "media_ru",
+     "weight": 40,
+     "alert": true,
+     "title": "Несмотря на критику «симулятора каблука» GTA 6, Asmongold впаял игре 9 из 10 — живите теперь с этим, хейтеры",
+     "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPRDdSb0JNWGtwVDRPLVd5VDRRN0J6ZU0zNkMwY0NXS1RoYjAxcW1rOWs5MUZVa1FlODQzYms3dXdoWVJPZnNVN0d5X1lEY3NONE1NYWlESHNEYXVrU2ZuYktQcW4xLXlMVnl4bzJmdmhNT3ctTHlTaWYzdlhGZ3VqbnpCZ0lwa2dycl9wMW1qSE5tSXdIM095c1IzRFJuV3FzVFFBT1NPd0lWdFZfNlhnZWV3U0ZNcml6cGx5TjBCdEptQVBheXB5cjln?oc=5",
+     "ts": "2026-12-01T12:04:31Z",
+     "summary": ""
+    }
+   ],
+   "tags": [],
+   "score": 40,
+   "level": "PROBABLE",
+   "alerted": "",
+   "status": "new"
   },
   {
    "id": "bfc3753aa94f",
@@ -429,32 +557,6 @@
      "title": "«Слишком много волос и черные зубы»: Asmongold найден в GTA 6 — его там разыскивает полиция",
      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNblpLMEo4OHJEUGktckoxX0tZTUh5emxNblBCZVZ3d2FuLTVCR3g2WElqM2lNRjM0YjZSOFNYQk1Ic3FpdXpUMFVzNXFLV0s1dUpBUGxWcE92My0zSHNCY0pJZm5hNnZRVkh6ZEt4TzM4a29naGxreEs3c19PRDV1SzJTTDh0bHppQlRPUlFWcnJzeEZMUWQ0UkFZczBSOWE2VFlfMGFWUnBJdVpZXzA2d1Zqc2NpLVU?oc=5",
      "ts": "2026-12-01T11:58:56Z",
-     "summary": ""
-    }
-   ],
-   "tags": [],
-   "score": 40,
-   "level": "PROBABLE",
-   "alerted": "",
-   "status": "new"
-  },
-  {
-   "id": "d30fbcca9c68",
-   "title": "Угонщик в Вашингтоне представился героем GTA 6 при задержании полицией",
-   "first_seen": "2026-12-01T12:10:48Z",
-   "updated": "2026-12-01T12:10:48Z",
-   "items": [
-    {
-     "id": "d30fbcca9c68",
-     "src": "gnews_ru",
-     "src_name": "Google News RU",
-     "outlet": "Авто Mail",
-     "group": "media_ru",
-     "weight": 40,
-     "alert": true,
-     "title": "Угонщик в Вашингтоне представился героем GTA 6 при задержании полицией",
-     "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPWHhJUEZhcnoxakxFVUdJam8ycS1POHFGdHMxT3k5TUlqY1BhRnA1Rmk4cXU5RkRmUnk4NHNjYXhOYWJ4YWluUG1XbEx6N2RucUM2QW5GUVlrY1pSdll4SUFMY1lLeW93alpyWEd3d3A4akxkZmVMQzhmSkdFS2hza0xJNmdsR2czYUFuTFdPN0tRVDdNX2txbTBNR1RNdDREeTltNlJYdVBhZ0ZGRGNrZ1EtSWtQOEI4VHpheUxOc3NVa3hhak41aGJn?oc=5",
-     "ts": "2026-12-01T12:00:15Z",
      "summary": ""
     }
    ],
@@ -124393,468 +124495,13 @@
    "level": "PROBABLE",
    "alerted": "",
    "status": "new"
-  },
-  {
-   "id": "f5b5198ea9a3",
-   "title": "GTA 6 Chapter 4 Mission List: Every Mission in Order & Point of No Return",
-   "first_seen": "2026-11-23T20:20:54Z",
-   "updated": "2026-11-24T12:20:52Z",
-   "items": [
-    {
-     "id": "f5b5198ea9a3",
-     "src": "insider_gaming",
-     "src_name": "Insider Gaming (Tom Henderson)",
-     "outlet": "",
-     "group": "insider",
-     "weight": 65,
-     "alert": true,
-     "title": "GTA 6 Chapter 1 Mission List – Every Mission in GTA 6 Chapter 1 in Order",
-     "url": "https://insider-gaming.com/gta-6-chapter-1-mission-list-in-order/",
-     "ts": "2026-11-23T20:07:16Z",
-     "summary": "A complete mission list for GTA 6 Chapter 1 The post GTA 6 Chapter 1 Mission List – Every Mission in GTA 6 Chapter 1 in Order appeared first on Insider Gaming ."
-    },
-    {
-     "id": "1aaa11d0cd1a",
-     "src": "insider_gaming",
-     "src_name": "Insider Gaming (Tom Henderson)",
-     "outlet": "",
-     "group": "insider",
-     "weight": 65,
-     "alert": true,
-     "title": "GTA 6 Chapter 2 Mission List – Every Mission in GTA 6 Chapter 2 in Order",
-     "url": "https://insider-gaming.com/gta-6-chapter-2-mission-list-in-order/",
-     "ts": "2026-11-23T20:17:07Z",
-     "summary": "A complete mission list for GTA 6 Chapter 2 The post GTA 6 Chapter 2 Mission List – Every Mission in GTA 6 Chapter 2 in Order appeared first on Insider Gaming ."
-    },
-    {
-     "id": "3bc82d194c96",
-     "src": "insider_gaming",
-     "src_name": "Insider Gaming (Tom Henderson)",
-     "outlet": "",
-     "group": "insider",
-     "weight": 65,
-     "alert": true,
-     "title": "GTA 6 Chapter 3 Mission List – Every Mission in GTA 6 Chapter 3 in Order",
-     "url": "https://insider-gaming.com/gta-6-chapter-3-mission-list-in-order/",
-     "ts": "2026-11-23T20:28:56Z",
-     "summary": "A complete mission list for GTA 6 Chapter 3 The post GTA 6 Chapter 3 Mission List – Every Mission in GTA 6 Chapter 3 in Order appeared first on Insider Gaming ."
-    },
-    {
-     "id": "6331214d5977",
-     "src": "vgc",
-     "src_name": "VGC",
-     "outlet": "",
-     "group": "media",
-     "weight": 70,
-     "alert": true,
-     "title": "GTA 6 Chapter 4 Mission List: Every Mission in Order & Point of No Return",
-     "url": "https://www.videogameschronicle.com/guide/gta-6-chapter-4-mission-list-every-mission-in-order-point-of-no-return/",
-     "ts": "2026-11-23T20:35:37Z",
-     "summary": "How many missions are in GTA 6 Chapter 4? All missions listed"
-    },
-    {
-     "id": "1b5d9835628b",
-     "src": "gnews_en",
-     "src_name": "Google News EN",
-     "outlet": "VICE",
-     "group": "media",
-     "weight": 50,
-     "alert": true,
-     "title": "How Long Is Chapter 4 in GTA 6? All Missables and Mission List",
-     "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5nN3hTaG15U3QxR2h6SlR0cm5WbFdnWlMwVHoxSTBra2JnTWkzTm5lYUhVTklUbHktNVp4Z3hYR0VLUjZ2VVpMdzRWREJWRnRPSXlCdEdBWFFzQzFfVHY5MGdWaXdMcTdla0Z3bXZCYk5hMm95N1RHN1hENENkWEU?oc=5",
-     "ts": "2026-11-24T12:14:33Z",
-     "summary": ""
-    }
-   ],
-   "tags": [],
-   "score": 86,
-   "level": "PROBABLE",
-   "alerted": "late",
-   "status": "new",
-   "ai_fail": 2,
-   "ai_error": "ValueError: нет полей: title_ru"
-  },
-  {
-   "id": "ff0054220106",
-   "title": "Мощный дебют Антропика, GTA 6 и Бонд-вампир",
-   "first_seen": "2026-11-24T12:20:52Z",
-   "updated": "2026-11-24T12:20:52Z",
-   "items": [
-    {
-     "id": "ff0054220106",
-     "src": "gnews_ru",
-     "src_name": "Google News RU",
-     "outlet": "Smart-lab",
-     "group": "media_ru",
-     "weight": 40,
-     "alert": true,
-     "title": "Мощный дебют Антропика, GTA 6 и Бонд-вампир",
-     "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBTem1ESUd3Rk1SNTdjSFQ2cXMybXROei1JZlROMTdjLTlwcGIzclp2b3FBbHc4NXVjeDdGZnJEdXJDSkJhTEt4eFlIQWxKQQ?oc=5",
-     "ts": "2026-11-24T11:04:39Z",
-     "summary": ""
-    }
-   ],
-   "tags": [],
-   "score": 40,
-   "level": "PROBABLE",
-   "alerted": "",
-   "status": "new"
-  },
-  {
-   "id": "2859592ef62a",
-   "title": "GTA VI appears to mock Jake Paul over his fights against older boxers: ‘The 86-year-old's dialysis machine will not hinder proceedings'",
-   "first_seen": "2026-11-24T12:20:52Z",
-   "updated": "2026-11-24T12:20:52Z",
-   "items": [
-    {
-     "id": "2859592ef62a",
-     "src": "gnews_en",
-     "src_name": "Google News EN",
-     "outlet": "Yahoo Lifestyle Canada",
-     "group": "media",
-     "weight": 50,
-     "alert": true,
-     "title": "GTA VI appears to mock Jake Paul over his fights against older boxers: ‘The 86-year-old's dialysis machine will not hinder proceedings'",
-     "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBJb1NOdWJ1TUNvZW9vcUlXMTRDbzBKcnY3VHRSZ2RiR1pWaE9oeF9FRER3RUFhNk1seDlDbjBRWTBSeTFobUJTeHRVVlFwU2dzalVIZUNWZF91LU01QmF0ZGpUU3EtZGNUcDBldDVKdWNEM0VV?oc=5",
-     "ts": "2026-11-24T12:00:00Z",
-     "summary": ""
-    }
-   ],
-   "tags": [],
-   "score": 50,
-   "level": "PROBABLE",
-   "alerted": "",
-   "status": "new"
-  },
-  {
-   "id": "f4a2cb93ab80",
-   "title": "Jake Paul breaks silence on GTA 6 troll",
-   "first_seen": "2026-11-24T12:20:52Z",
-   "updated": "2026-11-24T12:20:52Z",
-   "items": [
-    {
-     "id": "f4a2cb93ab80",
-     "src": "gnews_en",
-     "src_name": "Google News EN",
-     "outlet": "Yahoo Sports",
-     "group": "media",
-     "weight": 50,
-     "alert": true,
-     "title": "Jake Paul breaks silence on GTA 6 troll",
-     "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPaF9URzM5MzNaUDBqZEh3QXNnSFBTdWgtWFI3ck0ydDY2TG1LTGF4a2RycnRWRno5Vm1zQ1VUclhJMV9raFdTT0JxVG9vcmVUWU1Xd0pQakpTMVctTjhnU2syOE55SldCNm9jWm55azYyUmh2am5vVEM2X01WR1JYUVprdw?oc=5",
-     "ts": "2026-11-24T12:01:47Z",
-     "summary": ""
-    }
-   ],
-   "tags": [],
-   "score": 50,
-   "level": "PROBABLE",
-   "alerted": "",
-   "status": "new"
-  },
-  {
-   "id": "30ee0af21499",
-   "title": "What is the GTA 6 main menu music? The soundtrack explained",
-   "first_seen": "2026-11-24T12:20:52Z",
-   "updated": "2026-11-24T12:20:52Z",
-   "items": [
-    {
-     "id": "30ee0af21499",
-     "src": "gnews_en",
-     "src_name": "Google News EN",
-     "outlet": "RouteNote",
-     "group": "media",
-     "weight": 50,
-     "alert": true,
-     "title": "What is the GTA 6 main menu music? The soundtrack explained",
-     "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNdkg4V1FsXzFlNXZtU2ZZdVV2TWRTTm9aR2M2MGt4VWhIdjlyNVdxcWdGd2dtWTVCRnpkQi1LZUNWZjc1aXdqVGt6U1h3REIwOUU3V2x4WGYwS25HZERuY01vMHltVlJBVEdTdGJaUDl4cXdteU5RTHlfSzZjQUpPVmdJME41TGs2ckNCaW5NdU8?oc=5",
-     "ts": "2026-11-24T12:03:59Z",
-     "summary": ""
-    }
-   ],
-   "tags": [],
-   "score": 50,
-   "level": "PROBABLE",
-   "alerted": "",
-   "status": "new"
-  },
-  {
-   "id": "d116ff8518c1",
-   "title": "CD Projekt RED говорят об отмене сиквела Cyberpunk 2077 после релиза GTA 6",
-   "first_seen": "2026-11-24T12:20:52Z",
-   "updated": "2026-11-24T12:20:52Z",
-   "items": [
-    {
-     "id": "d116ff8518c1",
-     "src": "gnews_ru",
-     "src_name": "Google News RU",
-     "outlet": "Newxboxone",
-     "group": "media_ru",
-     "weight": 40,
-     "alert": true,
-     "title": "CD Projekt RED говорят об отмене сиквела Cyberpunk 2077 после релиза GTA 6",
-     "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPM05mY0QybmRPVXQyQmZTelpmbnNNODE5ak10OWRodUR3SzFhUThWZzBxQkt2S1BiQ195US01UzRhRjdQaUp4MjRzNnBEeFdlQzlXZmZuNzlpb3huRlZNN3lLcXRTdEtSZ19hbHdqaUt1NEctdG5FM3JOVHo2M0ppY1p3VF82SEhNZ3gzUTRhaFhmam94bTFzbHJ6M1VranRDTUJEaWx1V2I0NGtnVl80?oc=5",
-     "ts": "2026-11-24T12:11:21Z",
-     "summary": ""
-    }
-   ],
-   "tags": [],
-   "score": 40,
-   "level": "PROBABLE",
-   "alerted": "",
-   "status": "new"
-  },
-  {
-   "id": "1da40dc88a25",
-   "title": "Мошенники придумали новую ловушку для фанатов ГТА 6",
-   "first_seen": "2026-11-24T09:50:52Z",
-   "updated": "2026-11-24T12:20:51Z",
-   "items": [
-    {
-     "id": "1da40dc88a25",
-     "src": "gnews_ru",
-     "src_name": "Google News RU",
-     "outlet": "www.tv21.ru",
-     "group": "media_ru",
-     "weight": 40,
-     "alert": true,
-     "title": "Мошенники придумали новую ловушку для фанатов ГТА 6",
-     "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQREdHWjZvRXNzWXpvMEsyYjBXR0ZUSVJNQWVUazZ4V1hhM1JkWFVUOXh2NkZub3EwOG9UbDVEazVlU1BXUUtIUjZFdjRtWjNJQk1ZT1FjRUdxallZN2M2YlJIeUI5R2dVMnl2d0o5YzlGZWJhOUttWHRvdUtLQnF1WG5uWUdVZWZqUEh5MldXaDkxOXJjYWVqS0hFMEE?oc=5",
-     "ts": "2026-11-24T07:47:01Z",
-     "summary": ""
-    },
-    {
-     "id": "a9f052db2b92",
-     "src": "gnews_ru",
-     "src_name": "Google News RU",
-     "outlet": "Телекомпания ТВ-21",
-     "group": "media_ru",
-     "weight": 40,
-     "alert": true,
-     "title": "Мошенники придумали новую ловушку для фанатов ГТА 6",
-     "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNaTNQUjg2QlZCZ0dESXRsaUhWbXB3N2xJZ1VzUjBQVVdGX3FBbHY0clZDYWE2MjctblpBU0VZTUJxS3BmNmhLTlhrTWVJalhYd043OGlFRDJzdjktZ3I3T1BVZVE1QzVyOXY4a3puTXJQWEtVVS1uLUpJZHFJc19GQ1dEckJCS0JuWVpaUXlnRUs0dW4zOEJz?oc=5",
-     "ts": "2026-11-24T07:47:00Z",
-     "summary": ""
-    }
-   ],
-   "tags": [],
-   "score": 48,
-   "level": "PROBABLE",
-   "alerted": "",
-   "status": "new"
-  },
-  {
-   "id": "34555abe79c5",
-   "title": "GTA 6 update fixes broken autosaves and story calls, while tackling crashes on PS5 and Xbox",
-   "first_seen": "2026-11-24T12:10:53Z",
-   "updated": "2026-11-24T12:10:53Z",
-   "items": [
-    {
-     "id": "34555abe79c5",
-     "src": "gnews_en",
-     "src_name": "Google News EN",
-     "outlet": "MIXED News",
-     "group": "media",
-     "weight": 50,
-     "alert": true,
-     "title": "GTA 6 update fixes broken autosaves and story calls, while tackling crashes on PS5 and Xbox",
-     "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOUVdYNnBPUk4zdjhhbjJkWE50Mm5ncE1PdVJGRGNMOUpBM1lKbDN3M0dEZEYxQVdfWm5hOUw2eU1JREQxYmlrOWREaVZEUmJwQUNzc2EyOW5ieUtqUXhoZTkwcWZTUlJsTnlSMHV6UE80QnFRcVpqNUV3UDlRTEVSRFlhbEw?oc=5",
-     "ts": "2026-11-24T12:09:12Z",
-     "summary": ""
-    }
-   ],
-   "tags": [],
-   "score": 50,
-   "level": "PROBABLE",
-   "alerted": "",
-   "status": "new"
-  },
-  {
-   "id": "bad89fba130e",
-   "title": "Владельцы PlayStation 5 уже получили две платины в GTA VI",
-   "first_seen": "2026-11-24T08:40:55Z",
-   "updated": "2026-11-24T12:10:52Z",
-   "items": [
-    {
-     "id": "bad89fba130e",
-     "src": "gnews_ru",
-     "src_name": "Google News RU",
-     "outlet": "iXBT.games",
-     "group": "media_ru",
-     "weight": 45,
-     "alert": true,
-     "title": "Владельцы PlayStation 5 уже получили две платины в GTA VI",
-     "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQSHpwMkxvcURGZC10QjlWWnVqZC1LMW9GOWxwUzZjRHZOOHFpSHpMTXFLcWxNR0tnY1lqcDBoTVJRU3h3bW9yV0hXa0tLdG9IV2MtRnhGRmRPcE1FZ09mZUV2aW54RWtQSDB2b3JmaXBvWVhCdk1iMU9rMXFFa0Z5NDFrUzBVTzVxUXB2ekpjZVNzNkFsS3o5OEJVMnM?oc=5",
-     "ts": "2026-11-24T08:24:00Z",
-     "summary": ""
-    },
-    {
-     "id": "599fab40dba9",
-     "src": "gnews_ru",
-     "src_name": "Google News RU",
-     "outlet": "iXBT.games",
-     "group": "media_ru",
-     "weight": 45,
-     "alert": true,
-     "title": "Владельцы PlayStation 5 уже получили две платины в GTA VI",
-     "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQSHpwMkxvcURGZC10QjlWWnVqZC1LMW9GOWxwUzZjRHZOOHFpSHpMTXFLcWxNR0tnY1lqcDBoTVJRU3h3bW9yV0hXa0tLdG9IV2MtRnhGRmRPcE1FZ09mZUV2aW54RWtQSDB2b3JmaXBvWVhCdk1iMU9rMXFFa0Z5NDFrUzBVTzVxUXB2ekpjZVNzNkFsS3o5OEJVMnPSAaIBQVVfeXFMT3ZfUUtoQXFXaWxPSUFVX1YyY1hGSEU3QUhyZnE1STVuOXRSUjE5azhqZDg2M0ZCdmVtMXE4d0ZxUnlKNktBdDNqbWdydlc3ZmxoaFlSWWZxcU5UMzduMW9lU3NkM2MzVUM5ZGFDejA0Z05BbDJYSVhsZkFyV3I1WHV2SzBjR2MzVnhmekVaYUdUUHNKVGRQYzJPR1ozSDR5amJB?oc=5",
-     "ts": "2026-11-24T08:24:00Z",
-     "summary": ""
-    }
-   ],
-   "tags": [],
-   "score": 45,
-   "level": "PROBABLE",
-   "alerted": "",
-   "status": "new"
-  },
-  {
-   "id": "4d06db010e6d",
-   "title": "Down the Rabbit Hole: Decoding the GTA VI craze for normies and non-gamers",
-   "first_seen": "2026-11-24T12:10:52Z",
-   "updated": "2026-11-24T12:10:52Z",
-   "items": [
-    {
-     "id": "4d06db010e6d",
-     "src": "gnews_en",
-     "src_name": "Google News EN",
-     "outlet": "The Times of India",
-     "group": "media",
-     "weight": 50,
-     "alert": true,
-     "title": "Down the Rabbit Hole: Decoding the GTA VI craze for normies and non-gamers",
-     "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNcENEbmpRQkxNdDBRNktoTDNPVFljQ0FCZWF1c0RwSTdNTXM0cmQzcWFnc3hqcXFuMXdLOUMzeEs3bXEwbE5ORzNTcWpySnR3djQ4ejRlRGIxc21Uc2NfbWpqNC1MTUVHcEMyREM0c0RrX1JjNFE5b19JdHRtZExuY1ZzVzFxR094c3RsQTNGTFhMR1R0RU9vZFNlN1JqbUU1S3ZCRGNkUlhQVXU4QjZtQXhVcG4yZ24ydldFS01IUXlxT3pmNVhQY2NLMWtWUGVpdDdjaldWNVhtSGZ00gHiAUFVX3lxTE5OdS1NWlFXaV85SXpwcTB5dW9fVzNVcUwxVEZ3MmZWYjRGWUs2OGNJOFFjaWZKTHpRSnl6UDNSZ0J4ZmRFNTc5dXJzdmM0ZXJubEJ4OXh5V2I2OE5MNWctcE5TeC16bE52X0llUVFKSHdVNzBST0FmNFVNNG5KWV9XUTFPMm9qMkJpVzVXMU1tVXN1Z3RBcDZGM2xWZzk2ckduZnd3c20xTDA4clJaOGdjNy03dWNQWDROdEtQWDJUejVNZUhDWU85eHlCU3RDUE1Sa0czUVZyQVp6emYyWENWeUE?oc=5",
-     "ts": "2026-11-24T11:45:00Z",
-     "summary": ""
-    }
-   ],
-   "tags": [],
-   "score": 50,
-   "level": "PROBABLE",
-   "alerted": "",
-   "status": "new"
-  },
-  {
-   "id": "af5670d5e782",
-   "title": "Ветераны игровой индустрии сравнили GTA 6 с Bugatti Veyron и назвали ее магией",
-   "first_seen": "2026-11-24T12:10:52Z",
-   "updated": "2026-11-24T12:10:52Z",
-   "items": [
-    {
-     "id": "af5670d5e782",
-     "src": "gnews_ru",
-     "src_name": "Google News RU",
-     "outlet": "Shazoo",
-     "group": "media_ru",
-     "weight": 50,
-     "alert": true,
-     "title": "Ветераны игровой индустрии сравнили GTA 6 с Bugatti Veyron и назвали ее магией",
-     "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPYWlKSDhvejNiT3J1ZkZSdG5DRWs3a002R013ZG5XUVZlNFRFdmF2c0lHbXp3dXJlZzR4ZERkZHVsVEQwQ1BaWnlhWE5QMElXSmJuajl0SkstS2RVaEhtcEZyU3pzdjRvaTZ2SjRoYkZoWl9QbXBqM0Q1OXJURGlaOXpUTkU3cW1fQ1N5N2owck4yZE5xU1hPakwwa1RSMzVQLXd0QkloQ2I?oc=5",
-     "ts": "2026-11-24T12:00:00Z",
-     "summary": ""
-    }
-   ],
-   "tags": [],
-   "score": 50,
-   "level": "PROBABLE",
-   "alerted": "",
-   "status": "new"
-  },
-  {
-   "id": "70ed9054f930",
-   "title": "🤩 Мэнди из GTA 6 на самом деле СЕРИЙНЫЙ УБИЙЦА — теория и доказательства этого всё больше вирусятся в сети Самое главное: если прийти к её дому ночью, то там мо",
-   "first_seen": "2026-11-24T12:10:52Z",
-   "updated": "2026-11-24T12:10:52Z",
-   "items": [
-    {
-     "id": "70ed9054f930",
-     "src": "tg_gta6deluxe",
-     "src_name": "TG @gta6deluxe",
-     "outlet": "",
-     "group": "telegram_ru",
-     "weight": 55,
-     "alert": true,
-     "title": "🤩 Мэнди из GTA 6 на самом деле СЕРИЙНЫЙ УБИЙЦА — теория и доказательства этого всё больше вирусятся в сети Самое главное: если прийти к её дому ночью, то там мо",
-     "url": "https://t.me/gta6deluxe/2373",
-     "ts": "2026-11-24T12:00:27Z",
-     "summary": "🤩 Мэнди из GTA 6 на самом деле СЕРИЙНЫЙ УБИЙЦА — теория и доказательства этого всё больше вирусятся в сети Самое главное: если прийти к её дому ночью, то там можно увидеть, как она отмывает лужу крови в своей ванной. Там же стоит канистра с кислотой... По мимо того, в первой же миссии, которая так сильно полюбилась игрокам, Джейсон нашел в её раковине предмет похожий на палец. Менди тут же его забрала 😀 В машине маньячки также обнаружили подозрительные инструменты , включая нож , а в доме заметили фотографию Джейсона , предположительно сделанную без его ведома умеют же Рокстары делать персонажей 😀 Подписаться | Наш чат 😀"
-    }
-   ],
-   "tags": [],
-   "score": 55,
-   "level": "PROBABLE",
-   "alerted": "yellow",
-   "status": "new",
-   "ai": {
-    "title_ru": "👀 Мэнди из GTA 6 — серийный убийца? Игроки нашли улики",
-    "summary": "По данным канала @gta6deluxe, в сети набирает популярность теория, что Мэнди — серийная убийца. Игроки приводят «доказательства»: кровь и кислота в ванной, предмет, похожий на палец, в раковине, инструменты и нож в машине.",
-    "idea": "Короткий разбор «улик» с показом кадров: ночная ванная Мэнди, канистра, раковина, инструменты в машине. Зрителю интересно — жуткая деталь о персонаже, который казался обычным.",
-    "hook": "Мэнди из GTA 6 — не та, за кого себя выдаёт. Вот 3 «улики».",
-    "stars": 4,
-    "scale": 5,
-    "model": "GigaChat-3-Ultra",
-    "at": "2026-11-24T12:11:07Z"
-   },
-   "msg_id": 2117
-  },
-  {
-   "id": "10d457b4ba1e",
-   "title": "Почему в GTA 6 нет настоящих брендов? Куда смотрят BMW, Кока-колы и прочие Макдональдсы",
-   "first_seen": "2026-11-24T12:10:52Z",
-   "updated": "2026-11-24T12:10:52Z",
-   "items": [
-    {
-     "id": "10d457b4ba1e",
-     "src": "gnews_ru",
-     "src_name": "Google News RU",
-     "outlet": "Хабр",
-     "group": "media_ru",
-     "weight": 40,
-     "alert": true,
-     "title": "Почему в GTA 6 нет настоящих брендов? Куда смотрят BMW, Кока-колы и прочие Макдональдсы",
-     "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9lMDNXbUdJZHZjMHJGWlpONUNxRzR0X0lhTUU5MndTUzA2XzBWUHhWQkRuS0l5ZlJJVF9kQXFmRVBHdnk4M1lheklTOUsxZ9IBWEFVX3lxTE5HbFFIaG5UUWZJOHAyS3ZRNmRyUjZoT01tMG0wa25HZnNDYWlPWXpXSlV5NDg0a1N0N2pYRzRiTlVIQ0M4QkFnMDZNZG95LTh6djNHVVRhVW4?oc=5",
-     "ts": "2026-11-24T12:00:49Z",
-     "summary": ""
-    }
-   ],
-   "tags": [],
-   "score": 40,
-   "level": "PROBABLE",
-   "alerted": "",
-   "status": "new"
-  },
-  {
-   "id": "c0b456338167",
-   "title": "GTA 6 забрала 42% игроков у Call of Duty — аналитика Alinea",
-   "first_seen": "2026-11-24T12:10:52Z",
-   "updated": "2026-11-24T12:10:52Z",
-   "items": [
-    {
-     "id": "c0b456338167",
-     "src": "gnews_ru",
-     "src_name": "Google News RU",
-     "outlet": "dungen.ru",
-     "group": "media_ru",
-     "weight": 40,
-     "alert": true,
-     "title": "GTA 6 забрала 42% игроков у Call of Duty — аналитика Alinea",
-     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5FQ1JJOTZwWHpLZ3Q4UEFSUjkzT1JNTjFUVmItYXY3NWZ3XzEydHNqWFpNOE1wOW13Vm1SaThHMDd1QlhQVVBOeWZxYXdad3pQMC1vMUw3SFlqQnFJSG5XQTFEZ00wMUZHSVlBWUNEZC1NbzQ?oc=5",
-     "ts": "2026-11-24T12:04:50Z",
-     "summary": ""
-    }
-   ],
-   "tags": [],
-   "score": 40,
-   "level": "PROBABLE",
-   "alerted": "",
-   "status": "new"
   }
  ],
  "meta": {
   "started": "2026-10-14T06:27:48Z",
-  "last_run": "2026-12-01T12:10:49Z",
+  "last_run": "2026-12-01T12:20:57Z",
   "last_log": [
-   "rockstar_site: 0/1",
+   "rockstar_site: 0/0",
    "gnews_en: 98/100",
    "gnews_ru: 98/100",
    "gamesbeat: 1/10",
