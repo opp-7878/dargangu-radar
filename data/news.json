@@ -1,6 +1,84 @@
 {
  "stories": [
   {
+   "id": "51cd57c31221",
+   "title": "The new Leila launcher beta has increased GTA 6 performance to 20 FPS on the RTX 3060 Ti.",
+   "first_seen": "2026-12-01T11:54:40Z",
+   "updated": "2026-12-01T11:54:40Z",
+   "items": [
+    {
+     "id": "51cd57c31221",
+     "src": "gnews_en",
+     "src_name": "Google News EN",
+     "outlet": "GameGPU",
+     "group": "media",
+     "weight": 50,
+     "alert": true,
+     "title": "The new Leila launcher beta has increased GTA 6 performance to 20 FPS on the RTX 3060 Ti.",
+     "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNMjU2dzZ4dVB6MTcxZW9RVjk4UExDRDBjWGRsS3NXczZONTVNSm9wV09CSmt3d045bE9LOXotS3pCSHlXX3J2NG9MbG4zRXNLNmh5czJqbmlWWU5WTHZzME1wbGkybnFfcUJ3WEh5d3pkRVZJeXV0MHB4UGNXaWRQZzBpQWdTVlJLVXE2X3dkblJGelBwUTJscFVVSzBmZ0xVQ3FabEE4R2FGTFNHYkhpUVJHSnlLZ3JKMWt1VXg1YThDQQ?oc=5",
+     "ts": "2026-12-01T11:49:36Z",
+     "summary": ""
+    }
+   ],
+   "tags": [],
+   "score": 50,
+   "level": "PROBABLE",
+   "alerted": "",
+   "status": "new"
+  },
+  {
+   "id": "e57e2e14b56e",
+   "title": "В новой бета-версии лаунчера Leila производительность GTA 6 выросла до 20 FPS на RTX 3060 Ti",
+   "first_seen": "2026-12-01T11:54:40Z",
+   "updated": "2026-12-01T11:54:40Z",
+   "items": [
+    {
+     "id": "e57e2e14b56e",
+     "src": "gnews_ru",
+     "src_name": "Google News RU",
+     "outlet": "GameGPU",
+     "group": "media_ru",
+     "weight": 40,
+     "alert": true,
+     "title": "В новой бета-версии лаунчера Leila производительность GTA 6 выросла до 20 FPS на RTX 3060 Ti",
+     "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQdzI0MFhZT3l1S1QzMTJyejFfS0JFOE9VZ3BWbWNVOVgzblpudG9JcjktWUMtaUlDVUFtVlhqeWtHc0U5SkctbXJGcF8xdHVkWXI2UHU2UmN2WGh0Q3NEeFhJa09yamZpU0tfajE0ZkZUM3JTcmhtNmVuaWdfSEg4SDhoRm1rdVR4QU44WGRHVlg0cjBwMFBmX2MzcDhQV056ZkQ0eDZ6SUQ2b3J2MUlnZEZabERDakxWMGdiMkVB?oc=5",
+     "ts": "2026-12-01T11:49:36Z",
+     "summary": ""
+    }
+   ],
+   "tags": [],
+   "score": 40,
+   "level": "PROBABLE",
+   "alerted": "",
+   "status": "new"
+  },
+  {
+   "id": "543c10051e3a",
+   "title": "Rockstar Games celebrates GTA 6 being up for Players' Voice award at The Game Awards 2026, as votes open",
+   "first_seen": "2026-12-01T11:54:40Z",
+   "updated": "2026-12-01T11:54:40Z",
+   "items": [
+    {
+     "id": "543c10051e3a",
+     "src": "gnews_en",
+     "src_name": "Google News EN",
+     "outlet": "PC Guide",
+     "group": "media",
+     "weight": 50,
+     "alert": true,
+     "title": "Rockstar Games celebrates GTA 6 being up for Players' Voice award at The Game Awards 2026, as votes open",
+     "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQUm5wQlI2WU9TZDVQeXBWdHEwMHk2TmdXUWpDR3Jra1BIQkNhVklBa2lJNndLZm9sTDU1ZTdDRDBLcUpsOW1NRVJQbWN0eHA0WWtYZWwyUjVHQktQZ3JRREw4VEt2UXFWM2xoNDBxSlRwSGZuSU41S29GUWpPUGtTaUJ1UkpibXBLQUxQV0o2U09FUVhmXzV6WmtUZm10VEROb3RHVjdja2NFSm54bWQ4MHRkdS1kUm1xZVNPM0hHUWZfY1kwUTdiNmNuWks?oc=5",
+     "ts": "2026-12-01T11:49:39Z",
+     "summary": ""
+    }
+   ],
+   "tags": [],
+   "score": 50,
+   "level": "PROBABLE",
+   "alerted": "",
+   "status": "new"
+  },
+  {
    "id": "b8f6789839a8",
    "title": "93% of organic GTA 6 posts on Meta were about the game or its memes, 82% of ads used it as a marketing hook",
    "first_seen": "2026-12-01T08:10:50Z",
@@ -124634,9 +124712,9 @@
  ],
  "meta": {
   "started": "2026-10-14T06:27:48Z",
-  "last_run": "2026-12-01T11:50:55Z",
+  "last_run": "2026-12-01T11:54:40Z",
   "last_log": [
-   "rockstar_site: 0/1",
+   "rockstar_site: 0/0",
    "gnews_en: 98/100",
    "gnews_ru: 98/100",
    "gamesbeat: 1/10",
