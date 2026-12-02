@@ -1,6 +1,71 @@
 {
  "stories": [
   {
+   "id": "846f591d6745",
+   "title": "GTA 6: лабиринт Mushroom Trip и бонус к выносливости",
+   "first_seen": "2026-12-02T04:01:05Z",
+   "updated": "2026-12-02T04:01:05Z",
+   "items": [
+    {
+     "id": "846f591d6745",
+     "src": "gnews_ru",
+     "src_name": "Google News RU",
+     "outlet": "games.gg",
+     "group": "media_ru",
+     "weight": 40,
+     "alert": true,
+     "title": "GTA 6: лабиринт Mushroom Trip и бонус к выносливости",
+     "url": "https://news.google.com/rss/articles/CBMirgNBVV95cUxOM1I2LVFLR1V3ZHM0cDRFZUpWX1pqV0hDZngyb1lUNFFMTy1fdkxxb3V5Zll3MjEtQ2RZUWJTeXgtaGU3dGhmc2dCMmF6N3k1WmRYd3UtRUUtMlN5S1JTZV81bk56NXA1UDZnT2xNNDUzb3RXbzF3Nkl5Zm5iWl90VmZNTzBUbHFZcXpBcUt0OEVacElPcEQ5QUpUcXdWSU1MbDZ1bmYzX2NKZWpfalV5eU5RVDdORGhXMUdCYkFQcHhjQ3BVSy15d3hwa0VwWnBGZnBKMExLbldBM1pON3hadERZSUpaMUp4YUsycF9ob2t0Y0Y4b05DMXk5cmVLUVd4dl8wM3l4c3RWd0pDMnl2N1gzZXpfYWtqSHJBUE1rcThyN2xmZm1STXNEcWZkazlnVG1JdHk4TGM5X0hGWDNfSjdRZFFSS2FSSHFjYWg0WWlBbnZGRjJiZEFmNHVfS2ZVUU9VT2VGWFZSSktQdUZHRjhuM3ZZalJfTHl2bGxScmNSdEdlUVRtWV9RVl9DSkx0Z191X2dfQkdoU3BWMS1MdndpcTZnMTdSd1pLeUJ3?oc=5",
+     "ts": "2026-12-02T01:41:16Z",
+     "summary": ""
+    }
+   ],
+   "tags": [
+    "слив"
+   ],
+   "score": 55,
+   "level": "SPECULATION",
+   "alerted": "yellow",
+   "status": "new",
+   "ai": {
+    "title_ru": "🍄 Слив GTA 6: лабиринт Mushroom Trip и бонус к выносливости",
+    "summary": "По информации games.gg, в сеть попал фрагмент GTA 6 с локацией Mushroom Trip — это лабиринт, где дают бонус к выносливости. Официально Rockstar это не подтверждала.",
+    "idea": "Короткая пробежка по коридорам Mushroom Trip с таймером выносливости: показываем, как бонус реально ощущается в игре.",
+    "hook": "Лабиринт под грибами в GTA 6? Показываю, как работает бонус к выносливости.",
+    "stars": 3,
+    "scale": 5,
+    "model": "GigaChat-3-Ultra",
+    "at": "2026-12-02T04:01:08Z"
+   },
+   "msg_id": 2791
+  },
+  {
+   "id": "c959e4e302a3",
+   "title": "TIME ranks an indie climbing game just behind GTA 6 and James Bond, calling it a ‘beautifully stylized endurance test’",
+   "first_seen": "2026-12-02T04:01:05Z",
+   "updated": "2026-12-02T04:01:05Z",
+   "items": [
+    {
+     "id": "c959e4e302a3",
+     "src": "gnews_en",
+     "src_name": "Google News EN",
+     "outlet": "MIXED News",
+     "group": "media",
+     "weight": 50,
+     "alert": true,
+     "title": "TIME ranks an indie climbing game just behind GTA 6 and James Bond, calling it a ‘beautifully stylized endurance test’",
+     "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNYkViVlFmX2xSUHBkaWowOEhvaFRKY2FMZklVN1l4T0xPS0YzNFRqQjdza0d5bEdwSTA5c2xJRy1DRE1ESEJzUUt2djlpS1dFWDM1WEgyZnozVVpoNXItTnJ3Rl8wZ1lmdXRlTWJ2NV9tTUFnY250UXMzZ3pxT3o0TQ?oc=5",
+     "ts": "2026-12-02T03:13:48Z",
+     "summary": ""
+    }
+   ],
+   "tags": [],
+   "score": 50,
+   "level": "PROBABLE",
+   "alerted": "",
+   "status": "new"
+  },
+  {
    "id": "eb062dffd0de",
    "title": "Oregon QB Dante Moore beat GTA VI within 2 weeks of release",
    "first_seen": "2026-12-01T23:01:13Z",
@@ -121110,9 +121175,9 @@
  ],
  "meta": {
   "started": "2026-10-14T06:27:48Z",
-  "last_run": "2026-12-02T03:50:51Z",
+  "last_run": "2026-12-02T04:01:08Z",
   "last_log": [
-   "rockstar_site: 0/9",
+   "rockstar_site: 0/11",
    "gnews_en: 97/100",
    "gnews_ru: 99/100",
    "gamesbeat: 2/10",
