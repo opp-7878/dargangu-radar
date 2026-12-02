@@ -119877,78 +119877,15 @@
    "level": "PROBABLE",
    "alerted": "",
    "status": "new"
-  },
-  {
-   "id": "a92c77755992",
-   "title": "“It's not simping”: Larian Studios executive defends GTA VI and its protagonist",
-   "first_seen": "2026-11-25T08:01:09Z",
-   "updated": "2026-11-25T08:01:09Z",
-   "items": [
-    {
-     "id": "a92c77755992",
-     "src": "gnews_ru",
-     "src_name": "Google News RU",
-     "outlet": "iXBT.games",
-     "group": "media_ru",
-     "weight": 45,
-     "alert": true,
-     "title": "“It's not simping”: Larian Studios executive defends GTA VI and its protagonist",
-     "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQank3eHpTUGJKVU9hU19uYVBMWkhwbFJmOVNTSmdNZ2kxc204ZndBNGlxUnd4UEwwdGJOMEZnNTYyNS1CeV9Rd0VKOFJoM2I5akdERWtQdDNTR1J6djVaakF0Zk41ZUR2UzRSSTllUjR2ZmRfUmhpc3h4RDZXWDhzUkMtTUxMNFduSm16N0ZlbzNjcFdUbkQ3TGIzdzRSQVJzSmtBZTdGelJBd0VuUEprSmx5SzdvZV9CakFjdENpb1FvdTQ50gHKAUFVX3lxTE5iQi1ab1VNSDhhdUkxdlluT2dnejZuU2V4eFFCU3U5bzUzWW9iYWFrX1dNZmJTOTdxZ0h6N09fV2hTVXZfS0lpek1wNzhiMENDaFBZV2hOcjVIbXJ6OFlUdTZaX05BaW9lVi1pNlRYQmdWMkJhVmZpeDZFUk5jTE55c1NBUnMtZVlqRHdvSzExQWN0YWhCUDdudTNfaFhUZjJfSS00ZURNOEpFQ1hTSkM0UmJXM1RTYk1PaDFIeUFodGZ4UVVrcElxQnc?oc=5",
-     "ts": "2026-11-25T07:52:00Z",
-     "summary": ""
-    }
-   ],
-   "tags": [],
-   "score": 45,
-   "level": "PROBABLE",
-   "alerted": "",
-   "status": "new"
-  },
-  {
-   "id": "2fffa206cb64",
-   "title": "😃 GTA 6 убивает консоли — в сети распространяются ролики, где приставки выходят из строя прямо во время игры У одной стримерши изображение пропало во время эфир",
-   "first_seen": "2026-11-25T08:01:09Z",
-   "updated": "2026-11-25T08:01:09Z",
-   "items": [
-    {
-     "id": "2fffa206cb64",
-     "src": "tg_gta6deluxe",
-     "src_name": "TG @gta6deluxe",
-     "outlet": "",
-     "group": "telegram_ru",
-     "weight": 55,
-     "alert": true,
-     "title": "😃 GTA 6 убивает консоли — в сети распространяются ролики, где приставки выходят из строя прямо во время игры У одной стримерши изображение пропало во время эфир",
-     "url": "https://t.me/gta6deluxe/2400",
-     "ts": "2026-11-25T07:54:46Z",
-     "summary": "😃 GTA 6 убивает консоли — в сети распространяются ролики, где приставки выходят из строя прямо во время игры У одной стримерши изображение пропало во время эфира, а после этого консоль уже не включилась. Другой стример утверждает, что его приставка и вовсе загорелась. Вероятная причина — большое энергопотребление: если в большинстве игр PS5 потребляет 180–220 Вт, то под нагрузкой в GTA 6 этот показатель достигает 274 Вт. Такая же проблема и на Xbox. 😀 Подписаться | Наш чат 😀"
-    }
-   ],
-   "tags": [],
-   "score": 55,
-   "level": "PROBABLE",
-   "alerted": "yellow",
-   "status": "new",
-   "ai": {
-    "title_ru": "GTA 6 «убивает» консоли? Стримеры жалуются на перегрев",
-    "summary": "В сети распространяются ролики, где консоли выходят из строя прямо во время игры в GTA 6. По словам стримеров, у одной приставки пропало изображение в эфире и она не включилась, а другая якобы загорелась. Вероятная причина — высокое энергопотребление до 274 Вт, об этом пишет канал @gta6deluxe.",
-    "idea": "Короткий разбор: показываем кадры с «умершими» консолями и цифры потребления, объясняем, почему это может быть перегрузкой, а не поломкой GTA 6. Зрителю важно понять, опасно ли запускать игру на его PS5/Xbox.",
-    "hook": "Говорят, GTA 6 сжигает консоли. Проверяем, правда ли это.",
-    "stars": 4,
-    "scale": 5,
-    "model": "GigaChat-3-Ultra",
-    "at": "2026-11-25T08:01:17Z"
-   },
-   "msg_id": 2217
   }
  ],
  "meta": {
   "started": "2026-10-14T06:27:48Z",
-  "last_run": "2026-12-02T07:50:49Z",
+  "last_run": "2026-12-02T08:01:25Z",
   "last_log": [
-   "rockstar_site: 0/13",
-   "gnews_en: 99/100",
-   "gnews_ru: 99/100",
+   "⚠️ rockstar_site: HTTP Error 429: Too Many Requests",
+   "⚠️ gnews_en: HTTP Error 503: Service Unavailable",
+   "⚠️ gnews_ru: HTTP Error 503: Service Unavailable",
    "gamesbeat: 2/10",
    "vgc: 5/10",
    "insider_gaming: 7/10",
