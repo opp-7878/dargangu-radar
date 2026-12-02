@@ -1,6 +1,32 @@
 {
  "stories": [
   {
+   "id": "d8d7c5e38c5b",
+   "title": "Rockstar залатала GTA 6: какие баги убрали после рекордного старта",
+   "first_seen": "2026-12-02T23:01:12Z",
+   "updated": "2026-12-02T23:01:12Z",
+   "items": [
+    {
+     "id": "d8d7c5e38c5b",
+     "src": "gnews_ru",
+     "src_name": "Google News RU",
+     "outlet": "Знай.ua",
+     "group": "media_ru",
+     "weight": 40,
+     "alert": true,
+     "title": "Rockstar залатала GTA 6: какие баги убрали после рекордного старта",
+     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNYkhWdEhVSVN3Z2FzMk9ZM2xIdDdtdFBMdkhrYnlWdGFlLTBhT1BGYWU4UTlGb0FkS0UtMDFfajdaMkRpUUN1UGZzVVZRWWNKZWxLNVc2OGdweU1IcXA3Ml9fbWRFSWg3c3BQbk9xRjBfWVBja25CUDg0b0xXazNRR2x5Y1VVendTVEgyRkItTXh1dklHa3E0cFFpRmdLU0Z5dEHSAacBQVVfeXFMT3k4S0ItbG1JVkFYQVlmSzdlMW5WTlVIcGlLNjJxRW0ydkJBckFRd3ZDQ3I5UTUzYVJNekZjdnhXQlA3aXRDaGFFZmYtQ0dMeTdPLUxabUFnelAxQnVfdDRYY3QySTFLMktDazJSZlppOW5OTjdBelJHWWtjVVdDN2F4Q2ZaRGpBYWVXeS1IbE0wMXJrcUwzX3NLUXpOWkxsTk9DRWhxOUE?oc=5",
+     "ts": "2026-12-02T22:50:00Z",
+     "summary": ""
+    }
+   ],
+   "tags": [],
+   "score": 40,
+   "level": "PROBABLE",
+   "alerted": "",
+   "status": "new"
+  },
+  {
    "id": "1fe5a0f31cbd",
    "title": "GTA 6: What can you do in the game after completing the main story?",
    "first_seen": "2026-12-02T22:50:49Z",
@@ -115558,40 +115584,14 @@
     "at": "2026-11-25T21:20:51Z"
    },
    "msg_id": 2296
-  },
-  {
-   "id": "96e6694a07ac",
-   "title": "GTA 6: полный пересказ сюжета — все главы и концовки",
-   "first_seen": "2026-11-25T22:50:54Z",
-   "updated": "2026-11-25T22:50:54Z",
-   "items": [
-    {
-     "id": "96e6694a07ac",
-     "src": "gnews_ru",
-     "src_name": "Google News RU",
-     "outlet": "Techora.ru",
-     "group": "media_ru",
-     "weight": 40,
-     "alert": true,
-     "title": "GTA 6: полный пересказ сюжета — все главы и концовки",
-     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5RcEZwNkh0SWFyNTdnVlNXVlF5VjFiT0ZOb20yZnpJcXh4OG5lZHY5aEFRbjlzS2NuS2ZCSkJ1RlhEdkpjajZTek8wNWx0UTRLVWUwZzlBZmtrbURiLXEzWC1rMXlLcm5admFqRzhBU3drdw?oc=5",
-     "ts": "2026-11-25T16:36:40Z",
-     "summary": ""
-    }
-   ],
-   "tags": [],
-   "score": 40,
-   "level": "PROBABLE",
-   "alerted": "",
-   "status": "new"
   }
  ],
  "meta": {
   "started": "2026-10-14T06:27:48Z",
-  "last_run": "2026-12-02T22:50:49Z",
+  "last_run": "2026-12-02T23:01:12Z",
   "last_log": [
-   "rockstar_site: 0/20",
-   "gnews_en: 99/100",
+   "rockstar_site: 0/19",
+   "⚠️ gnews_en: HTTP Error 429: Too Many Requests",
    "gnews_ru: 99/100",
    "gamesbeat: 0/10",
    "vgc: 6/10",
