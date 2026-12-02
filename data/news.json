@@ -1,6 +1,160 @@
 {
  "stories": [
   {
+   "id": "b003a0db50db",
+   "title": "What happens if you block the roads in GTA 6? Someone has decided to find out",
+   "first_seen": "2026-12-02T15:01:16Z",
+   "updated": "2026-12-02T15:20:46Z",
+   "items": [
+    {
+     "id": "b003a0db50db",
+     "src": "eurogamer",
+     "src_name": "Eurogamer",
+     "outlet": "",
+     "group": "media",
+     "weight": 70,
+     "alert": true,
+     "title": "What happens if you block the roads in GTA 6? Someone has decided to find out",
+     "url": "https://www.eurogamer.net/grand-theft-auto-6-traffic-blocked-npc-driver-reaction",
+     "ts": "2026-12-02T15:00:00Z",
+     "summary": "There are many dramatic things you can do in Grand Theft Auto 6 - gang wars, parachuting, car chases at unbelievable speeds. But there are arguably just as many thrills in seeing how Rockstar's peerlessly detailed game world, with its many overlapping systems, reacts to you. Read more"
+    },
+    {
+     "id": "54c1c3a324fc",
+     "src": "gnews_en",
+     "src_name": "Google News EN",
+     "outlet": "Eurogamer.net",
+     "group": "media",
+     "weight": 50,
+     "alert": true,
+     "title": "What happens if you block the roads in GTA 6? Someone has decided to find out",
+     "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPMGFlaDUtUDhNSnVJbjBDSzIwR2JRUXh0TktqLU5xSGFQMVpCVDBucVU1blYxRDFpUVVMZm95OHRJVHFTdWhsYzM4clNHQmRjem55a2FsYlJ3VEpOT0kzcll2dG53WERFcU56eGZCd0hoSENOZTVNYmN0TktlSGNWdHkyc3plS2s?oc=5",
+     "ts": "2026-12-02T15:00:00Z",
+     "summary": ""
+    }
+   ],
+   "tags": [],
+   "score": 78,
+   "level": "PROBABLE",
+   "alerted": "yellow",
+   "status": "new",
+   "ai": {
+    "title_ru": "Перекрыл дороги в GTA 6 — что случилось? Эксперимент",
+    "summary": "Игрок решил проверить, как мир GTA 6 отреагирует на перекрытие дорог. По данным Eurogamer, эксперимент показал реакцию систем открытого мира.",
+    "idea": "Короткий эксперимент: перекрываем трассу в GTA 6 и смотрим на хаос. Зрителю интересно увидеть физику, ИИ и цепную реакцию вживую.",
+    "hook": "Перекрыл главную трассу в GTA 6 — и вот что устроил город.",
+    "stars": 3,
+    "scale": 5,
+    "model": "GigaChat-3-Ultra",
+    "at": "2026-12-02T15:01:20Z"
+   },
+   "msg_id": 2829
+  },
+  {
+   "id": "2d2edea02ca3",
+   "title": "Двое новосибирцев написали первый в России гимн к GTA 6",
+   "first_seen": "2026-12-02T15:20:46Z",
+   "updated": "2026-12-02T15:20:46Z",
+   "items": [
+    {
+     "id": "2d2edea02ca3",
+     "src": "gnews_ru",
+     "src_name": "Google News RU",
+     "outlet": "Прецедент TV",
+     "group": "media_ru",
+     "weight": 40,
+     "alert": true,
+     "title": "Двое новосибирцев написали первый в России гимн к GTA 6",
+     "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOWXNkTG9KdXhESjdzSkdyS1ppZTlydHlueHFpUUhfT2szMm1UQ0VPUldhNVhqeURiOFpZdmRBRk5WMlZvTk5wZUZCMW9MbUVMMlBNVDQ1SnFsQkZkcTBsYjdQQ1k3X0NlbG9QN3docnZYMFd4TlZPdnBhQkJHaGZpZHZkRnphX1hXY0FZ0gGLAUFVX3lxTE5Zc2RMb0p1eERKN3NKR3JLWmllOXJ0eW54cWlRSF9PazMybVRDRU9SV2E1WGp5RGI4Wll2ZEFGTlYyVm9OTnBlRkIxb0xtRUwyUE1UNDVKcWxCRmRxMGxiN1BDWTdfQ2Vsb1A3d2hydlgwV3hOVk92cGFCQkdoZmlkdmRGemFfWFdjQVk?oc=5",
+     "ts": "2026-12-02T09:39:32Z",
+     "summary": ""
+    }
+   ],
+   "tags": [],
+   "score": 40,
+   "level": "PROBABLE",
+   "alerted": "",
+   "status": "new"
+  },
+  {
+   "id": "1ea72d5476dd",
+   "title": "PlayStation: опрос Players’ Choice за ноябрь и GTA 6",
+   "first_seen": "2026-12-02T15:20:46Z",
+   "updated": "2026-12-02T15:20:46Z",
+   "items": [
+    {
+     "id": "1ea72d5476dd",
+     "src": "gnews_ru",
+     "src_name": "Google News RU",
+     "outlet": "games.gg",
+     "group": "media_ru",
+     "weight": 40,
+     "alert": true,
+     "title": "PlayStation: опрос Players’ Choice за ноябрь и GTA 6",
+     "url": "https://news.google.com/rss/articles/CBMingJBVV95cUxNLXpmamJhWDJLeTVpd2lFTVVsQk4zNWhrSWxfejdFbUVGVS1EbVN2WHdMemhwRzNYYmJ2NlB1ZFdsbk5DLUNKRlJfOHRUZFB4Z3JaU2RlTm1ZU2JCNHJEYmFTNkp5VUNyaXd1VlRRSVFxRGNRVXVEQ2h4ZzgyeC1kYTlLZ0h4WURyTmR6cnRBeExnU1c5Tmx6OVFQRVhqanF0OTFDbmpfS3RRUElSQVhjTFlFTzg5SHdGT1VzRkpfNjhYVlo2cDZCcUZEWjBPcHd0Skk2dEswcnBLanUxbnN2YmRCc3ZVd1paV2xxdmVHb29DbVFjdTR4UEdDZ3lBRzFKbDRXaEducElCdWFVcDBUWEJfM1JMQzJTV09lZU1R?oc=5",
+     "ts": "2026-12-02T14:32:11Z",
+     "summary": ""
+    }
+   ],
+   "tags": [],
+   "score": 40,
+   "level": "PROBABLE",
+   "alerted": "",
+   "status": "new"
+  },
+  {
+   "id": "088d27eb493f",
+   "title": "I’ve Never Liked GTA Games. GTA 6 Changed My Mind",
+   "first_seen": "2026-12-02T15:20:46Z",
+   "updated": "2026-12-02T15:20:46Z",
+   "items": [
+    {
+     "id": "088d27eb493f",
+     "src": "gnews_en",
+     "src_name": "Google News EN",
+     "outlet": "IMDb",
+     "group": "media",
+     "weight": 50,
+     "alert": true,
+     "title": "I’ve Never Liked GTA Games. GTA 6 Changed My Mind",
+     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE13RENrSkE0U0trSkpVVzN0RVcyNks2OU40VF9yRTl1UnFDNUg2Nm1XSGlNSi0tLUhfSF9aWFFpUDlfVnBXcVB6M3lhMnBLdkJHeTd3SWpOc0RoOTVYeXdlbEN2RWlxMDg?oc=5",
+     "ts": "2026-12-02T15:10:49Z",
+     "summary": ""
+    }
+   ],
+   "tags": [],
+   "score": 50,
+   "level": "PROBABLE",
+   "alerted": "",
+   "status": "new"
+  },
+  {
+   "id": "737005ee40a0",
+   "title": "Is Grand Theft Auto VI Stopping Crime? N.C. Police Spot a Curious Connection",
+   "first_seen": "2026-12-02T15:20:46Z",
+   "updated": "2026-12-02T15:20:46Z",
+   "items": [
+    {
+     "id": "737005ee40a0",
+     "src": "gnews_en",
+     "src_name": "Google News EN",
+     "outlet": "Officer",
+     "group": "media",
+     "weight": 50,
+     "alert": true,
+     "title": "Is Grand Theft Auto VI Stopping Crime? N.C. Police Spot a Curious Connection",
+     "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPTEZpaFhEWXVESVJIaC1wQm9YWWFsNnN6cUhJc0tSeF9iZXBoRW5nWVh0NkpsMHpETkdsWWxHRTlMa3RNQnZMRVJjTDEwQ1RFVG5sZHRhdHpnSDFfZzAxVHZKWUMzZnJkOGRnU2lqV2ZjajZRcjB2ZnVQOEJpTG56SFQxVjdLdExTbG8zU184Q0VLUTR0MjRaWlhpQ0ZGTU9mZTdIaG5EbGQ0Y283Q25qazZ4dDQyc1NTaUY1S3dLeUJzSHppX0E?oc=5",
+     "ts": "2026-12-02T15:12:56Z",
+     "summary": ""
+    }
+   ],
+   "tags": [],
+   "score": 50,
+   "level": "PROBABLE",
+   "alerted": "",
+   "status": "new"
+  },
+  {
    "id": "77c6889280d9",
    "title": "Новый эмулятор Xbox для Windows запускает GTA 6 на ПК в нативном режиме",
    "first_seen": "2026-12-02T15:10:51Z",
@@ -274,43 +428,6 @@
    "level": "PROBABLE",
    "alerted": "",
    "status": "new"
-  },
-  {
-   "id": "b003a0db50db",
-   "title": "What happens if you block the roads in GTA 6? Someone has decided to find out",
-   "first_seen": "2026-12-02T15:01:16Z",
-   "updated": "2026-12-02T15:01:16Z",
-   "items": [
-    {
-     "id": "b003a0db50db",
-     "src": "eurogamer",
-     "src_name": "Eurogamer",
-     "outlet": "",
-     "group": "media",
-     "weight": 70,
-     "alert": true,
-     "title": "What happens if you block the roads in GTA 6? Someone has decided to find out",
-     "url": "https://www.eurogamer.net/grand-theft-auto-6-traffic-blocked-npc-driver-reaction",
-     "ts": "2026-12-02T15:00:00Z",
-     "summary": "There are many dramatic things you can do in Grand Theft Auto 6 - gang wars, parachuting, car chases at unbelievable speeds. But there are arguably just as many thrills in seeing how Rockstar's peerlessly detailed game world, with its many overlapping systems, reacts to you. Read more"
-    }
-   ],
-   "tags": [],
-   "score": 70,
-   "level": "PROBABLE",
-   "alerted": "yellow",
-   "status": "new",
-   "ai": {
-    "title_ru": "Перекрыл дороги в GTA 6 — что случилось? Эксперимент",
-    "summary": "Игрок решил проверить, как мир GTA 6 отреагирует на перекрытие дорог. По данным Eurogamer, эксперимент показал реакцию систем открытого мира.",
-    "idea": "Короткий эксперимент: перекрываем трассу в GTA 6 и смотрим на хаос. Зрителю интересно увидеть физику, ИИ и цепную реакцию вживую.",
-    "hook": "Перекрыл главную трассу в GTA 6 — и вот что устроил город.",
-    "stars": 3,
-    "scale": 5,
-    "model": "GigaChat-3-Ultra",
-    "at": "2026-12-02T15:01:20Z"
-   },
-   "msg_id": 2829
   },
   {
    "id": "2acf84678f9f",
@@ -117945,9 +118062,9 @@
  ],
  "meta": {
   "started": "2026-10-14T06:27:48Z",
-  "last_run": "2026-12-02T15:10:51Z",
+  "last_run": "2026-12-02T15:20:46Z",
   "last_log": [
-   "rockstar_site: 0/17",
+   "rockstar_site: 0/21",
    "gnews_en: 98/100",
    "gnews_ru: 98/100",
    "gamesbeat: 2/10",
