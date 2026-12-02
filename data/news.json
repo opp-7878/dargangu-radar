@@ -1,6 +1,69 @@
 {
  "stories": [
   {
+   "id": "c36257d2cc64",
+   "title": "Getting Arrested On Purpose In GTA 6",
+   "first_seen": "2026-12-02T06:01:09Z",
+   "updated": "2026-12-02T06:01:09Z",
+   "items": [
+    {
+     "id": "c36257d2cc64",
+     "src": "gnews_en",
+     "src_name": "Google News EN",
+     "outlet": "IGN",
+     "group": "media",
+     "weight": 70,
+     "alert": true,
+     "title": "Getting Arrested On Purpose In GTA 6",
+     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBEWktGUmRhVENaMnJDV1pjVmlOMHRpX01LOWcwQlc5ZEY3a3BVZzl0UE1mc0ZkcWo3dHZhUDBLaXU5eTFxYllTekVTcnpDMS1ZT3BGbjRxVEVSZng4OEtUZ1k3YVVmNEV5ano0WENDNEs?oc=5",
+     "ts": "2026-12-02T03:36:26Z",
+     "summary": ""
+    }
+   ],
+   "tags": [],
+   "score": 70,
+   "level": "PROBABLE",
+   "alerted": "yellow",
+   "status": "new",
+   "ai": {
+    "title_ru": "Игрок специально сдался копам в GTA 6 — что вышло",
+    "summary": "По данным IGN, игрок намеренно сдался полиции в GTA 6 и показал, как ведут себя копы. В ролике видно задержание и реакцию стражей порядка.",
+    "idea": "Короткий разбор сцены ареста: что делают копы, диалоги и мелкие детали. Зрителю интересно, как изменилась полиция по сравнению с GTA 5.",
+    "hook": "Я специально сдался копам в GTA 6 — вот что они сделали.",
+    "stars": 3,
+    "scale": 5,
+    "model": "GigaChat-3-Ultra",
+    "at": "2026-12-02T06:01:12Z"
+   },
+   "msg_id": 2793
+  },
+  {
+   "id": "8f81dd319052",
+   "title": "GTA 6 Graphical Downgrade Fears Put To Rest By Expert Testing",
+   "first_seen": "2026-12-02T06:01:09Z",
+   "updated": "2026-12-02T06:01:09Z",
+   "items": [
+    {
+     "id": "8f81dd319052",
+     "src": "gnews_en",
+     "src_name": "Google News EN",
+     "outlet": "Press Start Australia",
+     "group": "media",
+     "weight": 50,
+     "alert": true,
+     "title": "GTA 6 Graphical Downgrade Fears Put To Rest By Expert Testing",
+     "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPYXdNTGFQc251eXlOWC0zWG9CTXd2ZldOUnNUY0pyQ29PZnI0NVlwMmdxOGNUOTZYaFJ6bjV1YWlxYnQ3eU5ZQk1DYllrLUMtX2k3SnBQaG42ZGNEYzBMWjRzcGZSTjdxVVNyLTg4MFNmMG5vQUw0YjVvQXFReHpKQVhoSXpzNmRyUlNfQ3phY1pJUFNNN1hiSmpjOEFMWnZjVXRNMk13OWNzZGR6TXYxdVhrbVpHbW4y?oc=5",
+     "ts": "2026-12-02T05:52:38Z",
+     "summary": ""
+    }
+   ],
+   "tags": [],
+   "score": 50,
+   "level": "PROBABLE",
+   "alerted": "",
+   "status": "new"
+  },
+  {
    "id": "ed9108ea1af7",
    "title": "GTA 6: где найти золотой гольф-кар Glamour Candy — гайд",
    "first_seen": "2026-12-02T05:50:45Z",
@@ -120171,197 +120234,15 @@
    "level": "PROBABLE",
    "alerted": "",
    "status": "new"
-  },
-  {
-   "id": "9dc4c5b7b49b",
-   "title": "Forget GTA 6, Rockstar’s Best Open-World Game Movie Adaptation Reportedly in Works for $100M+",
-   "first_seen": "2026-11-24T22:50:55Z",
-   "updated": "2026-11-25T05:50:46Z",
-   "items": [
-    {
-     "id": "9dc4c5b7b49b",
-     "src": "gnews_en",
-     "src_name": "Google News EN",
-     "outlet": "IMDb",
-     "group": "media",
-     "weight": 50,
-     "alert": true,
-     "title": "Forget GTA 6, Rockstar’s Best Open-World Game Movie Adaptation Reportedly in Works for $100M+",
-     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5aZHY4SE5fRnkzVHhoRFRoRUdMUmszR0E2Q0phR2c3Q3hjN1NlY1NoX1VYSzhUNmZHYU02UjY5SzFiVzhfeF9jemhwSVJqU19URnptcVZaRFRfa0t3OWdqd0ozZ2Z2U0k?oc=5",
-     "ts": "2026-11-24T22:45:17Z",
-     "summary": ""
-    },
-    {
-     "id": "709614141da8",
-     "src": "gnews_en",
-     "src_name": "Google News EN",
-     "outlet": "IMDb",
-     "group": "media",
-     "weight": 50,
-     "alert": true,
-     "title": "Forget GTA 6, Rockstar’s Best Open-World Game Movie Adaptation Reportedly in Works for $100M+",
-     "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5QeGkwVGJlOWxwaTU0MnFJV1h3dkhDSWhQUGljWlpNOUlhT3NEY3FlZkhMbXhCVjlJOGxpMnZmUVZ4TlRvZHV0dy1IRWRrdndkclVaN3RQQkNrbGhKaEhkaG1VMVc?oc=5",
-     "ts": "2026-11-25T04:13:05Z",
-     "summary": ""
-    }
-   ],
-   "tags": [
-    "цена/издания"
-   ],
-   "score": 65,
-   "level": "PROBABLE",
-   "alerted": "yellow",
-   "status": "new",
-   "ai": {
-    "title_ru": "Фильм по Rockstar за 100 млн: что это значит для GTA 6?",
-    "summary": "По данным IMDb, в разработке находится экранизация лучшей игры Rockstar с бюджетом более 100 млн долларов. Официальных деталей о проекте пока нет, но новость подогрела интерес к вселенной студии.",
-    "idea": "Угол: «100 млн на фильм по Rockstar — что это значит для GTA 6?» Коротко объясняем, почему это может быть GTA или RDR и как это влияет на ожидания GTA 6.",
-    "hook": "100 миллионов на фильм по Rockstar — при чём тут GTA 6?",
-    "stars": 3,
-    "scale": 5,
-    "model": "GigaChat-3-Ultra",
-    "at": "2026-11-24T22:50:59Z"
-   },
-   "msg_id": 2198
-  },
-  {
-   "id": "1d8c53620972",
-   "title": "Около миллиона человек провели в GTA 6 больше 50 часов",
-   "first_seen": "2026-11-24T10:50:47Z",
-   "updated": "2026-11-25T05:50:46Z",
-   "items": [
-    {
-     "id": "1d8c53620972",
-     "src": "gnews_ru",
-     "src_name": "Google News RU",
-     "outlet": "Igromania.ru",
-     "group": "media_ru",
-     "weight": 40,
-     "alert": true,
-     "title": "Около миллиона человек провели в GTA 6 больше 50 часов",
-     "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPTl9mc2tmbm9uUmVaUkRTbjYwNnVOcl90MlFHNlE1c2RZSHJOdWFnZTRjS2NWaVBFcTU5Mktxd19GMXl4X1BWVHAzMWx6LVRFdDBfYVhIRUhSdjhWOG9xbXkzRUVBYzRhYURHZlJhV1dMWlBYY1MtS2pkcFFBeEdyY0JieUxfLTBvbGJjdUdmVVNPRzNBV0FBaFh0eHFCZURMU3MzRTNDU01JRk5FM0pNSGxEdHZRTFFiSzZVdThZVQ?oc=5",
-     "ts": "2026-11-24T10:44:05Z",
-     "summary": ""
-    },
-    {
-     "id": "a059942566b9",
-     "src": "gnews_ru",
-     "src_name": "Google News RU",
-     "outlet": "Onlíner",
-     "group": "media_ru",
-     "weight": 40,
-     "alert": true,
-     "title": "Наконец-то некстген! Провели в GTA VI больше 50 часов и делимся впечатлениями",
-     "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE03bjRUMmJnbHdDRzRSSEp0TTl1bE9hR0xBa3FJa2N3Qi0zMmdHZW81d3lzUzEyekxmU3R3WkRtZnZMTm54SHBITGlOanN0X1JaYjBtc0dQSEFKdkE3?oc=5",
-     "ts": "2026-11-25T05:00:09Z",
-     "summary": ""
-    }
-   ],
-   "tags": [],
-   "score": 48,
-   "level": "PROBABLE",
-   "alerted": "",
-   "status": "new"
-  },
-  {
-   "id": "60c0f94448ab",
-   "title": "Создатели «Ведьмака 4» сравнили игру с GTA 6",
-   "first_seen": "2026-11-25T05:50:46Z",
-   "updated": "2026-11-25T05:50:46Z",
-   "items": [
-    {
-     "id": "60c0f94448ab",
-     "src": "gnews_ru",
-     "src_name": "Google News RU",
-     "outlet": "Igromania.ru",
-     "group": "media_ru",
-     "weight": 40,
-     "alert": true,
-     "title": "Создатели «Ведьмака 4» сравнили игру с GTA 6",
-     "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNaDBkV1loY3FXeENGZWVMOEMzTG92MWFPQVhDYjZaRmN3UWItUFd3T2VpX0JBZlRHa0RZMWNXa3g1TEp3bmpYS2w1ZjEzYm5HY0g3Wm9tLTk1VHZ3N2Vta2t4cmd5YmtyY3p1ZTM5SGMteHFQZU5fSFF6S3MxVVYtQ3UyY05OM0VqMkhiWXBvYzN2RnFCQTlMaDc2WVFpRnoxY2Y3aW5BamZCRkJv?oc=5",
-     "ts": "2026-11-25T05:39:00Z",
-     "summary": ""
-    }
-   ],
-   "tags": [],
-   "score": 40,
-   "level": "PROBABLE",
-   "alerted": "",
-   "status": "new"
-  },
-  {
-   "id": "aeaf4b995b94",
-   "title": "An enthusiast reduced the size of GTA 6 from 220 GB to 167 GB by compressing textures and audio.",
-   "first_seen": "2026-11-25T05:50:46Z",
-   "updated": "2026-11-25T05:50:46Z",
-   "items": [
-    {
-     "id": "aeaf4b995b94",
-     "src": "gnews_en",
-     "src_name": "Google News EN",
-     "outlet": "GameGPU",
-     "group": "media",
-     "weight": 50,
-     "alert": true,
-     "title": "An enthusiast reduced the size of GTA 6 from 220 GB to 167 GB by compressing textures and audio.",
-     "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNOXdXWFF6dGlna214N20zQVBGU3NDcmxTRnVlelM1NjlKbmJyRjAwUzZlbUJtcnZxTHZTaHdXVUpXQ1RyRDlETWMzNXlvTWhjUlBxWDBFTGZfLWNmNzNmQzBBd2xQalRocnl1bktWWXVYRG50ZFp6RFJJOEVYdmNISTlCQUl6TV8yVElxTTd1a24zS1MzMWwxZDRBMjhPekRRTEY2Nk94VFhVanJDU2pSUTVxM1N3c0tT?oc=5",
-     "ts": "2026-11-25T05:45:53Z",
-     "summary": ""
-    }
-   ],
-   "tags": [
-    "размер/preload"
-   ],
-   "score": 65,
-   "level": "PROBABLE",
-   "alerted": "yellow",
-   "status": "new",
-   "ai": {
-    "title_ru": "GTA 6 ужали с 220 до 167 ГБ: фанат сжал файлы",
-    "summary": "Энтузиаст уменьшил размер GTA 6 с 220 до 167 ГБ, сжав текстуры и аудио. Об этом сообщил GameGPU. Это может намекнуть на реальный вес игры и возможную предзагрузку.",
-    "idea": "Покажем таймлайн сжатия: от 220 ГБ к 167 ГБ с пометками «текстуры» и «аудио», плюс иконка предзагрузки. Зрителю важно понять, сколько реально займёт GTA 6 и ждать ли предзагрузку 12 ноября.",
-    "hook": "GTA 6 весит 220 ГБ? Один фанат ужал до 167 — смотри как.",
-    "stars": 3,
-    "scale": 5,
-    "model": "GigaChat-3-Ultra",
-    "at": "2026-11-25T05:50:54Z"
-   },
-   "msg_id": 2213
-  },
-  {
-   "id": "f9801be1cbc8",
-   "title": "Project Leonida DMCA Takedown: 2,900+ Forks Hit",
-   "first_seen": "2026-11-25T05:50:46Z",
-   "updated": "2026-11-25T05:50:46Z",
-   "items": [
-    {
-     "id": "f9801be1cbc8",
-     "src": "gnews_en",
-     "src_name": "Google News EN",
-     "outlet": "shattered.io",
-     "group": "media",
-     "weight": 50,
-     "alert": true,
-     "title": "Project Leonida DMCA Takedown: 2,900+ Forks Hit",
-     "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPU0NNajhPLWp5NkoydExLakJPOWJaLURqazZGWFpXMkhKVTVxb3dKTWFVbzAtRmgyWjY5RXNYYXB6aTBxVlNGZnVrZEdmV29kdlJJS2VKYkl5UzdiWDJCbVpZcGRQdXF5MkRXeF9ORFpGeUpRU0JkUzdOeURDT1E1UERjS3JwUEo2eVdad3ZuUEFPOXFXdGpWNw?oc=5",
-     "ts": "2026-11-25T05:46:26Z",
-     "summary": ""
-    }
-   ],
-   "tags": [],
-   "score": 50,
-   "level": "PROBABLE",
-   "alerted": "",
-   "status": "new"
   }
  ],
  "meta": {
   "started": "2026-10-14T06:27:48Z",
-  "last_run": "2026-12-02T05:50:45Z",
+  "last_run": "2026-12-02T06:01:13Z",
   "last_log": [
-   "rockstar_site: 0/11",
+   "rockstar_site: 0/9",
    "gnews_en: 98/100",
-   "gnews_ru: 99/100",
+   "⚠️ gnews_ru: HTTP Error 429: Too Many Requests",
    "gamesbeat: 2/10",
    "vgc: 5/10",
    "insider_gaming: 7/10",
@@ -120376,7 +120257,7 @@
    "tg_gta6_m: 1/2",
    "tg_gta6newsdaily: 3/18"
   ],
-  "digest": "2026-12-01@21",
+  "digest": "2026-12-02@9",
   "tg_offset": 854319078
  }
 }
