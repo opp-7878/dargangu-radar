@@ -1,6 +1,173 @@
 {
  "stories": [
   {
+   "id": "18ff5162b085",
+   "title": "Grand Theft Auto VI Had Biggest Physical Launch in the US Since 2023's Zelda: Tears of the Kingdom",
+   "first_seen": "2026-12-02T16:31:01Z",
+   "updated": "2026-12-02T17:50:50Z",
+   "items": [
+    {
+     "id": "18ff5162b085",
+     "src": "gnews_en",
+     "src_name": "Google News EN",
+     "outlet": "VGChartz",
+     "group": "media",
+     "weight": 50,
+     "alert": true,
+     "title": "Grand Theft Auto VI Had Biggest Physical Launch in the US Since 2023's Zelda: Tears of the Kingdom",
+     "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQQXRod1pzeFB5dFdXMlZnM1NVR3RMWW1SeE00d05ZQTBhbzdsazNlX1cxYTJLNmNrTk5xMHNCS2hiWnRZRWVQWDNzcnBvRTZuNWRhVWxBYXpnTWNiMkNnM2FrbDlUd1ZuZVAzT1p6ek5ySDItWDA1d2lXZjZWMVI0VnlGdF9rV1UzNVA3aGJIMEhDcDUwNTBZaFVoRWFIOURUN0ZFNXRwZGg1SXNMSEY4c3BZa2JGOTJiQmx3VFNTS19PTUFFZG5LaGVfR2dfM1RXTHpZ?oc=5",
+     "ts": "2026-12-02T16:21:28Z",
+     "summary": ""
+    },
+    {
+     "id": "1642cd8c6cd8",
+     "src": "gnews_en",
+     "src_name": "Google News EN",
+     "outlet": "shattered.io",
+     "group": "media",
+     "weight": 50,
+     "alert": true,
+     "title": "GTA VI Biggest US Physical Launch Since Zelda: TOTK",
+     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQZFNNdkFTWEdxSk1GODJkbWlscGhpTG5TdVkzTnNVNnM5Z2w5dUNJX05pYkRkaHJfMmJHUjM0d3hFZ2tKNDZUSW81V3dKazl6LTItWk1iWXJ2UWdRbWtzZDFKUEhDQU81SmtSVmRtUTd2cERQdjNyN2ZzcmdqSzhpRDZqUzRkNzRUVnVPQkN3R3BNU2M2S19ZQ0g5NGVhOVhYTGpSVg?oc=5",
+     "ts": "2026-12-02T17:40:37Z",
+     "summary": ""
+    }
+   ],
+   "tags": [],
+   "score": 58,
+   "level": "PROBABLE",
+   "alerted": "yellow",
+   "status": "new",
+   "ai": {
+    "title_ru": "GTA 6: крупнейший физический запуск в США с 2023 года",
+    "summary": "По данным VGChartz и shattered.io, GTA 6 показала крупнейший физический запуск в США с 2023 года, обойдя все релизы после Zelda: Tears of the Kingdom. Речь о продажах дисков в первый уик-энд. Цифровые продажи в отчёте не указаны.",
+    "idea": "Сравнение уик-эндов на полках магазинов: стопки коробок GTA 6 против последних громких релизов. Зрителю интересно увидеть, кто реально «взорвал» розницу после 2023 года.",
+    "hook": "GTA 6 рвет чарты коробок: крупнейший запуск в США с 2023 года.",
+    "stars": 4,
+    "scale": 5,
+    "model": "GigaChat-3-Ultra",
+    "at": "2026-12-02T17:50:54Z"
+   },
+   "msg_id": 2840
+  },
+  {
+   "id": "25019bbf199a",
+   "title": "GTA 6’s reported graphics downgrade analyzed by Digital Foundry",
+   "first_seen": "2026-12-01T18:20:57Z",
+   "updated": "2026-12-02T17:50:50Z",
+   "items": [
+    {
+     "id": "25019bbf199a",
+     "src": "gnews_en",
+     "src_name": "Google News EN",
+     "outlet": "Notebookcheck",
+     "group": "media",
+     "weight": 50,
+     "alert": true,
+     "title": "GTA 6’s reported graphics downgrade analyzed by Digital Foundry",
+     "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQbmtMWlFpVXp2QXRsZWE5Rl94U1Y1Q0tRbTVORVJtNTN4dnhzVkc0MGxabUxJdUQtbkF1TzRuVVNoWEw1VnlTREh4bi1SQ080cmhkeFdGSzdwSGJRQV9ZR3ZiZTA2MFdxNlVLZDliR2txdk9FY25wb19WTHJBcHkxaVhwYjV6Qm5ta1hZdnhreEdibG5Oc1NOcEM2SW04THdHeTZZamVENWZEbWxW?oc=5",
+     "ts": "2026-12-01T17:39:00Z",
+     "summary": ""
+    },
+    {
+     "id": "5f19969bba45",
+     "src": "gtaboom",
+     "src_name": "GTA Boom",
+     "outlet": "",
+     "group": "fansite",
+     "weight": 45,
+     "alert": true,
+     "title": "Digital Foundry Says the GTA 6 Patch Downgrade Was Just the Weather",
+     "url": "https://www.gtaboom.com/digital-foundry-says-the-gta-6-patch-downgrade-was-just-the-weather-7ddb",
+     "ts": "2026-12-02T17:42:05Z",
+     "summary": "Digital Foundry found no downgrade in its GTA 6 tests of 1.002.002, which fixed stuck weather and let clouds roll in again."
+    }
+   ],
+   "tags": [],
+   "score": 58,
+   "level": "PROBABLE",
+   "alerted": "late",
+   "status": "new"
+  },
+  {
+   "id": "80c08203b18b",
+   "title": "GTA 6: How to complete the ‘Find Cars for Wyman’ mission",
+   "first_seen": "2026-12-02T17:50:50Z",
+   "updated": "2026-12-02T17:50:50Z",
+   "items": [
+    {
+     "id": "80c08203b18b",
+     "src": "gnews_en",
+     "src_name": "Google News EN",
+     "outlet": "Traxion.GG",
+     "group": "media",
+     "weight": 50,
+     "alert": true,
+     "title": "GTA 6: How to complete the ‘Find Cars for Wyman’ mission",
+     "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBUcklwUEtKaEFLQ0l5RFo3QTZXS0tic3hpeVFIWXZ3S1BHRnhwdmR1a3pNV2J1eDdGZkcyVnlOWU5pb3QxZ2ZmRm1yNmcyYUlCbWVtZC1hRlo2ZElnVzZYR0ZCX3BVTVBfYVV1a0RGcUFCbU9uM1FNa2Zia3Njdw?oc=5",
+     "ts": "2026-12-02T17:43:52Z",
+     "summary": ""
+    }
+   ],
+   "tags": [],
+   "score": 50,
+   "level": "PROBABLE",
+   "alerted": "",
+   "status": "new"
+  },
+  {
+   "id": "ce75a6a3e139",
+   "title": "GTA VI Top Fun Trophy: How Drone Racing Works",
+   "first_seen": "2026-12-02T17:50:49Z",
+   "updated": "2026-12-02T17:50:49Z",
+   "items": [
+    {
+     "id": "ce75a6a3e139",
+     "src": "gnews_en",
+     "src_name": "Google News EN",
+     "outlet": "destroy all fanboys!",
+     "group": "media",
+     "weight": 50,
+     "alert": true,
+     "title": "GTA VI Top Fun Trophy: How Drone Racing Works",
+     "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNQlZPS2Z5d1puNmZpYm5ZVkpTNEt4b3c1QldWTzV6dW5fU1FzQmRIVjZFSUhRcUpjX1psd1F0M3ZDdUJJU0V4a1NVTW11YVdSVHItTl9CdGtfbnZlRHVYTFdhRklFb0ZCQmF1bm4ydlBBT2NxWXFjSDhjREFNOG1BSEtwbw?oc=5",
+     "ts": "2026-12-02T17:27:23Z",
+     "summary": ""
+    }
+   ],
+   "tags": [],
+   "score": 50,
+   "level": "PROBABLE",
+   "alerted": "",
+   "status": "new"
+  },
+  {
+   "id": "d513f27c0564",
+   "title": "All Meditation Spots in GTA 6",
+   "first_seen": "2026-12-02T17:50:49Z",
+   "updated": "2026-12-02T17:50:49Z",
+   "items": [
+    {
+     "id": "d513f27c0564",
+     "src": "gnews_en",
+     "src_name": "Google News EN",
+     "outlet": "Rock Paper Shotgun",
+     "group": "media",
+     "weight": 50,
+     "alert": true,
+     "title": "All Meditation Spots in GTA 6",
+     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5NN1BWNHJ1c1F0VVJiUTNFWnBjd1F1N1k3Z29zNFBsaENnaXVzS1dwRUVkNEVmejZoVzVaZlZrMGJHc29pTGlaU0lXR2Q1WGhhODdvQ3U0UFBMUllKckF5aHBremZtcWVTV2VV?oc=5",
+     "ts": "2026-12-02T17:35:30Z",
+     "summary": ""
+    }
+   ],
+   "tags": [],
+   "score": 50,
+   "level": "PROBABLE",
+   "alerted": "",
+   "status": "new"
+  },
+  {
    "id": "b2c261edbf36",
    "title": "GTA 6's Overlooked Map Feature Is a Game-Changer for Exploration",
    "first_seen": "2026-12-02T17:40:46Z",
@@ -1936,32 +2103,6 @@
      "title": "GTA 6 has reportedly surpassed 60 million copies sold, more than 75% of them for PlayStation 5",
      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNOTVDQTBmSkhPMjRwbXltcUFxNDZleGNhMko5SDhYR1hPRGhOd0dsTzJVSkdNZDRfR3M0LWtXMXpSUVJ4U2cwek9nZjhlME5vb2ZSazNrQXJQcUp4YWV1a2xLUkx1emtmX1hrWXY0UTZBMVNJR3J0Mk9xSXFrc290VUdfaFdQWS1YaExhWHdqbGIyeDNNcUs0a09GR0ZNM19ERmZNanBCLWNPZGVDTk1mNldZRnB6d19vWW5DRlJVNA?oc=5",
      "ts": "2026-12-02T16:19:36Z",
-     "summary": ""
-    }
-   ],
-   "tags": [],
-   "score": 50,
-   "level": "PROBABLE",
-   "alerted": "",
-   "status": "new"
-  },
-  {
-   "id": "18ff5162b085",
-   "title": "Grand Theft Auto VI Had Biggest Physical Launch in the US Since 2023's Zelda: Tears of the Kingdom",
-   "first_seen": "2026-12-02T16:31:01Z",
-   "updated": "2026-12-02T16:31:01Z",
-   "items": [
-    {
-     "id": "18ff5162b085",
-     "src": "gnews_en",
-     "src_name": "Google News EN",
-     "outlet": "VGChartz",
-     "group": "media",
-     "weight": 50,
-     "alert": true,
-     "title": "Grand Theft Auto VI Had Biggest Physical Launch in the US Since 2023's Zelda: Tears of the Kingdom",
-     "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQQXRod1pzeFB5dFdXMlZnM1NVR3RMWW1SeE00d05ZQTBhbzdsazNlX1cxYTJLNmNrTk5xMHNCS2hiWnRZRWVQWDNzcnBvRTZuNWRhVWxBYXpnTWNiMkNnM2FrbDlUd1ZuZVAzT1p6ek5ySDItWDA1d2lXZjZWMVI0VnlGdF9rV1UzNVA3aGJIMEhDcDUwNTBZaFVoRWFIOURUN0ZFNXRwZGg1SXNMSEY4c3BZa2JGOTJiQmx3VFNTS19PTUFFZG5LaGVfR2dfM1RXTHpZ?oc=5",
-     "ts": "2026-12-02T16:21:28Z",
      "summary": ""
     }
    ],
@@ -18335,32 +18476,6 @@
    ],
    "tags": [],
    "score": 45,
-   "level": "PROBABLE",
-   "alerted": "",
-   "status": "new"
-  },
-  {
-   "id": "25019bbf199a",
-   "title": "GTA 6’s reported graphics downgrade analyzed by Digital Foundry",
-   "first_seen": "2026-12-01T18:20:57Z",
-   "updated": "2026-12-01T18:20:57Z",
-   "items": [
-    {
-     "id": "25019bbf199a",
-     "src": "gnews_en",
-     "src_name": "Google News EN",
-     "outlet": "Notebookcheck",
-     "group": "media",
-     "weight": 50,
-     "alert": true,
-     "title": "GTA 6’s reported graphics downgrade analyzed by Digital Foundry",
-     "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQbmtMWlFpVXp2QXRsZWE5Rl94U1Y1Q0tRbTVORVJtNTN4dnhzVkc0MGxabUxJdUQtbkF1TzRuVVNoWEw1VnlTREh4bi1SQ080cmhkeFdGSzdwSGJRQV9ZR3ZiZTA2MFdxNlVLZDliR2txdk9FY25wb19WTHJBcHkxaVhwYjV6Qm5ta1hZdnhreEdibG5Oc1NOcEM2SW04THdHeTZZamVENWZEbWxW?oc=5",
-     "ts": "2026-12-01T17:39:00Z",
-     "summary": ""
-    }
-   ],
-   "tags": [],
-   "score": 50,
    "level": "PROBABLE",
    "alerted": "",
    "status": "new"
@@ -116320,647 +116435,13 @@
    "status": "new",
    "ai_fail": 1,
    "ai_error": "JSONDecodeError: Expecting ':' delimiter: line 2 column 68 (char 69)"
-  },
-  {
-   "id": "f8873a8d6231",
-   "title": "This GTA 6 Radio Station Represents Its Florida-Inspired Setting Perfectly",
-   "first_seen": "2026-11-25T17:31:05Z",
-   "updated": "2026-11-25T17:50:49Z",
-   "items": [
-    {
-     "id": "f8873a8d6231",
-     "src": "ign",
-     "src_name": "IGN",
-     "outlet": "",
-     "group": "media",
-     "weight": 70,
-     "alert": true,
-     "title": "This GTA 6 Radio Station Represents Its Florida-Inspired Setting Perfectly",
-     "url": "https://www.ign.com/articles/this-gta-6-radio-station-represents-its-florida-inspired-setting-perfectly",
-     "ts": "2026-11-25T17:13:05Z",
-     "summary": "Southern hip-hop deserves its respect in rap history and GTA 6 celebrates it with its own radio station full of bangers from Outkast, T.I., Trick Daddy, Gucci Mane, and so many more."
-    },
-    {
-     "id": "cb4a234d8f8d",
-     "src": "gnews_en",
-     "src_name": "Google News EN",
-     "outlet": "IGN Nordic",
-     "group": "media",
-     "weight": 50,
-     "alert": true,
-     "title": "This GTA 6 Radio Station Represents Its Florida-Inspired Setting Perfectly",
-     "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxObnRVM2l2WnQ1RzlQOHZVSVJlYW9SVGZ1MEx4U2JvVVZJbENka1doYnVLTXRMTGRKYVktS1lBYVpnTlk4U2tITFQ4a0FTejBVczB3RUhVSzFXMDREYVlQQjEteUZ2V0FQS1RzdjlzcWJ3clZndkxEb1hwRkFjMDhmNFl4bjNvSkRSZThKNUxEb3lPU1QwT1E3UEc2UXVCRHpzaVpNcFh6aHctb1NGeGZGa0IzZDdyQzZVWEtNLTVtVnRuQQ?oc=5",
-     "ts": "2026-11-25T17:28:30Z",
-     "summary": ""
-    },
-    {
-     "id": "d76b1b02a828",
-     "src": "gnews_en",
-     "src_name": "Google News EN",
-     "outlet": "IGN Southeast Asia",
-     "group": "media",
-     "weight": 50,
-     "alert": true,
-     "title": "This GTA 6 Radio Station Represents Its Florida-Inspired Setting Perfectly",
-     "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOMjg1NXJPdnFRanRTM0VlMjFpNlYtZ3dnSzVMMFFqWU9zMUVxQWp4RFcyNEtQZkt0c1NiRTFOemNGbWNtXzN4cE5IRU15Yk4teGhxVXZzckQtemRoc1B6cG05Yk4wenBMaUY5VEdueXFUdmhyejBBajd5SWRfYUZJREhmYXFzV01nVXd4aEZBaFlzM1E4TmM1SWpldmRiY01qcXRmcUh1ZUZvV2ZZSVVDWmRScFB4UEZaYWhpZDVhXzdNNDhGZjdhOWdVMklQMDk3?oc=5",
-     "ts": "2026-11-25T17:48:39Z",
-     "summary": ""
-    }
-   ],
-   "tags": [],
-   "score": 86,
-   "level": "PROBABLE",
-   "alerted": "yellow",
-   "status": "new",
-   "ai": {
-    "title_ru": "🔥 Радио GTA 6: южный хип-хоп, Outkast, T.I. и Trick Daddy",
-    "summary": "По данным IGN, в GTA 6 будет радиостанция с южным хип-хопом, которая идеально передаёт флоридский сеттинг. В плейлисте — Outkast, T.I., Trick Daddy, Gucci Mane и другие.",
-    "idea": "Короткий микс треков радиостанции под кадры Вайс-Сити: зритель сразу «слышит» атмосферу и понимает настроение игры.",
-    "hook": "Саундтрек Вайс-Сити уже качает: южный хип-хоп в GTA 6 — вот плейлист.",
-    "stars": 4,
-    "scale": 5,
-    "model": "GigaChat-3-Ultra",
-    "at": "2026-11-25T17:31:10Z"
-   },
-   "msg_id": 2273
-  },
-  {
-   "id": "98c1dad8187a",
-   "title": "4 more songs added to Grand Theft Auto VI: The Album",
-   "first_seen": "2026-11-25T17:31:05Z",
-   "updated": "2026-11-25T17:50:49Z",
-   "items": [
-    {
-     "id": "98c1dad8187a",
-     "src": "gnews_en",
-     "src_name": "Google News EN",
-     "outlet": "Paste Magazine",
-     "group": "media",
-     "weight": 50,
-     "alert": true,
-     "title": "4 more songs added to Grand Theft Auto VI: The Album",
-     "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPaVMzSVdvbHZYVklnRlppMUtQV0FKTjBzdkhMNFJLdU1WY2M4NnJuTmNlZDRZVHZaZ3BPbVZkTkI5dWJ5eGk3ZlpVaWRtZHkxdnVaVEpaQldYSjJrSS01T0tsQWFpWjQyVkRMOXJMY3ZxZGRnOWY5Mk9pT2pmZUZqeDFtV29vVmZlRzdVV1lfdUJsM2Q2cTBUcA?oc=5",
-     "ts": "2026-11-25T17:20:00Z",
-     "summary": ""
-    },
-    {
-     "id": "b9f2321b04ba",
-     "src": "gnews_en",
-     "src_name": "Google News EN",
-     "outlet": "Paste Magazine",
-     "group": "media",
-     "weight": 50,
-     "alert": true,
-     "title": "4 more songs added to Grand Theft Auto VI: The Album",
-     "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNbjBoS1hmRVZaZmt3UTlobXowcTBsWW1LYWQ5Rk5aNWg3Vi1CWEFTQktlUGlRS1VTSDA5RGNyV1E1TnRCaFRnam95RXQyWlJONVBjM3hJYTZLTXNseDVZa2E1OWp4T1JqNjNYZ2JxWjIzck0yaHFmNFNOS1JzSVVuaUlSQVBVX1lLRTlkb3FjaTBCdU0?oc=5",
-     "ts": "2026-11-25T17:20:00Z",
-     "summary": ""
-    }
-   ],
-   "tags": [],
-   "score": 50,
-   "level": "PROBABLE",
-   "alerted": "",
-   "status": "new"
-  },
-  {
-   "id": "cda2a1d993ce",
-   "title": "Welcome to Vice City: 15 GTA 6 Tips to Rule the Underworld Fast",
-   "first_seen": "2026-11-25T17:01:13Z",
-   "updated": "2026-11-25T17:50:49Z",
-   "items": [
-    {
-     "id": "cda2a1d993ce",
-     "src": "gnews_en",
-     "src_name": "Google News EN",
-     "outlet": "PCMag",
-     "group": "media",
-     "weight": 50,
-     "alert": true,
-     "title": "Welcome to Vice City: 15 GTA 6 Tips to Rule the Underworld Fast",
-     "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNUjRFNTVVM0lwZkN6RXZjclFtVGM1cjJpdVFhemtsLVVHNGNsQzAzejFESjFmWnE1VlFzcEgtSWktNFRPOVhOMFdtcnpzZE9jUExyc0E3UXY0WHdYX1pleV9HU0x2RkFaY08ydGFNUzhhZG5FSFBNakoyVzB5WTdpYXJWZXRWa3J2bnhTWFR4WXFYSXFJUHpB?oc=5",
-     "ts": "2026-11-25T16:43:21Z",
-     "summary": ""
-    },
-    {
-     "id": "6d1e8bb87576",
-     "src": "gnews_en",
-     "src_name": "Google News EN",
-     "outlet": "PCMag UK",
-     "group": "media",
-     "weight": 50,
-     "alert": true,
-     "title": "Welcome to Vice City: 15 GTA 6 Tips to Rule the Underworld Fast",
-     "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOSnhHTGFORWx4N1hTeDlYX0RBRnlocDJjUGFHTWpnclZDLWNhZVdxTnNxc2tuT2F0aHVlQnhLNlFzOHVXVUQwd1htdEgyLTliLVg1M2JrbmplSk10bldTc0JPai1yZmZCMW5IQmFaeXVQeWVVQ0NZNGtiRDlYVjgwU0VBNG0tUEc4aEtlcGIzQkpYOVFjY0hObg?oc=5",
-     "ts": "2026-11-25T16:43:02Z",
-     "summary": ""
-    }
-   ],
-   "tags": [],
-   "score": 58,
-   "level": "PROBABLE",
-   "alerted": "yellow",
-   "status": "new",
-   "ai": {
-    "title_ru": "🔥 15 советов, как быстро стать боссом в Вайс-Сити",
-    "summary": "PCMag и PCMag UK опубликовали подборку из 15 советов по GTA 6 для быстрого старта в Вайс-Сити. В материалах — базовые тактики и подсказки по освоению открытого мира. Rockstar это не подтверждала, советы основаны на опыте авторов.",
-    "idea": "Короткий топ-5 советов из подборки PCMag с динамичным геймплейным монтажом — зритель сразу получает пользу и хочет досмотреть. Формат «быстрые советы» идеально заходит в Shorts и цепляет тех, кто готовится к запуску.",
-    "hook": "Хочешь стать боссом в Вайс-Сити за вечер? Вот 5 быстрых советов.",
-    "stars": 3,
-    "scale": 5,
-    "model": "GigaChat-3-Ultra",
-    "at": "2026-11-25T17:50:56Z"
-   },
-   "msg_id": 2282
-  },
-  {
-   "id": "023c57e94674",
-   "title": "GTA 6 First Official Paid DLC Released For All Players",
-   "first_seen": "2026-11-25T10:31:01Z",
-   "updated": "2026-11-25T17:50:49Z",
-   "items": [
-    {
-     "id": "023c57e94674",
-     "src": "gnews_en",
-     "src_name": "Google News EN",
-     "outlet": "ScreenRant",
-     "group": "media",
-     "weight": 50,
-     "alert": true,
-     "title": "GTA 6 First Official Paid DLC Released For All Players",
-     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE4yeWQxNU9YcDdjaEd5WUplYUloRHVwZ0xaTEhXRVRVSks5LTVfbGttSmxmR1ZDN2IyWnJLSVlrc0ZXNTBVeVYwM09YWjFFNFFkTFl4Y0tkQmV0UTdNQ3NSTUoyOXE3ektrVVpIZXVoYw?oc=5",
-     "ts": "2026-11-25T10:26:37Z",
-     "summary": ""
-    },
-    {
-     "id": "63ebd0131afb",
-     "src": "gnews_en",
-     "src_name": "Google News EN",
-     "outlet": "OpenCritic",
-     "group": "media",
-     "weight": 50,
-     "alert": true,
-     "title": "GTA 6 First Official Paid DLC Released For All Players",
-     "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQQkRrS1d2QjRPaG1yb3pJVWlrNy05TjFKOS12T2FjMXl4WjRGWi1LaE10dlVTazJVaXloVmlRTF9zdWF1WldKdl9CaEpwU3N3cHBidmdhM2VjdWdxd195ZzRUXzFkbTU4WlM1S0gtaF9KTGVuNTg5aVA1MVQ5UWprQVBPYldjelNHei0zWEowc05HUQ?oc=5",
-     "ts": "2026-11-25T10:30:01Z",
-     "summary": ""
-    },
-    {
-     "id": "1bc157990e59",
-     "src": "gnews_en",
-     "src_name": "Google News EN",
-     "outlet": "OpenCritic",
-     "group": "media",
-     "weight": 50,
-     "alert": true,
-     "title": "First Official GTA 6 Paid DLC Releases for Everyone",
-     "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPcWlkakdFNFNLa2xra2pnU2NscVZ5ekhVZ0w1eGNVS21wV3gzSEFSeUNJa0o2WDdLdHVmdGV6LUVULVhMWndXLXBMYTBMRVJzQ1VpWlpsVUhwQi1iNTJFMjR4b1Rjenp3YUtXZm1PM1BUMUZ1MVM5anVIaXVGSzFCeXl5aXJlNXdWV1FQQkRn?oc=5",
-     "ts": "2026-11-25T15:21:16Z",
-     "summary": ""
-    },
-    {
-     "id": "9c7c61fec95b",
-     "src": "gnews_en",
-     "src_name": "Google News EN",
-     "outlet": "DualShockers",
-     "group": "media",
-     "weight": 50,
-     "alert": true,
-     "title": "The First GTA 6 DLC is Now Live for All Players",
-     "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNZ2V6ZlZ6RHVDLWhocTU0MEo4Zm9xUm9nNkZrSTBCSThCTGdUWjJ4V3BtTV85RExXVV9lQzNtemQwa1RsTEI2U0NFUUpiRWIzSVUydWZ2bnhXZjVCMDdPMS0tZ3ZiYkRyTGR0a0tpNHNxcXBVbXFpU0tjTDhTeEFIZGZDYw?oc=5",
-     "ts": "2026-11-25T17:39:00Z",
-     "summary": ""
-    }
-   ],
-   "tags": [],
-   "score": 66,
-   "level": "PROBABLE",
-   "alerted": "yellow",
-   "status": "new",
-   "ai": {
-    "title_ru": "Первое платное DLC для GTA 6 уже вышло для всех",
-    "summary": "Вышло первое официальное платное дополнение для GTA 6, доступное всем игрокам. Об этом сообщили ScreenRant и OpenCritic.",
-    "idea": "Короткий обзор первого платного DLC для GTA 6: что добавили и стоит ли брать. Зрителю важно понять ценность за свои деньги.",
-    "hook": "Первое платное DLC для GTA 6 уже доступно всем — что внутри?",
-    "stars": 4,
-    "scale": 5,
-    "model": "GigaChat-3-Ultra",
-    "at": "2026-11-25T11:11:02Z"
-   },
-   "msg_id": 2226
-  },
-  {
-   "id": "bba6b8e6f397",
-   "title": "GTA 6 на ПК: почему первое лицо важнее, чем кажется",
-   "first_seen": "2026-11-25T14:31:02Z",
-   "updated": "2026-11-25T17:50:49Z",
-   "items": [
-    {
-     "id": "bba6b8e6f397",
-     "src": "gnews_ru",
-     "src_name": "Google News RU",
-     "outlet": "https://dungen.ru/",
-     "group": "media_ru",
-     "weight": 40,
-     "alert": true,
-     "title": "GTA 6 на ПК: почему первое лицо важнее, чем кажется",
-     "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFB2VTg0WXZPZ0lsYWdqd0RJU0w4Q29LYUtxZTU0ckxwODlfX1BSNkw2d05Walh0UU1PempwZXZsSG5LY2QyVkt6aEd6aWJjZlQ0UXlqLTJKdzItOHF4UkN5TjFNQQ?oc=5",
-     "ts": "2026-11-25T14:23:36Z",
-     "summary": ""
-    },
-    {
-     "id": "00a8085e8947",
-     "src": "gnews_ru",
-     "src_name": "Google News RU",
-     "outlet": "AppleInsider.ru",
-     "group": "media_ru",
-     "weight": 40,
-     "alert": true,
-     "title": "GTA VI на MacBook Pro работает лучше, чем на Windows-ПК. Смотрите сами",
-     "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNSmwzR2t3NjlZTVF5NkM4d0Qwak5FeWRYZlVQYnFXTWdPdU96YWJYOGVlZGE5UDh1U0xyMFgtRmNHN1JOT0FfMFQ4YVJSVWEzVHpTMVpSa2VIUFdMQUVhZDZOT2t2UjRkMk5nYlNDcUpsYUtLeU5yWHZkQV9fUVlyN3ZZT3Q3WG1oRm8wSVYyN05KZWNHVVZ0ZFdLT3ZKdmkzN0hUc2JUdU1qUmlrNF9DODZ1QnY2RDJUWGJLQUlB?oc=5",
-     "ts": "2026-11-25T17:30:12Z",
-     "summary": ""
-    }
-   ],
-   "tags": [
-    "ПК"
-   ],
-   "score": 63,
-   "level": "PROBABLE",
-   "alerted": "dup",
-   "status": "new"
-  },
-  {
-   "id": "725819de3973",
-   "title": "Review: ‘Grand Theft Auto VI’ focuses on romance but there’s more to love",
-   "first_seen": "2026-11-24T21:01:19Z",
-   "updated": "2026-11-25T17:50:49Z",
-   "items": [
-    {
-     "id": "725819de3973",
-     "src": "gnews_en",
-     "src_name": "Google News EN",
-     "outlet": "The Mercury News",
-     "group": "media",
-     "weight": 50,
-     "alert": true,
-     "title": "Review: ‘Grand Theft Auto VI’ focuses on romance but there’s more to love",
-     "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9VRXB2c2o3Y2JIM2FLazBRdndISEdBYVR3X1AxUGM5Q3o4ek1EczJ0eDJickI3b1FMbWx0c29JR19pSHJBbTdZNjFLVmZPTS15aWFLdE1NdVBadUt6WkxPb2l3?oc=5",
-     "ts": "2026-11-24T20:44:07Z",
-     "summary": ""
-    },
-    {
-     "id": "70eac9314619",
-     "src": "gnews_en",
-     "src_name": "Google News EN",
-     "outlet": "Marin Independent Journal",
-     "group": "media",
-     "weight": 50,
-     "alert": true,
-     "title": "Review: ‘Grand Theft Auto VI’ focuses on romance but there’s more to love",
-     "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBtdm92NDFUdjhNVXQ1bjNHMkNBQnNrMjdSdmlxRWd1ZXJlZGRMX216bF85djlwQTliaG9faVd0YTlPbl8zSVBVY3VrcXYxYjdaNFZCQUdHSXoxOW020gFiQVVfeXFMTjR2Yk5XcG5VblVjbVBCYnRVdWRCYWY1R0ZWU2s1cEVFeVloVHJkdXk1SEp4TWtfYy1HNHp2bUw1cTdvRm5wV1l0UGI3cElHR243X25yVWVndEZKcjJIN1h6LWc?oc=5",
-     "ts": "2026-11-24T20:48:19Z",
-     "summary": ""
-    },
-    {
-     "id": "50ce9eb1fa6e",
-     "src": "gnews_en",
-     "src_name": "Google News EN",
-     "outlet": "Porterville Recorder",
-     "group": "media",
-     "weight": 50,
-     "alert": true,
-     "title": "Review: ‘Grand Theft Auto VI’ focuses on romance but there’s more to love",
-     "url": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxQek1vSVVzQ0EtRlNWSnBNdHV4VFVOS1M5WEVMWi1NejJ2OFJrd0RQWmotOW1reEdJY3VZT2xaUFFzY3VDSE16YUJGZzV1Yzd0MFFhVjZCclNURGtQRVlVTlQxU3Q5ellaV1RfX1hYVm9wUEhiaE9RQVl0aXJvdzRXdXRoa09oSi00MFowS05vZXVDSmFoLTRNZ3JzeGtvSV9zSmowY2J2X3I0NUpxdXFUVXZfaFNBbkU0Ri1aM1FUQnk0X3gyeHpMQW9XWmhwWHZCUFRpR0cwS3ZrS0NUbFg3eFRabW93VlpHV0tEcjIxM0M4ZndaM2VQQkwtMnRBQk1GNVR4YnF3YXVOZ1E?oc=5",
-     "ts": "2026-11-25T16:43:00Z",
-     "summary": ""
-    }
-   ],
-   "tags": [],
-   "score": 66,
-   "level": "PROBABLE",
-   "alerted": "late",
-   "status": "new"
-  },
-  {
-   "id": "70e2293214a5",
-   "title": "Мужчины начали искать женщин, повторяющих танцы из GTA VI — бизнес отреагировал на запрос",
-   "first_seen": "2026-11-25T17:50:49Z",
-   "updated": "2026-11-25T17:50:49Z",
-   "items": [
-    {
-     "id": "70e2293214a5",
-     "src": "gnews_ru",
-     "src_name": "Google News RU",
-     "outlet": "iXBT.games",
-     "group": "media_ru",
-     "weight": 45,
-     "alert": true,
-     "title": "Мужчины начали искать женщин, повторяющих танцы из GTA VI — бизнес отреагировал на запрос",
-     "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPVWFSN19lalBkcjJ6bFlFX2lTX1I0VHZiLU0xQWRlUlNybk5vVHNwZnljS01teHNHRTFoeFhkM0xLb3hOSGtyZWx3QXh3eHA1YlBZZ2UxS0FCV1dUNlVlaGlHUmI0VGxGUzh0emhwaG1hb2ZMdFh3U3E1LUYteUFMRDE4UEJPbFVSVUtqTmhXMUdtR0RPZEJ6RU5RMDJKUTVGMDc5OG1Tc1piSFRHeUtiNUdaM3otODg4VWpMdXhLcE5EWWt6MHdTN295SdIB0AFBVV95cUxPLXFFN1I5VVNLQ3Y2LVdtc0d4Tmg5cno1eVFDQ3JEVFNYdlZEN1pGTXh0QnlRQm1vRy1OaWc4SlltMUdwWlVVdkdhaVFKWFZWMVg2U01SYXp1U3FIdXRRUFE1RHVhNHVvQXRuYjJGSjJKclp4T2tTNGFWajVnZDQtZFhWVWVxaXZuUWYzTWJYekYzcWlDQjdIYjlweHRlbTVGTm9RdEJSSTVoX2swWGRKRDZkOFVoalVSaWNOVDdKeURsUl9FeURVckpzWFR3cjNO?oc=5",
-     "ts": "2026-11-25T17:17:00Z",
-     "summary": ""
-    }
-   ],
-   "tags": [],
-   "score": 45,
-   "level": "PROBABLE",
-   "alerted": "",
-   "status": "new"
-  },
-  {
-   "id": "6197b8706158",
-   "title": "Men have started looking for women who recreate dances from GTA VI — businesses responded to the demand",
-   "first_seen": "2026-11-25T17:50:49Z",
-   "updated": "2026-11-25T17:50:49Z",
-   "items": [
-    {
-     "id": "6197b8706158",
-     "src": "gnews_ru",
-     "src_name": "Google News RU",
-     "outlet": "iXBT.games",
-     "group": "media_ru",
-     "weight": 45,
-     "alert": true,
-     "title": "Men have started looking for women who recreate dances from GTA VI — businesses responded to the demand",
-     "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOT2QySzRFcEpEVEpfMThVRjhyY3RGbV9qZVp5eVZtNFdNcFFKQzFVX1NHR2UyVjBPcTl6NVVHWVZFek9MTFFoNU9NRHNkNDdLb1J5OG5oRm1FZFk4RnhRZmdtUjRsQjRWTDBCejhqRzg3Sk85ZGJwS2lJcU1zQlZzNklzZTl0NlRLbnZtU2tnZ1dQQ3E3ZUhIclo2cllIWEgzVU1SMEtWeEt4a0dsa1F2X3h5ZlFsOHRNRXNuT1FoRmdlQVBaUzlaMkZyVFBJb1XSAdQBQVVfeXFMTzdIUldIRmcxTUNwbUVIcEdRTW1qZmZodXJiekZYbGNiZTU0dVF3NEVGbTJaYzd0SVVUMjVyejhZc2NmbnFEck5RZHRKdzFXTG04ZG1hLV9pLVFqcm4yc1FWZTVfUzRFRVNSdGdPR0l5MUtzYzdzU1B0R2U4VDNaZUpxSFZpLXVGb2JCQnc1NmpZUHgxa2g3eXk5TTBad1RPR3k2aklCanFKWllMbWYzUVl5Y3VHTGNKa3VQN1JoZGNUb2VGWHE0dkhOQXRUQndnQVNsZ0E?oc=5",
-     "ts": "2026-11-25T17:17:00Z",
-     "summary": ""
-    }
-   ],
-   "tags": [],
-   "score": 45,
-   "level": "PROBABLE",
-   "alerted": "",
-   "status": "new"
-  },
-  {
-   "id": "ad77b486011c",
-   "title": "GTA VI Arrives Ahead of Black Friday Boys Town Nevada Offers a Parent’s Guide to Holiday Gaming",
-   "first_seen": "2026-11-25T17:50:49Z",
-   "updated": "2026-11-25T17:50:49Z",
-   "items": [
-    {
-     "id": "ad77b486011c",
-     "src": "gnews_en",
-     "src_name": "Google News EN",
-     "outlet": "Nevada Business Magazine",
-     "group": "media",
-     "weight": 50,
-     "alert": true,
-     "title": "GTA VI Arrives Ahead of Black Friday Boys Town Nevada Offers a Parent’s Guide to Holiday Gaming",
-     "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQM0FxbkVaZEJZQ0p2N05UQ2NyRDExVG04R1RDUzc4SEJHZlJpNWZjN19Xc0E1WmFuQ0VLal9rZldaZ3BMMzhvQmJuOGNBenRvRlFQSEQwLXlIOVZOSS1sbUp2MnlVa1Y5MThobEk2NGM2N3JYZ044MTJDX2dkWEREZUNvS1FSNzFxUzgwa09YY2pWNzJXZTlYc0hUdkVrMy1OODVfQ1NRV2ZucEZTLXlqU2lOZWpjU0g0UFJ0NGhQWWpiV1pmM3BNaXR3?oc=5",
-     "ts": "2026-11-25T17:31:13Z",
-     "summary": ""
-    }
-   ],
-   "tags": [],
-   "score": 50,
-   "level": "PROBABLE",
-   "alerted": "",
-   "status": "new"
-  },
-  {
-   "id": "97100bf0dda4",
-   "title": "This hidden side mission in GTA 6 gives you a permanent stamina increase",
-   "first_seen": "2026-11-25T17:50:49Z",
-   "updated": "2026-11-25T17:50:49Z",
-   "items": [
-    {
-     "id": "97100bf0dda4",
-     "src": "gnews_en",
-     "src_name": "Google News EN",
-     "outlet": "Windows Central",
-     "group": "media",
-     "weight": 50,
-     "alert": true,
-     "title": "This hidden side mission in GTA 6 gives you a permanent stamina increase",
-     "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPMTZnaW1TbGpsZkNTMFJHZ2ExSFhYSEhPRHYwaW0wSjlCQW1VUmFYSmxvWVYteFVKNUt2M3loREp4QUIxWVI1bHVZU1FRT1BaaWF0MnNqVFl4b2tZTThxSmJsSXphVUVmeGxVUnNFY1FqeWNlZ2V6Y2E0UTRvalV4bXZBMlI1a2dHWFVuRkN4M2FxMURuenlVZFdYbkRfdU9GM0lWVkNjcFVjcktNY0c0LWIzLVpydDVXZi1JUWY0VkhWU1FJbEt2bHR5MzYtRVY4d1RrSWFsbmVOY1pMaGc?oc=5",
-     "ts": "2026-11-25T17:34:30Z",
-     "summary": ""
-    }
-   ],
-   "tags": [],
-   "score": 50,
-   "level": "PROBABLE",
-   "alerted": "",
-   "status": "new"
-  },
-  {
-   "id": "f64b00e6bc4d",
-   "title": "GTA Ancient City? St. Augustine landmarks appear to make cameo in Grand Theft Auto VI",
-   "first_seen": "2026-11-25T17:50:49Z",
-   "updated": "2026-11-25T17:50:49Z",
-   "items": [
-    {
-     "id": "f64b00e6bc4d",
-     "src": "gnews_en",
-     "src_name": "Google News EN",
-     "outlet": "St. Johns Citizen",
-     "group": "media",
-     "weight": 50,
-     "alert": true,
-     "title": "GTA Ancient City? St. Augustine landmarks appear to make cameo in Grand Theft Auto VI",
-     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNSEVPYzU0ZmdqcDN3UXN2SG43eTh3emxPX0ptWkdQUm9GV0RBOGR1VUo5aEc4YU9YOGFtWEQwQ3RuTVBOUm5tbUdnQlNicHgxQ2xjRGpKaFJ2R01NSXp2LUVQSlpXSDE3bXM2ZE9qWFoxUXRwbnBnamVuTWE3Q1JNMXpRN3B1dm9YRjFHZWF5QnlKdHRuZFlIZ2VTcnZHcnZ4NUlyWDBfZFRpZw?oc=5",
-     "ts": "2026-11-25T17:35:45Z",
-     "summary": ""
-    }
-   ],
-   "tags": [],
-   "score": 50,
-   "level": "PROBABLE",
-   "alerted": "",
-   "status": "new"
-  },
-  {
-   "id": "8d1fcf5077da",
-   "title": "Intergalactiс может выйти в конце 2027 года – игра вряд ли совершит технологический прорыв уровня GTA 6 или TES 6",
-   "first_seen": "2026-11-25T17:50:49Z",
-   "updated": "2026-11-25T17:50:49Z",
-   "items": [
-    {
-     "id": "8d1fcf5077da",
-     "src": "gnews_ru",
-     "src_name": "Google News RU",
-     "outlet": "Shazoo",
-     "group": "media_ru",
-     "weight": 50,
-     "alert": true,
-     "title": "Intergalactiс может выйти в конце 2027 года – игра вряд ли совершит технологический прорыв уровня GTA 6 или TES 6",
-     "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPZ2I0TlFMcnJKZ1p5Nk5NSC1MQml6d05wZFZJdXlTSXdYT0pCUXgzcHdWNXM0d05aSlNuaE5GeGxBcGwzdHlVcDhKeTN6V0NPQm50UGhBckZMeE8wcDZ5aXhlbFkzRGhuQWNlX29qb1d2ZkJPOWNtRmxldDBNNk9ZbHMtdkRjR0RoRWRpSWMxeVdxbjdRb2hEMXg5ZzRnLXBuUmMzRVFGTTd1QUl0bW1tU0ZqbmxReEctRDFZOVlXMmN4TjRkUGRaQnpVd2pnMHV0UDhjZ0liVW9WTlBfa3lkakt5bw?oc=5",
-     "ts": "2026-11-25T17:40:00Z",
-     "summary": ""
-    }
-   ],
-   "tags": [],
-   "score": 50,
-   "level": "PROBABLE",
-   "alerted": "",
-   "status": "new"
-  },
-  {
-   "id": "a0a643ebd5b5",
-   "title": "Every Feature and Activity Rockstar Cut From GTA 6",
-   "first_seen": "2026-11-25T17:50:49Z",
-   "updated": "2026-11-25T17:50:49Z",
-   "items": [
-    {
-     "id": "a0a643ebd5b5",
-     "src": "gtaboom",
-     "src_name": "GTA Boom",
-     "outlet": "",
-     "group": "fansite",
-     "weight": 45,
-     "alert": true,
-     "title": "Every Feature and Activity Rockstar Cut From GTA 6",
-     "url": "https://www.gtaboom.com/every-feature-and-activity-rockstar-cut-from-gta-6-c313",
-     "ts": "2026-11-25T17:49:26Z",
-     "summary": "Rockstar kept minigolf in Grand Theft Auto VI but cut tennis because it wasn’t happy with how it played."
-    }
-   ],
-   "tags": [],
-   "score": 45,
-   "level": "PROBABLE",
-   "alerted": "",
-   "status": "new"
-  },
-  {
-   "id": "e6a92be08671",
-   "title": "Grand Theft Auto 6 Is Out, and There Are Already Black Friday GTA 6 Deals",
-   "first_seen": "2026-11-25T16:31:00Z",
-   "updated": "2026-11-25T17:50:48Z",
-   "items": [
-    {
-     "id": "e6a92be08671",
-     "src": "ign",
-     "src_name": "IGN",
-     "outlet": "",
-     "group": "media",
-     "weight": 70,
-     "alert": true,
-     "title": "Grand Theft Auto 6 Is Out, and There Are Already Black Friday GTA 6 Deals",
-     "url": "https://www.ign.com/articles/grand-theft-auto-6-is-out-and-there-are-already-black-friday-gta-6-deals",
-     "ts": "2026-11-25T16:10:03Z",
-     "summary": "GTA 6 is already down to £53.85 at ShopTo, with £16 off Xbox copies, cheaper PS5 options, and up to £22 off the Ultimate Edition ahead of Black Friday."
-    },
-    {
-     "id": "9e9960f6b620",
-     "src": "gnews_en",
-     "src_name": "Google News EN",
-     "outlet": "IGN",
-     "group": "media",
-     "weight": 70,
-     "alert": true,
-     "title": "Grand Theft Auto 6 Is Out, and There Are Already Black Friday GTA 6 Deals",
-     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOaGFvSEZGYlpoSGtwS2J2VllUNFJ2bU91MDVEdHJvRktoRm5iT015djlFb2Y3RzlESWZST0xhMldpVGRVUWdZMVplaThKTHl4c0J6Rk5HOGZaLVd1LV9EY0JsdFlTazF1OXE1RlItWWxWRWxFYUwzM3lyZm1LSWtBR3lQeFdjRUJLWV9KdUpOSnJKRVBIc05MV1lvN1JTdjhIaGpr?oc=5",
-     "ts": "2026-11-25T16:10:15Z",
-     "summary": ""
-    }
-   ],
-   "tags": [
-    "цена/издания"
-   ],
-   "score": 93,
-   "level": "PROBABLE",
-   "alerted": "yellow",
-   "status": "new",
-   "ai": {
-    "title_ru": "🔥 GTA 6 уже дешевле: скидки на консоли и Ultimate Edition",
-    "summary": "По данным IGN, у ритейлера ShopTo уже появились скидки на GTA 6 к Чёрной пятнице: версия для Xbox дешевле на £16, есть более дешёвые варианты для PS5 и до £22 скидки на Ultimate Edition. Сейчас копия стоит от £53.85.",
-    "idea": "Короткий разбор: где уже дешевле взять GTA 6 и какую версию выгоднее — обычная или Ultimate. Зрителю важно не переплатить перед запуском.",
-    "hook": "GTA 6 уже продают со скидками — показываю, где и сколько можно сэкономить.",
-    "stars": 4,
-    "scale": 5,
-    "model": "GigaChat-3-Ultra",
-    "at": "2026-11-25T16:31:05Z"
-   },
-   "msg_id": 2260,
-   "posts": {
-    "flash": "<b>⚡️ GTA 6 уже дешевле: Ultimate Edition −£22 на Xbox</b>\n\nПо данным IGN, британский ShopTo режет цены на GTA 6 за неделю до Чёрной пятницы: Xbox-версия от £53.85, Ultimate Edition на Xbox £67.85.\n\n#GTA6 #DargaNGU"
-   }
-  },
-  {
-   "id": "3d967ecdd4b0",
-   "title": "После релиза GTA VI игроки переосмыслили слова босса Valve о реализме, — самое интересное за 24 ноября",
-   "first_seen": "2026-11-25T15:20:57Z",
-   "updated": "2026-11-25T17:50:48Z",
-   "items": [
-    {
-     "id": "3d967ecdd4b0",
-     "src": "gnews_ru",
-     "src_name": "Google News RU",
-     "outlet": "iXBT.games",
-     "group": "media_ru",
-     "weight": 45,
-     "alert": true,
-     "title": "После релиза GTA VI игроки переосмыслили слова босса Valve о реализме, — самое интересное за 24 ноября",
-     "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNcnB3UkxsUzBmQXRXaHlnZUY0a0dTampjdHRpa2t0NEZFWVFYWEdOT2Q5WHRWMnpUcFZNRkM1bjZRRG5DaW1NeDZfNHhwWGYtRHoyU2czQU1heXI5REFzdHY3OS15V0x2Q01kNU9QSjdFbHlhbE50RFgyU3JYWXkzSjFZVW9GYmoyNy02emJQZVFCU3ZPWnZjSkhRQjdpUXo2TGxzUDhEbVdpcHF0Y1p5YnBCd0lBUWNNVm1OS2NtMmJOWEZxLXNGYV9mbXppcFFlbXVTOVMtU1M?oc=5",
-     "ts": "2026-11-25T15:02:00Z",
-     "summary": ""
-    },
-    {
-     "id": "191f6e5463a4",
-     "src": "gnews_ru",
-     "src_name": "Google News RU",
-     "outlet": "iXBT.games",
-     "group": "media_ru",
-     "weight": 45,
-     "alert": true,
-     "title": "После релиза GTA VI игроки переосмыслили слова босса Valve о реализме, — самое интересное за 24 ноября",
-     "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNcnB3UkxsUzBmQXRXaHlnZUY0a0dTampjdHRpa2t0NEZFWVFYWEdOT2Q5WHRWMnpUcFZNRkM1bjZRRG5DaW1NeDZfNHhwWGYtRHoyU2czQU1heXI5REFzdHY3OS15V0x2Q01kNU9QSjdFbHlhbE50RFgyU3JYWXkzSjFZVW9GYmoyNy02emJQZVFCU3ZPWnZjSkhRQjdpUXo2TGxzUDhEbVdpcHF0Y1p5YnBCd0lBUWNNVm1OS2NtMmJOWEZxLXNGYV9mbXppcFFlbXVTOVMtU1PSAd4BQVVfeXFMTmJ3M1pVT3UyeVF0bVJnelA4cmxtaWxtYkUtQTZSNjhobGRwUkhNb3NVUXBiekhqWWpTcDdQb1ltV3hXS2pIS1pqeHh0TTBxQlZ6LXB5R1lQSjFCWUlMR1locjBLVklWYkNHVHluVmI0VXRNbE5wNi12WXY3SHJxaWZXd050YUlkc0doWHE5UUlCd1Q5N1I1SUlGaDBlUHlyVF9Ec3hiTFBvRGJrRWlDTTdTRk53Y0FIT1EtaGZRNGxLRnNKNHJxUE5nNUxKdDhuelprZ19pdzJuVlgxTTV3?oc=5",
-     "ts": "2026-11-25T15:02:00Z",
-     "summary": ""
-    }
-   ],
-   "tags": [],
-   "score": 45,
-   "level": "PROBABLE",
-   "alerted": "",
-   "status": "new"
-  },
-  {
-   "id": "89bfb597aef6",
-   "title": "How to Win Drone Races in GTA 6—All Locations & Tips to Win",
-   "first_seen": "2026-11-25T17:41:11Z",
-   "updated": "2026-11-25T17:41:11Z",
-   "items": [
-    {
-     "id": "89bfb597aef6",
-     "src": "insider_gaming",
-     "src_name": "Insider Gaming (Tom Henderson)",
-     "outlet": "",
-     "group": "insider",
-     "weight": 65,
-     "alert": true,
-     "title": "How to Win Drone Races in GTA 6—All Locations & Tips to Win",
-     "url": "https://insider-gaming.com/drone-races-gta-6/",
-     "ts": "2026-11-25T17:36:30Z",
-     "summary": "Struggling with Drone Races in GTA 6? Find all 14 locations, map images, and pro tips to win easily and earn cash. The post How to Win Drone Races in GTA 6—All Locations & Tips to Win appeared first on Insider Gaming ."
-    }
-   ],
-   "tags": [],
-   "score": 65,
-   "level": "PROBABLE",
-   "alerted": "yellow",
-   "status": "new",
-   "ai": {
-    "title_ru": "🏁 14 гонок на дронах в GTA 6: где искать и как побеждать",
-    "summary": "По данным Insider Gaming (Tom Henderson), в GTA 6 есть 14 гонок на дронах. Автор собрал все локации на карте и дал советы, как стабильно побеждать и зарабатывать деньги.",
-    "idea": "Карта с 14 точками и 3 быстрых совета для побед — зритель сразу видит, куда лететь и как не проигрывать.",
-    "hook": "14 гонок на дронах в GTA 6 — вот где их найти и как заезжать первым.",
-    "stars": 3,
-    "scale": 5,
-    "model": "GigaChat-3-Ultra",
-    "at": "2026-11-25T17:41:14Z"
-   },
-   "msg_id": 2274
   }
  ],
  "meta": {
   "started": "2026-10-14T06:27:48Z",
-  "last_run": "2026-12-02T17:40:50Z",
+  "last_run": "2026-12-02T17:50:54Z",
   "last_log": [
-   "rockstar_site: 0/20",
+   "rockstar_site: 0/21",
    "gnews_en: 98/100",
    "gnews_ru: 98/100",
    "gamesbeat: 2/10",
