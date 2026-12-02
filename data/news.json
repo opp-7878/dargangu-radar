@@ -116357,99 +116357,21 @@
    "level": "PROBABLE",
    "alerted": "",
    "status": "new"
-  },
-  {
-   "id": "8e91196a2cf5",
-   "title": "How to Find and Complete the La Cascara Motel Illegal Operation in GTA 6—All Key Valuables",
-   "first_seen": "2026-11-24T20:40:44Z",
-   "updated": "2026-11-25T18:01:17Z",
-   "items": [
-    {
-     "id": "8e91196a2cf5",
-     "src": "insider_gaming",
-     "src_name": "Insider Gaming (Tom Henderson)",
-     "outlet": "",
-     "group": "insider",
-     "weight": 65,
-     "alert": true,
-     "title": "How to Find and Complete the La Cascara Motel Illegal Operation in GTA 6—All Key Valuables",
-     "url": "https://insider-gaming.com/gta-6-la-cascara-motel-key-valuables/",
-     "ts": "2026-11-24T20:30:04Z",
-     "summary": "This GTA 6 guide will help you grab all key valuables from the La Cascara Motel Illegal Operation in the fastest way. The post How to Find and Complete the La Cascara Motel Illegal Operation in GTA 6—All Key Valuables appeared first on Insider Gaming ."
-    },
-    {
-     "id": "36dfc3235ed4",
-     "src": "insider_gaming",
-     "src_name": "Insider Gaming (Tom Henderson)",
-     "outlet": "",
-     "group": "insider",
-     "weight": 65,
-     "alert": true,
-     "title": "How to Find and Complete Sunrise RV Park Illegal Operation in GTA 6—All Key Valuables",
-     "url": "https://insider-gaming.com/gta-6-sunrise-rv-park-all-key-valuables/",
-     "ts": "2026-11-25T17:58:48Z",
-     "summary": "Here's a detailed guide to finding the illegal operation at Sunrise RV Park in GTA 6 and capturing all key valuables. The post How to Find and Complete Sunrise RV Park Illegal Operation in GTA 6—All Key Valuables appeared first on Insider Gaming ."
-    }
-   ],
-   "tags": [],
-   "score": 65,
-   "level": "PROBABLE",
-   "alerted": "yellow",
-   "status": "new",
-   "ai": {
-    "title_ru": "🔥 Гайд: нелегальная операция в мотеле La Cascara — все ценные вещи",
-    "summary": "Insider Gaming (Tom Henderson) опубликовал гайд по поиску и прохождению нелегальной операции в мотеле La Cascara в GTA 6. В материале — как быстро собрать все ключевые ценные вещи.",
-    "idea": "Короткий маршрут по мотелю La Cascara с отметками тайников и быстрых выходов. Зрителю важно забрать все ценные вещи без потерь времени.",
-    "hook": "Нужны все ценные вещи в La Cascara? Смотри маршрут на 2 минуты.",
-    "stars": 3,
-    "scale": 5,
-    "model": "GigaChat-3-Ultra",
-    "at": "2026-11-24T20:40:51Z"
-   },
-   "msg_id": 2185
-  },
-  {
-   "id": "2bcbca892b61",
-   "title": "GTA 6 Hidden Charges: Ask for Help or Go Solo?",
-   "first_seen": "2026-11-25T18:01:17Z",
-   "updated": "2026-11-25T18:01:17Z",
-   "items": [
-    {
-     "id": "2bcbca892b61",
-     "src": "vgc",
-     "src_name": "VGC",
-     "outlet": "",
-     "group": "media",
-     "weight": 70,
-     "alert": true,
-     "title": "GTA 6 Hidden Charges: Ask for Help or Go Solo?",
-     "url": "https://www.videogameschronicle.com/guide/gta-6-hidden-charges-ask-for-help-or-go-solo/",
-     "ts": "2026-11-25T17:51:10Z",
-     "summary": "Should you ask for help or go solo?"
-    }
-   ],
-   "tags": [],
-   "score": 70,
-   "level": "PROBABLE",
-   "alerted": "",
-   "status": "new",
-   "ai_fail": 1,
-   "ai_error": "JSONDecodeError: Expecting ':' delimiter: line 2 column 68 (char 69)"
   }
  ],
  "meta": {
   "started": "2026-10-14T06:27:48Z",
-  "last_run": "2026-12-02T17:50:54Z",
+  "last_run": "2026-12-02T18:01:21Z",
   "last_log": [
-   "rockstar_site: 0/21",
-   "gnews_en: 98/100",
-   "gnews_ru: 98/100",
+   "⚠️ rockstar_site: HTTP Error 429: Too Many Requests",
+   "⚠️ gnews_en: HTTP Error 503: Service Unavailable",
+   "⚠️ gnews_ru: HTTP Error 503: Service Unavailable",
    "gamesbeat: 2/10",
    "vgc: 6/10",
    "insider_gaming: 3/10",
    "ign: 4/20",
    "eurogamer: 7/100",
-   "dexerto_gta: 9/50",
+   "dexerto_gta: 8/50",
    "rockstarintel: 9/10",
    "gtaboom: 28/30",
    "⚠️ reddit: HTTP Error 404: Not Found",
@@ -116458,7 +116380,7 @@
    "tg_gta6_m: 0/1",
    "tg_gta6newsdaily: 3/17"
   ],
-  "digest": "2026-12-02@9",
+  "digest": "2026-12-02@21",
   "tg_offset": 854319078
  }
 }
