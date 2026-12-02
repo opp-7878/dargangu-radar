@@ -1,6 +1,305 @@
 {
  "stories": [
   {
+   "id": "704be28027d0",
+   "title": "Police say robbery calls fell 50% after GTA 6 launch",
+   "first_seen": "2026-12-02T14:31:01Z",
+   "updated": "2026-12-02T15:50:51Z",
+   "items": [
+    {
+     "id": "704be28027d0",
+     "src": "gnews_en",
+     "src_name": "Google News EN",
+     "outlet": "Inven Global",
+     "group": "media",
+     "weight": 50,
+     "alert": true,
+     "title": "Robbery Calls Cut in Half After GTA 6 Launch, US Police All Smiles",
+     "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOaDFHM1JZMDBWNmhQblZ6eFVZZTdscWcwem9jUlNOT2Fnak9CMFN1MWNvTVptR1NZX1REVEpTUnBQM0YtS3N4YmZnUzUxY1F6U0tzR3UzM0JLVTByRnpYVndtdVRqbmFtVVhoVTRjYnRmY0NBaE5JeEZIemtxXzVLOW5NQXVscTVIcWRxMFJiZUExYi1DWVhBZ0NBMHlONExLMWxxWU5jVFFBYmw0?oc=5",
+     "ts": "2026-12-02T14:24:46Z",
+     "summary": ""
+    },
+    {
+     "id": "1b0806f74567",
+     "src": "dexerto_gta",
+     "src_name": "Dexerto GTA",
+     "outlet": "",
+     "group": "media",
+     "weight": 60,
+     "alert": true,
+     "title": "Police say robbery calls fell 50% after GTA 6 launch",
+     "url": "https://www.dexerto.com/gta/police-say-robbery-calls-fell-50-after-gta-6-launch-3433402/",
+     "ts": "2026-12-02T15:47:40Z",
+     "summary": "A police department in the United States has seen a drop in crime-related calls following the release of GTA 6."
+    }
+   ],
+   "tags": [],
+   "score": 68,
+   "level": "PROBABLE",
+   "alerted": "",
+   "status": "new",
+   "ai_fail": 1,
+   "ai_error": "ValueError: нет полей: title_ru"
+  },
+  {
+   "id": "c75747acce54",
+   "title": "Rockstar Games Co-Founder and Former GTA Head Writer Dan Houser Signs Deal for AAA Open-World 'Satirical' Action Adventure",
+   "first_seen": "2026-12-02T14:31:00Z",
+   "updated": "2026-12-02T15:50:51Z",
+   "items": [
+    {
+     "id": "c75747acce54",
+     "src": "ign",
+     "src_name": "IGN",
+     "outlet": "",
+     "group": "media",
+     "weight": 70,
+     "alert": true,
+     "title": "Rockstar Games Co-Founder and Former GTA Head Writer Dan Houser Signs Deal for AAA Open-World 'Satirical' Action Adventure",
+     "url": "https://www.ign.com/articles/rockstar-games-co-founder-and-former-gta-head-writer-dan-houser-signs-deal-for-aaa-open-world-satirical-action-adventure",
+     "ts": "2026-12-02T14:00:00Z",
+     "summary": "Rockstar Games co-founder Dan Houser has signed a publishing deal for an untitled AAA open-world “satirical” action adventure."
+    },
+    {
+     "id": "6289df313474",
+     "src": "insider_gaming",
+     "src_name": "Insider Gaming (Tom Henderson)",
+     "outlet": "",
+     "group": "insider",
+     "weight": 65,
+     "alert": true,
+     "title": "Former GTA & Rockstar Dev, Dan Houser, Working on Satirical AAA Open-World Game",
+     "url": "https://insider-gaming.com/former-gta-rockstar-dev-dan-houser-working-on-satirical-aaa-open-world-game/",
+     "ts": "2026-12-02T15:45:11Z",
+     "summary": "Dan Houser, one of the most influential figures on the GTA franchise, is working on a new open-world game of a similar nature. The post Former GTA & Rockstar Dev, Dan Houser, Working on Satirical AAA Open-World Game appeared first on Insider Gaming ."
+    }
+   ],
+   "tags": [],
+   "score": 78,
+   "level": "PROBABLE",
+   "alerted": "yellow",
+   "status": "new",
+   "ai": {
+    "title_ru": "Дэн Хаузер ушёл из Rockstar и делает новую игру",
+    "summary": "Основатель Rockstar Дэн Хаузер подписал издательский контракт на неназванную AAA-игру в открытом мире с сатирой. Об этом сообщает IGN. Проект не связан с GTA 6.",
+    "idea": "Сравниваем новую игру Хаузера с GTA 6: чего ждать от сатиры без Rockstar. Зрителю важно понять, ждать ли конкурента или вдохновения.",
+    "hook": "Дэн Хаузер ушёл из Rockstar. Что это значит для GTA 6?",
+    "stars": 4,
+    "scale": 5,
+    "model": "GigaChat-3-Ultra",
+    "at": "2026-12-02T14:31:09Z"
+   },
+   "msg_id": 2823
+  },
+  {
+   "id": "aec1033f1c46",
+   "title": "GTA 6 playtime stats: what the numbers measure",
+   "first_seen": "2026-12-02T15:50:51Z",
+   "updated": "2026-12-02T15:50:51Z",
+   "items": [
+    {
+     "id": "aec1033f1c46",
+     "src": "gnews_en",
+     "src_name": "Google News EN",
+     "outlet": "NeoTeo",
+     "group": "media",
+     "weight": 50,
+     "alert": true,
+     "title": "GTA 6 playtime stats: what the numbers measure",
+     "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE56dXZ0d0dwZ1cwTFBFVnZneWZjUE14SFlmN3BFclpGcDFRZFE3Y2NzcjB1YXM3dTBpVjVIVTdTSW1Ya3pzMnhBSmFJa3Y1NjdGaVRENmREMzdMSVhrQXBSTmVaUFk5R244TmVnUTAzT2kwY0djVHFobU5ydw?oc=5",
+     "ts": "2026-12-02T13:42:26Z",
+     "summary": ""
+    }
+   ],
+   "tags": [],
+   "score": 50,
+   "level": "PROBABLE",
+   "alerted": "",
+   "status": "new"
+  },
+  {
+   "id": "74d20d348d97",
+   "title": "GTA 6 Visuals Draw Backlash After Rockstar's Update, Patch Notes Expose The Culprit",
+   "first_seen": "2026-12-02T15:50:51Z",
+   "updated": "2026-12-02T15:50:51Z",
+   "items": [
+    {
+     "id": "74d20d348d97",
+     "src": "gnews_en",
+     "src_name": "Google News EN",
+     "outlet": "HotHardware",
+     "group": "media",
+     "weight": 50,
+     "alert": true,
+     "title": "GTA 6 Visuals Draw Backlash After Rockstar's Update, Patch Notes Expose The Culprit",
+     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE92N0lUcGZyRDNxbDQ4cDVmc0dnY21RanBlLVQ4MVdfeDI3c3F0LTUzZGlXUnlYQlBhZk91U0ctbFo1MVVqQkwzTXgzb1BlaUl0OFZSV2NSTk4zQjdwZTA0TVF1YlIzNjh4MTBZOUV3?oc=5",
+     "ts": "2026-12-02T14:40:00Z",
+     "summary": ""
+    }
+   ],
+   "tags": [],
+   "score": 50,
+   "level": "PROBABLE",
+   "alerted": "",
+   "status": "new"
+  },
+  {
+   "id": "727691bf5983",
+   "title": "Are GTA 6’s Console Bricks Widespread? Could They Lead to a Huge Problem For Rockstar?",
+   "first_seen": "2026-12-02T15:50:51Z",
+   "updated": "2026-12-02T15:50:51Z",
+   "items": [
+    {
+     "id": "727691bf5983",
+     "src": "gnews_en",
+     "src_name": "Google News EN",
+     "outlet": "Gadget Review",
+     "group": "media",
+     "weight": 50,
+     "alert": true,
+     "title": "Are GTA 6’s Console Bricks Widespread? Could They Lead to a Huge Problem For Rockstar?",
+     "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOOEo2cURMdEZBZDBic3V4Um1pOENUanZfX19meDFPMzdoOVJvNzFRX0FmT0pRZVZfajc0amJMYmxlN3QxUldHUFZsek1iQVI1cWxsMVFJNGp3QWVtajd0Szg0RzdmSnhEdEdtMXBrd2tVXzBxMnZsWnYySnNrYklFdE5senZJZGh3aTRhODNIaGd6V1BQZHg3V2hHdW54b2Nma1FoR3RtSFVTSDhZS2JXTm5R?oc=5",
+     "ts": "2026-12-02T15:38:35Z",
+     "summary": ""
+    }
+   ],
+   "tags": [],
+   "score": 50,
+   "level": "PROBABLE",
+   "alerted": "",
+   "status": "new"
+  },
+  {
+   "id": "1e8a0c29e1cb",
+   "title": "Enthusiasts have overclocked the unofficial port of GTA 6 to 60 frames with frame generation on RTX 4090",
+   "first_seen": "2026-12-02T15:50:51Z",
+   "updated": "2026-12-02T15:50:51Z",
+   "items": [
+    {
+     "id": "1e8a0c29e1cb",
+     "src": "gnews_en",
+     "src_name": "Google News EN",
+     "outlet": "GameGPU",
+     "group": "media",
+     "weight": 50,
+     "alert": true,
+     "title": "Enthusiasts have overclocked the unofficial port of GTA 6 to 60 frames with frame generation on RTX 4090",
+     "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPZGpvX1BPRDhJanZNRDlISVNydUJYcmh3MVNwS3lhMUd1NGxXalRzd2JvT056aWI4bGNpdG53SDZuenFJd2Z3b1MyWlZxX18tZmItMG5UN3FLSjVuVHBaVnpOOGJRdGRkMDFNNkZxUXdTLVRkSGNmMWJnVHJYQ1AyaHhTRGlCXzdQM1M4X2pfUzV5TFdoeWVTYWpUeVoyM01oM2ZLM05XSlBlSGlrYmJ6NjVtVDRZWXZwTDdLZGZBMVB6Zw?oc=5",
+     "ts": "2026-12-02T15:41:29Z",
+     "summary": ""
+    }
+   ],
+   "tags": [],
+   "score": 50,
+   "level": "PROBABLE",
+   "alerted": "",
+   "status": "new"
+  },
+  {
+   "id": "67633283a47e",
+   "title": "Энтузиасты разогнали неофициальный порт GTA 6 до 60 кадров с генерацией кадров на RTX 4090",
+   "first_seen": "2026-12-02T15:50:51Z",
+   "updated": "2026-12-02T15:50:51Z",
+   "items": [
+    {
+     "id": "67633283a47e",
+     "src": "gnews_ru",
+     "src_name": "Google News RU",
+     "outlet": "GameGPU",
+     "group": "media_ru",
+     "weight": 40,
+     "alert": true,
+     "title": "Энтузиасты разогнали неофициальный порт GTA 6 до 60 кадров с генерацией кадров на RTX 4090",
+     "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOb1NNSWxzREhWWGlsT3NpeTlBQWdfSC1ES3prLXZ5aG1lWVRqblFfd0tEYS1kbFFYMjZpek1UTHExcWtYMnVRUkpoUFp0S3hTUGxHdnlCYkpKRWpjQzhUQ1hIeG1YaGpMZnlHalVrTkwwZWNfN05HejNQeGFwRTR6dHVSOGplOFFuTV96X0FvT1hVNnBqc3lDVWdseXFlc1JPbWY5dm1NZ3BzNzNhUjllcVZValpocFA0TDNqaXdn?oc=5",
+     "ts": "2026-12-02T15:41:29Z",
+     "summary": ""
+    }
+   ],
+   "tags": [],
+   "score": 40,
+   "level": "PROBABLE",
+   "alerted": "",
+   "status": "new"
+  },
+  {
+   "id": "672782321900",
+   "title": "15 Songs Like Justice’s “Starting From Zero” From GTA 6",
+   "first_seen": "2026-12-02T15:50:51Z",
+   "updated": "2026-12-02T15:50:51Z",
+   "items": [
+    {
+     "id": "672782321900",
+     "src": "gnews_en",
+     "src_name": "Google News EN",
+     "outlet": "RouteNote",
+     "group": "media",
+     "weight": 50,
+     "alert": true,
+     "title": "15 Songs Like Justice’s “Starting From Zero” From GTA 6",
+     "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOR0h1emExLTY3OXlaMWxic3lWV1hpZGxhTjNPSENPN2RPVFRaLXhJNUkxQ29hdXRfNXNEOFlRdDJ1bnBwTTFEa1BWTTlUYTMzc2QzZzc0bnZEOHR0TEVOdUVUTTc3dzJ6cjRvVFI4OVoyWWVNWFltQlI2dzFVM1lLVXo1YXlfS1B5?oc=5",
+     "ts": "2026-12-02T15:42:00Z",
+     "summary": ""
+    }
+   ],
+   "tags": [],
+   "score": 50,
+   "level": "PROBABLE",
+   "alerted": "",
+   "status": "new"
+  },
+  {
+   "id": "789491092d44",
+   "title": "GTA 6 ending explained: What exactly happens?",
+   "first_seen": "2026-12-02T15:50:51Z",
+   "updated": "2026-12-02T15:50:51Z",
+   "items": [
+    {
+     "id": "789491092d44",
+     "src": "gnews_en",
+     "src_name": "Google News EN",
+     "outlet": "The Independent",
+     "group": "media",
+     "weight": 50,
+     "alert": true,
+     "title": "GTA 6 ending explained: What exactly happens?",
+     "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPOWJ5YkE2ZjlfeWZOaDM4Q0ozZVE1emQ1anVqUWZ2T1dkdWpmX25mNnk1Z2txWWpsbHRSWjNRRDZJUVlSZnp1ZEtoSHB6QzFld0NtdE0xWEZJYjZoQWZmVW5iWXFVSTJHWmpiVERzd09vYWpSSFNxVkJFSlpIQ1dvSDFCdDJpSUpsdUxHZ1VRbGFoTEZ3eVU2MFkySk9VZ0FjMnNoalFIdlZWTVlRSWJnMVBDaXVBMjQ?oc=5",
+     "ts": "2026-12-02T15:44:00Z",
+     "summary": ""
+    }
+   ],
+   "tags": [],
+   "score": 50,
+   "level": "PROBABLE",
+   "alerted": "",
+   "status": "new"
+  },
+  {
+   "id": "6fbfce83beb9",
+   "title": "GTA 6 Six Star Wanted Level explained",
+   "first_seen": "2026-12-02T15:50:51Z",
+   "updated": "2026-12-02T15:50:51Z",
+   "items": [
+    {
+     "id": "6fbfce83beb9",
+     "src": "gnews_en",
+     "src_name": "Google News EN",
+     "outlet": "Eurogamer.net",
+     "group": "media",
+     "weight": 50,
+     "alert": true,
+     "title": "GTA 6 Six Star Wanted Level explained",
+     "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBtTE5oSHozcEpXZGRfWlhBbndRX2xXM0p6TnM4ak0xZHNoVG5pMTZhY3FxMDRWWFNUaFowQ2pCdjUwX1M1djlpbkQ1VndaZnczSnJQRzdSd3IzS1d0RVNvNmNSMA?oc=5",
+     "ts": "2026-12-02T15:44:40Z",
+     "summary": ""
+    }
+   ],
+   "tags": [],
+   "score": 50,
+   "level": "PROBABLE",
+   "alerted": "",
+   "status": "new"
+  },
+  {
    "id": "efc1ee7f40a5",
    "title": "All north Vice City standout vehicles in GTA 6",
    "first_seen": "2026-12-02T15:40:46Z",
@@ -1666,32 +1965,6 @@
    "status": "new"
   },
   {
-   "id": "704be28027d0",
-   "title": "Robbery Calls Cut in Half After GTA 6 Launch, US Police All Smiles",
-   "first_seen": "2026-12-02T14:31:01Z",
-   "updated": "2026-12-02T14:31:01Z",
-   "items": [
-    {
-     "id": "704be28027d0",
-     "src": "gnews_en",
-     "src_name": "Google News EN",
-     "outlet": "Inven Global",
-     "group": "media",
-     "weight": 50,
-     "alert": true,
-     "title": "Robbery Calls Cut in Half After GTA 6 Launch, US Police All Smiles",
-     "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOaDFHM1JZMDBWNmhQblZ6eFVZZTdscWcwem9jUlNOT2Fnak9CMFN1MWNvTVptR1NZX1REVEpTUnBQM0YtS3N4YmZnUzUxY1F6U0tzR3UzM0JLVTByRnpYVndtdVRqbmFtVVhoVTRjYnRmY0NBaE5JeEZIemtxXzVLOW5NQXVscTVIcWRxMFJiZUExYi1DWVhBZ0NBMHlONExLMWxxWU5jVFFBYmw0?oc=5",
-     "ts": "2026-12-02T14:24:46Z",
-     "summary": ""
-    }
-   ],
-   "tags": [],
-   "score": 50,
-   "level": "PROBABLE",
-   "alerted": "",
-   "status": "new"
-  },
-  {
    "id": "3f1d7b282de1",
    "title": "How Did the 'Grand Theft Auto VI' Soundtrack Top the Billboard 200?",
    "first_seen": "2026-12-01T21:01:14Z",
@@ -1883,43 +2156,6 @@
    "level": "PROBABLE",
    "alerted": "",
    "status": "new"
-  },
-  {
-   "id": "c75747acce54",
-   "title": "Rockstar Games Co-Founder and Former GTA Head Writer Dan Houser Signs Deal for AAA Open-World 'Satirical' Action Adventure",
-   "first_seen": "2026-12-02T14:31:00Z",
-   "updated": "2026-12-02T14:31:00Z",
-   "items": [
-    {
-     "id": "c75747acce54",
-     "src": "ign",
-     "src_name": "IGN",
-     "outlet": "",
-     "group": "media",
-     "weight": 70,
-     "alert": true,
-     "title": "Rockstar Games Co-Founder and Former GTA Head Writer Dan Houser Signs Deal for AAA Open-World 'Satirical' Action Adventure",
-     "url": "https://www.ign.com/articles/rockstar-games-co-founder-and-former-gta-head-writer-dan-houser-signs-deal-for-aaa-open-world-satirical-action-adventure",
-     "ts": "2026-12-02T14:00:00Z",
-     "summary": "Rockstar Games co-founder Dan Houser has signed a publishing deal for an untitled AAA open-world “satirical” action adventure."
-    }
-   ],
-   "tags": [],
-   "score": 70,
-   "level": "PROBABLE",
-   "alerted": "yellow",
-   "status": "new",
-   "ai": {
-    "title_ru": "Дэн Хаузер ушёл из Rockstar и делает новую игру",
-    "summary": "Основатель Rockstar Дэн Хаузер подписал издательский контракт на неназванную AAA-игру в открытом мире с сатирой. Об этом сообщает IGN. Проект не связан с GTA 6.",
-    "idea": "Сравниваем новую игру Хаузера с GTA 6: чего ждать от сатиры без Rockstar. Зрителю важно понять, ждать ли конкурента или вдохновения.",
-    "hook": "Дэн Хаузер ушёл из Rockstar. Что это значит для GTA 6?",
-    "stars": 4,
-    "scale": 5,
-    "model": "GigaChat-3-Ultra",
-    "at": "2026-12-02T14:31:09Z"
-   },
-   "msg_id": 2823
   },
   {
    "id": "8b86bbce4193",
@@ -117689,268 +117925,21 @@
     "at": "2026-11-25T16:01:28Z"
    },
    "msg_id": 2256
-  },
-  {
-   "id": "fd6c606254f4",
-   "title": "Slideshow: Vehicles in GTA 6",
-   "first_seen": "2026-11-25T02:10:45Z",
-   "updated": "2026-11-25T15:41:09Z",
-   "items": [
-    {
-     "id": "fd6c606254f4",
-     "src": "gnews_en",
-     "src_name": "Google News EN",
-     "outlet": "IGN Southeast Asia",
-     "group": "media",
-     "weight": 50,
-     "alert": true,
-     "title": "Slideshow: Vehicles in GTA 6",
-     "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNTFNsOWxyQ2RjbC1FZGtPeE03MzFKR1g5VEFNZGprbVk0YnZZVnN6dHk1SFRPQWc2LXg5U1FZTWlNSktTc0J4TklvTjNSdUFxRjJvajl1Z3FKS1FLRXByX19IdnBlc1hMSF9XaWlLZUNFQ1JmYWx5ZXFLNnNPR29kODkzY2g?oc=5",
-     "ts": "2026-11-25T02:07:46Z",
-     "summary": ""
-    },
-    {
-     "id": "71f5f7e75dbe",
-     "src": "gnews_en",
-     "src_name": "Google News EN",
-     "outlet": "IGN Nordic",
-     "group": "media",
-     "weight": 50,
-     "alert": true,
-     "title": "Slideshow: Vehicles in GTA 6",
-     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5MTmdBMzlxYThhbHR0TDU3eUQwRzFZX3pGREszMXlPc214bTM4WkFoUkxkbnJJQjVEVnNfRHpvbnJFVHB0WTR1UHZRcnBjUEZFaWZNYWtPa1AybWlPbzRWcFlXV1ZNZWdobDEzTi03aWx6Q005akE?oc=5",
-     "ts": "2026-11-25T02:19:55Z",
-     "summary": ""
-    },
-    {
-     "id": "383926663ca0",
-     "src": "gnews_en",
-     "src_name": "Google News EN",
-     "outlet": "IGN Southeast Asia",
-     "group": "media",
-     "weight": 50,
-     "alert": true,
-     "title": "Slideshow: Vehicles in GTA 6",
-     "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOcFNaN1dpX3hENFJOVmhuaEtlYUdQY1Y2UEZHQnJ4QW0xUGNaakdHVzFkSnd2bVF0cTRXZ3pkYl9mVGtIY0Z1aEhxdVlpMnlvX21ZdzRDSGxTYlFLeDJhR2tISHA5dUl2SXd0N2E5Z3JpSEQtSThjVXpqbFRtb3hwLVFYbktYY1dKOVE?oc=5",
-     "ts": "2026-11-25T06:00:41Z",
-     "summary": ""
-    },
-    {
-     "id": "c1cd492aa258",
-     "src": "gnews_en",
-     "src_name": "Google News EN",
-     "outlet": "IGN",
-     "group": "media",
-     "weight": 70,
-     "alert": true,
-     "title": "Slideshow: Vehicles in GTA 6",
-     "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFAtT2RiUnpMTkpZdnp6Uk1wSWdiQ29kLU9ZdkRnRWRCb0VBZldnbnc1cEhjcUp4ejZYcERxOGhXUE43dl8wOHBXNkFYSktISE03SVdlaXhlcERCTjE0Mi1KbXJCdFlRM2NMLWRHWFlxUWExNGtr?oc=5",
-     "ts": "2026-11-25T11:51:05Z",
-     "summary": ""
-    },
-    {
-     "id": "60df2c7523f4",
-     "src": "gnews_en",
-     "src_name": "Google News EN",
-     "outlet": "IGN",
-     "group": "media",
-     "weight": 70,
-     "alert": true,
-     "title": "Slideshow: Vehicles in GTA 6",
-     "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1qQWE4RkFWaHdzdUZkMnJ1YWRUb013Y1ZYTE9HUGk0SGN4OFFZSnpFOWJTS0E4QVVUeWlkNTdfWlhNdVJhTUlQRTBlYWp5ZF9zSGtydm9tQTV4NklDRWdjVHNrdVpXQkhibjktTGFtWEZkTjk0VnhvdFZB?oc=5",
-     "ts": "2026-11-25T14:20:02Z",
-     "summary": ""
-    }
-   ],
-   "tags": [],
-   "score": 86,
-   "level": "PROBABLE",
-   "alerted": "yellow",
-   "status": "new",
-   "ai": {
-    "title_ru": "Автопарк GTA 6: IGN показал машины из игры",
-    "summary": "IGN Southeast Asia и IGN Nordic выпустили слайд-шоу с автомобилями GTA 6. В подборках собрали машины, которые мелькали в официальных материалах игры.",
-    "idea": "Короткая нарезка машин из слайд-шоу IGN под динамичный бит с подписями моделей. Зрителю интересно увидеть знакомые и новые авто в одном ролике.",
-    "hook": "Все машины GTA 6 в одном видео — смотри, что нашли IGN.",
-    "stars": 3,
-    "scale": 5,
-    "model": "GigaChat-3-Ultra",
-    "at": "2026-11-25T02:31:03Z"
-   },
-   "msg_id": 2209
-  },
-  {
-   "id": "b376dd4015f2",
-   "title": "GTA 6: four surprising ways playing video games could benefit your health",
-   "first_seen": "2026-11-25T15:41:09Z",
-   "updated": "2026-11-25T15:41:09Z",
-   "items": [
-    {
-     "id": "b376dd4015f2",
-     "src": "gnews_en",
-     "src_name": "Google News EN",
-     "outlet": "The Conversation",
-     "group": "media",
-     "weight": 50,
-     "alert": true,
-     "title": "GTA 6: four surprising ways playing video games could benefit your health",
-     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPdG9kbGlTX3ROQ2xsWjYySk1HMDByUkpkOVp3M1JrQ3BUbUNoQVJDaUZEd3lOWVFzU3ZDWVRTUU9BMUdfeUNlRlRMMTdoVXZpdjNGTEVjZ1NqQ1ZzOGpiZUtiS3FJbWJBTU9DcTNUUlo4VHpKcUNYWW43bWRpTHZjbW1LYlBsc1ZaX1h0ckMySTU4b1VJNTRhLWJLVURVRnJyRzB2QU1BZ3BFTEk?oc=5",
-     "ts": "2026-11-25T14:14:28Z",
-     "summary": ""
-    }
-   ],
-   "tags": [],
-   "score": 50,
-   "level": "PROBABLE",
-   "alerted": "",
-   "status": "new"
-  },
-  {
-   "id": "69914532a325",
-   "title": "GTA 6 amassed an impressive number of views on YouTube on its release day - Twitch and Kickstarter are not far behind",
-   "first_seen": "2026-11-25T15:41:09Z",
-   "updated": "2026-11-25T15:41:09Z",
-   "items": [
-    {
-     "id": "69914532a325",
-     "src": "gnews_en",
-     "src_name": "Google News EN",
-     "outlet": "Українські Національні Новини (УНН)",
-     "group": "media",
-     "weight": 50,
-     "alert": true,
-     "title": "GTA 6 amassed an impressive number of views on YouTube on its release day - Twitch and Kickstarter are not far behind",
-     "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNdEtta1llQUJnb2tEa2pUVHVIVlNpSXd2TGZIZm1EaDBMRlk2V01xSVBzVkVrSF9Dcm5hTFVJdFVnQmJzSEZXQk9ZV0taRUxvN3ZGWlEyRU9hd040V2QzS1hTMGpfOUhabUFsVVdCbERaQkhnSnhDRlhxX1F3VGx0UUc0YWhsNUl5NEhkXzdKR3FhUHRWMUpYeDc3MUNvbjZhOG9vdm9taUJWZHI4bi1Fa1JsN3ZQRENHYWpFMm1zTVpWcGJRcGpwVFlZSE5vZFNya1JZYVFn0gHUAUFVX3lxTE4zQnJQUnNwbTJMaEhLdmZYSDNRN1VZcjBuTGQ5RGlmdGN4S0xMSnpjM2lFUVhIaEdQTU55VG9FM0ZORlJobW9lbG5WUHlPMC01OXNCb2VRcXdmQWJRNmdDQ1pYSS1iQ2hUdXVhWjFzNTc0VnpReW90NHJyUnNhZ1JEQ201MW5TdWM1OExnZVBhSllDRDZFN2Rmc3pfRHlzTTFaRUV0Q2FncndNMldmTm9xZDFGSmNvVGFyV0M3S3lpZUxjVlJzS2RMQWpkZ0JLTjh4TjEz?oc=5",
-     "ts": "2026-11-25T14:42:08Z",
-     "summary": ""
-    }
-   ],
-   "tags": [],
-   "score": 50,
-   "level": "PROBABLE",
-   "alerted": "",
-   "status": "new"
-  },
-  {
-   "id": "eb897c3a1d1e",
-   "title": "GTA 6 Has Led to Dips in Daily Active Users for Call of Duty, Fortnite, Says Analyst",
-   "first_seen": "2026-11-25T15:41:09Z",
-   "updated": "2026-11-25T15:41:09Z",
-   "items": [
-    {
-     "id": "eb897c3a1d1e",
-     "src": "gnews_en",
-     "src_name": "Google News EN",
-     "outlet": "GamingBolt",
-     "group": "media",
-     "weight": 50,
-     "alert": true,
-     "title": "GTA 6 Has Led to Dips in Daily Active Users for Call of Duty, Fortnite, Says Analyst",
-     "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPRU04X3pJZnBkNk1RUjBLV3NjNUFLVHF2d2t2WW1zUzI4dTBYS0o4Xy0yNENxUzZQSm9vS092bmV1cGszQkxkY2J5WkVYOUZ3RDlvSFFVSUtvdV9FeEtaS1kzSUt0QWZiU2cybXd1ZWJ0N0pyQ2dwTTNUU0VhMWh1OHV1VmI0M0dRU25aNlVieWNrWEhLZktjVDZYMndZemxDb2I0NFpJTVE?oc=5",
-     "ts": "2026-11-25T15:18:05Z",
-     "summary": ""
-    }
-   ],
-   "tags": [],
-   "score": 50,
-   "level": "PROBABLE",
-   "alerted": "",
-   "status": "new"
-  },
-  {
-   "id": "9b49e8a20907",
-   "title": "GTA 6 May Actually Play Better on Xbox After All",
-   "first_seen": "2026-11-25T15:41:09Z",
-   "updated": "2026-11-25T15:41:09Z",
-   "items": [
-    {
-     "id": "9b49e8a20907",
-     "src": "gnews_en",
-     "src_name": "Google News EN",
-     "outlet": "Polygon.com",
-     "group": "media",
-     "weight": 50,
-     "alert": true,
-     "title": "GTA 6 May Actually Play Better on Xbox After All",
-     "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOUV95NWdfTkZNVjluejRueDVqQnJnSUhfWXZvdFBjS1BzX0p4Z1A4LU4xQ2VkelJQUkdUYXR0NmU5cTVmSWpXWHVWOWQ0c2JHMks1TEZscnlFT0dpSXI1V0FhS1c5Nk5ubHRCOXhOdFY0R0xXMVZnY3dTOXlGMy1QTlItMm1RQQ?oc=5",
-     "ts": "2026-11-25T15:27:45Z",
-     "summary": ""
-    }
-   ],
-   "tags": [],
-   "score": 50,
-   "level": "PROBABLE",
-   "alerted": "",
-   "status": "new"
-  },
-  {
-   "id": "3bf2c2a93a5d",
-   "title": "Seven Improvements We'd Still Love To See In GTA 6",
-   "first_seen": "2026-11-25T15:41:09Z",
-   "updated": "2026-11-25T15:41:09Z",
-   "items": [
-    {
-     "id": "3bf2c2a93a5d",
-     "src": "gnews_en",
-     "src_name": "Google News EN",
-     "outlet": "Pure Xbox",
-     "group": "media",
-     "weight": 50,
-     "alert": true,
-     "title": "Seven Improvements We'd Still Love To See In GTA 6",
-     "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPQUN3Uk5FSm8xNkJUaWI4N2tJaHFMWVJFS0FTRWhfUF9WSVdYOEhuMUZoM1NVVVE4TjdqTDkycU02SWV4ZFZweHR4aTZOWFZPYldtNEo3ZTVEOG9MSmpScGZpdC0zWWM2cVVpZkYydVV5d0VaU09oNGJ2bE5fZ2JuYWtxanpBcUtueEVr?oc=5",
-     "ts": "2026-11-25T15:30:00Z",
-     "summary": ""
-    }
-   ],
-   "tags": [],
-   "score": 50,
-   "level": "PROBABLE",
-   "alerted": "",
-   "status": "new"
-  },
-  {
-   "id": "7bb82eaa27c7",
-   "title": "GTA 6: There Are a Few Very Good Reasons to Go Back to Jason’s House After Chapter 1",
-   "first_seen": "2026-11-25T15:41:09Z",
-   "updated": "2026-11-25T15:41:09Z",
-   "items": [
-    {
-     "id": "7bb82eaa27c7",
-     "src": "gnews_en",
-     "src_name": "Google News EN",
-     "outlet": "IGN",
-     "group": "media",
-     "weight": 70,
-     "alert": true,
-     "title": "GTA 6: There Are a Few Very Good Reasons to Go Back to Jason’s House After Chapter 1",
-     "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPZ0lURVpudjQ4S1JGT0I2azFZYmhpN0dBM1E2TmVQVElXS2haVTRUTkRLa1NIUklkUFBqSTc0QTJXcTVzZk8wQUE4SWZPQXpvcThteGdONDdibDE3YUMwRlFSeEx5UTZXMGZ2Q3A1N19VaXp5SW01ZE1iVUFFZndLTFVOazV1MlhWaldTbkVGS1dnbFJSY0VzWTllSQ?oc=5",
-     "ts": "2026-11-25T15:32:17Z",
-     "summary": ""
-    }
-   ],
-   "tags": [],
-   "score": 70,
-   "level": "PROBABLE",
-   "alerted": "",
-   "status": "new",
-   "ai_fail": 1,
-   "ai_error": "ValueError: нет полей: title_ru"
   }
  ],
  "meta": {
   "started": "2026-10-14T06:27:48Z",
-  "last_run": "2026-12-02T15:40:46Z",
+  "last_run": "2026-12-02T15:50:56Z",
   "last_log": [
-   "rockstar_site: 0/20",
+   "rockstar_site: 0/16",
    "gnews_en: 95/100",
    "gnews_ru: 98/100",
    "gamesbeat: 2/10",
    "vgc: 6/10",
-   "insider_gaming: 1/10",
+   "insider_gaming: 2/10",
    "ign: 5/20",
    "eurogamer: 6/100",
-   "dexerto_gta: 8/50",
+   "dexerto_gta: 9/50",
    "rockstarintel: 8/10",
    "gtaboom: 28/30",
    "⚠️ reddit: HTTP Error 404: Not Found",
