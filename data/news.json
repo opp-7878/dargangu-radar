@@ -1,6 +1,82 @@
 {
  "stories": [
   {
+   "id": "53445d128854",
+   "title": "GTA 6 Is The Best Selling Physical Game of the Year, Despite Not Having a Disc",
+   "first_seen": "2026-12-02T19:10:56Z",
+   "updated": "2026-12-02T19:31:05Z",
+   "items": [
+    {
+     "id": "53445d128854",
+     "src": "gnews_en",
+     "src_name": "Google News EN",
+     "outlet": "IGN",
+     "group": "media",
+     "weight": 70,
+     "alert": true,
+     "title": "GTA 6 Is The Best Selling Physical Game of the Year, Despite Not Having a Disc",
+     "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQRGM3RTBUUHFZaVY3b21uQ3lLUnVnV25qRTZ5SW5uU3BxaUY1bDBCZUdCZWVJRXlUelZTUEIwNXd1VFFuR1RiSWQwbV9xUEg0T1p1aGRyc0dBU0pJTThHekIycDEyNXVwcVd5V2ZXTFdvYWZmeC1VZHBEdHdPZUNkSi1hTTgwbEo5NWFYa19GLUFsZHdkeUFTWUk0X3ZfQTVIV0g4QTZFd1NHS2pTell6VFpZOU1QMkVudW80Nm83ZkM?oc=5",
+     "ts": "2026-12-02T18:58:22Z",
+     "summary": ""
+    },
+    {
+     "id": "81d569d35b44",
+     "src": "ign",
+     "src_name": "IGN",
+     "outlet": "",
+     "group": "media",
+     "weight": 70,
+     "alert": true,
+     "title": "GTA 6 Is the Best-Selling Physical Game of 2026 in the United States, Despite Not Having a Disc",
+     "url": "https://www.ign.com/articles/gta-6-is-the-best-selling-physical-game-of-2026-in-the-united-states-despite-not-having-a-disc",
+     "ts": "2026-12-02T18:58:20Z",
+     "summary": "GTA 6 is already the best-selling physical game of the year in the United States, even though it doesn't have a disc."
+    }
+   ],
+   "tags": [],
+   "score": 78,
+   "level": "PROBABLE",
+   "alerted": "yellow",
+   "status": "new",
+   "ai": {
+    "title_ru": "GTA 6 — бестселлер года на дисках, хотя диска нет",
+    "summary": "По данным IGN, GTA 6 стала самой продаваемой физической игрой года, несмотря на отсутствие диска. Продажи учитывают физические издания без носителя.",
+    "idea": "Короткий разбор парадокса: игра — бестселлер на дисках, но диска нет. Показываем упаковку и объясняем, как это работает.",
+    "hook": "GTA 6 — бестселлер года на дисках. Только вот диска в коробке нет.",
+    "stars": 3,
+    "scale": 5,
+    "model": "GigaChat-3-Ultra",
+    "at": "2026-12-02T19:10:59Z"
+   },
+   "msg_id": 2845
+  },
+  {
+   "id": "a9052a403222",
+   "title": "Титры GTA 6 подогрели слухи о сиквеле L.A. Noire от Rockstar",
+   "first_seen": "2026-12-02T19:31:05Z",
+   "updated": "2026-12-02T19:31:05Z",
+   "items": [
+    {
+     "id": "a9052a403222",
+     "src": "gnews_ru",
+     "src_name": "Google News RU",
+     "outlet": "Shazoo",
+     "group": "media_ru",
+     "weight": 50,
+     "alert": true,
+     "title": "Титры GTA 6 подогрели слухи о сиквеле L.A. Noire от Rockstar",
+     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNemtMWldWZEw4VEx0TlFDaFVBcDQtNWR4b1h3eXFPYUozdzIxVWhpa3dtSXpvWmJJU1NKd2g2WXFPYmZRbW1KUlhUNmtuN1RHSjJyN3hEUFc1NGcyd0VtYlNsamlmRlloQWFyVmpwcmZaVWFIQ2luaWpVdHducktwc0Z5TjRTZTdhN2F5N0hjQ055eU1mdlVFYU13?oc=5",
+     "ts": "2026-12-02T19:20:00Z",
+     "summary": ""
+    }
+   ],
+   "tags": [],
+   "score": 50,
+   "level": "PROBABLE",
+   "alerted": "",
+   "status": "new"
+  },
+  {
    "id": "5df9553ee71c",
    "title": "Game Mode: ‘Grand Theft Auto VI’ Is Finally Here : 1A",
    "first_seen": "2026-12-02T18:50:53Z",
@@ -218,43 +294,6 @@
     "at": "2026-12-02T16:40:53Z"
    },
    "msg_id": 2834
-  },
-  {
-   "id": "53445d128854",
-   "title": "GTA 6 Is The Best Selling Physical Game of the Year, Despite Not Having a Disc",
-   "first_seen": "2026-12-02T19:10:56Z",
-   "updated": "2026-12-02T19:10:56Z",
-   "items": [
-    {
-     "id": "53445d128854",
-     "src": "gnews_en",
-     "src_name": "Google News EN",
-     "outlet": "IGN",
-     "group": "media",
-     "weight": 70,
-     "alert": true,
-     "title": "GTA 6 Is The Best Selling Physical Game of the Year, Despite Not Having a Disc",
-     "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQRGM3RTBUUHFZaVY3b21uQ3lLUnVnV25qRTZ5SW5uU3BxaUY1bDBCZUdCZWVJRXlUelZTUEIwNXd1VFFuR1RiSWQwbV9xUEg0T1p1aGRyc0dBU0pJTThHekIycDEyNXVwcVd5V2ZXTFdvYWZmeC1VZHBEdHdPZUNkSi1hTTgwbEo5NWFYa19GLUFsZHdkeUFTWUk0X3ZfQTVIV0g4QTZFd1NHS2pTell6VFpZOU1QMkVudW80Nm83ZkM?oc=5",
-     "ts": "2026-12-02T18:58:22Z",
-     "summary": ""
-    }
-   ],
-   "tags": [],
-   "score": 70,
-   "level": "PROBABLE",
-   "alerted": "yellow",
-   "status": "new",
-   "ai": {
-    "title_ru": "GTA 6 — бестселлер года на дисках, хотя диска нет",
-    "summary": "По данным IGN, GTA 6 стала самой продаваемой физической игрой года, несмотря на отсутствие диска. Продажи учитывают физические издания без носителя.",
-    "idea": "Короткий разбор парадокса: игра — бестселлер на дисках, но диска нет. Показываем упаковку и объясняем, как это работает.",
-    "hook": "GTA 6 — бестселлер года на дисках. Только вот диска в коробке нет.",
-    "stars": 3,
-    "scale": 5,
-    "model": "GigaChat-3-Ultra",
-    "at": "2026-12-02T19:10:59Z"
-   },
-   "msg_id": 2845
   },
   {
    "id": "b1fb55cba8bb",
@@ -116505,123 +116544,19 @@
    "level": "PROBABLE",
    "alerted": "",
    "status": "new"
-  },
-  {
-   "id": "84e06c45ae58",
-   "title": "All Key Lento standout vehicles in GTA 6",
-   "first_seen": "2026-11-25T19:31:02Z",
-   "updated": "2026-11-25T19:31:02Z",
-   "items": [
-    {
-     "id": "84e06c45ae58",
-     "src": "gnews_en",
-     "src_name": "Google News EN",
-     "outlet": "Polygon.com",
-     "group": "media",
-     "weight": 50,
-     "alert": true,
-     "title": "All Key Lento standout vehicles in GTA 6",
-     "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOaDA5Q2g1WW5tdVZXc2l6Wmh6eG1NUDktek9hN25YOURsWnZkWF9lYktZY1ZMazBoQWRDRGVaLUl5Mm11aXN5Y3hGRVBmY1c1THMyelFOUGxfZ0FqR3JRNlQxX3djNWI1MkdudGlXQ1lOcS1VRXlnQzBQVmxjdG85aHdFd3hHSW1ZbkpTMU5KVlg2YllD?oc=5",
-     "ts": "2026-11-25T19:18:58Z",
-     "summary": ""
-    }
-   ],
-   "tags": [],
-   "score": 50,
-   "level": "PROBABLE",
-   "alerted": "",
-   "status": "new"
-  },
-  {
-   "id": "6d4b49db365f",
-   "title": "How to Get Lucia's Prologue Gun in GTA 6: The Low Point Nipper .38",
-   "first_seen": "2026-11-25T19:31:02Z",
-   "updated": "2026-11-25T19:31:02Z",
-   "items": [
-    {
-     "id": "6d4b49db365f",
-     "src": "gtaboom",
-     "src_name": "GTA Boom",
-     "outlet": "",
-     "group": "fansite",
-     "weight": 45,
-     "alert": true,
-     "title": "How to Get Lucia's Prologue Gun in GTA 6: The Low Point Nipper .38",
-     "url": "https://www.gtaboom.com/how-to-get-lucias-prologue-gun-in-gta-6-the-low-point-nipper-38-afe5",
-     "ts": "2026-11-25T19:22:08Z",
-     "summary": "Unlock Lucia’s Prologue pistol for free and keep it for good by picking it up off a rooftop vent above the Little Cuba payday loans store."
-    }
-   ],
-   "tags": [],
-   "score": 45,
-   "level": "PROBABLE",
-   "alerted": "",
-   "status": "new"
-  },
-  {
-   "id": "90e2323591af",
-   "title": "D’Angelo Brings The Funk To ‘Grand Theft Auto VI’ With ‘Kamikazi’",
-   "first_seen": "2026-11-25T19:31:01Z",
-   "updated": "2026-11-25T19:31:01Z",
-   "items": [
-    {
-     "id": "90e2323591af",
-     "src": "gnews_en",
-     "src_name": "Google News EN",
-     "outlet": "SoulBounce",
-     "group": "media",
-     "weight": 50,
-     "alert": true,
-     "title": "D’Angelo Brings The Funk To ‘Grand Theft Auto VI’ With ‘Kamikazi’",
-     "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOQlRKMGNXaFIxcGZIMXJwOWp1WGxkMzNMV2JpOVZQOWQzTnQ0eERyb29PQXdKVVlVeml1Rzd2Z1hIWV9LRVJNeUdaSi1BS29JcG1GRWpsYmhuVG91bjVhUkVzdDlMOW5tQUZtRVpZOFp1X3g5cXZweU8yVnhqSnlfMmU2OUE?oc=5",
-     "ts": "2026-11-25T17:00:00Z",
-     "summary": ""
-    }
-   ],
-   "tags": [],
-   "score": 50,
-   "level": "PROBABLE",
-   "alerted": "",
-   "status": "new"
-  },
-  {
-   "id": "beec7c90f2f1",
-   "title": "11 Secret GTA 6 Controls To Unlock Even More Chaos In Vice City",
-   "first_seen": "2026-11-25T19:31:01Z",
-   "updated": "2026-11-25T19:31:01Z",
-   "items": [
-    {
-     "id": "beec7c90f2f1",
-     "src": "gnews_en",
-     "src_name": "Google News EN",
-     "outlet": "HotHardware",
-     "group": "media",
-     "weight": 50,
-     "alert": true,
-     "title": "11 Secret GTA 6 Controls To Unlock Even More Chaos In Vice City",
-     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE14ZGNYYlBzT0tLbkdBek9RS3FrMHExbEVxMWxIOUNNZE5rZ1FEZXpxNWp1dGpvRmdpb0tLRVhaeFJndWdUb08ybFU5U0QxUGRlRDU3M0ZLQnR0WTQwSm0w?oc=5",
-     "ts": "2026-11-25T18:11:00Z",
-     "summary": ""
-    }
-   ],
-   "tags": [],
-   "score": 50,
-   "level": "PROBABLE",
-   "alerted": "",
-   "status": "new"
   }
  ],
  "meta": {
   "started": "2026-10-14T06:27:48Z",
-  "last_run": "2026-12-02T19:20:57Z",
+  "last_run": "2026-12-02T19:31:05Z",
   "last_log": [
    "rockstar_site: 0/21",
-   "gnews_en: 96/100",
-   "gnews_ru: 98/100",
+   "⚠️ gnews_en: HTTP Error 429: Too Many Requests",
+   "gnews_ru: 99/100",
    "gamesbeat: 2/10",
    "vgc: 6/10",
    "insider_gaming: 4/10",
-   "ign: 3/20",
+   "ign: 2/20",
    "eurogamer: 7/100",
    "dexerto_gta: 8/50",
    "rockstarintel: 9/10",
