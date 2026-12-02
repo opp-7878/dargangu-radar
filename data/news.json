@@ -1,6 +1,82 @@
 {
  "stories": [
   {
+   "id": "18ff5162b085",
+   "title": "Despite Rockstar's code-in-a-box strategy, GTA 6 is the US' best-selling physical game launch since The Legend of Zelda: Tears of the Kingdom",
+   "first_seen": "2026-12-02T16:31:01Z",
+   "updated": "2026-12-02T20:40:48Z",
+   "items": [
+    {
+     "id": "18ff5162b085",
+     "src": "gnews_en",
+     "src_name": "Google News EN",
+     "outlet": "VGChartz",
+     "group": "media",
+     "weight": 50,
+     "alert": true,
+     "title": "Grand Theft Auto VI Had Biggest Physical Launch in the US Since 2023's Zelda: Tears of the Kingdom",
+     "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQQXRod1pzeFB5dFdXMlZnM1NVR3RMWW1SeE00d05ZQTBhbzdsazNlX1cxYTJLNmNrTk5xMHNCS2hiWnRZRWVQWDNzcnBvRTZuNWRhVWxBYXpnTWNiMkNnM2FrbDlUd1ZuZVAzT1p6ek5ySDItWDA1d2lXZjZWMVI0VnlGdF9rV1UzNVA3aGJIMEhDcDUwNTBZaFVoRWFIOURUN0ZFNXRwZGg1SXNMSEY4c3BZa2JGOTJiQmx3VFNTS19PTUFFZG5LaGVfR2dfM1RXTHpZ?oc=5",
+     "ts": "2026-12-02T16:21:28Z",
+     "summary": ""
+    },
+    {
+     "id": "1642cd8c6cd8",
+     "src": "gnews_en",
+     "src_name": "Google News EN",
+     "outlet": "shattered.io",
+     "group": "media",
+     "weight": 50,
+     "alert": true,
+     "title": "GTA VI Biggest US Physical Launch Since Zelda: TOTK",
+     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQZFNNdkFTWEdxSk1GODJkbWlscGhpTG5TdVkzTnNVNnM5Z2w5dUNJX05pYkRkaHJfMmJHUjM0d3hFZ2tKNDZUSW81V3dKazl6LTItWk1iWXJ2UWdRbWtzZDFKUEhDQU81SmtSVmRtUTd2cERQdjNyN2ZzcmdqSzhpRDZqUzRkNzRUVnVPQkN3R3BNU2M2S19ZQ0g5NGVhOVhYTGpSVg?oc=5",
+     "ts": "2026-12-02T17:40:37Z",
+     "summary": ""
+    },
+    {
+     "id": "4a014c68a817",
+     "src": "eurogamer",
+     "src_name": "Eurogamer",
+     "outlet": "",
+     "group": "media",
+     "weight": 70,
+     "alert": true,
+     "title": "Despite Rockstar's code-in-a-box strategy, GTA 6 is the US' best-selling physical game launch since The Legend of Zelda: Tears of the Kingdom",
+     "url": "https://www.eurogamer.net/gta-6-best-selling-physical-game-zelda",
+     "ts": "2026-12-02T20:26:20Z",
+     "summary": "The enormously popular and unfortunately disc-less GTA 6 continues to set records, this time by becoming the best-selling physical game of the year in the US. Read more"
+    },
+    {
+     "id": "25447d6c6b85",
+     "src": "gnews_en",
+     "src_name": "Google News EN",
+     "outlet": "Eurogamer.net",
+     "group": "media",
+     "weight": 50,
+     "alert": true,
+     "title": "Despite Rockstar's code-in-a-box strategy, GTA 6 is the US' best-selling physical game launch since The Legend of Zelda: Tears of the Kingdom",
+     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE12OVQ0ZlZzM0ZFOWliRWFmQ25LVFZmQkRPRVpETUprM2lxQ05LamQwNWsyXzlKaF95bWRGc0JtOTN3ZzhfYUZJZ3htRlZNSzQta3paejVsd3ZROHpGU3lSWk4zdUFsZGM0T1RManR4UGNpUQ?oc=5",
+     "ts": "2026-12-02T20:26:20Z",
+     "summary": ""
+    }
+   ],
+   "tags": [],
+   "score": 94,
+   "level": "PROBABLE",
+   "alerted": "yellow",
+   "status": "new",
+   "ai": {
+    "title_ru": "GTA 6: крупнейший физический запуск в США с 2023 года",
+    "summary": "По данным VGChartz и shattered.io, GTA 6 показала крупнейший физический запуск в США с 2023 года, обойдя все релизы после Zelda: Tears of the Kingdom. Речь о продажах дисков в первый уик-энд. Цифровые продажи в отчёте не указаны.",
+    "idea": "Сравнение уик-эндов на полках магазинов: стопки коробок GTA 6 против последних громких релизов. Зрителю интересно увидеть, кто реально «взорвал» розницу после 2023 года.",
+    "hook": "GTA 6 рвет чарты коробок: крупнейший запуск в США с 2023 года.",
+    "stars": 4,
+    "scale": 5,
+    "model": "GigaChat-3-Ultra",
+    "at": "2026-12-02T17:50:54Z"
+   },
+   "msg_id": 2840
+  },
+  {
    "id": "eaa4fd2427a7",
    "title": "GTA 6 Randy's Wish List Pegassi Infernus Location, Code and Payout",
    "first_seen": "2026-12-02T20:01:11Z",
@@ -88,69 +164,6 @@
     "at": "2026-12-02T20:31:00Z"
    },
    "msg_id": 2850
-  },
-  {
-   "id": "18ff5162b085",
-   "title": "Despite Rockstar's code-in-a-box strategy, GTA 6 is the US' best-selling physical game launch since The Legend of Zelda: Tears of the Kingdom",
-   "first_seen": "2026-12-02T16:31:01Z",
-   "updated": "2026-12-02T20:30:57Z",
-   "items": [
-    {
-     "id": "18ff5162b085",
-     "src": "gnews_en",
-     "src_name": "Google News EN",
-     "outlet": "VGChartz",
-     "group": "media",
-     "weight": 50,
-     "alert": true,
-     "title": "Grand Theft Auto VI Had Biggest Physical Launch in the US Since 2023's Zelda: Tears of the Kingdom",
-     "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQQXRod1pzeFB5dFdXMlZnM1NVR3RMWW1SeE00d05ZQTBhbzdsazNlX1cxYTJLNmNrTk5xMHNCS2hiWnRZRWVQWDNzcnBvRTZuNWRhVWxBYXpnTWNiMkNnM2FrbDlUd1ZuZVAzT1p6ek5ySDItWDA1d2lXZjZWMVI0VnlGdF9rV1UzNVA3aGJIMEhDcDUwNTBZaFVoRWFIOURUN0ZFNXRwZGg1SXNMSEY4c3BZa2JGOTJiQmx3VFNTS19PTUFFZG5LaGVfR2dfM1RXTHpZ?oc=5",
-     "ts": "2026-12-02T16:21:28Z",
-     "summary": ""
-    },
-    {
-     "id": "1642cd8c6cd8",
-     "src": "gnews_en",
-     "src_name": "Google News EN",
-     "outlet": "shattered.io",
-     "group": "media",
-     "weight": 50,
-     "alert": true,
-     "title": "GTA VI Biggest US Physical Launch Since Zelda: TOTK",
-     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQZFNNdkFTWEdxSk1GODJkbWlscGhpTG5TdVkzTnNVNnM5Z2w5dUNJX05pYkRkaHJfMmJHUjM0d3hFZ2tKNDZUSW81V3dKazl6LTItWk1iWXJ2UWdRbWtzZDFKUEhDQU81SmtSVmRtUTd2cERQdjNyN2ZzcmdqSzhpRDZqUzRkNzRUVnVPQkN3R3BNU2M2S19ZQ0g5NGVhOVhYTGpSVg?oc=5",
-     "ts": "2026-12-02T17:40:37Z",
-     "summary": ""
-    },
-    {
-     "id": "4a014c68a817",
-     "src": "eurogamer",
-     "src_name": "Eurogamer",
-     "outlet": "",
-     "group": "media",
-     "weight": 70,
-     "alert": true,
-     "title": "Despite Rockstar's code-in-a-box strategy, GTA 6 is the US' best-selling physical game launch since The Legend of Zelda: Tears of the Kingdom",
-     "url": "https://www.eurogamer.net/gta-6-best-selling-physical-game-zelda",
-     "ts": "2026-12-02T20:26:20Z",
-     "summary": "The enormously popular and unfortunately disc-less GTA 6 continues to set records, this time by becoming the best-selling physical game of the year in the US. Read more"
-    }
-   ],
-   "tags": [],
-   "score": 86,
-   "level": "PROBABLE",
-   "alerted": "yellow",
-   "status": "new",
-   "ai": {
-    "title_ru": "GTA 6: крупнейший физический запуск в США с 2023 года",
-    "summary": "По данным VGChartz и shattered.io, GTA 6 показала крупнейший физический запуск в США с 2023 года, обойдя все релизы после Zelda: Tears of the Kingdom. Речь о продажах дисков в первый уик-энд. Цифровые продажи в отчёте не указаны.",
-    "idea": "Сравнение уик-эндов на полках магазинов: стопки коробок GTA 6 против последних громких релизов. Зрителю интересно увидеть, кто реально «взорвал» розницу после 2023 года.",
-    "hook": "GTA 6 рвет чарты коробок: крупнейший запуск в США с 2023 года.",
-    "stars": 4,
-    "scale": 5,
-    "model": "GigaChat-3-Ultra",
-    "at": "2026-12-02T17:50:54Z"
-   },
-   "msg_id": 2840
   },
   {
    "id": "d681d4fe6487",
@@ -115802,147 +115815,15 @@
    "level": "PROBABLE",
    "alerted": "",
    "status": "new"
-  },
-  {
-   "id": "88401f962803",
-   "title": "GTA VI leaker released from prison by sympathetic London judge",
-   "first_seen": "2026-11-25T20:31:04Z",
-   "updated": "2026-11-25T20:31:04Z",
-   "items": [
-    {
-     "id": "88401f962803",
-     "src": "gnews_en",
-     "src_name": "Google News EN",
-     "outlet": "NewsNation",
-     "group": "media",
-     "weight": 50,
-     "alert": true,
-     "title": "GTA VI leaker released from prison by sympathetic London judge",
-     "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPQk5lOXUwNWdoWDI3UFd6VU5IVFp4bmJ5cXZmMFhmNHBLd0R4ellWMDM0NTlwODB4SjJDRDlBOE1MNnhxNnlxcndwblhBTzBEQm0yTnAtdGktRkVZQkRnSVYzU0JDR2lBMzBKZlRjVTJDSjhnRDhsZ2RBR3ZzeC1DemJxUUwxWjJsQVpkVjZUb0txeThmREJpbUktTDZuMjRu0gGmAUFVX3lxTFB4b19xTTJiVUw4VXpRTkwwd1BMUUQyRnQ3UWpieGM1RWc0NWwwRWNadkdONG5IQjhzSkphT0dTZnZZSmstb292MU82UkN5NVppTFZwTG1nRDNuV1RjX2RGM0RYeEpuV0QzMXhrNnNIa0VuOHZ3Rk9rZWJ2emd5eWhNSEpFd21YMnpxM2xFRWp5em5MTl9jQnJtbkRpeEozdXN5TUR1OVE?oc=5",
-     "ts": "2026-11-25T20:14:54Z",
-     "summary": ""
-    }
-   ],
-   "tags": [
-    "слив"
-   ],
-   "score": 65,
-   "level": "SPECULATION",
-   "alerted": "dup",
-   "status": "new"
-  },
-  {
-   "id": "5c5370ebb0af",
-   "title": "Breaking Up Over GTA VI?! + Thanksgiving Sports Etiquette, MACtion \"Big Man\" Fumbles | Valenti Show",
-   "first_seen": "2026-11-25T20:31:04Z",
-   "updated": "2026-11-25T20:31:04Z",
-   "items": [
-    {
-     "id": "5c5370ebb0af",
-     "src": "gnews_en",
-     "src_name": "Google News EN",
-     "outlet": "Audacy",
-     "group": "media",
-     "weight": 50,
-     "alert": true,
-     "title": "Breaking Up Over GTA VI?! + Thanksgiving Sports Etiquette, MACtion \"Big Man\" Fumbles | Valenti Show",
-     "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNSmo3Zl8xUERlSXhNZUppa1JEbGVxNUJmb0lTMXV2UURmMzY3Z1p1WUR0R0tDX21yMzY0eUtzV0czdmYxT1RxZlM4VVJKMjkwMVlNRWxQNjFTMnlSczZWWUtnTUloRnR1Vmc5b2lsalY3dE9NdjMtSXRkS01MZGotTGdVR1ZOYVB2S0dYSG5wNkV2cnMxbnhVV2NEVlpjTVY0TDUzZmhNU2RTYUt4OXZWY28xblJCdndSQmV6UTZlamtqMkJHUHNtbDg0UVBpZV9xbzNfSWFPRQ?oc=5",
-     "ts": "2026-11-25T20:17:19Z",
-     "summary": ""
-    }
-   ],
-   "tags": [],
-   "score": 50,
-   "level": "PROBABLE",
-   "alerted": "",
-   "status": "new"
-  },
-  {
-   "id": "4d00bd0c3bc0",
-   "title": "Cincinnati native lends his voice to ‘Grand Theft Auto VI’",
-   "first_seen": "2026-11-25T20:31:04Z",
-   "updated": "2026-11-25T20:31:04Z",
-   "items": [
-    {
-     "id": "4d00bd0c3bc0",
-     "src": "gnews_en",
-     "src_name": "Google News EN",
-     "outlet": "WLWT",
-     "group": "media",
-     "weight": 50,
-     "alert": true,
-     "title": "Cincinnati native lends his voice to ‘Grand Theft Auto VI’",
-     "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOOGdZS1FheUlycGRaalJSdkxiSHFXZy1CNlNHUGZPM0ZmeE9FTXMxNHJVMzV6Y1lPU3UyMmNXT0pWV0RUWnNyejJBVDdwbVh1WHlObzdXYUdjZk54QVNEMUxpT3djdXhZVjRENDZfcDJ3UkxVYnRQV0ZTSXRpa2NzbDJYM2tRb21NckhXZWRtZTg?oc=5",
-     "ts": "2026-11-25T20:23:00Z",
-     "summary": ""
-    }
-   ],
-   "tags": [],
-   "score": 50,
-   "level": "PROBABLE",
-   "alerted": "",
-   "status": "new"
-  },
-  {
-   "id": "7650dc5350db",
-   "title": "Убить или пощадить Галифакса в GTA 6. Что выбрать в миссии «Сомнительное происхождение» в ГТА 6",
-   "first_seen": "2026-11-25T20:31:03Z",
-   "updated": "2026-11-25T20:31:03Z",
-   "items": [
-    {
-     "id": "7650dc5350db",
-     "src": "gnews_ru",
-     "src_name": "Google News RU",
-     "outlet": "Escorenews.com",
-     "group": "media_ru",
-     "weight": 40,
-     "alert": true,
-     "title": "Убить или пощадить Галифакса в GTA 6. Что выбрать в миссии «Сомнительное происхождение» в ГТА 6",
-     "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPOHM1WGplam1FOE02Zm1oc2UwU202bUV4WjZheUZ2U2hYN3hiRk1yaDhjeU5SOEpOLTlBSHVZSnJpcmxZaTZ6YWRGbWhuOXNKdUFWUGVuRkVzR25JaFZHYjZHRXUxWGVqcFFKbGZsc2xDbjF2djI5TkU3dXh0RkdZTk9TZFNUM0hFQUgySUhxVXBjaWM0TEtKVjlBNllZNkF1SEk2MkFsNDY1SjF1X3pKckloQVplSEZON3RUVEFUdHJSYmQ5VmMtRjQ0RWc?oc=5",
-     "ts": "2026-11-25T18:59:00Z",
-     "summary": ""
-    }
-   ],
-   "tags": [],
-   "score": 40,
-   "level": "PROBABLE",
-   "alerted": "",
-   "status": "new"
-  },
-  {
-   "id": "9b54eccbbed7",
-   "title": "Review: Is ‘GTA VI’ Actually Woke?",
-   "first_seen": "2026-11-25T20:31:03Z",
-   "updated": "2026-11-25T20:31:03Z",
-   "items": [
-    {
-     "id": "9b54eccbbed7",
-     "src": "gnews_en",
-     "src_name": "Google News EN",
-     "outlet": "Vulture",
-     "group": "media",
-     "weight": 50,
-     "alert": true,
-     "title": "Review: Is ‘GTA VI’ Actually Woke?",
-     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9wTlRiUFdyRHgzNml6RTA3V3lnVndweUxaX3d1ZF90VWEycjhMRzZDRjJvQ3NJd0p6ZVVyUDZqd1RtQkVlZ2czUWdEeXBNUXVqLUF5bzBydHZOdkk5MkQwN2lEc25WdjZHMzlmaFVn?oc=5",
-     "ts": "2026-11-25T20:09:12Z",
-     "summary": ""
-    }
-   ],
-   "tags": [],
-   "score": 50,
-   "level": "PROBABLE",
-   "alerted": "",
-   "status": "new"
   }
  ],
  "meta": {
   "started": "2026-10-14T06:27:48Z",
-  "last_run": "2026-12-02T20:31:00Z",
+  "last_run": "2026-12-02T20:40:48Z",
   "last_log": [
    "rockstar_site: 0/21",
-   "gnews_en: 96/100",
-   "gnews_ru: 99/100",
+   "gnews_en: 98/100",
+   "gnews_ru: 98/100",
    "gamesbeat: 2/10",
    "vgc: 6/10",
    "insider_gaming: 4/10",
