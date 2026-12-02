@@ -1,6 +1,301 @@
 {
  "stories": [
   {
+   "id": "7b0b1ac50123",
+   "title": "'GTA 6' patch removes popular infinite money glitch",
+   "first_seen": "2026-12-02T16:50:46Z",
+   "updated": "2026-12-02T17:10:50Z",
+   "items": [
+    {
+     "id": "7b0b1ac50123",
+     "src": "gnews_en",
+     "src_name": "Google News EN",
+     "outlet": "Mashable",
+     "group": "media",
+     "weight": 50,
+     "alert": true,
+     "title": "'GTA 6' patch removes popular infinite money glitch",
+     "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPWktqaS0tOUh0T3pHRDN0TjI1WWcteWhOUm41UERMZ3pUcklGVk5acGZKdUQ5cVFRVjZoaU1lX1Jmbk1PdExWNmZSLUFrS3k1V01WTXVNUDVzVHk1VEZWNTNBOVB6Y2RTblVacG5vVFlia2g2NzN1UEtKTjY1UHRRT1hUaThkenhkLXBhbzB3Y3NDcW1Oai1rcw?oc=5",
+     "ts": "2026-12-02T16:37:52Z",
+     "summary": ""
+    },
+    {
+     "id": "9566f208ea6c",
+     "src": "gnews_en",
+     "src_name": "Google News EN",
+     "outlet": "Mashable SEA",
+     "group": "media",
+     "weight": 50,
+     "alert": true,
+     "title": "'GTA 6' patch removes popular infinite money glitch",
+     "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQdEhCdVhNaTZydzREcUFBSkF0NlduMk9KbFdNa1NqWWFrWkIwUTZUb0ZYM3dtWklIV1phZV9vRWxscmptVHM3aXhyeDhhdXdtMkRva3lFZXZPMkhoWGxrcmZWVlhENFBfa3NTSjdQM2xDbTJoT1lEcWl0V0ZQZHdsTm9FRHNnNzJnRjByQmtZZw?oc=5",
+     "ts": "2026-12-02T16:33:59Z",
+     "summary": ""
+    }
+   ],
+   "tags": [],
+   "score": 58,
+   "level": "PROBABLE",
+   "alerted": "yellow",
+   "status": "new",
+   "ai": {
+    "title_ru": "Патч GTA 6 убрал популярный баг с бесконечными деньгами",
+    "summary": "По данным Mashable, свежий патч GTA 6 удалил популярный баг с бесконечными деньгами. Игроки больше не смогут использовать этот способ фарма. Источник — Mashable и Mashable SEA.",
+    "idea": "Короткий разбор: как работал баг, что изменилось после патча и чем заняться вместо него. Зрителю важно понять, не забанят ли за использование и где теперь брать деньги.",
+    "hook": "Патч GTA 6 убил самый популярный баг с бесконечными деньгами.",
+    "stars": 3,
+    "scale": 5,
+    "model": "GigaChat-3-Ultra",
+    "at": "2026-12-02T17:11:04Z"
+   },
+   "msg_id": 2838
+  },
+  {
+   "id": "453f4798ff23",
+   "title": "Rockstar Co-founder Dan Houser’s New Open-World Game Gets Publisher",
+   "first_seen": "2026-12-02T16:40:49Z",
+   "updated": "2026-12-02T17:10:50Z",
+   "items": [
+    {
+     "id": "453f4798ff23",
+     "src": "rockstarintel",
+     "src_name": "Rockstar INTEL",
+     "outlet": "",
+     "group": "fansite",
+     "weight": 55,
+     "alert": true,
+     "title": "Rockstar Co-founder Dan Houser’s New Open-World Game Gets Publisher",
+     "url": "https://rockstarintel.com/rockstar-co-founder-dan-housers-new-open-world-game-gets-publisher/",
+     "ts": "2026-12-02T16:31:00Z",
+     "summary": "Rockstar co-founder Dan Houser and other Rockstar Games veterans have secured a second video game publishing deal at their new company Absurd Ventures. In a press release published on Wednesday, Absurd Ventures announced that their publishing agreement with Smilegate had been expanded. This follows last summer’s reveal that the open world sci-fi game set within [...] The post Rockstar Co-founder Dan Houser’s New Open-World Game Gets Publisher appeared first on RockstarINTEL ."
+    },
+    {
+     "id": "588dcd9ef0da",
+     "src": "gtaboom",
+     "src_name": "GTA Boom",
+     "outlet": "",
+     "group": "fansite",
+     "weight": 45,
+     "alert": true,
+     "title": "Rockstar Co-Founder Dan Houser Signs a Second Smilegate Deal for a New Open-World Game",
+     "url": "https://www.gtaboom.com/rockstar-co-founder-dan-houser-signs-a-second-smilegate-deal-for-a-new-open-world-game-78d9",
+     "ts": "2026-12-02T17:04:10Z",
+     "summary": "Smilegate’s second deal reunites GTA writers Dan Houser, Lazlow Jones and Michael Unsworth for a new open world satire set in the Absurdaverse."
+    }
+   ],
+   "tags": [
+    "анонс"
+   ],
+   "score": 78,
+   "level": "PROBABLE",
+   "alerted": "yellow",
+   "status": "new",
+   "ai": {
+    "title_ru": "Дэн Хаузер и ветераны Rockstar нашли издателя для новой игры",
+    "summary": "Бывший сооснователь Rockstar Дэн Хаузер и ветераны студии заключили издательское соглашение с Smilegate для Absurd Ventures. Об этом Absurd Ventures объявила в пресс-релизе в среду. Это расширение сотрудничества после летнего анонса их научно-фантастической игры в открытом мире.",
+    "idea": "Показываем, что Хаузер и ветераны Rockstar делают новую игру с издателем Smilegate — без связи с GTA 6. Зрителю важно понять, кто делает проект и когда ждать подробностей.",
+    "hook": "Дэн Хаузер и ветераны Rockstar нашли издателя для своей новой игры.",
+    "stars": 3,
+    "scale": 5,
+    "model": "GigaChat-3-Ultra",
+    "at": "2026-12-02T16:40:53Z"
+   },
+   "msg_id": 2834
+  },
+  {
+   "id": "4eb7864b5b5a",
+   "title": "North Carolina police department says crime has dropped since release of GTA 6",
+   "first_seen": "2026-12-02T15:31:06Z",
+   "updated": "2026-12-02T17:10:50Z",
+   "items": [
+    {
+     "id": "4eb7864b5b5a",
+     "src": "gnews_en",
+     "src_name": "Google News EN",
+     "outlet": "FOX 9 Minneapolis-St. Paul",
+     "group": "media",
+     "weight": 50,
+     "alert": true,
+     "title": "North Carolina police department says crime has dropped since release of GTA 6",
+     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOeFZlLXZmSkhhMHBOdzh4bUtwb2xsbXFTSGFCSHRxTjAxWTNhZl8zNWozNWxuUVBoamFNSmc0WnR4TGRIZlV3MEtGbmJsbGhFWlc2eE83RldlSERhR3hNei1UUzAzNVN6SlduOUNxZ0o4dEdqbjRIOUdKZGNoX1lTREZvc0gxS3IzcHJKTS1mN3ktdzVmX1RoMS1FRzh2ekhhZ3Zz?oc=5",
+     "ts": "2026-12-02T14:42:00Z",
+     "summary": ""
+    },
+    {
+     "id": "f27c3877ecf2",
+     "src": "gnews_en",
+     "src_name": "Google News EN",
+     "outlet": "LiveNOW from FOX",
+     "group": "media",
+     "weight": 50,
+     "alert": true,
+     "title": "North Carolina police department says crime has dropped since release of GTA 6",
+     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNQk96ODlyWmcwVmRNZ2RGWGZ2TzRjMEl1U2hoQmVNQzJrWl9OMkllQTRfbzJ1UWVhWlFISldwTmRBcGV4RkNJUFdWMmFha1V3NDlod3lDemFPeE9EYW50LWJ6TmQwSWUxUTdXRGg2Q1lvQ0ROWnNmZjhDOVd4dnFnMmdNWk1mbmR6Q0tBMEpEcGpsRHFmZkRZWXdTTEtna1EzQXc2MWgtazRZWTg?oc=5",
+     "ts": "2026-12-02T14:42:00Z",
+     "summary": ""
+    }
+   ],
+   "tags": [],
+   "score": 58,
+   "level": "PROBABLE",
+   "alerted": "yellow",
+   "status": "new",
+   "ai": {
+    "title_ru": "В Северной Каролине после выхода GTA 6 упала преступность",
+    "summary": "Полиция Северной Каролины сообщила о снижении уровня преступности после релиза GTA 6. Об этом рассказали телеканалы FOX 9 Minneapolis-St. Paul и LiveNOW from FOX.",
+    "idea": "Короткий контраст: заголовок новостей о падении преступности — и кадры из GTA 6. Зрителю зайдёт ирония и быстрый факт.",
+    "hook": "Пока все играют в GTA 6, преступность в Северной Каролине упала.",
+    "stars": 3,
+    "scale": 5,
+    "model": "GigaChat-3-Ultra",
+    "at": "2026-12-02T17:11:00Z"
+   },
+   "msg_id": 2837
+  },
+  {
+   "id": "7f08f397a82e",
+   "title": "Exclusive: The Secret Document Revealing What ‘GTA VI’ Paid for Music",
+   "first_seen": "2026-12-02T17:10:50Z",
+   "updated": "2026-12-02T17:10:50Z",
+   "items": [
+    {
+     "id": "7f08f397a82e",
+     "src": "gnews_en",
+     "src_name": "Google News EN",
+     "outlet": "The Ankler",
+     "group": "media",
+     "weight": 50,
+     "alert": true,
+     "title": "Exclusive: The Secret Document Revealing What ‘GTA VI’ Paid for Music",
+     "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPRk90Smt6R1hNa2VmUlJSakhxLVBzV05nelp2SkZocWR1ZFRBNlRIWVhVdHB1UnFyaUJIQzM2bTF5d2JyOWtvU3dRMWV5d3hqZnNNVGpacUFwZVY4NmRlbEtIMDI5b09wVnB2cm9RYXQ5cmZJdFpySVJleWZ3VFZEMkxHWTRSa3B4VnpyUzNwOHg3WkE?oc=5",
+     "ts": "2026-12-02T16:58:01Z",
+     "summary": ""
+    }
+   ],
+   "tags": [
+    "анонс"
+   ],
+   "score": 65,
+   "level": "PROBABLE",
+   "alerted": "dup",
+   "status": "new"
+  },
+  {
+   "id": "ed01b70ead44",
+   "title": "GTA 6 secret stash hides Jason's ‘70 Ganado from Chapter 1 - Here's how to find it",
+   "first_seen": "2026-12-02T17:10:50Z",
+   "updated": "2026-12-02T17:10:50Z",
+   "items": [
+    {
+     "id": "ed01b70ead44",
+     "src": "gnews_en",
+     "src_name": "Google News EN",
+     "outlet": "GAMINGbible",
+     "group": "media",
+     "weight": 50,
+     "alert": true,
+     "title": "GTA 6 secret stash hides Jason's ‘70 Ganado from Chapter 1 - Here's how to find it",
+     "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQZF9IZXRIZzR3SEtZNVJfMjJkS09fM0dPZU1CN2hIUDkybkxYYnhtazdtZGVmQktkVXN3TmJBVExYWHFXWnk5NldicDBrSEVHaFZaeE5kOEpTWDhZVkZoMnJKeDVGdzEyM0JPRExtOTlsVVdRZ0N2MkJ4czZWWFZEckV1TnpqdFg4MnFDZzMteU01NFFOaUE?oc=5",
+     "ts": "2026-12-02T17:00:00Z",
+     "summary": ""
+    }
+   ],
+   "tags": [],
+   "score": 50,
+   "level": "PROBABLE",
+   "alerted": "",
+   "status": "new"
+  },
+  {
+   "id": "32c4925d2f0f",
+   "title": "GTA 6 Is Influencing Loads Of Games To Climb The Xbox Charts Right Now",
+   "first_seen": "2026-12-02T17:10:50Z",
+   "updated": "2026-12-02T17:10:50Z",
+   "items": [
+    {
+     "id": "32c4925d2f0f",
+     "src": "gnews_en",
+     "src_name": "Google News EN",
+     "outlet": "Pure Xbox",
+     "group": "media",
+     "weight": 50,
+     "alert": true,
+     "title": "GTA 6 Is Influencing Loads Of Games To Climb The Xbox Charts Right Now",
+     "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOZV8wRFRsdnBmYUZLdEFjOEhYeDRVaGxYUkN4dFV6a1hsZ2t4a1NKQTRYdWh3YXpGQ2NGeERGTXVDQm9LVThCVHZvbzM3ZkJWU2hxajFzZTlYY0FWbGt6eHFISDVaeWhYcENDTDJYUVhMY3lweEQ4eC1HU2w0NFk2aWd6T1ZfVGNacE55TWJ6T0V0X01sQUhsT2EyOFVEQkxSYnQtdmRERWdOaXp2?oc=5",
+     "ts": "2026-12-02T17:00:00Z",
+     "summary": ""
+    }
+   ],
+   "tags": [],
+   "score": 50,
+   "level": "PROBABLE",
+   "alerted": "",
+   "status": "new"
+  },
+  {
+   "id": "22cc362ef85c",
+   "title": "Is this Key Largo home straight out of Grand Theft Auto VI?",
+   "first_seen": "2026-12-02T17:10:50Z",
+   "updated": "2026-12-02T17:10:50Z",
+   "items": [
+    {
+     "id": "22cc362ef85c",
+     "src": "gnews_en",
+     "src_name": "Google News EN",
+     "outlet": "Miami New Times",
+     "group": "media",
+     "weight": 50,
+     "alert": true,
+     "title": "Is this Key Largo home straight out of Grand Theft Auto VI?",
+     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQeTN3WG90dVpYYnpPamlMNm1BYmdqRTdJVExMU01UYW1ZVW04bEJsa1AybXMxelNqYTFXWXJYNWN4RXdFdTRyLU96b0dhQjdZaHkwTHRwWFZQQVRKTEhKSTdiLXBUaWdrUmEwQjM4UWdhaHVwcld1c05NSzBOQkhwWUNFRno2WVMzU0FnNll0WTZZMTVHUDkyNW9CN2w0RmItVkNXMzhn?oc=5",
+     "ts": "2026-12-02T17:00:02Z",
+     "summary": ""
+    }
+   ],
+   "tags": [],
+   "score": 50,
+   "level": "PROBABLE",
+   "alerted": "",
+   "status": "new"
+  },
+  {
+   "id": "f7b987abcad4",
+   "title": "GTA 6 Photo/Shoot walkthrough: How to complete the mission and get all rewards",
+   "first_seen": "2026-12-02T17:10:50Z",
+   "updated": "2026-12-02T17:10:50Z",
+   "items": [
+    {
+     "id": "f7b987abcad4",
+     "src": "vgc",
+     "src_name": "VGC",
+     "outlet": "",
+     "group": "media",
+     "weight": 70,
+     "alert": true,
+     "title": "GTA 6 Photo/Shoot walkthrough: How to complete the mission and get all rewards",
+     "url": "https://www.videogameschronicle.com/guide/gta-6-photo-shoot-walkthrough-how-to-complete-the-mission-and-get-all-rewards/",
+     "ts": "2026-12-02T17:09:52Z",
+     "summary": "How to complete Photo/Shoot in Grand Theft Auto 6"
+    }
+   ],
+   "tags": [],
+   "score": 70,
+   "level": "PROBABLE",
+   "alerted": "yellow",
+   "status": "new",
+   "ai": {
+    "title_ru": "Миссия Photo/Shoot в GTA 6: как пройти и забрать все награды",
+    "summary": "Издание VGC опубликовало руководство по прохождению миссии Photo/Shoot в GTA 6. В нём объясняется, как выполнить все задачи и получить все награды.",
+    "idea": "Короткая нарезка ключевых шагов миссии с таймером и отметками наград — зритель сразу видит, что делать и что получит.",
+    "hook": "Застрял на Photo/Shoot? Вот быстрый план, как закрыть миссию и забрать все награды.",
+    "stars": 3,
+    "scale": 5,
+    "model": "GigaChat-3-Ultra",
+    "at": "2026-12-02T17:10:57Z"
+   },
+   "msg_id": 2836
+  },
+  {
    "id": "d072bdf98438",
    "title": "GTA 6 Fresh Evidence Puzzle Solution: How to complete the puzzle in Fresh Evidence",
    "first_seen": "2026-12-02T16:50:46Z",
@@ -667,32 +962,6 @@
    "status": "new"
   },
   {
-   "id": "7b0b1ac50123",
-   "title": "'GTA 6' patch removes popular infinite money glitch",
-   "first_seen": "2026-12-02T16:50:46Z",
-   "updated": "2026-12-02T16:50:46Z",
-   "items": [
-    {
-     "id": "7b0b1ac50123",
-     "src": "gnews_en",
-     "src_name": "Google News EN",
-     "outlet": "Mashable",
-     "group": "media",
-     "weight": 50,
-     "alert": true,
-     "title": "'GTA 6' patch removes popular infinite money glitch",
-     "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPWktqaS0tOUh0T3pHRDN0TjI1WWcteWhOUm41UERMZ3pUcklGVk5acGZKdUQ5cVFRVjZoaU1lX1Jmbk1PdExWNmZSLUFrS3k1V01WTXVNUDVzVHk1VEZWNTNBOVB6Y2RTblVacG5vVFlia2g2NzN1UEtKTjY1UHRRT1hUaThkenhkLXBhbzB3Y3NDcW1Oai1rcw?oc=5",
-     "ts": "2026-12-02T16:37:52Z",
-     "summary": ""
-    }
-   ],
-   "tags": [],
-   "score": 50,
-   "level": "PROBABLE",
-   "alerted": "",
-   "status": "new"
-  },
-  {
    "id": "4b8ec107b61e",
    "title": "GTA 6 Making Gainz walkthrough",
    "first_seen": "2026-12-02T16:50:46Z",
@@ -916,45 +1185,6 @@
    "level": "PROBABLE",
    "alerted": "",
    "status": "new"
-  },
-  {
-   "id": "453f4798ff23",
-   "title": "Rockstar Co-founder Dan Houser’s New Open-World Game Gets Publisher",
-   "first_seen": "2026-12-02T16:40:49Z",
-   "updated": "2026-12-02T16:40:49Z",
-   "items": [
-    {
-     "id": "453f4798ff23",
-     "src": "rockstarintel",
-     "src_name": "Rockstar INTEL",
-     "outlet": "",
-     "group": "fansite",
-     "weight": 55,
-     "alert": true,
-     "title": "Rockstar Co-founder Dan Houser’s New Open-World Game Gets Publisher",
-     "url": "https://rockstarintel.com/rockstar-co-founder-dan-housers-new-open-world-game-gets-publisher/",
-     "ts": "2026-12-02T16:31:00Z",
-     "summary": "Rockstar co-founder Dan Houser and other Rockstar Games veterans have secured a second video game publishing deal at their new company Absurd Ventures. In a press release published on Wednesday, Absurd Ventures announced that their publishing agreement with Smilegate had been expanded. This follows last summer’s reveal that the open world sci-fi game set within [...] The post Rockstar Co-founder Dan Houser’s New Open-World Game Gets Publisher appeared first on RockstarINTEL ."
-    }
-   ],
-   "tags": [
-    "анонс"
-   ],
-   "score": 70,
-   "level": "PROBABLE",
-   "alerted": "yellow",
-   "status": "new",
-   "ai": {
-    "title_ru": "Дэн Хаузер и ветераны Rockstar нашли издателя для новой игры",
-    "summary": "Бывший сооснователь Rockstar Дэн Хаузер и ветераны студии заключили издательское соглашение с Smilegate для Absurd Ventures. Об этом Absurd Ventures объявила в пресс-релизе в среду. Это расширение сотрудничества после летнего анонса их научно-фантастической игры в открытом мире.",
-    "idea": "Показываем, что Хаузер и ветераны Rockstar делают новую игру с издателем Smilegate — без связи с GTA 6. Зрителю важно понять, кто делает проект и когда ждать подробностей.",
-    "hook": "Дэн Хаузер и ветераны Rockstar нашли издателя для своей новой игры.",
-    "stars": 3,
-    "scale": 5,
-    "model": "GigaChat-3-Ultra",
-    "at": "2026-12-02T16:40:53Z"
-   },
-   "msg_id": 2834
   },
   {
    "id": "791ddea4167b",
@@ -2058,32 +2288,6 @@
    "score": 78,
    "level": "PROBABLE",
    "alerted": "dup",
-   "status": "new"
-  },
-  {
-   "id": "4eb7864b5b5a",
-   "title": "North Carolina police department says crime has dropped since release of GTA 6",
-   "first_seen": "2026-12-02T15:31:06Z",
-   "updated": "2026-12-02T15:31:06Z",
-   "items": [
-    {
-     "id": "4eb7864b5b5a",
-     "src": "gnews_en",
-     "src_name": "Google News EN",
-     "outlet": "FOX 9 Minneapolis-St. Paul",
-     "group": "media",
-     "weight": 50,
-     "alert": true,
-     "title": "North Carolina police department says crime has dropped since release of GTA 6",
-     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOeFZlLXZmSkhhMHBOdzh4bUtwb2xsbXFTSGFCSHRxTjAxWTNhZl8zNWozNWxuUVBoamFNSmc0WnR4TGRIZlV3MEtGbmJsbGhFWlc2eE83RldlSERhR3hNei1UUzAzNVN6SlduOUNxZ0o4dEdqbjRIOUdKZGNoX1lTREZvc0gxS3IzcHJKTS1mN3ktdzVmX1RoMS1FRzh2ekhhZ3Zz?oc=5",
-     "ts": "2026-12-02T14:42:00Z",
-     "summary": ""
-    }
-   ],
-   "tags": [],
-   "score": 50,
-   "level": "PROBABLE",
-   "alerted": "",
    "status": "new"
   },
   {
@@ -116956,396 +117160,17 @@
     "at": "2026-11-25T17:21:04Z"
    },
    "msg_id": 2271
-  },
-  {
-   "id": "b695b63c9011",
-   "title": "Rob Nelson explains why Tennis & Theatres was removed from GTA 6",
-   "first_seen": "2026-11-25T16:01:13Z",
-   "updated": "2026-11-25T17:10:48Z",
-   "items": [
-    {
-     "id": "b695b63c9011",
-     "src": "rockstarintel",
-     "src_name": "Rockstar INTEL",
-     "outlet": "",
-     "group": "fansite",
-     "weight": 55,
-     "alert": true,
-     "title": "Rob Nelson explains why Tennis & Theatres was removed from GTA 6",
-     "url": "https://rockstarintel.com/rob-nelson-explains-why-tennis-theatres-was-removed-from-gta-6/",
-     "ts": "2026-11-25T15:44:57Z",
-     "summary": "In a recent Interview, Rob Nelson the Head Of Development at Rockstar North explained to PC Games why certain activities such as playing Tennis & going to the Cinema didn’t make it to the final version GTA6. Its been a week since Grand Theft Auto VI released, and we’ve been absolutely loving it, we cant [...] The post Rob Nelson explains why Tennis & Theatres was removed from GTA 6 appeared first on RockstarINTEL ."
-    },
-    {
-     "id": "82271f55512e",
-     "src": "gnews_en",
-     "src_name": "Google News EN",
-     "outlet": "RockstarINTEL",
-     "group": "media",
-     "weight": 55,
-     "alert": true,
-     "title": "Rob Nelson explains why Tennis & Theatres was removed from GTA 6",
-     "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNMmhQbU1PemNvUnVDOHVuMDV1eFotTGstaDVzQkZMSkVoMDREWnZ3TWFVNHQ1TDhJVzRJTU5hV0RmWldVSXd1eGR2TzB5LUZBekQ1aVVHdl9tcnZRTDFmRGlnRFNMc2Jtd3JsanVjTFotMkhHOHlfVGtWbjlsaWlpa1puYkV6Y2ZIdkRZeHo2TmZybWs?oc=5",
-     "ts": "2026-11-25T15:44:57Z",
-     "summary": ""
-    }
-   ],
-   "tags": [
-    "ПК"
-   ],
-   "score": 78,
-   "level": "PROBABLE",
-   "alerted": "yellow",
-   "status": "new",
-   "ai_fail": 1,
-   "ai_error": "ValueError: нет полей: title_ru",
-   "ai": {
-    "title_ru": "Почему в GTA 6 нет тенниса и кино? Роб Нельсон объяснил",
-    "summary": "Глава разработки Rockstar North Роб Нельсон в интервью PC Games объяснил, почему из GTA 6 убрали теннис и кинотеатры. По его словам, эти активности не попали в финальную версию. Материал опубликован Rockstar INTEL.",
-    "idea": "Короткий разбор: какие занятия вырезали из GTA 6 и почему, по словам Роба Нельсона. Зрителю интересно узнать, что не доехало до релиза и что это значит для мира игры.",
-    "hook": "Теннис и кино в GTA 6 вырезали — Роб Нельсон объяснил почему.",
-    "stars": 3,
-    "scale": 5,
-    "model": "GigaChat-3-Ultra",
-    "at": "2026-11-25T16:01:21Z"
-   },
-   "msg_id": 2254
-  },
-  {
-   "id": "1e1c2ce09b51",
-   "title": "‘Grand Theft Auto VI’ Made Nearly $4 Billion Doing What Movies Can’t",
-   "first_seen": "2026-11-25T13:50:52Z",
-   "updated": "2026-11-25T17:10:48Z",
-   "items": [
-    {
-     "id": "1e1c2ce09b51",
-     "src": "gnews_en",
-     "src_name": "Google News EN",
-     "outlet": "IndieWire",
-     "group": "media",
-     "weight": 50,
-     "alert": true,
-     "title": "‘Grand Theft Auto VI’ Made Nearly $4 Billion Doing What Movies Can’t",
-     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPNFN1V3pkS0pXYmxhYUlacEVYRnNKTkxzSnl2dHVUZEswWUtFRHZIT0FJNXNKNGJiVFhRQnNFdEFBbGwtQXRpZWZucEFWQXVCcE53RHZucUtlNTJqSjA3WVNSVzByaGRXeHJuM2JZVVNxVXREdXp6dlJJdHIwMGVtd2NtbGdtN2tDUk9HaW84NTkwWXFobVc0ZjF3V2podDBTNjYwazB3?oc=5",
-     "ts": "2026-11-25T13:36:07Z",
-     "summary": ""
-    },
-    {
-     "id": "ee0384e2c2d9",
-     "src": "gnews_en",
-     "src_name": "Google News EN",
-     "outlet": "IMDb",
-     "group": "media",
-     "weight": 50,
-     "alert": true,
-     "title": "‘Grand Theft Auto VI’ Made Nearly $4 Billion Doing What Movies Can’t",
-     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9CWUhUWndRbUJkQWJVQTFfWjhObXJVZTRINWNBcFAwbFc0dDd6b0JDYWZZVzRGTG9TVGFkSWZhSno1QlFIRW9RSVZTampGQTd6a3FnSjVqRWlUcmMxZEF5OF9uSllPTG5NcFE?oc=5",
-     "ts": "2026-11-25T14:40:24Z",
-     "summary": ""
-    },
-    {
-     "id": "d863006d7336",
-     "src": "gnews_en",
-     "src_name": "Google News EN",
-     "outlet": "Barstool Sports",
-     "group": "media",
-     "weight": 50,
-     "alert": true,
-     "title": "HISTORY: In Only 4 Days 'GTA VI' Sold 45 Million Copies For A Revenue Of $4 BILLION And Players Keep Finding INSANE Easter Eggs That Prove It's Already The Greatest Video Game Ever Made",
-     "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNdmMzSXVWdXZEOWNhT2pVZURMREtxZlpWRkdsNnR6UG1zdUljV2MzNXdPRzZRbFBWUjJoX3NqeXNQMjRzdldRRFdTbFQzeUNFbzhPX0JGdFY5clF3OHd6WjBwbkJtZkFiVkJ3WW5ESy05eUgwZXh4MWVBMUgxOFZUanV1SGtSQWFkVWZKUE9Sa2pfTHl3Z1hLcHVsZ0RLbWlNTF9kRmxHZVBGby1XaUtaZVQtdk1qTzQycXNXbDdB?oc=5",
-     "ts": "2026-11-25T17:02:42Z",
-     "summary": ""
-    }
-   ],
-   "tags": [
-    "цена/издания"
-   ],
-   "score": 81,
-   "level": "PROBABLE",
-   "alerted": "dup",
-   "status": "new"
-  },
-  {
-   "id": "051fd92e0d11",
-   "title": "Be thankful for GTA 6 and Zelda: Ocarina of Time",
-   "first_seen": "2026-11-25T14:10:51Z",
-   "updated": "2026-11-25T17:10:48Z",
-   "items": [
-    {
-     "id": "051fd92e0d11",
-     "src": "gnews_en",
-     "src_name": "Google News EN",
-     "outlet": "GamingTrend",
-     "group": "media",
-     "weight": 50,
-     "alert": true,
-     "title": "Be thankful for GTA 6 and Zelda: Ocarina of Time",
-     "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE42UWJ1b0lhQ1g1MVFTQlBrUWVXTVBTQkZfY3lkWFlxNmZzc1FyNkVRV2JBblp6LXQycEFZZTkwbVJORlk4TjY0WlRVMDJORkw4QjNja0xreExKdlRXUUZaVGxUdm1EbHlkWUs1dm54Z3h5Y3h0WDFickZiVG0?oc=5",
-     "ts": "2026-11-25T14:02:41Z",
-     "summary": ""
-    },
-    {
-     "id": "d83b5dcc0ef9",
-     "src": "gnews_en",
-     "src_name": "Google News EN",
-     "outlet": "Polygon.com",
-     "group": "media",
-     "weight": 50,
-     "alert": true,
-     "title": "GTA 6 Owes Everything to The Legend of Zelda: Ocarina of Time",
-     "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE11cnpuUHYxYXl6WEd4VUVQckJsLWU0dnJFeU03MGVTNWhLWW80UmowdlRBN2NrRW5IakNIMVc2OWtvdV9RRURsSy1VMFl5dGdRdldTdmtCeGxXeW1PakcxQ00xNnNzZHYwWlBGaXA3UGFnOEVzcUI0?oc=5",
-     "ts": "2026-11-25T17:00:20Z",
-     "summary": ""
-    }
-   ],
-   "tags": [],
-   "score": 58,
-   "level": "PROBABLE",
-   "alerted": "late",
-   "status": "new"
-  },
-  {
-   "id": "2afaf48cd1eb",
-   "title": "Top 10 GTA IV Mods That Fans Are Requesting",
-   "first_seen": "2026-11-25T12:31:01Z",
-   "updated": "2026-11-25T17:10:48Z",
-   "items": [
-    {
-     "id": "2afaf48cd1eb",
-     "src": "rockstarintel",
-     "src_name": "Rockstar INTEL",
-     "outlet": "",
-     "group": "fansite",
-     "weight": 55,
-     "alert": true,
-     "title": "Top 10 GTA IV Mods That Fans Are Requesting",
-     "url": "https://rockstarintel.com/top-10-gta-iv-mods-that-fans-are-requesting/",
-     "ts": "2026-11-25T12:20:58Z",
-     "summary": "GTA VI has been out for a week now and fans have had plenty of time with the game and have lots of thoughts. The game tweaks some staple mechanics of the Grand Theft Auto series and some people just want the changes undone. Modding communities and sites have already put together long lists of [...] The post Top 10 GTA IV Mods That Fans Are Requesting appeared first on RockstarINTEL ."
-    },
-    {
-     "id": "34470c24928d",
-     "src": "gnews_en",
-     "src_name": "Google News EN",
-     "outlet": "RockstarINTEL",
-     "group": "media",
-     "weight": 55,
-     "alert": true,
-     "title": "Top 10 GTA VI Mods That Fans Are Requesting",
-     "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFB4WjY1Znc4MmgwbFRwQmdyNk1FLWxyRnBwTlNOMmZkTXU5aXNQWHdIUDBacmJ5QjBhRng2dmJfRHAxSmlZWTl3UUdpOGNjdG1LeWkzcWJscTFiVER3Vnp3WGtrVVp2bTdXcEpDVGV4Y1ZULXRKYjBZQWFn?oc=5",
-     "ts": "2026-11-25T12:20:58Z",
-     "summary": ""
-    }
-   ],
-   "tags": [],
-   "score": 63,
-   "level": "PROBABLE",
-   "alerted": "yellow",
-   "status": "new",
-   "ai": {
-    "title_ru": "Неделя с GTA 6: фанаты уже просят моды и откаты механик",
-    "summary": "По данным Rockstar INTEL, прошла неделя с выхода GTA 6, и игроки уже составили длинные списки модов. Часть фанатов хочет откатить изменения базовых механик серии.",
-    "idea": "Короткий топ-3 самых странных просьб фанатов к моддерам за первую неделю GTA 6 — с реакцией и таймером.",
-    "hook": "Неделя с GTA 6 позади — и фанаты уже требуют моды. Смотри топ-3.",
-    "stars": 3,
-    "scale": 5,
-    "model": "GigaChat-3-Ultra",
-    "at": "2026-11-25T12:31:22Z"
-   },
-   "msg_id": 2233
-  },
-  {
-   "id": "b334ccfb550f",
-   "title": "The Game Awards 2026 Nominees: GTA VI Leads With Eight Nods",
-   "first_seen": "2026-11-25T17:10:48Z",
-   "updated": "2026-11-25T17:10:48Z",
-   "items": [
-    {
-     "id": "b334ccfb550f",
-     "src": "gnews_en",
-     "src_name": "Google News EN",
-     "outlet": "25YearsLaterSite.com",
-     "group": "media",
-     "weight": 50,
-     "alert": true,
-     "title": "The Game Awards 2026 Nominees: GTA VI Leads With Eight Nods",
-     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPc2p6N0RpeUtnd3VLX2FLeTBlTlR0WkhlVlpLRjRzdXo2RmxkU2lFQlhTWkN3cUpPV3ZCaHJzM3FNZktaNDhkQkQ4RkdZWU9HVHFWMHZMRWNUVlkyNWQ0WW44ZDNodDVaaWNCTGM1MVI2SkNGQ2l0dG9LbC1EZVZBbU9zX0lrblcwTFZDcGVVdHBjQ1hNWWpTbklWN2ptSzJvZVE?oc=5",
-     "ts": "2026-11-25T16:17:56Z",
-     "summary": ""
-    }
-   ],
-   "tags": [],
-   "score": 50,
-   "level": "PROBABLE",
-   "alerted": "",
-   "status": "new"
-  },
-  {
-   "id": "a4f783036d2f",
-   "title": "GTA 6 vice president of music says working with Justice was ‘the ideal opportunity’ and helped ‘bridge’ the classic Vice City ’80s aesthetic ‘with contemporary electronic production to create the perfect backdrop for Jason and Lucia’s story in the game’",
-   "first_seen": "2026-11-25T17:10:48Z",
-   "updated": "2026-11-25T17:10:48Z",
-   "items": [
-    {
-     "id": "a4f783036d2f",
-     "src": "gnews_en",
-     "src_name": "Google News EN",
-     "outlet": "TechRadar",
-     "group": "media",
-     "weight": 50,
-     "alert": true,
-     "title": "GTA 6 vice president of music says working with Justice was ‘the ideal opportunity’ and helped ‘bridge’ the classic Vice City ’80s aesthetic ‘with contemporary electronic production to create the perfect backdrop for Jason and Lucia’s story in the game’",
-     "url": "https://news.google.com/rss/articles/CBMi9AJBVV95cUxNckZrUHlDTGgtN1gxaHVTOHhLUUdoVFNBbE5yam95bnlsVm91ZllQV210MDNqWmlGN1Z2Qk9hQ01PU29hR1hZdGM5dEJ5SE1zd0UyNm44eXE4bXpmVzVTNkhSc2h2bldjM0RpX2VuVVZieTlLc3JJM3dlWGw4clc1a0VoZHAtVEhQMnZ4U3d6Ymx1UFVDSm1jcUR6RWtLeWxlUTVldEY0cXJKYTgza3Z6MV9mT2lJZ2dIVnNnSXJkN1MtVWNOVldmaUxKbGtHNU1valVrdG16QkxpRF80a1hYdXJObTRzWUFsNDBWTzBoZDRwd2otellMYzdkLUF3RC1GR1NjM2kzaldqN2pvTWVqeDhueUp6TklnOTdkX2ZpNGJFcDFHME9YaUlCdnZVcDVYTTQwWHV0eE5waHdJQ3lLVC1yYjhWbzBrVlM0ZE03UkF4OUhxMGRuWFlQSkFSVGpkNHpSRDZtNC1VcWptaTk0Q2EzTlU?oc=5",
-     "ts": "2026-11-25T17:00:00Z",
-     "summary": ""
-    }
-   ],
-   "tags": [],
-   "score": 50,
-   "level": "PROBABLE",
-   "alerted": "",
-   "status": "new"
-  },
-  {
-   "id": "d9e494c197c2",
-   "title": "Карточки из GTA 6 сделают настоящими коллекционными предметами",
-   "first_seen": "2026-11-25T17:10:48Z",
-   "updated": "2026-11-25T17:10:48Z",
-   "items": [
-    {
-     "id": "d9e494c197c2",
-     "src": "gnews_ru",
-     "src_name": "Google News RU",
-     "outlet": "Shazoo",
-     "group": "media_ru",
-     "weight": 50,
-     "alert": true,
-     "title": "Карточки из GTA 6 сделают настоящими коллекционными предметами",
-     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOZDhsR1BlOGswVGdJcXVNU1BOUFZYd21DV044Vm9MZkxxQUV0OThVcGRacXpTNGZhVmNwWm1NX1dhVl9QYVRxZ0p5VWJCOGRWc1ZaOHpfTXhDOF9HNGFTODNXcUNpSm9RLUhubjFLeUoyQTZaeHpRd0ZpamRfLU9mZldlUjI1dHF4a3h6Sk85YS1nQVNPMmpLeVJFVHVUZUpTVnEzMA?oc=5",
-     "ts": "2026-11-25T17:00:00Z",
-     "summary": ""
-    }
-   ],
-   "tags": [],
-   "score": 50,
-   "level": "PROBABLE",
-   "alerted": "",
-   "status": "new"
-  },
-  {
-   "id": "883e84c37a51",
-   "title": "7 underrated GTA 6 changes no one is talking about",
-   "first_seen": "2026-11-25T17:10:48Z",
-   "updated": "2026-11-25T17:10:48Z",
-   "items": [
-    {
-     "id": "883e84c37a51",
-     "src": "gnews_en",
-     "src_name": "Google News EN",
-     "outlet": "GAMINGbible",
-     "group": "media",
-     "weight": 50,
-     "alert": true,
-     "title": "7 underrated GTA 6 changes no one is talking about",
-     "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPRWFQSnBsRnM3aGdFdWpleG9PWWV2Tk83dWxRc0t5bDlHanhCTmlJb18tMHVyeWZ6VGszRml5NS1FN0JtaVFRdUR6QUtLSHk5Rks5MTJPQVNoSUltcURPeHNyWi1nb0o0c190SC1Kc0FPM2wxcUZRV1M3SVE5aUhZSTBqRFgydXNzZUE?oc=5",
-     "ts": "2026-11-25T17:00:01Z",
-     "summary": ""
-    }
-   ],
-   "tags": [],
-   "score": 50,
-   "level": "PROBABLE",
-   "alerted": "",
-   "status": "new"
-  },
-  {
-   "id": "de5ffb4eceb3",
-   "title": "Можно ли купить дом в GTA 6? Недвижимость, гаражи и убежища в Леониде",
-   "first_seen": "2026-11-25T17:10:48Z",
-   "updated": "2026-11-25T17:10:48Z",
-   "items": [
-    {
-     "id": "de5ffb4eceb3",
-     "src": "gnews_ru",
-     "src_name": "Google News RU",
-     "outlet": "sport-express.net",
-     "group": "media_ru",
-     "weight": 40,
-     "alert": true,
-     "title": "Можно ли купить дом в GTA 6? Недвижимость, гаражи и убежища в Леониде",
-     "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOOHRFNHhIbkJicGtaYnFLLVprZ1V1Vk9aMGNyNTZUNko1dWx5aHNadnVDRFN5WnRpcU1pdUw3UXJzZUxocW9pTmhkaGdCZ0pHZ0lDU1Mwc2VabE05dkJTUnBXQV8zSzlodXN4a0pDOHZ1aUh0OU5PaW40TmVCMi1GSWd6cEZLVHRScnBKd05ScXFiSHk2RUFRV1N0RnV4dGJlTzFxU0ppTnFZZzhXd2V5eFZueHV5Y3psdWxYZW9IUU8?oc=5",
-     "ts": "2026-11-25T17:00:01Z",
-     "summary": ""
-    }
-   ],
-   "tags": [],
-   "score": 40,
-   "level": "PROBABLE",
-   "alerted": "",
-   "status": "new"
-  },
-  {
-   "id": "f8c57cd51ebf",
-   "title": "In the Mix: Trading Brew City for Vice City and the GTA VI soundtrack",
-   "first_seen": "2026-11-25T17:10:48Z",
-   "updated": "2026-11-25T17:10:48Z",
-   "items": [
-    {
-     "id": "f8c57cd51ebf",
-     "src": "gnews_en",
-     "src_name": "Google News EN",
-     "outlet": "Radio Milwaukee",
-     "group": "media",
-     "weight": 50,
-     "alert": true,
-     "title": "In the Mix: Trading Brew City for Vice City and the GTA VI soundtrack",
-     "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQUl9HdnFDcDJCVEpmeWhIbGdOOEFiV3NyTE4tZmFQNkpSN1F0MEtka2JEanJuSGNfQVZjNDZnM0xIc1UyTnV4aGRYMVZEbEJ0WXo1ek9NOURnNUliOC1nTTZwWU9iTUo1UDhFOFB3b3NXX1FMakN2dEZYZnNpZTJseUc5WFd5ZWpFbWs4?oc=5",
-     "ts": "2026-11-25T17:03:18Z",
-     "summary": ""
-    }
-   ],
-   "tags": [],
-   "score": 50,
-   "level": "PROBABLE",
-   "alerted": "",
-   "status": "new"
-  },
-  {
-   "id": "9e772f402c86",
-   "title": "Джейсон в GTA VI может почитать весьма специфичный фанфик по «Игре престолов»",
-   "first_seen": "2026-11-25T17:10:48Z",
-   "updated": "2026-11-25T17:10:48Z",
-   "items": [
-    {
-     "id": "9e772f402c86",
-     "src": "tg_gtavistar",
-     "src_name": "TG @GTAVIStar",
-     "outlet": "",
-     "group": "telegram_ru",
-     "weight": 45,
-     "alert": true,
-     "title": "Джейсон в GTA VI может почитать весьма специфичный фанфик по «Игре престолов»",
-     "url": "https://t.me/GTAVIStar/1067",
-     "ts": "2026-11-25T17:04:38Z",
-     "summary": "Джейсон в GTA VI может почитать весьма специфичный фанфик по «Игре престолов» • В игре обнаружили книги с фанатскими историями. Их страницы можно рассмотреть поближе с помощью фоторежима и прочитать практически целиком. • В одной из книг нашли полноценный фанфик 18+ по «Игре престолов» с весьма неоднозначным сюжетом об отношениях отца и сына. ❤️ — пожалуй хватит с меня интернета на сегодня 6️⃣ GTA VI News 💝 💬 Наш чатик"
-    }
-   ],
-   "tags": [],
-   "score": 45,
-   "level": "PROBABLE",
-   "alerted": "",
-   "status": "new"
   }
  ],
  "meta": {
   "started": "2026-10-14T06:27:48Z",
-  "last_run": "2026-12-02T17:01:19Z",
+  "last_run": "2026-12-02T17:11:04Z",
   "last_log": [
    "rockstar_site: 0/20",
    "gnews_en: 98/100",
    "gnews_ru: 98/100",
    "gamesbeat: 2/10",
-   "vgc: 5/10",
+   "vgc: 6/10",
    "insider_gaming: 2/10",
    "ign: 5/20",
    "eurogamer: 6/100",
