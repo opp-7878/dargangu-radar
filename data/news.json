@@ -1,60 +1,10 @@
 {
  "stories": [
   {
-   "id": "f7b987abcad4",
-   "title": "GTA 6 Photo/Shoot walkthrough: How to complete the mission and get all rewards",
-   "first_seen": "2026-12-02T17:10:50Z",
-   "updated": "2026-12-02T17:20:49Z",
-   "items": [
-    {
-     "id": "f7b987abcad4",
-     "src": "vgc",
-     "src_name": "VGC",
-     "outlet": "",
-     "group": "media",
-     "weight": 70,
-     "alert": true,
-     "title": "GTA 6 Photo/Shoot walkthrough: How to complete the mission and get all rewards",
-     "url": "https://www.videogameschronicle.com/guide/gta-6-photo-shoot-walkthrough-how-to-complete-the-mission-and-get-all-rewards/",
-     "ts": "2026-12-02T17:09:52Z",
-     "summary": "How to complete Photo/Shoot in Grand Theft Auto 6"
-    },
-    {
-     "id": "19153ac8f8e3",
-     "src": "gnews_en",
-     "src_name": "Google News EN",
-     "outlet": "Video Games Chronicle",
-     "group": "media",
-     "weight": 70,
-     "alert": true,
-     "title": "GTA 6 Photo/Shoot walkthrough: How to complete the mission and get all rewards",
-     "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQMDNjdThmdlRCb0tZejQ4UmRLM2IzdHdHYWlRUXBEdDM5STRGRGRmYWFvbXU5S1VwLTRMNThJZlRzbm1NcFNkcTlTMF8wb2tyVkxxSjlORFRxOFBUQ1IxWEo3TDBWNi05QTNibmp6bWxQNzRWQ1U2RUcxRXlldE9pVGlmblkyN0lJN1BhQ0VBNmk2aFBVN0szU1FmaU9iQ252MVZZSzc2VHNGbGtzLWNSckNuVmlUeXRUQ2pRdQ?oc=5",
-     "ts": "2026-12-02T17:09:52Z",
-     "summary": ""
-    }
-   ],
-   "tags": [],
-   "score": 78,
-   "level": "PROBABLE",
-   "alerted": "yellow",
-   "status": "new",
-   "ai": {
-    "title_ru": "Миссия Photo/Shoot в GTA 6: как пройти и забрать все награды",
-    "summary": "Издание VGC опубликовало руководство по прохождению миссии Photo/Shoot в GTA 6. В нём объясняется, как выполнить все задачи и получить все награды.",
-    "idea": "Короткая нарезка ключевых шагов миссии с таймером и отметками наград — зритель сразу видит, что делать и что получит.",
-    "hook": "Застрял на Photo/Shoot? Вот быстрый план, как закрыть миссию и забрать все награды.",
-    "stars": 3,
-    "scale": 5,
-    "model": "GigaChat-3-Ultra",
-    "at": "2026-12-02T17:10:57Z"
-   },
-   "msg_id": 2836
-  },
-  {
    "id": "0a6a6964567b",
    "title": "GTA 6 PC Port Purge Intensifies as Take-Two Forces About 7,900 GitHub Repositories Offline",
    "first_seen": "2026-12-01T20:01:11Z",
-   "updated": "2026-12-02T17:20:49Z",
+   "updated": "2026-12-02T17:31:01Z",
    "items": [
     {
      "id": "0a6a6964567b",
@@ -458,16 +408,279 @@
      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOVWl2OHBQV3dpSk52RTNuSVVWWFRfeUNqUTV1QWpnUE1kanotRE1uTW50NnRCOE82SjhFX1F6VmxMODY2cFd1d01ZbU1XaENkT2d4clpiTVRISlktTTlBWnBRS01vLTRGTjR3dVp2T25CUmRFZjRoeHNfeEd3RW1obHpTTzI3MmhQRE9iOGo2M0JROTZqUVlXRFNFNFlBNHVSU2c?oc=5",
      "ts": "2026-12-02T17:01:35Z",
      "summary": ""
+    },
+    {
+     "id": "b980c76a5dcd",
+     "src": "gnews_ru",
+     "src_name": "Google News RU",
+     "outlet": "Shazoo",
+     "group": "media_ru",
+     "weight": 50,
+     "alert": true,
+     "title": "Новый эмулятор Xbox Series запускает GTA 6 на ПК без эмуляции железа",
+     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOQXQ0a1NSRHBMUnQzeEpLeGs0XzFGNXBnWkVjMTl5XzNHQXJVQlAtZC05Vk91MmQySklRUkVvU1NpSjJDdjVkb1BObWFhSWhNMTgyNS1JcjdZNGZaOXYtQnk5c2Q0VHlyNUhmc29oTl8xODZyc0RhZHcwa1ZlNjZQdExhU0tUbDc0SndfUUtkVmJVN3Bhc2hxS1BOZ2Q3OGZkYmpTQmkzVGRuUQ?oc=5",
+     "ts": "2026-12-02T17:20:00Z",
+     "summary": ""
+    },
+    {
+     "id": "f59b34d7cd7d",
+     "src": "gnews_en",
+     "src_name": "Google News EN",
+     "outlet": "Rock Paper Shotgun",
+     "group": "media",
+     "weight": 50,
+     "alert": true,
+     "title": "11 unofficial GTA 6 PC porting efforts taken off the streets after Take-Two launch copyright raid on GitHub, citing fears about \"leaked console binaries\"",
+     "url": "https://news.google.com/rss/articles/CBMikAJBVV95cUxNeFA2Um11YThnc2JQSHd4RzB0clFQaWhUMGZxWWs1Nng0QmJySnRWcUNYZDZGRXFnZEdGc3ZtejJwOWlLQjBmUFp6U25uWF9WZ1IwSmxFWlluTmJ6dFBwTk9tNDdPR0gyOTNQbVRpRXNsRkllZWxDaW54WjRIVGJVd1VtcnE3NkEyOVF0RVBMems3eFc5dzg5bGVMSDc1blE3VVBlWmpVMWNVdGNQUGxXTmd6a1lNQ1hyME5xdVlUcWVfWGU0eGJocE9kVFV5WXFFT1BVS2ZIbzRvTVlvMlhXOUNoS1F4Q0o4SWRkb0NxbE14eXdPUlhvMTJueVZYaFFiYXRPbFh0NXUtQXg4dVhHdg?oc=5",
+     "ts": "2026-12-02T17:21:50Z",
+     "summary": ""
     }
    ],
    "tags": [
     "Take-Two",
-    "ПК"
+    "ПК",
+    "слив"
    ],
    "score": 100,
    "level": "HIGH CONFIDENCE",
    "alerted": "dup",
    "status": "new"
+  },
+  {
+   "id": "796067debbd9",
+   "title": "ACS charter flew in 26,000 copies of GTA 6 for its launch day",
+   "first_seen": "2026-12-02T10:01:15Z",
+   "updated": "2026-12-02T17:31:01Z",
+   "items": [
+    {
+     "id": "796067debbd9",
+     "src": "gnews_en",
+     "src_name": "Google News EN",
+     "outlet": "Cargo Airports & Airline Services",
+     "group": "media",
+     "weight": 50,
+     "alert": true,
+     "title": "ACS charter flew in 26,000 copies of GTA 6 for its launch day",
+     "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNNnhkdEhWLTRiRm5FVkoxQWc0MXZyeEtndS1hN2VFR05PZTVNZE9KZUdRY2d6SHNYUTNXdFZBNU5ISUhRaXlqbW1SSTVNcWhMOTNUTVdJdFFnenlXeDk0WDd6bklMa0dUelVDNHBFVFpfY1VwY2RDZ1hVaE1rOXRWcFk3eU9mbl93?oc=5",
+     "ts": "2026-12-02T09:59:42Z",
+     "summary": ""
+    },
+    {
+     "id": "9bcc25f6ca43",
+     "src": "gnews_en",
+     "src_name": "Google News EN",
+     "outlet": "Air Cargo Week",
+     "group": "media",
+     "weight": 50,
+     "alert": true,
+     "title": "26,000 copies of GTA 6 flown in on ACS charter for launch day",
+     "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPcGF3OXBnTlhMZ2lPdDN3dXhic2ZITjAyU3JQWEhjRVNDOHQxTzFpeGhwOW1kOG1FaWp3NUd6UlFWeVFVclY1T3NIYjhrMUpMNlZRRThVSF9CbG5ISkNJaVk2QTg0RWhVTU1rU2FiRlZ5TG9HTDEtbmI2R2QzODl5Q241Mjg4V2xxclFnWDJHTQ?oc=5",
+     "ts": "2026-12-02T10:19:47Z",
+     "summary": ""
+    },
+    {
+     "id": "8c8ceb0df11b",
+     "src": "gnews_en",
+     "src_name": "Google News EN",
+     "outlet": "American Journal of Transportation",
+     "group": "media",
+     "weight": 50,
+     "alert": true,
+     "title": "From Vice City to Mexico – ACS charter flies in 26,000 copies of GTA 6 for launch day",
+     "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQWGdFWjhzYTUzWkM1dmZ1UUtJY1diaW0yQkZoWFJDT1lhWXU3Qjd1czdMc21RcEhzakgtcXRMNE9lNWtuSFFGREJfa1AtQllWMFQzTFlmcGdyZTRDLWhCczNJMUVBX2ZISlY2UHBvaUl1X2ppUEkyLVBqLVZjQmZVWG03cDhTSVVKZEd0bHpTakdvakpjU3NYaWdKcnNHY0FmeEtUZGZvOFBObVhx?oc=5",
+     "ts": "2026-12-02T16:32:00Z",
+     "summary": ""
+    }
+   ],
+   "tags": [],
+   "score": 66,
+   "level": "PROBABLE",
+   "alerted": "late",
+   "status": "new",
+   "ai_fail": 1,
+   "ai_error": "JSONDecodeError: Expecting ':' delimiter: line 2 column 60 (char 61)"
+  },
+  {
+   "id": "ef2d7542e2b1",
+   "title": "From Memphis to Vice City: A Memphian’s Voice in Grand Theft Auto VI",
+   "first_seen": "2026-12-02T17:31:01Z",
+   "updated": "2026-12-02T17:31:01Z",
+   "items": [
+    {
+     "id": "ef2d7542e2b1",
+     "src": "gnews_en",
+     "src_name": "Google News EN",
+     "outlet": "Choose901",
+     "group": "media",
+     "weight": 50,
+     "alert": true,
+     "title": "From Memphis to Vice City: A Memphian’s Voice in Grand Theft Auto VI",
+     "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPQU9lVHZaV0o5V0kzZVpDbTlZNWI0R1paSHpQVGZSVHlMQXk2ekItT1NYRTQ4VDFkby1LaTRLdjVaZlhXVXFvX2MzM056RTJvZ2NzSldfTFpzNUJHbVlTY0NMdTVzQjIyampWeTVLMkgyV0F1TEtTY2RpNGI3STV3ZlU0LTlEQVBFVmN3aUM3b3ZJdTQ?oc=5",
+     "ts": "2026-12-02T16:09:15Z",
+     "summary": ""
+    }
+   ],
+   "tags": [],
+   "score": 50,
+   "level": "PROBABLE",
+   "alerted": "",
+   "status": "new"
+  },
+  {
+   "id": "7cef1312815e",
+   "title": "Что изменилось на рынке развлечений и электроники после выхода GTA 6",
+   "first_seen": "2026-12-02T17:31:01Z",
+   "updated": "2026-12-02T17:31:01Z",
+   "items": [
+    {
+     "id": "7cef1312815e",
+     "src": "gnews_ru",
+     "src_name": "Google News RU",
+     "outlet": "Банки.ру",
+     "group": "media_ru",
+     "weight": 40,
+     "alert": true,
+     "title": "Что изменилось на рынке развлечений и электроники после выхода GTA 6",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5rY1d2dmVGWE1oNFFYVE1FLURkbzZnVzZqbG16RVBjOTFfMVMyQ3J0RGx2MGhfSXZzLW5DOTloeHdPWUdxYzJ6Wk5rZnQ3clZ6S3VYWW1n?oc=5",
+     "ts": "2026-12-02T16:19:22Z",
+     "summary": ""
+    }
+   ],
+   "tags": [],
+   "score": 40,
+   "level": "PROBABLE",
+   "alerted": "",
+   "status": "new"
+  },
+  {
+   "id": "7887bd76767d",
+   "title": "GTA 6 PS5 Update Adds This Cool New Feature",
+   "first_seen": "2026-12-02T17:31:01Z",
+   "updated": "2026-12-02T17:31:01Z",
+   "items": [
+    {
+     "id": "7887bd76767d",
+     "src": "gnews_en",
+     "src_name": "Google News EN",
+     "outlet": "Yahoo Tech",
+     "group": "media",
+     "weight": 50,
+     "alert": true,
+     "title": "GTA 6 PS5 Update Adds This Cool New Feature",
+     "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9IS0F3UVA4M3A3SURNazlhMGFDOHliXzlBclVoNFZSS2ZLc1VNUnRUQnZ0ZThYemhYVlVkNG1Sd2Y4bUFTRVplY01xSmdpdFZ1SjNKZVRSUk9pTkt6NTdGUWtjS2YyVkZ5Sl9XbC1KejlvZkFJUHUweTlUdG8zdw?oc=5",
+     "ts": "2026-12-02T16:32:51Z",
+     "summary": ""
+    }
+   ],
+   "tags": [],
+   "score": 50,
+   "level": "PROBABLE",
+   "alerted": "",
+   "status": "new"
+  },
+  {
+   "id": "46f9621a96ab",
+   "title": "The world is already crazy enough without GTA VI giving people these kinds of ideas... Writer: Mhedi",
+   "first_seen": "2026-12-02T17:31:01Z",
+   "updated": "2026-12-02T17:31:01Z",
+   "items": [
+    {
+     "id": "46f9621a96ab",
+     "src": "gnews_en",
+     "src_name": "Google News EN",
+     "outlet": "X",
+     "group": "media",
+     "weight": 50,
+     "alert": true,
+     "title": "The world is already crazy enough without GTA VI giving people these kinds of ideas... Writer: Mhedi",
+     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE0zdGxjNDNyRjBDcTZTbnVMUkszZk1vdHVPTlpKODViaTU3ZGN1OU9MZFVBLTh1bUU1RGF4WkhKWVF4UTVYSExJcE9UVnkxb0oyTGdfeVlkYTRvaFFYREp0dDIwMy1NbmM5R1V2dQ?oc=5",
+     "ts": "2026-12-02T17:23:23Z",
+     "summary": ""
+    }
+   ],
+   "tags": [],
+   "score": 50,
+   "level": "PROBABLE",
+   "alerted": "",
+   "status": "new"
+  },
+  {
+   "id": "b818292842bd",
+   "title": "All GTA 6 Nude Scenes—Every Sex Scene in GTA 6",
+   "first_seen": "2026-12-02T17:31:01Z",
+   "updated": "2026-12-02T17:31:01Z",
+   "items": [
+    {
+     "id": "b818292842bd",
+     "src": "insider_gaming",
+     "src_name": "Insider Gaming (Tom Henderson)",
+     "outlet": "",
+     "group": "insider",
+     "weight": 65,
+     "alert": true,
+     "title": "All GTA 6 Nude Scenes—Every Sex Scene in GTA 6",
+     "url": "https://insider-gaming.com/gta-6-nude-sex-scenes/",
+     "ts": "2026-12-02T17:23:58Z",
+     "summary": "GTA 6 has an assortment of nude scenes and interactions, and we've put together a hub of all the videos you were going to find anyway. The post All GTA 6 Nude Scenes—Every Sex Scene in GTA 6 appeared first on Insider Gaming ."
+    }
+   ],
+   "tags": [],
+   "score": 65,
+   "level": "PROBABLE",
+   "alerted": "",
+   "status": "new",
+   "ai_fail": 1,
+   "ai_error": "ValueError: выдуманные числа: 18"
+  },
+  {
+   "id": "f7b987abcad4",
+   "title": "GTA 6 Photo/Shoot walkthrough: How to complete the mission and get all rewards",
+   "first_seen": "2026-12-02T17:10:50Z",
+   "updated": "2026-12-02T17:20:49Z",
+   "items": [
+    {
+     "id": "f7b987abcad4",
+     "src": "vgc",
+     "src_name": "VGC",
+     "outlet": "",
+     "group": "media",
+     "weight": 70,
+     "alert": true,
+     "title": "GTA 6 Photo/Shoot walkthrough: How to complete the mission and get all rewards",
+     "url": "https://www.videogameschronicle.com/guide/gta-6-photo-shoot-walkthrough-how-to-complete-the-mission-and-get-all-rewards/",
+     "ts": "2026-12-02T17:09:52Z",
+     "summary": "How to complete Photo/Shoot in Grand Theft Auto 6"
+    },
+    {
+     "id": "19153ac8f8e3",
+     "src": "gnews_en",
+     "src_name": "Google News EN",
+     "outlet": "Video Games Chronicle",
+     "group": "media",
+     "weight": 70,
+     "alert": true,
+     "title": "GTA 6 Photo/Shoot walkthrough: How to complete the mission and get all rewards",
+     "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQMDNjdThmdlRCb0tZejQ4UmRLM2IzdHdHYWlRUXBEdDM5STRGRGRmYWFvbXU5S1VwLTRMNThJZlRzbm1NcFNkcTlTMF8wb2tyVkxxSjlORFRxOFBUQ1IxWEo3TDBWNi05QTNibmp6bWxQNzRWQ1U2RUcxRXlldE9pVGlmblkyN0lJN1BhQ0VBNmk2aFBVN0szU1FmaU9iQ252MVZZSzc2VHNGbGtzLWNSckNuVmlUeXRUQ2pRdQ?oc=5",
+     "ts": "2026-12-02T17:09:52Z",
+     "summary": ""
+    }
+   ],
+   "tags": [],
+   "score": 78,
+   "level": "PROBABLE",
+   "alerted": "yellow",
+   "status": "new",
+   "ai": {
+    "title_ru": "Миссия Photo/Shoot в GTA 6: как пройти и забрать все награды",
+    "summary": "Издание VGC опубликовало руководство по прохождению миссии Photo/Shoot в GTA 6. В нём объясняется, как выполнить все задачи и получить все награды.",
+    "idea": "Короткая нарезка ключевых шагов миссии с таймером и отметками наград — зритель сразу видит, что делать и что получит.",
+    "hook": "Застрял на Photo/Shoot? Вот быстрый план, как закрыть миссию и забрать все награды.",
+    "stars": 3,
+    "scale": 5,
+    "model": "GigaChat-3-Ultra",
+    "at": "2026-12-02T17:10:57Z"
+   },
+   "msg_id": 2836
   },
   {
    "id": "61421f43b117",
@@ -7128,47 +7341,6 @@
     "at": "2026-12-02T10:31:15Z"
    },
    "msg_id": 2812
-  },
-  {
-   "id": "796067debbd9",
-   "title": "ACS charter flew in 26,000 copies of GTA 6 for its launch day",
-   "first_seen": "2026-12-02T10:01:15Z",
-   "updated": "2026-12-02T10:31:03Z",
-   "items": [
-    {
-     "id": "796067debbd9",
-     "src": "gnews_en",
-     "src_name": "Google News EN",
-     "outlet": "Cargo Airports & Airline Services",
-     "group": "media",
-     "weight": 50,
-     "alert": true,
-     "title": "ACS charter flew in 26,000 copies of GTA 6 for its launch day",
-     "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNNnhkdEhWLTRiRm5FVkoxQWc0MXZyeEtndS1hN2VFR05PZTVNZE9KZUdRY2d6SHNYUTNXdFZBNU5ISUhRaXlqbW1SSTVNcWhMOTNUTVdJdFFnenlXeDk0WDd6bklMa0dUelVDNHBFVFpfY1VwY2RDZ1hVaE1rOXRWcFk3eU9mbl93?oc=5",
-     "ts": "2026-12-02T09:59:42Z",
-     "summary": ""
-    },
-    {
-     "id": "9bcc25f6ca43",
-     "src": "gnews_en",
-     "src_name": "Google News EN",
-     "outlet": "Air Cargo Week",
-     "group": "media",
-     "weight": 50,
-     "alert": true,
-     "title": "26,000 copies of GTA 6 flown in on ACS charter for launch day",
-     "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPcGF3OXBnTlhMZ2lPdDN3dXhic2ZITjAyU3JQWEhjRVNDOHQxTzFpeGhwOW1kOG1FaWp3NUd6UlFWeVFVclY1T3NIYjhrMUpMNlZRRThVSF9CbG5ISkNJaVk2QTg0RWhVTU1rU2FiRlZ5TG9HTDEtbmI2R2QzODl5Q241Mjg4V2xxclFnWDJHTQ?oc=5",
-     "ts": "2026-12-02T10:19:47Z",
-     "summary": ""
-    }
-   ],
-   "tags": [],
-   "score": 58,
-   "level": "PROBABLE",
-   "alerted": "",
-   "status": "new",
-   "ai_fail": 1,
-   "ai_error": "JSONDecodeError: Expecting ':' delimiter: line 2 column 60 (char 61)"
   },
   {
    "id": "04602ffa9682",
@@ -116574,325 +116746,11 @@
     "at": "2026-11-25T17:41:14Z"
    },
    "msg_id": 2274
-  },
-  {
-   "id": "0f6aecc9071a",
-   "title": "GTA 6 собрала впечатляющее количество просмотров на YouTube в день релиза — Twitch и Kickstarter не отстают",
-   "first_seen": "2026-11-25T14:50:53Z",
-   "updated": "2026-11-25T17:31:05Z",
-   "items": [
-    {
-     "id": "0f6aecc9071a",
-     "src": "gnews_ru",
-     "src_name": "Google News RU",
-     "outlet": "Українські Національні Новини (УНН)",
-     "group": "media_ru",
-     "weight": 40,
-     "alert": true,
-     "title": "GTA 6 собрала впечатляющее количество просмотров на YouTube в день релиза — Twitch и Kickstarter не отстают",
-     "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQeURsZ295bm95TUhGUjhIeEUxeE9RQU9uTW1VUGJrUGZnZWhLaGExUzlkLTdCNGJTaWlacHZXR3U3cEU5b1RSUHJhUmViWS1SNDlZX3NNbE93ZF85cHNwTGJSX25nSVpfdDgxd2ZNTmNUcC1kM1JILUxfRk02WHMtdjFtM2FEclpiMk9UOHJWbm9EYm90UE9nT1p5OEZRTXhxcFA3TF82TEZQc3pzTGNlb2k0QktTcExET0hJeUp6alNUeFAxdU1meEJadUV5dDFo0gHPAUFVX3lxTFBfX3ZnT1AtSm8zVVpTbHhvQVVwa2xzTHJBQ2hoNTM3bE0tVUtPX0RNNXR6ei1ubDBTMEFjWDFad0tueFBrSzZWbzQtaFBnZUhsT1pma0Y0SmhrVFlyU01oZ0c5NGs4S0lEVHpfU1V6SWhmVndfbTRHRXhPbVgzSW44RFBfX0dBT3gySjN1N200eEMxRWwzbFVsR1FFeUt4SFZvMVhSb2FjdGpkQ3RWYV9FejVzcEpGbGh2VU01cXdGNnZ2TWNvdVl6Tnk5SlFXQQ?oc=5",
-     "ts": "2026-11-25T14:42:08Z",
-     "summary": ""
-    },
-    {
-     "id": "ec44b2871304",
-     "src": "gnews_ru",
-     "src_name": "Google News RU",
-     "outlet": "Українські Національні Новини (УНН)",
-     "group": "media_ru",
-     "weight": 40,
-     "alert": true,
-     "title": "GTA 6 собрала впечатляющее количество просмотров на YouTube в день релиза — Twitch и Kickstarter не отстают",
-     "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQeURsZ295bm95TUhGUjhIeEUxeE9RQU9uTW1VUGJrUGZnZWhLaGExUzlkLTdCNGJTaWlacHZXR3U3cEU5b1RSUHJhUmViWS1SNDlZX3NNbE93ZF85cHNwTGJSX25nSVpfdDgxd2ZNTmNUcC1kM1JILUxfRk02WHMtdjFtM2FEclpiMk9UOHJWbm9EYm90UE9nT1p5OEZRTXhxcFA3TF82TEZQc3pzTGNlb2k0QktTcExET0hJeUp6alNUeFAxdU1meEJadUV5dDFo?oc=5",
-     "ts": "2026-11-25T14:42:08Z",
-     "summary": ""
-    }
-   ],
-   "tags": [],
-   "score": 40,
-   "level": "PROBABLE",
-   "alerted": "",
-   "status": "new"
-  },
-  {
-   "id": "c17f5c6a3810",
-   "title": "Орнитолог нашел всех 60 птиц в GTA 6 и оценил их реалистичность",
-   "first_seen": "2026-11-25T12:10:52Z",
-   "updated": "2026-11-25T17:31:05Z",
-   "items": [
-    {
-     "id": "c17f5c6a3810",
-     "src": "gnews_ru",
-     "src_name": "Google News RU",
-     "outlet": "Shazoo",
-     "group": "media_ru",
-     "weight": 50,
-     "alert": true,
-     "title": "Орнитолог нашел всех 60 птиц в GTA 6 и оценил их реалистичность",
-     "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPem9IUnRfd3pOaVR5SkhGUWk3Z2h0bEhoTlNCVGpFRXc3SFRrZUp0RG5yWEF1YTZmOTdMUDJpSTF6M0h4bERlbVB2UnJOUkp1ekdnUHJobDJSSmpETzB3NkM4V1BzcmFETS10WmZsUUNMb0RDblRXR1ZEZlhFdERVbkEzbUlYVk9pcG9DTzZtZzBFRWdlMjhMc0hHczNxaVU?oc=5",
-     "ts": "2026-11-25T12:00:00Z",
-     "summary": ""
-    },
-    {
-     "id": "beb942268952",
-     "src": "gnews_ru",
-     "src_name": "Google News RU",
-     "outlet": "VK Play",
-     "group": "media_ru",
-     "weight": 40,
-     "alert": true,
-     "title": "Эксперт бердвотчинга оценил всех птиц GTA 6 — и нашел критические ошибки",
-     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPS1BMZFFvOGkzWEp3aWl0T0V2UlRFR1ZuMTRvYlg1TkktcnAzTzJhX3FUdkhkT2t5elVTV2h2TTRMNjJvUkxnc2hwdG1TM2hPamtrVkVEQ0lCcmtpV2UwdTJaRDZ1ZTNRTzdtZm0xVjBPUkhMRm52TVAzSUtTUjRqaEUyTFllLVUtdUdET0pMallENmRadzUtVXpPOHlnbXhKX2lOU3UyODdEZUE?oc=5",
-     "ts": "2026-11-25T08:22:15Z",
-     "summary": ""
-    }
-   ],
-   "tags": [],
-   "score": 58,
-   "level": "PROBABLE",
-   "alerted": "late",
-   "status": "new"
-  },
-  {
-   "id": "1a88d91191b8",
-   "title": "Just Like GTA 6, The Witcher 4 Has A PlayStation Deal",
-   "first_seen": "2026-11-24T20:20:50Z",
-   "updated": "2026-11-25T17:31:05Z",
-   "items": [
-    {
-     "id": "1a88d91191b8",
-     "src": "gnews_en",
-     "src_name": "Google News EN",
-     "outlet": "GameSpot",
-     "group": "media",
-     "weight": 65,
-     "alert": true,
-     "title": "Just Like GTA 6, The Witcher 4 Has A PlayStation Deal",
-     "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOWkw0blpBOUp1eEl5WWJYOFRKYU94Vktodm94Q0dzWWQ2bTVDaDVBRjNPQ013ZnU3RE9uTzNwVGJuYm5veGVPNmJEa3FLXzdMTGZyTjdEN1h4SWxJTVZlcE13RmdPX2VDVDI0c0dNMmNKcmM2dzBpdnE2TG5nUjNkUm5MS3E3NXNRZWxSTEhDYVY?oc=5",
-     "ts": "2026-11-24T20:13:07Z",
-     "summary": ""
-    },
-    {
-     "id": "8ae1f52695eb",
-     "src": "gnews_en",
-     "src_name": "Google News EN",
-     "outlet": "Polygon.com",
-     "group": "media",
-     "weight": 50,
-     "alert": true,
-     "title": "GTA 6-Like Partnership With Playstation Announced by Witcher Developer",
-     "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPZm1MQlltdEMtMDJyLU1YdHVMZlV6U3dMLXlZRTVDUzBfVWkyQTF1dlNsbWhJd0YybnQyTmdSZzF4azdQWmlyejI1QXJHeXhMSDNKMmtwaXk3SW9WbjhGRlVXejJRb2Q2bkgzZGFhUUhUcnRwam40Y0RYdWRZVjBxZDNhTkZ5ak5fQjl3WHlmR0sxQQ?oc=5",
-     "ts": "2026-11-25T17:19:32Z",
-     "summary": ""
-    }
-   ],
-   "tags": [
-    "анонс"
-   ],
-   "score": 88,
-   "level": "PROBABLE",
-   "alerted": "yellow",
-   "status": "new",
-   "ai": {
-    "title_ru": "У The Witcher 4 — та же сделка с PlayStation, что у GTA 6",
-    "summary": "По данным GameSpot, у The Witcher 4 такая же сделка с PlayStation, как у GTA 6. Ранее сообщалось, что GTA 6 временно выйдет на PS5 как временный эксклюзив. Официальных деталей по Witcher 4 пока нет.",
-    "idea": "Сравниваем сделки: что общего у GTA 6 и The Witcher 4 с PlayStation и как это влияет на игроков. Зрителю важно понять, ждать ли эксклюзивных фишек и задержек.",
-    "hook": "The Witcher 4 получит ту же PlayStation-сделку, что и GTA 6.",
-    "stars": 3,
-    "scale": 5,
-    "model": "GigaChat-3-Ultra",
-    "at": "2026-11-24T20:20:55Z"
-   },
-   "msg_id": 2184
-  },
-  {
-   "id": "f12182f99708",
-   "title": "GTA 6 сравнили с GTA 5 и показали разницу в графике и физике",
-   "first_seen": "2026-11-25T17:31:05Z",
-   "updated": "2026-11-25T17:31:05Z",
-   "items": [
-    {
-     "id": "f12182f99708",
-     "src": "gnews_ru",
-     "src_name": "Google News RU",
-     "outlet": "VK Play",
-     "group": "media_ru",
-     "weight": 40,
-     "alert": true,
-     "title": "GTA 6 сравнили с GTA 5 и показали разницу в графике и физике",
-     "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNWVlNQVI5R1o2Y3U1UTNyLW9mck9ScDd2NjN0NXpFTzVXWFo1ZkQzamQ3S2tIZWJIa0EyOFNHQmJwaXJqejJ6X1hxd1laX3Q1eTluU2Q3YkZQaWZkaGZxLUFxYmFYeE9ZVEhxMDQxVm9MMVFwcnNQcnM5bTRjVFZZVWVpZWhCNW9HNTJ4eHhkSFZYNkUtcWc?oc=5",
-     "ts": "2026-11-25T08:55:12Z",
-     "summary": ""
-    }
-   ],
-   "tags": [],
-   "score": 40,
-   "level": "PROBABLE",
-   "alerted": "",
-   "status": "new"
-  },
-  {
-   "id": "8726d23b7168",
-   "title": "Grand Theft Auto VI’s Breakout Star is Cool Dog – Here’s How to Meet Them",
-   "first_seen": "2026-11-25T17:31:05Z",
-   "updated": "2026-11-25T17:31:05Z",
-   "items": [
-    {
-     "id": "8726d23b7168",
-     "src": "gnews_en",
-     "src_name": "Google News EN",
-     "outlet": "Game Informer",
-     "group": "media",
-     "weight": 50,
-     "alert": true,
-     "title": "Grand Theft Auto VI’s Breakout Star is Cool Dog – Here’s How to Meet Them",
-     "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNQ2hyQXdob1Rub2pjeWtaRWNaWWNYS05Ubkw3T2xDQl9MTTFBQ2kzYmxYRzJVWjRTTXFBdVNxazFIV3AtMlJpNWVvTVJUZFg0NVFQOHhnelp0STcxT2RHaTV6TWhUcldhV1QtNjduOThHc2g2bktJUzNGWEhRbWlveHY4X3VlNjRCU2t2Q3p3WFhPaXl5MjBPdWxfakNuOGtkZjhab2lQZFZQZkxldkFINldkQ2NOZkxp?oc=5",
-     "ts": "2026-11-25T16:56:23Z",
-     "summary": ""
-    }
-   ],
-   "tags": [],
-   "score": 50,
-   "level": "PROBABLE",
-   "alerted": "",
-   "status": "new"
-  },
-  {
-   "id": "10c5c1ff8ce5",
-   "title": "GTA 6: Breaking Down The Cleanest Bank Robbery We've Seen So Far",
-   "first_seen": "2026-11-25T17:31:05Z",
-   "updated": "2026-11-25T17:31:05Z",
-   "items": [
-    {
-     "id": "10c5c1ff8ce5",
-     "src": "ign",
-     "src_name": "IGN",
-     "outlet": "",
-     "group": "media",
-     "weight": 70,
-     "alert": true,
-     "title": "GTA 6: Breaking Down The Cleanest Bank Robbery We've Seen So Far",
-     "url": "https://www.ign.com/articles/gta-6-breaking-down-the-cleanest-bank-robbery-weve-seen-so-far",
-     "ts": "2026-11-25T17:08:42Z",
-     "summary": "One GTA 6 player has robbed $160,000 in just one minute in the cleanest bank robbery we’ve seen yet. Here's how they did it."
-    }
-   ],
-   "tags": [
-    "цена/издания"
-   ],
-   "score": 85,
-   "level": "PROBABLE",
-   "alerted": "dup",
-   "status": "new"
-  },
-  {
-   "id": "0f734286b92a",
-   "title": "How to Get Impounded Cars Back in GTA 6",
-   "first_seen": "2026-11-25T17:31:05Z",
-   "updated": "2026-11-25T17:31:05Z",
-   "items": [
-    {
-     "id": "0f734286b92a",
-     "src": "gnews_en",
-     "src_name": "Google News EN",
-     "outlet": "GameTyrant",
-     "group": "media",
-     "weight": 50,
-     "alert": true,
-     "title": "How to Get Impounded Cars Back in GTA 6",
-     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5qbGxVMHpPR0F0TXo1dmdjazAyVG5kRDEybGhjQ2lETWdNYkRfem5SX1J6Wmp5enlDWUpCMGJlc0o1dVh3TV9uYmdDa2xIV19BeFlmWFhDQmNFcHlzZzJXOEpiNUU5RW5ua05NU2dOelJuQ29PVUE?oc=5",
-     "ts": "2026-11-25T17:15:00Z",
-     "summary": ""
-    }
-   ],
-   "tags": [],
-   "score": 50,
-   "level": "PROBABLE",
-   "alerted": "",
-   "status": "new"
-  },
-  {
-   "id": "6904228f76f7",
-   "title": "В GTA VI обнаружили множество скрытых комбинаций управления В игре есть куча необычных действий, о которых легко не узнать.",
-   "first_seen": "2026-11-25T17:31:05Z",
-   "updated": "2026-11-25T17:31:05Z",
-   "items": [
-    {
-     "id": "6904228f76f7",
-     "src": "tg_gtavistar",
-     "src_name": "TG @GTAVIStar",
-     "outlet": "",
-     "group": "telegram_ru",
-     "weight": 45,
-     "alert": true,
-     "title": "В GTA VI обнаружили множество скрытых комбинаций управления В игре есть куча необычных действий, о которых легко не узнать.",
-     "url": "https://t.me/GTAVIStar/1068",
-     "ts": "2026-11-25T17:20:41Z",
-     "summary": "В GTA VI обнаружили множество скрытых комбинаций управления В игре есть куча необычных действий, о которых легко не узнать. Собрали самые интересные комбинации: 👤 Действия персонажа • Нажать L3 рядом с перилами — облокотиться на них. • Нажать L3 у края бассейна или причала — присесть. • Удерживать L1 / LB и нажимать кнопки крестовины — менять положение кепки. • Нажать ← на крестовине — переложить напиток в другую руку. • Дважды нажать ← на крестовине — включить или выключить радио. • Дважды нажать R3 рядом с автомобилем — крикнуть на водителя. • Нажать L2 + R1 — показать средний палец. • Удерживать L2 / LT и нажать R3 — переключиться на вид от первого лица. • Нажать R2 / RT во время драки — схватить противника. 🚗 Взаимодействие с транспортом • Дважды нажать 🔺 / Y при выходе из машины — двигатель останется включённым. • Нажать 🔴 / B рядом с автомобилем — персонаж облокотится на него. • Нажать 🔴 / B за рулём — управление фарами или возможность пригнуться. • Нажать 🟥 / X за рулём — открыть дверь автомобиля, чтобы ударить кого-нибудь. • Подойти к передней или задней части машины — можно толкать её. • Встать рядом с перевёрнутым автомобилем, лодкой или гидроциклом, нажать L3 и удерживать 🟥 / X — вернуть транспорт в нормальное положение. • Удерживать ↓ на крестовине , нажать Options , а затем зажать 🔴 / B — заставить автомобиль ехать самостоятельно. 6️⃣ GTA VI News 💝 💬 Наш чатик"
-    }
-   ],
-   "tags": [],
-   "score": 45,
-   "level": "PROBABLE",
-   "alerted": "",
-   "status": "new"
-  },
-  {
-   "id": "92a583ba6604",
-   "title": "Консоли \"потянули\" GTA 6 только на средних настройках — датамайнеры раскопали файлы проекта",
-   "first_seen": "2026-11-25T17:31:05Z",
-   "updated": "2026-11-25T17:31:05Z",
-   "items": [
-    {
-     "id": "92a583ba6604",
-     "src": "gnews_ru",
-     "src_name": "Google News RU",
-     "outlet": "GoHa.Ru",
-     "group": "media_ru",
-     "weight": 40,
-     "alert": true,
-     "title": "Консоли \"потянули\" GTA 6 только на средних настройках — датамайнеры раскопали файлы проекта",
-     "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOYWJfT3ZyeDY3QWVqOEllazdCeEJOOFVwQTBrMUg0al9VV0dkNDFsVEcwck1xOUFjSGRKZmI3Z0pJcDBaM3ZqZ0F4YlowX1U2UG9nRl92WWJvQlZEX3Y4UWVVMk1ETWpyOElkcW92OHFwOWFpdkNwWHJzZkpqUVY1dFF0ZDU5YnI4bHhYUVJSZ2xILXI1dVhRRGZMMDVXNENvYV9vbHhQRUhZdWRGTVA1N2tNd2I?oc=5",
-     "ts": "2026-11-25T17:25:02Z",
-     "summary": ""
-    }
-   ],
-   "tags": [],
-   "score": 40,
-   "level": "PROBABLE",
-   "alerted": "",
-   "status": "new"
-  },
-  {
-   "id": "3ecb144c73ec",
-   "title": "GTA VI marks a triumphant return to Vice City",
-   "first_seen": "2026-11-25T17:20:50Z",
-   "updated": "2026-11-25T17:20:50Z",
-   "items": [
-    {
-     "id": "3ecb144c73ec",
-     "src": "gnews_en",
-     "src_name": "Google News EN",
-     "outlet": "The Oracle",
-     "group": "media",
-     "weight": 50,
-     "alert": true,
-     "title": "GTA VI marks a triumphant return to Vice City",
-     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOaU43LUd0ald0REYxUS1Zc2pWbTBlb2lhSFBKZ3VWWGlWdWdoMmhLUXg4NmY3aHdkQ3pBVzVZQUgzZFp0cmdtWG5PQnJVZGNEZ0VwbTlFY3FXVlhaNldOdG9SdXhwa0NVcDVNMzJTVUQ4TEJFR0E1eVlrOHA4cnFuc0Y1NndFS2N1Vkd3dlBHY1B0RkVNcloza2p5dFgyVU85aGZVMA?oc=5",
-     "ts": "2026-11-25T17:16:21Z",
-     "summary": ""
-    }
-   ],
-   "tags": [],
-   "score": 50,
-   "level": "PROBABLE",
-   "alerted": "",
-   "status": "new"
   }
  ],
  "meta": {
   "started": "2026-10-14T06:27:48Z",
-  "last_run": "2026-12-02T17:20:49Z",
+  "last_run": "2026-12-02T17:31:07Z",
   "last_log": [
    "rockstar_site: 0/20",
    "gnews_en: 98/100",
@@ -116900,7 +116758,7 @@
    "gamesbeat: 2/10",
    "vgc: 6/10",
    "insider_gaming: 2/10",
-   "ign: 5/20",
+   "ign: 4/20",
    "eurogamer: 6/100",
    "dexerto_gta: 9/50",
    "rockstarintel: 9/10",
