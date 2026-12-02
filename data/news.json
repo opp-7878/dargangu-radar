@@ -1,6 +1,58 @@
 {
  "stories": [
   {
+   "id": "bb863bb8d317",
+   "title": "Американская полиция сообщила о снижении уровня преступности после выхода GTA VI",
+   "first_seen": "2026-12-02T10:10:48Z",
+   "updated": "2026-12-02T10:10:48Z",
+   "items": [
+    {
+     "id": "bb863bb8d317",
+     "src": "gnews_ru",
+     "src_name": "Google News RU",
+     "outlet": "3DNews",
+     "group": "media_ru",
+     "weight": 40,
+     "alert": true,
+     "title": "Американская полиция сообщила о снижении уровня преступности после выхода GTA VI",
+     "url": "https://news.google.com/rss/articles/CBMiPkFVX3lxTE9vNi1FcGRyZlJKak12RVE3NWFXa2VHR3dUUE1pN1lQNE1NLTFZc3pYNDJ0Um5ITnhycXJFb3RB0gG4AUFVX3lxTFBZSHo0NzliUGZValplNFc1VEtJVUFWTlZ5OGtEcy1lZFVJZ1NoZnhPWG81Z1h0SFlnOXFkTU9FQTU5WXZ1ZU1HY3dYdmZ0S3lvT2RXU0ptaUhNUG4zRy1nbnVjWTFVUWUxcksxUFVVQ0tkdVVpTlRjVGlpNnIzTlJ5Z1IwaHZiT3I2ZVA3MGVmR2c1VmVleVQ1U1pzYmFQTFVpUTY1dVhkT3dTekVYdGxsVkYyLURHdEY?oc=5",
+     "ts": "2026-12-02T09:57:00Z",
+     "summary": ""
+    }
+   ],
+   "tags": [],
+   "score": 40,
+   "level": "PROBABLE",
+   "alerted": "",
+   "status": "new"
+  },
+  {
+   "id": "7e8ed7ae43fd",
+   "title": "'Grand Theft Auto VI': Guns, drugs and 170 species of wildlife",
+   "first_seen": "2026-12-02T10:10:48Z",
+   "updated": "2026-12-02T10:10:48Z",
+   "items": [
+    {
+     "id": "7e8ed7ae43fd",
+     "src": "gnews_en",
+     "src_name": "Google News EN",
+     "outlet": "WBUR",
+     "group": "media",
+     "weight": 50,
+     "alert": true,
+     "title": "'Grand Theft Auto VI': Guns, drugs and 170 species of wildlife",
+     "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNLTNyNGpKODdWMjRzbl8taV9PWC14UHk2NzFWVlp3Q1cwcUNpSC1IeTU0dS0zTFctZXVPQW1kdWxRMW95bTJ6MUZaeWM5RlQtWHpuaUdoTFNGVEI4eW9LRTh4ZHJtbW9ha3JZZEVjM2xnRm5oLTNXamlqWmRodVhUbkEwYTYyMXpCalpBdS1zT2tEcnlpMW9yMDg4b3NUdEpKS0VMSkhYLVd6VnVpeFBocEg2UkxXZw?oc=5",
+     "ts": "2026-12-02T10:02:21Z",
+     "summary": ""
+    }
+   ],
+   "tags": [],
+   "score": 50,
+   "level": "PROBABLE",
+   "alerted": "",
+   "status": "new"
+  },
+  {
    "id": "c30380732ac8",
    "title": "New GTA VI Radio Discovery Could Hint At Christmas Content Coming",
    "first_seen": "2026-12-02T10:07:24Z",
@@ -120374,9 +120426,9 @@
  ],
  "meta": {
   "started": "2026-10-14T06:27:48Z",
-  "last_run": "2026-12-02T10:07:27Z",
+  "last_run": "2026-12-02T10:10:48Z",
   "last_log": [
-   "rockstar_site: 0/17",
+   "rockstar_site: 0/13",
    "gnews_en: 99/100",
    "gnews_ru: 98/100",
    "gamesbeat: 2/10",
