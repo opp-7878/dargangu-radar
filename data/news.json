@@ -1,6 +1,108 @@
 {
  "stories": [
   {
+   "id": "5df9553ee71c",
+   "title": "Game Mode: ‘Grand Theft Auto VI’ Is Finally Here : 1A",
+   "first_seen": "2026-12-02T18:50:53Z",
+   "updated": "2026-12-02T19:20:52Z",
+   "items": [
+    {
+     "id": "5df9553ee71c",
+     "src": "gnews_en",
+     "src_name": "Google News EN",
+     "outlet": "NPR",
+     "group": "media",
+     "weight": 50,
+     "alert": true,
+     "title": "Game Mode: ‘Grand Theft Auto VI’ Is Finally Here : 1A",
+     "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNaHNEbE1jMkZCMkhSNFg5SDRsV3RTNVo5WnhVRWtLR0prWmU3b1IwMGtCYlRyQ29FUW8xUVZIYkZaSGwxQm9idGpQUWt0dXcxSi1iLUF2Z1VSTjZwekZid2RuREZCN2NFbVotMjFNOWtWbVFfUjBYN2JFbEtlcXplemJTM0FTVG1NWHFzV29ZTGs5T3B6?oc=5",
+     "ts": "2026-12-02T18:41:28Z",
+     "summary": ""
+    },
+    {
+     "id": "9531fd51f0c3",
+     "src": "gnews_en",
+     "src_name": "Google News EN",
+     "outlet": "1A | Speak Freely",
+     "group": "media",
+     "weight": 50,
+     "alert": true,
+     "title": "Game Mode: ‘Grand Theft Auto VI’ is finally here",
+     "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBuMTBOYVRrTzA2R1hDOUxScUZrcUFBcUpXNmVjbmttR1p5SHhqcmRhc3RfdUE0MllIR2p0cVlpaTQzMXFyVENnbjdhTlVtZ0pkNmRBbWp1ZGNnTjhORWhkSm1uZ19sMGNKU1JMdlFZNF93SHpvSTNPa0U0ZHMzdw?oc=5",
+     "ts": "2026-12-02T16:51:28Z",
+     "summary": ""
+    }
+   ],
+   "tags": [],
+   "score": 58,
+   "level": "PROBABLE",
+   "alerted": "yellow",
+   "status": "new",
+   "ai": {
+    "title_ru": "GTA 6 уже вышла: что обсуждают в эфире NPR",
+    "summary": "В эфире NPR и 1A вышел выпуск, посвящённый релизу GTA 6. Ведущие обсудили старт игры и реакцию игроков. Это подкаст о выходе, а не новая информация от Rockstar.",
+    "idea": "Короткая нарезка ярких фраз из эфира NPR с геймплей-кадром GTA 6. Зрителю интересно услышать, как обсуждают релиз на федеральном радио.",
+    "hook": "Федеральное радио обсуждает GTA 6 в день релиза — вот что прозвучало.",
+    "stars": 3,
+    "scale": 5,
+    "model": "GigaChat-3-Ultra",
+    "at": "2026-12-02T19:20:56Z"
+   },
+   "msg_id": 2846
+  },
+  {
+   "id": "db1958d1b752",
+   "title": "Игроки GTA 6 обнаружили баг со скользящими полицейскими в городе Капри",
+   "first_seen": "2026-12-02T19:20:52Z",
+   "updated": "2026-12-02T19:20:52Z",
+   "items": [
+    {
+     "id": "db1958d1b752",
+     "src": "gnews_ru",
+     "src_name": "Google News RU",
+     "outlet": "GameGPU",
+     "group": "media_ru",
+     "weight": 40,
+     "alert": true,
+     "title": "Игроки GTA 6 обнаружили баг со скользящими полицейскими в городе Капри",
+     "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOdDNRQy1ocXJTTWJKQUhZc01IenRyQVJDdkhlM1dUZFRLUVpTZGJqb1V0Ykh4UzlaUnlLWUFaUnEtUzlYZTZLb0FjTDAwTXVpMGFpTHhEVDItSHpoNllJQzBodFA2UXMzTkZtRzdlbU1pQl9vUjRldm5rOGdNLWRHd20wRXJjTExjNUJiRUVxYnJCLUpxSnN0dHlkTXRHWEVrbDR4UGNXeGU?oc=5",
+     "ts": "2026-12-02T18:49:11Z",
+     "summary": ""
+    }
+   ],
+   "tags": [],
+   "score": 40,
+   "level": "PROBABLE",
+   "alerted": "",
+   "status": "new"
+  },
+  {
+   "id": "2c8cda0188fa",
+   "title": "GTA 6 Guide – What You Shouldn’t Miss in Chapters 1 and 2",
+   "first_seen": "2026-12-02T19:20:52Z",
+   "updated": "2026-12-02T19:20:52Z",
+   "items": [
+    {
+     "id": "2c8cda0188fa",
+     "src": "gnews_en",
+     "src_name": "Google News EN",
+     "outlet": "GamingBolt",
+     "group": "media",
+     "weight": 50,
+     "alert": true,
+     "title": "GTA 6 Guide – What You Shouldn’t Miss in Chapters 1 and 2",
+     "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNYkFFNmRadFRKYnRWU3VJOUliNVZnbXIzNE02MGVTQjBXbnVDYTFiTnZvWnMtWmU0eEROdzV4aU5NWFVDQloyVklXY193UGZyU3MxNTJyRUtuOFdNVFRMWURpN0JjN1RXSVVqWWp2c2JsZklHT01MR25MRGRabTZzT0RlUQ?oc=5",
+     "ts": "2026-12-02T19:12:26Z",
+     "summary": ""
+    }
+   ],
+   "tags": [],
+   "score": 50,
+   "level": "PROBABLE",
+   "alerted": "",
+   "status": "new"
+  },
+  {
    "id": "7551af727c27",
    "title": "Fort Lauderdale mayor condemns GTA VI after Uber driver killed in carjacking",
    "first_seen": "2026-12-02T14:50:48Z",
@@ -331,32 +433,6 @@
     "at": "2026-12-02T19:01:22Z"
    },
    "msg_id": 2844
-  },
-  {
-   "id": "5df9553ee71c",
-   "title": "Game Mode: ‘Grand Theft Auto VI’ Is Finally Here : 1A",
-   "first_seen": "2026-12-02T18:50:53Z",
-   "updated": "2026-12-02T18:50:53Z",
-   "items": [
-    {
-     "id": "5df9553ee71c",
-     "src": "gnews_en",
-     "src_name": "Google News EN",
-     "outlet": "NPR",
-     "group": "media",
-     "weight": 50,
-     "alert": true,
-     "title": "Game Mode: ‘Grand Theft Auto VI’ Is Finally Here : 1A",
-     "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNaHNEbE1jMkZCMkhSNFg5SDRsV3RTNVo5WnhVRWtLR0prWmU3b1IwMGtCYlRyQ29FUW8xUVZIYkZaSGwxQm9idGpQUWt0dXcxSi1iLUF2Z1VSTjZwekZid2RuREZCN2NFbVotMjFNOWtWbVFfUjBYN2JFbEtlcXplemJTM0FTVG1NWHFzV29ZTGs5T3B6?oc=5",
-     "ts": "2026-12-02T18:41:28Z",
-     "summary": ""
-    }
-   ],
-   "tags": [],
-   "score": 50,
-   "level": "PROBABLE",
-   "alerted": "",
-   "status": "new"
   },
   {
    "id": "7d91e0afd1cc",
@@ -116533,104 +116609,15 @@
    "level": "PROBABLE",
    "alerted": "",
    "status": "new"
-  },
-  {
-   "id": "6b79f21bfb90",
-   "title": "10 Photos That Capture Every GTA VI Character's Look vs Their Real-Life Actor, And Where We've Seen Them",
-   "first_seen": "2026-11-25T19:20:56Z",
-   "updated": "2026-11-25T19:20:56Z",
-   "items": [
-    {
-     "id": "6b79f21bfb90",
-     "src": "gnews_en",
-     "src_name": "Google News EN",
-     "outlet": "Yahoo Lifestyle Canada",
-     "group": "media",
-     "weight": 50,
-     "alert": true,
-     "title": "10 Photos That Capture Every GTA VI Character's Look vs Their Real-Life Actor, And Where We've Seen Them",
-     "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1OU2NILUNfa2ZDMUpySGRsUjJMUE9OelB4YV9TRWhibTVBV2gtWWtDd2YyWVVLRi02WkdUUkJ0UC1OYzhYTkZ2el8taUVsYUlONU13akxtSmJiSGNQXzFyV2ZBSXlsMkltdmdsWTJxOXdIOXNBRGJESw?oc=5",
-     "ts": "2026-11-25T16:08:40Z",
-     "summary": ""
-    }
-   ],
-   "tags": [],
-   "score": 50,
-   "level": "PROBABLE",
-   "alerted": "",
-   "status": "new"
-  },
-  {
-   "id": "abbabaac8bbe",
-   "title": "Why Does GTA VI Use Fake Brands but Real Songs?",
-   "first_seen": "2026-11-25T19:20:56Z",
-   "updated": "2026-11-25T19:20:56Z",
-   "items": [
-    {
-     "id": "abbabaac8bbe",
-     "src": "gnews_en",
-     "src_name": "Google News EN",
-     "outlet": "FindLaw",
-     "group": "media",
-     "weight": 50,
-     "alert": true,
-     "title": "Why Does GTA VI Use Fake Brands but Real Songs?",
-     "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNVlpiYmlxUlFfaTA5TVdmcWp2TWpOS1hjdXdpX3RYWHFCOGZaZHNwLVNMWmx0NEZsOWNFRVFUb1NabXRCaDJEc3RvWDdZWVhjNmtTOVJrYnRjUnlsVlNWWGp5MDVuWkluTFRsY0Y2bWliWjdYcm9meHIyRkNPQTlYWUE5SmRMVUsycFhKeURSMTcwam50c0JXU3ZVclQ?oc=5",
-     "ts": "2026-11-25T19:11:59Z",
-     "summary": ""
-    }
-   ],
-   "tags": [],
-   "score": 50,
-   "level": "PROBABLE",
-   "alerted": "",
-   "status": "new"
-  },
-  {
-   "id": "30aa2d81b46c",
-   "title": "⬇️ PS5 ПОДОР...",
-   "first_seen": "2026-11-25T19:20:56Z",
-   "updated": "2026-11-25T19:20:56Z",
-   "items": [
-    {
-     "id": "30aa2d81b46c",
-     "src": "tg_gta6deluxe",
-     "src_name": "TG @gta6deluxe",
-     "outlet": "",
-     "group": "telegram_ru",
-     "weight": 55,
-     "alert": true,
-     "title": "⬇️ PS5 ПОДОР...",
-     "url": "https://t.me/gta6deluxe/2427",
-     "ts": "2026-11-25T19:15:52Z",
-     "summary": "⬇️ PS5 ПОДОР... Подешевела на фоне выхода GTA 6 — незначительно, но цены упали в день релиза игры Ценники упали примерно на 10% на все виды консолей. Видимо, у вас появился шанс прыгнуть в последний вагон 😀 Подписаться | Наш чат 😀"
-    }
-   ],
-   "tags": [],
-   "score": 55,
-   "level": "PROBABLE",
-   "alerted": "yellow",
-   "status": "new",
-   "ai": {
-    "title_ru": "PS5 подешевела в день выхода GTA 6 — цены упали на 10%",
-    "summary": "По данным Telegram-канала @gta6deluxe, в день релиза GTA 6 цены на PS5 упали примерно на 10% на все версии консоли. Это незначительное, но заметное снижение — шанс запрыгнуть в последний вагон.",
-    "idea": "Короткий разбор: сколько стоила PS5 до релиза GTA 6 и сколько стала в день выхода, плюс где искать скидки. Зрителю важно понять, реально ли сэкономить прямо сейчас.",
-    "hook": "PS5 подешевела в день выхода GTA 6 — вот сколько вы реально сэкономите.",
-    "stars": 3,
-    "scale": 5,
-    "model": "GigaChat-3-Ultra",
-    "at": "2026-11-25T19:21:00Z"
-   },
-   "msg_id": 2290
   }
  ],
  "meta": {
   "started": "2026-10-14T06:27:48Z",
-  "last_run": "2026-12-02T19:10:59Z",
+  "last_run": "2026-12-02T19:20:57Z",
   "last_log": [
    "rockstar_site: 0/21",
-   "gnews_en: 97/100",
-   "gnews_ru: 99/100",
+   "gnews_en: 96/100",
+   "gnews_ru: 98/100",
    "gamesbeat: 2/10",
    "vgc: 6/10",
    "insider_gaming: 4/10",
