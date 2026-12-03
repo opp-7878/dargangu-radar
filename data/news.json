@@ -1,6 +1,58 @@
 {
  "stories": [
   {
+   "id": "1b001ea8d977",
+   "title": "GTA 6: радиореклама намекает на новый сезонный контент",
+   "first_seen": "2026-12-03T01:01:20Z",
+   "updated": "2026-12-03T01:01:20Z",
+   "items": [
+    {
+     "id": "1b001ea8d977",
+     "src": "gnews_ru",
+     "src_name": "Google News RU",
+     "outlet": "games.gg",
+     "group": "media_ru",
+     "weight": 40,
+     "alert": true,
+     "title": "GTA 6: радиореклама намекает на новый сезонный контент",
+     "url": "https://news.google.com/rss/articles/CBMigARBVV95cUxPS0dsNTFKSVlYbjJNRXphYktfcG9WSDFOa3FZMTlqQktTYkFkenVyWTBtbU0zZmJYM1pJX2hSamtialRUdy0xTS1MUXpBcDZpdGpaR0JneEY3eG9JbV9rNFM0aUhNQ3h6TGw0ZlJBSUo3Y2JVcjc3WlQ4aElTajhvaXBLSkJGSW1wVmpIaW9PV19lWnRpM0RxcGg3REhZZTVRLTFwYmVtSHY4R3lZNm1tSV82em9aSFJUQURpUU15LWxGWVhQSHl3RkZjbnhxX0dxeDJLbmR0Y2pDWUNEcll3QjUxcTNkWi04cFV0VEluUW5sQ2t3UDh3UnRLSmxNY1NTeVI4Uk5GT0VlRGtVTDlTbVdERW1FZ180bTZXWnd1VlJjSV9Ncm1QYlREQlQ2SG5ZdXoxVzd0dTgtck1KaG5MTjJtYkRodFlIam1kcFhKSXkwTGpYaHdFZmZPbkdoVWtIZnVXVmhkODBzNExhbFpXM2JWVjFwSlI0bDk4Q3hIQm5VdmJqTEYwLTR0MnlMaU5kY29janBFaS1sUFJDbFlCc0xXT19XLW1nUlhDOHRWb05yVE5HR2p6NThpcVdvVjBvLXRXNlU5cUF0ejlYSW9UMUlxSGx0akV4cUd4ZktjWEF2OFlGNkVuMzlMVkY3b3p0RjFDekdxWHNURnRvbTgyeA?oc=5",
+     "ts": "2026-12-02T17:57:19Z",
+     "summary": ""
+    }
+   ],
+   "tags": [],
+   "score": 40,
+   "level": "PROBABLE",
+   "alerted": "",
+   "status": "new"
+  },
+  {
+   "id": "fe485362b5b7",
+   "title": "GTA 6 без убийств: пацифистское прохождение",
+   "first_seen": "2026-12-03T01:01:20Z",
+   "updated": "2026-12-03T01:01:20Z",
+   "items": [
+    {
+     "id": "fe485362b5b7",
+     "src": "gnews_ru",
+     "src_name": "Google News RU",
+     "outlet": "hi-Tech.ua",
+     "group": "media_ru",
+     "weight": 40,
+     "alert": true,
+     "title": "GTA 6 без убийств: пацифистское прохождение",
+     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9WNWlaUklUeTFnV1dYQjBJelh2bnlfMnlmYy0zcTkxR0hpNHRxdVBxZURTcUFSbXVYTmJHc1VJSGx5RUhLOWJ1UFJCNWpxZWZLa0lpOTdsYzYtRXBDS0VxX1ZiazhqYkhXOHpicUV6YnU1dw?oc=5",
+     "ts": "2026-12-02T22:32:37Z",
+     "summary": ""
+    }
+   ],
+   "tags": [],
+   "score": 40,
+   "level": "PROBABLE",
+   "alerted": "",
+   "status": "new"
+  },
+  {
    "id": "2834ab22cf55",
    "title": "Man charged in DC crime spree claimed to be GTA 6 character, police say",
    "first_seen": "2026-12-02T21:40:55Z",
@@ -115389,11 +115441,11 @@
  ],
  "meta": {
   "started": "2026-10-14T06:27:48Z",
-  "last_run": "2026-12-03T00:50:56Z",
+  "last_run": "2026-12-03T01:01:20Z",
   "last_log": [
    "rockstar_site: 0/20",
-   "gnews_en: 99/100",
-   "gnews_ru: 98/100",
+   "⚠️ gnews_en: HTTP Error 429: Too Many Requests",
+   "gnews_ru: 99/100",
    "gamesbeat: 0/10",
    "vgc: 6/10",
    "insider_gaming: 6/10",
@@ -115402,7 +115454,7 @@
    "dexerto_gta: 8/50",
    "rockstarintel: 10/10",
    "gtaboom: 29/30",
-   "⚠️ reddit: HTTP Error 429: Too Many Requests",
+   "⚠️ reddit: HTTP Error 404: Not Found",
    "tg_gtavistar: 8/12",
    "tg_gta6deluxe: 7/8",
    "tg_gta6_m: 0/1",
