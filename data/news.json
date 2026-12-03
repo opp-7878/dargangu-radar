@@ -1,6 +1,97 @@
 {
  "stories": [
   {
+   "id": "b9ae91a3c163",
+   "title": "'GTA 6 Online' rumors say you'll need to complete the game to play. Don't believe them.",
+   "first_seen": "2026-12-03T02:20:44Z",
+   "updated": "2026-12-03T02:20:44Z",
+   "items": [
+    {
+     "id": "b9ae91a3c163",
+     "src": "gnews_en",
+     "src_name": "Google News EN",
+     "outlet": "Mashable",
+     "group": "media",
+     "weight": 50,
+     "alert": true,
+     "title": "'GTA 6 Online' rumors say you'll need to complete the game to play. Don't believe them.",
+     "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE84TTJ4ckNQdnpFeWthTmhZSVZCdklzSUxPcjYzMXBRSG1pdkNOUDdQR2hIMXdlNTBhdFEtWlF3cjlKb2xidFhVaE1wTXQ4UUVBYy1xclNQcTR2XzFhSTVCMklBMVUtblhaUGd1ampVbTBEOElqdjRB?oc=5",
+     "ts": "2026-12-02T23:47:53Z",
+     "summary": ""
+    }
+   ],
+   "tags": [
+    "Online"
+   ],
+   "score": 65,
+   "level": "PROBABLE",
+   "alerted": "yellow",
+   "status": "new",
+   "ai": {
+    "title_ru": "❗️Слух: для GTA 6 Online нужно пройти сюжет? Разбираемся",
+    "summary": "По данным Mashable, в сети ходят слухи, что для доступа к GTA 6 Online якобы нужно пройти сюжет. Издание отмечает, что это неправда и советует не верить этим сообщениям.",
+    "idea": "Коротко разобрать слух и успокоить игроков: доступ к онлайну не заблокируют сюжетом. Формат «миф vs факт» с быстрым выводом.",
+    "hook": "Говорят, GTA 6 Online откроется только после сюжета? Проверяем.",
+    "stars": 3,
+    "scale": 5,
+    "model": "GigaChat-3-Ultra",
+    "at": "2026-12-03T02:20:47Z"
+   },
+   "msg_id": 2874
+  },
+  {
+   "id": "1ba4f2bb7807",
+   "title": "'GTA 6' chapter 1 is so good that I'm afraid to move on to chapter 2",
+   "first_seen": "2026-12-03T02:20:44Z",
+   "updated": "2026-12-03T02:20:44Z",
+   "items": [
+    {
+     "id": "1ba4f2bb7807",
+     "src": "gnews_en",
+     "src_name": "Google News EN",
+     "outlet": "Mashable",
+     "group": "media",
+     "weight": 50,
+     "alert": true,
+     "title": "'GTA 6' chapter 1 is so good that I'm afraid to move on to chapter 2",
+     "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQUERUaGJBUEpZWGpoa244OTJMTU1wdGRpUkFUYkktSzhBcUpVX1FRdEdtYmJRQkNwMjBySmpuV0VfNWY5TTZGdmpHUi1USjlVSWcxbm5NVFI3bXlYSmRzaXZnRHdXblIyajd4SUN0U0ktTU1hWTBZRFZCOW5jQ2p6bA?oc=5",
+     "ts": "2026-12-03T00:09:47Z",
+     "summary": ""
+    }
+   ],
+   "tags": [],
+   "score": 50,
+   "level": "PROBABLE",
+   "alerted": "",
+   "status": "new"
+  },
+  {
+   "id": "a7ab83f6ef34",
+   "title": "Violent suspects allegedly referenced Grand Theft Auto VI in separate incidents",
+   "first_seen": "2026-12-03T02:20:44Z",
+   "updated": "2026-12-03T02:20:44Z",
+   "items": [
+    {
+     "id": "a7ab83f6ef34",
+     "src": "gnews_en",
+     "src_name": "Google News EN",
+     "outlet": "NBC News",
+     "group": "media",
+     "weight": 50,
+     "alert": true,
+     "title": "Violent suspects allegedly referenced Grand Theft Auto VI in separate incidents",
+     "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOejZKcnNRLXpQZmM0LWRlMmxLVWNGbVQ5Qk1JbXFwZVhiTW9ZMDNxWlRoaWN5NUVabTdYWEpkOV9BaFl2MU03UzBsaThYSU1MUGVGQ2xsU05jY3FMa0VFQTVxcXJ2UWVCT2VGS0xhMktZVjBYWWV3ZjZtbEkwbk0zR1FLSHhVT0ZZZ1d4TVFCM3FWcDZYVk0wU1VrVXdYRXdBdzVBaXFnaUM4Nlo2QWxMQmtFZk1XUnRSY3JhbENrSQ?oc=5",
+     "ts": "2026-12-03T02:12:41Z",
+     "summary": ""
+    }
+   ],
+   "tags": [],
+   "score": 50,
+   "level": "PROBABLE",
+   "alerted": "",
+   "status": "new"
+  },
+  {
    "id": "3aa76e2153ba",
    "title": "Unofficial GTA 6 PC port hits 69 FPS on RTX 2070 Super and Core i7-10700",
    "first_seen": "2026-12-02T20:10:50Z",
@@ -115695,93 +115786,15 @@
    "level": "PROBABLE",
    "alerted": "",
    "status": "new"
-  },
-  {
-   "id": "90c8a7b347ad",
-   "title": "GTA 6’s in-game sports cards are becoming real collectibles, with Panini packs arriving in December",
-   "first_seen": "2026-11-26T02:20:48Z",
-   "updated": "2026-11-26T02:20:48Z",
-   "items": [
-    {
-     "id": "90c8a7b347ad",
-     "src": "gnews_en",
-     "src_name": "Google News EN",
-     "outlet": "MIXED News",
-     "group": "media",
-     "weight": 50,
-     "alert": true,
-     "title": "GTA 6’s in-game sports cards are becoming real collectibles, with Panini packs arriving in December",
-     "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5wOGFwYXFId2hWQlpVZGR5ejJCb0NYMkpDVl9hVWdxMlE2b2FOUTlPMU5vR2l4ZUpYRnNBN2xSSG1vek56a1VyZWNOWTB5b1hTRFJFYTBjWGRrczZaRmlNcVludk84MVJianR0OTlydVRSal9NeDlIMU05Q19BWHc?oc=5",
-     "ts": "2026-11-26T02:13:50Z",
-     "summary": ""
-    }
-   ],
-   "tags": [],
-   "score": 50,
-   "level": "PROBABLE",
-   "alerted": "",
-   "status": "new"
-  },
-  {
-   "id": "cd81cec511a0",
-   "title": "GTA 6 Headset Test: 7 Headsets, 130 Hours (TechRadar)",
-   "first_seen": "2026-11-26T02:20:48Z",
-   "updated": "2026-11-26T02:20:48Z",
-   "items": [
-    {
-     "id": "cd81cec511a0",
-     "src": "gnews_en",
-     "src_name": "Google News EN",
-     "outlet": "shattered.io",
-     "group": "media",
-     "weight": 50,
-     "alert": true,
-     "title": "GTA 6 Headset Test: 7 Headsets, 130 Hours (TechRadar)",
-     "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1VMEUzd3o0Q2FBeVc4SFpFdWNrNXNkQXc2SXNUZEUxMVJ0VzdTSE9jYTdXUlJ6MG1Ca29FZzdsbHhKRG01YlMzZDE1QVd0TlhjbnZGRHpjMUxNWEFjbmJESjRCNUJDYUM4cmJaOHRtalVsbDBFekRCanc4dTM?oc=5",
-     "ts": "2026-11-26T02:16:37Z",
-     "summary": ""
-    }
-   ],
-   "tags": [],
-   "score": 50,
-   "level": "PROBABLE",
-   "alerted": "",
-   "status": "new"
-  },
-  {
-   "id": "26dbb1bfdf79",
-   "title": "One Week In: Is Grand Theft Auto VI Exceeding Expectations?",
-   "first_seen": "2026-11-26T02:20:48Z",
-   "updated": "2026-11-26T02:20:48Z",
-   "items": [
-    {
-     "id": "26dbb1bfdf79",
-     "src": "gnews_en",
-     "src_name": "Google News EN",
-     "outlet": "Wall of Sound: HQ",
-     "group": "media",
-     "weight": 50,
-     "alert": true,
-     "title": "One Week In: Is Grand Theft Auto VI Exceeding Expectations?",
-     "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOZU5oUUpndWl4VUV6b1BneTRjQWUzSC1VMDlWemdCUTZrQXVxOVlUM3JmUkR3cVAzYlRnY1ZsYk1NdUJhU3dhUHpzQnBrclR4Y2xseWI4aG12Q2pWQ2pBdlVRem5EUnhzdkZNWmxFSy00V2ZEcl8ybWFxblBJUE52M1FlSWthRk5FRGpPQUdqY3F0X045VUNj?oc=5",
-     "ts": "2026-11-26T02:17:12Z",
-     "summary": ""
-    }
-   ],
-   "tags": [],
-   "score": 50,
-   "level": "PROBABLE",
-   "alerted": "",
-   "status": "new"
   }
  ],
  "meta": {
   "started": "2026-10-14T06:27:48Z",
-  "last_run": "2026-12-03T02:10:47Z",
+  "last_run": "2026-12-03T02:20:48Z",
   "last_log": [
    "rockstar_site: 0/20",
    "gnews_en: 98/100",
-   "gnews_ru: 97/100",
+   "gnews_ru: 98/100",
    "gamesbeat: 1/10",
    "vgc: 7/10",
    "insider_gaming: 6/10",
