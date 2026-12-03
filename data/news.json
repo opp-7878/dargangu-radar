@@ -1,6 +1,134 @@
 {
  "stories": [
   {
+   "id": "7c70b3542e63",
+   "title": "Police Department Reports Drop in Crime-Related Calls Following GTA 6 Release",
+   "first_seen": "2026-12-02T19:01:11Z",
+   "updated": "2026-12-03T18:40:55Z",
+   "items": [
+    {
+     "id": "7c70b3542e63",
+     "src": "gnews_en",
+     "src_name": "Google News EN",
+     "outlet": "IGN",
+     "group": "media",
+     "weight": 70,
+     "alert": true,
+     "title": "Police Department Reports Drop in Crime-Related Calls Following GTA 6 Release",
+     "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNa1EzVFlGTVo0YkhuaHVORHRVU3pDeVBOZ0ZzOWQ2WUxvbE5aU1hXR19sek9QYldxZTlTcFY5RXBxcjY5STJkSFI1c0N0bnlKRXotM0pKcHM1TEhoT0lwOHlhZ2tUNGdxT1RJZEJaYVJTbDV5YVJ1YW9PMmg4eVdERlgxZkZUZE9YYzJqY0NLc3dYMTBmNmEyUGJSREtUZzFtaUtERVdoTUxmYWZxWl9YcEk3T3NYUnFTOHpMblBWOGJxTFpR?oc=5",
+     "ts": "2026-12-02T18:51:45Z",
+     "summary": ""
+    },
+    {
+     "id": "be305efb67d3",
+     "src": "gnews_en",
+     "src_name": "Google News EN",
+     "outlet": "MP1st",
+     "group": "media",
+     "weight": 50,
+     "alert": true,
+     "title": "GTA 6 Release Coincides With a 50% Drop in Crime Calls",
+     "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNYjhMY1IweVQ0V1A3SlhJZEtXY2t2N3RibTBHT2lYRmNKa2Y3R0JFcURkc1FPYkVRbjhtUEVOWlIweF9NWjloaDJZcDZpNVBxMkhuaE5Ha1RKTmVjV0VkaVFTMWVsa2xfYlBkR2RQQ2NZUWVUYW9NYUhKNEVyQjBXWllR?oc=5",
+     "ts": "2026-12-03T18:38:10Z",
+     "summary": ""
+    }
+   ],
+   "tags": [],
+   "score": 78,
+   "level": "PROBABLE",
+   "alerted": "yellow",
+   "status": "new",
+   "ai": {
+    "title_ru": "После выхода GTA 6 упало число звонков в полицию, связанных с преступлениями",
+    "summary": "По данным IGN, после релиза GTA 6 в полицию стало поступать меньше звонков, связанных с преступлениями. Это наблюдение основано на отчётах полицейских департаментов, которые приводит издание.",
+    "idea": "Короткий ролик сопоставляет график звонков в полицию до и после 19 ноября 2026 года с шуткой о том, что все ушли играть в GTA 6. Зрителю интересно увидеть «эффект GTA» на реальной статистике.",
+    "hook": "Полиция зафиксировала спад звонков о преступлениях после выхода GTA 6.",
+    "stars": 3,
+    "scale": 5,
+    "model": "GigaChat-3-Ultra",
+    "at": "2026-12-02T19:01:22Z"
+   },
+   "msg_id": 2844
+  },
+  {
+   "id": "d6b100463519",
+   "title": "«Гиннесс» признал GTA 6 самой высокооцененной игрой в истории: «Zelda» утратила 25-летний рекорд",
+   "first_seen": "2026-12-03T18:40:55Z",
+   "updated": "2026-12-03T18:40:55Z",
+   "items": [
+    {
+     "id": "d6b100463519",
+     "src": "gnews_ru",
+     "src_name": "Google News RU",
+     "outlet": "ITC.ua",
+     "group": "media_ru",
+     "weight": 40,
+     "alert": true,
+     "title": "«Гиннесс» признал GTA 6 самой высокооцененной игрой в истории: «Zelda» утратила 25-летний рекорд",
+     "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQMjh5WE1jWDZ1NzdUVnlDcnd2NVpacjhzTHFIZWJlZTlmNl8zYi1GVGpMMkE2SnMxVkNaalk2Ty1fMFhPLUZfdS1sZFhLYVluUGx5YU1MRmpXejQwM0d6RzRSSlN3QkxlVWZueWZCcUFBWjEwNmp3Wlc5V0lKOExBRU5qN29mRHRUTmJiMVpCXzBlZFJaMDZLd1E0b3UtdGgzSm5fSlJIbmN2QjhaY20yeWxoZ9IBuAFBVV95cUxOdlNxVWt0VW81NTV1cDZtSk5DZlVveG5DRUplZEQ5cF9VZkxyal80MGg4WW1mYmxPNmg3MU5kUm42MHA1MUNJdGtwd0gwQm9YUnQ0RlZJb01jQnN2allhUTJiYWRUOGIycEVtZG0xcnh4UTcyOFROUkRfZzNkT0E2T3JicWIzSnc2c1Q4QVNNUXlMMUk4R3pQOGcxTFVCaDlEWXRjb3BXSm5OTDU4WFlZOHo0V3RFTGFS?oc=5",
+     "ts": "2026-12-03T18:22:42Z",
+     "summary": ""
+    }
+   ],
+   "tags": [],
+   "score": 40,
+   "level": "PROBABLE",
+   "alerted": "",
+   "status": "new"
+  },
+  {
+   "id": "df65b3adf5ac",
+   "title": "‘Grand Theft Auto VI’ Is The Great Florida Movie",
+   "first_seen": "2026-12-03T18:40:55Z",
+   "updated": "2026-12-03T18:40:55Z",
+   "items": [
+    {
+     "id": "df65b3adf5ac",
+     "src": "gnews_en",
+     "src_name": "Google News EN",
+     "outlet": "Defector",
+     "group": "media",
+     "weight": 50,
+     "alert": true,
+     "title": "‘Grand Theft Auto VI’ Is The Great Florida Movie",
+     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBaRW12enB0M0piSjF2OUJXb29IME1XeGJNOHp1TjY0Q1cxWklkNmUxUFY1XzBjalFPc3BtNGpsUE9UckxleF9HeG1tZjNMX2c2M0dGc01Xb1dHOVF1YVViNmNsX1NhUXhBLUFjbHRZZVhoZG8wWnc?oc=5",
+     "ts": "2026-12-03T18:29:00Z",
+     "summary": ""
+    }
+   ],
+   "tags": [],
+   "score": 50,
+   "level": "PROBABLE",
+   "alerted": "",
+   "status": "new"
+  },
+  {
+   "id": "01e256c1fdae",
+   "title": "Israel Adesanya isn't fawning over GTA 6 unlike many others",
+   "first_seen": "2026-12-03T18:40:55Z",
+   "updated": "2026-12-03T18:40:55Z",
+   "items": [
+    {
+     "id": "01e256c1fdae",
+     "src": "gnews_en",
+     "src_name": "Google News EN",
+     "outlet": "MMA Sucka",
+     "group": "media",
+     "weight": 50,
+     "alert": true,
+     "title": "Israel Adesanya isn't fawning over GTA 6 unlike many others",
+     "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQMnhFSGl6WlQ5cU9EU3p3Um1VLUd0aU9qbVRCb0c1VW5EampuSldNTEJ3MWwxWDRmaF9uMWowaXNJRGVRUHFrN09WMVEtdHFwQURyeGlpalptTUFqdklJMjJ2Z0FWWjZSNTNfWTBHMDFFeDNNYkREVFBCbTFPOW1mZ3BhTDEtR1VLSEpXY1FybTRUQ3ZCaDRsaUxiUTJYUW8xM05Jb2FvWQ?oc=5",
+     "ts": "2026-12-03T18:36:17Z",
+     "summary": ""
+    }
+   ],
+   "tags": [],
+   "score": 50,
+   "level": "PROBABLE",
+   "alerted": "",
+   "status": "new"
+  },
+  {
    "id": "e2c0ffa014b1",
    "title": "GTA 6 Vibe Coders Are Yelling At AI Chatbots To Port The Game To PC Faster And Smarter With Unhinged Prompts",
    "first_seen": "2026-12-03T02:40:48Z",
@@ -17540,43 +17668,6 @@
    "level": "PROBABLE",
    "alerted": "",
    "status": "new"
-  },
-  {
-   "id": "7c70b3542e63",
-   "title": "Police Department Reports Drop in Crime-Related Calls Following GTA 6 Release",
-   "first_seen": "2026-12-02T19:01:11Z",
-   "updated": "2026-12-02T19:01:11Z",
-   "items": [
-    {
-     "id": "7c70b3542e63",
-     "src": "gnews_en",
-     "src_name": "Google News EN",
-     "outlet": "IGN",
-     "group": "media",
-     "weight": 70,
-     "alert": true,
-     "title": "Police Department Reports Drop in Crime-Related Calls Following GTA 6 Release",
-     "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNa1EzVFlGTVo0YkhuaHVORHRVU3pDeVBOZ0ZzOWQ2WUxvbE5aU1hXR19sek9QYldxZTlTcFY5RXBxcjY5STJkSFI1c0N0bnlKRXotM0pKcHM1TEhoT0lwOHlhZ2tUNGdxT1RJZEJaYVJTbDV5YVJ1YW9PMmg4eVdERlgxZkZUZE9YYzJqY0NLc3dYMTBmNmEyUGJSREtUZzFtaUtERVdoTUxmYWZxWl9YcEk3T3NYUnFTOHpMblBWOGJxTFpR?oc=5",
-     "ts": "2026-12-02T18:51:45Z",
-     "summary": ""
-    }
-   ],
-   "tags": [],
-   "score": 70,
-   "level": "PROBABLE",
-   "alerted": "yellow",
-   "status": "new",
-   "ai": {
-    "title_ru": "После выхода GTA 6 упало число звонков в полицию, связанных с преступлениями",
-    "summary": "По данным IGN, после релиза GTA 6 в полицию стало поступать меньше звонков, связанных с преступлениями. Это наблюдение основано на отчётах полицейских департаментов, которые приводит издание.",
-    "idea": "Короткий ролик сопоставляет график звонков в полицию до и после 19 ноября 2026 года с шуткой о том, что все ушли играть в GTA 6. Зрителю интересно увидеть «эффект GTA» на реальной статистике.",
-    "hook": "Полиция зафиксировала спад звонков о преступлениях после выхода GTA 6.",
-    "stars": 3,
-    "scale": 5,
-    "model": "GigaChat-3-Ultra",
-    "at": "2026-12-02T19:01:22Z"
-   },
-   "msg_id": 2844
   },
   {
    "id": "7d91e0afd1cc",
@@ -112651,191 +112742,11 @@
    "level": "PROBABLE",
    "alerted": "",
    "status": "new"
-  },
-  {
-   "id": "6431dc3ba3de",
-   "title": "Rockstar explains why GTA 6 added its Criminal Profile system",
-   "first_seen": "2026-11-26T15:01:11Z",
-   "updated": "2026-11-26T18:40:50Z",
-   "items": [
-    {
-     "id": "6431dc3ba3de",
-     "src": "dexerto_gta",
-     "src_name": "Dexerto GTA",
-     "outlet": "",
-     "group": "media",
-     "weight": 60,
-     "alert": true,
-     "title": "Rockstar explains why GTA 6 added its Criminal Profile system",
-     "url": "https://www.dexerto.com/gta/rockstar-explains-why-gta-6-added-its-criminal-profile-system-3431455/",
-     "ts": "2026-11-26T12:27:05Z",
-     "summary": "Rockstar Games’ head of development has explained why GTA 6 tracks how players commit crimes, saying the idea grew out of lessons the studio learned while making Red Dead Redemption 2."
-    },
-    {
-     "id": "66d8ecea1612",
-     "src": "gnews_ru",
-     "src_name": "Google News RU",
-     "outlet": "iXBT.games",
-     "group": "media_ru",
-     "weight": 45,
-     "alert": true,
-     "title": "Rockstar explained why it added the Criminal Profile system to GTA VI",
-     "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNOHJxSmt0UUUwVzZoWlpsV2U3ajdEYUFrRlplSjl5bi1SeXAzeWJCNmt1NlMtZU1FZmtwd0dGVGlyMDBZYmhwOHY5Ri1JMkdpcWJoaG1ocVJfTTVqRG5qVW13ZjlicmpVbGRhS1E4NjQ5SlcyaEs2SHota1VQc2ltTVJIYjFUQmlxajB5cmVuZ3BUVzZXSUl2dWZaQWpZY0pJZmZzczk5c2xoNVM4ODhod0NkZHNLbVJN0gG-AUFVX3lxTE9yN1Q2dkI2eFNTczIzeHFLVURObEdkVlVWZVNId3IzdkRFdFZ2eC0xMlBKUElBZ3MyTGI4dzFSUDhJRFVabS0ydlpoc0dNV3FQZWlzcGFIOVVVbEg0dncxamxhRzFIN0R1X255b2FuTVlEdzkxejg4bm91bmZZYWhXd19MamlBRTMwT01OWUQ2YnVzQnlKbDhJbUVCUEhscTBteTQ0VThoQV9oMXhsd3g4aDZwelFxU0V2bHJrRHc?oc=5",
-     "ts": "2026-11-26T18:28:00Z",
-     "summary": ""
-    }
-   ],
-   "tags": [],
-   "score": 68,
-   "level": "PROBABLE",
-   "alerted": "yellow",
-   "status": "new",
-   "ai": {
-    "title_ru": "Rockstar объяснила, зачем в GTA 6 система Criminal Profile",
-    "summary": "Глава разработки Rockstar рассказал, зачем в GTA 6 появилась система Criminal Profile, которая отслеживает, как игрок совершает преступления. По его словам, идея выросла из уроков, полученных при создании Red Dead Redemption 2.",
-    "idea": "Показываем, как Criminal Profile меняет геймплей: реакции полиции и NPC зависят от стиля игрока. Короткие примеры из RDR2 и GTA 6 — почему это важно.",
-    "hook": "Почему в GTA 6 тебя запоминают? Rockstar раскрыла, как работает Criminal Profile.",
-    "stars": 3,
-    "scale": 5,
-    "model": "GigaChat-3-Ultra",
-    "at": "2026-11-26T15:01:17Z"
-   },
-   "msg_id": 2355
-  },
-  {
-   "id": "cf3e1085e47f",
-   "title": "GTA 6 themed PS5 Pro console is so desirable, but we fans can’t get one",
-   "first_seen": "2026-11-26T18:40:50Z",
-   "updated": "2026-11-26T18:40:50Z",
-   "items": [
-    {
-     "id": "cf3e1085e47f",
-     "src": "gnews_en",
-     "src_name": "Google News EN",
-     "outlet": "Yanko Design",
-     "group": "media",
-     "weight": 50,
-     "alert": true,
-     "title": "GTA 6 themed PS5 Pro console is so desirable, but we fans can’t get one",
-     "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOWkdub0tGWTFTSkt2WjlXUHZRT0pzQ1gwbFc0dzZYel96aG9QXzhXTm9lVW1QT1RmS0FyVGZxVzM3RmZMU2dYTGo0cnFvdHdiTF9rbGRHSzVIcGF1WE5KNzJ4SjJyRGZyWEtZNHl6eHR6N3VZM1JYSzNIUWlCUHltMnI4QnJGLWx2dEg0STJjbmFZbmgyY0xZZkhSNDFJQkhWY3ZkWHl1RzJvS0ZBd0HSAbMBQVVfeXFMTnEtUjBXcHQtWmg4V1lBTEd2VE5paVVzc19OU25VVWp1bVI0SGZpRjZ5ZG13OV9Pd0lteUdZVXZkcDlMeW9tX1VPT2RhZ0tNLV9GSWpNbklVUkpidDI5Y2JFQVVpdTZaOGM2eVZTbmFfaUpXYzkxUlQxbGNaLWktdHFHZkpPYVFQWEhhUzJMcDFPZ1JWZEZNM2tlX3lHYW00cXltRGZaMHR0SUNuV0djMG9fNmc?oc=5",
-     "ts": "2026-11-26T16:40:16Z",
-     "summary": ""
-    }
-   ],
-   "tags": [],
-   "score": 50,
-   "level": "PROBABLE",
-   "alerted": "",
-   "status": "new"
-  },
-  {
-   "id": "173f3d50737a",
-   "title": "Tokyo Toni Wants Rockstar Games To Make Her ‘GTA VI’ Lookalike Official: ‘Let Me F*ck These Hoes Up'",
-   "first_seen": "2026-11-26T18:40:50Z",
-   "updated": "2026-11-26T18:40:50Z",
-   "items": [
-    {
-     "id": "173f3d50737a",
-     "src": "gnews_en",
-     "src_name": "Google News EN",
-     "outlet": "Complex",
-     "group": "media",
-     "weight": 50,
-     "alert": true,
-     "title": "Tokyo Toni Wants Rockstar Games To Make Her ‘GTA VI’ Lookalike Official: ‘Let Me F*ck These Hoes Up'",
-     "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNdXBwV1BCZ1NWMmpERUNCNjlXQnptbzhRcEg3OU43dU5oRGxONG81NmZOckdiWnNjVDNXcDI3RU1JbGxBOXA5OFZ2YUZGYWlmbHVYNUNxWWRHdlhoV3F2ZElDOTdNdlRrWXJES1JraklyUmJkdHFNZ0J5RlNJNl96S2x5YVBGUUwtbnNHOVRBTWZoUQ?oc=5",
-     "ts": "2026-11-26T17:45:10Z",
-     "summary": ""
-    }
-   ],
-   "tags": [],
-   "score": 50,
-   "level": "PROBABLE",
-   "alerted": "",
-   "status": "new"
-  },
-  {
-   "id": "60767545e893",
-   "title": "Rockstar объяснила, зачем добавила в GTA VI систему криминального профиля",
-   "first_seen": "2026-11-26T18:40:50Z",
-   "updated": "2026-11-26T18:40:50Z",
-   "items": [
-    {
-     "id": "60767545e893",
-     "src": "gnews_ru",
-     "src_name": "Google News RU",
-     "outlet": "iXBT.games",
-     "group": "media_ru",
-     "weight": 45,
-     "alert": true,
-     "title": "Rockstar объяснила, зачем добавила в GTA VI систему криминального профиля",
-     "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQVU1RSEpPT2cxOFhVWDNBdDNPSEVIOFB6S3NleXpLZFVNMlUydDlmaU52SkcyMnJUY2lhcW1sejI1ZlNWUjlrS2NmQXYyLUk2Si1EVEZwSDh3NkZhZ3gxd0hxYzlRemhlN0VtdGNORGFMUUs0U3A4OGJHRzBhNkx0ejh2bE51Vmp1Qm9vZzJOUjZHa3NsTWEzVnRwd1hfa3FuZnVpbWxLTzhNQjMtTGctRHJPdjDSAboBQVVfeXFMTUJrekIwMlZDYXBiMVBlXzh6eTI3cEowSml5Y1FxWjhMYkduMTRVcGg1empHY3BuNGFMaFNYMWlpR0VDU3pxSElnTkdHSG5OM0QzRzBoWUNRd2hteXZxYkQzMldYQktaTGJCREVPUXUzMnoyR0NXY21ieG9nX280Y0VGd1VCN3p5U29QWDZDeW50Z0paNjlKcURCVW1kY3ZLaEUwUnZIN2d2TzVDeGpDSXdGMkJfb1h4WlZ3?oc=5",
-     "ts": "2026-11-26T18:28:00Z",
-     "summary": ""
-    }
-   ],
-   "tags": [],
-   "score": 45,
-   "level": "PROBABLE",
-   "alerted": "",
-   "status": "new"
-  },
-  {
-   "id": "5cb6f7f5b1ec",
-   "title": "GTA VI release before Thanksgiving may disrupt holiday plans for fans",
-   "first_seen": "2026-11-26T18:40:50Z",
-   "updated": "2026-11-26T18:40:50Z",
-   "items": [
-    {
-     "id": "5cb6f7f5b1ec",
-     "src": "gnews_en",
-     "src_name": "Google News EN",
-     "outlet": "Crypto Briefing",
-     "group": "media",
-     "weight": 50,
-     "alert": true,
-     "title": "GTA VI release before Thanksgiving may disrupt holiday plans for fans",
-     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQd2J6ZVhQXzk1cEFoeGVodHpYQWhrYkhYMFdjMVlOeEk5bFpPSWFURmNnVktNVkNuN0tyLVBBbFdCZkZ4U3JVa2ktalNfY2N4dktmQ05wSGJaajNwa2p6d3M0QzZNSXZna2VNN0tKbGpIUTUwMGoxVFBmWU0wSzBWSVNYc0JBMDFSN0VUcnNLVTJaeUo1MThVREtlSTVhUQ?oc=5",
-     "ts": "2026-11-26T18:33:40Z",
-     "summary": ""
-    }
-   ],
-   "tags": [],
-   "score": 50,
-   "level": "PROBABLE",
-   "alerted": "",
-   "status": "new"
-  },
-  {
-   "id": "4729c2fb75ee",
-   "title": "GTA 6 Has Multiple Endings, and Your Choices Can Change Jason and Lucia's Fate",
-   "first_seen": "2026-11-26T18:40:50Z",
-   "updated": "2026-11-26T18:40:50Z",
-   "items": [
-    {
-     "id": "4729c2fb75ee",
-     "src": "gnews_en",
-     "src_name": "Google News EN",
-     "outlet": "ThePCEnthusiast",
-     "group": "media",
-     "weight": 50,
-     "alert": true,
-     "title": "GTA 6 Has Multiple Endings, and Your Choices Can Change Jason and Lucia's Fate",
-     "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9KMUR0Y0tPamdMTnljWVN3djlPczM4RWhLb1RxYlJQbS1DVU5yc1kxcHlpaG9LRldqeTYtMFQ1TjNqTjJuSjN5d052bkI1emtqcmhJdmlvbkhGRzNDV0hQbnJ3?oc=5",
-     "ts": "2026-11-26T18:39:33Z",
-     "summary": ""
-    }
-   ],
-   "tags": [],
-   "score": 50,
-   "level": "PROBABLE",
-   "alerted": "",
-   "status": "new"
   }
  ],
  "meta": {
   "started": "2026-10-14T06:27:48Z",
-  "last_run": "2026-12-03T18:31:13Z",
+  "last_run": "2026-12-03T18:40:55Z",
   "last_log": [
    "rockstar_site: 0/13",
    "gnews_en: 95/100",
