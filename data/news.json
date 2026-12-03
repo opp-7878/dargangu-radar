@@ -4,7 +4,7 @@
    "id": "e2c0ffa014b1",
    "title": "Dev behind unofficial GTA 6 PC port allegedly arrested over $600,000 Claude AI exploit",
    "first_seen": "2026-12-03T02:40:48Z",
-   "updated": "2026-12-03T14:20:50Z",
+   "updated": "2026-12-03T14:31:05Z",
    "items": [
     {
      "id": "e2c0ffa014b1",
@@ -317,6 +317,19 @@
      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOcUhVNGJWVmJpbjNoaGFuaHdsOHhGVVJKWmFJT05USHdyeTlocGdKYzQxRE1yLTJ6Q3dMMVl0bWxGa25ZMWV0elBYcmlxOHJUTVY4OXM0LTl1anRtN3IyMFM0MmloZ0NoUUpXeE9vN2tvY3d5ODhCRWxvWnhDOVdRRzVPU2dVZ2wtWEloY3U2MjRPdG5pQlNBRXZWNnJiTHpyNWRMQ29Xa2RHRTZld25OTg?oc=5",
      "ts": "2026-12-03T14:03:27Z",
      "summary": ""
+    },
+    {
+     "id": "7d1bd1f7e0eb",
+     "src": "gnews_ru",
+     "src_name": "Google News RU",
+     "outlet": "Wylsacom",
+     "group": "media_ru",
+     "weight": 40,
+     "alert": true,
+     "title": "Автора порта GTA VI для ПК арестовали, но не из-за Rockstar",
+     "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQelZ4MGZnUmRDcWxTel9TOHFvX1VYbWxzQTA2bk1KREZUZEVaWU15WmNoVXZzaklDMnZKbFAzNWFpWWZ1TGxjZS1rTEZLZGtMSVpEU1VwVmFTWU0tVXU4RGJuT1I4bEJuVkg2X25HM1dEWlNQd0tlc1B5UzIxS1NZNW03a1M?oc=5",
+     "ts": "2026-12-03T13:40:10Z",
+     "summary": ""
     }
    ],
    "tags": [
@@ -329,6 +342,297 @@
    "score": 100,
    "level": "PROBABLE",
    "alerted": "dup",
+   "status": "new"
+  },
+  {
+   "id": "25d681f76737",
+   "title": "GTA 6 tops Japan’s physical charts for the second week in a row, as Switch 2 replaces PS5 in the hardware chart",
+   "first_seen": "2026-12-03T14:01:23Z",
+   "updated": "2026-12-03T14:31:05Z",
+   "items": [
+    {
+     "id": "25d681f76737",
+     "src": "vgc",
+     "src_name": "VGC",
+     "outlet": "",
+     "group": "media",
+     "weight": 70,
+     "alert": true,
+     "title": "GTA 6 tops Japan’s physical charts for the second week in a row, as Switch 2 replaces PS5 in the hardware chart",
+     "url": "https://www.videogameschronicle.com/news/gta-6-tops-japans-physical-charts-for-the-second-week-in-a-row-as-switch-2-replaces-ps5-in-the-hardware-chart/",
+     "ts": "2026-12-03T13:51:59Z",
+     "summary": "Rockstar's game has sold nearly physical 250,000 copies in Japan"
+    },
+    {
+     "id": "e3affbe2b84c",
+     "src": "gnews_en",
+     "src_name": "Google News EN",
+     "outlet": "Video Games Chronicle",
+     "group": "media",
+     "weight": 70,
+     "alert": true,
+     "title": "GTA 6 tops Japan’s physical charts for the second week in a row, as Switch 2 replaces PS5 in the hardware chart",
+     "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQbVMtTEZtb0xuTDBRX2d1MHNmdEtxNk1ld2VhNHNkUlVlRTY4ckNObGE3VkQ3ajltaXpRY2pCX21GZDkzeElBQUhTUGlKNUtqbE9KcVJVU0gtY0FGeGxnOFFoYXBtM0NvelJDUE5pLWFseGhSVGxPZkRPcDBQd3h6QkJOVEE5ekhtdDRxb1RrS3QxampFdUdMT21iNnhIakFxZ3Fodm9Ocl9qaEN6bXFZblMxMUN6cEozMVhabmtBQ0hwM3FWWUtCT2Z1QVUydEJfUWNrVE4xWmNMa1pDdFJBMU1PMWROdw?oc=5",
+     "ts": "2026-12-03T13:51:59Z",
+     "summary": ""
+    }
+   ],
+   "tags": [],
+   "score": 78,
+   "level": "PROBABLE",
+   "alerted": "yellow",
+   "status": "new",
+   "ai": {
+    "title_ru": "GTA 6 снова №1 в Японии: 250 тысяч копий за две недели",
+    "summary": "По данным VGC, GTA 6 вторую неделю подряд возглавляет физические чарты продаж в Японии. Игра продала около 250 тысяч физических копий, а в чарте железа PS5 уступила место Switch 2.",
+    "idea": "Короткая нарезка: японские чарты, цифра 250k, реакция зрителей. Показываем, что GTA 6 — главный релиз сезона даже на рынке, где обычно доминируют Nintendo и Sony.",
+    "hook": "GTA 6 снова на вершине в Японии — 250 тысяч коробок за две недели.",
+    "stars": 4,
+    "scale": 5,
+    "model": "GigaChat-3-Ultra",
+    "at": "2026-12-03T14:01:27Z"
+   },
+   "msg_id": 2912
+  },
+  {
+   "id": "2aedad50b7c7",
+   "title": "Sensor Tower: People playing games other than GTA 6 dropped 38% on PlayStation and 25% on Xbox 11 days following launch",
+   "first_seen": "2026-12-03T13:10:51Z",
+   "updated": "2026-12-03T14:31:05Z",
+   "items": [
+    {
+     "id": "2aedad50b7c7",
+     "src": "gnews_en",
+     "src_name": "Google News EN",
+     "outlet": "GamesIndustry.biz",
+     "group": "media",
+     "weight": 50,
+     "alert": true,
+     "title": "Sensor Tower: People playing games other than GTA 6 dropped 38% on PlayStation and 25% on Xbox 11 days following launch",
+     "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQMkZmRzI2TFh1bVRyNjZ5MjBBVkloYUpILWtWTUIxRXlaT1dlUHpyVldYYkIxVGp2QXJvZ1ZXcXVJMkRhaXpaeXNEOTFDWXFvV09jNERiNk5QZG5QcG5CY3FPYU1vcU5QRXRmY0U5c2dLV0Y5SGlONFZ4eEloWlIyZU9tN3FYcWNFdlpJVGFyZUQ4QTd0SWM1UWZFWFJnVmdIcFBpZl9WSTZqZWgwRUFwY2UtUmNoZmMzeGx4WElOQUp0VDdReXBkZk1kNUdYUzBPYWpmekY2T1FjOFo4Wnhj?oc=5",
+     "ts": "2026-12-03T13:05:30Z",
+     "summary": ""
+    },
+    {
+     "id": "8e8a3c19f4e2",
+     "src": "gnews_en",
+     "src_name": "Google News EN",
+     "outlet": "GameDev.net",
+     "group": "media",
+     "weight": 50,
+     "alert": true,
+     "title": "Sensor Tower: People playing games other than GTA 6 dropped …",
+     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNb2VMOWI4c1dUTjhTQzVIMHlWdC11MkQwMGQ4Y0JzZk9rX3l5bklpMHUtZkJFcnMwUVZPZUJuN2FBWGVucHhYMDVYY0Q4a3VMakp1b0RqRjFGbWlKcDYzTnczazlJeUlyUE80ZEE4OWxZMllvbEZKR2ItNWN4XzNZMC1ldkVyVjBXc0pTNjlrdVl1VHBuR0luZU1ZSTJSbm9uYUQ3RjBKXzVkekE?oc=5",
+     "ts": "2026-12-03T13:30:00Z",
+     "summary": ""
+    }
+   ],
+   "tags": [],
+   "score": 58,
+   "level": "PROBABLE",
+   "alerted": "yellow",
+   "status": "new",
+   "ai": {
+    "title_ru": "GTA 6 вышла — другие игры потеряли игроков: −38% на PS, −25% на Xbox",
+    "summary": "По данным Sensor Tower, после запуска GTA 6 число игроков в другие игры упало на 38% на PlayStation и на 25% на Xbox за 11 дней. Об этом сообщает GamesIndustry.biz со ссылкой на Sensor Tower.",
+    "idea": "Короткая нарезка: пустые лобби популярных игр и переполненные сессии GTA 6 с цифрами падения. Зрителю интересно увидеть, как одна игра «выключила» онлайн других тайтлов.",
+    "hook": "GTA 6 вышла — и онлайн других игр рухнул. Смотрите цифры.",
+    "stars": 4,
+    "scale": 5,
+    "model": "GigaChat-3-Ultra",
+    "at": "2026-12-03T14:31:16Z"
+   },
+   "msg_id": 2916
+  },
+  {
+   "id": "b9ae91a3c163",
+   "title": "'GTA 6 Online' rumors say you'll need to complete the game to play. Don't believe them.",
+   "first_seen": "2026-12-03T02:20:44Z",
+   "updated": "2026-12-03T14:31:05Z",
+   "items": [
+    {
+     "id": "b9ae91a3c163",
+     "src": "gnews_en",
+     "src_name": "Google News EN",
+     "outlet": "Mashable",
+     "group": "media",
+     "weight": 50,
+     "alert": true,
+     "title": "'GTA 6 Online' rumors say you'll need to complete the game to play. Don't believe them.",
+     "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE84TTJ4ckNQdnpFeWthTmhZSVZCdklzSUxPcjYzMXBRSG1pdkNOUDdQR2hIMXdlNTBhdFEtWlF3cjlKb2xidFhVaE1wTXQ4UUVBYy1xclNQcTR2XzFhSTVCMklBMVUtblhaUGd1ampVbTBEOElqdjRB?oc=5",
+     "ts": "2026-12-02T23:47:53Z",
+     "summary": ""
+    },
+    {
+     "id": "18f882db76a4",
+     "src": "gnews_en",
+     "src_name": "Google News EN",
+     "outlet": "MARCA",
+     "group": "media",
+     "weight": 50,
+     "alert": true,
+     "title": "GTA 6 Online could arrive sooner than expected, and these rumors point to major new features",
+     "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQNG8ydDRCMld0Y3FlMk9qalllV0Rqc3VOTURYMTFUd2xDcDkyb0dUNEJZN3pxMmI3RjN1MXNpMGFkUUNWbHZtanowQktUSjgtYldhZ1N4dXRjbmxWYS1mN1RncTJ3amRWWE5oSVRKLWFrUjFveGtzOUFFcHJPYjkyWTZheEJHWlUzNlFBNDBaMWEzR3czLW11czE5NDd1eHU2Vkc5MmZDQ08zMXktZlFBUXhZMzJwcHRYdklFTXJ5OXNkSmpVbXRLVGlFTDAtV1lPTU0xS0VraUE5NW5IUy1WNldmazLSAeQBQVVfeXFMT2hEMUdDUkNsOG5hMmthX3E4S0VVT2JUbjFxRXJkRW5IRVMzV1I0TVN1ajhpTi1yaWZUU05qN04zZHlaX3NZTU1PX0hwOU5BbzZsYzhZR2pRMTMxZEF3Nll4cm5mY25YX0dicF9YTi00U0hLMkljVGlMTFFTb21UWTJMdFdzSXJhdEpLNG1qd3VOODhmNU5zOXZzTG92QzFfWUdNeFdubUFwVmVQb0ZnTkhPNFJ0dy14STMxVkdyNXVfZUJBZVV4R04ySXdZd1M0VlJGSEZhZ1RJTFB3VGxwbTlUTTJ4?oc=5",
+     "ts": "2026-12-03T14:26:30Z",
+     "summary": ""
+    }
+   ],
+   "tags": [
+    "Online"
+   ],
+   "score": 73,
+   "level": "PROBABLE",
+   "alerted": "yellow",
+   "status": "new",
+   "ai": {
+    "title_ru": "❗️Слух: для GTA 6 Online нужно пройти сюжет? Разбираемся",
+    "summary": "По данным Mashable, в сети ходят слухи, что для доступа к GTA 6 Online якобы нужно пройти сюжет. Издание отмечает, что это неправда и советует не верить этим сообщениям.",
+    "idea": "Коротко разобрать слух и успокоить игроков: доступ к онлайну не заблокируют сюжетом. Формат «миф vs факт» с быстрым выводом.",
+    "hook": "Говорят, GTA 6 Online откроется только после сюжета? Проверяем.",
+    "stars": 3,
+    "scale": 5,
+    "model": "GigaChat-3-Ultra",
+    "at": "2026-12-03T02:20:47Z"
+   },
+   "msg_id": 2874
+  },
+  {
+   "id": "7336822f6263",
+   "title": "Игрок прошёл полный Ironman в GTA 6 и потратил на триатлон больше 12 часов",
+   "first_seen": "2026-12-03T14:31:05Z",
+   "updated": "2026-12-03T14:31:05Z",
+   "items": [
+    {
+     "id": "7336822f6263",
+     "src": "gnews_ru",
+     "src_name": "Google News RU",
+     "outlet": "Shazoo",
+     "group": "media_ru",
+     "weight": 50,
+     "alert": true,
+     "title": "Игрок прошёл полный Ironman в GTA 6 и потратил на триатлон больше 12 часов",
+     "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxONmhORFdSS3l1ZlBQTjM4N1JnXy11M3lPWV9QdE9zT3Fhb2piRmFZemhYRlJ4dXQzYXZYREJ3QWVoVEVQRUd2ODk4dFFWZHo2WHRONF9Sc3hlNkJQVjV1dU83LUk4RC1EVFpVdzNjempVTlVqT0dmaTU4c3A5cVpLeHpNMmtUckJCZ3QtMEFsbFNoVjhwWG1YMkRkZ0RfNXp0S2lfSUVIT1NJMGZ6SUE?oc=5",
+     "ts": "2026-12-03T14:20:00Z",
+     "summary": ""
+    }
+   ],
+   "tags": [],
+   "score": 50,
+   "level": "PROBABLE",
+   "alerted": "",
+   "status": "new"
+  },
+  {
+   "id": "387e7a6603fc",
+   "title": "How to Get Hurricanes, Thunderstorms & Rain in GTA 6—All Weather Conditions, Explained",
+   "first_seen": "2026-12-03T14:31:05Z",
+   "updated": "2026-12-03T14:31:05Z",
+   "items": [
+    {
+     "id": "387e7a6603fc",
+     "src": "gnews_en",
+     "src_name": "Google News EN",
+     "outlet": "Insider Gaming",
+     "group": "media",
+     "weight": 65,
+     "alert": true,
+     "title": "How to Get Hurricanes, Thunderstorms & Rain in GTA 6—All Weather Conditions, Explained",
+     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9hY1NaYXF0QzN6bUE2NldTS1RUS0FPV0M0RDB2VEV5Ui1iS3FYdjVlSlhMdFRqSHNIWmQ0dGswTWlhN29nXzRvdmx2bklwdmFVLVNyU3J0UjB6cVdoTHdDVVFpV0RtR2FNMUE?oc=5",
+     "ts": "2026-12-03T14:20:08Z",
+     "summary": ""
+    },
+    {
+     "id": "0e19a6bcdc00",
+     "src": "insider_gaming",
+     "src_name": "Insider Gaming (Tom Henderson)",
+     "outlet": "",
+     "group": "insider",
+     "weight": 65,
+     "alert": true,
+     "title": "How to Get Hurricanes, Thunderstorms & Rain in GTA 6—All Weather Conditions, Explained",
+     "url": "https://insider-gaming.com/hurricanes-thunderstorms-gta-6/",
+     "ts": "2026-12-03T14:20:08Z",
+     "summary": "Inclement weather conditions are very possible in GTA 6, but seeing the game's thunderstorms and hurricanes can be a struggle. The post How to Get Hurricanes, Thunderstorms & Rain in GTA 6—All Weather Conditions, Explained appeared first on Insider Gaming ."
+    }
+   ],
+   "tags": [],
+   "score": 73,
+   "level": "PROBABLE",
+   "alerted": "yellow",
+   "status": "new",
+   "ai": {
+    "title_ru": "Как поймать ураган и грозу в GTA 6: советы",
+    "summary": "По данным Insider Gaming, в GTA 6 возможны ураганы, грозы и дождь, но увидеть их бывает непросто. Том Хендерсон объясняет, как устроены погодные условия и что влияет на их появление.",
+    "idea": "Короткая инструкция: когда и где ловить ураганы и грозы в GTA 6. Зрителю важно, чтобы не ждать часами и быстро снять зрелищный геймплей.",
+    "hook": "Хочешь ураган в GTA 6? Вот когда и где его поймать.",
+    "stars": 3,
+    "scale": 5,
+    "model": "GigaChat-3-Ultra",
+    "at": "2026-12-03T14:31:09Z"
+   },
+   "msg_id": 2914
+  },
+  {
+   "id": "c0fdd8a15984",
+   "title": "A Look At A Terrifying Third ‘GTA 6’ Protagonist Who Got Cut",
+   "first_seen": "2026-12-03T14:31:05Z",
+   "updated": "2026-12-03T14:31:05Z",
+   "items": [
+    {
+     "id": "c0fdd8a15984",
+     "src": "gnews_en",
+     "src_name": "Google News EN",
+     "outlet": "Forbes",
+     "group": "media",
+     "weight": 60,
+     "alert": true,
+     "title": "A Look At A Terrifying Third ‘GTA 6’ Protagonist Who Got Cut",
+     "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOeF9FaGpyLTdRVGF1a1JBMEhDMHoybHhHOTVVVkdaZTNsRXpTdHRwR011ZkNIUDAzeXo4OUxWbW5IM3RZZFU0eVJjeXZ5X1F2V3BYVWR3amhBR3BNUkdlZWp0NzlZeVhkaGxwdkJEZW1SM3V4dmxrX3N5X3RacXF5YTMzV09icU1IYVNiRUhZZDhIbUpkc2RoaU9UZ056d1NhVS1RSFg2M1ZLZFRRanc?oc=5",
+     "ts": "2026-12-03T14:20:11Z",
+     "summary": ""
+    }
+   ],
+   "tags": [],
+   "score": 60,
+   "level": "PROBABLE",
+   "alerted": "yellow",
+   "status": "new",
+   "ai": {
+    "title_ru": "В GTA 6 вырезали третьего героя? Что известно",
+    "summary": "Forbes пишет о вырезанном третьем протагонисте GTA 6. По данным издания, персонаж был в разработке, но не попал в финальную игру.",
+    "idea": "Короткий разбор: кто мог быть третьим героем и почему его вырезали. Зрителю интересно из-за тайны и возможных сюжетных линий.",
+    "hook": "Третий герой GTA 6 существовал — и его вырезали. Вот что известно.",
+    "stars": 3,
+    "scale": 5,
+    "model": "GigaChat-3-Ultra",
+    "at": "2026-12-03T14:31:13Z"
+   },
+   "msg_id": 2915
+  },
+  {
+   "id": "4dd180b45031",
+   "title": "GTA 6 Team Learned How to “Make Money Matter Again” From Red Dead Redemption 2",
+   "first_seen": "2026-12-03T14:31:05Z",
+   "updated": "2026-12-03T14:31:05Z",
+   "items": [
+    {
+     "id": "4dd180b45031",
+     "src": "gnews_en",
+     "src_name": "Google News EN",
+     "outlet": "GamingBolt",
+     "group": "media",
+     "weight": 50,
+     "alert": true,
+     "title": "GTA 6 Team Learned How to “Make Money Matter Again” From Red Dead Redemption 2",
+     "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOcVhNaGlsR2ZOeHRFbTN5OXNfUWpIUTlidkt1Q0Zwb0k3V1RhV3JwcXpvMk1wUl9wZHpLdW1hNUx6MHl5ZlphdVBsbTVyNmdsOVotNmJUMWRGZGxVZUZKSUNWSEpmQWdzN3hMNTBxR2xQMTJWZktDemxENTFDV2Zoc1VRbnljQVl6Ylp6OFRyTXJ0dWdDcGpCM3B5TU5vcFJp?oc=5",
+     "ts": "2026-12-03T14:28:54Z",
+     "summary": ""
+    }
+   ],
+   "tags": [],
+   "score": 50,
+   "level": "PROBABLE",
+   "alerted": "",
    "status": "new"
   },
   {
@@ -1060,43 +1364,6 @@
    "level": "PROBABLE",
    "alerted": "",
    "status": "new"
-  },
-  {
-   "id": "25d681f76737",
-   "title": "GTA 6 tops Japan’s physical charts for the second week in a row, as Switch 2 replaces PS5 in the hardware chart",
-   "first_seen": "2026-12-03T14:01:23Z",
-   "updated": "2026-12-03T14:01:23Z",
-   "items": [
-    {
-     "id": "25d681f76737",
-     "src": "vgc",
-     "src_name": "VGC",
-     "outlet": "",
-     "group": "media",
-     "weight": 70,
-     "alert": true,
-     "title": "GTA 6 tops Japan’s physical charts for the second week in a row, as Switch 2 replaces PS5 in the hardware chart",
-     "url": "https://www.videogameschronicle.com/news/gta-6-tops-japans-physical-charts-for-the-second-week-in-a-row-as-switch-2-replaces-ps5-in-the-hardware-chart/",
-     "ts": "2026-12-03T13:51:59Z",
-     "summary": "Rockstar's game has sold nearly physical 250,000 copies in Japan"
-    }
-   ],
-   "tags": [],
-   "score": 70,
-   "level": "PROBABLE",
-   "alerted": "yellow",
-   "status": "new",
-   "ai": {
-    "title_ru": "GTA 6 снова №1 в Японии: 250 тысяч копий за две недели",
-    "summary": "По данным VGC, GTA 6 вторую неделю подряд возглавляет физические чарты продаж в Японии. Игра продала около 250 тысяч физических копий, а в чарте железа PS5 уступила место Switch 2.",
-    "idea": "Короткая нарезка: японские чарты, цифра 250k, реакция зрителей. Показываем, что GTA 6 — главный релиз сезона даже на рынке, где обычно доминируют Nintendo и Sony.",
-    "hook": "GTA 6 снова на вершине в Японии — 250 тысяч коробок за две недели.",
-    "stars": 4,
-    "scale": 5,
-    "model": "GigaChat-3-Ultra",
-    "at": "2026-12-03T14:01:27Z"
-   },
-   "msg_id": 2912
   },
   {
    "id": "8c0a83a60209",
@@ -2365,32 +2632,6 @@
    ],
    "tags": [],
    "score": 45,
-   "level": "PROBABLE",
-   "alerted": "",
-   "status": "new"
-  },
-  {
-   "id": "2aedad50b7c7",
-   "title": "Sensor Tower: People playing games other than GTA 6 dropped 38% on PlayStation and 25% on Xbox 11 days following launch",
-   "first_seen": "2026-12-03T13:10:51Z",
-   "updated": "2026-12-03T13:10:51Z",
-   "items": [
-    {
-     "id": "2aedad50b7c7",
-     "src": "gnews_en",
-     "src_name": "Google News EN",
-     "outlet": "GamesIndustry.biz",
-     "group": "media",
-     "weight": 50,
-     "alert": true,
-     "title": "Sensor Tower: People playing games other than GTA 6 dropped 38% on PlayStation and 25% on Xbox 11 days following launch",
-     "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQMkZmRzI2TFh1bVRyNjZ5MjBBVkloYUpILWtWTUIxRXlaT1dlUHpyVldYYkIxVGp2QXJvZ1ZXcXVJMkRhaXpaeXNEOTFDWXFvV09jNERiNk5QZG5QcG5CY3FPYU1vcU5QRXRmY0U5c2dLV0Y5SGlONFZ4eEloWlIyZU9tN3FYcWNFdlpJVGFyZUQ4QTd0SWM1UWZFWFJnVmdIcFBpZl9WSTZqZWgwRUFwY2UtUmNoZmMzeGx4WElOQUp0VDdReXBkZk1kNUdYUzBPYWpmekY2T1FjOFo4Wnhj?oc=5",
-     "ts": "2026-12-03T13:05:30Z",
-     "summary": ""
-    }
-   ],
-   "tags": [],
-   "score": 50,
    "level": "PROBABLE",
    "alerted": "",
    "status": "new"
@@ -9146,45 +9387,6 @@
    "level": "PROBABLE",
    "alerted": "",
    "status": "new"
-  },
-  {
-   "id": "b9ae91a3c163",
-   "title": "'GTA 6 Online' rumors say you'll need to complete the game to play. Don't believe them.",
-   "first_seen": "2026-12-03T02:20:44Z",
-   "updated": "2026-12-03T02:20:44Z",
-   "items": [
-    {
-     "id": "b9ae91a3c163",
-     "src": "gnews_en",
-     "src_name": "Google News EN",
-     "outlet": "Mashable",
-     "group": "media",
-     "weight": 50,
-     "alert": true,
-     "title": "'GTA 6 Online' rumors say you'll need to complete the game to play. Don't believe them.",
-     "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE84TTJ4ckNQdnpFeWthTmhZSVZCdklzSUxPcjYzMXBRSG1pdkNOUDdQR2hIMXdlNTBhdFEtWlF3cjlKb2xidFhVaE1wTXQ4UUVBYy1xclNQcTR2XzFhSTVCMklBMVUtblhaUGd1ampVbTBEOElqdjRB?oc=5",
-     "ts": "2026-12-02T23:47:53Z",
-     "summary": ""
-    }
-   ],
-   "tags": [
-    "Online"
-   ],
-   "score": 65,
-   "level": "PROBABLE",
-   "alerted": "yellow",
-   "status": "new",
-   "ai": {
-    "title_ru": "❗️Слух: для GTA 6 Online нужно пройти сюжет? Разбираемся",
-    "summary": "По данным Mashable, в сети ходят слухи, что для доступа к GTA 6 Online якобы нужно пройти сюжет. Издание отмечает, что это неправда и советует не верить этим сообщениям.",
-    "idea": "Коротко разобрать слух и успокоить игроков: доступ к онлайну не заблокируют сюжетом. Формат «миф vs факт» с быстрым выводом.",
-    "hook": "Говорят, GTA 6 Online откроется только после сюжета? Проверяем.",
-    "stars": 3,
-    "scale": 5,
-    "model": "GigaChat-3-Ultra",
-    "at": "2026-12-03T02:20:47Z"
-   },
-   "msg_id": 2874
   },
   {
    "id": "1ba4f2bb7807",
@@ -112705,173 +112907,19 @@
     "model": "GigaChat-3-Ultra",
     "at": "2026-11-26T14:40:55Z"
    }
-  },
-  {
-   "id": "88757ddc8c80",
-   "title": "GTA 6's Cartel Heist Might Be Rockstar's Best Ever Mission, But Only If You Do It Badly",
-   "first_seen": "2026-11-26T13:41:12Z",
-   "updated": "2026-11-26T14:30:58Z",
-   "items": [
-    {
-     "id": "88757ddc8c80",
-     "src": "gnews_en",
-     "src_name": "Google News EN",
-     "outlet": "IGN",
-     "group": "media",
-     "weight": 70,
-     "alert": true,
-     "title": "GTA 6's Cartel Heist Might Be Rockstar's Best Ever Mission, But Only If You Do It Badly",
-     "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPeVRaMWtWSE1TV1hFdWVRa0Y4clB6Uk1Remt6WUc1Z1FBN2Z2Ul9HaDJnaEtKX01pRXFlVDBMZnFWSWdraXVSblpQZzBDVmhIR2JNbEZrYWI1YlAwSlRTM0wzdmtmX1R0QkR2WFdkZWpjVkcyemlVYm1FdWwzUXRlTl8xcUxsME9YSU9Rd0NCUWx2YWFUQUItNkxldEVoUjlwcHZtRXZYY1g?oc=5",
-     "ts": "2026-11-26T13:30:00Z",
-     "summary": ""
-    },
-    {
-     "id": "7ce4df26dbe8",
-     "src": "gnews_en",
-     "src_name": "Google News EN",
-     "outlet": "IGN Nordic",
-     "group": "media",
-     "weight": 50,
-     "alert": true,
-     "title": "GTA 6's Cartel Heist Might Be Rockstar's Best Ever Mission, But Only If You Do It Badly",
-     "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQNXRtelAzM3VhWldlOHlfRDlVOEw4ci1xUXlsaU8xUWhZUld2S2ZMNkIwbEN2OEwyZ25US3hSYjdUWVh2ZFBHTE94TU5CZjBhNW9UZ0IzWXVxbWJWS1JDbUUzVzA1aTlZckR6SUNFMnU5ZnN4QjZuQUY1MG5feWtQRWo5N0pVaHlkYWpZZWswYk9wY0pEZ09mSGJCSTFNaEF1b3hMdnoySTI5ZTd3TDcyTm9KT2daajBma29aZmg2bEpXeGlxY2RPOW1NQ0lOeGs?oc=5",
-     "ts": "2026-11-26T13:45:10Z",
-     "summary": ""
-    },
-    {
-     "id": "08dbc2a92878",
-     "src": "gnews_en",
-     "src_name": "Google News EN",
-     "outlet": "IGN Southeast Asia",
-     "group": "media",
-     "weight": 50,
-     "alert": true,
-     "title": "GTA 6's Cartel Heist Might Be Rockstar's Best Ever Mission, But Only If You Do It Badly",
-     "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNVVhRVFhfaFJvU3RGUWFVbURqWjQtS1dxZWtvemZrRExSaEdlRllMRFlzU0laM2Z0T2pfMktDUnB5R1lOQXhRZy1YR0RoNmtjY1ZSZXZRTmFmM3ljX2ZXcEhfM25QeVowX011dmxGVDdaZTJlYjlTRVUxZWR5Yk80T0xYT1JvM0lkQXhHSHo0UzhxbWxvbHJTQjRXRHYySlVGNGtkZTh2dV9QZUtveUs5RFJDMEc3UVVkUTU2YnZXRGhkdF9Tem5tNklSZFQ3X0FpWHpuTjJGU0Z0OXo0U2c?oc=5",
-     "ts": "2026-11-26T14:03:24Z",
-     "summary": ""
-    },
-    {
-     "id": "fcdce892cdd8",
-     "src": "ign",
-     "src_name": "IGN",
-     "outlet": "",
-     "group": "media",
-     "weight": 70,
-     "alert": true,
-     "title": "GTA 6's Cartel Heist Might Be Rockstar's Best Ever Mission, But Only If You Do It Badly",
-     "url": "https://www.ign.com/articles/gta-6s-cartel-heist-might-be-rockstars-best-ever-mission-chapter-3-explained",
-     "ts": "2026-11-26T13:30:00Z",
-     "summary": "GTA 6's chapter three heist might be Rockstar's best ever mission, but only if you do it badly."
-    }
-   ],
-   "tags": [],
-   "score": 94,
-   "level": "PROBABLE",
-   "alerted": "yellow",
-   "status": "new",
-   "ai": {
-    "title_ru": "❗️Ограбление картеля в GTA 6: лучше всего, если всё пошло не так",
-    "summary": "По данным IGN, миссия ограбления картеля в GTA 6 может стать лучшей у Rockstar, если игрок провалит план. Издание отмечает, что хаотичный сценарий делает задание особенно зрелищным.",
-    "idea": "Показать, как «идеальный» план рушится и почему провал делает миссию зрелищнее. Зрителю будет интересно увидеть, как хаос превращает ограбление в лучшее задание.",
-    "hook": "Лучший момент GTA 6 — это когда ограбление идёт не по плану.",
-    "stars": 3,
-    "scale": 5,
-    "model": "GigaChat-3-Ultra",
-    "at": "2026-11-26T13:41:20Z"
-   },
-   "msg_id": 2340
-  },
-  {
-   "id": "b7859d239811",
-   "title": "Here's how to play GTA 6 without a PS5 or Xbox (or gift it) on the cheap!",
-   "first_seen": "2026-11-26T14:24:13Z",
-   "updated": "2026-11-26T14:24:13Z",
-   "items": [
-    {
-     "id": "b7859d239811",
-     "src": "gnews_en",
-     "src_name": "Google News EN",
-     "outlet": "Korben",
-     "group": "media",
-     "weight": 50,
-     "alert": true,
-     "title": "Here's how to play GTA 6 without a PS5 or Xbox (or gift it) on the cheap!",
-     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBTMXhGa3JfYzdyT3h5RnVNbTNPV3Z0cXc2b3VlOVI1Q282MWw3ck1QR0JZTnFlZWJoNGxMZk0xdWRwYkhNSXlPM1ZsQm56SEJmOF9QSXdzSHJ1VVpyU2g2T3BfUXRRenBlT3ZaQ1VB?oc=5",
-     "ts": "2026-11-26T12:52:23Z",
-     "summary": ""
-    }
-   ],
-   "tags": [],
-   "score": 50,
-   "level": "PROBABLE",
-   "alerted": "",
-   "status": "new"
-  },
-  {
-   "id": "dff3e4135d3d",
-   "title": "Что вырезали из GTA VI: разработчики поделились подробностями",
-   "first_seen": "2026-11-26T14:24:13Z",
-   "updated": "2026-11-26T14:24:13Z",
-   "items": [
-    {
-     "id": "dff3e4135d3d",
-     "src": "gnews_ru",
-     "src_name": "Google News RU",
-     "outlet": "Код.ру",
-     "group": "media_ru",
-     "weight": 40,
-     "alert": true,
-     "title": "Что вырезали из GTA VI: разработчики поделились подробностями",
-     "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBDVFJob2FHNW1SWkdYZFRJQXF5Y19SOFlqelJuS1E5b1R0NVZpM1pGdHg5Q0FISGtSU1BveGVfZEJRQW1XSUhzakllMnpjRmxxOHc?oc=5",
-     "ts": "2026-11-26T14:12:43Z",
-     "summary": ""
-    }
-   ],
-   "tags": [],
-   "score": 40,
-   "level": "PROBABLE",
-   "alerted": "",
-   "status": "new"
-  },
-  {
-   "id": "925cf7c5a49a",
-   "title": "GTA VI's McLaren Senna Lookalike Costs Nothing But A Fight With Armed Guards",
-   "first_seen": "2026-11-26T14:24:13Z",
-   "updated": "2026-11-26T14:24:13Z",
-   "items": [
-    {
-     "id": "925cf7c5a49a",
-     "src": "gnews_en",
-     "src_name": "Google News EN",
-     "outlet": "HotCars",
-     "group": "media",
-     "weight": 50,
-     "alert": true,
-     "title": "GTA VI's McLaren Senna Lookalike Costs Nothing But A Fight With Armed Guards",
-     "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1uRnJGbUxSQU0tSjhCTlhOMlUtUEloMHY1NHZMQ3FXcFVrMEhKZU9oZ1JuRXBPYjdwOGxkZFlUdUtERzZFZWdBWHVMS2JXcmEyclc3cmljbExPTDdDbmNrQzcxSHg0R05Uemg0a3dOT0IzdmEzQ3pvTHJ3VGtPMnc?oc=5",
-     "ts": "2026-11-26T14:15:14Z",
-     "summary": ""
-    }
-   ],
-   "tags": [],
-   "score": 50,
-   "level": "PROBABLE",
-   "alerted": "",
-   "status": "new"
   }
  ],
  "meta": {
   "started": "2026-10-14T06:27:48Z",
-  "last_run": "2026-12-03T14:20:50Z",
+  "last_run": "2026-12-03T14:31:16Z",
   "last_log": [
-   "rockstar_site: 0/18",
+   "rockstar_site: 0/19",
    "gnews_en: 96/100",
    "gnews_ru: 98/100",
    "gamesbeat: 1/10",
    "vgc: 7/10",
    "insider_gaming: 5/10",
-   "ign: 7/20",
+   "ign: 6/20",
    "eurogamer: 9/100",
    "dexerto_gta: 7/50",
    "rockstarintel: 10/10",
