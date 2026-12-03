@@ -1,6 +1,55 @@
 {
  "stories": [
   {
+   "id": "a7ab83f6ef34",
+   "title": "Violent suspects allegedly referenced Grand Theft Auto VI in separate incidents",
+   "first_seen": "2026-12-03T02:20:44Z",
+   "updated": "2026-12-03T02:50:45Z",
+   "items": [
+    {
+     "id": "a7ab83f6ef34",
+     "src": "gnews_en",
+     "src_name": "Google News EN",
+     "outlet": "NBC News",
+     "group": "media",
+     "weight": 50,
+     "alert": true,
+     "title": "Violent suspects allegedly referenced Grand Theft Auto VI in separate incidents",
+     "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOejZKcnNRLXpQZmM0LWRlMmxLVWNGbVQ5Qk1JbXFwZVhiTW9ZMDNxWlRoaWN5NUVabTdYWEpkOV9BaFl2MU03UzBsaThYSU1MUGVGQ2xsU05jY3FMa0VFQTVxcXJ2UWVCT2VGS0xhMktZVjBYWWV3ZjZtbEkwbk0zR1FLSHhVT0ZZZ1d4TVFCM3FWcDZYVk0wU1VrVXdYRXdBdzVBaXFnaUM4Nlo2QWxMQmtFZk1XUnRSY3JhbENrSQ?oc=5",
+     "ts": "2026-12-03T02:12:41Z",
+     "summary": ""
+    },
+    {
+     "id": "33add5c216d2",
+     "src": "gnews_en",
+     "src_name": "Google News EN",
+     "outlet": "Modern Ghana",
+     "group": "media",
+     "weight": 50,
+     "alert": true,
+     "title": "Violent suspects allegedly referenced Grand Theft Auto VI in separate incidents",
+     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5GYklJanZXb1lXVzhkV21CbmFhQlkxMklDVG45WmRDMDJxYWFudXR1OXJqSnZiczJOVTNNODBCOUNCWU1tcFFkeWp3dWlyWXBaaGhKVDljWmljSW1RZmhj0gFcQVVfeXFMT1RLSjRmVlZOOXVQUzFrMU8xSlc3S3dHM1RQSFc0QzAwcWpHbjc3T08wUDUtT3BfbVZSYkJIZW9ZSnFIUkNzVDQ5S0I0WGdjV1BEYVVFVzU2WGw5QjU?oc=5",
+     "ts": "2026-12-03T02:40:00Z",
+     "summary": ""
+    }
+   ],
+   "tags": [],
+   "score": 58,
+   "level": "PROBABLE",
+   "alerted": "low",
+   "status": "new",
+   "ai": {
+    "title_ru": "Преступники упоминали GTA 6: что пишут NBC и Modern Ghana",
+    "summary": "NBC News и Modern Ghana сообщили о двух отдельных инцидентах, где подозреваемые в насильственных преступлениях якобы ссылались на Grand Theft Auto VI. Rockstar и Take-Two ситуацию не комментировали.",
+    "idea": "Короткий разбор: что именно писали СМИ и где здесь грань между фактом и домыслами. Зрителю важно понять, что это не «гейт» по игре, а отдельные упоминания в криминальных сводках.",
+    "hook": "Два СМИ написали о GTA 6 в криминальных сводках — что известно на самом деле.",
+    "stars": 2,
+    "scale": 5,
+    "model": "GigaChat-3-Ultra",
+    "at": "2026-12-03T02:50:48Z"
+   }
+  },
+  {
    "id": "aa19c34d044b",
    "title": "GTA 6: где найти все золотые машины — полный гайд",
    "first_seen": "2026-12-02T12:20:48Z",
@@ -190,32 +239,6 @@
      "title": "'GTA 6' chapter 1 is so good that I'm afraid to move on to chapter 2",
      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQUERUaGJBUEpZWGpoa244OTJMTU1wdGRpUkFUYkktSzhBcUpVX1FRdEdtYmJRQkNwMjBySmpuV0VfNWY5TTZGdmpHUi1USjlVSWcxbm5NVFI3bXlYSmRzaXZnRHdXblIyajd4SUN0U0ktTU1hWTBZRFZCOW5jQ2p6bA?oc=5",
      "ts": "2026-12-03T00:09:47Z",
-     "summary": ""
-    }
-   ],
-   "tags": [],
-   "score": 50,
-   "level": "PROBABLE",
-   "alerted": "",
-   "status": "new"
-  },
-  {
-   "id": "a7ab83f6ef34",
-   "title": "Violent suspects allegedly referenced Grand Theft Auto VI in separate incidents",
-   "first_seen": "2026-12-03T02:20:44Z",
-   "updated": "2026-12-03T02:20:44Z",
-   "items": [
-    {
-     "id": "a7ab83f6ef34",
-     "src": "gnews_en",
-     "src_name": "Google News EN",
-     "outlet": "NBC News",
-     "group": "media",
-     "weight": 50,
-     "alert": true,
-     "title": "Violent suspects allegedly referenced Grand Theft Auto VI in separate incidents",
-     "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOejZKcnNRLXpQZmM0LWRlMmxLVWNGbVQ5Qk1JbXFwZVhiTW9ZMDNxWlRoaWN5NUVabTdYWEpkOV9BaFl2MU03UzBsaThYSU1MUGVGQ2xsU05jY3FMa0VFQTVxcXJ2UWVCT2VGS0xhMktZVjBYWWV3ZjZtbEkwbk0zR1FLSHhVT0ZZZ1d4TVFCM3FWcDZYVk0wU1VrVXdYRXdBdzVBaXFnaUM4Nlo2QWxMQmtFZk1XUnRSY3JhbENrSQ?oc=5",
-     "ts": "2026-12-03T02:12:41Z",
      "summary": ""
     }
    ],
@@ -115725,89 +115748,11 @@
    "level": "PROBABLE",
    "alerted": "",
    "status": "new"
-  },
-  {
-   "id": "b327f2858427",
-   "title": "Site lets gamers play GTA 6 for free, as alternative to PS5 or Xbox cloud gaming",
-   "first_seen": "2026-11-26T02:40:50Z",
-   "updated": "2026-11-26T02:40:50Z",
-   "items": [
-    {
-     "id": "b327f2858427",
-     "src": "gnews_en",
-     "src_name": "Google News EN",
-     "outlet": "Notebookcheck",
-     "group": "media",
-     "weight": 50,
-     "alert": true,
-     "title": "Site lets gamers play GTA 6 for free, as alternative to PS5 or Xbox cloud gaming",
-     "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOMzk2STI0Ujd4dkVXYU8xX3VtdzlvUFljdmpRUkR5bmd4SjNxRkdpZ09oYXNjQ09STWhRZFRWX1AzVmNIMzBPb2F2RWhmQzdwQ1lFZWpJVGczNGFadkhJazE1NGluMkdwSGdfNXRfbjI5ODA0ZnhSaEt6SDFfTlM0WDJQMm5SV3dfSjc0OVk5VEhEcmdneVJZaGJibGtJeGpWUzI0YVV0c3l6T040dHFGa1U3eGRfSVNDeFRYVjZPNFhSZw?oc=5",
-     "ts": "2026-11-26T02:26:00Z",
-     "summary": ""
-    }
-   ],
-   "tags": [],
-   "score": 50,
-   "level": "PROBABLE",
-   "alerted": "",
-   "status": "new"
-  },
-  {
-   "id": "b8a65a700911",
-   "title": "«Вырезанный» контент GTA 6 включает теннис, посещение кинотеатров, декорирование дома и не только",
-   "first_seen": "2026-11-26T02:40:50Z",
-   "updated": "2026-11-26T02:40:50Z",
-   "items": [
-    {
-     "id": "b8a65a700911",
-     "src": "gnews_ru",
-     "src_name": "Google News RU",
-     "outlet": "Igromania.ru",
-     "group": "media_ru",
-     "weight": 40,
-     "alert": true,
-     "title": "«Вырезанный» контент GTA 6 включает теннис, посещение кинотеатров, декорирование дома и не только",
-     "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQZDZjMVBPcGNVc3Brc2FDYkV5d082azdVOFozN3BkWjUyOHVZV2p2WmNHbHY1eEN1Rm9DaVdQVUo5ZjZFYjVsWGN2akRlZEFrbHltZzg2alhFMUZHbmxGWUl2Vnp2YlZMZWpxa3RzRWFVX2tTTGo2eGNSUnBwU2hOcTNKang4ZVc3dTktM1FyWkdwMERGN0FrWnVyMzFOTE1aNmFLc2o4Q0NPSllXcWNoV2VzakNwMVN5YWFycVo0UUlCaVZzZmpuQjIyeVBoTXJ5eVE?oc=5",
-     "ts": "2026-11-26T02:30:15Z",
-     "summary": ""
-    }
-   ],
-   "tags": [],
-   "score": 40,
-   "level": "PROBABLE",
-   "alerted": "",
-   "status": "new"
-  },
-  {
-   "id": "5aac7a5c173a",
-   "title": "GTA 6’s Lucia Writer Quit X. The Abuse Then Hit Another Woman With Her Name",
-   "first_seen": "2026-11-26T02:40:50Z",
-   "updated": "2026-11-26T02:40:50Z",
-   "items": [
-    {
-     "id": "5aac7a5c173a",
-     "src": "gnews_en",
-     "src_name": "Google News EN",
-     "outlet": "MotorBiscuit",
-     "group": "media",
-     "weight": 50,
-     "alert": true,
-     "title": "GTA 6’s Lucia Writer Quit X. The Abuse Then Hit Another Woman With Her Name",
-     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNcl9aTEVEWmYxTW1YNkpmN0ZTSjJKVDNRd2FmMk1PbUx5MTQ2YWdkYzk3OUpUZGJSVDhSTnE1bzF6Q05BY1ZBZVNTc3FKUHlpRExHWTJ4bUdyRXVFWmJfQ3B6NTZuNGkwajFOVHBpcXF3TmZWNEJxcTE2SEYyZFJDR3Nmd1RpeDhYWDJ3QjljYjNTTGhXN0lkLUhkN3dCbEUxMDRKeDhB?oc=5",
-     "ts": "2026-11-26T02:31:08Z",
-     "summary": ""
-    }
-   ],
-   "tags": [],
-   "score": 50,
-   "level": "PROBABLE",
-   "alerted": "",
-   "status": "new"
   }
  ],
  "meta": {
   "started": "2026-10-14T06:27:48Z",
-  "last_run": "2026-12-03T02:40:48Z",
+  "last_run": "2026-12-03T02:50:49Z",
   "last_log": [
    "rockstar_site: 0/20",
    "gnews_en: 98/100",
