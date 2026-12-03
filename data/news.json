@@ -1,6 +1,95 @@
 {
  "stories": [
   {
+   "id": "63364b82772b",
+   "title": "‘Grand Theft Auto VI’ Makes History At No. 1 With Shocking Sales Sum",
+   "first_seen": "2026-12-03T13:20:56Z",
+   "updated": "2026-12-03T13:20:56Z",
+   "items": [
+    {
+     "id": "63364b82772b",
+     "src": "gnews_en",
+     "src_name": "Google News EN",
+     "outlet": "Yahoo",
+     "group": "media",
+     "weight": 50,
+     "alert": true,
+     "title": "‘Grand Theft Auto VI’ Makes History At No. 1 With Shocking Sales Sum",
+     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNX2NwOHgtZ09PMjVwWEpkelBBSG1Fb2VSV1pybW1IYndjOF9uVzRxb3dqV0tPenFtUGNhMkRRbmE3SW5TQkhuUk96WUFLc0w5WTRaR3RvMzdCTVRsNTBERmROaXhaRGFuRWhQd1hDdGcwYmhfbTI2enV2dU03Zk52SWVMYnlWbnlhaVROUEJ1U2lIMU1UZ1J4aWhVbVRmbGJ0eTBDMQ?oc=5",
+     "ts": "2026-12-03T13:00:00Z",
+     "summary": ""
+    }
+   ],
+   "tags": [],
+   "score": 50,
+   "level": "PROBABLE",
+   "alerted": "",
+   "status": "new"
+  },
+  {
+   "id": "c533bb75b323",
+   "title": "How to Easily Win Races In GTA VI Using This Clever Trick",
+   "first_seen": "2026-12-03T13:20:56Z",
+   "updated": "2026-12-03T13:20:56Z",
+   "items": [
+    {
+     "id": "c533bb75b323",
+     "src": "rockstarintel",
+     "src_name": "Rockstar INTEL",
+     "outlet": "",
+     "group": "fansite",
+     "weight": 55,
+     "alert": true,
+     "title": "How to Easily Win Races In GTA VI Using This Clever Trick",
+     "url": "https://rockstarintel.com/how-to-easily-win-races-in-gta-vi-using-this-clever-trick/",
+     "ts": "2026-12-03T13:14:57Z",
+     "summary": "GTA VI’s street races can be frustrating, especially when AI opponents seem to have no problem catching up no matter how well you drive. However, one player has shared a different approach that could make winning races a little easier. A post shared on Reddit’s r/GTA6, titled Useful tips for racing by @HB_FNX, has brought [...] The post How to Easily Win Races In GTA VI Using This Clever Trick appeared first on RockstarINTEL ."
+    }
+   ],
+   "tags": [],
+   "score": 55,
+   "level": "PROBABLE",
+   "alerted": "yellow",
+   "status": "new",
+   "ai": {
+    "title_ru": "🏁 Как легко побеждать в гонках GTA 6: хитрый трюк",
+    "summary": "Игрок поделился трюком для уличных гонок GTA 6, который помогает обойти ИИ. Пост с советами выложили на r/GTA6 под ником HB_FNX. Об этом написал Rockstar INTEL.",
+    "idea": "Покажем гонку и трюк в деле: как держаться позади и резко обойти на финише. Зрителю — победа без нервов и тренировок.",
+    "hook": "Держись позади, а не в лоб — и ИИ сам отдаст тебе победу.",
+    "stars": 3,
+    "scale": 5,
+    "model": "GigaChat-3-Ultra",
+    "at": "2026-12-03T13:21:00Z"
+   },
+   "msg_id": 2909
+  },
+  {
+   "id": "1ef258876f7d",
+   "title": "GTA 6 на Xbox One: облачный стриминг без PS5 и Xbox Series",
+   "first_seen": "2026-12-03T13:20:56Z",
+   "updated": "2026-12-03T13:20:56Z",
+   "items": [
+    {
+     "id": "1ef258876f7d",
+     "src": "gnews_ru",
+     "src_name": "Google News RU",
+     "outlet": "Techora.ru",
+     "group": "media_ru",
+     "weight": 40,
+     "alert": true,
+     "title": "GTA 6 на Xbox One: облачный стриминг без PS5 и Xbox Series",
+     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE8tZ0YzWDVKcEpnckd5TWlKTmt4WWlUeFJSMk5sdUp2NEgtRXdBWmw4cWNRcnJiYmlqNEY5Y2tDQ0JTVmdHM0hLVml5SEYxQU53YzBhcmdOa3ViVzlPLVFrWThSLWNaZDJ5N01uRnRSNA?oc=5",
+     "ts": "2026-12-03T13:17:52Z",
+     "summary": ""
+    }
+   ],
+   "tags": [],
+   "score": 40,
+   "level": "PROBABLE",
+   "alerted": "",
+   "status": "new"
+  },
+  {
    "id": "e2c0ffa014b1",
    "title": "😀 Основателя порта GTA 6 на ПК АРЕСТОВАЛИ — к разработчику под ником Orkan, известного портом Leonidas и Leonida Legacy, пришла полиция Проект, очевидно, теперь",
    "first_seen": "2026-12-03T02:40:48Z",
@@ -112981,13 +113070,13 @@
  ],
  "meta": {
   "started": "2026-10-14T06:27:48Z",
-  "last_run": "2026-12-03T13:11:00Z",
+  "last_run": "2026-12-03T13:21:01Z",
   "last_log": [
    "rockstar_site: 0/18",
    "gnews_en: 97/100",
    "gnews_ru: 99/100",
    "gamesbeat: 1/10",
-   "vgc: 6/10",
+   "vgc: 7/10",
    "insider_gaming: 5/10",
    "ign: 6/20",
    "eurogamer: 10/100",
