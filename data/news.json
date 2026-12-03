@@ -1,6 +1,58 @@
 {
  "stories": [
   {
+   "id": "b7505d726a34",
+   "title": "Ratings aggregator Metacritic has intervened in the conflict between fans of GTA 6 and the Zelda remake.",
+   "first_seen": "2026-12-03T07:10:46Z",
+   "updated": "2026-12-03T07:10:46Z",
+   "items": [
+    {
+     "id": "b7505d726a34",
+     "src": "gnews_en",
+     "src_name": "Google News EN",
+     "outlet": "GameGPU",
+     "group": "media",
+     "weight": 50,
+     "alert": true,
+     "title": "Ratings aggregator Metacritic has intervened in the conflict between fans of GTA 6 and the Zelda remake.",
+     "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNaGdSRHVXNm81WldGb3FWb2dUa0NCVGFKMkI3OTcxcEM5R2VXOEFwS1ZSTjc2YlhpT1JUd0ZvYUs2b2gyNDFCQkZnZDY3VFpqUjZRSUl1TExBSkllb2lOV1VXb2dWbXRILXRzQmFVQ3MzNzNiWXBybGFLQmZiamZBM19mSmRGZ251R3NiejZBbUFQd0dlTG1WeDI3cDhsaEtlRncyNlhDakw4NkEySUVVWnRQUQ?oc=5",
+     "ts": "2026-12-03T07:04:03Z",
+     "summary": ""
+    }
+   ],
+   "tags": [],
+   "score": 50,
+   "level": "PROBABLE",
+   "alerted": "",
+   "status": "new"
+  },
+  {
+   "id": "fceb26878646",
+   "title": "Агрегатор оценок Metacritic вмешался в конфликт фанатов GTA 6 и ремейка Zelda",
+   "first_seen": "2026-12-03T07:10:46Z",
+   "updated": "2026-12-03T07:10:46Z",
+   "items": [
+    {
+     "id": "fceb26878646",
+     "src": "gnews_ru",
+     "src_name": "Google News RU",
+     "outlet": "GameGPU",
+     "group": "media_ru",
+     "weight": 40,
+     "alert": true,
+     "title": "Агрегатор оценок Metacritic вмешался в конфликт фанатов GTA 6 и ремейка Zelda",
+     "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOOU9jSHF6b2VTMGpHUlBQM3lBaHQxYTZXM1Fmb0dMa3NqZ1YzbDU5UWdkcTlqQ2Q3bHdHU1F0ZnRkWVhOa1RsMmliblU2blJSM0hFQURDRXhsLXEzQTg2SHdNc0pIcFpXZlRIWkxPVVhmNHpDTmZjdkRuNDdYR2RRLWtoeG5TNjgyaU9Ic09OVkRyQ2N2anJuSGxCbU9nZFVfaE0tT215RFJhblhmTGNr?oc=5",
+     "ts": "2026-12-03T07:04:03Z",
+     "summary": ""
+    }
+   ],
+   "tags": [],
+   "score": 40,
+   "level": "PROBABLE",
+   "alerted": "",
+   "status": "new"
+  },
+  {
    "id": "4b0705426fb2",
    "title": "Target Deck Adrenal Glands and Venison FULL QUEST GTA 6 UPDATE",
    "first_seen": "2026-12-03T07:01:16Z",
@@ -115424,9 +115476,9 @@
  ],
  "meta": {
   "started": "2026-10-14T06:27:48Z",
-  "last_run": "2026-12-03T07:01:16Z",
+  "last_run": "2026-12-03T07:10:46Z",
   "last_log": [
-   "⚠️ rockstar_site: HTTP Error 429: Too Many Requests",
+   "rockstar_site: 0/21",
    "gnews_en: 98/100",
    "gnews_ru: 97/100",
    "gamesbeat: 1/10",
