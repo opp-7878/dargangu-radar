@@ -1,6 +1,84 @@
 {
  "stories": [
   {
+   "id": "703d0c717fa6",
+   "title": "100 игроков в одном лобби, питомцы и новые ограбления — появились подробности мультиплеера GTA VI",
+   "first_seen": "2026-12-03T09:31:04Z",
+   "updated": "2026-12-03T09:31:04Z",
+   "items": [
+    {
+     "id": "703d0c717fa6",
+     "src": "tg_gtavistar",
+     "src_name": "TG @GTAVIStar",
+     "outlet": "",
+     "group": "telegram_ru",
+     "weight": 45,
+     "alert": true,
+     "title": "100 игроков в одном лобби, питомцы и новые ограбления — появились подробности мультиплеера GTA VI",
+     "url": "https://t.me/GTAVIStar/1124",
+     "ts": "2026-12-03T09:20:27Z",
+     "summary": "100 игроков в одном лобби, питомцы и новые ограбления — появились подробности мультиплеера GTA VI • В сети обсуждают очередную предполагаемую утечку о GTA Online. Её автор, называющий себя бывшим сотрудником Rockstar, рассказал о тестировании масштабных лобби на 100 игроков. Правда, разработчикам пока не удалось решить все проблемы с производительностью. • Что ещё якобы готовит Rockstar: Голосовой чат будет учитывать расстояние между игроками. Питомцев можно будет лечить специальными лакомствами — примерно так же, как лошадей в Red Dead Redemption. В игре появятся ограбления и новые криминальные задания. Переносить прогресс персонажа между платформами нельзя. Количество прохожих и машин на улицах сократят примерно вдвое ради оптимизации. Предполагаемая дата запуска онлайн-режима — 1 мая. • Ещё одна интересная деталь касается профессий. Их доступность якобы будет зависеть от криминального статуса персонажа. Чем выше репутация в преступном мире, тем больше рискованных заказов можно получить — например, на перевозку наркотиков или модифицированного оружия. Зато и вознаграждение будет выше. 6️⃣ GTA VI News 💝 💬 Наш чат"
+    }
+   ],
+   "tags": [
+    "Online",
+    "дата/перенос",
+    "слив"
+   ],
+   "score": 60,
+   "level": "PROBABLE",
+   "alerted": "yellow",
+   "status": "new",
+   "ai": {
+    "title_ru": "Слив: 100 игроков в лобби GTA Online, питомцы и ограбления",
+    "summary": "В сети обсуждают утечку о мультиплеере GTA VI от автора, называющего себя бывшим сотрудником Rockstar. Он рассказал о тестировании лобби на 100 игроков, голосовом чате с учётом расстояния и питомцах с лакомствами. Разработчикам пока не удалось решить все проблемы с производительностью.",
+    "idea": "Короткий разбор утечки: что реально впечатляет, а что может не дойти до релиза. Зрителю важно понять, ждать ли 100 игроков и питомцев.",
+    "hook": "100 игроков в одном лобби GTA Online? Разбираем свежий слив.",
+    "stars": 4,
+    "scale": 5,
+    "model": "GigaChat-3-Ultra",
+    "at": "2026-12-03T09:31:12Z"
+   },
+   "msg_id": 2889
+  },
+  {
+   "id": "bb4ff5e7792b",
+   "title": "GTA 6 Players Want More Things to Spend Money on, but What They Really Want Is a Totally Different Game",
+   "first_seen": "2026-12-03T09:31:04Z",
+   "updated": "2026-12-03T09:31:04Z",
+   "items": [
+    {
+     "id": "bb4ff5e7792b",
+     "src": "ign",
+     "src_name": "IGN",
+     "outlet": "",
+     "group": "media",
+     "weight": 70,
+     "alert": true,
+     "title": "GTA 6 Players Want More Things to Spend Money on, but What They Really Want Is a Totally Different Game",
+     "url": "https://www.ign.com/articles/gta-6-players-want-more-things-to-spend-money-on-but-what-they-really-want-is-a-totally-different-game",
+     "ts": "2026-12-03T09:26:12Z",
+     "summary": "With Jason and Lucia leaving town, why would they be seeking to build a business empire?"
+    }
+   ],
+   "tags": [],
+   "score": 70,
+   "level": "PROBABLE",
+   "alerted": "yellow",
+   "status": "new",
+   "ai": {
+    "title_ru": "Игроки GTA 6 спорят: зачем строить империю, если герои уезжают?",
+    "summary": "По данным IGN, игроки GTA 6 хотят больше способов тратить деньги, но сомневаются в идее строить бизнес-империю. Зрители отмечают, что Джейсон и Лусия покидают город, и задаются вопросом, зачем им тогда бизнес.",
+    "idea": "Угол: зачем строить бизнес-империю, если герои уезжают? Коротко разбираем противоречие и просим зрителей назвать, на что тратить деньги.",
+    "hook": "Зачем строить бизнес-империю, если Джейсон и Лусия уезжают из города?",
+    "stars": 3,
+    "scale": 5,
+    "model": "GigaChat-3-Ultra",
+    "at": "2026-12-03T09:31:09Z"
+   },
+   "msg_id": 2888
+  },
+  {
    "id": "e2c0ffa014b1",
    "title": "😀 Основателя порта GTA 6 на ПК АРЕСТОВАЛИ — к разработчику под ником Orkan, известного портом Leonidas и Leonida Legacy, пришла полиция Проект, очевидно, теперь",
    "first_seen": "2026-12-03T02:40:48Z",
@@ -114975,246 +115053,25 @@
    "level": "PROBABLE",
    "alerted": "",
    "status": "new"
-  },
-  {
-   "id": "7e4ea6e0ad91",
-   "title": "All Missing Persons locations in GTA 6",
-   "first_seen": "2026-11-26T05:31:06Z",
-   "updated": "2026-11-26T09:21:10Z",
-   "items": [
-    {
-     "id": "7e4ea6e0ad91",
-     "src": "gnews_en",
-     "src_name": "Google News EN",
-     "outlet": "PC Gamer",
-     "group": "media",
-     "weight": 65,
-     "alert": true,
-     "title": "All Missing Persons locations in GTA 6",
-     "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPeDA0UEN5aGI5eTBvZGJWbW5XeHdQMUJmR1E3TkZ5Q2x6cHlVZUlvWnkyWUxqQ3ZwcEZPQlRDdWZNZF9ERW9TRXRJMGZVQTNMcEV3YXdfMUU5cHFpZWdvaFFSZ2hSSlNqY1RlcE9XVzc3aUF4Vk5sOWdtSDVPbndtcmJsMWtYQQ?oc=5",
-     "ts": "2026-11-26T05:27:45Z",
-     "summary": ""
-    },
-    {
-     "id": "a0cc9b55b038",
-     "src": "gnews_en",
-     "src_name": "Google News EN",
-     "outlet": "Yahoo Tech",
-     "group": "media",
-     "weight": 50,
-     "alert": true,
-     "title": "GTA 6 - Missing Persons Warehouse",
-     "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOdWNfSXpmVFlCQ2ZVS0FLUHBxVlhlSUUwM2VTUWFCVmVBNm9seTVDWHdCdWgwQU5Ldm5oam10X2lKVTZ5UUppNXBjRkxMVjY1bVZGR3lSdUxpQlVUU2tZekotUG1DRU1CTXdSaG5zMmpqRzZyVEVsX2R6RnJGanl3M0x3?oc=5",
-     "ts": "2026-11-26T05:03:00Z",
-     "summary": ""
-    }
-   ],
-   "tags": [],
-   "score": 73,
-   "level": "PROBABLE",
-   "alerted": "late",
-   "status": "new",
-   "ai_fail": 1,
-   "ai_error": "ValueError: выдуманные числа: 100"
-  },
-  {
-   "id": "d69caa2521ec",
-   "title": "GTA 6: All Randy's Car Locations | Complete Randy's Wish List Guide",
-   "first_seen": "2026-11-25T22:46:07Z",
-   "updated": "2026-11-26T09:21:10Z",
-   "items": [
-    {
-     "id": "d69caa2521ec",
-     "src": "gnews_en",
-     "src_name": "Google News EN",
-     "outlet": "IGN",
-     "group": "media",
-     "weight": 70,
-     "alert": true,
-     "title": "GTA 6: All Randy's Car Locations | Complete Randy's Wish List Guide",
-     "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOTUZUTW1wRXRvWFhPb3lzcFF1X1NKUDRhNXotbDRSSFJRWmVaQW1BajZ5VzVEc3JtWDhqaWlieW9tTDM4N3RmcGV2WUcwRzg4Z1I1SDlTMHkzazBFU3JTdnJ2bjlWWVNJOGI1amhZbWxVMzk1WkxNbXNjY0RUbVJSbWhNMkJxWXROS0ZLSDFaQUpoS0E?oc=5",
-     "ts": "2026-11-25T22:00:00Z",
-     "summary": ""
-    },
-    {
-     "id": "352777c4ac93",
-     "src": "gnews_en",
-     "src_name": "Google News EN",
-     "outlet": "IGN Nordic",
-     "group": "media",
-     "weight": 50,
-     "alert": true,
-     "title": "GTA 6: All Randy's Car Locations | Complete Randy's Wish List Guide",
-     "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOeDdfQ3g0aEEyUEdHbGRTN3BGWG1hRERLN1pER2gyVFk0NGpjLUZaQXg2VjRoMDRmOXJlNEFBbm03UkxnbnY0LTZJNUtVOF9RUDhFbnI0QmZBSkhZdkhpeXRZeVExUmRmTDVmTmVGT01BMzhRRlFMck9VNHBueVdZbjFPRGo2VUZCN0tNeWFIZEhYU1M5V0tqQ0taRWNlQjJqRkFtQW4xS2hnSlFfSVotb193?oc=5",
-     "ts": "2026-11-25T22:00:00Z",
-     "summary": ""
-    }
-   ],
-   "tags": [],
-   "score": 78,
-   "level": "PROBABLE",
-   "alerted": "yellow",
-   "status": "new",
-   "ai": {
-    "title_ru": "🗺️ Все машины Рэнди в GTA 6: где искать",
-    "summary": "IGN выпустил полное руководство по всем локациям машин Рэнди для выполнения его списка желаний в GTA 6. В материале собраны места спавна и советы по поиску. Это поможет быстрее закрыть задания Рэнди.",
-    "idea": "Карта за 40 секунд: быстрый маршрут по всем машинам Рэнди с отметками и короткими подсказками. Зрителю важно сэкономить время и не кататься вслепую.",
-    "hook": "Нужны все машины Рэнди в GTA 6? Показываю все точки за 40 секунд.",
-    "stars": 3,
-    "scale": 5,
-    "model": "GigaChat-3-Ultra",
-    "at": "2026-11-25T22:46:11Z"
-   },
-   "msg_id": 2303
-  },
-  {
-   "id": "8a0804000c03",
-   "title": "Grand Theft Auto VI design: The strengths of the new criminal profile system",
-   "first_seen": "2026-11-25T13:10:49Z",
-   "updated": "2026-11-26T09:21:10Z",
-   "items": [
-    {
-     "id": "8a0804000c03",
-     "src": "gnews_en",
-     "src_name": "Google News EN",
-     "outlet": "The Mancunion",
-     "group": "media",
-     "weight": 50,
-     "alert": true,
-     "title": "Grand Theft Auto VI design: The strengths of the new criminal profile system",
-     "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPVUQxWW04bXdEdGhUakRra0MxNW1BX1BpX3RXR0k0bXFnMWMxYUMtd053MmRfN1EtSlRmbkRPLUQ0WVBTdXFiQ2txeE9reTRMWjQ4RXNOR0VsMi1sQlp0cDRMLVEwVm1hejhRWnFISTl6NlhiQlFWWkc2SG13NDkxUDZYNjJrZWctSlJKVW1TdmlPZGtNd2g3ZkZZeXBUVE9T?oc=5",
-     "ts": "2026-11-25T13:00:00Z",
-     "summary": ""
-    },
-    {
-     "id": "0ed019a0a671",
-     "src": "gnews_en",
-     "src_name": "Google News EN",
-     "outlet": "A 90s Kid",
-     "group": "media",
-     "weight": 50,
-     "alert": true,
-     "title": "Rockstar's Rob Nelson Details GTA 6's Criminal Profile System",
-     "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPdmpFSndOSFhiZWI4SGFMc0M1aXNVbGF2b2lhT2lNR0tKVWdMcHRBcThTaWFRV290eWdvU2hnaXFNUVRmdkV1U3VfbEVvSHRvWThTTExudmNRa0trOWJDdEhjOUNQTDFBQTJUcXhHeWNpVmUwLUpGb0xuVmpiQ1pLRTZsWlpNa3Y3NzQtbjJfMA?oc=5",
-     "ts": "2026-11-26T08:53:40Z",
-     "summary": ""
-    }
-   ],
-   "tags": [],
-   "score": 58,
-   "level": "PROBABLE",
-   "alerted": "late",
-   "status": "new"
-  },
-  {
-   "id": "60e907b72e92",
-   "title": "This website has GTA 6 fans queuing for hours to take over a stranger’s PS5 and play for free",
-   "first_seen": "2026-11-26T09:21:10Z",
-   "updated": "2026-11-26T09:21:10Z",
-   "items": [
-    {
-     "id": "60e907b72e92",
-     "src": "dexerto_gta",
-     "src_name": "Dexerto GTA",
-     "outlet": "",
-     "group": "media",
-     "weight": 60,
-     "alert": true,
-     "title": "This website has GTA 6 fans queuing for hours to take over a stranger’s PS5 and play for free",
-     "url": "https://www.dexerto.com/gta/this-website-has-gta-6-fans-queuing-for-hours-to-take-over-a-strangers-ps5-and-play-for-free-3431366/",
-     "ts": "2026-11-25T19:40:03Z",
-     "summary": "A GTA 6 player has created a website that allows anyone to play Rockstar Games’ latest release for free by remotely taking control of their PS5."
-    }
-   ],
-   "tags": [],
-   "score": 60,
-   "level": "PROBABLE",
-   "alerted": "late",
-   "status": "new"
-  },
-  {
-   "id": "593897b4e5d3",
-   "title": "GTA 6 взломали и запустили на компьютерах. Как далеко продвинулись энтузиасты",
-   "first_seen": "2026-11-26T09:21:10Z",
-   "updated": "2026-11-26T09:21:10Z",
-   "items": [
-    {
-     "id": "593897b4e5d3",
-     "src": "gnews_ru",
-     "src_name": "Google News RU",
-     "outlet": "Offside.kz",
-     "group": "media_ru",
-     "weight": 40,
-     "alert": true,
-     "title": "GTA 6 взломали и запустили на компьютерах. Как далеко продвинулись энтузиасты",
-     "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOQWR0b1RObDE3OWhZZGF5ZW5iZk16SzZ6X0NJVTVudThGU25Yei10LVVSOGdZazl2SzYwYWpTb3ZfaTNEamxGQ1J2U2hsMmNRUXo0ekdiU1N6bkhCVW9JaDB6WkwtMm01c2pNSWQ2djA0MlVxdU82SDNLVXdmZF9QY1U5NldKcmpLSGlQaS1weV9LSHQ1MXI0M0hua0hudjB1YXhwYmJMMVp6d09kdGYwR0tR?oc=5",
-     "ts": "2026-11-26T09:01:00Z",
-     "summary": ""
-    }
-   ],
-   "tags": [],
-   "score": 40,
-   "level": "PROBABLE",
-   "alerted": "",
-   "status": "new"
-  },
-  {
-   "id": "5a96b6faca35",
-   "title": "GTA 6’s fastest cars revealed – and how to unlock them",
-   "first_seen": "2026-11-26T09:21:10Z",
-   "updated": "2026-11-26T09:21:10Z",
-   "items": [
-    {
-     "id": "5a96b6faca35",
-     "src": "gnews_en",
-     "src_name": "Google News EN",
-     "outlet": "The Independent",
-     "group": "media",
-     "weight": 50,
-     "alert": true,
-     "title": "GTA 6’s fastest cars revealed – and how to unlock them",
-     "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOYjlnYnFmZHJCdDBYVE5NY0dvZ0tVUEExNFZmZHh5UlF0dFRHV3JjbHdVZHhMeWhjN0hVVUlueGxSZVZTQzQ0V2xLR2RNTnh1ZTFMRkJlcmVpeEpJUGxUc0c0dHp2RFZ2d1NEMnRVaklmbEdiT2RseFBHTjl6UFZUWjByMEFCOEZCLTZjTHlrZGpyMFl5Z2pJaVNab2RnUDVHV3locERIUHZRXzRJanp2WVM2S0ZmZ2ltVVE?oc=5",
-     "ts": "2026-11-26T09:12:00Z",
-     "summary": ""
-    }
-   ],
-   "tags": [
-    "анонс"
-   ],
-   "score": 65,
-   "level": "PROBABLE",
-   "alerted": "yellow",
-   "status": "new",
-   "ai": {
-    "title_ru": "Раскрыты быстрейшие машины GTA 6 и как их открыть",
-    "summary": "По данным The Independent, опубликованы самые быстрые автомобили GTA 6 и способы их разблокировки. Это подборка фактов из материала издания, без официальных комментариев Rockstar.",
-    "idea": "Короткий топ-3 самых быстрых машин GTA 6 с условиями разблокировки. Зрителю важно знать, что гнать в онлайне и как это открыть.",
-    "hook": "Топ быстрейших машин GTA 6 и как их открыть — поехали.",
-    "stars": 3,
-    "scale": 5,
-    "model": "GigaChat-3-Ultra",
-    "at": "2026-11-26T09:21:13Z"
-   },
-   "msg_id": 2321
   }
  ],
  "meta": {
   "started": "2026-10-14T06:27:48Z",
-  "last_run": "2026-12-03T09:20:47Z",
+  "last_run": "2026-12-03T09:31:12Z",
   "last_log": [
    "rockstar_site: 0/21",
    "gnews_en: 98/100",
    "gnews_ru: 97/100",
    "gamesbeat: 1/10",
    "vgc: 7/10",
-   "insider_gaming: 6/10",
-   "ign: 4/20",
+   "insider_gaming: 5/10",
+   "ign: 5/20",
    "eurogamer: 7/100",
    "dexerto_gta: 8/50",
    "rockstarintel: 10/10",
-   "gtaboom: 30/30",
+   "gtaboom: 29/30",
    "⚠️ reddit: HTTP Error 404: Not Found",
-   "tg_gtavistar: 8/12",
+   "tg_gtavistar: 9/12",
    "tg_gta6deluxe: 5/6",
    "tg_gta6_m: 0/1",
    "tg_gta6newsdaily: 2/17"
