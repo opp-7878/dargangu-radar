@@ -1,36 +1,10 @@
 {
  "stories": [
   {
-   "id": "4e8ce15d20a4",
-   "title": "GTA 6 story protagonists: why Rockstar chose a couple",
-   "first_seen": "2026-12-03T05:50:46Z",
-   "updated": "2026-12-03T05:50:46Z",
-   "items": [
-    {
-     "id": "4e8ce15d20a4",
-     "src": "gnews_en",
-     "src_name": "Google News EN",
-     "outlet": "NeoTeo",
-     "group": "media",
-     "weight": 50,
-     "alert": true,
-     "title": "GTA 6 story protagonists: why Rockstar chose a couple",
-     "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBQTXRIMTRad1U4ci16YUhzR0x0WVNTa0FvQm5vNzlXTmMzOTlTcFVTTmxxTTRxZUtvZmFVbWNMQWVNbmJ3T0Y4djBRcWdzWGV5QmthME9Vbm9XUDdmOXhPYWNIZ3B3bXZWdlRNS1VibWdRQk9jdk5yZjV1aw?oc=5",
-     "ts": "2026-12-03T05:41:08Z",
-     "summary": ""
-    }
-   ],
-   "tags": [],
-   "score": 50,
-   "level": "PROBABLE",
-   "alerted": "",
-   "status": "new"
-  },
-  {
    "id": "e2c0ffa014b1",
    "title": "Pirated GTA 6 PC Builds Shrink to 147 GB as Take-Two's DMCA Sweep Erases 7,900 Repos",
    "first_seen": "2026-12-03T02:40:48Z",
-   "updated": "2026-12-03T05:40:48Z",
+   "updated": "2026-12-03T06:10:46Z",
    "items": [
     {
      "id": "e2c0ffa014b1",
@@ -96,6 +70,19 @@
      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOZkZ4VlE4Yk9oZVU4ZUsxWm90M1JaYUIzcHloZ0Y0MXI2VlJKeDc2LXpjUEwwZExfUV81T0ZTMU5yY1Naelc3eHo5RUZDUzM4U3dCa2RQd05FT1lRd3VlZjdNd2ZBVHNEVjFPU1R0QVgxcnh5UWo5cmN0VHpBSDJINHc3MkFFbHZKTk53cGFJUjA2dWZnX0phTzQ3VkYzQXVOXzJXQ1lUX0dkZXQ1SGo0?oc=5",
      "ts": "2026-12-03T05:08:00Z",
      "summary": ""
+    },
+    {
+     "id": "f938dd179c2c",
+     "src": "gnews_ru",
+     "src_name": "Google News RU",
+     "outlet": "3DNews",
+     "group": "media_ru",
+     "weight": 40,
+     "alert": true,
+     "title": "Take-Two добилась закрытия ещё 11 неофициальных версий GTA VI для ПК и намекнула на официальный порт",
+     "url": "https://news.google.com/rss/articles/CBMiPkFVX3lxTFBEUEVoZGZUT2M0WUVyT3F0bkxtTDU4bzVIZmE0ZHJLNHVycGktMk15bmR1bUI5MzNpZlRKdEh30gHPAUFVX3lxTE5sOU5XRko5blZBNElNX09mVkZoV3VkQVJGMF9BQ3ljdWRRNGtLS3VYWW1fcTYtd0hybmxPeEloWkpQdm9wLTd3NF9YOVFVSjNtN3FUYXRvT0liNHdmdTlaa1FSUlFwZ04yUC1RM09Da1hzSEZzUHJKa3BGOEpBaC1wVkg2WTB5Y25pZExoQ1NiYl9SbzA3Tm1GRXg5ZUdST0FNUTNyUWw3NGFnM2VKQlhWUHpabGVsQmx0SjlfRzRQOC1BeXZDUlUwbFBaTzgxMA?oc=5",
+     "ts": "2026-12-03T05:58:00Z",
+     "summary": ""
     }
    ],
    "tags": [
@@ -103,9 +90,193 @@
     "ПК",
     "размер/preload"
    ],
-   "score": 89,
+   "score": 90,
    "level": "PROBABLE",
    "alerted": "dup",
+   "status": "new"
+  },
+  {
+   "id": "ff373d2e6812",
+   "title": "Коробочная версия GTA 6 поставила рекорд продаж в США даже без диска внутри — Circana",
+   "first_seen": "2026-12-03T04:30:56Z",
+   "updated": "2026-12-03T06:10:46Z",
+   "items": [
+    {
+     "id": "ff373d2e6812",
+     "src": "gnews_ru",
+     "src_name": "Google News RU",
+     "outlet": "Клуб DNS",
+     "group": "media_ru",
+     "weight": 40,
+     "alert": true,
+     "title": "Коробочная версия GTA 6 поставила рекорд продаж в США даже без диска внутри — Circana",
+     "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5BZzlTNFQ4R2JaU1d4T205LUxFUE04WktiQkZuVDZHQk02YlR0MzZMa242UWc3NWNHb0dSOWZ4TmhMLXJIZWZ5bmNhTk5BQdIBsgFBVV95cUxQa2JCZmJMLXZoMUhmVW9waUJZdlFYdFF0a2dMa3k3S1J4UHVPUGsycjBwcFRxb2RyWGl4OEZlc0F4Y25CcmlvOGRsYlpmU09FWktObnNkdU1qQ0lMVjIzSVA3a2ZwemotQjh5b1hUVVZhYUNyU0d1NEZCeG5PMzB2d05vUGJabjJQT3doWTJ0eGFQeVBnQUN2bzY1VDM0Snd5OG9oNmdyUi14eHQteG9URFlR?oc=5",
+     "ts": "2026-12-02T09:04:44Z",
+     "summary": ""
+    },
+    {
+     "id": "ecca1459142e",
+     "src": "gnews_ru",
+     "src_name": "Google News RU",
+     "outlet": "Клуб DNS",
+     "group": "media_ru",
+     "weight": 40,
+     "alert": true,
+     "title": "Коробочная версия GTA 6 поставила рекорд продаж в США даже без диска внутри — Circana",
+     "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPZFAyWWhkTnAtaTN6eDBxMjBscHZLZHVfWGQwdXE5b3dCaTBBNWhkZS1IbksxX084c3NxMDdvR3ZfVWFnSS0zZElYMTNhWnFuU01yYWNidDVtZ1lheXQ2OWo2Z2pId1ZLYVE0T2JPTzU0WTBmbmxac1AzYlR4bXloNGxIM0U2QXBfRGtQblVOU3RuQXoxTGJYcWIzNnRfV1hGaWtBMUZkSzJjckU00gGyAUFVX3lxTFBrYkJmYkwtdmgxSGZVb3BpQll2UVh0UXRrZ0xreTdLUnhQdU9QazJyMHBwVHFvZHJYaXg4RmVzQXhjbkJyaW84ZGxiWmZTT0VaS05uc2R1TWpDSUxWMjNJUDdrZnB6ai1COHlvWFRVVmFhQ3JTR3U0RkJ4bk8zMHZ3Tm9QYlpuMlBPd2hZMnR4YVB5UGdBQ3ZvNjVUMzRKd3k4b2g2Z3JSLXh4dC14b1REWVE?oc=5",
+     "ts": "2026-12-03T03:36:44Z",
+     "summary": ""
+    },
+    {
+     "id": "f49255741b53",
+     "src": "gnews_ru",
+     "src_name": "Google News RU",
+     "outlet": "Клуб DNS",
+     "group": "media_ru",
+     "weight": 40,
+     "alert": true,
+     "title": "Коробочная версия GTA 6 поставила рекорд продаж в США даже без диска внутри — Circana",
+     "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQa2JCZmJMLXZoMUhmVW9waUJZdlFYdFF0a2dMa3k3S1J4UHVPUGsycjBwcFRxb2RyWGl4OEZlc0F4Y25CcmlvOGRsYlpmU09FWktObnNkdU1qQ0lMVjIzSVA3a2ZwemotQjh5b1hUVVZhYUNyU0d1NEZCeG5PMzB2d05vUGJabjJQT3doWTJ0eGFQeVBnQUN2bzY1VDM0Snd5OG9oNmdyUi14eHQteG9URFlR0gGyAUFVX3lxTFBrYkJmYkwtdmgxSGZVb3BpQll2UVh0UXRrZ0xreTdLUnhQdU9QazJyMHBwVHFvZHJYaXg4RmVzQXhjbkJyaW84ZGxiWmZTT0VaS05uc2R1TWpDSUxWMjNJUDdrZnB6ai1COHlvWFRVVmFhQ3JTR3U0RkJ4bk8zMHZ3Tm9QYlpuMlBPd2hZMnR4YVB5UGdBQ3ZvNjVUMzRKd3k4b2g2Z3JSLXh4dC14b1REWVE?oc=5",
+     "ts": "2026-12-03T04:23:35Z",
+     "summary": ""
+    }
+   ],
+   "tags": [],
+   "score": 40,
+   "level": "PROBABLE",
+   "alerted": "",
+   "status": "new"
+  },
+  {
+   "id": "0aac291ad33b",
+   "title": "Youth mentoring program on Indy's east side hosts event about GTA VI",
+   "first_seen": "2026-12-03T04:40:45Z",
+   "updated": "2026-12-03T06:10:46Z",
+   "items": [
+    {
+     "id": "0aac291ad33b",
+     "src": "gnews_en",
+     "src_name": "Google News EN",
+     "outlet": "WTHR",
+     "group": "media",
+     "weight": 50,
+     "alert": true,
+     "title": "Youth mentoring program on Indy's east side hosts event about GTA VI",
+     "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNUUZDV1pielhESmhfcVQzS1d6cEpHMng3WWdjUWs1c1cxT3ZYZnhnVkhRU0JQZTlWY3g1djduRGN4V2pHaS1QNUxDZkZMZ25zTENMbXNEeUJfeDFQdVZxTHlEeXZOUEJaelE0LUo2ZHhmM2pCc2o4aHo5SlVPQ0lFQkJydmlDV0R0VGZfaVVYemhrVElGOWhEQVIybU1scGFCRV9weklzX1l5X05zdHk2ZGY3Zk5hb1Nzd0xJNjZKbjg4NzllTU1GZlBZaHQ5cV9zdFhPRWgtaDNRdXU0dF9N?oc=5",
+     "ts": "2026-12-03T04:30:00Z",
+     "summary": ""
+    },
+    {
+     "id": "81920c1e28fd",
+     "src": "gnews_en",
+     "src_name": "Google News EN",
+     "outlet": "WTHR",
+     "group": "media",
+     "weight": 50,
+     "alert": true,
+     "title": "Local youth mentoring program on hosts event about GTA VI",
+     "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNUEdpWTlVM0pUT3RXRWU2OEU2bTBQSkF5X19paGlGWWhUVHpFb3Vwby1aZHhpNVA2ZG1sMGxxTFRZRU5ia29zZ04yM0JpUEN4ZEhjYUY3WldwX3RldldlMEpZeXk5dXIwZEw4TVZ0Mm8tRzBHX2tuUWxqd09TNmtrNTFlcVRmSGduaFI2U25TVEZnMzItU3FMNmNzSXd5ZUdhYnFUbFdoM2VRMmdlYm40WGdQeVpvSm9ZbHk1azlmQkFFTzJFOFJZTTh1Ml83UmxmbTJWbGJPU1l5aUhRZ045bWNtNFJMYWRqbEk0SWUtZ3U?oc=5",
+     "ts": "2026-12-03T05:54:00Z",
+     "summary": ""
+    }
+   ],
+   "tags": [],
+   "score": 50,
+   "level": "PROBABLE",
+   "alerted": "",
+   "status": "new"
+  },
+  {
+   "id": "320f4a8575b3",
+   "title": "Rockstar потратила до $16 млн на лицензирование музыки для GTA VI",
+   "first_seen": "2026-12-03T02:10:47Z",
+   "updated": "2026-12-03T06:10:46Z",
+   "items": [
+    {
+     "id": "320f4a8575b3",
+     "src": "gnews_ru",
+     "src_name": "Google News RU",
+     "outlet": "SIMHOST",
+     "group": "media_ru",
+     "weight": 40,
+     "alert": true,
+     "title": "Rockstar потратила до $16 млн на лицензирование музыки для GTA VI",
+     "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNZEwwbTJSbkpGUEZONzI2UFJxQVVqSEVzdjVmRVZEclpUSkxQRFhoWEZ6MlJ5bnZ3ME1FWXhYU3VDSW5QcHI5MTVhQlNobjRFUGR2ay1JQWthb3piZThTbmFBVlN2UFlBLUZQV3Q4SUxPRGdQUEdLRTJ2OHBtbmVFWXdkV3dVY1R3bVN2YUpVd0IteUN0dmFxaHJMSHVVdDBBR3V3NzFvZ0laRU9meW51Qm9XY1BKRHlSWGFyTEpXb2NWUQ?oc=5",
+     "ts": "2026-12-02T21:48:43Z",
+     "summary": ""
+    },
+    {
+     "id": "6a3d650729fd",
+     "src": "gnews_ru",
+     "src_name": "Google News RU",
+     "outlet": "https://dungen.ru/",
+     "group": "media_ru",
+     "weight": 40,
+     "alert": true,
+     "title": "GTA 6 потратит $16 млн на лицензированную музыку радио",
+     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5oLVNvMHpFaENNZU9oX2JjNVhKOUpwcm44cUN0Y1dpNk9VRlJLUVNrQnByOFJXRlQ2Z1dmUm55LUZzSHU4LWNjOWhDWUIyenVycGY1TXZFT0ZCZ3FSeUNwSw?oc=5",
+     "ts": "2026-12-03T06:01:27Z",
+     "summary": ""
+    }
+   ],
+   "tags": [
+    "цена/издания"
+   ],
+   "score": 63,
+   "level": "PROBABLE",
+   "alerted": "late",
+   "status": "new"
+  },
+  {
+   "id": "39f39ad060c6",
+   "title": "Игровому фотографу не хватило свободы камеры в GTA 6, но он смог воссоздать сцену из \"Терминатора 2\"",
+   "first_seen": "2026-12-03T06:10:46Z",
+   "updated": "2026-12-03T06:10:46Z",
+   "items": [
+    {
+     "id": "39f39ad060c6",
+     "src": "gnews_ru",
+     "src_name": "Google News RU",
+     "outlet": "Shazoo",
+     "group": "media_ru",
+     "weight": 50,
+     "alert": true,
+     "title": "Игровому фотографу не хватило свободы камеры в GTA 6, но он смог воссоздать сцену из \"Терминатора 2\"",
+     "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPeVVJeHd1S0hveUhYR1RzOFd0U3FwS3U3SVlqcnd3WkFDS1NKS0R3bldoczRvSW9HeDB3SUhPUXlLNDhFSEdBTzBrQkVjY3JGMTUwb2prTkJTUzBZOTBhc2h6aEs4T19uYV9ZUkc2cnl5eXlZT2IyYXpFb1d0Q3ZGekt2eVpCU0pad3ktUHFOdXhKRWlNaVQ1eEhPUGxqamlOaGo0clhoM3d0Q244TlQwVlVxSmhjRkc0UzN3OHh2a0d6MHFxMGo2c05Xdng?oc=5",
+     "ts": "2026-12-03T06:00:00Z",
+     "summary": ""
+    }
+   ],
+   "tags": [],
+   "score": 50,
+   "level": "PROBABLE",
+   "alerted": "",
+   "status": "new"
+  },
+  {
+   "id": "4e8ce15d20a4",
+   "title": "GTA 6 story protagonists: why Rockstar chose a couple",
+   "first_seen": "2026-12-03T05:50:46Z",
+   "updated": "2026-12-03T05:50:46Z",
+   "items": [
+    {
+     "id": "4e8ce15d20a4",
+     "src": "gnews_en",
+     "src_name": "Google News EN",
+     "outlet": "NeoTeo",
+     "group": "media",
+     "weight": 50,
+     "alert": true,
+     "title": "GTA 6 story protagonists: why Rockstar chose a couple",
+     "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBQTXRIMTRad1U4ci16YUhzR0x0WVNTa0FvQm5vNzlXTmMzOTlTcFVTTmxxTTRxZUtvZmFVbWNMQWVNbmJ3T0Y4djBRcWdzWGV5QmthME9Vbm9XUDdmOXhPYWNIZ3B3bXZWdlRNS1VibWdRQk9jdk5yZjV1aw?oc=5",
+     "ts": "2026-12-03T05:41:08Z",
+     "summary": ""
+    }
+   ],
+   "tags": [],
+   "score": 50,
+   "level": "PROBABLE",
+   "alerted": "",
    "status": "new"
   },
   {
@@ -733,45 +904,6 @@
    "status": "new"
   },
   {
-   "id": "ff373d2e6812",
-   "title": "Коробочная версия GTA 6 поставила рекорд продаж в США даже без диска внутри — Circana",
-   "first_seen": "2026-12-03T04:30:56Z",
-   "updated": "2026-12-03T04:40:45Z",
-   "items": [
-    {
-     "id": "ff373d2e6812",
-     "src": "gnews_ru",
-     "src_name": "Google News RU",
-     "outlet": "Клуб DNS",
-     "group": "media_ru",
-     "weight": 40,
-     "alert": true,
-     "title": "Коробочная версия GTA 6 поставила рекорд продаж в США даже без диска внутри — Circana",
-     "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5BZzlTNFQ4R2JaU1d4T205LUxFUE04WktiQkZuVDZHQk02YlR0MzZMa242UWc3NWNHb0dSOWZ4TmhMLXJIZWZ5bmNhTk5BQdIBsgFBVV95cUxQa2JCZmJMLXZoMUhmVW9waUJZdlFYdFF0a2dMa3k3S1J4UHVPUGsycjBwcFRxb2RyWGl4OEZlc0F4Y25CcmlvOGRsYlpmU09FWktObnNkdU1qQ0lMVjIzSVA3a2ZwemotQjh5b1hUVVZhYUNyU0d1NEZCeG5PMzB2d05vUGJabjJQT3doWTJ0eGFQeVBnQUN2bzY1VDM0Snd5OG9oNmdyUi14eHQteG9URFlR?oc=5",
-     "ts": "2026-12-02T09:04:44Z",
-     "summary": ""
-    },
-    {
-     "id": "ecca1459142e",
-     "src": "gnews_ru",
-     "src_name": "Google News RU",
-     "outlet": "Клуб DNS",
-     "group": "media_ru",
-     "weight": 40,
-     "alert": true,
-     "title": "Коробочная версия GTA 6 поставила рекорд продаж в США даже без диска внутри — Circana",
-     "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPZFAyWWhkTnAtaTN6eDBxMjBscHZLZHVfWGQwdXE5b3dCaTBBNWhkZS1IbksxX084c3NxMDdvR3ZfVWFnSS0zZElYMTNhWnFuU01yYWNidDVtZ1lheXQ2OWo2Z2pId1ZLYVE0T2JPTzU0WTBmbmxac1AzYlR4bXloNGxIM0U2QXBfRGtQblVOU3RuQXoxTGJYcWIzNnRfV1hGaWtBMUZkSzJjckU00gGyAUFVX3lxTFBrYkJmYkwtdmgxSGZVb3BpQll2UVh0UXRrZ0xreTdLUnhQdU9QazJyMHBwVHFvZHJYaXg4RmVzQXhjbkJyaW84ZGxiWmZTT0VaS05uc2R1TWpDSUxWMjNJUDdrZnB6ai1COHlvWFRVVmFhQ3JTR3U0RkJ4bk8zMHZ3Tm9QYlpuMlBPd2hZMnR4YVB5UGdBQ3ZvNjVUMzRKd3k4b2g2Z3JSLXh4dC14b1REWVE?oc=5",
-     "ts": "2026-12-03T03:36:44Z",
-     "summary": ""
-    }
-   ],
-   "tags": [],
-   "score": 40,
-   "level": "PROBABLE",
-   "alerted": "",
-   "status": "new"
-  },
-  {
    "id": "79082510af4b",
    "title": "В США снизился уровень преступности на фоне выхода GTA VI",
    "first_seen": "2026-12-03T04:40:45Z",
@@ -793,32 +925,6 @@
    ],
    "tags": [],
    "score": 40,
-   "level": "PROBABLE",
-   "alerted": "",
-   "status": "new"
-  },
-  {
-   "id": "0aac291ad33b",
-   "title": "Youth mentoring program on Indy's east side hosts event about GTA VI",
-   "first_seen": "2026-12-03T04:40:45Z",
-   "updated": "2026-12-03T04:40:45Z",
-   "items": [
-    {
-     "id": "0aac291ad33b",
-     "src": "gnews_en",
-     "src_name": "Google News EN",
-     "outlet": "WTHR",
-     "group": "media",
-     "weight": 50,
-     "alert": true,
-     "title": "Youth mentoring program on Indy's east side hosts event about GTA VI",
-     "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNUUZDV1pielhESmhfcVQzS1d6cEpHMng3WWdjUWs1c1cxT3ZYZnhnVkhRU0JQZTlWY3g1djduRGN4V2pHaS1QNUxDZkZMZ25zTENMbXNEeUJfeDFQdVZxTHlEeXZOUEJaelE0LUo2ZHhmM2pCc2o4aHo5SlVPQ0lFQkJydmlDV0R0VGZfaVVYemhrVElGOWhEQVIybU1scGFCRV9weklzX1l5X05zdHk2ZGY3Zk5hb1Nzd0xJNjZKbjg4NzllTU1GZlBZaHQ5cV9zdFhPRWgtaDNRdXU0dF9N?oc=5",
-     "ts": "2026-12-03T04:30:00Z",
-     "summary": ""
-    }
-   ],
-   "tags": [],
-   "score": 50,
    "level": "PROBABLE",
    "alerted": "",
    "status": "new"
@@ -2126,34 +2232,6 @@
    "score": 73,
    "level": "PROBABLE",
    "alerted": "dup",
-   "status": "new"
-  },
-  {
-   "id": "320f4a8575b3",
-   "title": "Rockstar потратила до $16 млн на лицензирование музыки для GTA VI",
-   "first_seen": "2026-12-03T02:10:47Z",
-   "updated": "2026-12-03T02:10:47Z",
-   "items": [
-    {
-     "id": "320f4a8575b3",
-     "src": "gnews_ru",
-     "src_name": "Google News RU",
-     "outlet": "SIMHOST",
-     "group": "media_ru",
-     "weight": 40,
-     "alert": true,
-     "title": "Rockstar потратила до $16 млн на лицензирование музыки для GTA VI",
-     "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNZEwwbTJSbkpGUEZONzI2UFJxQVVqSEVzdjVmRVZEclpUSkxQRFhoWEZ6MlJ5bnZ3ME1FWXhYU3VDSW5QcHI5MTVhQlNobjRFUGR2ay1JQWthb3piZThTbmFBVlN2UFlBLUZQV3Q4SUxPRGdQUEdLRTJ2OHBtbmVFWXdkV3dVY1R3bVN2YUpVd0IteUN0dmFxaHJMSHVVdDBBR3V3NzFvZ0laRU9meW51Qm9XY1BKRHlSWGFyTEpXb2NWUQ?oc=5",
-     "ts": "2026-12-02T21:48:43Z",
-     "summary": ""
-    }
-   ],
-   "tags": [
-    "цена/издания"
-   ],
-   "score": 55,
-   "level": "PROBABLE",
-   "alerted": "late",
    "status": "new"
   },
   {
@@ -115578,65 +115656,13 @@
    "level": "PROBABLE",
    "alerted": "",
    "status": "new"
-  },
-  {
-   "id": "9a2d6acd6f2f",
-   "title": "‘We built an entirely new system for this game to capture dialogue dynamic range and model how it propagates through space’ — GTA 6 dev explains the intricacies of Leonida’s sound design that creates a ‘sense of deep immersion’",
-   "first_seen": "2026-11-26T06:01:19Z",
-   "updated": "2026-11-26T06:01:19Z",
-   "items": [
-    {
-     "id": "9a2d6acd6f2f",
-     "src": "gnews_en",
-     "src_name": "Google News EN",
-     "outlet": "TechRadar",
-     "group": "media",
-     "weight": 50,
-     "alert": true,
-     "title": "‘We built an entirely new system for this game to capture dialogue dynamic range and model how it propagates through space’ — GTA 6 dev explains the intricacies of Leonida’s sound design that creates a ‘sense of deep immersion’",
-     "url": "https://news.google.com/rss/articles/CBMi7gJBVV95cUxOWUVZRndhdm5GMUoyZG96dGNjUEVJMTFtR0lvdmFBRThIb3ZHUkhWMk9HSFdkbldDMkNvUG1kb2ZMSWNLTmxfcFF6aURrZXFxa2lwYkVtOVQ2QXZqemxSai16aXh2X2JUYmZCbF9iWEYwUXBOTnNnMWV1MWREOEU3MzBRaXhBb3NGVkl0dnJZbHdhTUVUNktST3RvSkppdmNfVHNKeVhoaXcwWDNsSUN2dElwYkF4Y25FM2M0MmZIQUQtMm9iVXEwbmprUUJHNzRqX0JSclhBektVRnNMSmxYZFBQUEhXVnlHS1VGTTFncFc2X2hhd0VBYTJpTWxmNU9iSU5fSmhSLXhaRnEtLUdIOXhFQUxGQUlNdnBhU2lXUlp2NG1tMW9YbzZJSlF5LVBTcEMyaWIyWlpIenE4UjhUN0UyRW5CM085VGtLSnptZ0ZrSVM2T2J1MGQ1VVBYUjlCalBpMG82V3B4ZURCREE?oc=5",
-     "ts": "2026-11-26T03:03:30Z",
-     "summary": ""
-    }
-   ],
-   "tags": [],
-   "score": 50,
-   "level": "PROBABLE",
-   "alerted": "",
-   "status": "new"
-  },
-  {
-   "id": "6cb433e46fdf",
-   "title": "Cyberpunk 2 director calls GTA 6 a “creative miracle” and says his own sequel will have a different flavour",
-   "first_seen": "2026-11-26T06:01:19Z",
-   "updated": "2026-11-26T06:01:19Z",
-   "items": [
-    {
-     "id": "6cb433e46fdf",
-     "src": "gnews_en",
-     "src_name": "Google News EN",
-     "outlet": "MIXED News",
-     "group": "media",
-     "weight": 50,
-     "alert": true,
-     "title": "Cyberpunk 2 director calls GTA 6 a “creative miracle” and says his own sequel will have a different flavour",
-     "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOQ2lKZ2JCWGxkRi1BbzJybmlmc0kyU3lHQ0hVSW8waGhQWkVEdU1YV250V0hvY2xCWUZVd2dsS1BYcEd3X1JRWkVqRjZnLW1ia05hb2l4LVRoOW5TbWlzY0tNNEhGZEVjbGhGVjNqN1MtRk5qNUJPVHpvUlUyV2hKWFZ4QjFCS2s3Q01RbmpEdTFBdw?oc=5",
-     "ts": "2026-11-26T05:58:49Z",
-     "summary": ""
-    }
-   ],
-   "tags": [],
-   "score": 50,
-   "level": "PROBABLE",
-   "alerted": "",
-   "status": "new"
   }
  ],
  "meta": {
   "started": "2026-10-14T06:27:48Z",
-  "last_run": "2026-12-03T06:01:11Z",
+  "last_run": "2026-12-03T06:10:46Z",
   "last_log": [
-   "rockstar_site: 0/20",
+   "rockstar_site: 0/21",
    "gnews_en: 97/100",
    "gnews_ru: 97/100",
    "gamesbeat: 1/10",
