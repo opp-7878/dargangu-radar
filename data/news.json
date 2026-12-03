@@ -1,6 +1,32 @@
 {
  "stories": [
   {
+   "id": "c217db486b73",
+   "title": "GTA VI Easter Egg: Self-Aware NPC Garage in Belville",
+   "first_seen": "2026-12-03T03:10:43Z",
+   "updated": "2026-12-03T03:10:43Z",
+   "items": [
+    {
+     "id": "c217db486b73",
+     "src": "gnews_en",
+     "src_name": "Google News EN",
+     "outlet": "destroy all fanboys!",
+     "group": "media",
+     "weight": 50,
+     "alert": true,
+     "title": "GTA VI Easter Egg: Self-Aware NPC Garage in Belville",
+     "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNSE40Q09sUGFnNlI1UXhncGpVQUVCMEVxNzJUR3lmY3JVTFA3cXZkTE9FTUJ2ZW9fSHJLWjNsU2F0eEJnNVdvbTlTaFdMdUJyM3UycFJ1NVNWREd6QXJKX1ZrcExWRDRWdjAzSnlwUXVIc25ZOG1PRWdJTWt6dTRxbk9pMHVaOG9y?oc=5",
+     "ts": "2026-12-03T02:57:39Z",
+     "summary": ""
+    }
+   ],
+   "tags": [],
+   "score": 50,
+   "level": "PROBABLE",
+   "alerted": "",
+   "status": "new"
+  },
+  {
    "id": "ae3ff60a9481",
    "title": "Charlotte tech repair shop overwhelmed with console issues after GTA 6 launch",
    "first_seen": "2026-12-03T03:01:08Z",
@@ -115700,11 +115726,11 @@
  ],
  "meta": {
   "started": "2026-10-14T06:27:48Z",
-  "last_run": "2026-12-03T03:01:08Z",
+  "last_run": "2026-12-03T03:10:43Z",
   "last_log": [
    "rockstar_site: 0/20",
    "gnews_en: 98/100",
-   "gnews_ru: 98/100",
+   "gnews_ru: 97/100",
    "gamesbeat: 1/10",
    "vgc: 7/10",
    "insider_gaming: 6/10",
