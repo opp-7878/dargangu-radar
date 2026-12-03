@@ -1,6 +1,485 @@
 {
  "stories": [
   {
+   "id": "23b0e9d8e3ce",
+   "title": "GTA 6 Has ‘1000+ Enterable Buildings’, But Rockstar Stopped Adding More a Year Ago",
+   "first_seen": "2026-12-03T12:20:47Z",
+   "updated": "2026-12-03T12:31:02Z",
+   "items": [
+    {
+     "id": "23b0e9d8e3ce",
+     "src": "gnews_en",
+     "src_name": "Google News EN",
+     "outlet": "Insider Gaming",
+     "group": "media",
+     "weight": 65,
+     "alert": true,
+     "title": "GTA 6 Has ‘1000+ Enterable Buildings’, But Rockstar Stopped Adding More a Year Ago",
+     "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQbElUT1FRRzBiZHVfWmtTRVZvRzliTl9xQXR4SENmOWZFVGlsMXd3Q0JGRzh6Q01ES3hZaXFpNjRGeTRjZUlRVFdJdDJVcGxzbEVXUkdTTHV0OUFIVVVOU3Jic2Q0U3A3bzB6SHcwMVRIV3NFOF9jdDZ1STd4U2JCMFJvQ2VhM0U?oc=5",
+     "ts": "2026-12-03T12:18:22Z",
+     "summary": ""
+    },
+    {
+     "id": "d9b389140a85",
+     "src": "insider_gaming",
+     "src_name": "Insider Gaming (Tom Henderson)",
+     "outlet": "",
+     "group": "insider",
+     "weight": 65,
+     "alert": true,
+     "title": "GTA 6 Has ‘1000+ Enterable Buildings’, But Rockstar Stopped Adding More a Year Ago",
+     "url": "https://insider-gaming.com/gta-6-1000-enterable-buildings-rockstar-one-year-ago/",
+     "ts": "2026-12-03T12:18:22Z",
+     "summary": "It has been confirmed that GTA 6 has more than 1,000 enterable buildings, but it took Rockstar over a year to fully flesh them out. The post GTA 6 Has ‘1000+ Enterable Buildings’, But Rockstar Stopped Adding More a Year Ago appeared first on Insider Gaming ."
+    }
+   ],
+   "tags": [
+    "анонс"
+   ],
+   "score": 88,
+   "level": "PROBABLE",
+   "alerted": "yellow",
+   "status": "new",
+   "ai": {
+    "title_ru": "В GTA 6 более 1000 заходимых зданий, но их не добавляют год",
+    "summary": "По данным Insider Gaming, в GTA 6 более 1000 зданий, в которые можно зайти. Rockstar перестала добавлять новые около года назад, чтобы успеть к релизу.",
+    "idea": "Сравним число заходимых зданий в GTA 5 и GTA 6 и объясним, почему Rockstar остановила добавление — это влияет на плотность мира и ожидания игроков.",
+    "hook": "В GTA 6 больше тысячи заходимых зданий — и их не добавляют уже год.",
+    "stars": 4,
+    "scale": 5,
+    "model": "GigaChat-3-Ultra",
+    "at": "2026-12-03T12:20:51Z"
+   },
+   "msg_id": 2905
+  },
+  {
+   "id": "cc2d920469bd",
+   "title": "'Our Working Conditions Are Top Notch' — GTA 6 Devs Explain Why They Voted Against Rockstar Union Deal",
+   "first_seen": "2026-12-03T11:50:55Z",
+   "updated": "2026-12-03T12:31:02Z",
+   "items": [
+    {
+     "id": "cc2d920469bd",
+     "src": "gnews_en",
+     "src_name": "Google News EN",
+     "outlet": "IGN",
+     "group": "media",
+     "weight": 70,
+     "alert": true,
+     "title": "'Our Working Conditions Are Top Notch' — GTA 6 Devs Explain Why They Voted Against Rockstar Union Deal",
+     "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1mdkNFMlhraDhLdUlBdHdTVFAxazA3cXpVeDg5MFd0Rm1sOXh0TmtrOWRuSHNuZDgwaGM3M1RjMTZKa19xWkZYWGt1X1Fhek9FdktwVVIxMWlPcmpVQ2p3akhndHFXb29VcDVMd0hsR2Q0dnFjRldwVkpB?oc=5",
+     "ts": "2026-12-03T11:43:18Z",
+     "summary": ""
+    },
+    {
+     "id": "bd9eb6740bad",
+     "src": "gnews_en",
+     "src_name": "Google News EN",
+     "outlet": "IGN Pakistan",
+     "group": "media",
+     "weight": 50,
+     "alert": true,
+     "title": "GTA 6 Devs Explain Why They Voted Against Rockstar Union Deal",
+     "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQSXMzaUJ6Q3BjbFdpcEtwcW03Q1J6d19DNm5XdWREcTRlSVVTblB3LS1zcWZmbW9YdXVhZm9GMU9KcDVJRWxMenprdUM0cFFSU3c3OUFsalRocmV1bFZSdldTbXMzXzg0bjNKM0JaMDQ0WWlPbGNDdldaLUY5U3dDbWRMSUVBZ0FXcWJnSU53cThxY0JhSFBNdWhfZ0h2aUQ3YnBoU1BncjU5TnRWNVRzNmhtZVVSa21XTjUwaHJB?oc=5",
+     "ts": "2026-12-03T11:57:12Z",
+     "summary": ""
+    },
+    {
+     "id": "09747fcbc704",
+     "src": "ign",
+     "src_name": "IGN",
+     "outlet": "",
+     "group": "media",
+     "weight": 70,
+     "alert": true,
+     "title": "GTA 6 Devs Explain Why They Voted Against Rockstar Union Deal",
+     "url": "https://www.ign.com/articles/gta-6-rockstar-unionizing-why-vote-failed",
+     "ts": "2026-12-03T11:42:12Z",
+     "summary": "A fresh report has revealed why Rockstar staff voted against a recognition agreement with the IWGB Game Workers Union."
+    }
+   ],
+   "tags": [
+    "анонс"
+   ],
+   "score": 100,
+   "level": "PROBABLE",
+   "alerted": "yellow",
+   "status": "new",
+   "ai": {
+    "title_ru": "Разработчики GTA 6 отказались от сделки с профсоюзом Rockstar",
+    "summary": "Разработчики GTA 6 проголосовали против сделки с профсоюзом Rockstar, сообщает IGN. В материале утверждается, что условия труда назвали «топовыми». Официальных комментариев от Rockstar по итогам голосования пока нет.",
+    "idea": "Коротко объясняем, почему разработчики отказались от сделки и что это значит для игроков: сроки, переработки и качество игры.",
+    "hook": "Разработчики GTA 6 сказали «нет» профсоюзу Rockstar. Вот что известно.",
+    "stars": 3,
+    "scale": 5,
+    "model": "GigaChat-3-Ultra",
+    "at": "2026-12-03T11:50:59Z"
+   },
+   "msg_id": 2900
+  },
+  {
+   "id": "9e6f45755244",
+   "title": "All Illegal Operations Locations & Key Valuables In GTA 6",
+   "first_seen": "2026-12-03T10:50:52Z",
+   "updated": "2026-12-03T12:31:02Z",
+   "items": [
+    {
+     "id": "9e6f45755244",
+     "src": "insider_gaming",
+     "src_name": "Insider Gaming (Tom Henderson)",
+     "outlet": "",
+     "group": "insider",
+     "weight": 65,
+     "alert": true,
+     "title": "All Illegal Operations Locations & Key Valuables In GTA 6",
+     "url": "https://insider-gaming.com/all-illegal-operations-locations-key-valuables-in-gta-6/",
+     "ts": "2026-12-03T10:44:01Z",
+     "summary": "Here's where to find every Illegal Operation in Grand Theft Auto 6, including all necessary Key Valuables to 100% each one. The post All Illegal Operations Locations & Key Valuables In GTA 6 appeared first on Insider Gaming ."
+    },
+    {
+     "id": "ab4b5c07c591",
+     "src": "gnews_en",
+     "src_name": "Google News EN",
+     "outlet": "Insider Gaming",
+     "group": "media",
+     "weight": 65,
+     "alert": true,
+     "title": "All Illegal Operations Locations & Key Valuables In GTA 6",
+     "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQeG5EbWxNWmswZ1ZxalZDbzJ4b2NBRGZUNFVIbnZDOEhQbFQwV2ROcHlKc3YwT3ZvMmpVZXB2SGpfN0NvMVFKU1pYWndtQVN2bWdRbXpVUEJUR0tNbFZoUHVhXzZ6VjlLYnREcDEzTWJYa1Q3NGNZTFRjNkQzRzJBMU5hNlh4R2tPNmpv?oc=5",
+     "ts": "2026-12-03T10:44:01Z",
+     "summary": ""
+    }
+   ],
+   "tags": [],
+   "score": 73,
+   "level": "PROBABLE",
+   "alerted": "yellow",
+   "status": "new",
+   "ai": {
+    "title_ru": "Все нелегальные операции GTA 6 и ключевые ценности — где искать",
+    "summary": "Insider Gaming (Tom Henderson) опубликовал карту всех нелегальных операций в GTA 6 и нужных ключевых ценностей для 100% каждой. Материал показывает, где искать каждую операцию и предметы.",
+    "idea": "Быстрый навигатор по всем нелегальным операциям GTA 6: карта, точки и ключевые ценности. Зрителю пригодится, чтобы закрыть 100% без блужданий.",
+    "hook": "Где все нелегальные операции в GTA 6 и нужные ценности — показываю.",
+    "stars": 3,
+    "scale": 5,
+    "model": "GigaChat-3-Ultra",
+    "at": "2026-12-03T10:50:57Z"
+   },
+   "msg_id": 2895
+  },
+  {
+   "id": "0aac291ad33b",
+   "title": "Youth mentoring program on Indy's east side hosts event about GTA VI",
+   "first_seen": "2026-12-03T04:40:45Z",
+   "updated": "2026-12-03T12:31:02Z",
+   "items": [
+    {
+     "id": "0aac291ad33b",
+     "src": "gnews_en",
+     "src_name": "Google News EN",
+     "outlet": "WTHR",
+     "group": "media",
+     "weight": 50,
+     "alert": true,
+     "title": "Youth mentoring program on Indy's east side hosts event about GTA VI",
+     "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNUUZDV1pielhESmhfcVQzS1d6cEpHMng3WWdjUWs1c1cxT3ZYZnhnVkhRU0JQZTlWY3g1djduRGN4V2pHaS1QNUxDZkZMZ25zTENMbXNEeUJfeDFQdVZxTHlEeXZOUEJaelE0LUo2ZHhmM2pCc2o4aHo5SlVPQ0lFQkJydmlDV0R0VGZfaVVYemhrVElGOWhEQVIybU1scGFCRV9weklzX1l5X05zdHk2ZGY3Zk5hb1Nzd0xJNjZKbjg4NzllTU1GZlBZaHQ5cV9zdFhPRWgtaDNRdXU0dF9N?oc=5",
+     "ts": "2026-12-03T04:30:00Z",
+     "summary": ""
+    },
+    {
+     "id": "81920c1e28fd",
+     "src": "gnews_en",
+     "src_name": "Google News EN",
+     "outlet": "WTHR",
+     "group": "media",
+     "weight": 50,
+     "alert": true,
+     "title": "Local youth mentoring program on hosts event about GTA VI",
+     "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNUEdpWTlVM0pUT3RXRWU2OEU2bTBQSkF5X19paGlGWWhUVHpFb3Vwby1aZHhpNVA2ZG1sMGxxTFRZRU5ia29zZ04yM0JpUEN4ZEhjYUY3WldwX3RldldlMEpZeXk5dXIwZEw4TVZ0Mm8tRzBHX2tuUWxqd09TNmtrNTFlcVRmSGduaFI2U25TVEZnMzItU3FMNmNzSXd5ZUdhYnFUbFdoM2VRMmdlYm40WGdQeVpvSm9ZbHk1azlmQkFFTzJFOFJZTTh1Ml83UmxmbTJWbGJPU1l5aUhRZ045bWNtNFJMYWRqbEk0SWUtZ3U?oc=5",
+     "ts": "2026-12-03T05:54:00Z",
+     "summary": ""
+    },
+    {
+     "id": "556eb030d621",
+     "src": "gnews_en",
+     "src_name": "Google News EN",
+     "outlet": "WTHR",
+     "group": "media",
+     "weight": 50,
+     "alert": true,
+     "title": "Local youth mentoring program hosts event to discuss GTA VI's impact",
+     "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNZG5vX2xKdC11a2Fwb3lzTHRvRE1ld1dlcWZsOU8zVk8tMVMwelRaSk1kbEN1X1JvZ3lObjRpVE5DMk5TUk44ZmYtVERzSUhyM3hkQ1VSNkp2ekdOR0p6TWJac3BZZHRqWmdMdjZIeF94QmhjRjZvekI0RzRqX3NRR2V1a2xoMlVBRV81bWFJQ3hlMlVCRTc5TF9kTTVPWi1zaDdndUU5SlQxNnRfMExXSF9TWXh5TTFKc19OdmFwa3dXYXY3OFM2Vy1GQ2FLV2JzemRjZ2pzYTg4X2xtT2Q0?oc=5",
+     "ts": "2026-12-03T12:12:00Z",
+     "summary": ""
+    }
+   ],
+   "tags": [],
+   "score": 50,
+   "level": "PROBABLE",
+   "alerted": "",
+   "status": "new"
+  },
+  {
+   "id": "30a8e51aaa58",
+   "title": "Почему взломанная PS5 Pro запускает GTA 6 со скоростью 120 кадров в секунду, а обычная — нет?",
+   "first_seen": "2026-12-02T18:20:52Z",
+   "updated": "2026-12-03T12:31:02Z",
+   "items": [
+    {
+     "id": "30a8e51aaa58",
+     "src": "gnews_ru",
+     "src_name": "Google News RU",
+     "outlet": "Журнал Ситилинк",
+     "group": "media_ru",
+     "weight": 40,
+     "alert": true,
+     "title": "Почему взломанная PS5 Pro запускает GTA 6 со скоростью 120 кадров в секунду, а обычная — нет?",
+     "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNZFdBbWt3QnpWM1ZtRmV1d2pGR0hDRXNwV3hYUGFQcE9oWmxOZ0hvWDVsN1JHZjZRMkFCR09KMDEyM3U4TWlFblRzY3M2T29mVFhFVDBkWnFPSlZ6U1BZZi05Y2FGMGhzWEJaRkNHelFiQlpnQ0tkOXc4SUdZZW9wN3lZeFhsb2ZnTTRFcEJwNWRyMHBXZW5HSndmak9ybWkxal9leFdIRVVnMmVuWnk1V0lMLXRTNF95MlpJWlZGRFJlV0tZZlJhTTZYbw?oc=5",
+     "ts": "2026-12-02T10:08:52Z",
+     "summary": ""
+    },
+    {
+     "id": "14d325f25b53",
+     "src": "gnews_ru",
+     "src_name": "Google News RU",
+     "outlet": "Журнал Ситилинк",
+     "group": "media_ru",
+     "weight": 40,
+     "alert": true,
+     "title": "Почему взломанная PS5 Pro запускает GTA 6 со скоростью 120 кадров в секунду, а обычная — нет?",
+     "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNSHRBOFpWS0pDLWZGNGRIY0E1a3lwWTNCVGRIay03d1VoQ3dJUG00N1A1UnQ5NEtGRlpQbkwwTktaUVFGUTJROFhaRm5wRldOYnphQ2VxLUZiZzJTeFM2YTNfNUg3dTdMN2NKUU4xNUNMMlM4TlRKVjBqVnFRNHRKWW5EQWNvNEcxU0k5NWVXMTVITklzXzFPVmptTDR5dno5UzBRRDAxMmNqQWRNWm9hOFA1ZVJuMG5kMEY5Ri1PZUdZMU1MalRyVVZ3?oc=5",
+     "ts": "2026-12-02T18:09:40Z",
+     "summary": ""
+    }
+   ],
+   "tags": [],
+   "score": 40,
+   "level": "PROBABLE",
+   "alerted": "",
+   "status": "new"
+  },
+  {
+   "id": "d072bdf98438",
+   "title": "GTA 6 Fresh Evidence Puzzle Solution: How to complete the puzzle in Fresh Evidence",
+   "first_seen": "2026-12-02T16:50:46Z",
+   "updated": "2026-12-03T12:31:02Z",
+   "items": [
+    {
+     "id": "d072bdf98438",
+     "src": "vgc",
+     "src_name": "VGC",
+     "outlet": "",
+     "group": "media",
+     "weight": 70,
+     "alert": true,
+     "title": "GTA 6 Fresh Evidence Puzzle Solution: How to complete the puzzle in Fresh Evidence",
+     "url": "https://www.videogameschronicle.com/guide/gta-6-fresh-evidence-puzzle-solution/",
+     "ts": "2026-12-02T16:42:53Z",
+     "summary": "What is the Fresh Evidence Puzzle Solution? This guide explains it"
+    },
+    {
+     "id": "50d2e0f20e44",
+     "src": "gnews_en",
+     "src_name": "Google News EN",
+     "outlet": "Video Games Chronicle",
+     "group": "media",
+     "weight": 70,
+     "alert": true,
+     "title": "GTA 6 Fresh Evidence Puzzle Solution: How to complete the puzzle in Fresh Evidence",
+     "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOZFNBWjRpdl9hVF9WdkVBUEdaRV95TzE3emlnaC1xSFJnY1lDRVJzbFlZeHB1WU52Ry1WTVNDd3djOFZyVHFkOGM3VE1RTFJydEtVa3pxQ1hvMTJLNGhfMVBPTjhHZ0ZQazFVZkpqb2NsSWU4alRmZDROeVRHOWRqa2JvSGdOZw?oc=5",
+     "ts": "2026-12-02T16:42:53Z",
+     "summary": ""
+    },
+    {
+     "id": "7eb5e5b6a1d6",
+     "src": "insider_gaming",
+     "src_name": "Insider Gaming (Tom Henderson)",
+     "outlet": "",
+     "group": "insider",
+     "weight": 65,
+     "alert": true,
+     "title": "Fresh Evidence Dildo Puzzle Solution & Walkthrough in GTA 6",
+     "url": "https://insider-gaming.com/fresh-evidence-dildo-gta-6/",
+     "ts": "2026-12-03T12:25:21Z",
+     "summary": "If you're having trouble choosing the correct dildo to use in GTA 6's Fresh Evidence puzzle, we have the solution and why it is. The post Fresh Evidence Dildo Puzzle Solution & Walkthrough in GTA 6 appeared first on Insider Gaming ."
+    }
+   ],
+   "tags": [],
+   "score": 86,
+   "level": "HIGH CONFIDENCE",
+   "alerted": "yellow",
+   "status": "new",
+   "ai_fail": 1,
+   "ai_error": "ValueError: нет полей: title_ru",
+   "ai": {
+    "title_ru": "Свежая улика в GTA 6: как решить загадку",
+    "summary": "По данным Video Games Chronicle, появилось решение головоломки Fresh Evidence в GTA 6. VGC объясняют, как пройти этот пазл шаг за шагом.",
+    "idea": "Короткий туториал: показываем 3–4 шага решения Fresh Evidence с таймером и результатом. Зрителю важно быстро получить ответ без спойлеров лишнего.",
+    "hook": "Застрял на Fresh Evidence? Вот решение за 40 секунд.",
+    "stars": 3,
+    "scale": 5,
+    "model": "GigaChat-3-Ultra",
+    "at": "2026-12-02T17:01:19Z"
+   },
+   "msg_id": 2835
+  },
+  {
+   "id": "e65a532965ab",
+   "title": "Grand Theft Auto VI – Where to Find the Declasse Applesauce Bobcat",
+   "first_seen": "2026-12-03T12:31:02Z",
+   "updated": "2026-12-03T12:31:02Z",
+   "items": [
+    {
+     "id": "e65a532965ab",
+     "src": "gnews_en",
+     "src_name": "Google News EN",
+     "outlet": "Gamer Social Club",
+     "group": "media",
+     "weight": 50,
+     "alert": true,
+     "title": "Grand Theft Auto VI – Where to Find the Declasse Applesauce Bobcat",
+     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOZ19rTEZ1RTdib0lHaDhLLWx0OVlSYmJJa2VQOTdwd1RXRHFQSEFwNk90X3RSYXNVYnV1WG4xM3BSa3VjV1BsaFNaWGZ6eFBDa2tBODBBWm5FNjA4T2dFaFllNkRSTFRmbnBtajNwcTMwdEVqT0dvX0o0RUZuQURGQnVDWEM2V1FOZUV5UE4tampiMmZJNXBaaXI4eko3M0hya0xtUkV3?oc=5",
+     "ts": "2026-12-03T10:04:50Z",
+     "summary": ""
+    }
+   ],
+   "tags": [],
+   "score": 50,
+   "level": "PROBABLE",
+   "alerted": "",
+   "status": "new"
+  },
+  {
+   "id": "fbbd761d6f2e",
+   "title": "‘GTA 6’ Has A Bank Vault That Pays Out More Than Any Other Score",
+   "first_seen": "2026-12-03T12:31:02Z",
+   "updated": "2026-12-03T12:31:02Z",
+   "items": [
+    {
+     "id": "fbbd761d6f2e",
+     "src": "gnews_en",
+     "src_name": "Google News EN",
+     "outlet": "Yahoo Tech",
+     "group": "media",
+     "weight": 50,
+     "alert": true,
+     "title": "‘GTA 6’ Has A Bank Vault That Pays Out More Than Any Other Score",
+     "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNZjB2d2RpSDZoY19YS3ZOaVk1TXJpb1ZVaG90eXVuWWU2d0ZScXpIUTZxQ051TUtiRUhUZVlvNjhiSk1Ra2x0ZVU2aFduenhmeHQ5UUdVTnRTc044X0FPb1B2cUsxSFN2QmN2ektzX0FBZGd3RXUxbXZFWXRMYkRuZA?oc=5",
+     "ts": "2026-12-03T12:00:50Z",
+     "summary": ""
+    }
+   ],
+   "tags": [],
+   "score": 50,
+   "level": "PROBABLE",
+   "alerted": "",
+   "status": "new"
+  },
+  {
+   "id": "30dcc1761a6b",
+   "title": "GTA VI marketing: How Rockstar transformed Miami",
+   "first_seen": "2026-12-03T12:31:02Z",
+   "updated": "2026-12-03T12:31:02Z",
+   "items": [
+    {
+     "id": "30dcc1761a6b",
+     "src": "gnews_en",
+     "src_name": "Google News EN",
+     "outlet": "ContentGrip",
+     "group": "media",
+     "weight": 50,
+     "alert": true,
+     "title": "GTA VI marketing: How Rockstar transformed Miami",
+     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1Hc1BnRmpzdmxKVy1uVzlxVGJTdDFNejZPNFlxWEMyOTI4Znl6STZxWThhMzRITngzMVVDenRNaGlhTGFBZFRJREJLRkM2MEVZOGtiODRHRlNJT1lYcFc5dg?oc=5",
+     "ts": "2026-12-03T12:20:48Z",
+     "summary": ""
+    }
+   ],
+   "tags": [],
+   "score": 50,
+   "level": "PROBABLE",
+   "alerted": "",
+   "status": "new"
+  },
+  {
+   "id": "19ce77476927",
+   "title": "Игроки GTA VI раскритиковали гаражи на одну машину",
+   "first_seen": "2026-12-03T12:31:02Z",
+   "updated": "2026-12-03T12:31:02Z",
+   "items": [
+    {
+     "id": "19ce77476927",
+     "src": "gnews_ru",
+     "src_name": "Google News RU",
+     "outlet": "Techora.ru",
+     "group": "media_ru",
+     "weight": 40,
+     "alert": true,
+     "title": "Игроки GTA VI раскритиковали гаражи на одну машину",
+     "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5YUm5GQ1dfUFdGbDRwcElxS3QyMG9lRDBIMVdnOS01eC1kXzVwYVFURTktUDBnQ0NGZVhJd29oWGZBNm01MXUwWTFTdUJ0Zm9aWGoybUpxS045a2plazJhd2NKR1NuWnFyVTdjQXZoZV9YTjZyQjFmMA?oc=5",
+     "ts": "2026-12-03T12:21:18Z",
+     "summary": ""
+    }
+   ],
+   "tags": [],
+   "score": 40,
+   "level": "PROBABLE",
+   "alerted": "",
+   "status": "new"
+  },
+  {
+   "id": "40039abf58a6",
+   "title": "Rockstar и мем «6–7»: почему GTA 6 избегает сиюминутных трендов",
+   "first_seen": "2026-12-03T12:31:02Z",
+   "updated": "2026-12-03T12:31:02Z",
+   "items": [
+    {
+     "id": "40039abf58a6",
+     "src": "gnews_ru",
+     "src_name": "Google News RU",
+     "outlet": "carexpo.ru",
+     "group": "media_ru",
+     "weight": 40,
+     "alert": true,
+     "title": "Rockstar и мем «6–7»: почему GTA 6 избегает сиюминутных трендов",
+     "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOcWR6MDlWdmk2dFBtYWxYT2tlb3l3aEQxc0pLZ0I2N1ZzZTlxdndSQXdrR0o0S1hEclZjRHJfZ1BoTXdacmFjczFqQTl4MUJpY0VabG9seU5WbWJvMVVzYjdQNldvLTUtc1lPLXVIcThYZTBoRnpoZ1BCZ0ZoZjgxemZyd2JCWEVVY0lpUlpqUGk?oc=5",
+     "ts": "2026-12-03T12:23:23Z",
+     "summary": ""
+    }
+   ],
+   "tags": [],
+   "score": 40,
+   "level": "PROBABLE",
+   "alerted": "",
+   "status": "new"
+  },
+  {
+   "id": "d13dd4466f43",
+   "title": "В GTA 6 больше 33 тысяч уникальных неигровых персонажей",
+   "first_seen": "2026-12-03T12:31:02Z",
+   "updated": "2026-12-03T12:31:02Z",
+   "items": [
+    {
+     "id": "d13dd4466f43",
+     "src": "gnews_ru",
+     "src_name": "Google News RU",
+     "outlet": "Igromania.ru",
+     "group": "media_ru",
+     "weight": 40,
+     "alert": true,
+     "title": "В GTA 6 больше 33 тысяч уникальных неигровых персонажей",
+     "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOSWxXYloweWVEenBKWGJBWGkycEl6MXdFdjZyVDBKdU5kMnZEa3ZCNmpOV1FBRWRjWWo5Slkxdl9aalEzTkstTHJKemFvYnZpMmo1UFNPWkg5VmticFFUZ1JkV1hXMFFOV2lzeEVDc0dvLTlKT0RzbExPb2tyVjNJNkZrT01ZN21aSjRHN1lyTVh0NkM4SzNiVFJVa1VsaFU?oc=5",
+     "ts": "2026-12-03T12:27:32Z",
+     "summary": ""
+    }
+   ],
+   "tags": [],
+   "score": 40,
+   "level": "PROBABLE",
+   "alerted": "",
+   "status": "new"
+  },
+  {
    "id": "e2c0ffa014b1",
    "title": "😀 Основателя порта GTA 6 на ПК АРЕСТОВАЛИ — к разработчику под ником Orkan, известного портом Leonidas и Leonida Legacy, пришла полиция Проект, очевидно, теперь",
    "first_seen": "2026-12-03T02:40:48Z",
@@ -494,43 +973,6 @@
    "status": "new"
   },
   {
-   "id": "23b0e9d8e3ce",
-   "title": "GTA 6 Has ‘1000+ Enterable Buildings’, But Rockstar Stopped Adding More a Year Ago",
-   "first_seen": "2026-12-03T12:20:47Z",
-   "updated": "2026-12-03T12:20:47Z",
-   "items": [
-    {
-     "id": "23b0e9d8e3ce",
-     "src": "gnews_en",
-     "src_name": "Google News EN",
-     "outlet": "Insider Gaming",
-     "group": "media",
-     "weight": 65,
-     "alert": true,
-     "title": "GTA 6 Has ‘1000+ Enterable Buildings’, But Rockstar Stopped Adding More a Year Ago",
-     "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQbElUT1FRRzBiZHVfWmtTRVZvRzliTl9xQXR4SENmOWZFVGlsMXd3Q0JGRzh6Q01ES3hZaXFpNjRGeTRjZUlRVFdJdDJVcGxzbEVXUkdTTHV0OUFIVVVOU3Jic2Q0U3A3bzB6SHcwMVRIV3NFOF9jdDZ1STd4U2JCMFJvQ2VhM0U?oc=5",
-     "ts": "2026-12-03T12:18:22Z",
-     "summary": ""
-    }
-   ],
-   "tags": [],
-   "score": 65,
-   "level": "PROBABLE",
-   "alerted": "yellow",
-   "status": "new",
-   "ai": {
-    "title_ru": "В GTA 6 более 1000 заходимых зданий, но их не добавляют год",
-    "summary": "По данным Insider Gaming, в GTA 6 более 1000 зданий, в которые можно зайти. Rockstar перестала добавлять новые около года назад, чтобы успеть к релизу.",
-    "idea": "Сравним число заходимых зданий в GTA 5 и GTA 6 и объясним, почему Rockstar остановила добавление — это влияет на плотность мира и ожидания игроков.",
-    "hook": "В GTA 6 больше тысячи заходимых зданий — и их не добавляют уже год.",
-    "stars": 4,
-    "scale": 5,
-    "model": "GigaChat-3-Ultra",
-    "at": "2026-12-03T12:20:51Z"
-   },
-   "msg_id": 2905
-  },
-  {
    "id": "4c9a287d58c0",
    "title": "В DF смогли запустить GTA 6 при 120 fps на PS5 с помощью Veyra NR и видеокарты RTX 5090",
    "first_seen": "2026-12-03T10:31:08Z",
@@ -818,56 +1260,6 @@
    "level": "PROBABLE",
    "alerted": "",
    "status": "new"
-  },
-  {
-   "id": "cc2d920469bd",
-   "title": "'Our Working Conditions Are Top Notch' — GTA 6 Devs Explain Why They Voted Against Rockstar Union Deal",
-   "first_seen": "2026-12-03T11:50:55Z",
-   "updated": "2026-12-03T12:01:12Z",
-   "items": [
-    {
-     "id": "cc2d920469bd",
-     "src": "gnews_en",
-     "src_name": "Google News EN",
-     "outlet": "IGN",
-     "group": "media",
-     "weight": 70,
-     "alert": true,
-     "title": "'Our Working Conditions Are Top Notch' — GTA 6 Devs Explain Why They Voted Against Rockstar Union Deal",
-     "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1mdkNFMlhraDhLdUlBdHdTVFAxazA3cXpVeDg5MFd0Rm1sOXh0TmtrOWRuSHNuZDgwaGM3M1RjMTZKa19xWkZYWGt1X1Fhek9FdktwVVIxMWlPcmpVQ2p3akhndHFXb29VcDVMd0hsR2Q0dnFjRldwVkpB?oc=5",
-     "ts": "2026-12-03T11:43:18Z",
-     "summary": ""
-    },
-    {
-     "id": "bd9eb6740bad",
-     "src": "gnews_en",
-     "src_name": "Google News EN",
-     "outlet": "IGN Pakistan",
-     "group": "media",
-     "weight": 50,
-     "alert": true,
-     "title": "GTA 6 Devs Explain Why They Voted Against Rockstar Union Deal",
-     "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQSXMzaUJ6Q3BjbFdpcEtwcW03Q1J6d19DNm5XdWREcTRlSVVTblB3LS1zcWZmbW9YdXVhZm9GMU9KcDVJRWxMenprdUM0cFFSU3c3OUFsalRocmV1bFZSdldTbXMzXzg0bjNKM0JaMDQ0WWlPbGNDdldaLUY5U3dDbWRMSUVBZ0FXcWJnSU53cThxY0JhSFBNdWhfZ0h2aUQ3YnBoU1BncjU5TnRWNVRzNmhtZVVSa21XTjUwaHJB?oc=5",
-     "ts": "2026-12-03T11:57:12Z",
-     "summary": ""
-    }
-   ],
-   "tags": [],
-   "score": 78,
-   "level": "PROBABLE",
-   "alerted": "yellow",
-   "status": "new",
-   "ai": {
-    "title_ru": "Разработчики GTA 6 отказались от сделки с профсоюзом Rockstar",
-    "summary": "Разработчики GTA 6 проголосовали против сделки с профсоюзом Rockstar, сообщает IGN. В материале утверждается, что условия труда назвали «топовыми». Официальных комментариев от Rockstar по итогам голосования пока нет.",
-    "idea": "Коротко объясняем, почему разработчики отказались от сделки и что это значит для игроков: сроки, переработки и качество игры.",
-    "hook": "Разработчики GTA 6 сказали «нет» профсоюзу Rockstar. Вот что известно.",
-    "stars": 3,
-    "scale": 5,
-    "model": "GigaChat-3-Ultra",
-    "at": "2026-12-03T11:50:59Z"
-   },
-   "msg_id": 2900
   },
   {
    "id": "b14c095b5685",
@@ -2229,43 +2621,6 @@
    "level": "PROBABLE",
    "alerted": "",
    "status": "new"
-  },
-  {
-   "id": "9e6f45755244",
-   "title": "All Illegal Operations Locations & Key Valuables In GTA 6",
-   "first_seen": "2026-12-03T10:50:52Z",
-   "updated": "2026-12-03T10:50:52Z",
-   "items": [
-    {
-     "id": "9e6f45755244",
-     "src": "insider_gaming",
-     "src_name": "Insider Gaming (Tom Henderson)",
-     "outlet": "",
-     "group": "insider",
-     "weight": 65,
-     "alert": true,
-     "title": "All Illegal Operations Locations & Key Valuables In GTA 6",
-     "url": "https://insider-gaming.com/all-illegal-operations-locations-key-valuables-in-gta-6/",
-     "ts": "2026-12-03T10:44:01Z",
-     "summary": "Here's where to find every Illegal Operation in Grand Theft Auto 6, including all necessary Key Valuables to 100% each one. The post All Illegal Operations Locations & Key Valuables In GTA 6 appeared first on Insider Gaming ."
-    }
-   ],
-   "tags": [],
-   "score": 65,
-   "level": "PROBABLE",
-   "alerted": "yellow",
-   "status": "new",
-   "ai": {
-    "title_ru": "Все нелегальные операции GTA 6 и ключевые ценности — где искать",
-    "summary": "Insider Gaming (Tom Henderson) опубликовал карту всех нелегальных операций в GTA 6 и нужных ключевых ценностей для 100% каждой. Материал показывает, где искать каждую операцию и предметы.",
-    "idea": "Быстрый навигатор по всем нелегальным операциям GTA 6: карта, точки и ключевые ценности. Зрителю пригодится, чтобы закрыть 100% без блужданий.",
-    "hook": "Где все нелегальные операции в GTA 6 и нужные ценности — показываю.",
-    "stars": 3,
-    "scale": 5,
-    "model": "GigaChat-3-Ultra",
-    "at": "2026-12-03T10:50:57Z"
-   },
-   "msg_id": 2895
   },
   {
    "id": "d52340c91b44",
@@ -5093,45 +5448,6 @@
    ],
    "tags": [],
    "score": 40,
-   "level": "PROBABLE",
-   "alerted": "",
-   "status": "new"
-  },
-  {
-   "id": "0aac291ad33b",
-   "title": "Youth mentoring program on Indy's east side hosts event about GTA VI",
-   "first_seen": "2026-12-03T04:40:45Z",
-   "updated": "2026-12-03T06:10:46Z",
-   "items": [
-    {
-     "id": "0aac291ad33b",
-     "src": "gnews_en",
-     "src_name": "Google News EN",
-     "outlet": "WTHR",
-     "group": "media",
-     "weight": 50,
-     "alert": true,
-     "title": "Youth mentoring program on Indy's east side hosts event about GTA VI",
-     "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNUUZDV1pielhESmhfcVQzS1d6cEpHMng3WWdjUWs1c1cxT3ZYZnhnVkhRU0JQZTlWY3g1djduRGN4V2pHaS1QNUxDZkZMZ25zTENMbXNEeUJfeDFQdVZxTHlEeXZOUEJaelE0LUo2ZHhmM2pCc2o4aHo5SlVPQ0lFQkJydmlDV0R0VGZfaVVYemhrVElGOWhEQVIybU1scGFCRV9weklzX1l5X05zdHk2ZGY3Zk5hb1Nzd0xJNjZKbjg4NzllTU1GZlBZaHQ5cV9zdFhPRWgtaDNRdXU0dF9N?oc=5",
-     "ts": "2026-12-03T04:30:00Z",
-     "summary": ""
-    },
-    {
-     "id": "81920c1e28fd",
-     "src": "gnews_en",
-     "src_name": "Google News EN",
-     "outlet": "WTHR",
-     "group": "media",
-     "weight": 50,
-     "alert": true,
-     "title": "Local youth mentoring program on hosts event about GTA VI",
-     "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNUEdpWTlVM0pUT3RXRWU2OEU2bTBQSkF5X19paGlGWWhUVHpFb3Vwby1aZHhpNVA2ZG1sMGxxTFRZRU5ia29zZ04yM0JpUEN4ZEhjYUY3WldwX3RldldlMEpZeXk5dXIwZEw4TVZ0Mm8tRzBHX2tuUWxqd09TNmtrNTFlcVRmSGduaFI2U25TVEZnMzItU3FMNmNzSXd5ZUdhYnFUbFdoM2VRMmdlYm40WGdQeVpvSm9ZbHk1azlmQkFFTzJFOFJZTTh1Ml83UmxmbTJWbGJPU1l5aUhRZ045bWNtNFJMYWRqbEk0SWUtZ3U?oc=5",
-     "ts": "2026-12-03T05:54:00Z",
-     "summary": ""
-    }
-   ],
-   "tags": [],
-   "score": 50,
    "level": "PROBABLE",
    "alerted": "",
    "status": "new"
@@ -11679,32 +11995,6 @@
    "msg_id": 2774
   },
   {
-   "id": "30a8e51aaa58",
-   "title": "Почему взломанная PS5 Pro запускает GTA 6 со скоростью 120 кадров в секунду, а обычная — нет?",
-   "first_seen": "2026-12-02T18:20:52Z",
-   "updated": "2026-12-02T18:20:52Z",
-   "items": [
-    {
-     "id": "30a8e51aaa58",
-     "src": "gnews_ru",
-     "src_name": "Google News RU",
-     "outlet": "Журнал Ситилинк",
-     "group": "media_ru",
-     "weight": 40,
-     "alert": true,
-     "title": "Почему взломанная PS5 Pro запускает GTA 6 со скоростью 120 кадров в секунду, а обычная — нет?",
-     "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNZFdBbWt3QnpWM1ZtRmV1d2pGR0hDRXNwV3hYUGFQcE9oWmxOZ0hvWDVsN1JHZjZRMkFCR09KMDEyM3U4TWlFblRzY3M2T29mVFhFVDBkWnFPSlZ6U1BZZi05Y2FGMGhzWEJaRkNHelFiQlpnQ0tkOXc4SUdZZW9wN3lZeFhsb2ZnTTRFcEJwNWRyMHBXZW5HSndmak9ybWkxal9leFdIRVVnMmVuWnk1V0lMLXRTNF95MlpJWlZGRFJlV0tZZlJhTTZYbw?oc=5",
-     "ts": "2026-12-02T10:08:52Z",
-     "summary": ""
-    }
-   ],
-   "tags": [],
-   "score": 40,
-   "level": "PROBABLE",
-   "alerted": "",
-   "status": "new"
-  },
-  {
    "id": "240d749986d6",
    "title": "Interview: Rockstar’s Rob Nelson on ‘Grand Theft Auto VI’ and Satire in a Post-Satire World",
    "first_seen": "2026-12-02T18:20:52Z",
@@ -12887,58 +13177,6 @@
    "level": "PROBABLE",
    "alerted": "",
    "status": "new"
-  },
-  {
-   "id": "d072bdf98438",
-   "title": "GTA 6 Fresh Evidence Puzzle Solution: How to complete the puzzle in Fresh Evidence",
-   "first_seen": "2026-12-02T16:50:46Z",
-   "updated": "2026-12-02T17:01:14Z",
-   "items": [
-    {
-     "id": "d072bdf98438",
-     "src": "vgc",
-     "src_name": "VGC",
-     "outlet": "",
-     "group": "media",
-     "weight": 70,
-     "alert": true,
-     "title": "GTA 6 Fresh Evidence Puzzle Solution: How to complete the puzzle in Fresh Evidence",
-     "url": "https://www.videogameschronicle.com/guide/gta-6-fresh-evidence-puzzle-solution/",
-     "ts": "2026-12-02T16:42:53Z",
-     "summary": "What is the Fresh Evidence Puzzle Solution? This guide explains it"
-    },
-    {
-     "id": "50d2e0f20e44",
-     "src": "gnews_en",
-     "src_name": "Google News EN",
-     "outlet": "Video Games Chronicle",
-     "group": "media",
-     "weight": 70,
-     "alert": true,
-     "title": "GTA 6 Fresh Evidence Puzzle Solution: How to complete the puzzle in Fresh Evidence",
-     "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOZFNBWjRpdl9hVF9WdkVBUEdaRV95TzE3emlnaC1xSFJnY1lDRVJzbFlZeHB1WU52Ry1WTVNDd3djOFZyVHFkOGM3VE1RTFJydEtVa3pxQ1hvMTJLNGhfMVBPTjhHZ0ZQazFVZkpqb2NsSWU4alRmZDROeVRHOWRqa2JvSGdOZw?oc=5",
-     "ts": "2026-12-02T16:42:53Z",
-     "summary": ""
-    }
-   ],
-   "tags": [],
-   "score": 78,
-   "level": "PROBABLE",
-   "alerted": "yellow",
-   "status": "new",
-   "ai_fail": 1,
-   "ai_error": "ValueError: нет полей: title_ru",
-   "ai": {
-    "title_ru": "Свежая улика в GTA 6: как решить загадку",
-    "summary": "По данным Video Games Chronicle, появилось решение головоломки Fresh Evidence в GTA 6. VGC объясняют, как пройти этот пазл шаг за шагом.",
-    "idea": "Короткий туториал: показываем 3–4 шага решения Fresh Evidence с таймером и результатом. Зрителю важно быстро получить ответ без спойлеров лишнего.",
-    "hook": "Застрял на Fresh Evidence? Вот решение за 40 секунд.",
-    "stars": 3,
-    "scale": 5,
-    "model": "GigaChat-3-Ultra",
-    "at": "2026-12-02T17:01:19Z"
-   },
-   "msg_id": 2835
   },
   {
    "id": "c78bd2fe238c",
@@ -113956,71 +114194,19 @@
     "at": "2026-11-26T12:31:35Z"
    },
    "msg_id": 2334
-  },
-  {
-   "id": "661c978d03bf",
-   "title": "Не Xbox-билдом единым — разработчики с AnyPS5 получили доступ к файлам GTA 6 для PlayStation 5 и уже начали работу",
-   "first_seen": "2026-11-26T12:21:23Z",
-   "updated": "2026-11-26T12:21:23Z",
-   "items": [
-    {
-     "id": "661c978d03bf",
-     "src": "gnews_ru",
-     "src_name": "Google News RU",
-     "outlet": "GoHa.Ru",
-     "group": "media_ru",
-     "weight": 40,
-     "alert": true,
-     "title": "Не Xbox-билдом единым — разработчики с AnyPS5 получили доступ к файлам GTA 6 для PlayStation 5 и уже начали работу",
-     "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQRXd1OXYwbzJwaVdqdE1BTnlfcVJ6UlRXenZxOFJVanZSOVktUm1EY1pQNkh2MFVqdjRCdkJ4MDIwakpnQVNwUlRhSDJhN19MZkpIekxkWVBkMVpHeVJDTDVrTmlfMUk1S2prX3dncHNJT0IwVkVCdXlKTzlrbUNJZGxaTlVPM0tXbnlsNlN2ZGlRMFZienpyNzdzc2dNOEtuRWpLTHliRE5tUjFIOVZTQzBFYnlINkl5REdSYkxmaHNZYmUxT2tfMWRMdS1aUXNhMkI3aF9fVVptdEVw?oc=5",
-     "ts": "2026-11-26T12:12:01Z",
-     "summary": ""
-    }
-   ],
-   "tags": [],
-   "score": 40,
-   "level": "PROBABLE",
-   "alerted": "",
-   "status": "new"
-  },
-  {
-   "id": "0d869757986a",
-   "title": "Grand Theft Auto VI is a huge cultural moment – it’s time to stop asking if video games are art",
-   "first_seen": "2026-11-26T12:21:23Z",
-   "updated": "2026-11-26T12:21:23Z",
-   "items": [
-    {
-     "id": "0d869757986a",
-     "src": "gnews_en",
-     "src_name": "Google News EN",
-     "outlet": "The Conversation",
-     "group": "media",
-     "weight": 50,
-     "alert": true,
-     "title": "Grand Theft Auto VI is a huge cultural moment – it’s time to stop asking if video games are art",
-     "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOeDZMTkJIbHY0cXNPcFltUWk1dGxud3J5TGoyN0c4UDloM3hpS1FEMVlSSERGWkk2dlVsLUhHVmNuMHRNZEhrVUZyZnM1TFdqUjFEUG5VQTFmU2ZveDZYOXVQYW5ZUVZFZkZhMU9zdmhUV0VFS0lIWlpMY3N6MnlnMnFnZWswUlRLZW05R3FNWHBwUDJKQ1F2WUtrczY3d3hkNUtlcUFXRnB3ZkVxZEh6TVM2T0VZN2U2ZnhRMS1HUE1ITk9ucmc?oc=5",
-     "ts": "2026-11-26T12:15:51Z",
-     "summary": ""
-    }
-   ],
-   "tags": [],
-   "score": 50,
-   "level": "PROBABLE",
-   "alerted": "",
-   "status": "new"
   }
  ],
  "meta": {
   "started": "2026-10-14T06:27:48Z",
-  "last_run": "2026-12-03T12:20:52Z",
+  "last_run": "2026-12-03T12:31:02Z",
   "last_log": [
-   "rockstar_site: 0/19",
-   "gnews_en: 98/100",
+   "rockstar_site: 0/18",
+   "gnews_en: 97/100",
    "gnews_ru: 98/100",
    "gamesbeat: 1/10",
    "vgc: 6/10",
-   "insider_gaming: 3/10",
-   "ign: 5/20",
+   "insider_gaming: 5/10",
+   "ign: 6/20",
    "eurogamer: 10/100",
    "dexerto_gta: 7/50",
    "rockstarintel: 10/10",
@@ -114029,7 +114215,7 @@
    "tg_gtavistar: 11/12",
    "tg_gta6deluxe: 7/7",
    "tg_gta6_m: 0/1",
-   "tg_gta6newsdaily: 2/17"
+   "tg_gta6newsdaily: 1/17"
   ],
   "digest": "2026-12-03@9",
   "tg_offset": 854319078
