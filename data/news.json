@@ -1,6 +1,45 @@
 {
  "stories": [
   {
+   "id": "0095d97c299e",
+   "title": "The Music of GTA 6 Gets Live Show at The Game Awards",
+   "first_seen": "2026-12-04T23:20:50Z",
+   "updated": "2026-12-04T23:20:50Z",
+   "items": [
+    {
+     "id": "0095d97c299e",
+     "src": "insider_gaming",
+     "src_name": "Insider Gaming (Tom Henderson)",
+     "outlet": "",
+     "group": "insider",
+     "weight": 65,
+     "alert": true,
+     "title": "The Music of GTA 6 Gets Live Show at The Game Awards",
+     "url": "https://insider-gaming.com/music-of-gta-6-live-game-awards/",
+     "ts": "2026-12-04T23:13:16Z",
+     "summary": "Geoff Keighley announced The Music of Grand Theft Auto 6, a one-night-only live performance at The Game Awards on Thursday, December 10. The post The Music of GTA 6 Gets Live Show at The Game Awards appeared first on Insider Gaming ."
+    }
+   ],
+   "tags": [
+    "анонс"
+   ],
+   "score": 80,
+   "level": "PROBABLE",
+   "alerted": "yellow",
+   "status": "new",
+   "ai": {
+    "title_ru": "🔥 Живая музыка GTA 6 на The Game Awards 10 декабря",
+    "summary": "Джефф Кигли анонсировал живое шоу The Music of Grand Theft Auto 6 на The Game Awards 10 декабря. Это одноразовое выступление, посвящённое музыке GTA 6. Об этом сообщил Insider Gaming (Tom Henderson).",
+    "idea": "Короткая нарезка прошлых шоу Rockstar на TGA и реакция зала — почему это важно для фанатов. Зрителю интересно: живой оркестр GTA 6 впервые, атмосфера и возможные новые темы.",
+    "hook": "Музыка GTA 6 впервые прозвучит вживую на The Game Awards 10 декабря.",
+    "stars": 4,
+    "scale": 5,
+    "model": "GigaChat-3-Ultra",
+    "at": "2026-12-04T23:20:53Z"
+   },
+   "msg_id": 3022
+  },
+  {
    "id": "c1c5d4dbd771",
    "title": "The GTA 6 PC Release Date Is Still a Mystery, But Evidence Suggests a 2027 Launch",
    "first_seen": "2026-12-04T04:01:05Z",
@@ -108788,14 +108827,14 @@
  ],
  "meta": {
   "started": "2026-10-14T06:27:48Z",
-  "last_run": "2026-12-04T23:10:56Z",
+  "last_run": "2026-12-04T23:20:54Z",
   "last_log": [
    "rockstar_site: 0/6",
    "gnews_en: 95/100",
    "gnews_ru: 94/100",
    "gamesbeat: 0/10",
    "vgc: 7/10",
-   "insider_gaming: 1/10",
+   "insider_gaming: 2/10",
    "ign: 2/20",
    "eurogamer: 5/100",
    "dexerto_gta: 5/50",
