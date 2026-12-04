@@ -1,6 +1,32 @@
 {
  "stories": [
   {
+   "id": "ca4af4f98e5d",
+   "title": "How to Unlock and Use the Key Cloner in GTA 6",
+   "first_seen": "2026-12-04T16:56:57Z",
+   "updated": "2026-12-04T16:56:57Z",
+   "items": [
+    {
+     "id": "ca4af4f98e5d",
+     "src": "gnews_en",
+     "src_name": "Google News EN",
+     "outlet": "GameTyrant",
+     "group": "media",
+     "weight": 50,
+     "alert": true,
+     "title": "How to Unlock and Use the Key Cloner in GTA 6",
+     "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5WR1J5a3FwVXlnaHltQzgwa3ZDY2NGa29kSy1ublBKNEdBOHNObmNKNEs3ZW9qZk5xRzhXUXFGVUFPRVU1UUF2YXUzN1l2UjdGSUdpdnVuSU9WQXNMZnZyaFBzaHVIeVFLYVhPYnpkRW1UczcyMUhHRlMyN2ZIdw?oc=5",
+     "ts": "2026-12-04T16:15:00Z",
+     "summary": ""
+    }
+   ],
+   "tags": [],
+   "score": 50,
+   "level": "PROBABLE",
+   "alerted": "",
+   "status": "new"
+  },
+  {
    "id": "c1c5d4dbd771",
    "title": "GTA 6 PC release gets a fresh update as Take-Two targets unofficial port",
    "first_seen": "2026-12-04T04:01:05Z",
@@ -109537,52 +109563,15 @@
    "level": "PROBABLE",
    "alerted": "",
    "status": "new"
-  },
-  {
-   "id": "172b270da462",
-   "title": "Don't expect a GTA set outside the USA anytime soon, as Rockstar has \"not had a lot of conversations over doing it anywhere else\"",
-   "first_seen": "2026-11-27T16:51:15Z",
-   "updated": "2026-11-27T16:51:15Z",
-   "items": [
-    {
-     "id": "172b270da462",
-     "src": "eurogamer",
-     "src_name": "Eurogamer",
-     "outlet": "",
-     "group": "media",
-     "weight": 70,
-     "alert": true,
-     "title": "Don't expect a GTA set outside the USA anytime soon, as Rockstar has \"not had a lot of conversations over doing it anywhere else\"",
-     "url": "https://www.eurogamer.net/gta-outside-usa-unlikely-rockstar-not-had-conversations-over-anywhere-else",
-     "ts": "2026-11-27T16:46:00Z",
-     "summary": "Would Rockstar really set a future Grand Theft Auto game outside of the United States? The concept's been mooted recently, particularly in reporting on a recent Rockstar interview with The Guardian , where co-studio head Rob Nelson quipped: \"Never say never.\" But speaking to Eurogamer in another interview since then, I would say it's unlikely. Read more"
-    }
-   ],
-   "tags": [],
-   "score": 70,
-   "level": "PROBABLE",
-   "alerted": "yellow",
-   "status": "new",
-   "ai": {
-    "title_ru": "❗️GTA вне США? Rockstar пока не планирует",
-    "summary": "По словам Rockstar в интервью Eurogamer, студия пока не обсуждает GTA за пределами США. Ранее Роб Нельсон говорил The Guardian «никогда не говори никогда», но сейчас это маловероятно.",
-    "idea": "Коротко объясняем, почему GTA останется в США, и просим зрителей предложить город для следующей части — это вовлекает аудиторию.",
-    "hook": "Будет ли GTA вне США? Rockstar отвечает — и это вряд ли.",
-    "stars": 3,
-    "scale": 5,
-    "model": "GigaChat-3-Ultra",
-    "at": "2026-11-27T16:51:18Z"
-   },
-   "msg_id": 2452
   }
  ],
  "meta": {
   "started": "2026-10-14T06:27:48Z",
-  "last_run": "2026-12-04T16:50:47Z",
+  "last_run": "2026-12-04T16:56:57Z",
   "last_log": [
    "rockstar_site: 0/6",
    "gnews_en: 96/100",
-   "gnews_ru: 94/100",
+   "gnews_ru: 96/100",
    "gamesbeat: 0/10",
    "vgc: 5/10",
    "insider_gaming: 4/10",
