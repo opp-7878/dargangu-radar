@@ -1,6 +1,58 @@
 {
  "stories": [
   {
+   "id": "28e223fa3999",
+   "title": "Sony начала продавать восстановленные PS5 на фоне дефицита консолей из-за GTA 6",
+   "first_seen": "2026-12-04T23:01:11Z",
+   "updated": "2026-12-04T23:01:11Z",
+   "items": [
+    {
+     "id": "28e223fa3999",
+     "src": "gnews_ru",
+     "src_name": "Google News RU",
+     "outlet": "Журнал Ситилинк",
+     "group": "media_ru",
+     "weight": 40,
+     "alert": true,
+     "title": "Sony начала продавать восстановленные PS5 на фоне дефицита консолей из-за GTA 6",
+     "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPb3lfQTFhaVJ1S0hCcExCVXdpeG9vOXhEWkI2bWs3Y3dxaUJSd1FyaTdOM1hZR3FJT0RIZlR4V1ZJekx1dWVCdHBrQmNFY1NvWl9tWFZJVlhRX2l0cDR1cndEanB2QVJLV1F1MGtQNHN6ZGw2N3pPb2d0RXFDUzY3Sl9LZHV5WHQyLXN5Zy1SOG9QZlkwdEZ4b3N3RVpfXzhGVm83MnNtRFBDMlk4TE4xQnlDMFhncHM1?oc=5",
+     "ts": "2026-12-04T21:17:16Z",
+     "summary": ""
+    }
+   ],
+   "tags": [],
+   "score": 40,
+   "level": "PROBABLE",
+   "alerted": "",
+   "status": "new"
+  },
+  {
+   "id": "9d280dd836b8",
+   "title": "Репетитор из Иркутска сделал аналог GTA 6 — игру «Ирк 6»",
+   "first_seen": "2026-12-04T23:01:11Z",
+   "updated": "2026-12-04T23:01:11Z",
+   "items": [
+    {
+     "id": "9d280dd836b8",
+     "src": "gnews_ru",
+     "src_name": "Google News RU",
+     "outlet": "Люди Байкала",
+     "group": "media_ru",
+     "weight": 40,
+     "alert": true,
+     "title": "Репетитор из Иркутска сделал аналог GTA 6 — игру «Ирк 6»",
+     "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQWmdINmN4elNBclVIZHJZdHR2b1pFT2ttcloxYkJqM3lSUlV1V2VLM25oNVF0ajBSdUd4dzhzVXhxb3R1OVhwUFFxZjc3cnJxTFpUZVdUaGpQOVZBUzJMWm94RWw3QWREZHFBVUd0akQwUjFJZWNMc2xrV3gxaWljUlc0dlJZT2N6Smo0VEl4QzFyeFhs?oc=5",
+     "ts": "2026-12-04T22:52:37Z",
+     "summary": ""
+    }
+   ],
+   "tags": [],
+   "score": 40,
+   "level": "PROBABLE",
+   "alerted": "",
+   "status": "new"
+  },
+  {
    "id": "e1568a687cd5",
    "title": "GTA 6: All Endings & How To Get Them",
    "first_seen": "2026-12-04T12:40:48Z",
@@ -108802,11 +108854,11 @@
  ],
  "meta": {
   "started": "2026-10-14T06:27:48Z",
-  "last_run": "2026-12-04T22:50:50Z",
+  "last_run": "2026-12-04T23:01:11Z",
   "last_log": [
    "rockstar_site: 0/6",
-   "gnews_en: 95/100",
-   "gnews_ru: 93/100",
+   "⚠️ gnews_en: HTTP Error 429: Too Many Requests",
+   "gnews_ru: 94/100",
    "gamesbeat: 0/10",
    "vgc: 7/10",
    "insider_gaming: 1/10",
