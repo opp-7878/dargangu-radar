@@ -113328,95 +113328,15 @@
    "level": "PROBABLE",
    "alerted": "",
    "status": "new"
-  },
-  {
-   "id": "6cb6a86b802a",
-   "title": "Grand Theft Auto VI: ‘Game’ loaded with psychological poison",
-   "first_seen": "2026-11-27T06:10:51Z",
-   "updated": "2026-11-27T06:10:51Z",
-   "items": [
-    {
-     "id": "6cb6a86b802a",
-     "src": "gnews_en",
-     "src_name": "Google News EN",
-     "outlet": "The News-Enterprise",
-     "group": "media",
-     "weight": 50,
-     "alert": true,
-     "title": "Grand Theft Auto VI: ‘Game’ loaded with psychological poison",
-     "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNZ0tNazllZFVHV0tzNnU1QnVrMlNZQXNyWHBQekRBcXBRN29uTTVBSXZfZkFHQ1I3MTY2aS1lRUhoazBKc2tpYkpnNk1JTG9oUnkzaUVBSFFMR3o2eU9MaFBBeEM5ZGQzODFKbTc5VzBaUnBhTUNsbDVuMVJwOHotTVJRUlU0cU4ycG5wdUlkandtZjFHY3Z0dVVGNlZmOHJRellBaUxuay1GUnVFdjZvcGdNRF9ESTlIMlBqZldKUHJzcVZNNHNITlJEVlJoSnBJR1NxNl9MSnJWZTRraFdOSzAySXFwRUl6eHZINVlxSDFuZw?oc=5",
-     "ts": "2026-11-27T06:00:00Z",
-     "summary": ""
-    }
-   ],
-   "tags": [],
-   "score": 50,
-   "level": "PROBABLE",
-   "alerted": "",
-   "status": "new"
-  },
-  {
-   "id": "8dec1384f9a4",
-   "title": "Rockstar Reveals 5 Features Cut From GTA VI",
-   "first_seen": "2026-11-27T06:10:51Z",
-   "updated": "2026-11-27T06:10:51Z",
-   "items": [
-    {
-     "id": "8dec1384f9a4",
-     "src": "gnews_en",
-     "src_name": "Google News EN",
-     "outlet": "GamerBraves",
-     "group": "media",
-     "weight": 50,
-     "alert": true,
-     "title": "Rockstar Reveals 5 Features Cut From GTA VI",
-     "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1BS0VSRVBZLTZ3Y2tRNWs0MkM3a1RSbFFXeWhabS1CVnVLOHR6MTRDYmQ5bFlFRkpsT3BOSjNFMUdQSk10LVJYM0dfUGtMRkNsdG9OY284bk5CU2tvaFZFYUhTZEdxbDRQbE1Kd0JONWtBVFUxdkNqN2N0dHk?oc=5",
-     "ts": "2026-11-27T06:05:19Z",
-     "summary": ""
-    }
-   ],
-   "tags": [
-    "анонс"
-   ],
-   "score": 65,
-   "level": "PROBABLE",
-   "alerted": "dup",
-   "status": "new"
-  },
-  {
-   "id": "10f05604aaba",
-   "title": "GTA 6's crime spree hits Korean wallets",
-   "first_seen": "2026-11-27T06:01:12Z",
-   "updated": "2026-11-27T06:01:12Z",
-   "items": [
-    {
-     "id": "10f05604aaba",
-     "src": "gnews_en",
-     "src_name": "Google News EN",
-     "outlet": "Aju Press",
-     "group": "media",
-     "weight": 50,
-     "alert": true,
-     "title": "GTA 6's crime spree hits Korean wallets",
-     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5qbUd4cVU3N1M4NEhoMF9Yd3R4Q1VwbkdTZElGUXlvY2txb2R4R0hXUkRMRVJlUUhCcFhGY2VQRWRzcWlLQ2p1RE9jR1hyTHNFaFlfM29xWjdlaFU?oc=5",
-     "ts": "2026-11-27T04:27:02Z",
-     "summary": ""
-    }
-   ],
-   "tags": [],
-   "score": 50,
-   "level": "PROBABLE",
-   "alerted": "",
-   "status": "new"
   }
  ],
  "meta": {
   "started": "2026-10-14T06:27:48Z",
-  "last_run": "2026-12-04T06:01:11Z",
+  "last_run": "2026-12-04T06:11:15Z",
   "last_log": [
-   "rockstar_site: 0/7",
-   "gnews_en: 98/100",
-   "gnews_ru: 98/100",
+   "⚠️ rockstar_site: HTTP Error 503: Service Unavailable",
+   "⚠️ gnews_en: HTTP Error 503: Service Unavailable",
+   "⚠️ gnews_ru: HTTP Error 503: Service Unavailable",
    "gamesbeat: 0/10",
    "vgc: 6/10",
    "insider_gaming: 1/10",
