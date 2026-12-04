@@ -1,6 +1,58 @@
 {
  "stories": [
   {
+   "id": "9ee6f91e02f5",
+   "title": "Как бизнес отреагировал на хайп вокруг GTA 6",
+   "first_seen": "2026-12-04T23:40:47Z",
+   "updated": "2026-12-04T23:40:47Z",
+   "items": [
+    {
+     "id": "9ee6f91e02f5",
+     "src": "gnews_ru",
+     "src_name": "Google News RU",
+     "outlet": "Т-Бизнес секреты",
+     "group": "media_ru",
+     "weight": 40,
+     "alert": true,
+     "title": "Как бизнес отреагировал на хайп вокруг GTA 6",
+     "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9ubENLWG0zTEtJTU9CVDdBMFF2N2pzVXR4LWpxRFRrWWhWRVhpYm91R1VWdnMxU2lfaWtSZVdwSGUyWThjSjd1SlVtZEE3aXozMFh4bGRCVjREVElt?oc=5",
+     "ts": "2026-12-04T13:36:37Z",
+     "summary": ""
+    }
+   ],
+   "tags": [],
+   "score": 40,
+   "level": "PROBABLE",
+   "alerted": "",
+   "status": "new"
+  },
+  {
+   "id": "603ffd38bdd9",
+   "title": "A new GTA 6 website helps players turn Jason and Lucia into John Wick, Indiana Jones, and more",
+   "first_seen": "2026-12-04T23:40:47Z",
+   "updated": "2026-12-04T23:40:47Z",
+   "items": [
+    {
+     "id": "603ffd38bdd9",
+     "src": "gnews_en",
+     "src_name": "Google News EN",
+     "outlet": "Diario AS",
+     "group": "media",
+     "weight": 50,
+     "alert": true,
+     "title": "A new GTA 6 website helps players turn Jason and Lucia into John Wick, Indiana Jones, and more",
+     "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPM3VOcURRYjV3S0YxdXkzdnBlZ2VZdlZkbURTOXltUlI4V0dZcXdzVUxFMUhGSzZrRl9pSnBzNjE3cGl2N3FQUWNuUTB4cDVXNFRMT1NCMzlZTE5CMnNJZDd5eFhSaTBONHc4TUJwaWlVSFFzZHh4YUsyOWIwcUJHV0NQNEpFV1BMWTZVQUNmYi1ITE5EZkVIbDlLdlJUR0FWdmJYNTRQUUY1UlI5LTVHY2VzekRRMDZVYXY1WXFPQkR1ZTFUZTd6MXNkZXBaZHJMQ2YxbtIB6AFBVV95cUxNSWxWQmNzS0U4WGVlT1pYcl9lWGlyZFlwUk9fcjRoSWJma2lNdmIzRTNSNnN4SjFlYjNwRUZqbDNNc2Ntb3FRUFJraXpNLU1PcGxRc2RnSEM1c3ZteVIybWZVdW9TTmJtRnZJMWJSZG5QVzh4UlFvZnhhUWItX0ZsOF9hMi1mN0RRanNJSV8zYXdyZlNWeXZhSTRnODdReWQtSGh3OTlLdDB5N2M2eThkS3F6R2k4emRsNU56VGYwZHJycUNGNXZoOVprZHhCQXY0eG4wNTFwVGFRZFFRUWpic2ZaazR0T3cx?oc=5",
+     "ts": "2026-12-04T20:58:19Z",
+     "summary": ""
+    }
+   ],
+   "tags": [],
+   "score": 50,
+   "level": "PROBABLE",
+   "alerted": "",
+   "status": "new"
+  },
+  {
    "id": "5c2b25827abd",
    "title": "Причины популярности GTA 6 среди сахалинцев объяснила психолог",
    "first_seen": "2026-12-04T23:40:05Z",
@@ -108838,7 +108890,7 @@
  ],
  "meta": {
   "started": "2026-10-14T06:27:48Z",
-  "last_run": "2026-12-04T23:40:05Z",
+  "last_run": "2026-12-04T23:40:47Z",
   "last_log": [
    "rockstar_site: 0/6",
    "gnews_en: 95/100",
