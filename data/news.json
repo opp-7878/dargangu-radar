@@ -1,6 +1,34 @@
 {
  "stories": [
   {
+   "id": "d1169477c080",
+   "title": "В Steam засветилась скрытая страница Grand Theft Auto 6, но она почти гарантированно фейковая",
+   "first_seen": "2026-12-04T04:40:44Z",
+   "updated": "2026-12-04T04:40:44Z",
+   "items": [
+    {
+     "id": "d1169477c080",
+     "src": "gnews_ru",
+     "src_name": "Google News RU",
+     "outlet": "GoHa.Ru",
+     "group": "media_ru",
+     "weight": 40,
+     "alert": true,
+     "title": "В Steam засветилась скрытая страница Grand Theft Auto 6, но она почти гарантированно фейковая",
+     "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPSGNaaU54S0V0Qy0wM2Vpamg0a3MyM2JycTFoN0Z1TTl6STBaMEZXMExaMXpnQTMydkRNS29ySmxPN1lxYzFvTWZRc2VOOUFIS1JxWEhZcHI3amtYaGltRHdHRlpXY2RpY29oYnF3T1puTnB3Tm5oWXpUejI3anhmRHVBMVMwOFc1S3pxSXJ0WjlrZHZzckhsNWpOenJkTXdVNy1EWjRKN0lST1N3M21RT3hXVk54LUpvcWZSVmxn?oc=5",
+     "ts": "2026-12-04T04:25:54Z",
+     "summary": ""
+    }
+   ],
+   "tags": [
+    "ПК"
+   ],
+   "score": 55,
+   "level": "PROBABLE",
+   "alerted": "dup",
+   "status": "new"
+  },
+  {
    "id": "67a5b865501e",
    "title": "How to get the Benefactor Dubsta in GTA 6 (Randy's wishlist)",
    "first_seen": "2026-12-03T06:31:01Z",
@@ -113212,11 +113240,11 @@
  ],
  "meta": {
   "started": "2026-10-14T06:27:48Z",
-  "last_run": "2026-12-04T04:31:06Z",
+  "last_run": "2026-12-04T04:40:44Z",
   "last_log": [
-   "rockstar_site: 0/7",
-   "gnews_en: 97/100",
-   "gnews_ru: 99/100",
+   "rockstar_site: 0/6",
+   "gnews_en: 99/100",
+   "gnews_ru: 98/100",
    "gamesbeat: 0/10",
    "vgc: 6/10",
    "insider_gaming: 1/10",
