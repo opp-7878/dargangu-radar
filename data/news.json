@@ -1,6 +1,32 @@
 {
  "stories": [
   {
+   "id": "305a44932c3a",
+   "title": "GTA 6 Advanced Combat Tips and Tricks",
+   "first_seen": "2026-12-04T00:31:05Z",
+   "updated": "2026-12-04T00:31:05Z",
+   "items": [
+    {
+     "id": "305a44932c3a",
+     "src": "gnews_en",
+     "src_name": "Google News EN",
+     "outlet": "IGN",
+     "group": "media",
+     "weight": 70,
+     "alert": true,
+     "title": "GTA 6 Advanced Combat Tips and Tricks",
+     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9GMXlfSUNjdkJ5MmlVRTM2cllMUHFDZWlGTEI0aENIRTNjMXNQTnNCQTZVV3VDWU04d2x4V1BzemhmZEJBQkIzb1RRLWh1X3RKVGI5cko0RlNSSzFMcHlqenAzbzFKNVdXNlc5bnNsUjNrUQ?oc=5",
+     "ts": "2026-12-03T20:07:42Z",
+     "summary": ""
+    }
+   ],
+   "tags": [],
+   "score": 70,
+   "level": "PROBABLE",
+   "alerted": "late",
+   "status": "new"
+  },
+  {
    "id": "da05f0256baa",
    "title": "Gочему фанатская GTA 6 на ПК не взлетела",
    "first_seen": "2026-12-04T00:20:46Z",
@@ -113066,37 +113092,11 @@
    "status": "new",
    "ai_fail": 1,
    "ai_error": "ValueError: выдуманные числа: 7"
-  },
-  {
-   "id": "93c66fb55c19",
-   "title": "GTA 6 Set Physical Launch Records Across Europe Without a Disc",
-   "first_seen": "2026-11-27T00:31:01Z",
-   "updated": "2026-11-27T00:31:01Z",
-   "items": [
-    {
-     "id": "93c66fb55c19",
-     "src": "gtaboom",
-     "src_name": "GTA Boom",
-     "outlet": "",
-     "group": "fansite",
-     "weight": 45,
-     "alert": true,
-     "title": "GTA 6 Set Physical Launch Records Across Europe Without a Disc",
-     "url": "https://www.gtaboom.com/gta-6-set-physical-launch-records-across-europe-without-a-disc-3846",
-     "ts": "2026-11-27T00:27:24Z",
-     "summary": "GTA 6 set Spain’s boxed launch record and had the UK’s biggest boxed launch since 2019 with a download code in place of a disc."
-    }
-   ],
-   "tags": [],
-   "score": 45,
-   "level": "PROBABLE",
-   "alerted": "",
-   "status": "new"
   }
  ],
  "meta": {
   "started": "2026-10-14T06:27:48Z",
-  "last_run": "2026-12-04T00:20:50Z",
+  "last_run": "2026-12-04T00:31:05Z",
   "last_log": [
    "rockstar_site: 0/7",
    "gnews_en: 97/100",
