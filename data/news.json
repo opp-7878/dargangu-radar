@@ -1,6 +1,45 @@
 {
  "stories": [
   {
+   "id": "c9bd10f4ee66",
+   "title": "Rockstar launches a new line of GTA VI merchandise, including a leather jacket priced at €884",
+   "first_seen": "2026-12-04T07:50:53Z",
+   "updated": "2026-12-04T07:50:53Z",
+   "items": [
+    {
+     "id": "c9bd10f4ee66",
+     "src": "gnews_en",
+     "src_name": "Google News EN",
+     "outlet": "Instant Gaming News",
+     "group": "media",
+     "weight": 50,
+     "alert": true,
+     "title": "Rockstar launches a new line of GTA VI merchandise, including a leather jacket priced at €884",
+     "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOMmsweVU3UTB4WXVaa2d1ekc1VkxqdlJXREFYcHpJMHhJT3BfY2pFUG5NUWJScS0yb015NkNpQ3p2b19KbmFjRGVJd2dzbi1kcHBVYnZ0empjNHdQd3pZM1JvdG16VlhXYnltUEcwcld1V0pVYm5WazVraUJ2Tmk1UW1UblBGMThkWkgzR1VDaDl2b3Z5azNmQ3RKb2c3NUJDUFh3c00zeE5tSFZUbUw1Y2ZJY2JGOVctdXllc2ZJRG9SUG03MlhmQTJZX1BZNVdMUHFyM1NPa1FKZGFF?oc=5",
+     "ts": "2026-12-04T07:48:08Z",
+     "summary": ""
+    }
+   ],
+   "tags": [
+    "цена/издания"
+   ],
+   "score": 65,
+   "level": "PROBABLE",
+   "alerted": "yellow",
+   "status": "new",
+   "ai": {
+    "title_ru": "Мерч GTA 6: кожаная куртка за 884 евро",
+    "summary": "Rockstar запустила новую линейку мерча GTA 6, в которую вошла кожаная куртка за 884 евро. Об этом сообщает Instant Gaming News.",
+    "idea": "Показываем куртку крупным планом и ценник — считаем, сколько игр можно купить вместо неё. Коротко и с юмором про цены на мерч.",
+    "hook": "884 евро за куртку GTA 6. Смотрим, что ещё есть в новом мерче Rockstar.",
+    "stars": 3,
+    "scale": 5,
+    "model": "GigaChat-3-Ultra",
+    "at": "2026-12-04T07:50:57Z"
+   },
+   "msg_id": 2965
+  },
+  {
    "id": "068210b5b745",
    "title": "GTA 6 is Officially the Biggest Entertainment Launch of All Time",
    "first_seen": "2026-12-04T07:40:57Z",
@@ -112918,158 +112957,15 @@
    "level": "PROBABLE",
    "alerted": "",
    "status": "new"
-  },
-  {
-   "id": "229670d726c8",
-   "title": "GTA 6 Frame Rate Unlock Arrives on Jailbroken PS5 Consoles",
-   "first_seen": "2026-11-26T20:40:47Z",
-   "updated": "2026-11-27T07:50:45Z",
-   "items": [
-    {
-     "id": "229670d726c8",
-     "src": "gnews_en",
-     "src_name": "Google News EN",
-     "outlet": "TechPowerUp",
-     "group": "media",
-     "weight": 50,
-     "alert": true,
-     "title": "GTA 6 Frame Rate Unlock Arrives on Jailbroken PS5 Consoles",
-     "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOaDNiX0JibWlwc081cG10VWd5Y3BkNGljTFhYcXA0ZloxZkg3VF9hWGpkcnotLWtMa3BtQTJQZWE0Q3YyOFU0WDk4YTFMODFpdTQwOFVWRVlVVUhZR21aMHZnUl9Vb3ZOS3RvZ1ZiaEx0VHdvazY0YmxqczVZWjB3UU1URi1Hc1NodGFBVGFLc1RjQUdBeGU3LdIBngFBVV95cUxQckFlYzIxQUoyRDg3VEIxZ0JPUVVtZTdVMjRLSXFqSVdEM2QyQ1hnWFZKYl9VY0dndGJyYlA2MmdwbEFUbng1VXcxSkxyNDlfYml1RUpnUnJXTy16VzFSTDFrYnR0Y212d0Q1Zmc2UkpTNklSM0hyenZUWjZrTXI5NWVmUzA1NUpUcVhLb3JKY2RtdFE5Q3F4aEE3RGFOdw?oc=5",
-     "ts": "2026-11-26T20:29:06Z",
-     "summary": ""
-    },
-    {
-     "id": "20ae2d5359a7",
-     "src": "gnews_en",
-     "src_name": "Google News EN",
-     "outlet": "TechPowerUp",
-     "group": "media",
-     "weight": 50,
-     "alert": true,
-     "title": "GTA 6 Frame Rate Unlock Arrives on Jailbroken PS5 Consoles",
-     "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNbUJRUE5sMGFGTHpHSWgxZVdGVEhrVEJnOTZxX1oyMlE2R0JmcjlPUTlXdHZoSjFOUm43Nl9vV04xSnMtV0owSV9wTTBrZXlWSlBuRDhHMGt5cEZQTDBwN1IteTF6dFk0TFZHWDBqSFBRWEtrN19tZE5XbWJBMlNpRUJpYkNQS3JUQWR2T3VaYnlyX3FJYjNJVEFHcHQ4Rm5jd3JXUlprMVFnTGxK0gGeAUFVX3lxTFByQWVjMjFBSjJEODdUQjFnQk9RVW1lN1UyNEtJcWpJV0QzZDJDWGdYVkpiX1VjR2d0YnJiUDYyZ3BsQVRueDVVdzFKTHI0OV9iaXVFSmdScldPLXpXMVJMMWtidHRjbXZ3RDVmZzZSSlM2SVIzSHJ6dlRaNmtNcjk1ZWZTMDU1SlRxWEtvckpjZG10UTlDcXhoQTdEYU53?oc=5",
-     "ts": "2026-11-27T02:11:15Z",
-     "summary": ""
-    }
-   ],
-   "tags": [],
-   "score": 50,
-   "level": "PROBABLE",
-   "alerted": "",
-   "status": "new"
-  },
-  {
-   "id": "b6437ade1c7a",
-   "title": "Rockstar Developers Detail the 'GTA VI' Features That Got Cut",
-   "first_seen": "2026-11-27T07:50:45Z",
-   "updated": "2026-11-27T07:50:45Z",
-   "items": [
-    {
-     "id": "b6437ade1c7a",
-     "src": "gnews_en",
-     "src_name": "Google News EN",
-     "outlet": "Hypebeast",
-     "group": "media",
-     "weight": 50,
-     "alert": true,
-     "title": "Rockstar Developers Detail the 'GTA VI' Features That Got Cut",
-     "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOT0VLVnR4dkd3bkI1SWhvdHU4WXRYTjJiMEtVMWgxUzE0a3VPa0x3bjZNai1Dd1V3RkZ1bmxJSi1vcnIwNzQ5MHg4dG9OWlg5LWQ4d2hjWjFNMmFnNjBySzdKLUg1OGJ0RXNraEtib0s0NHFvb1JrU256RXVCQ2NkVHE5TWg2SE5kcVNKRWZXOHRFUXRZZURsb0JaVFlGNWlET2Zlamd3aWN2cTdQZzlOcg?oc=5",
-     "ts": "2026-11-27T07:40:32Z",
-     "summary": ""
-    }
-   ],
-   "tags": [],
-   "score": 50,
-   "level": "PROBABLE",
-   "alerted": "",
-   "status": "new"
-  },
-  {
-   "id": "f723af04ea34",
-   "title": "Европа массово скупает физическую версию GTA VI. Такого успеха не было со времён FIFA 20",
-   "first_seen": "2026-11-27T07:40:59Z",
-   "updated": "2026-11-27T07:40:59Z",
-   "items": [
-    {
-     "id": "f723af04ea34",
-     "src": "gnews_ru",
-     "src_name": "Google News RU",
-     "outlet": "iXBT.games",
-     "group": "media_ru",
-     "weight": 45,
-     "alert": true,
-     "title": "Европа массово скупает физическую версию GTA VI. Такого успеха не было со времён FIFA 20",
-     "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQMU9MUUEwYWExdXM4SGZOZ1RDYi13UV9rUHB2TEQ3ZGpwMjVJUklDaWZPeDNKM01fSlZRWjBNckEtRHEySTZOeXB6eEJWOXlhZWVLMkFiUWZ5NUloQXZpR0dJbmRaUnZGNldrU1QwVkF0SzBpZnpmMlNWNXI5S0RleW5XOXZiXzVTRjZaT215TWNEZHd5eU5hQUtSbWsxZmVXclptVXJ4LTc3XzhNVDUzaXoxcmNvaENBeGgzc0RrQmVLb0FoSmphQtIBzgFBVV95cUxQSUZ5N1FXbE56Mnk4eDFGWktpN2ZsWlN1YjdKZzRLRHJqdGQxUi1GMTZDLVYzRF80TU4wRDVmQ1VGc1IyaGFsY1VnM0l5OFIwU1BLbUJ1bjlWbXYza1U1UTNqc2FHb3U1cldYMHZRajlZLUt1Yk9acW5nZVhRWUdSTjBCUHk5Y2xRU0pEN0MyQ0xRRkQxdGxTTzBsa0hWbXNxVU5weVJTTjRseU9UcXR3SnVkU1NiaG5uTVdnQmh3SlhXbGJUWEVYUE9rTnB1QQ?oc=5",
-     "ts": "2026-11-27T06:17:00Z",
-     "summary": ""
-    }
-   ],
-   "tags": [],
-   "score": 45,
-   "level": "PROBABLE",
-   "alerted": "",
-   "status": "new"
-  },
-  {
-   "id": "a8984aa9a435",
-   "title": "В GTA 6 девять концовок и 80 часов сюжета",
-   "first_seen": "2026-11-27T07:40:59Z",
-   "updated": "2026-11-27T07:40:59Z",
-   "items": [
-    {
-     "id": "a8984aa9a435",
-     "src": "gnews_ru",
-     "src_name": "Google News RU",
-     "outlet": "Techora.ru",
-     "group": "media_ru",
-     "weight": 40,
-     "alert": true,
-     "title": "В GTA 6 девять концовок и 80 часов сюжета",
-     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5mcURNSjdZZ2lFeXhDOEFGT0FUQkd0VUdKajdQX1B2ZHlURmF1MXNsa09lY21EUWt6cXZ0Vjh2LVFmbXB1eFRjUllKY1JhZ3V4QlFUdWIwQVo4LWtHV0NkZkZLUzNSWGc?oc=5",
-     "ts": "2026-11-27T07:27:32Z",
-     "summary": ""
-    }
-   ],
-   "tags": [],
-   "score": 40,
-   "level": "PROBABLE",
-   "alerted": "",
-   "status": "new"
-  },
-  {
-   "id": "47228f7e1ed5",
-   "title": "GTA 6 deals deliver this Black Friday with up to £15 off the game and £100 off PS5 bundles",
-   "first_seen": "2026-11-27T07:40:59Z",
-   "updated": "2026-11-27T07:40:59Z",
-   "items": [
-    {
-     "id": "47228f7e1ed5",
-     "src": "gnews_en",
-     "src_name": "Google News EN",
-     "outlet": "Radio Times",
-     "group": "media",
-     "weight": 50,
-     "alert": true,
-     "title": "GTA 6 deals deliver this Black Friday with up to £15 off the game and £100 off PS5 bundles",
-     "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOaFdfNS1aSlh1VWNxbWpQOVBLaUt5MDlidTdFaDRQWXMydXJjVHZORGNFTy13ZERoSVRJbGkzcmRIaUMycEI1VFVTMzIwbUlkSGYtUC04WXFjYmpzdlFzRm51S0l0dGw0U1FTVEt5anF1eFV6eWIwTEFTT0I4Qk9fbkFn?oc=5",
-     "ts": "2026-11-27T07:31:51Z",
-     "summary": ""
-    }
-   ],
-   "tags": [],
-   "score": 50,
-   "level": "PROBABLE",
-   "alerted": "",
-   "status": "new"
   }
  ],
  "meta": {
   "started": "2026-10-14T06:27:48Z",
-  "last_run": "2026-12-04T07:40:57Z",
+  "last_run": "2026-12-04T07:50:58Z",
   "last_log": [
    "rockstar_site: 0/6",
    "gnews_en: 98/100",
-   "gnews_ru: 97/100",
+   "gnews_ru: 98/100",
    "gamesbeat: 0/10",
    "vgc: 6/10",
    "insider_gaming: 1/10",
