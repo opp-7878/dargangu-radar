@@ -1,6 +1,69 @@
 {
  "stories": [
   {
+   "id": "844862a088bf",
+   "title": "🇺🇸 The best thing about GTA VI is the number of ways you can mess with NPCs without shooting them. 😂 Writer: Mhedi",
+   "first_seen": "2026-12-04T09:10:50Z",
+   "updated": "2026-12-04T09:10:50Z",
+   "items": [
+    {
+     "id": "844862a088bf",
+     "src": "gnews_en",
+     "src_name": "Google News EN",
+     "outlet": "X",
+     "group": "media",
+     "weight": 50,
+     "alert": true,
+     "title": "🇺🇸 The best thing about GTA VI is the number of ways you can mess with NPCs without shooting them. 😂 Writer: Mhedi",
+     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1ZVUpyRG5HaTh5NHdKaFROMlQ5bTBZZ3NBR0trcWRFNTVhLVAtbEtBRWpHeXdjazZLUFA0ZkxOOGJkZHBZM21PMVJhTEdlWE82UnlrREpEZUZySVJUSlo4TzN6WWdRcll1NVpJVA?oc=5",
+     "ts": "2026-12-04T09:05:00Z",
+     "summary": ""
+    }
+   ],
+   "tags": [],
+   "score": 50,
+   "level": "PROBABLE",
+   "alerted": "",
+   "status": "new"
+  },
+  {
+   "id": "c4724cc000b2",
+   "title": "Official GTA 6 Speedrunning Hasn't Started Yet, So Runners Are Creating The Wildest Categories",
+   "first_seen": "2026-12-04T09:10:50Z",
+   "updated": "2026-12-04T09:10:50Z",
+   "items": [
+    {
+     "id": "c4724cc000b2",
+     "src": "gnews_en",
+     "src_name": "Google News EN",
+     "outlet": "IGN",
+     "group": "media",
+     "weight": 70,
+     "alert": true,
+     "title": "Official GTA 6 Speedrunning Hasn't Started Yet, So Runners Are Creating The Wildest Categories",
+     "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPdEVmM1IxY1N2bWN3SWVYR2tBZFpza0xORDNLcG9JVHVjYm1KbU4ydzRqazFGZXVYNkFoM2VJWDFsMWt3R3lXTlJSN09Qc1BqdHFUWlFqQ0pVM0g0RS1RanRvQWctd2hpOHp4NU5MdlpabG0xN3Q0bmpoQlY4dW92YnNheC1qMzVWVVZER05mWmpPT2xFbm1J?oc=5",
+     "ts": "2026-12-04T09:06:30Z",
+     "summary": ""
+    }
+   ],
+   "tags": [],
+   "score": 70,
+   "level": "PROBABLE",
+   "alerted": "yellow",
+   "status": "new",
+   "ai": {
+    "title_ru": "ОФИЦИАЛЬНЫЙ спидран GTA 6 ещё не начался — бегуны придумывают безумие",
+    "summary": "По данным IGN, официальный спидран GTA 6 ещё не стартовал, поэтому бегуны уже придумывают самые безумные категории. Игроки соревнуются в нестандартных челленджах, пока игра недоступна.",
+    "idea": "Короткий топ-3 самых безумных категорий спидрана до релиза GTA 6 с реакцией на каждую. Зрителю интересно, как фанаты сходят с ума от ожидания.",
+    "hook": "Официальный спидран GTA 6 ещё не начался — и вот что творят бегуны.",
+    "stars": 3,
+    "scale": 5,
+    "model": "GigaChat-3-Ultra",
+    "at": "2026-12-04T09:10:55Z"
+   },
+   "msg_id": 2968
+  },
+  {
    "id": "fc995551d6cf",
    "title": "Как прокачать концентрацию в GTA 6: все способы",
    "first_seen": "2026-12-04T09:01:10Z",
@@ -112792,41 +112855,13 @@
    "level": "PROBABLE",
    "alerted": "",
    "status": "new"
-  },
-  {
-   "id": "8eec108873dc",
-   "title": "Главное за день: GTA 6 на ПК, тизер Atomic Heart: The CUBE, ошибка в GTA 6",
-   "first_seen": "2026-11-27T09:10:51Z",
-   "updated": "2026-11-27T09:10:51Z",
-   "items": [
-    {
-     "id": "8eec108873dc",
-     "src": "gnews_ru",
-     "src_name": "Google News RU",
-     "outlet": "VK Play",
-     "group": "media_ru",
-     "weight": 40,
-     "alert": true,
-     "title": "Главное за день: GTA 6 на ПК, тизер Atomic Heart: The CUBE, ошибка в GTA 6",
-     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPUkMwRTlhQy0xSG5ZQWQzY3U3cjlWWkdidkJXRFRwWXRaNWdLUzlpT1A2OEVzZXBIdDdCNk1GREtGMXB2N3p4elIyTjB3SVJ6dHpOUW11emFGZEV6R0Rjd0g1VUpDcThCejU2NDZzU2t2SC1CMHJfX3F6OWlYczFGNUVveU1walNoZDNfZmh1ZG8xWFlXSHl5QWctVlBKbDM3Smc?oc=5",
-     "ts": "2026-11-26T20:29:05Z",
-     "summary": ""
-    }
-   ],
-   "tags": [
-    "ПК"
-   ],
-   "score": 55,
-   "level": "PROBABLE",
-   "alerted": "late",
-   "status": "new"
   }
  ],
  "meta": {
   "started": "2026-10-14T06:27:48Z",
-  "last_run": "2026-12-04T09:01:10Z",
+  "last_run": "2026-12-04T09:10:56Z",
   "last_log": [
-   "rockstar_site: 0/5",
+   "rockstar_site: 0/6",
    "gnews_en: 98/100",
    "gnews_ru: 98/100",
    "gamesbeat: 0/10",
