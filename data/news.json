@@ -1,6 +1,32 @@
 {
  "stories": [
   {
+   "id": "aebdfe096393",
+   "title": "GTA 6 Launch Halves Call of Duty Daily Active Users",
+   "first_seen": "2026-12-04T05:20:48Z",
+   "updated": "2026-12-04T05:20:48Z",
+   "items": [
+    {
+     "id": "aebdfe096393",
+     "src": "gnews_en",
+     "src_name": "Google News EN",
+     "outlet": "destroy all fanboys!",
+     "group": "media",
+     "weight": 50,
+     "alert": true,
+     "title": "GTA 6 Launch Halves Call of Duty Daily Active Users",
+     "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNNFVlS3c1SXNSeElYZHNGNWJ6N1I0LXJFbkRlRF9sdkJVTGFtLWVTOVI2MTRvLXBBbjZ5WTF5Y2NIeVB1MVV4a2R0Yy00MkZoSGw4OTRmYWpXTVFTMFlJbTFpeFIzcmhXQjdaVVIzSlhONHhBamtWdE55N2d2c3hVQWtCX3VNektqbmdjRw?oc=5",
+     "ts": "2026-12-04T05:15:23Z",
+     "summary": ""
+    }
+   ],
+   "tags": [],
+   "score": 50,
+   "level": "PROBABLE",
+   "alerted": "",
+   "status": "new"
+  },
+  {
    "id": "8a5ed471d041",
    "title": "Take-Two DMCA Notices Point to a GTA 6 PC Release",
    "first_seen": "2026-12-04T04:50:47Z",
@@ -113230,10 +113256,10 @@
  ],
  "meta": {
   "started": "2026-10-14T06:27:48Z",
-  "last_run": "2026-12-04T05:10:46Z",
+  "last_run": "2026-12-04T05:20:48Z",
   "last_log": [
-   "rockstar_site: 0/7",
-   "gnews_en: 99/100",
+   "rockstar_site: 0/6",
+   "gnews_en: 98/100",
    "gnews_ru: 99/100",
    "gamesbeat: 0/10",
    "vgc: 6/10",
