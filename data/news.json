@@ -1,6 +1,383 @@
 {
  "stories": [
   {
+   "id": "d810d62e6b85",
+   "title": "Прошло уже достаточно много времени с релиза GTA VI, поэтому вопрос: кто уже успел поиграть?",
+   "first_seen": "2026-12-05T19:10:45Z",
+   "updated": "2026-12-05T19:10:45Z",
+   "items": [
+    {
+     "id": "d810d62e6b85",
+     "src": "tg_gta6deluxe",
+     "src_name": "TG @gta6deluxe",
+     "outlet": "",
+     "group": "telegram_ru",
+     "weight": 55,
+     "alert": true,
+     "title": "Прошло уже достаточно много времени с релиза GTA VI, поэтому вопрос: кто уже успел поиграть?",
+     "url": "https://t.me/gta6deluxe/2652",
+     "ts": "2026-12-05T19:10:01Z",
+     "summary": "Прошло уже достаточно много времени с релиза GTA VI, поэтому вопрос: кто уже успел поиграть? 😀 — с кайфом играю прям щас/закончил прохождение 🔫 — потестил у друга/на ПК-порте, но поиграть пока не смог нормально 🔫 — еще не играл, жду ПК-релиз 🔫 — не играл и вряд ли буду, мне эта игра не интересна 😀 Подписаться | Наш чат 😀"
+    }
+   ],
+   "tags": [
+    "ПК"
+   ],
+   "score": 70,
+   "level": "PROBABLE",
+   "alerted": "yellow",
+   "status": "new",
+   "ai": {
+    "title_ru": "👀 GTA 6 на ПК: кто уже играет, а кто ждёт?",
+    "summary": "По данным Telegram-канала @gta6deluxe, после релиза GTA VI часть игроков уже проходит игру, а другая ждёт ПК-версию. Автор провёл опрос среди подписчиков о том, кто уже успел поиграть.",
+    "idea": "Короткий опрос: показываем четыре варианта ответа из голосования и просим зрителей написать в комментариях, какой выбрали они. Это быстро вовлекает аудиторию и показывает реальный расклад между консольщиками и ждущими ПК.",
+    "hook": "Готовы узнать, кто уже рубится в GTA 6, а кто ждёт ПК-версию?",
+    "stars": 3,
+    "scale": 5,
+    "model": "GigaChat-3-Ultra",
+    "at": "2026-12-05T19:10:48Z"
+   },
+   "msg_id": 3059
+  },
+  {
+   "id": "728bbb53a337",
+   "title": "Take-Two DMCA notice hints GTA 6 PC release is coming",
+   "first_seen": "2026-12-05T06:30:57Z",
+   "updated": "2026-12-05T19:10:44Z",
+   "items": [
+    {
+     "id": "728bbb53a337",
+     "src": "gnews_ru",
+     "src_name": "Google News RU",
+     "outlet": "CyberMeta",
+     "group": "media_ru",
+     "weight": 40,
+     "alert": true,
+     "title": "Take-Two случайно проговорилась о ПК-версии GTA 6",
+     "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOS2dRTG81Q05fbTNrUF9RSkdpbGxEVXFHU3p1YjAyTkstLVhMMGZDWFhWSUppY3BrZ01Oal9qM3hmTVJsV1lrNTJSRW9aaFU2QVcwNjIzU2c3Qmdsc1NhNUFVSWdyaEN5Z0pOczdVendva1dqajUtN0QtTDUta01vczFlb0dkTVI3bm5SNzlQS3kxekZFajhkNkZ4amM?oc=5",
+     "ts": "2026-12-05T00:58:51Z",
+     "summary": ""
+    },
+    {
+     "id": "412f09c50e20",
+     "src": "gnews_en",
+     "src_name": "Google News EN",
+     "outlet": "Gamereactor UK",
+     "group": "media",
+     "weight": 50,
+     "alert": true,
+     "title": "Take-Two DMCA notice hints GTA 6 PC release is coming",
+     "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5KVFNsTUtIcmFaSUUzdzQzWHUzLW5ZNEpXY0ZDUVdPRUNVZl8zZW1rOEJMSVBlLUtndHByRjROanREUEw5dXZ2aDB2a1p5YUhFTlRuSTZTdUdTOEJVbi1fOE9UelVnUnd4S09oeG1tMUtfMXJidGpzdzlIbw?oc=5",
+     "ts": "2026-12-05T10:19:11Z",
+     "summary": ""
+    },
+    {
+     "id": "afeaf2c85fa7",
+     "src": "gnews_ru",
+     "src_name": "Google News RU",
+     "outlet": "Land of Games",
+     "group": "media_ru",
+     "weight": 40,
+     "alert": true,
+     "title": "Take-Two впервые намекнула на выход GTA 6 на ПК",
+     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOZ194TTVyanNVTE0yU25LSjcyVUYybzNzMXFuNmlFNzVXYkdiQ3VnNm9DbXJ2TFpyU1FxcEdQQndQWlFsZE5ELXBFTVpjMDVXS2MyUXNaS21MUURBa0praWk4LWQ5Sk1OdmdJV3F6WXRCemRPem53ck9XY210Z25vWnk2WnhxaWtJdThZMkgtSTRXTk83MnVDZjlLMHpqZw?oc=5",
+     "ts": "2026-12-05T12:25:10Z",
+     "summary": ""
+    },
+    {
+     "id": "b4b57f6f769f",
+     "src": "gnews_en",
+     "src_name": "Google News EN",
+     "outlet": "Men's Journal",
+     "group": "media",
+     "weight": 50,
+     "alert": true,
+     "title": "‘GTA 6’ Update: Take-Two Appears to Confirm PC Release Is Coming",
+     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQV1dMR1ZVQmRnVEtISERUYk9QOXA0QkNQUHBjblZKMTVlRHdZcTZ0cjRsUUpYNzN4M0ViMTk1ZVI2SGt6ems3ZGVFZmc0NEZ3WVo2SlNWMndBQ2ZUa2RlbVAyLVhqNDFNR0tWbU9oQlFxXy1MQXVheWRXVVlTNXUwX0t4QlVtQlNWYXlPcFBpZHN5YW05U3ROakh3?oc=5",
+     "ts": "2026-12-05T16:05:00Z",
+     "summary": ""
+    },
+    {
+     "id": "ff50e254ea85",
+     "src": "gnews_en",
+     "src_name": "Google News EN",
+     "outlet": "Simply Wall St",
+     "group": "media",
+     "weight": 50,
+     "alert": true,
+     "title": "Does GTA VI Pre Release Surge Change The Bull Case For Take Two Stock?",
+     "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOVlRONzNSNllDNmpBRGY1Z3R1VEhYNWtpZmRMd05mdmNHTFZtQmRUcXZfSVBQWl9oMHVjcDBCUV9fdGdtelFZUHQtSmhzaENNd3NlcGpyUmdYYWRWWVloV3g4UUNOeHZOeVRBbFFqaVFlcW80ZzR1WDgzd1B2NWdNanMwamFLMzZ3ZjFES3dFM0s2VHlHOUxNNkkzaDBYbWNPWTNQaTdWSjU4LWRqNGhiaVE3MnNNTlFfOXhKZEJtcnRTSFlmQVQya1dFTkE4N09DWlUwRjRfU0U1QlM00gHiAUFVX3lxTE50MVc1T0pFbFFCSFNRZzJxMHR3akRxTDREZ2E3TXhhM1NaR1UxdWRheFp4TldOS0YyU19rdzNCeVVNdVlvQUdlNEptU0pFS0dmNUlMY25fWUFnTWJheE9RMjI4dk9HVmNQNTlaQWRzcVNXS3N4TldFVU5wdG5PVmtadDZmdWZnS0NlaXcyZ0w1YVVqWVpGbllBNG9TX1BIUFp2Y1NNbXlpTGdFbXFTQ3lNa3c5VXREZkgxUDNhZTFqcVQ1Tko1QjJtc3dsLVBGTG1fS3NMN1NjbDduQnZ1SG1aMVE?oc=5",
+     "ts": "2026-12-05T16:12:22Z",
+     "summary": ""
+    },
+    {
+     "id": "fd6da5bafc06",
+     "src": "gnews_en",
+     "src_name": "Google News EN",
+     "outlet": "Simply Wall St",
+     "group": "media",
+     "weight": 50,
+     "alert": true,
+     "title": "Does GTA VI Pre Release Surge Change The Bull Case For Take Two Stock?",
+     "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOdDFXNU9KRWxRQkhTUWcycTB0d2pEcUw0RGdhN014YTNTWkdVMXVkYXhaeE5XTktGMlNfa3czQnlVTXVZb0FHZTRKbVNKRUtHZjVJTGNuX1lBZ01iYXhPUTIyOHZPR1ZjUDU5WkFkc3FTV0tzeE5XRVVOcHRuT1ZrWnQ2ZnVmZ0tDZWl3MmdMNWFVallaRm5ZQTRvU19QSFBadmNTTW15aUxnRW1xU0N5TWt3OVV0RGZIMVAzYWUxanFUNU5KNUIybXN3bC1QRkxtX0tzTDdTY2w3bkJ2dUhtWjFR0gHiAUFVX3lxTE50MVc1T0pFbFFCSFNRZzJxMHR3akRxTDREZ2E3TXhhM1NaR1UxdWRheFp4TldOS0YyU19rdzNCeVVNdVlvQUdlNEptU0pFS0dmNUlMY25fWUFnTWJheE9RMjI4dk9HVmNQNTlaQWRzcVNXS3N4TldFVU5wdG5PVmtadDZmdWZnS0NlaXcyZ0w1YVVqWVpGbllBNG9TX1BIUFp2Y1NNbXlpTGdFbXFTQ3lNa3c5VXREZkgxUDNhZTFqcVQ1Tko1QjJtc3dsLVBGTG1fS3NMN1NjbDduQnZ1SG1aMVE?oc=5",
+     "ts": "2026-12-05T16:12:22Z",
+     "summary": ""
+    },
+    {
+     "id": "4231dd889ebe",
+     "src": "gnews_en",
+     "src_name": "Google News EN",
+     "outlet": "Online Tech Tips",
+     "group": "media",
+     "weight": 50,
+     "alert": true,
+     "title": "Take-Two references a commercial GTA VI PC release in takedown notices",
+     "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPeE9kMDEwcWc2UVFwbVJhbzUybHZ3NUpDVDMtM0VqWjNGYnc4ay0wR01iVnpONkluc0F0b1NoeUdXQldvTHcxRG1CN3hxQ3phUXVyUjg3eHNuSEhpN2Y1N2txWFVhbHRmVHpMaFBPRm9VeDZHX1N4V01HVW1OSWRlQ0dOaw?oc=5",
+     "ts": "2026-12-05T13:59:26Z",
+     "summary": ""
+    }
+   ],
+   "tags": [
+    "Take-Two",
+    "ПК",
+    "анонс"
+   ],
+   "score": 90,
+   "level": "PROBABLE",
+   "alerted": "late",
+   "status": "new"
+  },
+  {
+   "id": "16c774c59aea",
+   "title": "GTA 6 Hype Sees An Original Copy Of The Game Sell For $25,000",
+   "first_seen": "2026-12-04T22:20:47Z",
+   "updated": "2026-12-05T19:10:44Z",
+   "items": [
+    {
+     "id": "16c774c59aea",
+     "src": "gnews_en",
+     "src_name": "Google News EN",
+     "outlet": "OpenCritic",
+     "group": "media",
+     "weight": 50,
+     "alert": true,
+     "title": "GTA 6 Hype Sees An Original Copy Of The Game Sell For $25,000",
+     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOQi1sMnJfVG5WMDJMMWx5Mk5JZWJWQnBHNno1eldBLXY0SGdvUVUzeFNZanRtcmJiUlZibTRvSHFrRzBnTlA4Qk9xTTVQdklSdWk3UUxrVVdrV3l2a2dKZGpIcWpNNHVxMFJoZHBFLU12R3kzVV9qaDA5cEVFRWV2cnE1TExQTURuUEM3OXNIN3FfbkUzY2VfakRn?oc=5",
+     "ts": "2026-12-04T22:11:04Z",
+     "summary": ""
+    },
+    {
+     "id": "92f48b365f20",
+     "src": "gnews_en",
+     "src_name": "Google News EN",
+     "outlet": "destroy all fanboys!",
+     "group": "media",
+     "weight": 50,
+     "alert": true,
+     "title": "GTA 6 Hype Lifts Sealed PS1 Grand Theft Auto to $25,000",
+     "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOQVlCbUpqNU5hVW1tZzFaMEN6WGtWMnh5cXZJckltYjhKUEY1Rk9XcExzYXZIT3ZENFpfMVYtaEQ5ZEpCcHpJWjlRTEJLV2ZvWnRNcmYyRkFQT3hJN1liVEhCT3BTc3ZyVGNJN3J5QjNmUzhQeFE0ekdTNUlQaWZ0LTdvUDFqOUk0WmNz?oc=5",
+     "ts": "2026-12-05T03:13:38Z",
+     "summary": ""
+    },
+    {
+     "id": "01dfed0c5188",
+     "src": "gnews_ru",
+     "src_name": "Google News RU",
+     "outlet": "VGTimes",
+     "group": "media_ru",
+     "weight": 40,
+     "alert": true,
+     "title": "Запечатанную копию GTA для PS1 продали за $25 тысяч на фоне ажиотажа вокруг GTA 6",
+     "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNRThyQUpnc3BoYTRDNWViemxqOHNJSWdtYmF5TVZSRDZfbEZCLXVZN0hBalFSZEFxSjlVTl8yVVUyTUQxeC01Zzd4cjVpR3dqR3NMLUxVX001UFEwTklfbFgzWGxkVGZnNjBBQnZ1SGZ4Tk5reTUyWGF4cHktMVZyNUlUYW1RT1VUQllOMjBjZWJqZjBTeGM2ei1ZWUNkTmJxSUFNcWFSOFVGRXlRWGtnaWI1YXBNc3J0dm5TRDVXSTRWS2M1X0Fyb2xZOA?oc=5",
+     "ts": "2026-12-05T06:34:28Z",
+     "summary": ""
+    },
+    {
+     "id": "e83dd8fd2a24",
+     "src": "gnews_en",
+     "src_name": "Google News EN",
+     "outlet": "A 90s Kid",
+     "group": "media",
+     "weight": 50,
+     "alert": true,
+     "title": "Turtle Beach launches GTA 6 scavenger hunt with $25,000 cash prize",
+     "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQN0pLbmg3TnNDanItZ0VUT0J5b2R5MHJQcWkwcm5jU2JWWEVpSl8wNUlVYlhQRklkRFBXSjYtR2hmdTRYSm9YLTM5R19FXzNvLTBWRHJCR1BjWU9wNHdoTDRtelA2dDE3VW1RcC1mdUVjRVo0RDJqVzFpZjg0bmFHd2VfN1lQY00xLXZQbVliU1J0RUps?oc=5",
+     "ts": "2026-12-05T18:29:37Z",
+     "summary": ""
+    }
+   ],
+   "tags": [
+    "цена/издания"
+   ],
+   "score": 89,
+   "level": "PROBABLE",
+   "alerted": "yellow",
+   "status": "new",
+   "ai": {
+    "title_ru": "Копия GTA 6 ушла с молотка за $25 000",
+    "summary": "Оригинальную копию GTA 6 продали на аукционе за 25 000 долларов. Об этом сообщил OpenCritic. Речь о коллекционном лоте, а не об обычной розничной версии.",
+    "idea": "Угол: «25 тысяч за копию — что в коробке и кто купил?» Коротко показываем новость, реакцию и вопрос зрителям — купили бы они.",
+    "hook": "25 тысяч долларов за одну копию GTA 6 — что в коробке?",
+    "stars": 3,
+    "scale": 5,
+    "model": "GigaChat-3-Ultra",
+    "at": "2026-12-04T22:20:50Z"
+   },
+   "msg_id": 3019
+  },
+  {
+   "id": "1db0e3453480",
+   "title": "Rockstar Donates GTA VI Archive to National Library of France",
+   "first_seen": "2026-12-04T22:01:11Z",
+   "updated": "2026-12-05T19:10:44Z",
+   "items": [
+    {
+     "id": "1db0e3453480",
+     "src": "gnews_en",
+     "src_name": "Google News EN",
+     "outlet": "Yahoo",
+     "group": "media",
+     "weight": 50,
+     "alert": true,
+     "title": "Rockstar Donates GTA VI Archive to National Library of France",
+     "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPTDVDY1VWWGNlU1BHS1hQWXdER2E3clY3aG43SlBXak9MeWpQeUM0UDhxeWFoZ1pwbFRmbWNsMEpLb0RodDJaRW9SRm9sWTdVMXhGYVd0Ui1GQjMzam9sOURVamtldEk2LXBSV29ESG9WeUdnMWNpUnE2U19meTZldEliclNvTG45YkpKSHJ1Vk5iQQ?oc=5",
+     "ts": "2026-12-04T21:49:00Z",
+     "summary": ""
+    },
+    {
+     "id": "4b562e39bc99",
+     "src": "gnews_en",
+     "src_name": "Google News EN",
+     "outlet": "Tech4Gamers",
+     "group": "media",
+     "weight": 50,
+     "alert": true,
+     "title": "GTA 6 Development Archives To Be Preserved In The National Library Of France",
+     "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9za0JuV1k5cGFTb1QxeFNjOU8zQ3VFR3FPY2ljck44S215c3ZJR1l2UzVpQUxZWTQ2QUp2UVFqSFlPZHp1OGFCR2kyN1JGcXFYRWl2WXZHTjZxUmR3QTBJOEp3RVRpY2RSQVFnQ1hNMHpIaHVOclZoMTdn?oc=5",
+     "ts": "2026-12-05T08:57:35Z",
+     "summary": ""
+    },
+    {
+     "id": "0b9f28c2c086",
+     "src": "gnews_en",
+     "src_name": "Google News EN",
+     "outlet": "JournalArta",
+     "group": "media",
+     "weight": 50,
+     "alert": true,
+     "title": "Rockstar Gives France’s National Library Unseen GTA 6 Files",
+     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQcGFZSnNXQlptd1hrcWlUOTNIS2NGZm1KYkVoZ05keTBTZWJiRGdlMkp3TjBjOG1xQjdacFNTalRZemRmT3JnLTNEY2lnaUsyazdMSEl0MHc0SlZjTzNwQ25Dc3VteW5YdTEzdzdfZnRjVEV2bHgzYXlLRGpRdmY5SU1SU0RTTy1ZWlpJWWQzdEc2c19USXlJWFFybzg2UQ?oc=5",
+     "ts": "2026-12-05T18:26:10Z",
+     "summary": ""
+    }
+   ],
+   "tags": [],
+   "score": 66,
+   "level": "PROBABLE",
+   "alerted": "late",
+   "status": "new"
+  },
+  {
+   "id": "6c6fa53ef079",
+   "title": "*AFTER PATCH* How to Get GLOVES in GTA 6! (Save Gloves Outfits Glitch)",
+   "first_seen": "2026-12-05T19:10:44Z",
+   "updated": "2026-12-05T19:10:44Z",
+   "items": [
+    {
+     "id": "6c6fa53ef079",
+     "src": "gnews_en",
+     "src_name": "Google News EN",
+     "outlet": "YouTube",
+     "group": "media",
+     "weight": 50,
+     "alert": true,
+     "title": "*AFTER PATCH* How to Get GLOVES in GTA 6! (Save Gloves Outfits Glitch)",
+     "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE9Td3hjcFNVTndfVDV1RUpJYzRWbU8zWEZTVkdvdlJPNHo4N0gyNjdUbG9VSVZuajB0SU5ZY1FzOU40Zw?oc=5",
+     "ts": "2026-12-05T15:30:15Z",
+     "summary": ""
+    }
+   ],
+   "tags": [],
+   "score": 50,
+   "level": "PROBABLE",
+   "alerted": "",
+   "status": "new"
+  },
+  {
+   "id": "66cc416047d9",
+   "title": "How Quickly Can We Make Jason Irredeemable in GTA 6? – Leonida Man: Chapter 1",
+   "first_seen": "2026-12-05T19:10:44Z",
+   "updated": "2026-12-05T19:10:44Z",
+   "items": [
+    {
+     "id": "66cc416047d9",
+     "src": "gnews_en",
+     "src_name": "Google News EN",
+     "outlet": "GameSpot",
+     "group": "media",
+     "weight": 65,
+     "alert": true,
+     "title": "How Quickly Can We Make Jason Irredeemable in GTA 6? – Leonida Man: Chapter 1",
+     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNSWxwZG9QdXVuamh0VFRTaFpXb1ozdGNLUk9mZ3BIVUUwaUY1YXFRZm96RngtZ29GMUl5NEZaQzhHYzJndlF4WlpWYklQYnRKZlc0anZTTTk5STBTU0hGa29QY1plRFVCdW8yLXlHSDFZR0Q3T3BFQjFJS1Rya1duVUxWZjZ6UUJYSE9heGtFdVpuWk45dkhsYXV2X3NJSDMzQWVIRzk4THp0dw?oc=5",
+     "ts": "2026-12-05T19:00:00Z",
+     "summary": ""
+    }
+   ],
+   "tags": [],
+   "score": 65,
+   "level": "PROBABLE",
+   "alerted": "yellow",
+   "status": "new",
+   "ai": {
+    "title_ru": "🔥 Можно ли сделать Джейсона мерзавцем в GTA 6? Тест",
+    "summary": "GameSpot в статье «How Quickly Can We Make Jason Irredeemable in GTA 6? – Leonida Man: Chapter 1» проверяет, как быстро Джейсон становится антигероем в первом акте Леониды. Это игровой эксперимент редакции, а не заявление Rockstar.",
+    "idea": "Скоростное прохождение с выбором «злых» действий и фиксацией реакции игры и NPC. Зрителю интересно, насколько быстро авторы ломают образ героя.",
+    "hook": "Сколько минут до того, как Джейсон станет настоящим мерзавцем?",
+    "stars": 3,
+    "scale": 5,
+    "model": "GigaChat-3-Ultra",
+    "at": "2026-12-05T19:10:51Z"
+   },
+   "msg_id": 3060
+  },
+  {
+   "id": "935645113d7f",
+   "title": "Meet Leonida Man, The Worst Thing To Happen To GTA 6",
+   "first_seen": "2026-12-05T19:10:44Z",
+   "updated": "2026-12-05T19:10:44Z",
+   "items": [
+    {
+     "id": "935645113d7f",
+     "src": "gnews_en",
+     "src_name": "Google News EN",
+     "outlet": "GameSpot",
+     "group": "media",
+     "weight": 65,
+     "alert": true,
+     "title": "Meet Leonida Man, The Worst Thing To Happen To GTA 6",
+     "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQVzQ2VlRmMWZsY0E4WGROZHg1RzZoRFp4S0tlY1VkeDNtYzNRZDFCWmxGanhlN3hycXh3cXpUdGtHTXZ2ZXVhRkpwRENhSFUtcU5McGdQd2pqMUtRRVhMeEg2VEpfX3dWTWx4RzdmQ2tKb05mNEt2NjhTQjNsMFBheDZtQ25rRkV1WExCWUd2Zw?oc=5",
+     "ts": "2026-12-05T19:02:03Z",
+     "summary": ""
+    }
+   ],
+   "tags": [],
+   "score": 65,
+   "level": "PROBABLE",
+   "alerted": "yellow",
+   "status": "new",
+   "ai": {
+    "title_ru": "Leonida Man — худшее, что случилось с GTA 6?",
+    "summary": "GameSpot выпустил материал «Meet Leonida Man, The Worst Thing To Happen To GTA 6». В нём обсуждают персонажа Leonida Man и его возможную роль в GTA 6, а также реакцию сообщества.",
+    "idea": "Короткая нарезка реакций на Leonida Man с вопросом «герой или провал?» — спор в комментариях гарантирован.",
+    "hook": "Leonida Man — худшее, что случилось с GTA 6? Смотри до конца.",
+    "stars": 3,
+    "scale": 5,
+    "model": "GigaChat-3-Ultra",
+    "at": "2026-12-05T19:10:53Z"
+   },
+   "msg_id": 3061
+  },
+  {
    "id": "42343b27587a",
    "title": "GTA 6 zombie minigame map resembles Liberty City streets",
    "first_seen": "2026-12-05T07:50:50Z",
@@ -1391,101 +1768,6 @@
     "at": "2026-12-05T17:01:16Z"
    },
    "msg_id": 3054
-  },
-  {
-   "id": "728bbb53a337",
-   "title": "Take-Two DMCA notice hints GTA 6 PC release is coming",
-   "first_seen": "2026-12-05T06:30:57Z",
-   "updated": "2026-12-05T17:01:09Z",
-   "items": [
-    {
-     "id": "728bbb53a337",
-     "src": "gnews_ru",
-     "src_name": "Google News RU",
-     "outlet": "CyberMeta",
-     "group": "media_ru",
-     "weight": 40,
-     "alert": true,
-     "title": "Take-Two случайно проговорилась о ПК-версии GTA 6",
-     "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOS2dRTG81Q05fbTNrUF9RSkdpbGxEVXFHU3p1YjAyTkstLVhMMGZDWFhWSUppY3BrZ01Oal9qM3hmTVJsV1lrNTJSRW9aaFU2QVcwNjIzU2c3Qmdsc1NhNUFVSWdyaEN5Z0pOczdVendva1dqajUtN0QtTDUta01vczFlb0dkTVI3bm5SNzlQS3kxekZFajhkNkZ4amM?oc=5",
-     "ts": "2026-12-05T00:58:51Z",
-     "summary": ""
-    },
-    {
-     "id": "412f09c50e20",
-     "src": "gnews_en",
-     "src_name": "Google News EN",
-     "outlet": "Gamereactor UK",
-     "group": "media",
-     "weight": 50,
-     "alert": true,
-     "title": "Take-Two DMCA notice hints GTA 6 PC release is coming",
-     "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5KVFNsTUtIcmFaSUUzdzQzWHUzLW5ZNEpXY0ZDUVdPRUNVZl8zZW1rOEJMSVBlLUtndHByRjROanREUEw5dXZ2aDB2a1p5YUhFTlRuSTZTdUdTOEJVbi1fOE9UelVnUnd4S09oeG1tMUtfMXJidGpzdzlIbw?oc=5",
-     "ts": "2026-12-05T10:19:11Z",
-     "summary": ""
-    },
-    {
-     "id": "afeaf2c85fa7",
-     "src": "gnews_ru",
-     "src_name": "Google News RU",
-     "outlet": "Land of Games",
-     "group": "media_ru",
-     "weight": 40,
-     "alert": true,
-     "title": "Take-Two впервые намекнула на выход GTA 6 на ПК",
-     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOZ194TTVyanNVTE0yU25LSjcyVUYybzNzMXFuNmlFNzVXYkdiQ3VnNm9DbXJ2TFpyU1FxcEdQQndQWlFsZE5ELXBFTVpjMDVXS2MyUXNaS21MUURBa0praWk4LWQ5Sk1OdmdJV3F6WXRCemRPem53ck9XY210Z25vWnk2WnhxaWtJdThZMkgtSTRXTk83MnVDZjlLMHpqZw?oc=5",
-     "ts": "2026-12-05T12:25:10Z",
-     "summary": ""
-    },
-    {
-     "id": "b4b57f6f769f",
-     "src": "gnews_en",
-     "src_name": "Google News EN",
-     "outlet": "Men's Journal",
-     "group": "media",
-     "weight": 50,
-     "alert": true,
-     "title": "‘GTA 6’ Update: Take-Two Appears to Confirm PC Release Is Coming",
-     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQV1dMR1ZVQmRnVEtISERUYk9QOXA0QkNQUHBjblZKMTVlRHdZcTZ0cjRsUUpYNzN4M0ViMTk1ZVI2SGt6ems3ZGVFZmc0NEZ3WVo2SlNWMndBQ2ZUa2RlbVAyLVhqNDFNR0tWbU9oQlFxXy1MQXVheWRXVVlTNXUwX0t4QlVtQlNWYXlPcFBpZHN5YW05U3ROakh3?oc=5",
-     "ts": "2026-12-05T16:05:00Z",
-     "summary": ""
-    },
-    {
-     "id": "ff50e254ea85",
-     "src": "gnews_en",
-     "src_name": "Google News EN",
-     "outlet": "Simply Wall St",
-     "group": "media",
-     "weight": 50,
-     "alert": true,
-     "title": "Does GTA VI Pre Release Surge Change The Bull Case For Take Two Stock?",
-     "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOVlRONzNSNllDNmpBRGY1Z3R1VEhYNWtpZmRMd05mdmNHTFZtQmRUcXZfSVBQWl9oMHVjcDBCUV9fdGdtelFZUHQtSmhzaENNd3NlcGpyUmdYYWRWWVloV3g4UUNOeHZOeVRBbFFqaVFlcW80ZzR1WDgzd1B2NWdNanMwamFLMzZ3ZjFES3dFM0s2VHlHOUxNNkkzaDBYbWNPWTNQaTdWSjU4LWRqNGhiaVE3MnNNTlFfOXhKZEJtcnRTSFlmQVQya1dFTkE4N09DWlUwRjRfU0U1QlM00gHiAUFVX3lxTE50MVc1T0pFbFFCSFNRZzJxMHR3akRxTDREZ2E3TXhhM1NaR1UxdWRheFp4TldOS0YyU19rdzNCeVVNdVlvQUdlNEptU0pFS0dmNUlMY25fWUFnTWJheE9RMjI4dk9HVmNQNTlaQWRzcVNXS3N4TldFVU5wdG5PVmtadDZmdWZnS0NlaXcyZ0w1YVVqWVpGbllBNG9TX1BIUFp2Y1NNbXlpTGdFbXFTQ3lNa3c5VXREZkgxUDNhZTFqcVQ1Tko1QjJtc3dsLVBGTG1fS3NMN1NjbDduQnZ1SG1aMVE?oc=5",
-     "ts": "2026-12-05T16:12:22Z",
-     "summary": ""
-    },
-    {
-     "id": "fd6da5bafc06",
-     "src": "gnews_en",
-     "src_name": "Google News EN",
-     "outlet": "Simply Wall St",
-     "group": "media",
-     "weight": 50,
-     "alert": true,
-     "title": "Does GTA VI Pre Release Surge Change The Bull Case For Take Two Stock?",
-     "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOdDFXNU9KRWxRQkhTUWcycTB0d2pEcUw0RGdhN014YTNTWkdVMXVkYXhaeE5XTktGMlNfa3czQnlVTXVZb0FHZTRKbVNKRUtHZjVJTGNuX1lBZ01iYXhPUTIyOHZPR1ZjUDU5WkFkc3FTV0tzeE5XRVVOcHRuT1ZrWnQ2ZnVmZ0tDZWl3MmdMNWFVallaRm5ZQTRvU19QSFBadmNTTW15aUxnRW1xU0N5TWt3OVV0RGZIMVAzYWUxanFUNU5KNUIybXN3bC1QRkxtX0tzTDdTY2w3bkJ2dUhtWjFR0gHiAUFVX3lxTE50MVc1T0pFbFFCSFNRZzJxMHR3akRxTDREZ2E3TXhhM1NaR1UxdWRheFp4TldOS0YyU19rdzNCeVVNdVlvQUdlNEptU0pFS0dmNUlMY25fWUFnTWJheE9RMjI4dk9HVmNQNTlaQWRzcVNXS3N4TldFVU5wdG5PVmtadDZmdWZnS0NlaXcyZ0w1YVVqWVpGbllBNG9TX1BIUFp2Y1NNbXlpTGdFbXFTQ3lNa3c5VXREZkgxUDNhZTFqcVQ1Tko1QjJtc3dsLVBGTG1fS3NMN1NjbDduQnZ1SG1aMVE?oc=5",
-     "ts": "2026-12-05T16:12:22Z",
-     "summary": ""
-    }
-   ],
-   "tags": [
-    "Take-Two",
-    "ПК",
-    "анонс"
-   ],
-   "score": 90,
-   "level": "PROBABLE",
-   "alerted": "late",
-   "status": "new"
   },
   {
    "id": "19da4c9d4d39",
@@ -4554,71 +4836,6 @@
    "status": "new"
   },
   {
-   "id": "16c774c59aea",
-   "title": "GTA 6 Hype Sees An Original Copy Of The Game Sell For $25,000",
-   "first_seen": "2026-12-04T22:20:47Z",
-   "updated": "2026-12-05T12:01:10Z",
-   "items": [
-    {
-     "id": "16c774c59aea",
-     "src": "gnews_en",
-     "src_name": "Google News EN",
-     "outlet": "OpenCritic",
-     "group": "media",
-     "weight": 50,
-     "alert": true,
-     "title": "GTA 6 Hype Sees An Original Copy Of The Game Sell For $25,000",
-     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOQi1sMnJfVG5WMDJMMWx5Mk5JZWJWQnBHNno1eldBLXY0SGdvUVUzeFNZanRtcmJiUlZibTRvSHFrRzBnTlA4Qk9xTTVQdklSdWk3UUxrVVdrV3l2a2dKZGpIcWpNNHVxMFJoZHBFLU12R3kzVV9qaDA5cEVFRWV2cnE1TExQTURuUEM3OXNIN3FfbkUzY2VfakRn?oc=5",
-     "ts": "2026-12-04T22:11:04Z",
-     "summary": ""
-    },
-    {
-     "id": "92f48b365f20",
-     "src": "gnews_en",
-     "src_name": "Google News EN",
-     "outlet": "destroy all fanboys!",
-     "group": "media",
-     "weight": 50,
-     "alert": true,
-     "title": "GTA 6 Hype Lifts Sealed PS1 Grand Theft Auto to $25,000",
-     "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOQVlCbUpqNU5hVW1tZzFaMEN6WGtWMnh5cXZJckltYjhKUEY1Rk9XcExzYXZIT3ZENFpfMVYtaEQ5ZEpCcHpJWjlRTEJLV2ZvWnRNcmYyRkFQT3hJN1liVEhCT3BTc3ZyVGNJN3J5QjNmUzhQeFE0ekdTNUlQaWZ0LTdvUDFqOUk0WmNz?oc=5",
-     "ts": "2026-12-05T03:13:38Z",
-     "summary": ""
-    },
-    {
-     "id": "01dfed0c5188",
-     "src": "gnews_ru",
-     "src_name": "Google News RU",
-     "outlet": "VGTimes",
-     "group": "media_ru",
-     "weight": 40,
-     "alert": true,
-     "title": "Запечатанную копию GTA для PS1 продали за $25 тысяч на фоне ажиотажа вокруг GTA 6",
-     "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNRThyQUpnc3BoYTRDNWViemxqOHNJSWdtYmF5TVZSRDZfbEZCLXVZN0hBalFSZEFxSjlVTl8yVVUyTUQxeC01Zzd4cjVpR3dqR3NMLUxVX001UFEwTklfbFgzWGxkVGZnNjBBQnZ1SGZ4Tk5reTUyWGF4cHktMVZyNUlUYW1RT1VUQllOMjBjZWJqZjBTeGM2ei1ZWUNkTmJxSUFNcWFSOFVGRXlRWGtnaWI1YXBNc3J0dm5TRDVXSTRWS2M1X0Fyb2xZOA?oc=5",
-     "ts": "2026-12-05T06:34:28Z",
-     "summary": ""
-    }
-   ],
-   "tags": [
-    "цена/издания"
-   ],
-   "score": 81,
-   "level": "PROBABLE",
-   "alerted": "yellow",
-   "status": "new",
-   "ai": {
-    "title_ru": "Копия GTA 6 ушла с молотка за $25 000",
-    "summary": "Оригинальную копию GTA 6 продали на аукционе за 25 000 долларов. Об этом сообщил OpenCritic. Речь о коллекционном лоте, а не об обычной розничной версии.",
-    "idea": "Угол: «25 тысяч за копию — что в коробке и кто купил?» Коротко показываем новость, реакцию и вопрос зрителям — купили бы они.",
-    "hook": "25 тысяч долларов за одну копию GTA 6 — что в коробке?",
-    "stars": 3,
-    "scale": 5,
-    "model": "GigaChat-3-Ultra",
-    "at": "2026-12-04T22:20:50Z"
-   },
-   "msg_id": 3019
-  },
-  {
    "id": "49107f45343e",
    "title": "Шериф остановил тараном угнанный школьником автобус — и напомнил поклонникам GTA 6, чем жизнь отличается от игры",
    "first_seen": "2026-12-05T12:01:10Z",
@@ -5548,45 +5765,6 @@
    "score": 50,
    "level": "PROBABLE",
    "alerted": "",
-   "status": "new"
-  },
-  {
-   "id": "1db0e3453480",
-   "title": "Rockstar Donates GTA VI Archive to National Library of France",
-   "first_seen": "2026-12-04T22:01:11Z",
-   "updated": "2026-12-05T09:10:44Z",
-   "items": [
-    {
-     "id": "1db0e3453480",
-     "src": "gnews_en",
-     "src_name": "Google News EN",
-     "outlet": "Yahoo",
-     "group": "media",
-     "weight": 50,
-     "alert": true,
-     "title": "Rockstar Donates GTA VI Archive to National Library of France",
-     "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPTDVDY1VWWGNlU1BHS1hQWXdER2E3clY3aG43SlBXak9MeWpQeUM0UDhxeWFoZ1pwbFRmbWNsMEpLb0RodDJaRW9SRm9sWTdVMXhGYVd0Ui1GQjMzam9sOURVamtldEk2LXBSV29ESG9WeUdnMWNpUnE2U19meTZldEliclNvTG45YkpKSHJ1Vk5iQQ?oc=5",
-     "ts": "2026-12-04T21:49:00Z",
-     "summary": ""
-    },
-    {
-     "id": "4b562e39bc99",
-     "src": "gnews_en",
-     "src_name": "Google News EN",
-     "outlet": "Tech4Gamers",
-     "group": "media",
-     "weight": 50,
-     "alert": true,
-     "title": "GTA 6 Development Archives To Be Preserved In The National Library Of France",
-     "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9za0JuV1k5cGFTb1QxeFNjOU8zQ3VFR3FPY2ljck44S215c3ZJR1l2UzVpQUxZWTQ2QUp2UVFqSFlPZHp1OGFCR2kyN1JGcXFYRWl2WXZHTjZxUmR3QTBJOEp3RVRpY2RSQVFnQ1hNMHpIaHVOclZoMTdn?oc=5",
-     "ts": "2026-12-05T08:57:35Z",
-     "summary": ""
-    }
-   ],
-   "tags": [],
-   "score": 58,
-   "level": "PROBABLE",
-   "alerted": "late",
    "status": "new"
   },
   {
@@ -106799,364 +106977,14 @@
    "level": "PROBABLE",
    "alerted": "",
    "status": "new"
-  },
-  {
-   "id": "6b3c1a949bb7",
-   "title": "«Вот это моя GTA VI»: трейлер Winx Club Moonlight Quest приятно удивил игроков",
-   "first_seen": "2026-11-28T07:20:52Z",
-   "updated": "2026-11-28T19:10:50Z",
-   "items": [
-    {
-     "id": "6b3c1a949bb7",
-     "src": "gnews_ru",
-     "src_name": "Google News RU",
-     "outlet": "Igromania.ru",
-     "group": "media_ru",
-     "weight": 40,
-     "alert": true,
-     "title": "«Это моя GTA 6» — вышел трейлер новой игры по «Клубу Винкс»",
-     "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNYnZUWlhXdFgxdWtJakljZ09fX25oaXR6LW5KOThxX2NCOHo1cXdfcERYbTFuT3pvRVZZOGF0SGF2cU00SXFQWEJQYXNxcTFUTmNPM0ZzOVBITXBIZDNNWGRqZGxfX0tEMVNvQ2REQm9ib2Q3djFEelRxYkVUNklDQzEweWJZS3RyYlJwTTlJNGFQTTJZWERNRnMxRUpHel92cndRRTNHTFF3aXpEQ3E3UGNUWXdSalNYVkFfdE9wNzdLZHBVOE1TdTdsWQ?oc=5",
-     "ts": "2026-11-28T07:15:00Z",
-     "summary": ""
-    },
-    {
-     "id": "8c6022a4bea0",
-     "src": "gnews_ru",
-     "src_name": "Google News RU",
-     "outlet": "iXBT.games",
-     "group": "media_ru",
-     "weight": 45,
-     "alert": true,
-     "title": "«Вот это моя GTA VI»: трейлер Winx Club Moonlight Quest приятно удивил игроков",
-     "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQMjh4eVJZTkIyMlRQVWpKRjJqZ3BHR2NBNnQ1N21qdFZwbGw2VWtXTzluMHRvLVliTjJCNDdjQnFUc1NUd2hHWWhXR3RnVEJaU2tyRDhEZGh2S1Ixc3R3ZFhGVUhIdGF4SFZZc0RmTHdKS0tsV2VlbTI1aTd2MGpaNmxza0xxSDBpT2lteEkxSEdDbFdHOWRwaHZTcV9XaGl0SW1YN1hfeWVKSTN4bVZYNjJWc2tQSDVp0gG-AUFVX3lxTE1SclFCbWoxNk9iMURXbVlKV2stNlFHdGI4MDd4WmN5Q1J6VndSYnpqMHdLUmVoc3I0UnJTWkxOSDFxRkhieGZLQmhWRzVuRjllNHlzendpSjB2SXRSZW1aWG5IczBKb1RNbzlPa1dHVk5kQnNJczJ6NnFSUFhSazJqdGJtajViOVpGbDlWUXZObFJVWU9iRDBqQ3pWYUQyN0Zuamc4TS1ZTjFSLTJiNWV0aFpIanJIUzhFXzA1T2c?oc=5",
-     "ts": "2026-11-28T18:41:00Z",
-     "summary": ""
-    },
-    {
-     "id": "6f3b44200409",
-     "src": "gnews_ru",
-     "src_name": "Google News RU",
-     "outlet": "iXBT.games",
-     "group": "media_ru",
-     "weight": 45,
-     "alert": true,
-     "title": "«Вот это моя GTA VI»: трейлер Winx Club Moonlight Quest приятно удивил игроков",
-     "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQMjh4eVJZTkIyMlRQVWpKRjJqZ3BHR2NBNnQ1N21qdFZwbGw2VWtXTzluMHRvLVliTjJCNDdjQnFUc1NUd2hHWWhXR3RnVEJaU2tyRDhEZGh2S1Ixc3R3ZFhGVUhIdGF4SFZZc0RmTHdKS0tsV2VlbTI1aTd2MGpaNmxza0xxSDBpT2lteEkxSEdDbFdHOWRwaHZTcV9XaGl0SW1YN1hfeWVKSTN4bVZYNjJWc2tQSDVp?oc=5",
-     "ts": "2026-11-28T18:41:00Z",
-     "summary": ""
-    },
-    {
-     "id": "840561ecbede",
-     "src": "gnews_ru",
-     "src_name": "Google News RU",
-     "outlet": "iXBT.games",
-     "group": "media_ru",
-     "weight": 45,
-     "alert": true,
-     "title": "“Now this is my GTA VI”: Winx Club Moonlight Quest trailer pleasantly surprises players",
-     "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQSEsySlllbDlLUEdKeFJMTkhyb0RlaEdvcEowemdFbk13SDBOUi14RXpCYUlUUE1ROU5LX1hyUGQ0NEdCUTFFNTNyQ2NMLUhnRHNMNmVjQkZjQ0hFbU0yRE15cVlBSDZoT2RzeWNQX3E3dzhHbXZqNGRqUEgwMDNMZzFqcHVxRWhNdkxETGE4eWxfcjlTR3pPWHBNN0dvSlJWdl9ZYVZRVi1nNmlQQ05UQVdzWkQ4Q0JRdHJaatIBwgFBVV95cUxOYnMyNGVZOThjTjNtbmdhNFh3d29TLXBLTHpaRFpZWnh1TVJGajU5Nk9vUml6U29yTXJmNjFXa3NGQWpYYkl5TmxNcmxmZXJWMkg1T1dsNEJldnNaRUFTMTBxVHZOVm1LRnN0d1p3UEZqSWZkcTNUMEFsZ2NNSEVMd2pEczZUaU1hQ2pwYndXcnkwaGdQcjRZZTFTWVRrYUQwQ3hmbjIwYkpJUWFSX2NXcmduQVZDSzBQMUZhaHMwZ29qUQ?oc=5",
-     "ts": "2026-11-28T18:41:00Z",
-     "summary": ""
-    }
-   ],
-   "tags": [
-    "трейлер"
-   ],
-   "score": 68,
-   "level": "PROBABLE",
-   "alerted": "low",
-   "status": "new",
-   "ai": {
-    "title_ru": "❗️Трейлер по «Клубу Винкс» — при чём тут GTA 6?",
-    "summary": "Вышел трейлер новой игры по «Клубу Винкс» под названием «Это моя GTA 6». Об этом сообщает Igromania.ru.",
-    "idea": "Сравнение трейлера «Клуба Винкс» с ожиданиями от GTA 6: показываем кадры Винкс и реакцию на название. Зрителю интересно, потому что это забавный контраст с их главным ожиданием.",
-    "hook": "Трейлер «Клуба Винкс» называется «Это моя GTA 6». Серьёзно?",
-    "stars": 2,
-    "scale": 5,
-    "model": "GigaChat-3-Ultra",
-    "at": "2026-11-28T07:20:55Z"
-   }
-  },
-  {
-   "id": "2a834ec646dc",
-   "title": "Как игра в GTA 6 может оказаться на удивление полезной для здоровья",
-   "first_seen": "2026-11-28T19:10:50Z",
-   "updated": "2026-11-28T19:10:50Z",
-   "items": [
-    {
-     "id": "2a834ec646dc",
-     "src": "gnews_ru",
-     "src_name": "Google News RU",
-     "outlet": "Rus.Postimees.ee",
-     "group": "media_ru",
-     "weight": 40,
-     "alert": true,
-     "title": "Как игра в GTA 6 может оказаться на удивление полезной для здоровья",
-     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQSGpzSE5aUXZiS0l2SGMySTF2Vm9SQWh4UjhuZHp6WTgtSkNtaFR6NlNHX3lWb0preDZ2WmZXVnI3VU5ZODVKNW9rQWI1QUZTTTZKSEpNbHl1OUR3OElVbnk1TzhDMTdFYk1GTjNtVHJ4N0QyNDdoZDJGcmkyRVVTTXI4ejVFYW9KNVlTZEhuem5LOWJ0dFd2bzZHVi1OU3dWVEplbg?oc=5",
-     "ts": "2026-11-28T18:11:41Z",
-     "summary": ""
-    }
-   ],
-   "tags": [],
-   "score": 40,
-   "level": "PROBABLE",
-   "alerted": "",
-   "status": "new"
-  },
-  {
-   "id": "d644a08b200b",
-   "title": "Don't Miss This Free Car And Garage In GTA 6",
-   "first_seen": "2026-11-28T19:10:50Z",
-   "updated": "2026-11-28T19:10:50Z",
-   "items": [
-    {
-     "id": "d644a08b200b",
-     "src": "gnews_en",
-     "src_name": "Google News EN",
-     "outlet": "Yahoo Tech",
-     "group": "media",
-     "weight": 50,
-     "alert": true,
-     "title": "Don't Miss This Free Car And Garage In GTA 6",
-     "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE96VjMwdjNFOHpTcklTSDh2MEpBYU9qMmx4Z0p6azlYb0VFUUR6c18wOWI0Rm83c3RXUk1GR05PUTliamJqNllxVktXSjQ1VU93b0k1bjFsSXAtcWNNRV8zNGt6REpwckx2VXBNY2NyMlVWTHpUZlZqSGxB?oc=5",
-     "ts": "2026-11-28T18:24:00Z",
-     "summary": ""
-    }
-   ],
-   "tags": [],
-   "score": 50,
-   "level": "PROBABLE",
-   "alerted": "",
-   "status": "new"
-  },
-  {
-   "id": "551c75d50620",
-   "title": "All Luxury Watches In GTA 6",
-   "first_seen": "2026-11-28T19:10:50Z",
-   "updated": "2026-11-28T19:10:50Z",
-   "items": [
-    {
-     "id": "551c75d50620",
-     "src": "gnews_en",
-     "src_name": "Google News EN",
-     "outlet": "GameSpot",
-     "group": "media",
-     "weight": 65,
-     "alert": true,
-     "title": "All Luxury Watches In GTA 6",
-     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE8xczVrSXJFQ0UtWGlCc3gta3g3SnJ6cnRqQW1DNDJoZDEwWGU3Z2JrRWxKQjUzNlVFQUV3TDBsaTFSaUtWMWdSR3d0Y2FfWDFNS2ptY2NpOWtVbU13aDVUWThvRFRRNnlsWXE1WFR3?oc=5",
-     "ts": "2026-11-28T18:25:11Z",
-     "summary": ""
-    }
-   ],
-   "tags": [],
-   "score": 65,
-   "level": "PROBABLE",
-   "alerted": "yellow",
-   "status": "new",
-   "ai": {
-    "title_ru": "👀 Все люксовые часы в GTA 6: полный список",
-    "summary": "GameSpot показал все люксовые часы, которые можно будет носить в GTA 6. В ролике и статье перечислены модели и где их искать в игре.",
-    "idea": "Быстрый показ всех люксовых часов GTA 6 с названиями и ценой — зрителю сразу видно, что собрать и сколько это стоит.",
-    "hook": "Все люксовые часы GTA 6 — сколько стоят и где взять.",
-    "stars": 3,
-    "scale": 5,
-    "model": "GigaChat-3-Ultra",
-    "at": "2026-11-28T19:10:55Z"
-   },
-   "msg_id": 2529
-  },
-  {
-   "id": "22423816689d",
-   "title": "Дуров нокаутировал Макрона в мини-игре и назвал ее реалистичнее GTA VI",
-   "first_seen": "2026-11-28T19:10:50Z",
-   "updated": "2026-11-28T19:10:50Z",
-   "items": [
-    {
-     "id": "22423816689d",
-     "src": "gnews_ru",
-     "src_name": "Google News RU",
-     "outlet": "Techora.ru",
-     "group": "media_ru",
-     "weight": 40,
-     "alert": true,
-     "title": "Дуров нокаутировал Макрона в мини-игре и назвал ее реалистичнее GTA VI",
-     "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE45N01DY1RSbklkbTZYWjFwWFJDdG5nbVo0MHhIRDhUaXo2Y1h3alhING9YU0NJOFRmZEV2T2xxdVBOMHpqenlGaDNNeGR4a0k2WkZhR2JZYUN2WndhMFI2LWR5d3R3M2JvVHRrcnpaTU9SLVBiM3ZQQUJidWpxZw?oc=5",
-     "ts": "2026-11-28T18:45:26Z",
-     "summary": ""
-    }
-   ],
-   "tags": [],
-   "score": 40,
-   "level": "PROBABLE",
-   "alerted": "",
-   "status": "new"
-  },
-  {
-   "id": "d4a02f07a62c",
-   "title": "GTA 6 Has Multiple Vice City References, Here's How Far It Goes",
-   "first_seen": "2026-11-28T19:10:50Z",
-   "updated": "2026-11-28T19:10:50Z",
-   "items": [
-    {
-     "id": "d4a02f07a62c",
-     "src": "gnews_en",
-     "src_name": "Google News EN",
-     "outlet": "ScreenRant",
-     "group": "media",
-     "weight": 50,
-     "alert": true,
-     "title": "GTA 6 Has Multiple Vice City References, Here's How Far It Goes",
-     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5XNTkxQ0lUZFdGYW1wakFvVS1QZXI5ejRkMldDN0VndTB4TUpqc2Y0b3RPbVV1ZGd1b0NURnlTbENOU0VHemI4TVFXelVrVUc3clh4Nm00c3lmNnRyUVFj?oc=5",
-     "ts": "2026-11-28T19:00:18Z",
-     "summary": ""
-    }
-   ],
-   "tags": [],
-   "score": 50,
-   "level": "PROBABLE",
-   "alerted": "",
-   "status": "new"
-  },
-  {
-   "id": "5a176c682cd5",
-   "title": "GTA 6 Decompile Market Hits 63% YES as DMCAs Fly",
-   "first_seen": "2026-11-28T19:01:11Z",
-   "updated": "2026-11-28T19:01:11Z",
-   "items": [
-    {
-     "id": "5a176c682cd5",
-     "src": "gnews_en",
-     "src_name": "Google News EN",
-     "outlet": "shattered.io",
-     "group": "media",
-     "weight": 50,
-     "alert": true,
-     "title": "GTA 6 Decompile Market Hits 63% YES as DMCAs Fly",
-     "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOQzgyQmtPWTJ5dVNrOFh6X0tCbmd0d1pBQW00emtXdEpzcTRNOXZiaW5iR1A1dHkxVFBMUTVNM3VyZmJ4V05DUU1abzBtSlg5RE9EbVp0V0FFajBGZXRJdkxKcHBBRS1nWl9WVUFtYmd6MUlhT0ljXzRhV2tLQlItaURzZw?oc=5",
-     "ts": "2026-11-28T15:15:08Z",
-     "summary": ""
-    }
-   ],
-   "tags": [],
-   "score": 50,
-   "level": "PROBABLE",
-   "alerted": "",
-   "status": "new"
-  },
-  {
-   "id": "7c420316025c",
-   "title": "Trailer Park Photo GTA 6",
-   "first_seen": "2026-11-28T19:01:11Z",
-   "updated": "2026-11-28T19:01:11Z",
-   "items": [
-    {
-     "id": "7c420316025c",
-     "src": "gnews_en",
-     "src_name": "Google News EN",
-     "outlet": "YouTube",
-     "group": "media",
-     "weight": 50,
-     "alert": true,
-     "title": "Trailer Park Photo GTA 6",
-     "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE5iMzlPdFpfMjNScTVpMnBmMzNGQ29uWEhkSTJRaVluNHZZd0ZLUmk1bkZ3cExHam1qRGVjc3VUTE9UUQ?oc=5",
-     "ts": "2026-11-28T16:00:17Z",
-     "summary": ""
-    }
-   ],
-   "tags": [
-    "трейлер"
-   ],
-   "score": 65,
-   "level": "PROBABLE",
-   "alerted": "late",
-   "status": "new"
-  },
-  {
-   "id": "662f65abdbad",
-   "title": "Getting Abducted By Aliens In GTA 6",
-   "first_seen": "2026-11-28T19:01:11Z",
-   "updated": "2026-11-28T19:01:11Z",
-   "items": [
-    {
-     "id": "662f65abdbad",
-     "src": "gnews_en",
-     "src_name": "Google News EN",
-     "outlet": "Yahoo Tech",
-     "group": "media",
-     "weight": 50,
-     "alert": true,
-     "title": "Getting Abducted By Aliens In GTA 6",
-     "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1qTWItNnRMSF8ybjNIZkV2Ykg5YkJVS252T3FhUTZCNFpXQzhUWTl5cXV0NXJBazFqOWk3NGpGbnNubUhSQzV5aEZjOURLVThEWC1DYXZhWlVOYXhLRWhtUkVmTzNQTVhGTmZWQUJ6WlRiM3ExQmRpRG9lRzdlV1E?oc=5",
-     "ts": "2026-11-28T18:23:00Z",
-     "summary": ""
-    }
-   ],
-   "tags": [],
-   "score": 50,
-   "level": "PROBABLE",
-   "alerted": "",
-   "status": "new"
-  },
-  {
-   "id": "ab6a8e34466a",
-   "title": "GTA 6's Lucia Actor Says She Spent Nearly A Decade In The Role",
-   "first_seen": "2026-11-28T19:01:11Z",
-   "updated": "2026-11-28T19:01:11Z",
-   "items": [
-    {
-     "id": "ab6a8e34466a",
-     "src": "gnews_en",
-     "src_name": "Google News EN",
-     "outlet": "OpenCritic",
-     "group": "media",
-     "weight": 50,
-     "alert": true,
-     "title": "GTA 6's Lucia Actor Says She Spent Nearly A Decade In The Role",
-     "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOZjFYalBWTDhoYnlJX3lvYUxwaEhRRXdzTkdROWppUUpCcXR3WnlzX1F6SXhaeVQxakhYVDB0empuTTFCTzFEQ3NfMlVhVEhYMzViUW9rZHpXOXpOYlVrVmlJY2NYMUZnTmw3dlRfOEVZZHVhWDF2UC1LYi1RZm9VUHUzVWxhdnlaZ2FHWGFPWUhvOEFFUXA3TVZMWQ?oc=5",
-     "ts": "2026-11-28T18:53:06Z",
-     "summary": ""
-    }
-   ],
-   "tags": [],
-   "score": 50,
-   "level": "PROBABLE",
-   "alerted": "",
-   "status": "new"
-  },
-  {
-   "id": "c5750b907d30",
-   "title": "GTA 6 audio system: how dialogue fits its world",
-   "first_seen": "2026-11-28T19:01:11Z",
-   "updated": "2026-11-28T19:01:11Z",
-   "items": [
-    {
-     "id": "c5750b907d30",
-     "src": "gnews_en",
-     "src_name": "Google News EN",
-     "outlet": "NeoTeo",
-     "group": "media",
-     "weight": 50,
-     "alert": true,
-     "title": "GTA 6 audio system: how dialogue fits its world",
-     "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5tSnNtR2syN2k3cjFMM2V3UEZJSjUwZXRQYV95MmZEcDRuVzlJM21WV2YxdTBpSEF2dzVQaG14MHp1WEtIZE1aQzJKYU9hZTlZalB4cjRxRVVZcWI2U1QyTVZjRXNWWDVwNDVEZWpvbjRZQU5zSUF0YXIzU0M?oc=5",
-     "ts": "2026-11-28T19:00:00Z",
-     "summary": ""
-    }
-   ],
-   "tags": [],
-   "score": 50,
-   "level": "PROBABLE",
-   "alerted": "",
-   "status": "new"
   }
  ],
  "meta": {
   "started": "2026-10-14T06:27:48Z",
-  "last_run": "2026-12-05T19:01:07Z",
+  "last_run": "2026-12-05T19:10:54Z",
   "last_log": [
    "rockstar_site: 0/2",
-   "gnews_en: 100/100",
+   "gnews_en: 99/100",
    "gnews_ru: 93/100",
    "gamesbeat: 0/10",
    "vgc: 7/10",
@@ -107168,7 +106996,7 @@
    "gtaboom: 23/30",
    "⚠️ reddit: HTTP Error 404: Not Found",
    "tg_gtavistar: 1/15",
-   "tg_gta6deluxe: 5/5",
+   "tg_gta6deluxe: 6/6",
    "tg_gta6_m: 0/1",
    "tg_gta6newsdaily: 2/17"
   ],
