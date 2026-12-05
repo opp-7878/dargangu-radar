@@ -1,6 +1,32 @@
 {
  "stories": [
   {
+   "id": "e56669f2b723",
+   "title": "Rockstar’s French donation",
+   "first_seen": "2026-12-05T21:43:03Z",
+   "updated": "2026-12-05T21:43:03Z",
+   "items": [
+    {
+     "id": "e56669f2b723",
+     "src": "gnews_en",
+     "src_name": "Google News EN",
+     "outlet": "Game File | Stephen Totilo",
+     "group": "media",
+     "weight": 50,
+     "alert": true,
+     "title": "Rockstar’s French donation",
+     "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9RRmtfTUFhM2g3a1htSkpDRjRHSEFSdXR4TEJxY1A4U0wwMWhsLW10LW5CZmxzOTBTMzVTNUVDTVFOMFlsRHgySXAzTFRxS09VNHRPRldjZ3Z1ZTJrSDdYSXBfNzBqOS01ajhQNFo0SDBaTXluUGNRQk5R?oc=5",
+     "ts": "2026-12-05T21:35:00Z",
+     "summary": ""
+    }
+   ],
+   "tags": [],
+   "score": 50,
+   "level": "PROBABLE",
+   "alerted": "",
+   "status": "new"
+  },
+  {
    "id": "339a5ff39d85",
    "title": "Only 18 FPS on Radeon RX 9070 XT in GTA 6 on PC when Ray Tracing is enabled",
    "first_seen": "2026-12-05T05:40:45Z",
@@ -106390,41 +106416,15 @@
    "status": "new",
    "ai_fail": 1,
    "ai_error": "ValueError: нет полей: title_ru"
-  },
-  {
-   "id": "f8ba79188bc3",
-   "title": "GTA 6: гайд, где найти самый легкий банк для ограбления",
-   "first_seen": "2026-11-28T21:40:58Z",
-   "updated": "2026-11-28T21:40:58Z",
-   "items": [
-    {
-     "id": "f8ba79188bc3",
-     "src": "gnews_ru",
-     "src_name": "Google News RU",
-     "outlet": "games.gg",
-     "group": "media_ru",
-     "weight": 40,
-     "alert": true,
-     "title": "GTA 6: гайд, где найти самый легкий банк для ограбления",
-     "url": "https://news.google.com/rss/articles/CBMijANBVV95cUxQTnhCSTNRTFdTYTE5OVlZYktKRGpscTRFTVRhT2lfdGNfTFVDM3lZd3EwcEJ3aTBVT09CS2JGSUptajdsRFhWaktWYUhXZWNENTdFMlNVWjAxUEJVbldRdmJRazNDRllxZkhZeDZPZDFYakEzcG9WNXVwd3d5Z3dvUU9tT2dJalVkNkdSLXowSXo2czlRQjNnYTBKWU51UExwLTg1OFpnNzlvd0lWQjIzUXQ4aTVkM1ZJelBFV2ZJNHFSSHBkOGIwQ2lvb1cxNG16Nmtmb21lWTM4WGFXMTA3LW50bm5kWmwwal9VUzZjVWpxRlB2VFZDTGFENjFKcnppaVNzTVlyU3VSbGxjV2ZwNXNBV1lnSUJSanhRdGJnWGRNN19VN2JhX1RBdm5MSXdkcGs5akRpU3V6SXFJb0xwSG15WlJQX2hwZmFiWUl0NEhGUUpHVkNBVTZCUUFvcjdrb0Q0bWlNRE1YYVo5RmNqZzZaT2dldml4bXVRcFp3cHBOM043cFUyQ1RmYnA?oc=5",
-     "ts": "2026-11-28T18:58:14Z",
-     "summary": ""
-    }
-   ],
-   "tags": [],
-   "score": 40,
-   "level": "PROBABLE",
-   "alerted": "",
-   "status": "new"
   }
  ],
  "meta": {
   "started": "2026-10-14T06:27:48Z",
-  "last_run": "2026-12-05T21:40:49Z",
+  "last_run": "2026-12-05T21:43:03Z",
   "last_log": [
    "rockstar_site: 0/2",
    "gnews_en: 100/100",
-   "gnews_ru: 93/100",
+   "gnews_ru: 70/100",
    "gamesbeat: 0/10",
    "vgc: 7/10",
    "insider_gaming: 3/10",
