@@ -108727,69 +108727,15 @@
    "level": "PROBABLE",
    "alerted": "",
    "status": "new"
-  },
-  {
-   "id": "dba7606a42da",
-   "title": "Сравнение GTA 6 с ранними трейлерами показало существенное различия в графике",
-   "first_seen": "2026-11-27T23:51:00Z",
-   "updated": "2026-11-27T23:51:00Z",
-   "items": [
-    {
-     "id": "dba7606a42da",
-     "src": "gnews_ru",
-     "src_name": "Google News RU",
-     "outlet": "GameGPU",
-     "group": "media_ru",
-     "weight": 40,
-     "alert": true,
-     "title": "Сравнение GTA 6 с ранними трейлерами показало существенное различия в графике",
-     "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOUnJrRlRDdDl3N0YtcXFWTzR2TE43c1NEMExLcE0waElaOEtaMHZ4SG1mY1hGSTJ0RHVfZlpqUi1UT21kZk81U2lEdWw4VC1oTkhZQW02aGhac1FGQzZpUHRNRHdEOHBNb3VTYk9yRnBFSEw1a1I1blVWdGo0NXdWai1SXzkyM3pQSVN0VllaZ2xBMm5rd1Y3aF9Gc1J2R1ZCTGFjbEo4SnZIWXYwZWk5VHVR?oc=5",
-     "ts": "2026-11-27T23:30:59Z",
-     "summary": ""
-    }
-   ],
-   "tags": [
-    "трейлер"
-   ],
-   "score": 55,
-   "level": "PROBABLE",
-   "alerted": "dup",
-   "status": "new"
-  },
-  {
-   "id": "474a297b9893",
-   "title": "Grand Theft Auto VI: The Festival at Mana Wynwood in Miami, FL",
-   "first_seen": "2026-11-27T23:51:00Z",
-   "updated": "2026-11-27T23:51:00Z",
-   "items": [
-    {
-     "id": "474a297b9893",
-     "src": "gnews_en",
-     "src_name": "Google News EN",
-     "outlet": "Loud Hailer Magazine",
-     "group": "media",
-     "weight": 50,
-     "alert": true,
-     "title": "Grand Theft Auto VI: The Festival at Mana Wynwood in Miami, FL",
-     "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPUXNpcHhuN1JEY1FnRGZsblpHXzJOd0lqZjdqNXpIS0hvUllOQzdLV2tkVlhhWGFJdTB4Sk9nMFNOZjFaZmthNHBLMElpMFJNOG9iTGFhOEI5QzdSbkk1RTl3eHlOX2kxMW9XS2Y1cUx1d3pjdnI3UHozSjVhZXFpTjFwWDY0VVY0ZmFyNDU3V1AwQmZmamFwb29fNHBkZ3E5LVpwMjZyZENoSEl0cGV6a2R3?oc=5",
-     "ts": "2026-11-27T23:44:34Z",
-     "summary": ""
-    }
-   ],
-   "tags": [],
-   "score": 50,
-   "level": "PROBABLE",
-   "alerted": "",
-   "status": "new"
   }
  ],
  "meta": {
   "started": "2026-10-14T06:27:48Z",
-  "last_run": "2026-12-04T23:50:47Z",
+  "last_run": "2026-12-05T00:01:12Z",
   "last_log": [
    "rockstar_site: 0/6",
    "gnews_en: 95/100",
-   "gnews_ru: 94/100",
+   "⚠️ gnews_ru: HTTP Error 429: Too Many Requests",
    "gamesbeat: 0/10",
    "vgc: 7/10",
    "insider_gaming: 2/10",
