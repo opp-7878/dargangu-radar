@@ -1,6 +1,69 @@
 {
  "stories": [
   {
+   "id": "7a3623fc1338",
+   "title": "Ещё одна невероятная цифра из GTA VI.",
+   "first_seen": "2026-12-05T08:01:12Z",
+   "updated": "2026-12-05T08:01:12Z",
+   "items": [
+    {
+     "id": "7a3623fc1338",
+     "src": "gnews_ru",
+     "src_name": "Google News RU",
+     "outlet": "Vietnam.vn",
+     "group": "media_ru",
+     "weight": 40,
+     "alert": true,
+     "title": "Ещё одна невероятная цифра из GTA VI.",
+     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1KbnMzTGIxMHAzOE9yemJ4RjZuU0lPYmV0WmpoVFFSNkxIdURqS3B0cWJ6R3EtQ3hQOE1PejM5MWJQcWxoWjRITU5aVTlNOVZ0NVNya0dRZ0l0RlN3Y25FQ2RXM0F1TThRSVhFY3lDelRoZw?oc=5",
+     "ts": "2026-12-05T04:14:15Z",
+     "summary": ""
+    }
+   ],
+   "tags": [],
+   "score": 40,
+   "level": "PROBABLE",
+   "alerted": "",
+   "status": "new"
+  },
+  {
+   "id": "be7c5093c114",
+   "title": "What we've been playing - \"it was deliriously ridiculous in a way that reminded me sharply of TV series 24\"",
+   "first_seen": "2026-12-05T08:01:12Z",
+   "updated": "2026-12-05T08:01:12Z",
+   "items": [
+    {
+     "id": "be7c5093c114",
+     "src": "eurogamer",
+     "src_name": "Eurogamer",
+     "outlet": "",
+     "group": "media",
+     "weight": 70,
+     "alert": true,
+     "title": "What we've been playing - \"it was deliriously ridiculous in a way that reminded me sharply of TV series 24\"",
+     "url": "https://www.eurogamer.net/what-weve-been-playing-reminded-me-of-24",
+     "ts": "2026-12-05T08:00:00Z",
+     "summary": "Remember, remember, the fifth of December. I think it goes like that? Don't at me. Welcome back to our regular feature where we say a bit about the games we've been playing! This week, Bertie continues to admire GTA 6 - especially its ridiculous setpieces; and Dom posits that Monster Hunter is - and perhaps always will be to them - a handheld game. Read more"
+    }
+   ],
+   "tags": [],
+   "score": 70,
+   "level": "PROBABLE",
+   "alerted": "yellow",
+   "status": "new",
+   "ai": {
+    "title_ru": "Редактор Eurogamer в восторге от безумных сцен GTA 6",
+    "summary": "Редактор Eurogamer Берт назвал экшен-сцены GTA 6 «безумно нелепыми» и сравнил их с сериалом «24 часа». Он продолжает восхищаться игрой в колонке издания.",
+    "idea": "Покажем нарезку самых безумных сцен GTA 6 и сравним с сериалом «24 часа». Зрителю будет интересно увидеть, почему игру называют настолько зрелищной.",
+    "hook": "Сцены GTA 6 — как сериал «24 часа», только ещё безумнее.",
+    "stars": 3,
+    "scale": 5,
+    "model": "GigaChat-3-Ultra",
+    "at": "2026-12-05T08:01:16Z"
+   },
+   "msg_id": 3035
+  },
+  {
    "id": "339a5ff39d85",
    "title": "Only 18 FPS on Radeon RX 9070 XT in GTA 6 on PC when Ray Tracing is enabled",
    "first_seen": "2026-12-05T05:40:45Z",
@@ -109027,46 +109090,20 @@
     "at": "2026-11-28T08:01:47Z"
    },
    "msg_id": 2491
-  },
-  {
-   "id": "c8c4a0904c59",
-   "title": "Аналитики утверждают, что мультиплеер GTA 6 может оказаться масштабнее, чем в Fortnite",
-   "first_seen": "2026-11-28T07:50:51Z",
-   "updated": "2026-11-28T07:50:51Z",
-   "items": [
-    {
-     "id": "c8c4a0904c59",
-     "src": "gnews_ru",
-     "src_name": "Google News RU",
-     "outlet": "EGW.News",
-     "group": "media_ru",
-     "weight": 40,
-     "alert": true,
-     "title": "Аналитики утверждают, что мультиплеер GTA 6 может оказаться масштабнее, чем в Fortnite",
-     "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQQU8xWENmWHlZVkxacTM5Y0JfS1FVRm5hc1lKcjdDQzJfTTRveEtGaHVyYlFUSnpna2owaW9KQkFWdEJnUkd0eFhJUVlGUkN3a3Z2djkzaUVDN3I4VVFHVG1zWVpXU0pSYzducm5mbmVnY2ZVT3dnTktQX1g2TDRjVHJleVh6UDZWS2ExM2hVUlg4dmY3UHEza0xLQThzdVJs?oc=5",
-     "ts": "2026-11-28T07:12:43Z",
-     "summary": ""
-    }
-   ],
-   "tags": [],
-   "score": 40,
-   "level": "PROBABLE",
-   "alerted": "",
-   "status": "new"
   }
  ],
  "meta": {
   "started": "2026-10-14T06:27:48Z",
-  "last_run": "2026-12-05T07:50:50Z",
+  "last_run": "2026-12-05T08:01:16Z",
   "last_log": [
-   "rockstar_site: 0/5",
-   "gnews_en: 98/100",
-   "gnews_ru: 92/100",
+   "⚠️ rockstar_site: HTTP Error 429: Too Many Requests",
+   "⚠️ gnews_en: HTTP Error 429: Too Many Requests",
+   "gnews_ru: 91/100",
    "gamesbeat: 0/10",
    "vgc: 7/10",
    "insider_gaming: 2/10",
    "ign: 2/20",
-   "eurogamer: 5/100",
+   "eurogamer: 6/100",
    "dexerto_gta: 5/50",
    "rockstarintel: 9/10",
    "gtaboom: 28/30",
