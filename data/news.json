@@ -1,6 +1,110 @@
 {
  "stories": [
   {
+   "id": "339a5ff39d85",
+   "title": "Only 18 FPS on Radeon RX 9070 XT in GTA 6 on PC when Ray Tracing is enabled",
+   "first_seen": "2026-12-05T05:40:45Z",
+   "updated": "2026-12-05T07:50:50Z",
+   "items": [
+    {
+     "id": "339a5ff39d85",
+     "src": "gnews_ru",
+     "src_name": "Google News RU",
+     "outlet": "Gamebomb",
+     "group": "media_ru",
+     "weight": 40,
+     "alert": true,
+     "title": "GTA 6 на ПК с нормальным FPS показали",
+     "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE1OVFk4aS1xc00zRndpQktSbG1BcVZ4ZG5PYWxjdFc4QVZJNTJ1aXhnVTlNQ2RSaDdTd0tIZDJidkFTNjgwZExn?oc=5",
+     "ts": "2026-12-05T05:08:05Z",
+     "summary": ""
+    },
+    {
+     "id": "0f0c3e9bae6b",
+     "src": "gnews_en",
+     "src_name": "Google News EN",
+     "outlet": "GameGPU",
+     "group": "media",
+     "weight": 50,
+     "alert": true,
+     "title": "Only 18 FPS on Radeon RX 9070 XT in GTA 6 on PC when Ray Tracing is enabled",
+     "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPamV4TWx1VWZRY09ldGRjWWIxZXp0RkoxOEdXNWV1eGEyQnV0TGM4djlpOVhfUTNkUU00LWtQcHEtYW5KYWVXVVp2dDNwdm5Wa3E4TTZfMEhQNGJkTVVjaDFwbWduMUREUWxMM2xSODFOU0ZwbU1KenlmZ080TDRackM4RnRuenhHSERXdmk4bk1HQzBRNTk5aDBpbFcxZDJCZDFpRzA3ZVUzZ0JQ?oc=5",
+     "ts": "2026-12-05T05:49:59Z",
+     "summary": ""
+    },
+    {
+     "id": "0c40a3ad0dd1",
+     "src": "gnews_ru",
+     "src_name": "Google News RU",
+     "outlet": "GameGPU",
+     "group": "media_ru",
+     "weight": 40,
+     "alert": true,
+     "title": "Всего 18 FPS на Radeon RX 9070 XT в GTA 6 на ПК при включении Ray Tracing",
+     "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOTERwUFdoTEM4Q3lXSEI4aW9GRXZwOGpjVWNPdHZlbkhLQ0xWTlFNMlBYRFJVOTR5QWJmdEZtSFFXdlk2UjIybC1KMmprWTV3bDRQeTNKU1lzSmt6ZFFRU3lDT0ZjSEtaem83d2RhUDgxSG04LUwybndqX2hXUlRZcS1RV0cxZ0ZUbXZFbE00NEduZlE0NXlvSzZEYjRjdzB3SGdqUThldUg?oc=5",
+     "ts": "2026-12-05T05:49:59Z",
+     "summary": ""
+    },
+    {
+     "id": "cb9661ef0a60",
+     "src": "gnews_en",
+     "src_name": "Google News EN",
+     "outlet": "GameGPU",
+     "group": "media",
+     "weight": 50,
+     "alert": true,
+     "title": "Grand Theft Auto VI runs on PC at 60 FPS with DLSS 5 using Veyra.",
+     "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNWXR0ME1CLUZUN1ZHb3VaNm12cktsWWtrMWptWl9xa3V0MGs2NnhhNTZsQmphYVh0YkVOUVJqSnFObzhJWjdoSEpoWHAwQkNsZmdVdUQ2VDFzc3hDenktRThlTU0zUnV4WDNCcUE3ckJVZGVkMjBhd3dQYWdnVW9KTWNkY0xPeXZfeDNHcms4LWpLRVUxX29pVkxUT0hNaXFSdFBGankyZUtSU0VrVEE?oc=5",
+     "ts": "2026-12-05T07:38:48Z",
+     "summary": ""
+    }
+   ],
+   "tags": [
+    "ПК"
+   ],
+   "score": 73,
+   "level": "PROBABLE",
+   "alerted": "yellow",
+   "status": "new",
+   "ai": {
+    "title_ru": "GTA 6 на ПК: показали геймплей с нормальным FPS",
+    "summary": "По данным Gamebomb, показали геймплей GTA 6 на ПК с нормальным FPS. Источник не уточняет, где именно и на каких настройках шла запись.",
+    "idea": "Сравнение кадров Gamebomb с консольным трейлером: где выше FPS и нет просадок. Зрителю важно понять, тянет ли ПК-версия без компромиссов.",
+    "hook": "Геймплей GTA 6 на ПК с нормальным FPS — смотрим кадры Gamebomb.",
+    "stars": 4,
+    "scale": 5,
+    "model": "GigaChat-3-Ultra",
+    "at": "2026-12-05T05:40:48Z"
+   },
+   "msg_id": 3031
+  },
+  {
+   "id": "42343b27587a",
+   "title": "GTA 6 zombie minigame map resembles Liberty City streets",
+   "first_seen": "2026-12-05T07:50:50Z",
+   "updated": "2026-12-05T07:50:50Z",
+   "items": [
+    {
+     "id": "42343b27587a",
+     "src": "gnews_en",
+     "src_name": "Google News EN",
+     "outlet": "KarloBag.eu",
+     "group": "media",
+     "weight": 50,
+     "alert": true,
+     "title": "GTA 6 zombie minigame map resembles Liberty City streets",
+     "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQazdmRnFnRVI0Mi1wZzY0MzJJaGNzencxN2hQQVRvdVJFVk1mUTRjWnlacDIxTHdOb0RKMDJlTEVfUzZPeHR0MWNUb19qOWFWeGhUZF9YSHBZSWhUNUZGN1JDRkVlSjJpZXFGZkJiYTZvRHRSYTgyUzFLWUxiSEpwMllfVmFTMUdNdVRybVc3Sm1iYUtYTmZyUVkwVHBfNTJYODZCWjlwc3FpekhqU2ttaWpySmU4RlIxT2FaLXRn?oc=5",
+     "ts": "2026-12-05T04:17:19Z",
+     "summary": ""
+    }
+   ],
+   "tags": [],
+   "score": 50,
+   "level": "PROBABLE",
+   "alerted": "",
+   "status": "new"
+  },
+  {
    "id": "ffea36e4ae98",
    "title": "RAYE, Ella Langley and GTA VI Lead November’s Biggest Music Moments",
    "first_seen": "2026-12-05T07:20:49Z",
@@ -967,71 +1071,6 @@
    "level": "PROBABLE",
    "alerted": "dup",
    "status": "new"
-  },
-  {
-   "id": "339a5ff39d85",
-   "title": "Only 18 FPS on Radeon RX 9070 XT in GTA 6 on PC when Ray Tracing is enabled",
-   "first_seen": "2026-12-05T05:40:45Z",
-   "updated": "2026-12-05T06:01:08Z",
-   "items": [
-    {
-     "id": "339a5ff39d85",
-     "src": "gnews_ru",
-     "src_name": "Google News RU",
-     "outlet": "Gamebomb",
-     "group": "media_ru",
-     "weight": 40,
-     "alert": true,
-     "title": "GTA 6 на ПК с нормальным FPS показали",
-     "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE1OVFk4aS1xc00zRndpQktSbG1BcVZ4ZG5PYWxjdFc4QVZJNTJ1aXhnVTlNQ2RSaDdTd0tIZDJidkFTNjgwZExn?oc=5",
-     "ts": "2026-12-05T05:08:05Z",
-     "summary": ""
-    },
-    {
-     "id": "0f0c3e9bae6b",
-     "src": "gnews_en",
-     "src_name": "Google News EN",
-     "outlet": "GameGPU",
-     "group": "media",
-     "weight": 50,
-     "alert": true,
-     "title": "Only 18 FPS on Radeon RX 9070 XT in GTA 6 on PC when Ray Tracing is enabled",
-     "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPamV4TWx1VWZRY09ldGRjWWIxZXp0RkoxOEdXNWV1eGEyQnV0TGM4djlpOVhfUTNkUU00LWtQcHEtYW5KYWVXVVp2dDNwdm5Wa3E4TTZfMEhQNGJkTVVjaDFwbWduMUREUWxMM2xSODFOU0ZwbU1KenlmZ080TDRackM4RnRuenhHSERXdmk4bk1HQzBRNTk5aDBpbFcxZDJCZDFpRzA3ZVUzZ0JQ?oc=5",
-     "ts": "2026-12-05T05:49:59Z",
-     "summary": ""
-    },
-    {
-     "id": "0c40a3ad0dd1",
-     "src": "gnews_ru",
-     "src_name": "Google News RU",
-     "outlet": "GameGPU",
-     "group": "media_ru",
-     "weight": 40,
-     "alert": true,
-     "title": "Всего 18 FPS на Radeon RX 9070 XT в GTA 6 на ПК при включении Ray Tracing",
-     "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOTERwUFdoTEM4Q3lXSEI4aW9GRXZwOGpjVWNPdHZlbkhLQ0xWTlFNMlBYRFJVOTR5QWJmdEZtSFFXdlk2UjIybC1KMmprWTV3bDRQeTNKU1lzSmt6ZFFRU3lDT0ZjSEtaem83d2RhUDgxSG04LUwybndqX2hXUlRZcS1RV0cxZ0ZUbXZFbE00NEduZlE0NXlvSzZEYjRjdzB3SGdqUThldUg?oc=5",
-     "ts": "2026-12-05T05:49:59Z",
-     "summary": ""
-    }
-   ],
-   "tags": [
-    "ПК"
-   ],
-   "score": 73,
-   "level": "PROBABLE",
-   "alerted": "yellow",
-   "status": "new",
-   "ai": {
-    "title_ru": "GTA 6 на ПК: показали геймплей с нормальным FPS",
-    "summary": "По данным Gamebomb, показали геймплей GTA 6 на ПК с нормальным FPS. Источник не уточняет, где именно и на каких настройках шла запись.",
-    "idea": "Сравнение кадров Gamebomb с консольным трейлером: где выше FPS и нет просадок. Зрителю важно понять, тянет ли ПК-версия без компромиссов.",
-    "hook": "Геймплей GTA 6 на ПК с нормальным FPS — смотрим кадры Gamebomb.",
-    "stars": 4,
-    "scale": 5,
-    "model": "GigaChat-3-Ultra",
-    "at": "2026-12-05T05:40:48Z"
-   },
-   "msg_id": 3031
   },
   {
    "id": "3337b6661e40",
@@ -109018,11 +109057,11 @@
  ],
  "meta": {
   "started": "2026-10-14T06:27:48Z",
-  "last_run": "2026-12-05T07:40:44Z",
+  "last_run": "2026-12-05T07:50:50Z",
   "last_log": [
    "rockstar_site: 0/5",
    "gnews_en: 98/100",
-   "gnews_ru: 93/100",
+   "gnews_ru: 92/100",
    "gamesbeat: 0/10",
    "vgc: 7/10",
    "insider_gaming: 2/10",
