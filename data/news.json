@@ -1,6 +1,71 @@
 {
  "stories": [
   {
+   "id": "339a5ff39d85",
+   "title": "Only 18 FPS on Radeon RX 9070 XT in GTA 6 on PC when Ray Tracing is enabled",
+   "first_seen": "2026-12-05T05:40:45Z",
+   "updated": "2026-12-05T06:01:08Z",
+   "items": [
+    {
+     "id": "339a5ff39d85",
+     "src": "gnews_ru",
+     "src_name": "Google News RU",
+     "outlet": "Gamebomb",
+     "group": "media_ru",
+     "weight": 40,
+     "alert": true,
+     "title": "GTA 6 на ПК с нормальным FPS показали",
+     "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE1OVFk4aS1xc00zRndpQktSbG1BcVZ4ZG5PYWxjdFc4QVZJNTJ1aXhnVTlNQ2RSaDdTd0tIZDJidkFTNjgwZExn?oc=5",
+     "ts": "2026-12-05T05:08:05Z",
+     "summary": ""
+    },
+    {
+     "id": "0f0c3e9bae6b",
+     "src": "gnews_en",
+     "src_name": "Google News EN",
+     "outlet": "GameGPU",
+     "group": "media",
+     "weight": 50,
+     "alert": true,
+     "title": "Only 18 FPS on Radeon RX 9070 XT in GTA 6 on PC when Ray Tracing is enabled",
+     "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPamV4TWx1VWZRY09ldGRjWWIxZXp0RkoxOEdXNWV1eGEyQnV0TGM4djlpOVhfUTNkUU00LWtQcHEtYW5KYWVXVVp2dDNwdm5Wa3E4TTZfMEhQNGJkTVVjaDFwbWduMUREUWxMM2xSODFOU0ZwbU1KenlmZ080TDRackM4RnRuenhHSERXdmk4bk1HQzBRNTk5aDBpbFcxZDJCZDFpRzA3ZVUzZ0JQ?oc=5",
+     "ts": "2026-12-05T05:49:59Z",
+     "summary": ""
+    },
+    {
+     "id": "0c40a3ad0dd1",
+     "src": "gnews_ru",
+     "src_name": "Google News RU",
+     "outlet": "GameGPU",
+     "group": "media_ru",
+     "weight": 40,
+     "alert": true,
+     "title": "Всего 18 FPS на Radeon RX 9070 XT в GTA 6 на ПК при включении Ray Tracing",
+     "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOTERwUFdoTEM4Q3lXSEI4aW9GRXZwOGpjVWNPdHZlbkhLQ0xWTlFNMlBYRFJVOTR5QWJmdEZtSFFXdlk2UjIybC1KMmprWTV3bDRQeTNKU1lzSmt6ZFFRU3lDT0ZjSEtaem83d2RhUDgxSG04LUwybndqX2hXUlRZcS1RV0cxZ0ZUbXZFbE00NEduZlE0NXlvSzZEYjRjdzB3SGdqUThldUg?oc=5",
+     "ts": "2026-12-05T05:49:59Z",
+     "summary": ""
+    }
+   ],
+   "tags": [
+    "ПК"
+   ],
+   "score": 73,
+   "level": "PROBABLE",
+   "alerted": "yellow",
+   "status": "new",
+   "ai": {
+    "title_ru": "GTA 6 на ПК: показали геймплей с нормальным FPS",
+    "summary": "По данным Gamebomb, показали геймплей GTA 6 на ПК с нормальным FPS. Источник не уточняет, где именно и на каких настройках шла запись.",
+    "idea": "Сравнение кадров Gamebomb с консольным трейлером: где выше FPS и нет просадок. Зрителю важно понять, тянет ли ПК-версия без компромиссов.",
+    "hook": "Геймплей GTA 6 на ПК с нормальным FPS — смотрим кадры Gamebomb.",
+    "stars": 4,
+    "scale": 5,
+    "model": "GigaChat-3-Ultra",
+    "at": "2026-12-05T05:40:48Z"
+   },
+   "msg_id": 3031
+  },
+  {
    "id": "3337b6661e40",
    "title": "Audacity stock mission location and best time to sell in GTA 6",
    "first_seen": "2026-12-04T21:10:48Z",
@@ -90,45 +155,6 @@
    "level": "PROBABLE",
    "alerted": "",
    "status": "new"
-  },
-  {
-   "id": "339a5ff39d85",
-   "title": "GTA 6 на ПК с нормальным FPS показали",
-   "first_seen": "2026-12-05T05:40:45Z",
-   "updated": "2026-12-05T05:40:45Z",
-   "items": [
-    {
-     "id": "339a5ff39d85",
-     "src": "gnews_ru",
-     "src_name": "Google News RU",
-     "outlet": "Gamebomb",
-     "group": "media_ru",
-     "weight": 40,
-     "alert": true,
-     "title": "GTA 6 на ПК с нормальным FPS показали",
-     "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE1OVFk4aS1xc00zRndpQktSbG1BcVZ4ZG5PYWxjdFc4QVZJNTJ1aXhnVTlNQ2RSaDdTd0tIZDJidkFTNjgwZExn?oc=5",
-     "ts": "2026-12-05T05:08:05Z",
-     "summary": ""
-    }
-   ],
-   "tags": [
-    "ПК"
-   ],
-   "score": 55,
-   "level": "PROBABLE",
-   "alerted": "yellow",
-   "status": "new",
-   "ai": {
-    "title_ru": "GTA 6 на ПК: показали геймплей с нормальным FPS",
-    "summary": "По данным Gamebomb, показали геймплей GTA 6 на ПК с нормальным FPS. Источник не уточняет, где именно и на каких настройках шла запись.",
-    "idea": "Сравнение кадров Gamebomb с консольным трейлером: где выше FPS и нет просадок. Зрителю важно понять, тянет ли ПК-версия без компромиссов.",
-    "hook": "Геймплей GTA 6 на ПК с нормальным FPS — смотрим кадры Gamebomb.",
-    "stars": 4,
-    "scale": 5,
-    "model": "GigaChat-3-Ultra",
-    "at": "2026-12-05T05:40:48Z"
-   },
-   "msg_id": 3031
   },
   {
    "id": "35bfa7d63b60",
@@ -108841,10 +108867,10 @@
  ],
  "meta": {
   "started": "2026-10-14T06:27:48Z",
-  "last_run": "2026-12-05T05:50:51Z",
+  "last_run": "2026-12-05T06:01:09Z",
   "last_log": [
    "rockstar_site: 0/4",
-   "gnews_en: 97/100",
+   "gnews_en: 98/100",
    "gnews_ru: 93/100",
    "gamesbeat: 0/10",
    "vgc: 7/10",
@@ -108860,7 +108886,7 @@
    "tg_gta6_m: 0/2",
    "tg_gta6newsdaily: 0/17"
   ],
-  "digest": "2026-12-04@21",
+  "digest": "2026-12-05@9",
   "tg_offset": 854319078
  }
 }
