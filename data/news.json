@@ -1,6 +1,45 @@
 {
  "stories": [
   {
+   "id": "be4cb277fad6",
+   "title": "Is Key West coming to GTA 6? A building cut from the trailer has fans eyeing an expansion",
+   "first_seen": "2026-12-05T11:10:50Z",
+   "updated": "2026-12-05T11:10:50Z",
+   "items": [
+    {
+     "id": "be4cb277fad6",
+     "src": "gnews_en",
+     "src_name": "Google News EN",
+     "outlet": "eGamers.io",
+     "group": "media",
+     "weight": 50,
+     "alert": true,
+     "title": "Is Key West coming to GTA 6? A building cut from the trailer has fans eyeing an expansion",
+     "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQUUZhWENUVHZUaXBpMEVPMW84N3ZxRlVFX193Z01iSHNrVThtS0h0dXkxNjU5alVpUHdfTmtmQUplYkFDbzFJeGw5WkEtRExpRi01V1lFeFEzU3FybzVqOG1SSjBNQzhTeGF5cWVMV3BDeE1BV2daOEwtNEJBMDBJRTMwcjY0VXZSRlpXQVdBZ3RWeVZfVDlFZXNHZ3FuazA0Z25ONlNuWW9BUmZo?oc=5",
+     "ts": "2026-12-05T10:55:36Z",
+     "summary": ""
+    }
+   ],
+   "tags": [
+    "трейлер"
+   ],
+   "score": 65,
+   "level": "PROBABLE",
+   "alerted": "yellow",
+   "status": "new",
+   "ai": {
+    "title_ru": "👀 Здание из трейлера GTA 6: фанаты ждут Ки-Уэст",
+    "summary": "По данным eGamers.io, внимательные фанаты заметили в трейлере GTA 6 здание, которое вырезали из финальной версии. Из-за этого игроки обсуждают возможное расширение карты в сторону Ки-Уэста.",
+    "idea": "Крупный план вырезанного здания из трейлера с подсветкой контура на карте — почему это намёк на Ки-Уэст. Зрителю интересно, станет ли карта больше.",
+    "hook": "Это здание вырезали из трейлера GTA 6 — ждём Ки-Уэст?",
+    "stars": 3,
+    "scale": 5,
+    "model": "GigaChat-3-Ultra",
+    "at": "2026-12-05T11:10:53Z"
+   },
+   "msg_id": 3038
+  },
+  {
    "id": "ffea36e4ae98",
    "title": "RAYE, Ella Langley and GTA VI Lead November’s Biggest Music Moments",
    "first_seen": "2026-12-05T07:20:49Z",
@@ -108631,54 +108670,15 @@
    "level": "PROBABLE",
    "alerted": "",
    "status": "new"
-  },
-  {
-   "id": "b1e7c2af438f",
-   "title": "Как запустить ГТА 6 на ПК прямо сейчас: что скачать, минимальные системные требования для GTA 6",
-   "first_seen": "2026-11-28T11:10:45Z",
-   "updated": "2026-11-28T11:10:45Z",
-   "items": [
-    {
-     "id": "b1e7c2af438f",
-     "src": "gnews_ru",
-     "src_name": "Google News RU",
-     "outlet": "Escorenews.com",
-     "group": "media_ru",
-     "weight": 40,
-     "alert": true,
-     "title": "Как запустить ГТА 6 на ПК прямо сейчас: что скачать, минимальные системные требования для GTA 6",
-     "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQZlo0aE5jTEwzV3BlWW5qWmtSX2NBbnYzYTloZTVsS0RWRGhtaFRrNlo5dzZ4blo0YW5iYXJRYTFFdmljN3Z0c0ZnVGt5ajE0MDhnWWYtNmhBMXI3RGdtSUtzcnJ6aWN2V0xTbVZ6WEk5OWxYcHZxbW5md0xPcWRwWmc3cnZoeUFuRVMzdWU0WDZ6V0kwRTFnb1JFTkVNVHZ1NmFLb1lEWjRXc05EOGxtZ2xYQnJsV25ESjY1Rkc2MzdGQ2tUT3VkTHZsMnA0RXhSYXc?oc=5",
-     "ts": "2026-11-28T10:56:00Z",
-     "summary": ""
-    }
-   ],
-   "tags": [
-    "ПК"
-   ],
-   "score": 55,
-   "level": "PROBABLE",
-   "alerted": "yellow",
-   "status": "new",
-   "ai": {
-    "title_ru": "❗️Как запустить GTA 6 на ПК сейчас: что пишут о требованиях",
-    "summary": "Escorenews пишет о способах запустить GTA 6 на ПК «прямо сейчас» и приводит предполагаемые минимальные системные требования. Официально Rockstar ПК-версию не подтверждала, дата релиза на консолях — 19 ноября 2026.",
-    "idea": "Короткий разбор: что реально можно сделать на ПК сегодня и какие требования называет Escorenews. Зрителю важно понять, есть ли рабочий способ и потянет ли его ПК.",
-    "hook": "Хочешь GTA 6 на ПК прямо сейчас? Вот что реально можно сделать.",
-    "stars": 3,
-    "scale": 5,
-    "model": "GigaChat-3-Ultra",
-    "at": "2026-11-28T11:10:48Z"
-   },
-   "msg_id": 2499
   }
  ],
  "meta": {
   "started": "2026-10-14T06:27:48Z",
-  "last_run": "2026-12-05T11:01:19Z",
+  "last_run": "2026-12-05T11:10:54Z",
   "last_log": [
    "rockstar_site: 0/3",
    "gnews_en: 98/100",
-   "gnews_ru: 90/100",
+   "gnews_ru: 89/100",
    "gamesbeat: 0/10",
    "vgc: 7/10",
    "insider_gaming: 2/10",
@@ -108688,7 +108688,7 @@
    "rockstarintel: 8/10",
    "gtaboom: 28/30",
    "⚠️ reddit: HTTP Error 404: Not Found",
-   "tg_gtavistar: 8/15",
+   "tg_gtavistar: 7/15",
    "tg_gta6deluxe: 7/7",
    "tg_gta6_m: 0/1",
    "tg_gta6newsdaily: 0/17"
