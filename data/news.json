@@ -1,6 +1,82 @@
 {
  "stories": [
   {
+   "id": "05c05ccb7396",
+   "title": "GTA 6 - Taking Liberties FULL QUEST",
+   "first_seen": "2026-12-04T05:10:46Z",
+   "updated": "2026-12-05T01:20:55Z",
+   "items": [
+    {
+     "id": "05c05ccb7396",
+     "src": "gnews_en",
+     "src_name": "Google News EN",
+     "outlet": "YouTube",
+     "group": "media",
+     "weight": 50,
+     "alert": true,
+     "title": "GTA 6 - Taking Liberties FULL QUEST",
+     "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTFBGM0dtdDZ0TnlKRkxaRzZHeXFoQThtczdoaUhqdnlxUEE4NXg0UFFjVnVkakJZT2lwUzYzRExkV0R5QQ?oc=5",
+     "ts": "2026-12-03T23:25:08Z",
+     "summary": ""
+    },
+    {
+     "id": "07b71ce1afe8",
+     "src": "gtaboom",
+     "src_name": "GTA Boom",
+     "outlet": "",
+     "group": "fansite",
+     "weight": 45,
+     "alert": true,
+     "title": "GTA 6 Taking Liberties Walkthrough",
+     "url": "https://www.gtaboom.com/gta-6-taking-liberties-walkthrough-64c5",
+     "ts": "2026-12-05T01:16:27Z",
+     "summary": "In Taking Liberties, stay on the same floor to find Giorgio, follow him to his office, then check Vinny's balcony message."
+    }
+   ],
+   "tags": [],
+   "score": 58,
+   "level": "PROBABLE",
+   "alerted": "late",
+   "status": "new"
+  },
+  {
+   "id": "eaca4279c954",
+   "title": "There’s A Fortune Teller In GTA 6 Who Knows All Your Secrets",
+   "first_seen": "2026-12-05T01:20:55Z",
+   "updated": "2026-12-05T01:20:55Z",
+   "items": [
+    {
+     "id": "eaca4279c954",
+     "src": "gnews_en",
+     "src_name": "Google News EN",
+     "outlet": "GameSpot",
+     "group": "media",
+     "weight": 65,
+     "alert": true,
+     "title": "There’s A Fortune Teller In GTA 6 Who Knows All Your Secrets",
+     "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNb1R3eFMzM001ajlWYXB3VXpNVi1vdnlHRWJzSkNSY1lGWFRkTnMtTGxpamV3dnR4OTRkTzBMZ2gxSEh2M1N4NVQ3VmNLaUI0bDR6Q1BKdk52eW8wUEV1ZjFaWjlkd0Rlbi1lbFNHMElyUmdXTWt6eHFIVlhYa0ZrRlhR?oc=5",
+     "ts": "2026-12-05T01:04:02Z",
+     "summary": ""
+    }
+   ],
+   "tags": [],
+   "score": 65,
+   "level": "PROBABLE",
+   "alerted": "yellow",
+   "status": "new",
+   "ai": {
+    "title_ru": "🔮 В GTA 6 гадалка знает все твои секреты",
+    "summary": "В GTA 6 появилась гадалка, которая знает все секреты игрока, пишет GameSpot. Это новая деталь мира, которая добавляет интерактив и сюрпризы при исследовании.",
+    "idea": "Короткий скетч: подходим к гадалке, она выдаёт наши недавние действия — смешно и неожиданно. Зрителю любопытно, насколько глубоко игра «знает» игрока.",
+    "hook": "Гадалка в GTA 6 знает о тебе всё — проверяем на себе.",
+    "stars": 3,
+    "scale": 5,
+    "model": "GigaChat-3-Ultra",
+    "at": "2026-12-05T01:20:58Z"
+   },
+   "msg_id": 3026
+  },
+  {
    "id": "83eaf66c2d64",
    "title": "All GTA 6 Collectible Cards In Kelly County",
    "first_seen": "2026-12-05T01:01:19Z",
@@ -14896,32 +14972,6 @@
     "at": "2026-12-03T15:31:16Z"
    },
    "msg_id": 2924
-  },
-  {
-   "id": "05c05ccb7396",
-   "title": "GTA 6 - Taking Liberties FULL QUEST",
-   "first_seen": "2026-12-04T05:10:46Z",
-   "updated": "2026-12-04T05:10:46Z",
-   "items": [
-    {
-     "id": "05c05ccb7396",
-     "src": "gnews_en",
-     "src_name": "Google News EN",
-     "outlet": "YouTube",
-     "group": "media",
-     "weight": 50,
-     "alert": true,
-     "title": "GTA 6 - Taking Liberties FULL QUEST",
-     "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTFBGM0dtdDZ0TnlKRkxaRzZHeXFoQThtczdoaUhqdnlxUEE4NXg0UFFjVnVkakJZT2lwUzYzRExkV0R5QQ?oc=5",
-     "ts": "2026-12-03T23:25:08Z",
-     "summary": ""
-    }
-   ],
-   "tags": [],
-   "score": 50,
-   "level": "PROBABLE",
-   "alerted": "",
-   "status": "new"
   },
   {
    "id": "f6ea273e281e",
@@ -109143,76 +109193,11 @@
    "level": "PROBABLE",
    "alerted": "",
    "status": "new"
-  },
-  {
-   "id": "5724a6b4c8b5",
-   "title": "GTA VI Release Sweeps PS5 Off Shelves Worldwide, Leaving Lisieux Stores Out of Stock: how 6 outlets framed it",
-   "first_seen": "2026-11-28T01:20:53Z",
-   "updated": "2026-11-28T01:20:53Z",
-   "items": [
-    {
-     "id": "5724a6b4c8b5",
-     "src": "gnews_en",
-     "src_name": "Google News EN",
-     "outlet": "NewsCord",
-     "group": "media",
-     "weight": 50,
-     "alert": true,
-     "title": "GTA VI Release Sweeps PS5 Off Shelves Worldwide, Leaving Lisieux Stores Out of Stock: how 6 outlets framed it",
-     "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNV1pMX0tKUkExbndSUzNaLXBjdE5TUWhUdjZZQ3diU0liQ1RxeHBWWm1TRUlxSVJuSklYVFY1T3U4ZUQtbUZWNHJMTTcyd0VsaHpQLWxjaVB5X2NMbHI5NVEtOGNJZzhLM3lYOU53blNQQnVNZ2ZuZmtxOUxPd190MFBLcU5IcGZTaUZIOUU3OWFZVjF5YzBZWUxYRnFMZERKUVFraU1tLVBxcnlEVGdYSzFyOVhfMDZwcU9nd2ZwZkhJUDZucVB4dHpnZzBId29BRmFyekh5d0Fwa2pRekI1c0ZFb1Y1UkRPSWc?oc=5",
-     "ts": "2026-11-27T23:22:20Z",
-     "summary": ""
-    }
-   ],
-   "tags": [],
-   "score": 50,
-   "level": "PROBABLE",
-   "alerted": "",
-   "status": "new"
-  },
-  {
-   "id": "e68fa9031f9b",
-   "title": "[Видео] Я не понял GTA VI — устал",
-   "first_seen": "2026-11-27T23:31:05Z",
-   "updated": "2026-11-28T01:10:55Z",
-   "items": [
-    {
-     "id": "e68fa9031f9b",
-     "src": "gnews_ru",
-     "src_name": "Google News RU",
-     "outlet": "iXBT.games",
-     "group": "media_ru",
-     "weight": 45,
-     "alert": true,
-     "title": "[Видео] Я не понял GTA VI — устал",
-     "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1hZzhLZ19QTDNOc3NDbUhMeUM1bE8yZnp3aGIzYXVvcWx4R2hwVEZmZlJvc2ptN1h4TjRKMkZJVk5ueTZJVnZvNGR3bzFyeUVZZldqNVh1MUUwcGFna2wxMWw0SGxiSHRTc1NBdDRJRnczamdyRU5uSVhCMNIBgAFBVV95cUxPU1Q0S25OY1RmaldOVDFYVk5hWFlVSEZ6Ylh5UlZVRlpZX2h5TkFCNXMwV0x0Y3dHN3lhbEMzMndwOGJVMEtzSnVPeTYwRnlJSnJhRUhxZ1Fuc2QxQXBzYXBxZEUtazBPbU5WZFZ1YS1tNVJRLWtzY19XSXdXVWpnNA?oc=5",
-     "ts": "2026-11-27T23:18:00Z",
-     "summary": ""
-    },
-    {
-     "id": "059791b905ad",
-     "src": "gnews_ru",
-     "src_name": "Google News RU",
-     "outlet": "iXBT.games",
-     "group": "media_ru",
-     "weight": 45,
-     "alert": true,
-     "title": "[Видео] Я не понял GTA VI — устал",
-     "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPU1Q0S25OY1RmaldOVDFYVk5hWFlVSEZ6Ylh5UlZVRlpZX2h5TkFCNXMwV0x0Y3dHN3lhbEMzMndwOGJVMEtzSnVPeTYwRnlJSnJhRUhxZ1Fuc2QxQXBzYXBxZEUtazBPbU5WZFZ1YS1tNVJRLWtzY19XSXdXVWpnNNIBgAFBVV95cUxPU1Q0S25OY1RmaldOVDFYVk5hWFlVSEZ6Ylh5UlZVRlpZX2h5TkFCNXMwV0x0Y3dHN3lhbEMzMndwOGJVMEtzSnVPeTYwRnlJSnJhRUhxZ1Fuc2QxQXBzYXBxZEUtazBPbU5WZFZ1YS1tNVJRLWtzY19XSXdXVWpnNA?oc=5",
-     "ts": "2026-11-27T23:18:00Z",
-     "summary": ""
-    }
-   ],
-   "tags": [],
-   "score": 45,
-   "level": "PROBABLE",
-   "alerted": "",
-   "status": "new"
   }
  ],
  "meta": {
   "started": "2026-10-14T06:27:48Z",
-  "last_run": "2026-12-05T01:10:53Z",
+  "last_run": "2026-12-05T01:20:58Z",
   "last_log": [
    "rockstar_site: 0/6",
    "gnews_en: 96/100",
