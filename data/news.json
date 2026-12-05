@@ -1,6 +1,71 @@
 {
  "stories": [
   {
+   "id": "339a5ff39d85",
+   "title": "GTA 6 на ПК с нормальным FPS показали",
+   "first_seen": "2026-12-05T05:40:45Z",
+   "updated": "2026-12-05T05:40:45Z",
+   "items": [
+    {
+     "id": "339a5ff39d85",
+     "src": "gnews_ru",
+     "src_name": "Google News RU",
+     "outlet": "Gamebomb",
+     "group": "media_ru",
+     "weight": 40,
+     "alert": true,
+     "title": "GTA 6 на ПК с нормальным FPS показали",
+     "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE1OVFk4aS1xc00zRndpQktSbG1BcVZ4ZG5PYWxjdFc4QVZJNTJ1aXhnVTlNQ2RSaDdTd0tIZDJidkFTNjgwZExn?oc=5",
+     "ts": "2026-12-05T05:08:05Z",
+     "summary": ""
+    }
+   ],
+   "tags": [
+    "ПК"
+   ],
+   "score": 55,
+   "level": "PROBABLE",
+   "alerted": "yellow",
+   "status": "new",
+   "ai": {
+    "title_ru": "GTA 6 на ПК: показали геймплей с нормальным FPS",
+    "summary": "По данным Gamebomb, показали геймплей GTA 6 на ПК с нормальным FPS. Источник не уточняет, где именно и на каких настройках шла запись.",
+    "idea": "Сравнение кадров Gamebomb с консольным трейлером: где выше FPS и нет просадок. Зрителю важно понять, тянет ли ПК-версия без компромиссов.",
+    "hook": "Геймплей GTA 6 на ПК с нормальным FPS — смотрим кадры Gamebomb.",
+    "stars": 4,
+    "scale": 5,
+    "model": "GigaChat-3-Ultra",
+    "at": "2026-12-05T05:40:48Z"
+   },
+   "msg_id": 3031
+  },
+  {
+   "id": "35bfa7d63b60",
+   "title": "Xbox Series S showed sharper shadows in Grand Theft Auto VI than PlayStation 5 Pro",
+   "first_seen": "2026-12-05T05:40:45Z",
+   "updated": "2026-12-05T05:40:45Z",
+   "items": [
+    {
+     "id": "35bfa7d63b60",
+     "src": "gnews_en",
+     "src_name": "Google News EN",
+     "outlet": "GameGPU",
+     "group": "media",
+     "weight": 50,
+     "alert": true,
+     "title": "Xbox Series S showed sharper shadows in Grand Theft Auto VI than PlayStation 5 Pro",
+     "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQY3UwalVkNVJnRmNSU2MyTmUxNHM2bVVVS3JyNnQ5TXh0WUhpRG5GRlRYZUlReWxCNGpPN05XUk01U1VPNG96SVNSNENYUXFQSVpvN3JwSGtfeTZYMkV3MU5iRWZwdHNGYWlJeXRJMFI4RDh0Q19GZ19VUTBPTUx6S3NjT3BjYTIyVWFJaHk4clZpUEZjZjRMMWcxNHlob19GNzBxUnJwaWZmSW80c0xhRWlFMFZKbDZyRjBB?oc=5",
+     "ts": "2026-12-05T05:35:05Z",
+     "summary": ""
+    }
+   ],
+   "tags": [],
+   "score": 50,
+   "level": "PROBABLE",
+   "alerted": "",
+   "status": "new"
+  },
+  {
    "id": "f2b3f870c986",
    "title": "GTA VI забрала главный титул года: кто ещё вошёл в топ Time",
    "first_seen": "2026-12-05T04:50:46Z",
@@ -108707,65 +108772,13 @@
    "level": "PROBABLE",
    "alerted": "",
    "status": "new"
-  },
-  {
-   "id": "c7e7e5bd2bf1",
-   "title": "The GTA 6 Era: Can Hyper-Real Gaming Cut Its Carbon Emissions?",
-   "first_seen": "2026-11-28T05:40:49Z",
-   "updated": "2026-11-28T05:40:49Z",
-   "items": [
-    {
-     "id": "c7e7e5bd2bf1",
-     "src": "gnews_en",
-     "src_name": "Google News EN",
-     "outlet": "Down To Earth",
-     "group": "media",
-     "weight": 50,
-     "alert": true,
-     "title": "The GTA 6 Era: Can Hyper-Real Gaming Cut Its Carbon Emissions?",
-     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOelk4UEI4RE01MW0yYjdBTzcyd1BjTU5ST3ctc3hDcDNZLVN3b3hFWUJTUjBsbEJMZWNYY09IUzQ0TEx3SEhacjVRdFRTdFQ3YkZ4OTc0eWpzY1FzbmFFakFfNEhNc1g1SkFyaVhrcUtNLWFrbFZnbnhjQkFUZ0Z0Y09uYjE3d0NHUktHTVkyMTJfRGQ2OTUyanY5VzZGS24xWEpHYzBoLXRyd9IBtwFBVV95cUxPVjVSRmh0T0Vwam9RRjhfamVQaFlmcFc4eWp1QzF5aU9KeVprdndsYnVUcWdYbHNPU0poZDNFT2EzZWxXc3RZekR4SU1KNGVoRGtWMFh1eUdaT2lBU0JWaGpQRmZuM2k3dVdTSzluZk0wQnJ3YTlkeER1N3hvNEhyaTUzaFRaV2hXcHQwUThnYXlwYzlBSGg3Y2FqV2ZjcGtXeWpGWWNNRFR6TjhUYV9NY0hXNEMwdUk?oc=5",
-     "ts": "2026-11-28T05:24:41Z",
-     "summary": ""
-    }
-   ],
-   "tags": [],
-   "score": 50,
-   "level": "PROBABLE",
-   "alerted": "",
-   "status": "new"
-  },
-  {
-   "id": "67ad700ce2ea",
-   "title": "GTA 6 takes 10 places in the UK's top 100 a week after launch",
-   "first_seen": "2026-11-28T05:31:05Z",
-   "updated": "2026-11-28T05:31:05Z",
-   "items": [
-    {
-     "id": "67ad700ce2ea",
-     "src": "gnews_en",
-     "src_name": "Google News EN",
-     "outlet": "Notebookcheck",
-     "group": "media",
-     "weight": 50,
-     "alert": true,
-     "title": "GTA 6 takes 10 places in the UK's top 100 a week after launch",
-     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPNl9EajFlOGd5bVlWY3VEOUdNUkRyYTNKT2Z3NzRtQ0REMVg5a3V3TWdFbHB5U2VWLTY5TXJpeTZ2RkFpTFVxRHhPSExrS200cmx0ejYzTG5waGh4U0ZaN1p4M0xDQWUzUDUyRDVkckk3c2dTeTQ2TkloSWhNOU5uZE1KTFFEZ28yVk1XNUwyeFMyZVRWVDNqQTRXcG16TGhreGxDUkRjN2ZyQQ?oc=5",
-     "ts": "2026-11-28T05:10:00Z",
-     "summary": ""
-    }
-   ],
-   "tags": [],
-   "score": 50,
-   "level": "PROBABLE",
-   "alerted": "",
-   "status": "new"
   }
  ],
  "meta": {
   "started": "2026-10-14T06:27:48Z",
-  "last_run": "2026-12-05T05:30:59Z",
+  "last_run": "2026-12-05T05:40:50Z",
   "last_log": [
-   "rockstar_site: 0/6",
+   "rockstar_site: 0/5",
    "gnews_en: 97/100",
    "gnews_ru: 93/100",
    "gamesbeat: 0/10",
