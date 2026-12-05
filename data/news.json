@@ -1,6 +1,71 @@
 {
  "stories": [
   {
+   "id": "e0567d5fecd5",
+   "title": "Did GTA VI actually help cut crime? | Jesse Weber Live",
+   "first_seen": "2026-12-05T06:20:50Z",
+   "updated": "2026-12-05T06:20:50Z",
+   "items": [
+    {
+     "id": "e0567d5fecd5",
+     "src": "gnews_en",
+     "src_name": "Google News EN",
+     "outlet": "Yahoo",
+     "group": "media",
+     "weight": 50,
+     "alert": true,
+     "title": "Did GTA VI actually help cut crime? | Jesse Weber Live",
+     "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1qLTExaUlYcVF3X21RcEVaczFHRGJZOGROZWd5Q2R5VzN3X3pxTDNyOTZ1SUswSzBFZW1QVW5YMDRxRjFqcFAwZndaWGp3SWlaU1B5b2hoV21VUnQtNXdQRDN5YjE4SXJzTTY4NE00ZHJoV2g2Ti1lcElGQVBVQQ?oc=5",
+     "ts": "2026-12-05T05:11:00Z",
+     "summary": ""
+    }
+   ],
+   "tags": [],
+   "score": 50,
+   "level": "PROBABLE",
+   "alerted": "",
+   "status": "new"
+  },
+  {
+   "id": "b11440d9e68f",
+   "title": "GTA 6 Trading Cards Can Be Pre-Ordered Now",
+   "first_seen": "2026-12-05T06:20:50Z",
+   "updated": "2026-12-05T06:20:50Z",
+   "items": [
+    {
+     "id": "b11440d9e68f",
+     "src": "gnews_en",
+     "src_name": "Google News EN",
+     "outlet": "OpenCritic",
+     "group": "media",
+     "weight": 50,
+     "alert": true,
+     "title": "GTA 6 Trading Cards Can Be Pre-Ordered Now",
+     "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNR2g3VV9qMjlja2wtLUkzRmoxbzI2c1dmN2JEVEw0RnlTTm1ET1NMcE9FYlhvNW4ta3I1Vll3UGptd216bGJoU2xSS19VWU9MMk84MmNyelRBOFU2N2k5Q1ZJUV9RQVRqMjAtSWxPdzF0eXdsV1NxcjBBb0pMWXZJbzJR?oc=5",
+     "ts": "2026-12-05T06:11:11Z",
+     "summary": ""
+    }
+   ],
+   "tags": [
+    "цена/издания"
+   ],
+   "score": 65,
+   "level": "PROBABLE",
+   "alerted": "yellow",
+   "status": "new",
+   "ai": {
+    "title_ru": "Коллекционные карты GTA 6 уже доступны для предзаказа",
+    "summary": "По данным OpenCritic, коллекционные карты GTA 6 уже можно предзаказать. Это не игра, а мерч — подробности по цене и изданиям пока не раскрыты.",
+    "idea": "Короткий обзор: что это за карты, сколько стоят и стоит ли брать. Зрителю важно понять, не переплачивает ли он за мерч.",
+    "hook": "Коллекционные карты GTA 6 уже в предзаказе — стоит ли брать?",
+    "stars": 3,
+    "scale": 5,
+    "model": "GigaChat-3-Ultra",
+    "at": "2026-12-05T06:20:53Z"
+   },
+   "msg_id": 3033
+  },
+  {
    "id": "4e323e5cf7c2",
    "title": "Brian's GTA 6 Voice Actor, Stephen Root, Says He Recorded 15,000 of Dialogue for the Game",
    "first_seen": "2026-12-05T00:10:52Z",
@@ -108852,37 +108917,11 @@
     "at": "2026-11-28T06:31:08Z"
    },
    "msg_id": 2490
-  },
-  {
-   "id": "babf1e2b69bf",
-   "title": "Всего 4 FPS на RTX 3060. Неофициальный порт GTA VI пока неиграбелен",
-   "first_seen": "2026-11-28T06:10:49Z",
-   "updated": "2026-11-28T06:10:49Z",
-   "items": [
-    {
-     "id": "babf1e2b69bf",
-     "src": "gnews_ru",
-     "src_name": "Google News RU",
-     "outlet": "iXBT.games",
-     "group": "media_ru",
-     "weight": 45,
-     "alert": true,
-     "title": "Всего 4 FPS на RTX 3060. Неофициальный порт GTA VI пока неиграбелен",
-     "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNcWhzaVMyRldTSzR0M1FOb2dYRGFBeTdMNHFXblM1RHo2THJhQ2wwS1luSWVTWUpZOVd1QTdnajJyZlQ3eVJqTVVoc3J2bmswbVQwSWRUWU9kdnQxR01VbUItNzI1aW1yN2V0Z0xvZDJKX2JydWlycl9lenBxMTZZajhOUFYydER5WV9kYzFlbXlTblRLcjl0Y3JER0FQNnpKcVR0bFpEUFbSAa4BQVVfeXFMTUNIN2l6a3pXM3RHckVvVHhIYkwzVFBtUlBMOEctbTNXNkJVZUJTQXZPQ3M2Z2stakJDbmd5OFpwR2RVR05jUmFUdzNIWU0ya1ZwV1FIaWdMTzhjbkFyTHRZemVvVDdwRS1yaXVWMmNXMXlxVEh4YmdEc2U3NW1pNFd6b0FzLXRSVUZBZzZvQk5fOUloUklxVTJCNFh3TC12ZUphQ05DemdTWDFHX0lR?oc=5",
-     "ts": "2026-11-28T06:02:00Z",
-     "summary": ""
-    }
-   ],
-   "tags": [],
-   "score": 45,
-   "level": "PROBABLE",
-   "alerted": "",
-   "status": "new"
   }
  ],
  "meta": {
   "started": "2026-10-14T06:27:48Z",
-  "last_run": "2026-12-05T06:10:45Z",
+  "last_run": "2026-12-05T06:20:53Z",
   "last_log": [
    "rockstar_site: 0/4",
    "gnews_en: 98/100",
