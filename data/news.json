@@ -1,6 +1,97 @@
 {
  "stories": [
   {
+   "id": "0095d97c299e",
+   "title": "The Music of GTA 6 Gets Live Show at The Game Awards",
+   "first_seen": "2026-12-04T23:20:50Z",
+   "updated": "2026-12-05T01:30:58Z",
+   "items": [
+    {
+     "id": "0095d97c299e",
+     "src": "insider_gaming",
+     "src_name": "Insider Gaming (Tom Henderson)",
+     "outlet": "",
+     "group": "insider",
+     "weight": 65,
+     "alert": true,
+     "title": "The Music of GTA 6 Gets Live Show at The Game Awards",
+     "url": "https://insider-gaming.com/music-of-gta-6-live-game-awards/",
+     "ts": "2026-12-04T23:13:16Z",
+     "summary": "Geoff Keighley announced The Music of Grand Theft Auto 6, a one-night-only live performance at The Game Awards on Thursday, December 10. The post The Music of GTA 6 Gets Live Show at The Game Awards appeared first on Insider Gaming ."
+    },
+    {
+     "id": "1c3cff2d9fd9",
+     "src": "gnews_en",
+     "src_name": "Google News EN",
+     "outlet": "Insider Gaming",
+     "group": "media",
+     "weight": 65,
+     "alert": true,
+     "title": "The Music of GTA 6 Gets Live Show at The Game Awards",
+     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1uQS1hUUtBYi1xbUVoVDdXRnJtczJNLVZueUFMY19aQm94bjBid2llcERkSlVDM3R3RXNwNUxqRUgyNjlHd3VVSTBkb3hOY0F5QjY2WmV6VFNzWUJjVXh4MWNZS2VoTDVQWnQ0?oc=5",
+     "ts": "2026-12-04T23:13:16Z",
+     "summary": ""
+    },
+    {
+     "id": "b4b4476c0c6f",
+     "src": "gnews_en",
+     "src_name": "Google News EN",
+     "outlet": "Game News Plus",
+     "group": "media",
+     "weight": 50,
+     "alert": true,
+     "title": "Grand Theft Auto VI Music Goes Live at The Game Awards",
+     "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPNkRqaC1OZ2ZnR1BjVGowWGpvYzd4Wlc3UkpVaUlEQTFWQTJKWDFPRzZxbFJueGpaYzIteGFKQ21DdlJZN0FzWVY0cHVxVW41WmI3Um1VTHN6WFd3OTFseEtZLTNRUlc0MXVrMnQ3UUotOGc0d0d3ZE9TbnJnRWVzU3d0QTY2U1JGWW9PdVNWU1RTRXg3d3NoRXpwM1dQN1FGYXBtN3ltcHM?oc=5",
+     "ts": "2026-12-05T00:02:11Z",
+     "summary": ""
+    }
+   ],
+   "tags": [
+    "анонс"
+   ],
+   "score": 96,
+   "level": "PROBABLE",
+   "alerted": "yellow",
+   "status": "new",
+   "ai": {
+    "title_ru": "🔥 Живая музыка GTA 6 на The Game Awards 10 декабря",
+    "summary": "Джефф Кигли анонсировал живое шоу The Music of Grand Theft Auto 6 на The Game Awards 10 декабря. Это одноразовое выступление, посвящённое музыке GTA 6. Об этом сообщил Insider Gaming (Tom Henderson).",
+    "idea": "Короткая нарезка прошлых шоу Rockstar на TGA и реакция зала — почему это важно для фанатов. Зрителю интересно: живой оркестр GTA 6 впервые, атмосфера и возможные новые темы.",
+    "hook": "Музыка GTA 6 впервые прозвучит вживую на The Game Awards 10 декабря.",
+    "stars": 4,
+    "scale": 5,
+    "model": "GigaChat-3-Ultra",
+    "at": "2026-12-04T23:20:53Z"
+   },
+   "msg_id": 3022
+  },
+  {
+   "id": "69ab1c707164",
+   "title": "GTA 6 Will Never Be Able to Beat Clair Obscur at The Game Awards",
+   "first_seen": "2026-12-05T01:30:58Z",
+   "updated": "2026-12-05T01:30:58Z",
+   "items": [
+    {
+     "id": "69ab1c707164",
+     "src": "gnews_en",
+     "src_name": "Google News EN",
+     "outlet": "IMDb",
+     "group": "media",
+     "weight": 50,
+     "alert": true,
+     "title": "GTA 6 Will Never Be Able to Beat Clair Obscur at The Game Awards",
+     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1vOENOSXNrc0h4YjJWLXBGLUpmaVJKSU1RcklpcXJzYThEejRDaS1wbWp1VGFwUjEybG1PWU1CQUFaeDA3V19RR19VZ0FtcHEzaEJWc2JsU2FYQ3ZpY3VGS05nb183WkU?oc=5",
+     "ts": "2026-12-04T22:14:50Z",
+     "summary": ""
+    }
+   ],
+   "tags": [],
+   "score": 50,
+   "level": "PROBABLE",
+   "alerted": "",
+   "status": "new"
+  },
+  {
    "id": "05c05ccb7396",
    "title": "GTA 6 - Taking Liberties FULL QUEST",
    "first_seen": "2026-12-04T05:10:46Z",
@@ -1061,58 +1152,6 @@
    "level": "PROBABLE",
    "alerted": "",
    "status": "new"
-  },
-  {
-   "id": "0095d97c299e",
-   "title": "The Music of GTA 6 Gets Live Show at The Game Awards",
-   "first_seen": "2026-12-04T23:20:50Z",
-   "updated": "2026-12-04T23:31:01Z",
-   "items": [
-    {
-     "id": "0095d97c299e",
-     "src": "insider_gaming",
-     "src_name": "Insider Gaming (Tom Henderson)",
-     "outlet": "",
-     "group": "insider",
-     "weight": 65,
-     "alert": true,
-     "title": "The Music of GTA 6 Gets Live Show at The Game Awards",
-     "url": "https://insider-gaming.com/music-of-gta-6-live-game-awards/",
-     "ts": "2026-12-04T23:13:16Z",
-     "summary": "Geoff Keighley announced The Music of Grand Theft Auto 6, a one-night-only live performance at The Game Awards on Thursday, December 10. The post The Music of GTA 6 Gets Live Show at The Game Awards appeared first on Insider Gaming ."
-    },
-    {
-     "id": "1c3cff2d9fd9",
-     "src": "gnews_en",
-     "src_name": "Google News EN",
-     "outlet": "Insider Gaming",
-     "group": "media",
-     "weight": 65,
-     "alert": true,
-     "title": "The Music of GTA 6 Gets Live Show at The Game Awards",
-     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1uQS1hUUtBYi1xbUVoVDdXRnJtczJNLVZueUFMY19aQm94bjBid2llcERkSlVDM3R3RXNwNUxqRUgyNjlHd3VVSTBkb3hOY0F5QjY2WmV6VFNzWUJjVXh4MWNZS2VoTDVQWnQ0?oc=5",
-     "ts": "2026-12-04T23:13:16Z",
-     "summary": ""
-    }
-   ],
-   "tags": [
-    "анонс"
-   ],
-   "score": 88,
-   "level": "PROBABLE",
-   "alerted": "yellow",
-   "status": "new",
-   "ai": {
-    "title_ru": "🔥 Живая музыка GTA 6 на The Game Awards 10 декабря",
-    "summary": "Джефф Кигли анонсировал живое шоу The Music of Grand Theft Auto 6 на The Game Awards 10 декабря. Это одноразовое выступление, посвящённое музыке GTA 6. Об этом сообщил Insider Gaming (Tom Henderson).",
-    "idea": "Короткая нарезка прошлых шоу Rockstar на TGA и реакция зала — почему это важно для фанатов. Зрителю интересно: живой оркестр GTA 6 впервые, атмосфера и возможные новые темы.",
-    "hook": "Музыка GTA 6 впервые прозвучит вживую на The Game Awards 10 декабря.",
-    "stars": 4,
-    "scale": 5,
-    "model": "GigaChat-3-Ultra",
-    "at": "2026-12-04T23:20:53Z"
-   },
-   "msg_id": 3022
   },
   {
    "id": "e1568a687cd5",
@@ -109197,10 +109236,10 @@
  ],
  "meta": {
   "started": "2026-10-14T06:27:48Z",
-  "last_run": "2026-12-05T01:20:58Z",
+  "last_run": "2026-12-05T01:30:58Z",
   "last_log": [
    "rockstar_site: 0/6",
-   "gnews_en: 96/100",
+   "gnews_en: 95/100",
    "gnews_ru: 94/100",
    "gamesbeat: 0/10",
    "vgc: 7/10",
