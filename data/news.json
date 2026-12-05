@@ -1,6 +1,62 @@
 {
  "stories": [
   {
+   "id": "3e300b49b187",
+   "title": "How GTA VI popped all the filter bubbles",
+   "first_seen": "2026-12-05T02:10:44Z",
+   "updated": "2026-12-05T02:10:44Z",
+   "items": [
+    {
+     "id": "3e300b49b187",
+     "src": "gnews_en",
+     "src_name": "Google News EN",
+     "outlet": "Garbage Media",
+     "group": "media",
+     "weight": 50,
+     "alert": true,
+     "title": "How GTA VI popped all the filter bubbles",
+     "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5hbElLYVhEQWxNdGJiR3NMT0ZCNEFITUUzTW1WdlNVTGplV0hvLUZuVF8zenN5cFhRb1JYeHVDYktCTURLdHd4ekRETUhWU0NiZ3hRWGpEdVk3UjV6SjgyaE1XaDNaQ0VwajVwTkl1WXZwNWhfRGo1U201MA?oc=5",
+     "ts": "2026-12-04T20:05:19Z",
+     "summary": ""
+    }
+   ],
+   "tags": [],
+   "score": 50,
+   "level": "PROBABLE",
+   "alerted": "",
+   "status": "new"
+  },
+  {
+   "id": "2bb70a89c96e",
+   "title": "Limited-edition: The GTA 6 DualSense PS5 Controller is up at Best Buy for Black Friday",
+   "first_seen": "2026-12-05T02:10:44Z",
+   "updated": "2026-12-05T02:10:44Z",
+   "items": [
+    {
+     "id": "2bb70a89c96e",
+     "src": "gnews_en",
+     "src_name": "Google News EN",
+     "outlet": "Mashable",
+     "group": "media",
+     "weight": 50,
+     "alert": true,
+     "title": "Limited-edition: The GTA 6 DualSense PS5 Controller is up at Best Buy for Black Friday",
+     "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE56dG5uaDg4ZXlPV3lJTHZoUWxSXzg1cEk1SGtrdkxfRGo5dUtxNmRjU05sa2gtMGdXcHF4a0ZSQ1lzbDllMFFJYjdia3FjYWlCd29VS01tZXJMVDBOM1dYN1RSTDlHR2xySVg5WGtwTDRlbF9KVV9SYkxXZVhYZw?oc=5",
+     "ts": "2026-12-05T00:31:54Z",
+     "summary": ""
+    }
+   ],
+   "tags": [
+    "цена/издания"
+   ],
+   "score": 65,
+   "level": "PROBABLE",
+   "alerted": "",
+   "status": "new",
+   "ai_fail": 1,
+   "ai_error": "ValueError: нет полей: title_ru"
+  },
+  {
    "id": "886efb64c84b",
    "title": "How To Do A Perfect Heist in GTA 6",
    "first_seen": "2026-12-05T02:01:06Z",
@@ -109002,7 +109058,7 @@
  ],
  "meta": {
   "started": "2026-10-14T06:27:48Z",
-  "last_run": "2026-12-05T02:02:37Z",
+  "last_run": "2026-12-05T02:10:47Z",
   "last_log": [
    "rockstar_site: 0/6",
    "gnews_en: 95/100",
