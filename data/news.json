@@ -1,6 +1,56 @@
 {
  "stories": [
   {
+   "id": "45f78718b733",
+   "title": "All GTA 6 Collectible Cards In Leonard County",
+   "first_seen": "2026-12-06T05:31:05Z",
+   "updated": "2026-12-06T05:31:05Z",
+   "items": [
+    {
+     "id": "45f78718b733",
+     "src": "gnews_en",
+     "src_name": "Google News EN",
+     "outlet": "GameSpot",
+     "group": "media",
+     "weight": 65,
+     "alert": true,
+     "title": "All GTA 6 Collectible Cards In Leonard County",
+     "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPV0phX2RiWURhdXZraC1KWU83aWx3eC1vbFdCcHAySkgyS1VqeXhSdmt2U1gyczg2X2VkQlgzc3J1R3pIX1QtYVcyd2lzd2wtWUt1cjJJZmo0NUhmSUJqRDVmbG8zcW5uR2ZwdFFoNU95a2IzMDJWTHhydVZoYzlQdWZCZFZDODRfNHE4Tk1ZV3hvc0htalUyRmEyWQ?oc=5",
+     "ts": "2026-12-06T05:22:37Z",
+     "summary": ""
+    },
+    {
+     "id": "df30dfe21bf4",
+     "src": "gnews_en",
+     "src_name": "Google News EN",
+     "outlet": "GameSpot",
+     "group": "media",
+     "weight": 65,
+     "alert": true,
+     "title": "All GTA 6 Collectible Cards In Lummox County",
+     "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFA4T0o2U3ZOTnFTQ2lKTVM0MVllNllrdzllWHNuWWxPSXhLNzR5QWJuVEpDbklhbF80Y3cxVXFyU0ktWEx1ajNsRTlsX0YycjI0SklGZ1Rwbkg5SHp4VW93eGpvMmJyYm5yTkZKSjBSWlZGV3gzempyUVJlRmk?oc=5",
+     "ts": "2026-12-06T05:23:57Z",
+     "summary": ""
+    }
+   ],
+   "tags": [],
+   "score": 65,
+   "level": "PROBABLE",
+   "alerted": "yellow",
+   "status": "new",
+   "ai": {
+    "title_ru": "🗺️ Все коллекционные карты GTA 6 в двух округах",
+    "summary": "GameSpot опубликовал гайды по всем коллекционным картам в округах Леонард и Ламокс. В материалах перечислены локации и даны ориентиры для поиска.",
+    "idea": "Короткий маршрут по 3–5 картам с отметками на карте и таймерами — зритель повторит за 30–40 секунд. Такой формат экономит время на поиск и сразу даёт результат.",
+    "hook": "Нужны все карты Леонарда и Ламокса? Показываю быстрый маршрут за минуту.",
+    "stars": 3,
+    "scale": 5,
+    "model": "GigaChat-3-Ultra",
+    "at": "2026-12-06T05:31:12Z"
+   },
+   "msg_id": 3073
+  },
+  {
    "id": "906dddd23e41",
    "title": "All Underwater Burg Facility Locations In GTA 6",
    "first_seen": "2026-12-06T05:20:47Z",
@@ -105124,41 +105174,15 @@
    "level": "PROBABLE",
    "alerted": "",
    "status": "new"
-  },
-  {
-   "id": "eac8d1117912",
-   "title": "The Worst Version of GTA VI Has Some Cool Tech Advantages | by Alex Rowe | Analog Stick | Nov, 2026",
-   "first_seen": "2026-11-29T05:31:02Z",
-   "updated": "2026-11-29T05:31:02Z",
-   "items": [
-    {
-     "id": "eac8d1117912",
-     "src": "gnews_en",
-     "src_name": "Google News EN",
-     "outlet": "Medium",
-     "group": "media",
-     "weight": 50,
-     "alert": true,
-     "title": "The Worst Version of GTA VI Has Some Cool Tech Advantages | by Alex Rowe | Analog Stick | Nov, 2026",
-     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNMkdRaGo4Tk1ySlFUbTdxc0FmUHBsd3FkZ2p0cGdGYTI1V0VON2ZZRHRscUdvTHNZdFg4Q1IxMG80UjF1Um1MVloxcDlQRG9UUTBlamZ2ZDc2S0xPOVZvZW50X2V1NkZOQjVDZ1hjYk5GdER3eTV0U25URlBRaGVwWVN4dUFGdXFDQ1YwOW5HU2JwX2o1Y0QteXNMOWlkNW9KaVBFVg?oc=5",
-     "ts": "2026-11-28T23:24:49Z",
-     "summary": ""
-    }
-   ],
-   "tags": [],
-   "score": 50,
-   "level": "PROBABLE",
-   "alerted": "",
-   "status": "new"
   }
  ],
  "meta": {
   "started": "2026-10-14T06:27:48Z",
-  "last_run": "2026-12-06T05:20:55Z",
+  "last_run": "2026-12-06T05:31:12Z",
   "last_log": [
    "rockstar_site: 0/3",
    "gnews_en: 97/100",
-   "gnews_ru: 91/100",
+   "gnews_ru: 90/100",
    "gamesbeat: 0/10",
    "vgc: 7/10",
    "insider_gaming: 4/10",
