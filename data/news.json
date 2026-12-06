@@ -1,6 +1,32 @@
 {
  "stories": [
   {
+   "id": "5202e3971c56",
+   "title": "“Fake News?”: Cops Credit Grand Theft Auto VI for Cutting a City’s Crime in Half",
+   "first_seen": "2026-12-06T02:40:43Z",
+   "updated": "2026-12-06T02:40:43Z",
+   "items": [
+    {
+     "id": "5202e3971c56",
+     "src": "gnews_en",
+     "src_name": "Google News EN",
+     "outlet": "The Union Star",
+     "group": "media",
+     "weight": 50,
+     "alert": true,
+     "title": "“Fake News?”: Cops Credit Grand Theft Auto VI for Cutting a City’s Crime in Half",
+     "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxONDFUZUVVOXZFS1pxSkJ4amNzZXRvdkx4WjZybVg4bWRYbjAtN3l2TkNSM1FCcnlyWDVTVkxBQURMSGVxOVRSNktweEFRc010akNMQW83cUZCcGp4WjJvRWxzR3pueWJncG5FaVZIamFrc2RuTFpSYUhSZXdKYzR4QW1YVWtWNzI1a0dOTjVnZzNYaktKSkowWWlWeTNIVTQ2QlZNcDhUaXY?oc=5",
+     "ts": "2026-12-06T01:41:42Z",
+     "summary": ""
+    }
+   ],
+   "tags": [],
+   "score": 50,
+   "level": "PROBABLE",
+   "alerted": "",
+   "status": "new"
+  },
+  {
    "id": "d112c8d924d7",
    "title": "GTA 6 Developers Call It a New Benchmark: 3 Voices",
    "first_seen": "2026-12-06T02:20:45Z",
@@ -105476,11 +105502,11 @@
  ],
  "meta": {
   "started": "2026-10-14T06:27:48Z",
-  "last_run": "2026-12-06T02:31:00Z",
+  "last_run": "2026-12-06T02:40:43Z",
   "last_log": [
    "rockstar_site: 0/3",
-   "gnews_en: 98/100",
-   "gnews_ru: 93/100",
+   "gnews_en: 97/100",
+   "gnews_ru: 94/100",
    "gamesbeat: 0/10",
    "vgc: 7/10",
    "insider_gaming: 4/10",
