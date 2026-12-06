@@ -104007,41 +104007,15 @@
    "level": "PROBABLE",
    "alerted": "",
    "status": "new"
-  },
-  {
-   "id": "1a141f48e208",
-   "title": "GTA 6: как открыть ураганы — гайд по бункеру",
-   "first_seen": "2026-11-29T22:50:50Z",
-   "updated": "2026-11-29T22:50:50Z",
-   "items": [
-    {
-     "id": "1a141f48e208",
-     "src": "gnews_ru",
-     "src_name": "Google News RU",
-     "outlet": "games.gg",
-     "group": "media_ru",
-     "weight": 40,
-     "alert": true,
-     "title": "GTA 6: как открыть ураганы — гайд по бункеру",
-     "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNSEdISWp6RXR1OTI0M3FrdXg3SEZVd1haeklTRjVHV1Jib0RlTnF1Yk9qOXNVWHdTOG5NLVEybzdaREdZN3RWNjR2UW92VER5Z2pyREJTbDMyUFp1a3VRRW9yMk8zMWx6VVItUDN2RmtXczhGV01peUlUbGhVT1QzbXFfTkxncURwWExTS3lBU2ZTb0RWZXIzNVJNZTdCWWd4U2ZiNGtvUDBEZHJTb0N4ckdOUi1vQ0tQVkVJM3h5U29jMDBmM0VVdkt3eVFqdVdkX3phQkFvbF9RTjJWZFVFSHRzbHNDVmpuVjQzaHdvSQ?oc=5",
-     "ts": "2026-11-29T22:24:50Z",
-     "summary": ""
-    }
-   ],
-   "tags": [],
-   "score": 40,
-   "level": "PROBABLE",
-   "alerted": "",
-   "status": "new"
   }
  ],
  "meta": {
   "started": "2026-10-14T06:27:48Z",
-  "last_run": "2026-12-06T22:50:49Z",
+  "last_run": "2026-12-06T23:01:19Z",
   "last_log": [
    "rockstar_site: 0/2",
    "gnews_en: 98/100",
-   "gnews_ru: 94/100",
+   "⚠️ gnews_ru: HTTP Error 429: Too Many Requests",
    "gamesbeat: 0/10",
    "vgc: 4/10",
    "insider_gaming: 4/10",
