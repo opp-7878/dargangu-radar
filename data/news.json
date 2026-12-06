@@ -1,6 +1,58 @@
 {
  "stories": [
   {
+   "id": "c5ddb84fca6c",
+   "title": "GTA 6 Mission: Clear Skies",
+   "first_seen": "2026-12-06T06:10:43Z",
+   "updated": "2026-12-06T06:10:43Z",
+   "items": [
+    {
+     "id": "c5ddb84fca6c",
+     "src": "gnews_en",
+     "src_name": "Google News EN",
+     "outlet": "DualShockers",
+     "group": "media",
+     "weight": 50,
+     "alert": true,
+     "title": "GTA 6 Mission: Clear Skies",
+     "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBWa1JlTWVLbEZYUkplRnF6aVZ2YXhuczdhd2FHX0lyaXFTQ1dfaEZXcGJabzJ1NDZIUFNVc0dYSzR5bEtkRldSb3RGczZvYXNHUnNsSS1iTHpHTnF0bzAtYzA3TFVzdw?oc=5",
+     "ts": "2026-12-06T06:03:25Z",
+     "summary": ""
+    }
+   ],
+   "tags": [],
+   "score": 50,
+   "level": "PROBABLE",
+   "alerted": "",
+   "status": "new"
+  },
+  {
+   "id": "660a0831ecc4",
+   "title": "Forbes: спустя две недели после релиза около 90% игроков GTA 6 из выборки так и не завершили четвёртую главу",
+   "first_seen": "2026-12-06T06:10:43Z",
+   "updated": "2026-12-06T06:10:43Z",
+   "items": [
+    {
+     "id": "660a0831ecc4",
+     "src": "gnews_ru",
+     "src_name": "Google News RU",
+     "outlet": "PlayGround.ru",
+     "group": "media_ru",
+     "weight": 40,
+     "alert": true,
+     "title": "Forbes: спустя две недели после релиза около 90% игроков GTA 6 из выборки так и не завершили четвёртую главу",
+     "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOQnp4QzhrWkpVaEY5RE5jMGRnaVhHekdianRPb2NKZE5QOWM2U3lSTEpOYnktbkRvcmRoeTFSbFRHakpxOV9HZExNZjNzR2hRb0xkSkhBQmM5TEVUeUlxU2dUTF8taWRudHNrRWUwSl9hU3FCejl5MmNlOHRITnZIcTNqak9EaHZuc0ZncFh6Ri1hZ3BNdWFHX0FVT3pRbGFZczJuTTVCYmV3dy1yZmd0RWQ0WU5aSngwVWZuaDhhNWFoc01Mcmd3bGtTY2hUNlJWeENraERhbE14M0pXemFPWlk4Q1ZSZm9adXBmWQ?oc=5",
+     "ts": "2026-12-06T06:04:06Z",
+     "summary": ""
+    }
+   ],
+   "tags": [],
+   "score": 40,
+   "level": "PROBABLE",
+   "alerted": "",
+   "status": "new"
+  },
+  {
    "id": "744089b71289",
    "title": "GTA VI dethroned as ‘Best Game of All Time’ by another November release, a 28-year-old Nintendo classic",
    "first_seen": "2026-12-06T06:01:06Z",
@@ -105007,11 +105059,11 @@
  ],
  "meta": {
   "started": "2026-10-14T06:27:48Z",
-  "last_run": "2026-12-06T06:01:06Z",
+  "last_run": "2026-12-06T06:10:43Z",
   "last_log": [
-   "rockstar_site: 0/3",
-   "gnews_en: 96/100",
-   "gnews_ru: 90/100",
+   "rockstar_site: 0/4",
+   "gnews_en: 97/100",
+   "gnews_ru: 89/100",
    "gamesbeat: 0/10",
    "vgc: 7/10",
    "insider_gaming: 4/10",
