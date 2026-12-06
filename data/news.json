@@ -1,6 +1,69 @@
 {
  "stories": [
   {
+   "id": "c5ed3196017a",
+   "title": "Моддер вернул в GTA VI вырезанную механику в духе The Last of Us Part II",
+   "first_seen": "2026-12-06T03:01:08Z",
+   "updated": "2026-12-06T03:01:08Z",
+   "items": [
+    {
+     "id": "c5ed3196017a",
+     "src": "gnews_ru",
+     "src_name": "Google News RU",
+     "outlet": "iXBT.games",
+     "group": "media_ru",
+     "weight": 45,
+     "alert": true,
+     "title": "Моддер вернул в GTA VI вырезанную механику в духе The Last of Us Part II",
+     "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPT3AzWmd2NnRNWC1EUFRMRkdETXBRVHFBQjRLdHJZVXFRLVR3c2tlWVRzS3FsMEVxR1FlelVZTURqSDRmbzJncFdVel9NWEUzWFhvVEtEajlzbDJhQng2YzB0WjlFTW8wMWV5XzBDSFlMeDdwQ1FWaHJhSWkwdlA0N2h0Y2cwUUZmbU1GQ1ZjNE9FSlMyS29NcHh5TmRRcW9wb3RwdnJOWC1xN1NEUlhwXzFyRdIBuAFBVV95cUxNa2EzUVRJMFJXQ2pTNmkzSUJfSnRHM3NHMlU0ZmRROWIyU2pYWmZidWZ4Qi1rWU9yYzVTbDYzM2g2QTBfMlBfRWZ0Zm1fR1dJLXlVSDJ0aUdhbERxdS04UG8zeWNreFZLdEltUjZfN01xUW1xeDJTbjd3WGQyd0FSMHZFNzU2WFFZd2doSnd0NXEyVDlvSkZXaU9VREpQV21FWHlHN2dEdEtyYS1STjYzbGd6V05hNjY4?oc=5",
+     "ts": "2026-12-06T00:56:00Z",
+     "summary": ""
+    }
+   ],
+   "tags": [],
+   "score": 45,
+   "level": "PROBABLE",
+   "alerted": "",
+   "status": "new"
+  },
+  {
+   "id": "790708892a6a",
+   "title": "'GTA 6' Chapter 4 Is Still Unfinished for Most Tracked Players",
+   "first_seen": "2026-12-06T03:01:08Z",
+   "updated": "2026-12-06T03:01:08Z",
+   "items": [
+    {
+     "id": "790708892a6a",
+     "src": "gnews_en",
+     "src_name": "Google News EN",
+     "outlet": "Forbes",
+     "group": "media",
+     "weight": 60,
+     "alert": true,
+     "title": "'GTA 6' Chapter 4 Is Still Unfinished for Most Tracked Players",
+     "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxOUkVLT3dhYXlWczJtQXlWanR5RHBwSzZmWnBVRzhIWWNfT3EzZmF1aHpweXNYUy0ydk5zUjlKUUlpUHJfcHVYMWdrdHNlYXNzcHFoSVR0bFVGQmdGSVBIejItclFSalprZlRTcXE5RElTSy1BLS1hblZYVS1jRUFlMmpNbXJWbjJFT0Naay1ibW44aVpyOU5OeHdYY0RkWnFDRXZuR2U1LTFzZU8ySHJuTVl1UWhoQWEtd2ppRlBjWVNYSlFTSmdGSnlTMW11RC01ZWZYZFJDdFJwa3JzSHZ0Uk41YmhRcDdzdEk1alhKTWRTQ3p3WElaVA?oc=5",
+     "ts": "2026-12-06T02:57:37Z",
+     "summary": ""
+    }
+   ],
+   "tags": [],
+   "score": 60,
+   "level": "PROBABLE",
+   "alerted": "yellow",
+   "status": "new",
+   "ai": {
+    "title_ru": "Глава 4 в GTA 6 всё ещё не пройдена у большинства",
+    "summary": "По данным Forbes, четвёртая глава сюжетной кампании GTA 6 всё ещё не завершена у большинства отслеживаемых игроков. Речь о статистике прохождения, а не о блокировке контента.",
+    "idea": "Короткая нарезка эмоций: «я ещё в главе 4» — и вопрос зрителю, где он застрял. Это цепляет, потому что показывает реальный темп аудитории и провоцирует сравнение в комментариях.",
+    "hook": "Ты тоже застрял в главе 4 GTA 6? Ты не один.",
+    "stars": 3,
+    "scale": 5,
+    "model": "GigaChat-3-Ultra",
+    "at": "2026-12-06T03:01:14Z"
+   },
+   "msg_id": 3068
+  },
+  {
    "id": "5202e3971c56",
    "title": "“Fake News?”: Cops Credit Grand Theft Auto VI for Cutting a City’s Crime in Half",
    "first_seen": "2026-12-06T02:40:43Z",
@@ -105223,121 +105286,15 @@
    "level": "PROBABLE",
    "alerted": "",
    "status": "new"
-  },
-  {
-   "id": "ca5ca03a10db",
-   "title": "New GTA 6 money glitch earns you $1M in less than 5 minutes, but Rockstar will probably fix it ASAP",
-   "first_seen": "2026-11-28T18:40:46Z",
-   "updated": "2026-11-29T03:01:10Z",
-   "items": [
-    {
-     "id": "ca5ca03a10db",
-     "src": "gnews_en",
-     "src_name": "Google News EN",
-     "outlet": "PC Gamer",
-     "group": "media",
-     "weight": 65,
-     "alert": true,
-     "title": "New GTA 6 money glitch earns you $1M in less than 5 minutes, but Rockstar will probably fix it ASAP",
-     "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNMDYydnc1bzFuLWR0Ujg1WWp5bkR1Sk4zRTJ2dC1rWGZWeGVYdXhvdGdTTHM4YlJGa1VwMGt5NERJRE44ZmRVbzFQVE5VMXBGSUNzR1NHTlFrMmJ3cmlGR0YyRGRZNERqOFJZbXpHMnF3bXF2QXR1Mms2bE92eDBWcVNsRDU0WTItV3NkZ3dLQ01zdw?oc=5",
-     "ts": "2026-11-28T18:29:10Z",
-     "summary": ""
-    },
-    {
-     "id": "7e69f3183fff",
-     "src": "gnews_en",
-     "src_name": "Google News EN",
-     "outlet": "PC Gamer",
-     "group": "media",
-     "weight": 65,
-     "alert": true,
-     "title": "GTA 6 money glitch earns you $1M in 5 minutes, but it's so easy it'll probably be fixed soon",
-     "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQeUhYeTVKeUcyS1RDWV9EQ1pIVGVNWGNmVzZYNkd0ZVJOOGU3ZUdhZERyWEhBMGNmZEU3WDlVVFk0a0l0MF9sUXFXS285MExRR3RFNGduVW40UUVLU2MxOFUyY09pQXB0QXRNNXo4WG4wM2FEd0tkOWM3cVYwNWkydl8zZnoxNUpnLWxnWHl3?oc=5",
-     "ts": "2026-11-28T18:29:10Z",
-     "summary": ""
-    },
-    {
-     "id": "f2ead8505543",
-     "src": "gnews_en",
-     "src_name": "Google News EN",
-     "outlet": "Cosmic Book News",
-     "group": "media",
-     "weight": 50,
-     "alert": true,
-     "title": "GTA 6 Money Glitch Lets Players Make $1.5 Million In 5 Minutes",
-     "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9IV0ZvYXJsWFlfdVNKbFB6ZldnaTE0cmNqTGYwM29Jd0k5WHBIRkU5bTQ1dUlaZ2lJMUVQR2lpS3NadjZzX3daaXd4dm50NEl4UDVRSQ?oc=5",
-     "ts": "2026-11-29T02:36:26Z",
-     "summary": ""
-    }
-   ],
-   "tags": [
-    "цена/издания"
-   ],
-   "score": 88,
-   "level": "PROBABLE",
-   "alerted": "dup",
-   "status": "new"
-  },
-  {
-   "id": "d56658fe87d9",
-   "title": "Как угнать Benefactor Schafter V12 в миссии Рауля «Услуги шофёра» в ГТА 6",
-   "first_seen": "2026-11-29T03:01:10Z",
-   "updated": "2026-11-29T03:01:10Z",
-   "items": [
-    {
-     "id": "d56658fe87d9",
-     "src": "gnews_ru",
-     "src_name": "Google News RU",
-     "outlet": "Escorenews.com",
-     "group": "media_ru",
-     "weight": 40,
-     "alert": true,
-     "title": "Как угнать Benefactor Schafter V12 в миссии Рауля «Услуги шофёра» в ГТА 6",
-     "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQVkRfR1J2bFBYOHh0ek56SFhwRTMtQXRMRkhKbzRuMjQwNFh0QlhvMXFnSGFCYU9OVFZDTkZNQXJnUGpWVG04Ym1wam5jU0NRazVuQ2hDTnk0Skp5TUw1VlpNbUkxNEtLeEZGV19MNk03TTBTaWpNVnM3NjlMN2twdHlrM1VLcU1RSzVtTHRmLUhYZl9DbzlNa1JUZ0RYVjZ1aXBRaHU5c2wtMEZ2RlpGNzZn?oc=5",
-     "ts": "2026-11-28T18:12:00Z",
-     "summary": ""
-    }
-   ],
-   "tags": [],
-   "score": 40,
-   "level": "PROBABLE",
-   "alerted": "",
-   "status": "new"
-  },
-  {
-   "id": "c4c34b4c7acc",
-   "title": "Lucia Loses Her Pants In Second GTA 6 Wardrobe Glitch",
-   "first_seen": "2026-11-29T03:01:10Z",
-   "updated": "2026-11-29T03:01:10Z",
-   "items": [
-    {
-     "id": "c4c34b4c7acc",
-     "src": "gnews_en",
-     "src_name": "Google News EN",
-     "outlet": "Cosmic Book News",
-     "group": "media",
-     "weight": 50,
-     "alert": true,
-     "title": "Lucia Loses Her Pants In Second GTA 6 Wardrobe Glitch",
-     "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5lbDVMU2JEQURFeU80Z1ZoczJNZy0xWER6enB1SnJkZ0IzRVRaeXlJV2wzNG5fcG1jUUxRd0dVZ3NwQUxsWHZIWVFDYjRDb2lFbGY4dzkyQzl2T0xW?oc=5",
-     "ts": "2026-11-29T02:39:52Z",
-     "summary": ""
-    }
-   ],
-   "tags": [],
-   "score": 50,
-   "level": "PROBABLE",
-   "alerted": "",
-   "status": "new"
   }
  ],
  "meta": {
   "started": "2026-10-14T06:27:48Z",
-  "last_run": "2026-12-06T02:50:53Z",
+  "last_run": "2026-12-06T03:01:15Z",
   "last_log": [
    "rockstar_site: 0/3",
-   "gnews_en: 98/100",
-   "gnews_ru: 94/100",
+   "gnews_en: 97/100",
+   "gnews_ru: 92/100",
    "gamesbeat: 0/10",
    "vgc: 7/10",
    "insider_gaming: 4/10",
