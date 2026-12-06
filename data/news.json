@@ -1,6 +1,32 @@
 {
  "stories": [
   {
+   "id": "7e297112c183",
+   "title": "GTA 6 Mission: Tourist Trap",
+   "first_seen": "2026-12-06T06:50:45Z",
+   "updated": "2026-12-06T06:50:45Z",
+   "items": [
+    {
+     "id": "7e297112c183",
+     "src": "gnews_en",
+     "src_name": "Google News EN",
+     "outlet": "DualShockers",
+     "group": "media",
+     "weight": 50,
+     "alert": true,
+     "title": "GTA 6 Mission: Tourist Trap",
+     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFByVGRzQW53YTVWV3l5cjh2MkdNY1FnZmVaSGN4bkIzZzFUcURGY3VZVUFjOUFPdFl4Yk1mMzZZdEduSXNWZlhkSmtFTWQxWXdyVklCVU12anNIZl8wdEs0NnloZnVHa0U?oc=5",
+     "ts": "2026-12-06T06:41:24Z",
+     "summary": ""
+    }
+   ],
+   "tags": [],
+   "score": 50,
+   "level": "PROBABLE",
+   "alerted": "",
+   "status": "new"
+  },
+  {
    "id": "50d9170fe2b8",
    "title": "Taiwan flag in GTA VI stirs Chinese debate, Thai gamers poke fun",
    "first_seen": "2026-12-06T06:30:58Z",
@@ -105247,11 +105273,11 @@
  ],
  "meta": {
   "started": "2026-10-14T06:27:48Z",
-  "last_run": "2026-12-06T06:40:52Z",
+  "last_run": "2026-12-06T06:50:45Z",
   "last_log": [
    "rockstar_site: 0/3",
    "gnews_en: 98/100",
-   "gnews_ru: 85/100",
+   "gnews_ru: 86/100",
    "gamesbeat: 0/10",
    "vgc: 7/10",
    "insider_gaming: 4/10",
