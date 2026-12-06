@@ -1,6 +1,45 @@
 {
  "stories": [
   {
+   "id": "85c562c45163",
+   "title": "GTA 6 - Hornet Growler Unique Street Racer Car Location",
+   "first_seen": "2026-12-06T22:40:47Z",
+   "updated": "2026-12-06T22:50:49Z",
+   "items": [
+    {
+     "id": "85c562c45163",
+     "src": "gnews_en",
+     "src_name": "Google News EN",
+     "outlet": "YouTube",
+     "group": "media",
+     "weight": 50,
+     "alert": true,
+     "title": "GTA 6 - Hornet Growler Unique Street Racer Car Location",
+     "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE9ybXdzN1RkMFFFNkhSWXFJTVZ3WGN0Yi1YRVF6ZzRJaEdkR3E5bl9nLVZoV1hZM2ZDSlZNNEhqNnlXdw?oc=5",
+     "ts": "2026-12-06T17:30:34Z",
+     "summary": ""
+    },
+    {
+     "id": "624218caedbf",
+     "src": "gnews_en",
+     "src_name": "Google News EN",
+     "outlet": "YouTube",
+     "group": "media",
+     "weight": 50,
+     "alert": true,
+     "title": "GTA 6 - Lagoon Schafter Unique Street Racer Car Location",
+     "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE1yY3ViSTJHdmpSNjU3ejNaS2loX0xSQTU1MjBlZGZhNXF0UVlCc05USTBZVGpMc2VIVTdOU0tDZzdJZw?oc=5",
+     "ts": "2026-12-06T17:00:09Z",
+     "summary": ""
+    }
+   ],
+   "tags": [],
+   "score": 50,
+   "level": "PROBABLE",
+   "alerted": "",
+   "status": "new"
+  },
+  {
    "id": "1243b875b39d",
    "title": "The Walking Dead Star Confirms Surprise GTA 6 Role",
    "first_seen": "2026-12-06T15:50:47Z",
@@ -39,32 +78,6 @@
    "score": 73,
    "level": "PROBABLE",
    "alerted": "dup",
-   "status": "new"
-  },
-  {
-   "id": "85c562c45163",
-   "title": "GTA 6 - Hornet Growler Unique Street Racer Car Location",
-   "first_seen": "2026-12-06T22:40:47Z",
-   "updated": "2026-12-06T22:40:47Z",
-   "items": [
-    {
-     "id": "85c562c45163",
-     "src": "gnews_en",
-     "src_name": "Google News EN",
-     "outlet": "YouTube",
-     "group": "media",
-     "weight": 50,
-     "alert": true,
-     "title": "GTA 6 - Hornet Growler Unique Street Racer Car Location",
-     "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE9ybXdzN1RkMFFFNkhSWXFJTVZ3WGN0Yi1YRVF6ZzRJaEdkR3E5bl9nLVZoV1hZM2ZDSlZNNEhqNnlXdw?oc=5",
-     "ts": "2026-12-06T17:30:34Z",
-     "summary": ""
-    }
-   ],
-   "tags": [],
-   "score": 50,
-   "level": "PROBABLE",
-   "alerted": "",
    "status": "new"
   },
   {
@@ -104024,7 +104037,7 @@
  ],
  "meta": {
   "started": "2026-10-14T06:27:48Z",
-  "last_run": "2026-12-06T22:40:47Z",
+  "last_run": "2026-12-06T22:50:49Z",
   "last_log": [
    "rockstar_site: 0/2",
    "gnews_en: 98/100",
