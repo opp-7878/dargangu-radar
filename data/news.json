@@ -1,6 +1,45 @@
 {
  "stories": [
   {
+   "id": "3be561205ee3",
+   "title": "GTA 6 Dev Reveals His Favorite Mission Types in the Game",
+   "first_seen": "2026-12-06T08:30:59Z",
+   "updated": "2026-12-06T08:30:59Z",
+   "items": [
+    {
+     "id": "3be561205ee3",
+     "src": "gnews_en",
+     "src_name": "Google News EN",
+     "outlet": "OpenCritic",
+     "group": "media",
+     "weight": 50,
+     "alert": true,
+     "title": "GTA 6 Dev Reveals His Favorite Mission Types in the Game",
+     "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPY0xLb2ZBYUhPN09jOHlrd2NMN2RQSnVnWnozZHF5QzRaZGJ6bW5oeXdDTGVPYWVwMWlOMEl0a2Y4bkhhcTRJTVhaLUt2cjdiSm1hU0JJRWl4Qjc3dkZzWnFQY05GS3N6MURWeW9wZHZLem1pRDdWTDA0dU9oYUlGQmhJclJuTW5rLVkyNEduV1hfWU1D?oc=5",
+     "ts": "2026-12-06T08:20:10Z",
+     "summary": ""
+    }
+   ],
+   "tags": [
+    "анонс"
+   ],
+   "score": 65,
+   "level": "PROBABLE",
+   "alerted": "yellow",
+   "status": "new",
+   "ai": {
+    "title_ru": "Разработчик GTA 6 назвал любимые типы миссий в игре",
+    "summary": "Разработчик GTA 6 рассказал изданию OpenCritic о своих любимых типах миссий в игре, не уточняя детали. Rockstar это пока не подтверждала официально.",
+    "idea": "Короткий топ любимых типов миссий от разработчика с кадрами из трейлера — зрителям интересно, что их ждёт в заданиях.",
+    "hook": "Разработчик GTA 6 раскрыл любимые типы миссий — вот что нас ждёт.",
+    "stars": 3,
+    "scale": 5,
+    "model": "GigaChat-3-Ultra",
+    "at": "2026-12-06T08:31:03Z"
+   },
+   "msg_id": 3076
+  },
+  {
    "id": "2da39924d185",
    "title": "GTA 6: второстепенные персонажи обрели настоящую глубину",
    "first_seen": "2026-12-06T08:20:50Z",
@@ -105058,37 +105097,11 @@
    "level": "PROBABLE",
    "alerted": "",
    "status": "new"
-  },
-  {
-   "id": "83da185c6af6",
-   "title": "Фанаты GTA 6 создали руководство по стилю",
-   "first_seen": "2026-11-29T08:30:58Z",
-   "updated": "2026-11-29T08:30:58Z",
-   "items": [
-    {
-     "id": "83da185c6af6",
-     "src": "gnews_ru",
-     "src_name": "Google News RU",
-     "outlet": "Igromania.ru",
-     "group": "media_ru",
-     "weight": 40,
-     "alert": true,
-     "title": "Фанаты GTA 6 создали руководство по стилю",
-     "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxObDZsUDIwR21yaXlyNFlkZUhvdXFLNjh5eHZvcGtyaTZ0Z0YtNG1NZ1VKMGd1dFVYeGF3c1hQVDhuNXlSNEFCLTdWSG54ZUhvd2VqOWxhNl9ZbEt0aERhaWpKRTdTS1I0UWIzWGdFWGFiaGFNY2tUUW5iTE9Ld2w4RlFFR3hra3doay1ET2tnRUNUS2c4WW1zNU9TeW1YZUF3V2RMNEFSQ3c4WEROakNmcmhxeWc1WnNlOXh4SEltLWRVRlN6d1E?oc=5",
-     "ts": "2026-11-29T08:20:46Z",
-     "summary": ""
-    }
-   ],
-   "tags": [],
-   "score": 40,
-   "level": "PROBABLE",
-   "alerted": "",
-   "status": "new"
   }
  ],
  "meta": {
   "started": "2026-10-14T06:27:48Z",
-  "last_run": "2026-12-06T08:20:50Z",
+  "last_run": "2026-12-06T08:31:04Z",
   "last_log": [
    "rockstar_site: 0/2",
    "gnews_en: 98/100",
