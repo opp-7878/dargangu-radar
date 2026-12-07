@@ -1,6 +1,43 @@
 {
  "stories": [
   {
+   "id": "d40d63604efc",
+   "title": "GTA 6 Fans Want to See Hotels, Changes to Hair and Makeup, and Other Quality of Life Upgrades",
+   "first_seen": "2026-12-07T23:31:04Z",
+   "updated": "2026-12-07T23:31:04Z",
+   "items": [
+    {
+     "id": "d40d63604efc",
+     "src": "gnews_en",
+     "src_name": "Google News EN",
+     "outlet": "IGN",
+     "group": "media",
+     "weight": 70,
+     "alert": true,
+     "title": "GTA 6 Fans Want to See Hotels, Changes to Hair and Makeup, and Other Quality of Life Upgrades",
+     "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNejJrZ1g0M3paeU5nRHJXWkY5UDdaeDBjY3pUUUhNa2Q5YkZVSVF2aklSVDQtam92TktYUEJGY1VpTENnN1F1YVBHcGR2QWloekUwRXhSMFFDZHVhVXJmSGtDVXpiTDZDX19samZYTDYyaS1ZdC1Sd3lJOFcwOVZueURPRTZxTl96MnpzejhaRVhJN1JsNXp1eTlZT3BtX1Y3akU3QndocF9EN1ZaRVhSUy1qbw?oc=5",
+     "ts": "2026-12-07T23:18:47Z",
+     "summary": ""
+    }
+   ],
+   "tags": [],
+   "score": 70,
+   "level": "PROBABLE",
+   "alerted": "yellow",
+   "status": "new",
+   "ai": {
+    "title_ru": "Чего фанаты ждут в GTA 6: отели, причёски и удобства",
+    "summary": "По данным IGN, фанаты GTA 6 хотят видеть в игре отели, расширенные настройки волос и макияжа, а также другие улучшения качества жизни. Это пожелания сообщества, которые обсуждаются после показов геймплея.",
+    "idea": "Короткий разбор топ-3 пожеланий фанатов с примерами из GTA 5 и RDR2. Зрителю интересно, что реально появится в релизе.",
+    "hook": "Фанаты GTA 6 составили вишлист: отели, причёски и удобные мелочи.",
+    "stars": 3,
+    "scale": 5,
+    "model": "GigaChat-3-Ultra",
+    "at": "2026-12-07T23:31:07Z"
+   },
+   "msg_id": 3159
+  },
+  {
    "id": "5343ede4eb00",
    "title": "Rockstar donates \"unique body\" of GTA 6 development archive to National Library of France",
    "first_seen": "2026-12-07T09:40:48Z",
@@ -96485,379 +96522,13 @@
    "level": "PROBABLE",
    "alerted": "",
    "status": "new"
-  },
-  {
-   "id": "40d0d3c5472b",
-   "title": "Grand Theft Auto VI: America in a cracked mirror",
-   "first_seen": "2026-11-30T20:20:50Z",
-   "updated": "2026-11-30T23:31:02Z",
-   "items": [
-    {
-     "id": "40d0d3c5472b",
-     "src": "gnews_en",
-     "src_name": "Google News EN",
-     "outlet": "The Week",
-     "group": "media",
-     "weight": 50,
-     "alert": true,
-     "title": "Grand Theft Auto VI: America in a cracked mirror",
-     "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNSWtnRG9HV2czMWs5ZTBXaEdacy05VWVFd25IV1dsZzFLLVN2Vk96ZGV6cy1mdzUzVmFsaEx4dktEYjNPRG90RU5EWnlsUHRqVlBvMVpLWkhXSEYzTUJzVlUyX0FzUXB2ZnZGbUROMV9KVWxIRlhBWUNsaDJwSW50N01VM2FnMnhpbkI2REtiQQ?oc=5",
-     "ts": "2026-11-30T20:08:03Z",
-     "summary": ""
-    },
-    {
-     "id": "e06a9e0b003d",
-     "src": "gnews_en",
-     "src_name": "Google News EN",
-     "outlet": "The Week",
-     "group": "media",
-     "weight": 50,
-     "alert": true,
-     "title": "Grand Theft Auto VI: America in a cracked mirror",
-     "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOMUVyNDZvSjRQNzVtWk1iWTJsUkVwZS1XN1dCQkYyeWx2Z1BaMzNKam1Eb0xZdTVPa3JkNDZIejhOS3l1a1dweHBUclJtd3dvX3FXNlV6Um5tWWtpeWZJQVplQjB3cktHbElGNWFRVnNFcmxBQXJIM3B2V1J2cWVyQnVBTnNnTGV3N1BHRzFIdXJvTEk?oc=5",
-     "ts": "2026-11-30T20:08:03Z",
-     "summary": ""
-    },
-    {
-     "id": "563458f9de6d",
-     "src": "gnews_en",
-     "src_name": "Google News EN",
-     "outlet": "Yahoo Tech",
-     "group": "media",
-     "weight": 50,
-     "alert": true,
-     "title": "Grand Theft Auto VI: America in a cracked mirror",
-     "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNQVdHODRtX0hyMFZZUVl2VDYzUXYxVW9fYUVYQW9kVTFUczJBYkVQMEdEcHQwNmhFTHRmR2cyUW1BRHJOdUtITUNvUmt1VkVkU01UYk0teFBiZ0NZYmUyWXRkTnRBdnRpVFNNcUhJNk1fejlqSzI4OHA4eVVRdjZMMmtzWjNCcXN2?oc=5",
-     "ts": "2026-11-30T20:08:03Z",
-     "summary": ""
-    }
-   ],
-   "tags": [],
-   "score": 58,
-   "level": "PROBABLE",
-   "alerted": "late",
-   "status": "new"
-  },
-  {
-   "id": "32a35ced26d0",
-   "title": "Утечка секретных инструментов Microsoft упростит перенос GTA VI на ПК – слух",
-   "first_seen": "2026-11-30T04:50:50Z",
-   "updated": "2026-11-30T23:31:02Z",
-   "items": [
-    {
-     "id": "32a35ced26d0",
-     "src": "gnews_ru",
-     "src_name": "Google News RU",
-     "outlet": "iXBT.games",
-     "group": "media_ru",
-     "weight": 45,
-     "alert": true,
-     "title": "Утечка секретных инструментов Microsoft упростит перенос GTA VI на ПК – слух",
-     "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNdEY4UEJnNXp1OGx2bjVNSTVuZU9wMGhXM00xX3hhYTQtQzNWSUdITUNZTEZjNjNHZHdIcFhpTGtfcThhT21jNWdmSWkwQ1hVU2JCbDJpUnlLUlBCTnhaNXJuVi1kV1V0bC1WNFJHX3FLcFpkaVM5TlRMNUFhS2lmOG5rOXpKZzRYU2ljamRWYnZGbEVxd3o4N2FVRWZfY0JEekZha1lLN1BCSjRxcW8zSjc4V1PSAboBQVVfeXFMUGNSSnpqOFpNMEhCSFl1VU1TQi1oVGN1OE1taE51dE9FSGxTMVViUHJjZTAwMUd6SndFX3VIeTNpNzNtZzNCc1ZJU0dQbldqdDM3SVJZV3ltNnRidlZhbzJuZ1JwVUlXOGRSZXJlN2tqZzRmWWdBOGpHYU5XNUNBbVBOaWF6TmpsVkZ4bDg4MHZjdHFEZHVZdU9neXFyNzFPRzY0STZEMFE0WFA4Zkp3dkZNTTJvSWNjQURB?oc=5",
-     "ts": "2026-11-30T04:41:00Z",
-     "summary": ""
-    },
-    {
-     "id": "40cd76366ab6",
-     "src": "gnews_ru",
-     "src_name": "Google News RU",
-     "outlet": "iXBT.games",
-     "group": "media_ru",
-     "weight": 45,
-     "alert": true,
-     "title": "Leak of secret Microsoft tools will simplify porting GTA VI to PC – rumor",
-     "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQbkVIWGttcmFCSUlMdUlYVmVIT254T01oMlFTeG1OMGhPaHp3YVZSbFBPNzRsWnpJWXR4RUkyd0N2RFVUVDNrWWpNRS0xV3pOS3k5eEFZQnRWY3JjbXNiYUdHQ3g2MmxQRno4Z0RfM3J5V2NVaHJMVGhCcWR5ZVJpX2tUdmNKZVR0dFdBQ21JbzdmRUloeFUtYTJOZGJ3WDdTYzVvdFJmQk5wVVlWa0tyNlJPUE4xWWhP0gG-AUFVX3lxTFBlVDcyLUROTXpJUm82bGw4LXFOV2c1Yy00a2pFTURBX2IzOWZyRHpSLW9DZElrMHlMV0J1ZUZHX0Z1YnBKV0NMWW5PbWZicDlUbHFqSkpCUVIwMFBpTFdsYkNERWxqY01ZNS1EcTBIYWhlTXVveFNHbDJta3RvNVRvdXVGdnNvdE54WHpDUl9yd0dyc1d1VzBUQnBFTHROZWF4NFJvUkoxbXZaUk1rUV9lc2RNVnpGZ0REQVN5SXc?oc=5",
-     "ts": "2026-11-30T04:41:00Z",
-     "summary": ""
-    },
-    {
-     "id": "b3c7ff984446",
-     "src": "gnews_ru",
-     "src_name": "Google News RU",
-     "outlet": "superg.ru",
-     "group": "media_ru",
-     "weight": 40,
-     "alert": true,
-     "title": "Фанаты GTA 6 нашли лазейку для запуска игры на ПК: в Сеть утекли инструменты Microsoft",
-     "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPdmpjanhaZmJBbEphLW9qTHhuaUl3QkFsSXZBcmhtRmpEclV2NTJqYVprbzY4eTl3b3RXMkJoa0R4OGNqTEpvS3R3Q2tPOElLNEl4STdfQ2JPZkNBdHBNWldqZ21aeFZpS1FnS1ctTXVPa2JtSkhxbm5NbjFCX1BrQUlndWlqbEtCa29kOGV5aW9iRlZQWVM5Mzd5U2daOEI2MWQ5dUZ3Y0w?oc=5",
-     "ts": "2026-11-30T16:24:00Z",
-     "summary": ""
-    }
-   ],
-   "tags": [
-    "ПК",
-    "дата/перенос",
-    "слив"
-   ],
-   "score": 68,
-   "level": "SPECULATION",
-   "alerted": "dup",
-   "status": "new"
-  },
-  {
-   "id": "2dff84c8957f",
-   "title": "GTA 6: полное прохождение задания Clean Getaway",
-   "first_seen": "2026-11-30T23:31:02Z",
-   "updated": "2026-11-30T23:31:02Z",
-   "items": [
-    {
-     "id": "2dff84c8957f",
-     "src": "gnews_ru",
-     "src_name": "Google News RU",
-     "outlet": "games.gg",
-     "group": "media_ru",
-     "weight": 40,
-     "alert": true,
-     "title": "GTA 6: полное прохождение задания Clean Getaway",
-     "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQVEhWUlNiUG42YWdOUms2S09vcE16TldHMXNGekZFS1A0Nm1XUGRVNUhsYllFTlJDakFUUXVPempGSUZKcnB5N2dGV2ZuaW96NE45d3RHSG42MUFfN1BuOXBnSkM2RTRtNUtWRExQa2M0NXdwTFdtbzlxclNEWnZ5UkV6dHZ0TVA2UnNtYmpqNWpiclNpTkptNmYwYlJGVlE2ZURiUzk3WFVTUFVzT0NXSERBR1hlUFN5SWlWWXViTWpwVG1EQUltd3JQSTR0eU0?oc=5",
-     "ts": "2026-11-30T22:55:50Z",
-     "summary": ""
-    }
-   ],
-   "tags": [],
-   "score": 40,
-   "level": "PROBABLE",
-   "alerted": "",
-   "status": "new"
-  },
-  {
-   "id": "2960ce282e1f",
-   "title": "'Grand Theft Auto VI' lives up to every bit of hype",
-   "first_seen": "2026-11-30T23:31:02Z",
-   "updated": "2026-11-30T23:31:02Z",
-   "items": [
-    {
-     "id": "2960ce282e1f",
-     "src": "gnews_en",
-     "src_name": "Google News EN",
-     "outlet": "The Daily Targum",
-     "group": "media",
-     "weight": 50,
-     "alert": true,
-     "title": "'Grand Theft Auto VI' lives up to every bit of hype",
-     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOVG5MRjRtYU1ybnB4M2R6ekNsU2FUOTlmYjgzaDBHLTFMc1FtQ25RbW9vTmU1bnlBTlNxbHlqcnJQU3ZkcjdjM2w0NXhqZUNLUGs0U0JUM0lyREY5VmJEWXRYSlU0SkJ3MXk3RGZpMHZ1VlZxeTlsLTZKWlNJYkJkbmdJa0ZRZ091enlGalVQbUtMYmRDb2FoYkd3?oc=5",
-     "ts": "2026-11-30T23:25:01Z",
-     "summary": ""
-    }
-   ],
-   "tags": [],
-   "score": 50,
-   "level": "PROBABLE",
-   "alerted": "",
-   "status": "new"
-  },
-  {
-   "id": "689e87460c06",
-   "title": "GTA 6: Saw Trap Easter Egg – How to Escape and Get a Secret Sniper Rifle",
-   "first_seen": "2026-11-30T20:20:50Z",
-   "updated": "2026-11-30T23:20:48Z",
-   "items": [
-    {
-     "id": "689e87460c06",
-     "src": "gnews_en",
-     "src_name": "Google News EN",
-     "outlet": "IGN",
-     "group": "media",
-     "weight": 70,
-     "alert": true,
-     "title": "GTA 6: Saw Trap Easter Egg – How to Escape and Get a Secret Sniper Rifle",
-     "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOT295Z18weHhHZE44eDlZcHVKUFgxZ1VTUVVIRV9yNjJhUU1sRUdaUHAyVnJsblZGQ0dPaW1jTzd3NjhoOFpBZmJCQzRmOFdiYmhDMWhlLUFvYThUV2RXdGtxVzFxQk5MbW9sNFE4MWZuOU81SEFMUzJGS3V6dFRXVDRWNjM2c25QZm5oTnNNemhtRFVKNzBtdE9aSEc?oc=5",
-     "ts": "2026-11-30T19:52:03Z",
-     "summary": ""
-    },
-    {
-     "id": "192b339c00a7",
-     "src": "gnews_en",
-     "src_name": "Google News EN",
-     "outlet": "Polygon.com",
-     "group": "media",
-     "weight": 50,
-     "alert": true,
-     "title": "How to find and escape the Saw trap Easter egg in GTA 6",
-     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9FWGVVSFk5dW5OWlhCZmJnNDREcmxJb3FkMkpGdGFSamxWb3JvTWlnSWc3S1BaRlo4TkMyaTlKOXhibFFmWmZmUU54RzFhZVI0OEEzZ2FFcXJYeFV5ZDY0N2JVOVVic3lmVExXbFRwTWU2UQ?oc=5",
-     "ts": "2026-11-30T22:52:53Z",
-     "summary": ""
-    }
-   ],
-   "tags": [],
-   "score": 78,
-   "level": "PROBABLE",
-   "alerted": "yellow",
-   "status": "new",
-   "ai": {
-    "title_ru": "Ловушка-пила в GTA 6: как выбраться и найти снайперку",
-    "summary": "В GTA 6 нашли пасхалку-ловушку в виде пилы из «Пилы». По данным IGN, из неё можно выбраться и получить секретную снайперскую винтовку.",
-    "idea": "Короткий гайд: как не умереть в ловушке-пиле и забрать секретную снайперку. Зрителю — решение проблемы и лут.",
-    "hook": "Попал в ловушку-пилу в GTA 6? Вот как выжить и забрать снайперку.",
-    "stars": 3,
-    "scale": 5,
-    "model": "GigaChat-3-Ultra",
-    "at": "2026-11-30T20:20:59Z"
-   },
-   "msg_id": 2666
-  },
-  {
-   "id": "522e62546641",
-   "title": "GTA 6: где найти магазин Sarena's Bargain Store на карте",
-   "first_seen": "2026-11-30T23:20:48Z",
-   "updated": "2026-11-30T23:20:48Z",
-   "items": [
-    {
-     "id": "522e62546641",
-     "src": "gnews_ru",
-     "src_name": "Google News RU",
-     "outlet": "games.gg",
-     "group": "media_ru",
-     "weight": 40,
-     "alert": true,
-     "title": "GTA 6: где найти магазин Sarena's Bargain Store на карте",
-     "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxOMmlYT1g3UENEVmxPbzlHbHdDNmtGbnMwTTB0bUVScEZaaVM5NjkxbTJuc0hhbHNfcUtJZVJqWlE0ZmZZdldtM3VhZk12Q29iREJYYWdLS3ROc0xVYVpKRFFQMm5BSnZlS1BjenhZVHpRVnpOUWszaHl1eTlSNnJBNHpXLUxJZWlWMlRYOVpzRUYxcWxzTWFCV3VFUVo1bWlNc0dlRGpXalBTczFEMGV2YVBGSHhXQkhfdHlMVDkybWlJWW1RQURPN0hlSTlmMy1JU1VickVRTkxXNEFGWGppNHZhblM5MlRzbEJpLTJzdDBQWGVwcnNLRlFVOGU?oc=5",
-     "ts": "2026-11-30T23:02:10Z",
-     "summary": ""
-    }
-   ],
-   "tags": [],
-   "score": 40,
-   "level": "PROBABLE",
-   "alerted": "",
-   "status": "new"
-  },
-  {
-   "id": "7787b87ffb27",
-   "title": "Naked suspect yelled about 'GTA VI' after shooting 4 people in east Charlotte, court records say",
-   "first_seen": "2026-11-30T23:20:48Z",
-   "updated": "2026-11-30T23:20:48Z",
-   "items": [
-    {
-     "id": "7787b87ffb27",
-     "src": "gnews_en",
-     "src_name": "Google News EN",
-     "outlet": "WCNC",
-     "group": "media",
-     "weight": 50,
-     "alert": true,
-     "title": "Naked suspect yelled about 'GTA VI' after shooting 4 people in east Charlotte, court records say",
-     "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQN2w3cklVSFhiellfMHZpck1tU2FRSEdaSEtHTXhnUXVIeHI3US1kNGFRT2FZcVg2NDQ4NVY4U0V6YUlYVFpnUTdvQW9zYXM5b1g1SWtldWlDVXVkOU04TVVsWFJZdExVQ2tKdXBlekZWMTA5U2g1RUxIVFVUSEo4bVJjMGtxZlpnWlNwS1doTlZUOVJicTIyWXN2LTVxOENYaEg0VXlLNG5pV2Y2RmZpTWtveTl5VXZ3MmxkTE1USEZtVjFTczRUNWV1azlxRjdNTHgtQ3pYajl1endFdUc4aWgtTjNsWlJJbHk2cQ?oc=5",
-     "ts": "2026-11-30T23:04:00Z",
-     "summary": ""
-    }
-   ],
-   "tags": [],
-   "score": 50,
-   "level": "PROBABLE",
-   "alerted": "",
-   "status": "new"
-  },
-  {
-   "id": "c8afaebebde8",
-   "title": "GTA 6 Took Nearly a Week to Download for One Fan in the Dominican Republic",
-   "first_seen": "2026-11-30T23:20:48Z",
-   "updated": "2026-11-30T23:20:48Z",
-   "items": [
-    {
-     "id": "c8afaebebde8",
-     "src": "gtaboom",
-     "src_name": "GTA Boom",
-     "outlet": "",
-     "group": "fansite",
-     "weight": 45,
-     "alert": true,
-     "title": "GTA 6 Took Nearly a Week to Download for One Fan in the Dominican Republic",
-     "url": "https://www.gtaboom.com/gta-6-took-nearly-a-week-to-download-for-one-fan-in-the-dominican-republic-081b",
-     "ts": "2026-11-30T23:11:09Z",
-     "summary": "@LudusPolitikos says a fan in the Dominican Republic took nearly a week to download GTA 6 on PS5, then posted a clip after he beat the first mission."
-    }
-   ],
-   "tags": [],
-   "score": 45,
-   "level": "PROBABLE",
-   "alerted": "",
-   "status": "new"
-  },
-  {
-   "id": "1b4634602761",
-   "title": "Будущие дополнения GTA 6 расширят одиночный режим и онлайн",
-   "first_seen": "2026-11-30T23:20:48Z",
-   "updated": "2026-11-30T23:20:48Z",
-   "items": [
-    {
-     "id": "1b4634602761",
-     "src": "gnews_ru",
-     "src_name": "Google News RU",
-     "outlet": "GameGPU",
-     "group": "media_ru",
-     "weight": 40,
-     "alert": true,
-     "title": "Будущие дополнения GTA 6 расширят одиночный режим и онлайн",
-     "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQQ1FKZUpBbFBDRng5ZVBmNFk0dllnUUpQY0FJM1NwcDV3X3F4Rld6M2JoTUNXRV91cVdtWUdFbXZlY3BSOHBYSndEQ3BnMTdhcmtCeGFSeWZBVFJScHVBTlpnWDVlVDNjVmtBRkhpenVfNTlHUFlJR0VKTVJfbk83RzNJSEhIS2xPYU8tVGtPVGNIZHZSRDlQYkJtZUg?oc=5",
-     "ts": "2026-11-30T23:16:41Z",
-     "summary": ""
-    }
-   ],
-   "tags": [],
-   "score": 40,
-   "level": "PROBABLE",
-   "alerted": "",
-   "status": "new"
-  },
-  {
-   "id": "bdc527860c2e",
-   "title": "GTA 6 получила новое обновление, что повлияло на акции TTWO, Sony и Microsoft",
-   "first_seen": "2026-11-30T23:20:47Z",
-   "updated": "2026-11-30T23:20:47Z",
-   "items": [
-    {
-     "id": "bdc527860c2e",
-     "src": "gnews_ru",
-     "src_name": "Google News RU",
-     "outlet": "KuCoin",
-     "group": "media_ru",
-     "weight": 40,
-     "alert": true,
-     "title": "GTA 6 получила новое обновление, что повлияло на акции TTWO, Sony и Microsoft",
-     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxORkkyclFpLVVmREQ2WFJNVHB3cTJacU1jakpjU1RqWUE2RVZpUmtFVEtHZmFMY3dzTEhqcWVZbUdRQWhLUDhCdmM5V0dNVjBuNW85VElEYVNHazFmTFNueFBQU2pmeHllU1JyeUtpUF9QWEMtOHV1bmtZMU9xc25ZZ29GeVRsQ3VwR3dYb1JqZFhTanlRYWZOWXZabUNMQQ?oc=5",
-     "ts": "2026-11-30T14:18:04Z",
-     "summary": ""
-    }
-   ],
-   "tags": [],
-   "score": 40,
-   "level": "PROBABLE",
-   "alerted": "",
-   "status": "new"
-  },
-  {
-   "id": "7e362e029f38",
-   "title": "Rockstar Rolls Out its Second GTA 6 Update: Here’s What Changed",
-   "first_seen": "2026-11-30T23:20:47Z",
-   "updated": "2026-11-30T23:20:47Z",
-   "items": [
-    {
-     "id": "7e362e029f38",
-     "src": "gnews_en",
-     "src_name": "Google News EN",
-     "outlet": "Yahoo News Singapore",
-     "group": "media",
-     "weight": 50,
-     "alert": true,
-     "title": "Rockstar Rolls Out its Second GTA 6 Update: Here’s What Changed",
-     "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE03MU5sd3phM2I3YXd2TlljZzdrRW5pZExGYjNjd1Rza0hvSWdMMEFDcTRPVTN0LW4yUHluSVFlOTg1N3VLM0pjcTgxSVNmNVB3VWZtLXVjRkVsbkUtQl9jd29VWGZ6dXlJNU9VR3VXNFdnTkM5bmJj?oc=5",
-     "ts": "2026-11-30T22:00:00Z",
-     "summary": ""
-    }
-   ],
-   "tags": [],
-   "score": 50,
-   "level": "PROBABLE",
-   "alerted": "",
-   "status": "new"
   }
  ],
  "meta": {
   "started": "2026-10-14T06:27:48Z",
-  "last_run": "2026-12-07T23:20:45Z",
+  "last_run": "2026-12-07T23:31:08Z",
   "last_log": [
-   "rockstar_site: 0/1",
+   "rockstar_site: 0/0",
    "gnews_en: 99/100",
    "gnews_ru: 98/100",
    "gamesbeat: 0/10",
