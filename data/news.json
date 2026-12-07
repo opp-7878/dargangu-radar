@@ -1,6 +1,58 @@
 {
  "stories": [
   {
+   "id": "4c33d74d77ab",
+   "title": "Блогера MrBeast обвинили в «мошенничестве» из-за испытания в GTA VI — игроку не хватило 43 секунд до выигрыша в $166 тысяч",
+   "first_seen": "2026-12-06T18:10:45Z",
+   "updated": "2026-12-07T04:40:45Z",
+   "items": [
+    {
+     "id": "4c33d74d77ab",
+     "src": "gnews_ru",
+     "src_name": "Google News RU",
+     "outlet": "VGTimes",
+     "group": "media_ru",
+     "weight": 40,
+     "alert": true,
+     "title": "Зрители раскритиковали MrBeast за челлендж в GTA 6 — блогер в последний момент лишил друга $166 тыс",
+     "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNVVBHU1RHYXpaWUlUZGhkOTZld1llYzJidHlOajd0bVlHTE9PTjl2UlB3TEI5NmE0Q0Q5Uk1WdGdmVjlTMFI2QkROQVNlaC01U2tHYmJOVTdBcDJ5UEJwdnRrSzRJeHpTTFI0aHllVG5YMGpUdFFrbDBhdHVhOWM5aU1zOS1vSzhObkNYdWNVNE5FWjNzRXdVRm1WX3VkbXFaUG1XdDNPRndna0xDVi1UTVBHbmxSMzhGZC1rVFBpekxWYUUybi02aXRhNTdzQWhIQV9LUnJJTQ?oc=5",
+     "ts": "2026-12-06T17:33:58Z",
+     "summary": ""
+    },
+    {
+     "id": "789b84aeba73",
+     "src": "gnews_ru",
+     "src_name": "Google News RU",
+     "outlet": "iXBT.games",
+     "group": "media_ru",
+     "weight": 45,
+     "alert": true,
+     "title": "Блогера MrBeast обвинили в «мошенничестве» из-за испытания в GTA VI — игроку не хватило 43 секунд до выигрыша в $166 тысяч",
+     "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNenp1S0c3bkIxTy1zZ0M5cDI0YnFCRmUzM2RhbDdqZy1jVkJNSTBwd2d6QkZzZElJOVoxTHRpNUoybFJuU21tTkdwNEs2bFlCTEo1c01aWTVCMlNyeHhGZDR2Rk0xc1Y0LVluTTlUSkcxZWE3bC1USkljV1MwSmxJZ09rdHdKT1lZMEZGVUhNUXNZQU8zZVNwSHpsWWFGMFJLVW5kdXBtN25rS05iWlBLQkJXNFZRbGNsV2RPb0luY2tVQnJxazhacEs4WHNhUFBjeEhOLXdlTHF3THVzbGNZR1Zub3BmTnA0ZlpGR253SGjSAfYBQVVfeXFMTXByUnNHM0lkR3BkRjViNjUzX3Z3bzJVMnRnNmZyNVlnUnBlY2Nxcm5FLVluaUdENS1XRmpkaHlyZFJvd1B0R3dMSWllazEtZ29RRVRuaWpqbUxXVGhBRnlhUGREdkpFbFk4SXA4ZUw0NS0zSklpQ3lqajZzSjJKV3BPVG1KMFhuNURlZkJMREhyd3pjemZpZDVTNHlfM0JVMENpUmxRLUNCVG5ITHp2NHBQOWxxZTA0NTItYnIycGZFbklHbUhHekxQZFdfWVdIdzlMclh2ZGZyU0tSR3VseUxJVzdDdDRGUmtReTB5RHhOSmR0UndR?oc=5",
+     "ts": "2026-12-07T02:41:00Z",
+     "summary": ""
+    }
+   ],
+   "tags": [
+    "цена/издания"
+   ],
+   "score": 68,
+   "level": "PROBABLE",
+   "alerted": "yellow",
+   "status": "new",
+   "ai": {
+    "title_ru": "Зрители разнесли MrBeast за челлендж в GTA 6",
+    "summary": "По данным VGTimes, зрители раскритиковали MrBeast за челлендж в GTA 6, в котором он в последний момент лишил друга 166 тысяч долларов. Блогер изменил условия на ходу, что вызвало волну негатива в комментариях.",
+    "idea": "Короткая нарезка реакции чата и комментариев на момент, когда MrBeast меняет правила и друг теряет 166 тысяч. Зрителю интересно увидеть, как из-за одной фразы улетает огромный куш — эмоции и справедливость.",
+    "hook": "166 тысяч долларов исчезли за секунду — зрители в ярости на MrBeast.",
+    "stars": 3,
+    "scale": 5,
+    "model": "GigaChat-3-Ultra",
+    "at": "2026-12-06T18:10:52Z"
+   },
+   "msg_id": 3095
+  },
+  {
    "id": "8dff874c749b",
    "title": "Up to 148 FPS in GTA 6 on PC with RX 9070 XT thanks to FSR 4 and frame generation",
    "first_seen": "2026-12-06T10:10:47Z",
@@ -3963,45 +4015,6 @@
    "level": "PROBABLE",
    "alerted": "late",
    "status": "new"
-  },
-  {
-   "id": "4c33d74d77ab",
-   "title": "Зрители раскритиковали MrBeast за челлендж в GTA 6 — блогер в последний момент лишил друга $166 тыс",
-   "first_seen": "2026-12-06T18:10:45Z",
-   "updated": "2026-12-06T18:10:45Z",
-   "items": [
-    {
-     "id": "4c33d74d77ab",
-     "src": "gnews_ru",
-     "src_name": "Google News RU",
-     "outlet": "VGTimes",
-     "group": "media_ru",
-     "weight": 40,
-     "alert": true,
-     "title": "Зрители раскритиковали MrBeast за челлендж в GTA 6 — блогер в последний момент лишил друга $166 тыс",
-     "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNVVBHU1RHYXpaWUlUZGhkOTZld1llYzJidHlOajd0bVlHTE9PTjl2UlB3TEI5NmE0Q0Q5Uk1WdGdmVjlTMFI2QkROQVNlaC01U2tHYmJOVTdBcDJ5UEJwdnRrSzRJeHpTTFI0aHllVG5YMGpUdFFrbDBhdHVhOWM5aU1zOS1vSzhObkNYdWNVNE5FWjNzRXdVRm1WX3VkbXFaUG1XdDNPRndna0xDVi1UTVBHbmxSMzhGZC1rVFBpekxWYUUybi02aXRhNTdzQWhIQV9LUnJJTQ?oc=5",
-     "ts": "2026-12-06T17:33:58Z",
-     "summary": ""
-    }
-   ],
-   "tags": [
-    "цена/издания"
-   ],
-   "score": 55,
-   "level": "PROBABLE",
-   "alerted": "yellow",
-   "status": "new",
-   "ai": {
-    "title_ru": "Зрители разнесли MrBeast за челлендж в GTA 6",
-    "summary": "По данным VGTimes, зрители раскритиковали MrBeast за челлендж в GTA 6, в котором он в последний момент лишил друга 166 тысяч долларов. Блогер изменил условия на ходу, что вызвало волну негатива в комментариях.",
-    "idea": "Короткая нарезка реакции чата и комментариев на момент, когда MrBeast меняет правила и друг теряет 166 тысяч. Зрителю интересно увидеть, как из-за одной фразы улетает огромный куш — эмоции и справедливость.",
-    "hook": "166 тысяч долларов исчезли за секунду — зрители в ярости на MrBeast.",
-    "stars": 3,
-    "scale": 5,
-    "model": "GigaChat-3-Ultra",
-    "at": "2026-12-06T18:10:52Z"
-   },
-   "msg_id": 3095
   },
   {
    "id": "f836db97be17",
@@ -103360,96 +103373,14 @@
    "level": "PROBABLE",
    "alerted": "",
    "status": "new"
-  },
-  {
-   "id": "5b5ffb926c11",
-   "title": "Protective Custody FULL QUEST GTA 6",
-   "first_seen": "2026-11-30T04:31:01Z",
-   "updated": "2026-11-30T04:31:01Z",
-   "items": [
-    {
-     "id": "5b5ffb926c11",
-     "src": "gnews_en",
-     "src_name": "Google News EN",
-     "outlet": "YouTube",
-     "group": "media",
-     "weight": 50,
-     "alert": true,
-     "title": "Protective Custody FULL QUEST GTA 6",
-     "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE1ZdkpHQmhwd3R3NzN5R2kydzExbTZaaklxeWV2V0tJZ3R4dUs1cG8wdHFyeTZ0Wi1YVTFGOHU3Qkh4Zw?oc=5",
-     "ts": "2026-11-30T01:12:37Z",
-     "summary": ""
-    }
-   ],
-   "tags": [],
-   "score": 50,
-   "level": "PROBABLE",
-   "alerted": "",
-   "status": "new"
-  },
-  {
-   "id": "46d9f37dda64",
-   "title": "Taking Liberties (Hero from GTA 4) QUEST GTA 6",
-   "first_seen": "2026-11-30T04:31:01Z",
-   "updated": "2026-11-30T04:31:01Z",
-   "items": [
-    {
-     "id": "46d9f37dda64",
-     "src": "gnews_en",
-     "src_name": "Google News EN",
-     "outlet": "YouTube",
-     "group": "media",
-     "weight": 50,
-     "alert": true,
-     "title": "Taking Liberties (Hero from GTA 4) QUEST GTA 6",
-     "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE1XUWxxSGFWeEtySVgzVk5LNklyaVlSSEVyNGpuTkJWcE9Pa2Y4dDNQM0tIRGFSLUlQYlF3UzFlbEpQZw?oc=5",
-     "ts": "2026-11-30T01:14:40Z",
-     "summary": ""
-    }
-   ],
-   "tags": [],
-   "score": 50,
-   "level": "PROBABLE",
-   "alerted": "",
-   "status": "new"
-  },
-  {
-   "id": "ba0a536b0317",
-   "title": "Leaked data puts GTA 6 at 43,829,941 weekly PSN accounts",
-   "first_seen": "2026-11-30T04:31:01Z",
-   "updated": "2026-11-30T04:31:01Z",
-   "items": [
-    {
-     "id": "ba0a536b0317",
-     "src": "gnews_en",
-     "src_name": "Google News EN",
-     "outlet": "Mezha.net",
-     "group": "media",
-     "weight": 50,
-     "alert": true,
-     "title": "Leaked data puts GTA 6 at 43,829,941 weekly PSN accounts",
-     "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNSVRCM0NFalZYTGx0Q2ZObk8zT0dTVTZPcU1UNUlkOGxxN2x3QUlscmJMNDR3UWJIRXdLRFd3dG9UQ0hrTGlrRFl4cnp1TFdwa0FuRTRSbmZuX3ZJRGZaVDF6MzZZM2FGcks2VTJnSVgtTU9JdU85VFBHWkNmVGFZdA?oc=5",
-     "ts": "2026-11-30T02:21:27Z",
-     "summary": ""
-    }
-   ],
-   "tags": [
-    "слив"
-   ],
-   "score": 65,
-   "level": "SPECULATION",
-   "alerted": "",
-   "status": "new",
-   "ai_fail": 1,
-   "ai_error": "ValueError: выдуманные числа: 8"
   }
  ],
  "meta": {
   "started": "2026-10-14T06:27:48Z",
-  "last_run": "2026-12-07T04:30:57Z",
+  "last_run": "2026-12-07T04:40:45Z",
   "last_log": [
    "rockstar_site: 0/2",
-   "gnews_en: 97/100",
+   "gnews_en: 98/100",
    "gnews_ru: 92/100",
    "gamesbeat: 0/10",
    "vgc: 10/10",
