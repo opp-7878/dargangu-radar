@@ -1,6 +1,84 @@
 {
  "stories": [
   {
+   "id": "28eccb953854",
+   "title": "GTA VI online scams: fake cloud gaming platforms, malicious downloads, cryptocurrency fraud and data theft",
+   "first_seen": "2026-12-07T23:35:30Z",
+   "updated": "2026-12-07T23:35:30Z",
+   "items": [
+    {
+     "id": "28eccb953854",
+     "src": "gnews_en",
+     "src_name": "Google News EN",
+     "outlet": "KarloBag.eu",
+     "group": "media",
+     "weight": 50,
+     "alert": true,
+     "title": "GTA VI online scams: fake cloud gaming platforms, malicious downloads, cryptocurrency fraud and data theft",
+     "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNNkpwb0hKTXM4WGNzRV9UaVlLQ01CVmNxekNEZG5PWW5iWUhmdldPNUJ3eW9aUGlxNU51U1FjTTgwOGpucHRJcVNlZjBFU1F2YWMxT19fak1qY0JJcXRLdmJjc1NqbEd2YkdKWjNiNXhZOTlkbmtrOUJVZFVIMUhodmtYaHc0VVc4dDlMamJCWkJueWUwTG9vRWNNcTJ4c1pYSU9lWmdHMVhFa0dVM1FUeUFIc29rLWw4NU42TVpn?oc=5",
+     "ts": "2026-12-07T22:14:04Z",
+     "summary": ""
+    }
+   ],
+   "tags": [
+    "Online"
+   ],
+   "score": 65,
+   "level": "PROBABLE",
+   "alerted": "dup",
+   "status": "new"
+  },
+  {
+   "id": "0f00603d4130",
+   "title": "GTA 6 Is a Big Success, But Some Fans Have a Wishlist of Quality of Life Improvements",
+   "first_seen": "2026-12-07T23:35:30Z",
+   "updated": "2026-12-07T23:35:30Z",
+   "items": [
+    {
+     "id": "0f00603d4130",
+     "src": "ign",
+     "src_name": "IGN",
+     "outlet": "",
+     "group": "media",
+     "weight": 70,
+     "alert": true,
+     "title": "GTA 6 Is a Big Success, But Some Fans Have a Wishlist of Quality of Life Improvements",
+     "url": "https://www.ign.com/articles/gta-6-is-a-big-success-but-some-fans-have-a-wishlist-of-quality-of-life-improvements",
+     "ts": "2026-12-07T23:18:46Z",
+     "summary": "Despite receiving no shortage of praise since launch, some GTA 6 fans have a wishlist for how the game could be improved via post-launch updates."
+    },
+    {
+     "id": "3629e821f50d",
+     "src": "gnews_en",
+     "src_name": "Google News EN",
+     "outlet": "IGN Pakistan",
+     "group": "media",
+     "weight": 50,
+     "alert": true,
+     "title": "GTA 6 Is a Big Success, But Some Fans Have a Wishlist of Quality of Life Improvements",
+     "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPYUlKN1RNRGxRUWY2OWh4ZTFpMXI0bC1ON1I3Q18weERDcWJUUFowM1l4bGRzdjhla21TV29HUTVFWjRrM0ppMmJXS0dPa05Pc2R4YUFIWDgtbWZhTFVad2dsbE5WaXN6M3BaNWFNMHZTZGNrT0xLNjRaVWt0Yi1UV1BSWFNETVM4VmF0R2ZIeFNVTElFQ1ZEYjVWODB2M1p4TEx3RXY1WUpoSnlZVHlTWE5zSjNadE1pWFpkQ0plcGJkS0hiOTc0eDNka2dHMjFYVXgwUXpVRzB1Z3k4?oc=5",
+     "ts": "2026-12-07T23:32:40Z",
+     "summary": ""
+    }
+   ],
+   "tags": [],
+   "score": 78,
+   "level": "PROBABLE",
+   "alerted": "yellow",
+   "status": "new",
+   "ai": {
+    "title_ru": "GTA 6 вышла, но фанаты уже просят доработок",
+    "summary": "По данным IGN, GTA 6 получила много похвалы после выхода, но у игроков уже есть список улучшений качества жизни для будущих обновлений. Фанаты предлагают правки интерфейса и удобства, не трогая основу игры.",
+    "idea": "Короткий ролик о 3 самых частых просьбах фанатов к Rockstar после релиза — зрителям будет полезно и близко.",
+    "hook": "GTA 6 только вышла, а фанаты уже просят 3 важные доработки.",
+    "stars": 3,
+    "scale": 5,
+    "model": "GigaChat-3-Ultra",
+    "at": "2026-12-07T23:35:33Z"
+   },
+   "msg_id": 3160
+  },
+  {
    "id": "d40d63604efc",
    "title": "GTA 6 Fans Want to See Hotels, Changes to Hair and Makeup, and Other Quality of Life Upgrades",
    "first_seen": "2026-12-07T23:31:04Z",
@@ -96526,15 +96604,15 @@
  ],
  "meta": {
   "started": "2026-10-14T06:27:48Z",
-  "last_run": "2026-12-07T23:31:08Z",
+  "last_run": "2026-12-07T23:35:34Z",
   "last_log": [
-   "rockstar_site: 0/0",
+   "rockstar_site: 0/1",
    "gnews_en: 99/100",
    "gnews_ru: 98/100",
    "gamesbeat: 0/10",
    "vgc: 8/10",
    "insider_gaming: 3/10",
-   "ign: 2/20",
+   "ign: 3/20",
    "eurogamer: 2/100",
    "dexerto_gta: 4/50",
    "rockstarintel: 1/10",
