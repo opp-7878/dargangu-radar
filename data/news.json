@@ -1,6 +1,69 @@
 {
  "stories": [
   {
+   "id": "521157e162dc",
+   "title": "GTA 6 Appears to Be Hiding a Giant Mystery Inside of One of its Songs",
+   "first_seen": "2026-12-07T22:10:46Z",
+   "updated": "2026-12-07T22:10:46Z",
+   "items": [
+    {
+     "id": "521157e162dc",
+     "src": "gnews_en",
+     "src_name": "Google News EN",
+     "outlet": "IGN",
+     "group": "media",
+     "weight": 70,
+     "alert": true,
+     "title": "GTA 6 Appears to Be Hiding a Giant Mystery Inside of One of its Songs",
+     "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQM01VOG40ZkRxUnh5X3lCWTJDeEVCcUtOYmJoVmNMUURhaWlWNUhZcnFuNWFXNmVnSjZKWVdRcjF1NEluMHhvLWNydXJNdWUwR2RvT200VHdBMW02SVRjYXRJZ29fSkxjLVpHZ0ZCVTVYWkpkNkFmcDBoSGRDRjMwbmdZYlpPUlN4X1c5bHM1alhfaGxyUHhuY0pFY3R5eXZjUkNsQWRsQQ?oc=5",
+     "ts": "2026-12-07T21:58:01Z",
+     "summary": ""
+    }
+   ],
+   "tags": [],
+   "score": 70,
+   "level": "PROBABLE",
+   "alerted": "yellow",
+   "status": "new",
+   "ai": {
+    "title_ru": "🔎 Тайна в песне GTA 6: что зашифровали Rockstar",
+    "summary": "По данным IGN, в одной из песен GTA 6 нашли скрытую загадку. Издание разбирает детали и предполагает, что это может быть отсылка к сюжету или локации. Официально Rockstar это не комментировала.",
+    "idea": "Разбор одной песни с тайным посланием: ищем подсказки и выдвигаем версии вместе со зрителями. Это цепляет любителей теорий и заставляет переслушать саундтрек.",
+    "hook": "В саундтреке GTA 6 спрятали загадку. Давай разберём, что это значит.",
+    "stars": 3,
+    "scale": 5,
+    "model": "GigaChat-3-Ultra",
+    "at": "2026-12-07T22:10:49Z"
+   },
+   "msg_id": 3153
+  },
+  {
+   "id": "e3992f0203a4",
+   "title": "Seven GTA 6 Partner Commands You Should Be Using",
+   "first_seen": "2026-12-07T22:10:46Z",
+   "updated": "2026-12-07T22:10:46Z",
+   "items": [
+    {
+     "id": "e3992f0203a4",
+     "src": "gnews_en",
+     "src_name": "Google News EN",
+     "outlet": "Lifehacker",
+     "group": "media",
+     "weight": 50,
+     "alert": true,
+     "title": "Seven GTA 6 Partner Commands You Should Be Using",
+     "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNSThkU1NuaFBQNmdyYTV4cE5KeUc4cGVnQkx5YjdzWE43bkpySEpQejZETmsycEdSOEFVbnk5dFNGOUFYOERNS0lDNFlhRWVzcWtmeGdfOWV5c2NxSk1mZkRvY2FyR2RmVDh5OVNIcXNNcTlmYWsyY1RZZlpvTlBTM0p4T2pkQQ?oc=5",
+     "ts": "2026-12-07T22:00:00Z",
+     "summary": ""
+    }
+   ],
+   "tags": [],
+   "score": 50,
+   "level": "PROBABLE",
+   "alerted": "",
+   "status": "new"
+  },
+  {
    "id": "59764aa35697",
    "title": "GTA 6’s Alien Easter Egg Takes a Horrifying Turn Nobody Expected",
    "first_seen": "2026-12-07T22:01:15Z",
@@ -97115,9 +97178,9 @@
  ],
  "meta": {
   "started": "2026-10-14T06:27:48Z",
-  "last_run": "2026-12-07T22:01:18Z",
+  "last_run": "2026-12-07T22:10:49Z",
   "last_log": [
-   "⚠️ rockstar_site: HTTP Error 429: Too Many Requests",
+   "rockstar_site: 0/0",
    "gnews_en: 99/100",
    "gnews_ru: 99/100",
    "gamesbeat: 0/10",
