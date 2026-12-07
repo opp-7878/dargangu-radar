@@ -1,6 +1,84 @@
 {
  "stories": [
   {
+   "id": "6bdd9b0a4757",
+   "title": "Моддеры обнаружили файлы снежной погоды в GTA VI",
+   "first_seen": "2026-12-07T14:31:10Z",
+   "updated": "2026-12-07T15:40:49Z",
+   "items": [
+    {
+     "id": "6bdd9b0a4757",
+     "src": "gnews_ru",
+     "src_name": "Google News RU",
+     "outlet": "Lenta News",
+     "group": "media_ru",
+     "weight": 40,
+     "alert": true,
+     "title": "Моддеры обнаружили файлы снежной погоды в GTA VI",
+     "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9XS21KOEpxR1NrTjRxeXExdzZPSUVQeU92aGwybVNhYS1ueTVFR0x0X2lGSGVwOUtWalc2T0YyRmJFc25vU2k0b1ZxVHNLOXRrdXhB0gFYQVVfeXFMT2lGSVdLYTByTkxMcG1DSHQ4eWFSeHhscURlSDc5MHpGbWc1QkUtNk83c1l5Wm10UXNGNHBjTEF1dTFBekZNZUU2QzJhUmZSNjNpWkFVenQyMw?oc=5",
+     "ts": "2026-12-07T13:53:00Z",
+     "summary": ""
+    },
+    {
+     "id": "01f29f05ceca",
+     "src": "gnews_ru",
+     "src_name": "Google News RU",
+     "outlet": "Lenta News",
+     "group": "media_ru",
+     "weight": 40,
+     "alert": true,
+     "title": "Моддеры обнаружили файлы снежной погоды в GTA VI",
+     "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9pRklXS2Ewck5MTHBtQ0h0OHlhUnh4bHFEZUg3OTB6Rm1nNUJFLTZPN3NZeVptdFFzRjRwY0xBdXUxQXpGTWVFNkMyYVJmUjYzaVpBVXp0MjPSAVhBVV95cUxPaUZJV0thMHJOTExwbUNIdDh5YVJ4eGxxRGVINzkwekZtZzVCRS02TzdzWXlabXRRc0Y0cGNMQXV1MUF6Rk1lRTZDMmFSZlI2M2laQVV6dDIz?oc=5",
+     "ts": "2026-12-07T13:53:00Z",
+     "summary": ""
+    }
+   ],
+   "tags": [],
+   "score": 40,
+   "level": "PROBABLE",
+   "alerted": "",
+   "status": "new"
+  },
+  {
+   "id": "e9002122e904",
+   "title": "GTA 6 Team Avoided Adding “Boring” Elements to its Realism-Focused Gameplay",
+   "first_seen": "2026-12-07T15:40:49Z",
+   "updated": "2026-12-07T15:40:49Z",
+   "items": [
+    {
+     "id": "e9002122e904",
+     "src": "gnews_en",
+     "src_name": "Google News EN",
+     "outlet": "GamingBolt",
+     "group": "media",
+     "weight": 50,
+     "alert": true,
+     "title": "GTA 6 Team Avoided Adding “Boring” Elements to its Realism-Focused Gameplay",
+     "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQTTJJSnV4a3JfZDFySUxuYm54clBTWVhtN002WmE5SEZrUXY4SnB4MmJvUUl1ZngwcnN5NWFzV1ZGNVlBb2dNUTJIUGdqelY2WTJrMWx3TWU3QUxNVXFmdTFhWW94OVhNbE13VTZpbklFVDQ2Z3FYVzBUNzZJcnpRTURfd1F3NmVQeXExam9oUkN5cl9EM1hZWjhLWWk?oc=5",
+     "ts": "2026-12-07T15:31:30Z",
+     "summary": ""
+    }
+   ],
+   "tags": [
+    "геймплей"
+   ],
+   "score": 65,
+   "level": "PROBABLE",
+   "alerted": "yellow",
+   "status": "new",
+   "ai": {
+    "title_ru": "В GTA 6 не будет скучных элементов — команда Rockstar",
+    "summary": "По данным GamingBolt, команда GTA 6 специально убирала «скучные» элементы, чтобы сделать реализм увлекательным. Разработчики хотели, чтобы игра ощущалась живой, но без рутины. Официально Rockstar это не комментировала.",
+    "idea": "Короткая нарезка: скучные миссии из GTA 5 против динамичных сцен из GTA 6. Объясняем, как Rockstar вырезала рутину ради драйва.",
+    "hook": "Скучные задания вырезали из GTA 6 — вот что мы увидим вместо них.",
+    "stars": 3,
+    "scale": 5,
+    "model": "GigaChat-3-Ultra",
+    "at": "2026-12-07T15:40:54Z"
+   },
+   "msg_id": 3125
+  },
+  {
    "id": "3d248197c6a5",
    "title": "Take-Two Stock in Focus as GTA VI Draws China Backlash",
    "first_seen": "2026-12-07T07:01:10Z",
@@ -1003,32 +1081,6 @@
      "title": "Женщины массово пожаловались на нехватку интима и внимания из-за GTA 6",
      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5Tc3ZobWE1QVhVUmYxXzBGdk02ZjczOThTTnZlbzlPX1c5U2sxMVg5eW92cERIX0FWc05CNWFaZEdRdDZPWFJEdEZoR2FONHVZUWY1Z3VEbHdWSGtYOHhvUklkVmZ5XzNkakdrbUdnY0JqUdIBckFVX3lxTE5Tc3ZobWE1QVhVUmYxXzBGdk02ZjczOThTTnZlbzlPX1c5U2sxMVg5eW92cERIX0FWc05CNWFaZEdRdDZPWFJEdEZoR2FONHVZUWY1Z3VEbHdWSGtYOHhvUklkVmZ5XzNkakdrbUdnY0JqUQ?oc=5",
      "ts": "2026-12-07T13:33:46Z",
-     "summary": ""
-    }
-   ],
-   "tags": [],
-   "score": 40,
-   "level": "PROBABLE",
-   "alerted": "",
-   "status": "new"
-  },
-  {
-   "id": "6bdd9b0a4757",
-   "title": "Моддеры обнаружили файлы снежной погоды в GTA VI",
-   "first_seen": "2026-12-07T14:31:10Z",
-   "updated": "2026-12-07T14:31:10Z",
-   "items": [
-    {
-     "id": "6bdd9b0a4757",
-     "src": "gnews_ru",
-     "src_name": "Google News RU",
-     "outlet": "Lenta News",
-     "group": "media_ru",
-     "weight": 40,
-     "alert": true,
-     "title": "Моддеры обнаружили файлы снежной погоды в GTA VI",
-     "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9XS21KOEpxR1NrTjRxeXExdzZPSUVQeU92aGwybVNhYS1ueTVFR0x0X2lGSGVwOUtWalc2T0YyRmJFc25vU2k0b1ZxVHNLOXRrdXhB0gFYQVVfeXFMT2lGSVdLYTByTkxMcG1DSHQ4eWFSeHhscURlSDc5MHpGbWc1QkUtNk83c1l5Wm10UXNGNHBjTEF1dTFBekZNZUU2QzJhUmZSNjNpWkFVenQyMw?oc=5",
-     "ts": "2026-12-07T13:53:00Z",
      "summary": ""
     }
    ],
@@ -99823,204 +99875,11 @@
     "at": "2026-11-30T15:50:53Z"
    },
    "msg_id": 2639
-  },
-  {
-   "id": "0b3cd1d14edb",
-   "title": "В GTA VI собаки оплакивают погибших хозяев",
-   "first_seen": "2026-11-30T15:40:50Z",
-   "updated": "2026-11-30T15:40:50Z",
-   "items": [
-    {
-     "id": "0b3cd1d14edb",
-     "src": "gnews_ru",
-     "src_name": "Google News RU",
-     "outlet": "Techora.ru",
-     "group": "media_ru",
-     "weight": 40,
-     "alert": true,
-     "title": "В GTA VI собаки оплакивают погибших хозяев",
-     "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1neWZWQS1PS2kxU3AxRlNPbE5xdlhwaHZaTm5IR01YUkVkQTRPTl9PUHZXSFlsTnZma3NpcWpDaWhTVnVmVThkdEpyeFZxLXhrV2lfNDIwWkVXTFF3QWRieWJfdzdnWkNsVDdfUGMycW9NaHpUcUM0Ym02ZXItUQ?oc=5",
-     "ts": "2026-11-30T15:19:32Z",
-     "summary": ""
-    }
-   ],
-   "tags": [],
-   "score": 40,
-   "level": "PROBABLE",
-   "alerted": "",
-   "status": "new"
-  },
-  {
-   "id": "38cfed0484c2",
-   "title": "From Donald Duck to GTA VI: Emmy-winning voice actor Daniel Ross talks blockbuster video game",
-   "first_seen": "2026-11-30T15:40:50Z",
-   "updated": "2026-11-30T15:40:50Z",
-   "items": [
-    {
-     "id": "38cfed0484c2",
-     "src": "gnews_en",
-     "src_name": "Google News EN",
-     "outlet": "Queen City News",
-     "group": "media",
-     "weight": 50,
-     "alert": true,
-     "title": "From Donald Duck to GTA VI: Emmy-winning voice actor Daniel Ross talks blockbuster video game",
-     "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPamZ0RlIwcmZ3cDlrS3kzQ1c3cVZWUVdjUkhRbm9Gblc3SEwycXp6a2ZOMm8wMWJnU2poN0Y5bktrdVV0LWViNE5UU0d2SmVIRloya2NQSUh4SXplUDY3YUJHZG4zOEhhdUhCY1hoelRlSFJnb0dFX3JnMUctQ2Z6NzMwQjNUVFpZT3V6NHVoR1Y2aTdyZ2ZibGhjdWRnWmlXU2llR3FGWGJ6bF9BYlJEb091LTVmQjMtdzBDdER2NXlGVzJaYkJCNVltdURObkNYYUE?oc=5",
-     "ts": "2026-11-30T15:29:01Z",
-     "summary": ""
-    }
-   ],
-   "tags": [],
-   "score": 50,
-   "level": "PROBABLE",
-   "alerted": "",
-   "status": "new"
-  },
-  {
-   "id": "eb86d3bfa3a4",
-   "title": "GTA 6 Performance Review",
-   "first_seen": "2026-11-30T15:40:50Z",
-   "updated": "2026-11-30T15:40:50Z",
-   "items": [
-    {
-     "id": "eb86d3bfa3a4",
-     "src": "gnews_en",
-     "src_name": "Google News EN",
-     "outlet": "IGN",
-     "group": "media",
-     "weight": 70,
-     "alert": true,
-     "title": "GTA 6 Performance Review",
-     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBTS1RHRG5JcmgyMFE5aFktUlRHM2REVWNfZjJFd1VLbVBxTUdCd0N2OVVIbm5VVnNSXzdsYjgtNzh6RnJiRzZseTQyazZQLTIyZjFoUi1XZlU2S1BWRGFsVg?oc=5",
-     "ts": "2026-11-30T15:30:00Z",
-     "summary": ""
-    }
-   ],
-   "tags": [],
-   "score": 70,
-   "level": "PROBABLE",
-   "alerted": "yellow",
-   "status": "new",
-   "ai": {
-    "title_ru": "GTA 6 на PS5 и Xbox: первые тесты производительности",
-    "summary": "IGN опубликовал первый обзор производительности GTA 6 на PS5 и Xbox Series X|S. В материале разбирают частоту кадров, разрешение и настройки графики на обеих консолях.",
-    "idea": "Сравнение FPS и графики GTA 6 на PS5 и Xbox Series X|S за 40 секунд: что выбрать. Зрителю важно понять, где игра работает стабильнее и выглядит лучше.",
-    "hook": "GTA 6 уже на консолях — где выше FPS и лучше графика?",
-    "stars": 5,
-    "scale": 5,
-    "model": "GigaChat-3-Ultra",
-    "at": "2026-11-30T15:40:55Z"
-   },
-   "msg_id": 2638
-  },
-  {
-   "id": "a2e1fc328a7c",
-   "title": "Skunk ape in GTA VI brings Everglades lore to life (Video)",
-   "first_seen": "2026-11-30T15:40:50Z",
-   "updated": "2026-11-30T15:40:50Z",
-   "items": [
-    {
-     "id": "a2e1fc328a7c",
-     "src": "gnews_en",
-     "src_name": "Google News EN",
-     "outlet": "Miami Herald",
-     "group": "media",
-     "weight": 50,
-     "alert": true,
-     "title": "Skunk ape in GTA VI brings Everglades lore to life (Video)",
-     "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE0xQ29vbnBkdEY5V0JrQnZNV2x1cHBvZkh0VnMxVDI3MTNfSHZBejBsQms4QS1UMWhQektjNWtmRHo2SkpJTW5SMDltT2lQZWdfNl9wcnpHNF8yWDdjVERBN2p6ZF9zblBZanFJZ3pMb0pyZFdBbGdUcUtBYzg?oc=5",
-     "ts": "2026-11-30T15:31:47Z",
-     "summary": ""
-    }
-   ],
-   "tags": [],
-   "score": 50,
-   "level": "PROBABLE",
-   "alerted": "",
-   "status": "new"
-  },
-  {
-   "id": "583ec7261466",
-   "title": "Скриншот из GTA 6 на базовой PS5 приняли за фото реального города",
-   "first_seen": "2026-11-30T15:31:08Z",
-   "updated": "2026-11-30T15:31:08Z",
-   "items": [
-    {
-     "id": "583ec7261466",
-     "src": "gnews_ru",
-     "src_name": "Google News RU",
-     "outlet": "Shazoo",
-     "group": "media_ru",
-     "weight": 50,
-     "alert": true,
-     "title": "Скриншот из GTA 6 на базовой PS5 приняли за фото реального города",
-     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNdHdjWkN5VGZZZzYxZjVZc0w1WC1HNUFPS2pld0o1MDR3bFpZZVZ1Tms4UHE4TzlEaFgxbDdwekhaYS1pQ1JqMFlURW9VbEY5ZDNEaFpBS0pITXU4R2d5T3BTcVpTYlhsbDQxNDdpX0VDektHbEN5YmNwbGp5a0w2Y0gydHhQdExBUm9pSTlMZHdKTnJuUXZlMmxFeG5tbURzUUlJ?oc=5",
-     "ts": "2026-11-30T15:20:00Z",
-     "summary": ""
-    }
-   ],
-   "tags": [],
-   "score": 50,
-   "level": "PROBABLE",
-   "alerted": "",
-   "status": "new"
-  },
-  {
-   "id": "d9a15cc16678",
-   "title": "When does Moses give you the Emperor Sultan in GTA 6?",
-   "first_seen": "2026-11-30T15:31:08Z",
-   "updated": "2026-11-30T15:31:08Z",
-   "items": [
-    {
-     "id": "d9a15cc16678",
-     "src": "gnews_en",
-     "src_name": "Google News EN",
-     "outlet": "Rock Paper Shotgun",
-     "group": "media",
-     "weight": 50,
-     "alert": true,
-     "title": "When does Moses give you the Emperor Sultan in GTA 6?",
-     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1uQnk3YmhZZGR6YWxqVDBKV3ZiZThVZTVaOTV3X05yaXVDd0RtbG5uLU9DMnJ5dGt0MTA0SGI0YnBKN2hlYjV5bXpXX3Z0VjVfYi1FVWQyeWZ4SXNXS3RxdnFMYU84Tk5Pa21N?oc=5",
-     "ts": "2026-11-30T15:21:00Z",
-     "summary": ""
-    }
-   ],
-   "tags": [],
-   "score": 50,
-   "level": "PROBABLE",
-   "alerted": "",
-   "status": "new"
-  },
-  {
-   "id": "8d44e013815f",
-   "title": "GTA VI Gets Its First Major Update",
-   "first_seen": "2026-11-30T15:31:08Z",
-   "updated": "2026-11-30T15:31:08Z",
-   "items": [
-    {
-     "id": "8d44e013815f",
-     "src": "gnews_en",
-     "src_name": "Google News EN",
-     "outlet": "Comics Gaming Magazine",
-     "group": "media",
-     "weight": 50,
-     "alert": true,
-     "title": "GTA VI Gets Its First Major Update",
-     "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9JTmtSamw1dkdfUTRNSnVvVEpJQWpEa1phNnMtdGdQOERsc3RMQnZVTmJIZGxIUWM4WDZweTlITXpaejZLRU5RbEIwRFBGb2VzeDduWmFjRkhBQkc2Tk83SjJkWmNVYTRzV1FHT3M2VXFtd0x0Skln?oc=5",
-     "ts": "2026-11-30T15:26:47Z",
-     "summary": ""
-    }
-   ],
-   "tags": [],
-   "score": 50,
-   "level": "PROBABLE",
-   "alerted": "",
-   "status": "new"
   }
  ],
  "meta": {
   "started": "2026-10-14T06:27:48Z",
-  "last_run": "2026-12-07T15:31:05Z",
+  "last_run": "2026-12-07T15:40:54Z",
   "last_log": [
    "rockstar_site: 0/1",
    "gnews_en: 99/100",
