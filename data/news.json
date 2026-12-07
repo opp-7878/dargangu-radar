@@ -1,6 +1,69 @@
 {
  "stories": [
   {
+   "id": "c94fc93a669d",
+   "title": "GTA 6 Gallivanter Baller ST-D location",
+   "first_seen": "2026-12-07T22:40:45Z",
+   "updated": "2026-12-07T22:40:45Z",
+   "items": [
+    {
+     "id": "c94fc93a669d",
+     "src": "gnews_en",
+     "src_name": "Google News EN",
+     "outlet": "Eurogamer.net",
+     "group": "media",
+     "weight": 50,
+     "alert": true,
+     "title": "GTA 6 Gallivanter Baller ST-D location",
+     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5DUi1zTElXX3VyVGZQVFZ3VnNrN3p5VHNmUEpWY05fYnlwdUlxY1lwbDE2bldKOEhOT051QkQ0RDVYOWNWVVV1NUVMZ0h5SWl6SW90SXVjVzVWcEJuV05WcHhfRkxzVERxN3JDSndWV25jdw?oc=5",
+     "ts": "2026-12-07T16:42:30Z",
+     "summary": ""
+    }
+   ],
+   "tags": [],
+   "score": 50,
+   "level": "PROBABLE",
+   "alerted": "",
+   "status": "new"
+  },
+  {
+   "id": "7cc525a72dfc",
+   "title": "GTA 6 Fans Discover Eerie Cryptic Message Hidden Inside of a New Song",
+   "first_seen": "2026-12-07T22:40:45Z",
+   "updated": "2026-12-07T22:40:45Z",
+   "items": [
+    {
+     "id": "7cc525a72dfc",
+     "src": "ign",
+     "src_name": "IGN",
+     "outlet": "",
+     "group": "media",
+     "weight": 70,
+     "alert": true,
+     "title": "GTA 6 Fans Discover Eerie Cryptic Message Hidden Inside of a New Song",
+     "url": "https://www.ign.com/articles/gta-6-hidden-message-easter-egg-radio-circoloco-records-rhythm-of-the-night",
+     "ts": "2026-12-07T21:58:00Z",
+     "summary": "GTA 6 fans have discovered a new song that includes a creepy hidden message, which may lead to a larger mystery in Leonida."
+    }
+   ],
+   "tags": [],
+   "score": 70,
+   "level": "PROBABLE",
+   "alerted": "yellow",
+   "status": "new",
+   "ai": {
+    "title_ru": "🔎 Жуткое послание в новой песне GTA 6 — что это значит?",
+    "summary": "Фанаты GTA 6 обнаружили новую песню с жутким скрытым посланием, которое может указывать на более крупную загадку в Леониде. Об этом сообщает IGN.",
+    "idea": "Короткий разбор аудио: где спрятано послание, что слышно на скорости, и к какой загадке Леониды это ведёт — с таймкодами и реакцией.",
+    "hook": "Слышишь этот шёпот в новой песне GTA 6? Фанаты уже нашли послание.",
+    "stars": 4,
+    "scale": 5,
+    "model": "GigaChat-3-Ultra",
+    "at": "2026-12-07T22:40:48Z"
+   },
+   "msg_id": 3157
+  },
+  {
    "id": "a2b0cf5bc64b",
    "title": "‘GTA 6’ Is Up For Game Of The Year At The Game Awards, And One Of Its 5 Rivals Retells A Story Nintendo First Told In 1998.",
    "first_seen": "2026-12-07T21:40:48Z",
@@ -97147,15 +97210,15 @@
  ],
  "meta": {
   "started": "2026-10-14T06:27:48Z",
-  "last_run": "2026-12-07T22:31:13Z",
+  "last_run": "2026-12-07T22:40:48Z",
   "last_log": [
-   "⚠️ rockstar_site: HTTP Error 429: Too Many Requests",
-   "gnews_en: 98/100",
-   "gnews_ru: 99/100",
+   "rockstar_site: 0/0",
+   "gnews_en: 99/100",
+   "gnews_ru: 98/100",
    "gamesbeat: 0/10",
    "vgc: 8/10",
    "insider_gaming: 3/10",
-   "ign: 1/20",
+   "ign: 2/20",
    "eurogamer: 2/100",
    "dexerto_gta: 4/50",
    "rockstarintel: 1/10",
