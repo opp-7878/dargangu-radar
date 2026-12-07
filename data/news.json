@@ -1,6 +1,82 @@
 {
  "stories": [
   {
+   "id": "80c686ed57a1",
+   "title": "В GTA 6 решили обойтись без походов в туалет и очередей на кассе, чтобы не доводить реализм до «раздражающего уровня».",
+   "first_seen": "2026-12-07T01:30:59Z",
+   "updated": "2026-12-07T01:30:59Z",
+   "items": [
+    {
+     "id": "80c686ed57a1",
+     "src": "gnews_ru",
+     "src_name": "Google News RU",
+     "outlet": "news.lavx.hu",
+     "group": "media_ru",
+     "weight": 40,
+     "alert": true,
+     "title": "В GTA 6 решили обойтись без походов в туалет и очередей на кассе, чтобы не доводить реализм до «раздражающего уровня».",
+     "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPRU5fZ3BHdi0tRDAyNFM0ZDRpNVQtMkJ5Q3FOT2Q4eDY1aGtOMEF5cFdHSzVXWXF4ZU1kbW0zbUZoVWV5MlVJTHRhTjFraENmSXNGMFdLYnUzMWVWVFRjcWotQUhHcUQtOWY2M01aVk5QUHVRWmhaRzdOc3JDdGNaUi10dC1iNEU3Ym96OUZyZ0xpMngtN1A2cXp5dzNvOEdMMnhCajNiNDhwUzVSRjJINTMwZVFSQ0NXWE54Nm9nRGlqNTZ3SmVoRXRpN0k1NWd5QlZ6NGd1ODViOFp2NXVPMVcxSzdkWUNnZ0E?oc=5",
+     "ts": "2026-12-07T00:40:34Z",
+     "summary": ""
+    }
+   ],
+   "tags": [],
+   "score": 40,
+   "level": "PROBABLE",
+   "alerted": "",
+   "status": "new"
+  },
+  {
+   "id": "0833ac82c903",
+   "title": "GTA 6 Close Surveillance walkthrough",
+   "first_seen": "2026-12-07T01:30:59Z",
+   "updated": "2026-12-07T01:30:59Z",
+   "items": [
+    {
+     "id": "0833ac82c903",
+     "src": "gnews_en",
+     "src_name": "Google News EN",
+     "outlet": "Video Games Chronicle",
+     "group": "media",
+     "weight": 70,
+     "alert": true,
+     "title": "GTA 6 Close Surveillance walkthrough",
+     "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPNHFCYnBwQVQtS0xNZFd4VG1LTE9BYXQ2Ym93R005a3J3TnhRUWRYTFA4MDMzX0FGZFdvX1RpTDVNRkpnQU1fOFpUR2hQWU1mVUZZdU95VWNOdWppX1VQUFFqMVhMVHZiSVhacUtSOC1pd3pHUVhNTUxhMjNZNHZZRl9SeVBQZw?oc=5",
+     "ts": "2026-12-07T01:28:52Z",
+     "summary": ""
+    },
+    {
+     "id": "acb6805f7e96",
+     "src": "vgc",
+     "src_name": "VGC",
+     "outlet": "",
+     "group": "media",
+     "weight": 70,
+     "alert": true,
+     "title": "GTA 6 Close Surveillance walkthrough",
+     "url": "https://www.videogameschronicle.com/guide/gta-6-close-surveillance-walkthrough/",
+     "ts": "2026-12-07T01:28:52Z",
+     "summary": "Here's how to complete Close Surveillance in GTA 6"
+    }
+   ],
+   "tags": [],
+   "score": 78,
+   "level": "PROBABLE",
+   "alerted": "yellow",
+   "status": "new",
+   "ai": {
+    "title_ru": "Как пройти Close Surveillance в GTA 6: гайд",
+    "summary": "Video Games Chronicle опубликовала прохождение задания Close Surveillance в GTA 6. В материале VGC пошагово объяснили, как выполнить миссию и не провалить её.",
+    "idea": "Короткий гайд-миссия: показываем 3–4 ключевых шага Close Surveillance и тайминг, чтобы зритель прошёл с первой попытки.",
+    "hook": "Застрял на Close Surveillance в GTA 6? Вот как пройти с первой попытки.",
+    "stars": 3,
+    "scale": 5,
+    "model": "GigaChat-3-Ultra",
+    "at": "2026-12-07T01:31:03Z"
+   },
+   "msg_id": 3107
+  },
+  {
    "id": "294b4833fef0",
    "title": "GTA 6 is two weeks old, but nearly 90% of players haven't reached Chapter 4. Is Rockstar's biggest game too big to finish?",
    "first_seen": "2026-12-06T12:10:46Z",
@@ -103857,13 +103933,13 @@
  ],
  "meta": {
   "started": "2026-10-14T06:27:48Z",
-  "last_run": "2026-12-07T01:20:45Z",
+  "last_run": "2026-12-07T01:31:03Z",
   "last_log": [
    "rockstar_site: 0/2",
    "gnews_en: 98/100",
    "gnews_ru: 94/100",
    "gamesbeat: 0/10",
-   "vgc: 7/10",
+   "vgc: 8/10",
    "insider_gaming: 4/10",
    "ign: 1/20",
    "eurogamer: 2/100",
