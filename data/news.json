@@ -1,6 +1,84 @@
 {
  "stories": [
   {
+   "id": "8a6cd492cc00",
+   "title": "Неофициальная ПК-версия GTA VI уже работает при 40–50 FPS",
+   "first_seen": "2026-12-07T10:10:50Z",
+   "updated": "2026-12-08T07:50:46Z",
+   "items": [
+    {
+     "id": "8a6cd492cc00",
+     "src": "tg_gtavistar",
+     "src_name": "TG @GTAVIStar",
+     "outlet": "",
+     "group": "telegram_ru",
+     "weight": 45,
+     "alert": true,
+     "title": "Неофициальная ПК-версия GTA VI уже работает при 40–50 FPS",
+     "url": "https://t.me/GTAVIStar/1143",
+     "ts": "2026-12-07T10:02:38Z",
+     "summary": "Неофициальная ПК-версия GTA VI уже работает при 40–50 FPS • Энтузиасты протестировали сборку Larp и смогли добиться производительности в 40–50 кадров в секунду. • Тестирование проводилось на RTX 5090 и Ryzen 7 9800X3D. При этом трассировка лучей была включена, а генерация кадров отключена. 6️⃣ GTA VI News 💝 💬 Наш чатик"
+    },
+    {
+     "id": "c749811dacdf",
+     "src": "gnews_ru",
+     "src_name": "Google News RU",
+     "outlet": "Tribuna.com",
+     "group": "media_ru",
+     "weight": 40,
+     "alert": true,
+     "title": "Неофициальную ПК-версию GTA 6 запустили в 4K с трассировкой лучей и частотой до 50 FPS",
+     "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxONER0Q1daY1hoMmVmQjkyZ0U3QXlLUk9oUl9LZ3o5QWpxeWJtMDlhOGpGZlBTNG1wUlphYmhaanNZdWtWeGtVTE12dzFES2FveXpwTTZoRU1pa2g2Nm9BejUxWEdmVi0zT2stcl9PcjFrS3FjZ2ZIUlJJUWdQZU9rWmxUODlRNzVTb0xsNmFWR0JTVGZuaTlHYTJULXNWUGZadzF4Tm9vUlVCbG9aRHfSAa4BQVVfeXFMTjREdENXWmNYaDJlZkI5MmdFN0F5S1JPaFJfS2d6OUFqcXlibTA5YThqRmZQUzRtcFJaYWJoWmpzWXVrVnhrVUxNdncxREthb3l6cE02aEVNaWtoNjZvQXo1MVhHZlYtM09rLXJfT3Ixa0txY2dmSFJSSVFnUGVPa1psVDg5UTc1U29MbDZhVkdCU1Rmbmk5R2EyVC1zVlBmWncxeE5vb1JVQmxvWkR3?oc=5",
+     "ts": "2026-12-08T06:21:00Z",
+     "summary": ""
+    }
+   ],
+   "tags": [
+    "ПК"
+   ],
+   "score": 68,
+   "level": "PROBABLE",
+   "alerted": "yellow",
+   "status": "new",
+   "ai": {
+    "title_ru": "🔥 Неофициальная ПК-версия GTA 6: 40–50 FPS на топе",
+    "summary": "По данным TG @GTAVIStar, энтузиасты протестировали неофициальную ПК-сборку GTA 6 (Larp) и получили 40–50 FPS. Тесты шли на RTX 5090 и Ryzen 7 9800X3D с трассировкой лучей, генерация кадров была отключена.",
+    "idea": "Короткая демонстрация 40–50 FPS на RTX 5090 + Ryzen 7 9800X3D в неофициальной сборке GTA 6 с RT, без DLSS Frame Generation. Зрителю важно увидеть реальные цифры и понять, чего ждать от ПК-версии.",
+    "hook": "Неофициальная GTA 6 на ПК уже работает. Смотри, сколько FPS на RTX 5090.",
+    "stars": 4,
+    "scale": 5,
+    "model": "GigaChat-3-Ultra",
+    "at": "2026-12-07T10:10:55Z"
+   },
+   "msg_id": 3116
+  },
+  {
+   "id": "9a00cc921e30",
+   "title": "GTA 6-Obsessed Boyfriend Gets Real-Life Side Quests From Girlfriend's Custom App",
+   "first_seen": "2026-12-08T07:50:46Z",
+   "updated": "2026-12-08T07:50:46Z",
+   "items": [
+    {
+     "id": "9a00cc921e30",
+     "src": "gnews_en",
+     "src_name": "Google News EN",
+     "outlet": "OpenCritic",
+     "group": "media",
+     "weight": 50,
+     "alert": true,
+     "title": "GTA 6-Obsessed Boyfriend Gets Real-Life Side Quests From Girlfriend's Custom App",
+     "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNbVRQUTl3UTk1dXhzeWV5aXRkbklYaElVTEZiOUx4RnZNU3pGT2x3NVRQZ2FyeEZFeWh4czcwazdhelR4eGpMZFo2UHhfWmJISTNJWUYyWUN2MEw1WkJwTGFoRFVOd2ZNTzA0TmNCRjhrSFR2LTEyNnV0akZJWXM1UmU0R3AyUFlDcE5sd1M2c2hEQk95ZzFLZk9lU1lYLUN3V2hpQlc1ak45c0hFYkFldGJXbw?oc=5",
+     "ts": "2026-12-08T06:52:11Z",
+     "summary": ""
+    }
+   ],
+   "tags": [],
+   "score": 50,
+   "level": "PROBABLE",
+   "alerted": "",
+   "status": "new"
+  },
+  {
    "id": "867c976cd806",
    "title": "GTA 6 - Smokescreen Carbon RS Unique Race Bike Location",
    "first_seen": "2026-12-08T07:10:49Z",
@@ -12114,45 +12192,6 @@
    "level": "PROBABLE",
    "alerted": "",
    "status": "new"
-  },
-  {
-   "id": "8a6cd492cc00",
-   "title": "Неофициальная ПК-версия GTA VI уже работает при 40–50 FPS",
-   "first_seen": "2026-12-07T10:10:50Z",
-   "updated": "2026-12-07T10:10:50Z",
-   "items": [
-    {
-     "id": "8a6cd492cc00",
-     "src": "tg_gtavistar",
-     "src_name": "TG @GTAVIStar",
-     "outlet": "",
-     "group": "telegram_ru",
-     "weight": 45,
-     "alert": true,
-     "title": "Неофициальная ПК-версия GTA VI уже работает при 40–50 FPS",
-     "url": "https://t.me/GTAVIStar/1143",
-     "ts": "2026-12-07T10:02:38Z",
-     "summary": "Неофициальная ПК-версия GTA VI уже работает при 40–50 FPS • Энтузиасты протестировали сборку Larp и смогли добиться производительности в 40–50 кадров в секунду. • Тестирование проводилось на RTX 5090 и Ryzen 7 9800X3D. При этом трассировка лучей была включена, а генерация кадров отключена. 6️⃣ GTA VI News 💝 💬 Наш чатик"
-    }
-   ],
-   "tags": [
-    "ПК"
-   ],
-   "score": 60,
-   "level": "PROBABLE",
-   "alerted": "yellow",
-   "status": "new",
-   "ai": {
-    "title_ru": "🔥 Неофициальная ПК-версия GTA 6: 40–50 FPS на топе",
-    "summary": "По данным TG @GTAVIStar, энтузиасты протестировали неофициальную ПК-сборку GTA 6 (Larp) и получили 40–50 FPS. Тесты шли на RTX 5090 и Ryzen 7 9800X3D с трассировкой лучей, генерация кадров была отключена.",
-    "idea": "Короткая демонстрация 40–50 FPS на RTX 5090 + Ryzen 7 9800X3D в неофициальной сборке GTA 6 с RT, без DLSS Frame Generation. Зрителю важно увидеть реальные цифры и понять, чего ждать от ПК-версии.",
-    "hook": "Неофициальная GTA 6 на ПК уже работает. Смотри, сколько FPS на RTX 5090.",
-    "stars": 4,
-    "scale": 5,
-    "model": "GigaChat-3-Ultra",
-    "at": "2026-12-07T10:10:55Z"
-   },
-   "msg_id": 3116
   },
   {
    "id": "ed5e82dcdbd6",
@@ -94942,10 +94981,10 @@
  ],
  "meta": {
   "started": "2026-10-14T06:27:48Z",
-  "last_run": "2026-12-08T07:40:51Z",
+  "last_run": "2026-12-08T07:50:46Z",
   "last_log": [
-   "rockstar_site: 0/1",
-   "gnews_en: 97/100",
+   "rockstar_site: 0/0",
+   "gnews_en: 98/100",
    "gnews_ru: 99/100",
    "gamesbeat: 0/10",
    "vgc: 9/10",
@@ -94954,7 +94993,7 @@
    "eurogamer: 2/100",
    "dexerto_gta: 4/50",
    "rockstarintel: 1/10",
-   "gtaboom: 30/30",
+   "gtaboom: 22/30",
    "⚠️ reddit: HTTP Error 404: Not Found",
    "tg_gtavistar: 8/15",
    "tg_gta6deluxe: 8/8",
