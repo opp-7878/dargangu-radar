@@ -1,73 +1,10 @@
 {
  "stories": [
   {
-   "id": "a05f81ac7a4f",
-   "title": "Сразу после GIMZZY LARP создатель CNF LARP переписал порт GTA 6 с Rust на C++ с нуля ради 60 FPS без генерации",
-   "first_seen": "2026-12-08T22:50:57Z",
-   "updated": "2026-12-08T22:50:57Z",
-   "items": [
-    {
-     "id": "a05f81ac7a4f",
-     "src": "gnews_ru",
-     "src_name": "Google News RU",
-     "outlet": "GoHa.Ru",
-     "group": "media_ru",
-     "weight": 40,
-     "alert": true,
-     "title": "Сразу после GIMZZY LARP создатель CNF LARP переписал порт GTA 6 с Rust на C++ с нуля ради 60 FPS без генерации",
-     "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQTG1YQUFYdnpFQ3FhRU1hVEtQRTFUTm5hYVZEZUlCR0twdnJINzdwWDE4ZlFzVy01SkJrVnBBbllzS1Z2RGpSTHFpcWViTF9vRDctOWdEYV9Na2thdlpaZVJfdmZLdUdaYkdiMXZKNzBKejg3bk0tRVNoWVJRcnRXc0E5YWU3V1ZXaTdVaS1IZFpYbkZvTEJWRDcxNkllbjBsM0dPLUJ5U0VNSDRjeG9IaDlLNzNUZmdiakc4LVZHUlFjR0d6OVBpcDlwSFJqQWVU?oc=5",
-     "ts": "2026-12-08T22:39:24Z",
-     "summary": ""
-    }
-   ],
-   "tags": [],
-   "score": 40,
-   "level": "PROBABLE",
-   "alerted": "",
-   "status": "new"
-  },
-  {
-   "id": "7e673394eed8",
-   "title": "GTA 6 - How To Get a Bulletproof (Or Bullet Resistant) Car",
-   "first_seen": "2026-12-08T22:50:57Z",
-   "updated": "2026-12-08T22:50:57Z",
-   "items": [
-    {
-     "id": "7e673394eed8",
-     "src": "gnews_en",
-     "src_name": "Google News EN",
-     "outlet": "IGN",
-     "group": "media",
-     "weight": 70,
-     "alert": true,
-     "title": "GTA 6 - How To Get a Bulletproof (Or Bullet Resistant) Car",
-     "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPY2w5emdNOGduVnJQOXhNUm42Ym5TeVFKQ3JqWmMtWHhGSm9fVlVMQXYwNXVNOUtFb1VZWmFqSWFxaVJ0eThOZThGSzdGYzFvaTdhZ0JoaXZ6VkRVbldoUXhVSVlQOC1oVDlRcno0VkxheHN4c1cwSExCaUttWUQwQ0Z4X2ZMQzN4?oc=5",
-     "ts": "2026-12-08T22:40:54Z",
-     "summary": ""
-    }
-   ],
-   "tags": [],
-   "score": 70,
-   "level": "PROBABLE",
-   "alerted": "yellow",
-   "status": "new",
-   "ai": {
-    "title_ru": "Как сделать машину пуленепробиваемой в GTA 6",
-    "summary": "IGN показал способы получить пуленепробиваемую или устойчивую к пулям машину в GTA 6. В материале разбирают, как защитить транспорт от огня противника. Это советы от IGN, без официального подтверждения от Rockstar.",
-    "idea": "Короткая инструкция: где и как добыть «танк на колёсах» в GTA 6 и не разориться. Зрителю важно — меньше чинить и дольше жить в перестрелках.",
-    "hook": "Хочешь ездить на танке на колёсах? Вот как сделать машину пуленепробиваемой.",
-    "stars": 3,
-    "scale": 5,
-    "model": "GigaChat-3-Ultra",
-    "at": "2026-12-08T22:51:01Z"
-   },
-   "msg_id": 3237
-  },
-  {
    "id": "6eaf504786e4",
    "title": "GTA 6’s unofficial PC port is now running on handhelds despite Take-Two’s clampdown",
    "first_seen": "2026-12-08T10:10:47Z",
-   "updated": "2026-12-08T22:40:51Z",
+   "updated": "2026-12-08T23:01:17Z",
    "items": [
     {
      "id": "6eaf504786e4",
@@ -328,6 +265,19 @@
      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOZW8zaVNBakVubjZ1clZ4THNBS0ZjM1lyLVNsRnlQV1RfRWh0WmtPZHRDMDh5RlppdkVmS3dUQ1BGc2RvLTJKVmgwRUdKOHQ3VmxGVEY1SjZpZ2VWcDE5ME5pN0N6ZWVfZlJ6MGVOdGtrVmcwZkJOd3VoX1FvUXlOdGFqUGRqN0hZVzVXczhZMXY3REtPT0QtS3hpcXNlZHZWY2RMbGNB0gGrAUFVX3lxTFAyMERnbE1tNWhUbFktem8zV2VIRzNDVTFLRWJWZVVFY0FZX3NYTFVOS0pac05pWkhELXVoVy1teVhfcHVqem5FMzJGQUpJc3cxSU1uZlRoU0R5Vm1ScF80ZTk0VExrYkFoMHJyZmd0NldSOVBlakJOZ01JSzhkYVB6WVMzZWY4NFpsMmh2YlpxTF9mbVlHUUJ1aXlqT2V0N2RFT1VvbUl1VVdrYw?oc=5",
      "ts": "2026-12-08T20:56:36Z",
      "summary": ""
+    },
+    {
+     "id": "bdbaf67d114c",
+     "src": "gnews_en",
+     "src_name": "Google News EN",
+     "outlet": "Aftermath",
+     "group": "media",
+     "weight": 50,
+     "alert": true,
+     "title": "Every Time I See Pissbaby PC Gamers Salivating Over An AI-Generated 'Port' Of GTA VI I Am Driven A Little More Mad",
+     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFB0ZHE0MUdRLVVrU1h3VW56QkVQRmRPZ3NJVkZaRVdBbjBKZmdqVUJUTlk5YzhRRXJ4T3h4SmpqMWt0NHlKVDhWRUxEUU1fYXVqRjNDNmZtSm1pVmtPc3VoN3I2TzU5Znc?oc=5",
+     "ts": "2026-12-08T22:54:30Z",
+     "summary": ""
     }
    ],
    "tags": [
@@ -340,6 +290,119 @@
    "level": "PROBABLE",
    "alerted": "dup",
    "status": "new"
+  },
+  {
+   "id": "64cddece0d0d",
+   "title": "GTA 6, Resident Evil Requiem, and Mixtape Among 60 Games on 2027 BAFTA Games Awards Longlist",
+   "first_seen": "2026-12-08T22:31:05Z",
+   "updated": "2026-12-08T23:01:17Z",
+   "items": [
+    {
+     "id": "64cddece0d0d",
+     "src": "gnews_en",
+     "src_name": "Google News EN",
+     "outlet": "IGN Nordic",
+     "group": "media",
+     "weight": 50,
+     "alert": true,
+     "title": "GTA 6, Resident Evil Requiem, and Mixtape Among 60 Games on 2027 BAFTA Games Awards Longlist",
+     "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPUVI0ZHcwcXNUZ2pGa3JMenBjRVFMZXhMSTMyWGlyVlFFYXRrZ05WeFN1eUxYSElQMFQtNzZvbjhIWUlPclhKRUM4Vi1oaHR0andCZnVBelBGZF9NT3VIYWZ6emFiM25VZmtHYWNacDdCUWtISXNFbTZ4OEQxWGZXMXFrZkQwaTNzbG9HZktpelBuQnpiY0E0dUZmSm1zXzh0N2FJc3hvSEY5cHJ4RXhOLVlndk0tUHNsOGVLb3ZRZzJFTFJ3cG9NeWliZkt5dnB1OWs0WDRfSQ?oc=5",
+     "ts": "2026-12-08T22:24:34Z",
+     "summary": ""
+    },
+    {
+     "id": "65348f0392a6",
+     "src": "gnews_en",
+     "src_name": "Google News EN",
+     "outlet": "IGN Southeast Asia",
+     "group": "media",
+     "weight": 50,
+     "alert": true,
+     "title": "GTA 6, Resident Evil Requiem, and Mixtape Among 60 Games on 2027 BAFTA Games Awards Longlist",
+     "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOa2ozWUROdkFuRjlGbjlYb2RRN2hkZnRTaTdGbE44dDdyMGhScUtIaVAwQTl6Wi1PNXFyeHlFVUxmd2VhbF96cldkby03MzU3c2hWeTM1aHNIRmNiYW5Da25RdjRBcWFidExWWE1QOFAwLTZhYXNYZ1c0T2V1WHZWbWpCaUcwU1NHZk1IenU5TlJyNDBSSUw1SnFoalJ1Nl9kR2tvXzVhZVJwRzc1Ym1PNWZJM1pKakNkb1I5WFhuVTlsb19zUkRuWG5YYlc0bXN4ZUdoY0RLeDJvVzVwM2l3blpuWmszQQ?oc=5",
+     "ts": "2026-12-08T22:56:54Z",
+     "summary": ""
+    }
+   ],
+   "tags": [],
+   "score": 58,
+   "level": "PROBABLE",
+   "alerted": "yellow",
+   "status": "new",
+   "ai": {
+    "title_ru": "GTA 6 в лонг-листе BAFTA 2027: что это значит",
+    "summary": "GTA 6 попала в лонг-лист BAFTA Games Awards 2027 среди 60 игр, сообщают IGN Nordic и IGN Southeast Asia. Это премия индустрии, а не гарантия наград — впереди шорт-лист и церемония.",
+    "idea": "Коротко объясняем, что такое BAFTA и почему попадание в лонг-лист — это лишь первый шаг. Зрителю важно понять статус новости без завышенных ожиданий.",
+    "hook": "GTA 6 уже в лонг-листе BAFTA 2027. Что это значит для нас?",
+    "stars": 3,
+    "scale": 5,
+    "model": "GigaChat-3-Ultra",
+    "at": "2026-12-08T23:01:21Z"
+   },
+   "msg_id": 3238
+  },
+  {
+   "id": "a05f81ac7a4f",
+   "title": "Сразу после GIMZZY LARP создатель CNF LARP переписал порт GTA 6 с Rust на C++ с нуля ради 60 FPS без генерации",
+   "first_seen": "2026-12-08T22:50:57Z",
+   "updated": "2026-12-08T22:50:57Z",
+   "items": [
+    {
+     "id": "a05f81ac7a4f",
+     "src": "gnews_ru",
+     "src_name": "Google News RU",
+     "outlet": "GoHa.Ru",
+     "group": "media_ru",
+     "weight": 40,
+     "alert": true,
+     "title": "Сразу после GIMZZY LARP создатель CNF LARP переписал порт GTA 6 с Rust на C++ с нуля ради 60 FPS без генерации",
+     "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQTG1YQUFYdnpFQ3FhRU1hVEtQRTFUTm5hYVZEZUlCR0twdnJINzdwWDE4ZlFzVy01SkJrVnBBbllzS1Z2RGpSTHFpcWViTF9vRDctOWdEYV9Na2thdlpaZVJfdmZLdUdaYkdiMXZKNzBKejg3bk0tRVNoWVJRcnRXc0E5YWU3V1ZXaTdVaS1IZFpYbkZvTEJWRDcxNkllbjBsM0dPLUJ5U0VNSDRjeG9IaDlLNzNUZmdiakc4LVZHUlFjR0d6OVBpcDlwSFJqQWVU?oc=5",
+     "ts": "2026-12-08T22:39:24Z",
+     "summary": ""
+    }
+   ],
+   "tags": [],
+   "score": 40,
+   "level": "PROBABLE",
+   "alerted": "",
+   "status": "new"
+  },
+  {
+   "id": "7e673394eed8",
+   "title": "GTA 6 - How To Get a Bulletproof (Or Bullet Resistant) Car",
+   "first_seen": "2026-12-08T22:50:57Z",
+   "updated": "2026-12-08T22:50:57Z",
+   "items": [
+    {
+     "id": "7e673394eed8",
+     "src": "gnews_en",
+     "src_name": "Google News EN",
+     "outlet": "IGN",
+     "group": "media",
+     "weight": 70,
+     "alert": true,
+     "title": "GTA 6 - How To Get a Bulletproof (Or Bullet Resistant) Car",
+     "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPY2w5emdNOGduVnJQOXhNUm42Ym5TeVFKQ3JqWmMtWHhGSm9fVlVMQXYwNXVNOUtFb1VZWmFqSWFxaVJ0eThOZThGSzdGYzFvaTdhZ0JoaXZ6VkRVbldoUXhVSVlQOC1oVDlRcno0VkxheHN4c1cwSExCaUttWUQwQ0Z4X2ZMQzN4?oc=5",
+     "ts": "2026-12-08T22:40:54Z",
+     "summary": ""
+    }
+   ],
+   "tags": [],
+   "score": 70,
+   "level": "PROBABLE",
+   "alerted": "yellow",
+   "status": "new",
+   "ai": {
+    "title_ru": "Как сделать машину пуленепробиваемой в GTA 6",
+    "summary": "IGN показал способы получить пуленепробиваемую или устойчивую к пулям машину в GTA 6. В материале разбирают, как защитить транспорт от огня противника. Это советы от IGN, без официального подтверждения от Rockstar.",
+    "idea": "Короткая инструкция: где и как добыть «танк на колёсах» в GTA 6 и не разориться. Зрителю важно — меньше чинить и дольше жить в перестрелках.",
+    "hook": "Хочешь ездить на танке на колёсах? Вот как сделать машину пуленепробиваемой.",
+    "stars": 3,
+    "scale": 5,
+    "model": "GigaChat-3-Ultra",
+    "at": "2026-12-08T22:51:01Z"
+   },
+   "msg_id": 3237
   },
   {
    "id": "ff7c9226f2ed",
@@ -879,32 +942,6 @@
      "title": "‘GTA VI’ isn’t set in Houston. But this Houstonian found the Bayou City all over Vice City.",
      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNanRseGF2VlhtcWkweHVVaGgxeHVLVm1NU1RUeWMyX1JfNGN5QUxZNllSaE54ZEFQMTZaVDRZS2NJMjlhbHZYX2dZRkFHNVBCbU9KbHdLdUs1Q0RmMkJtRmlLdlpwMmFnMHl2T2dkbzdBdVdvMTFDQ1RkTG5pRGxOZ3FEOTA4QQ?oc=5",
      "ts": "2026-12-08T22:18:58Z",
-     "summary": ""
-    }
-   ],
-   "tags": [],
-   "score": 50,
-   "level": "PROBABLE",
-   "alerted": "",
-   "status": "new"
-  },
-  {
-   "id": "64cddece0d0d",
-   "title": "GTA 6, Resident Evil Requiem, and Mixtape Among 60 Games on 2027 BAFTA Games Awards Longlist",
-   "first_seen": "2026-12-08T22:31:05Z",
-   "updated": "2026-12-08T22:31:05Z",
-   "items": [
-    {
-     "id": "64cddece0d0d",
-     "src": "gnews_en",
-     "src_name": "Google News EN",
-     "outlet": "IGN Nordic",
-     "group": "media",
-     "weight": 50,
-     "alert": true,
-     "title": "GTA 6, Resident Evil Requiem, and Mixtape Among 60 Games on 2027 BAFTA Games Awards Longlist",
-     "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPUVI0ZHcwcXNUZ2pGa3JMenBjRVFMZXhMSTMyWGlyVlFFYXRrZ05WeFN1eUxYSElQMFQtNzZvbjhIWUlPclhKRUM4Vi1oaHR0andCZnVBelBGZF9NT3VIYWZ6emFiM25VZmtHYWNacDdCUWtISXNFbTZ4OEQxWGZXMXFrZkQwaTNzbG9HZktpelBuQnpiY0E0dUZmSm1zXzh0N2FJc3hvSEY5cHJ4RXhOLVlndk0tUHNsOGVLb3ZRZzJFTFJ3cG9NeWliZkt5dnB1OWs0WDRfSQ?oc=5",
-     "ts": "2026-12-08T22:24:34Z",
      "summary": ""
     }
    ],
@@ -92640,152 +92677,11 @@
    "level": "PROBABLE",
    "alerted": "",
    "status": "new"
-  },
-  {
-   "id": "6d74267e87aa",
-   "title": "GTA 6 Is So Realistic That It's Leaving Real-Life Experts in Awe Over Details Like Radio Towers and Rock Formations",
-   "first_seen": "2026-12-01T22:01:12Z",
-   "updated": "2026-12-01T23:01:13Z",
-   "items": [
-    {
-     "id": "6d74267e87aa",
-     "src": "gnews_en",
-     "src_name": "Google News EN",
-     "outlet": "IGN",
-     "group": "media",
-     "weight": 70,
-     "alert": true,
-     "title": "GTA 6 Is So Realistic That It's Leaving Real-Life Experts in Awe Over Details Like Radio Towers and Rock Formations",
-     "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPNHpERHFtZzhjMXJjYzJxZXotWjFnTUdFVnE2R1VtRl9Wb055ZWkzeXVNQmc2WHVEUFU0eVB4TlBrSmI4MkNkRzVxRGozMlduNTVwaGVBTjFXLUpuRmVTV1BncHFqLVF3d215YUhaUzNVLXdDQUx4Tzhub2FJc1JTbXFWVTdQdEF4RUJYQkhmZEhBWlVCWFAtWmlwNEJ2Q2RxTWdBMjlzSkE4N1ZsMXphbElJZWFGTzF3YjU0SW9jOUJJbXF3SThaLTBNSlk5MnBxanozWDlMZVduZ0U?oc=5",
-     "ts": "2026-12-01T21:50:22Z",
-     "summary": ""
-    },
-    {
-     "id": "14c831d3fb3d",
-     "src": "ign",
-     "src_name": "IGN",
-     "outlet": "",
-     "group": "media",
-     "weight": 70,
-     "alert": true,
-     "title": "GTA 6 Is So Realistic That It's Leaving Real-Life Experts in Awe Over Details Like Radio Towers and Rock Formations",
-     "url": "https://www.ign.com/articles/gta-6-is-so-realistic-that-its-leaving-real-life-experts-in-awe-over-details-like-radio-towers-and-rock-formations",
-     "ts": "2026-12-01T21:50:20Z",
-     "summary": "GTA 6 is so realistic that it’s stunning real-life experts across numerous different fields, including geologists and tower technicians."
-    },
-    {
-     "id": "65db4942cbda",
-     "src": "gnews_en",
-     "src_name": "Google News EN",
-     "outlet": "IGN Pakistan",
-     "group": "media",
-     "weight": 50,
-     "alert": true,
-     "title": "GTA 6 Is So Realistic That It's Leaving Real-Life Experts in Awe Over Details Like Radio Towers and Rock Formations",
-     "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQMVRqWVYtR1hUSzBjWlpfNGJQZUVtUk50SlkwWkVzczNFajhrbGxDUkppREJvaUNVakdadEhTOWpSblg3Z1JsYjZFRHY2R2puMmMxNU1hSHJFME4yWmx6VHppSnNsclFTWGdjQnRxaVA2eW1KZGFUXzEzTmRfOXVMS01tSlZzQ1RYWWhQdWUzVXg1Wl8wM1FaeTY2Qjgzc1RHM18ybjlCaU5EZ29raWpVQUtWeU9MZFBlMVMybF9nbDJFeV90eWZZM2pReEdrcWp1TTRZaVpYbldaZ0NoZV96UlJiUGZBbWtENXRuaWV3akpkZw?oc=5",
-     "ts": "2026-12-01T22:05:06Z",
-     "summary": ""
-    },
-    {
-     "id": "8932d136c2b5",
-     "src": "gnews_en",
-     "src_name": "Google News EN",
-     "outlet": "IGN Nordic",
-     "group": "media",
-     "weight": 50,
-     "alert": true,
-     "title": "GTA 6 Is So Realistic That It's Leaving Real-Life Experts in Awe Over Details Like Radio Towers and Rock Formations",
-     "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOY1RLZGxDaHFPbjMwdFRPRVQzTzNUdWlxUkZZdGREazZCaVlEVDhac3ZwUmFISFdjMEdtLVNIUTEwQlNJWmc4elppNFZDOEVYeW00LXVsNnpsaGQ2ckFFSFhMSmZCejFzSlZocG9Gal9rQ01DSVNtdkVHYy01dUpMOWNSck9jMTVCVTZiUEx2Vl9LYkV4WGhNdkFQVlVMUFF4MnYxSmFLeGUxNUpoS3RTMjlNSXFuY0ZET2hpNjh4SEZFVlE3MXdiLURWQzllUlZtYVNJQjk0TG1VSTdpeEhIYVlmcGM?oc=5",
-     "ts": "2026-12-01T22:00:59Z",
-     "summary": ""
-    }
-   ],
-   "tags": [],
-   "score": 94,
-   "level": "PROBABLE",
-   "alerted": "yellow",
-   "status": "new",
-   "ai": {
-    "title_ru": "GTA 6 удивляет экспертов реальными деталями: башни и скалы",
-    "summary": "По данным IGN, GTA 6 поражает специалистов уровнем реализма — от радиовышек до скальных формаций. Эксперты отмечают, что детали мира выглядят как настоящие. Rockstar пока не комментировала эти оценки.",
-    "idea": "Сравнение реальных фото и кадров GTA 6: башни, скалы, текстуры. Зрителю интересно увидеть, где игра почти неотличима от реальности.",
-    "hook": "Эксперты в шоке от деталей GTA 6 — башни и скалы как настоящие.",
-    "stars": 3,
-    "scale": 5,
-    "model": "GigaChat-3-Ultra",
-    "at": "2026-12-01T22:01:16Z"
-   },
-   "msg_id": 2772
-  },
-  {
-   "id": "7674265dc120",
-   "title": "GTA VI started running on AMD Ryzen 5 7600X and Radeon RX 7900 GRE at 10 to 25 FPS",
-   "first_seen": "2026-12-01T19:20:46Z",
-   "updated": "2026-12-01T23:01:13Z",
-   "items": [
-    {
-     "id": "7674265dc120",
-     "src": "gnews_en",
-     "src_name": "Google News EN",
-     "outlet": "GameGPU",
-     "group": "media",
-     "weight": 50,
-     "alert": true,
-     "title": "GTA VI started running on AMD Ryzen 5 7600X and Radeon RX 7900 GRE at 10 to 25 FPS",
-     "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOLVN1cGJ1OU5xalZXaXJGYll6aUVwd3NjMURDZlRKaFpWM0N1ZlVYd1Nwa0IxY1psYk5FZkNmaGNmWFJ6UFo2TnlwU3FmNUQ2ejlvNEY3aGlmM3ZBN2NFQXBzVl9YUzBvVFpMbGFvUDRNYW43QWtHSlFWQm01ekdoc1RJdzlhZkdyeVJaT1h3RUxEWUdmc0lIdkJfNFJNa29nTE1xTGFQWTh0QmxSY2cydEJDZHU2QWdiQXk3eg?oc=5",
-     "ts": "2026-12-01T19:10:23Z",
-     "summary": ""
-    },
-    {
-     "id": "850f7787073c",
-     "src": "gnews_ru",
-     "src_name": "Google News RU",
-     "outlet": "GameGPU",
-     "group": "media_ru",
-     "weight": 40,
-     "alert": true,
-     "title": "GTA VI заработал на AMD Ryzen 5 7600X и Radeon RX 7900 GRE со скоростью от 10 до 25 FPS",
-     "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOTVhpRml2WnVTSUhVVFZ3Z0tlVkk5cGhQQ29TaDRfWWMxVXI1c29qbTVuZDk1N2dNZnp5czdYa2VDa1J3RXZ4TkJ3dkRmQVVhUUZaelpCLW1naVYwTk9zRE5xUG91MU9RNEhmVnlhM0VLUTdTS1ByckNsbXo3WUZoSFVWYjczdDkyWENJYWV5bTZYSzNTVXNRSlM1encwQnpTOVlfN3lnVnRzVEkyNUZzM3lqLXlDeWJR?oc=5",
-     "ts": "2026-12-01T19:10:23Z",
-     "summary": ""
-    }
-   ],
-   "tags": [],
-   "score": 50,
-   "level": "PROBABLE",
-   "alerted": "",
-   "status": "new"
-  },
-  {
-   "id": "e3b1b666e19e",
-   "title": "GTA 6 Child’s Play Walkthrough to Find and Rescue Rafa",
-   "first_seen": "2026-12-01T23:01:13Z",
-   "updated": "2026-12-01T23:01:13Z",
-   "items": [
-    {
-     "id": "e3b1b666e19e",
-     "src": "gtaboom",
-     "src_name": "GTA Boom",
-     "outlet": "",
-     "group": "fansite",
-     "weight": 45,
-     "alert": true,
-     "title": "GTA 6 Child’s Play Walkthrough to Find and Rescue Rafa",
-     "url": "https://www.gtaboom.com/gta-6-childs-play-walkthrough-b532",
-     "ts": "2026-12-01T22:53:36Z",
-     "summary": "Spot Rafa on the lit middle platform, take the second staircase down toward his room, then use the SUV’s east door to free him before the train comes."
-    }
-   ],
-   "tags": [],
-   "score": 45,
-   "level": "PROBABLE",
-   "alerted": "",
-   "status": "new"
   }
  ],
  "meta": {
   "started": "2026-10-14T06:27:48Z",
-  "last_run": "2026-12-08T22:51:01Z",
+  "last_run": "2026-12-08T23:01:22Z",
   "last_log": [
    "rockstar_site: 0/2",
    "gnews_en: 96/100",
