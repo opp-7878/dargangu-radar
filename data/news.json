@@ -1,6 +1,84 @@
 {
  "stories": [
   {
+   "id": "1fe0612f01be",
+   "title": "Regular Show Edit | 12/7/26 | Rocco Loves GTA VI",
+   "first_seen": "2026-12-08T09:20:46Z",
+   "updated": "2026-12-08T09:20:46Z",
+   "items": [
+    {
+     "id": "1fe0612f01be",
+     "src": "gnews_en",
+     "src_name": "Google News EN",
+     "outlet": "97.9 WRMF",
+     "group": "media",
+     "weight": 50,
+     "alert": true,
+     "title": "Regular Show Edit | 12/7/26 | Rocco Loves GTA VI",
+     "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1jM1J1ZzZoc29XcHRmN3d6YVVDd2NrTVZwaXBzMVJIc1UyT3QxM3VVci16cWlFamVTRlpCQk5tUnNxb011bmUtci1SWmJFdXNtempjV05SRUx2TTJEVjZDN3RuNkMwajZ2TUZjeWF1c2FtdUlk?oc=5",
+     "ts": "2026-12-07T19:18:10Z",
+     "summary": ""
+    }
+   ],
+   "tags": [],
+   "score": 50,
+   "level": "PROBABLE",
+   "alerted": "",
+   "status": "new"
+  },
+  {
+   "id": "47445c0e3557",
+   "title": "YAHOO POLL: Has your GTA 6 hype faded three weeks after launch?",
+   "first_seen": "2026-12-08T09:20:46Z",
+   "updated": "2026-12-08T09:20:46Z",
+   "items": [
+    {
+     "id": "47445c0e3557",
+     "src": "gnews_en",
+     "src_name": "Google News EN",
+     "outlet": "Yahoo News Singapore",
+     "group": "media",
+     "weight": 50,
+     "alert": true,
+     "title": "YAHOO POLL: Has your GTA 6 hype faded three weeks after launch?",
+     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNMTdpUVBRV25UeDlhR2FVMTRZY01udGo2SDlnMnpkNkNCcnhTalM4VHJ2M0Z6OG51Vm1yWVViaUdKdnpXSnY1czg5V1VBT2R1Yk5BY2RiVGJidWdmclgwZTdUcE5rYjBXN1pPUUx5OXEySlA5bWJ1UjlLSVFpWTA5ZmNxRWt1bXNCV243Y3p1ZElxZWM4aHI5WTVETUd3TWdfdXdlZA?oc=5",
+     "ts": "2026-12-08T09:09:07Z",
+     "summary": ""
+    }
+   ],
+   "tags": [],
+   "score": 50,
+   "level": "PROBABLE",
+   "alerted": "",
+   "status": "new"
+  },
+  {
+   "id": "c51f87366b27",
+   "title": "Почему NPC в GTA 6 такие агрессивные: ответ Rockstar",
+   "first_seen": "2026-12-08T09:20:46Z",
+   "updated": "2026-12-08T09:20:46Z",
+   "items": [
+    {
+     "id": "c51f87366b27",
+     "src": "gnews_ru",
+     "src_name": "Google News RU",
+     "outlet": "ITC.ua",
+     "group": "media_ru",
+     "weight": 40,
+     "alert": true,
+     "title": "Почему NPC в GTA 6 такие агрессивные: ответ Rockstar",
+     "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5neC1LNjhYVUpxOWtEOGlUREVCLTk1bVljRFpzdHBaMU10Nms4YkZIMDNZMjVwZVRGTVhVbTdzcm9waVlBaXFrTUpGUEdzdUdvcExEVTJSSnNWWUZEUkhMUC1wUlhWSFN4SU1PNjFLR001NkpOeks3Y3V0XzZ1d9IBgwFBVV95cUxNaEZjY2dYNG81cWhBYmN4dHRoSjN3VmZseDZoMVRkWm5ZLXVDUHJ5NVFUNTVzdjlWS29ieXBIU0NzNWt0dVZMdW43VktUVW5VbFh5Q2pfYWFVMHdGUy10MTNGVzFCWlRsZ0UwZmdSU2tpRzNqcWNnZ1B2RVVWOWc2VXFrZw?oc=5",
+     "ts": "2026-12-08T09:11:28Z",
+     "summary": ""
+    }
+   ],
+   "tags": [],
+   "score": 40,
+   "level": "PROBABLE",
+   "alerted": "",
+   "status": "new"
+  },
+  {
    "id": "527fc471cc6a",
    "title": "Вайбкодинг против Rockstar: история неофициального порта GTA VI / Комментарии / Хабр",
    "first_seen": "2026-12-08T09:10:56Z",
@@ -94920,11 +94998,11 @@
  ],
  "meta": {
   "started": "2026-10-14T06:27:48Z",
-  "last_run": "2026-12-08T09:10:56Z",
+  "last_run": "2026-12-08T09:20:46Z",
   "last_log": [
-   "rockstar_site: 0/0",
+   "rockstar_site: 0/1",
    "gnews_en: 96/100",
-   "gnews_ru: 99/100",
+   "gnews_ru: 97/100",
    "gamesbeat: 0/10",
    "vgc: 9/10",
    "insider_gaming: 2/10",
