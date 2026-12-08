@@ -1,6 +1,32 @@
 {
  "stories": [
   {
+   "id": "527fc471cc6a",
+   "title": "Вайбкодинг против Rockstar: история неофициального порта GTA VI / Комментарии / Хабр",
+   "first_seen": "2026-12-08T09:10:56Z",
+   "updated": "2026-12-08T09:10:56Z",
+   "items": [
+    {
+     "id": "527fc471cc6a",
+     "src": "gnews_ru",
+     "src_name": "Google News RU",
+     "outlet": "Хабр",
+     "group": "media_ru",
+     "weight": 40,
+     "alert": true,
+     "title": "Вайбкодинг против Rockstar: история неофициального порта GTA VI / Комментарии / Хабр",
+     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBMZ2lrUFlZWlNuSFNwWm9IUTRUdk5HN3JXVlBWSzlueWJUejBTOHlma0hOTUJ0VWtWU3RSdGJzM0VSTzduZGtmZ1Azd0FBcl92OTZIamZuUVdkMEJNZ2FlOWFiWGRaUTJzTTZkdVhpc1dzUQ?oc=5",
+     "ts": "2026-12-08T08:58:02Z",
+     "summary": ""
+    }
+   ],
+   "tags": [],
+   "score": 40,
+   "level": "PROBABLE",
+   "alerted": "",
+   "status": "new"
+  },
+  {
    "id": "8a6cd492cc00",
    "title": "Radeon RX 9070 and Ryzen 7 7700 hit 35 FPS with ray tracing in GTA 6 on PC",
    "first_seen": "2026-12-07T10:10:50Z",
@@ -94894,11 +94920,11 @@
  ],
  "meta": {
   "started": "2026-10-14T06:27:48Z",
-  "last_run": "2026-12-08T09:01:11Z",
+  "last_run": "2026-12-08T09:10:56Z",
   "last_log": [
    "rockstar_site: 0/0",
    "gnews_en: 96/100",
-   "gnews_ru: 98/100",
+   "gnews_ru: 99/100",
    "gamesbeat: 0/10",
    "vgc: 9/10",
    "insider_gaming: 2/10",
@@ -94908,7 +94934,7 @@
    "rockstarintel: 1/10",
    "gtaboom: 22/30",
    "⚠️ reddit: HTTP Error 404: Not Found",
-   "tg_gtavistar: 9/16",
+   "tg_gtavistar: 8/16",
    "tg_gta6deluxe: 8/8",
    "tg_gta6_m: 1/2",
    "tg_gta6newsdaily: 2/17"
