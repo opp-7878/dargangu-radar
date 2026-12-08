@@ -93356,100 +93356,11 @@
    "level": "PROBABLE",
    "alerted": "",
    "status": "new"
-  },
-  {
-   "id": "c80d5e305da3",
-   "title": "Should You Drink The Cup Inside the Storage In GTA 6? (Purple Drink)",
-   "first_seen": "2026-12-01T20:50:47Z",
-   "updated": "2026-12-01T20:50:47Z",
-   "items": [
-    {
-     "id": "c80d5e305da3",
-     "src": "gnews_en",
-     "src_name": "Google News EN",
-     "outlet": "IMDb",
-     "group": "media",
-     "weight": 50,
-     "alert": true,
-     "title": "Should You Drink The Cup Inside the Storage In GTA 6? (Purple Drink)",
-     "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFAzaFkyVmlPb0hkR25icUlNTjZROFJ2X2dHZm94ZGg2NjBsemdhT08xdndSWjRONHdmNVA1QjFyMThDVU9xcWlvWWQ1WFByalNxdEFfdDNLei12Z1dpa0l2Tm44ZGQ?oc=5",
-     "ts": "2026-12-01T18:39:36Z",
-     "summary": ""
-    }
-   ],
-   "tags": [],
-   "score": 50,
-   "level": "PROBABLE",
-   "alerted": "",
-   "status": "new"
-  },
-  {
-   "id": "04b456dca0f1",
-   "title": "GamesBeat Hollywood & Games event: Our agenda for a unified entertainment powerhouse",
-   "first_seen": "2026-12-01T20:50:47Z",
-   "updated": "2026-12-01T20:50:47Z",
-   "items": [
-    {
-     "id": "04b456dca0f1",
-     "src": "gamesbeat",
-     "src_name": "GamesBeat",
-     "outlet": "",
-     "group": "media",
-     "weight": 75,
-     "alert": true,
-     "title": "GamesBeat Hollywood & Games event: Our agenda for a unified entertainment powerhouse",
-     "url": "https://gamesbeat.com/gamesbeat-hollywood-games-event-our-star-filled-agenda-for-a-unified-entertainment-powerhouse/",
-     "ts": "2026-12-01T19:30:00Z",
-     "summary": "Grand Theft Auto VI made history as the biggest entertainment launch of all time, and it continues to set records with more than 53... The post GamesBeat Hollywood & Games event: Our agenda for a unified entertainment powerhouse appeared first on GamesBeat ."
-    }
-   ],
-   "tags": [],
-   "score": 75,
-   "level": "PROBABLE",
-   "alerted": "yellow",
-   "status": "new",
-   "ai": {
-    "title_ru": "GTA 6 — самый большой запуск в истории развлечений",
-    "summary": "По данным GamesBeat, Grand Theft Auto VI стала самым большим запуском в истории развлечений и продолжает ставить рекорды. В материале упоминают показатель свыше 53. Официально Rockstar цифры не раскрывала.",
-    "idea": "Короткий рекорд-тайм: за 30–40 секунд показываем вехи релиза и всплеск онлайна. Зрителю важно увидеть масштаб запуска в понятных цифрах и фактах.",
-    "hook": "GTA 6 — самый большой запуск в истории развлечений. Вот факты.",
-    "stars": 4,
-    "scale": 5,
-    "model": "GigaChat-3-Ultra",
-    "at": "2026-12-01T20:50:50Z"
-   },
-   "msg_id": 2768
-  },
-  {
-   "id": "4e0351fea18f",
-   "title": "Joe Rogan is surprised GTA 6 has no prostitution, then says the old mechanic was “a problem”",
-   "first_seen": "2026-12-01T20:50:47Z",
-   "updated": "2026-12-01T20:50:47Z",
-   "items": [
-    {
-     "id": "4e0351fea18f",
-     "src": "gnews_en",
-     "src_name": "Google News EN",
-     "outlet": "eGamers.io",
-     "group": "media",
-     "weight": 50,
-     "alert": true,
-     "title": "Joe Rogan is surprised GTA 6 has no prostitution, then says the old mechanic was “a problem”",
-     "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQRnJDT0JweEdKU1RHVmVZUkw2UTBURmZnZXluZjRjMXNEdzhuNkpGb2p5QXhvSVlaVS1SX3RFSTNBakxwMndnTWRQQlBCZUpLdmVBSTRJMXVnMzFVQnVoNGcyZm9ZazVLNlZZZ25ENlRUaXMzeVZLU0pqbG1IUDl0STdkQmQxNllSaDVPcjdveXFETFBRM1RrMnZDOHRIZEQ5SlppbXJqaU1QUnRjc2c?oc=5",
-     "ts": "2026-12-01T20:35:27Z",
-     "summary": ""
-    }
-   ],
-   "tags": [],
-   "score": 50,
-   "level": "PROBABLE",
-   "alerted": "",
-   "status": "new"
   }
  ],
  "meta": {
   "started": "2026-10-14T06:27:48Z",
-  "last_run": "2026-12-08T20:50:15Z",
+  "last_run": "2026-12-08T20:50:48Z",
   "last_log": [
    "rockstar_site: 0/2",
    "gnews_en: 97/100",
