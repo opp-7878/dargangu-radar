@@ -1,6 +1,106 @@
 {
  "stories": [
   {
+   "id": "65cb9c3bfeee",
+   "title": "Новый патч GTA 6 исправляет ошибки заданий и автосохранения, но денежный эксплойт пока под вопросом",
+   "first_seen": "2026-12-08T13:01:15Z",
+   "updated": "2026-12-08T13:01:15Z",
+   "items": [
+    {
+     "id": "65cb9c3bfeee",
+     "src": "gnews_ru",
+     "src_name": "Google News RU",
+     "outlet": "GoHa.Ru",
+     "group": "media_ru",
+     "weight": 40,
+     "alert": true,
+     "title": "Новый патч GTA 6 исправляет ошибки заданий и автосохранения, но денежный эксплойт пока под вопросом",
+     "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPMkZoTFVSa25CcUlabjhGY0pSS2gxRTdERG1NR3hwSUpXY1VYOC1kSm5sTFhGclNteEJ1LXdxd2RBOEJGald0WEg4N21oZlhURGJETFcyZXNBQ291eHJ4azFxdXJleU9qcHJZTG5wbkxLcFZtRW5heHJ0ekprNDB6NEtmYVliaUtWbHZuOUNFbGNVWVdhazZOYmJVTFJJMkF2RWJ0cXNFUUpBMTdjUG9rcTd3b3o1aEY3Zm1iYVNLWGxOMXZKYTk0Z1FB?oc=5",
+     "ts": "2026-12-08T12:46:30Z",
+     "summary": ""
+    }
+   ],
+   "tags": [],
+   "score": 40,
+   "level": "PROBABLE",
+   "alerted": "",
+   "status": "new"
+  },
+  {
+   "id": "2f094a383efb",
+   "title": "GTA 6 Update Fixes Notorious Wall-Clipping Glitch",
+   "first_seen": "2026-12-08T13:01:15Z",
+   "updated": "2026-12-08T13:01:15Z",
+   "items": [
+    {
+     "id": "2f094a383efb",
+     "src": "insider_gaming",
+     "src_name": "Insider Gaming (Tom Henderson)",
+     "outlet": "",
+     "group": "insider",
+     "weight": 65,
+     "alert": true,
+     "title": "GTA 6 Update Fixes Notorious Wall-Clipping Glitch",
+     "url": "https://insider-gaming.com/gta-6-update-fixes-notorious-wall-clipping-glitch/",
+     "ts": "2026-12-08T12:50:54Z",
+     "summary": "A GTA 6 glitch that allowed players to clip through walls has been fixed, and it undoes several key exploits. The post GTA 6 Update Fixes Notorious Wall-Clipping Glitch appeared first on Insider Gaming ."
+    }
+   ],
+   "tags": [],
+   "score": 65,
+   "level": "PROBABLE",
+   "alerted": "yellow",
+   "status": "new",
+   "ai": {
+    "title_ru": "Патч GTA 6 закрыл знаменитый баг с прохождением сквозь стены",
+    "summary": "По данным Insider Gaming (Tom Henderson), в GTA 6 вышел патч, который исправил баг с прохождением сквозь стены. Это обновление закрывает несколько ключевых эксплойтов, связанных с этим глюком.",
+    "idea": "Короткая нарезка: как баг ломал миссии и PvP, и как теперь всё работает после патча. Зрителю важно понять, что эксплойты пофиксили и честная игра вернулась.",
+    "hook": "Тот самый баг с прохождением сквозь стены в GTA 6 наконец-то починили.",
+    "stars": 3,
+    "scale": 5,
+    "model": "GigaChat-3-Ultra",
+    "at": "2026-12-08T13:01:21Z"
+   },
+   "msg_id": 3191
+  },
+  {
+   "id": "0c9fd31e9de8",
+   "title": "GTA 6: All Scarface easter eggs and references",
+   "first_seen": "2026-12-08T13:01:15Z",
+   "updated": "2026-12-08T13:01:15Z",
+   "items": [
+    {
+     "id": "0c9fd31e9de8",
+     "src": "vgc",
+     "src_name": "VGC",
+     "outlet": "",
+     "group": "media",
+     "weight": 70,
+     "alert": true,
+     "title": "GTA 6: All Scarface easter eggs and references",
+     "url": "https://www.videogameschronicle.com/guide/gta-6-scarface-easter-eggs-references/",
+     "ts": "2026-12-08T12:53:39Z",
+     "summary": "All Scarface easter eggs and the cosmetics that let you cosplay as Tony Montana in Grand Theft Auto 6"
+    }
+   ],
+   "tags": [],
+   "score": 70,
+   "level": "PROBABLE",
+   "alerted": "yellow",
+   "status": "new",
+   "ai": {
+    "title_ru": "Скарфейс в GTA 6: отсылки и косметика под Тони Монтану",
+    "summary": "По данным VGC, в GTA 6 нашли множество отсылок к фильму «Лицо со шрамом» и косметику, позволяющую стилизовать персонажа под Тони Монтану. Издание перечислило конкретные элементы и предметы кастомизации.",
+    "idea": "Короткий показ найденных отсылок и образа «под Тони» с быстрым таймкодом. Зрителю интересно увидеть, как собрать культовый стиль в игре.",
+    "hook": "Тони Монтана в Вайс-Сити? Показываю все отсылки к Скарфейс в GTA 6.",
+    "stars": 3,
+    "scale": 5,
+    "model": "GigaChat-3-Ultra",
+    "at": "2026-12-08T13:01:18Z"
+   },
+   "msg_id": 3190
+  },
+  {
    "id": "ffb5f604d2f3",
    "title": "Is There a Bullet Proof Car in GTA 6? Where to Find the Devil’s Rope Gauntlet",
    "first_seen": "2026-12-07T15:31:05Z",
@@ -94973,237 +95073,18 @@
    "status": "new",
    "ai_fail": 1,
    "ai_error": "JSONDecodeError: Expecting ':' delimiter: line 2 column 65 (char 66)"
-  },
-  {
-   "id": "fbe592e4d7fb",
-   "title": "Rockstar Games Confirms GTA 6 Was Designed With Future Updates in Mind",
-   "first_seen": "2026-12-01T01:01:19Z",
-   "updated": "2026-12-01T13:01:09Z",
-   "items": [
-    {
-     "id": "fbe592e4d7fb",
-     "src": "gnews_en",
-     "src_name": "Google News EN",
-     "outlet": "IGN Nordic",
-     "group": "media",
-     "weight": 50,
-     "alert": true,
-     "title": "Rockstar Games Confirms GTA 6 Was Designed With Future Updates in Mind",
-     "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQMWhCRFZlN0RUZHNHN3A3NVl3RkNBR01xOHp2alpNNGwtNEMxeU8teVJrN0dOQ0Y4QzRmMml0eXg4M2pKYlU3a1RjQW9vSnl3WWpxUHlDcmhsRVFlNUtCbmFvT0stSVNDem9vTTBmRFJrU2JvdkNnb3l6LVN5V24zNFRkYkJndHFkNTN4bDBwNnpZVC1SalNxWDZ5ZHh5R1RZRDFPOTZwZjM5ZnlrSjB1eWRabUJZWGUzLTdrcQ?oc=5",
-     "ts": "2026-12-01T00:50:33Z",
-     "summary": ""
-    },
-    {
-     "id": "7aa8bb08e345",
-     "src": "gnews_en",
-     "src_name": "Google News EN",
-     "outlet": "IGN Pakistan",
-     "group": "media",
-     "weight": 50,
-     "alert": true,
-     "title": "Rockstar Games Confirms GTA 6 Was Designed With Future Updates in Mind",
-     "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPdHZMLTNmbEhoTUdMNF9idnA1UzVoZjlYVW9sUWFLWGE2NGQwaUJQWnZnYWxaRnlLVmxMbDBXOWlfUDJIZmdlSW1wSWJ3QnRNNFZlOUNacnhqU3c3Nm03T2NwMmVoeVRsWDgtVnN6Nnl3RjR4RmxJOURRWVZFb3U2UVZwdFVORWNBU2p4enlBVGpSVjhIS1VZOXNZSVlVSTFQNVlxVDh0MkR1NnJVckkxNDdkeDg3TWZFaVFyLWRTNlNNV2V3bGtqYlB3?oc=5",
-     "ts": "2026-12-01T00:49:55Z",
-     "summary": ""
-    },
-    {
-     "id": "4c0c25d7f200",
-     "src": "ign",
-     "src_name": "IGN",
-     "outlet": "",
-     "group": "media",
-     "weight": 70,
-     "alert": true,
-     "title": "Rockstar Games Confirms GTA 6 Was Designed With Future Updates in Mind",
-     "url": "https://www.ign.com/articles/rockstar-games-confirms-gta-6-was-designed-with-future-updates-in-mind",
-     "ts": "2026-12-01T00:37:15Z",
-     "summary": "GTA 6 has been designed with longevity in mind, according to Rockstar Games."
-    },
-    {
-     "id": "e3bc3ab70881",
-     "src": "gnews_en",
-     "src_name": "Google News EN",
-     "outlet": "IGN Southeast Asia",
-     "group": "media",
-     "weight": 50,
-     "alert": true,
-     "title": "Rockstar Games Confirms GTA 6 Was Designed With Future Updates in Mind",
-     "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQcGJ4N0pJc3lMXzZKc0JJd293elMycEZMM19rS2FxbmFDNWZUTnpBWUZRaWxJUGdVX2Fqd3VPaVlmZzQ3QnpUdGVUaHdSV0ZBYWJ3aFFNOFRKQnI2NDh1MEhXVzZlcGFTUnFfTUF2V1RWSzJncU9TTWUwejZLd29Sc3VuY1hJcy1iVWU2eEptSXQ1OGxEc29TN3JVMlRlSERORzdvSUZwOWFjZ0cwdVBzUFFQUTFmNUxqdG9QajdTaFVVU0pOa21QVzJpdw?oc=5",
-     "ts": "2026-12-01T01:00:26Z",
-     "summary": ""
-    },
-    {
-     "id": "76eb974bdde3",
-     "src": "gnews_en",
-     "src_name": "Google News EN",
-     "outlet": "IGN",
-     "group": "media",
-     "weight": 70,
-     "alert": true,
-     "title": "Rockstar Games Confirms GTA 6 Was Designed With Future Updates in Mind",
-     "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOT2pUSTJ2OFdWX3JOblNzSXhlV3dEVDhaeUdSb3FUMlhNcy16T0lZbnpkb2ZvZjlfb29xUXZOaDhmYTdnRE9GWkZXcWtyQ0JLQnBTZnh6MXE0Rk9WZkpMSU5ra29DN1dLa1Z3bl96cjlTOG96Q01jb29qd2tKRzJBSEtuRGpJRzFQR3U1Rnpvd0JyUHhhOFB3eGRnRVFSNlZvX1g2TWdfcks1UXRyMDAtUDNmLTV6b0RCdEp3?oc=5",
-     "ts": "2026-12-01T12:55:10Z",
-     "summary": ""
-    }
-   ],
-   "tags": [
-    "анонс"
-   ],
-   "score": 100,
-   "level": "PROBABLE",
-   "alerted": "yellow",
-   "status": "new",
-   "ai": {
-    "title_ru": "Rockstar подтвердила: GTA 6 делали с прицелом на будущие обновления",
-    "summary": "По данным IGN Nordic, Rockstar Games подтвердила, что GTA 6 изначально проектировали с учётом будущих обновлений. Разработчики закладывали архитектуру под долгосрочную поддержку и контент после релиза.",
-    "idea": "Коротко объясняем, что игра изначально «собрана под обновления», и показываем кадры из трейлера как визуал. Зрителю важно понять, что контент после релиза будет — значит, игра проживёт дольше.",
-    "hook": "Rockstar официально подтвердила: GTA 6 строили под будущие обновления.",
-    "stars": 4,
-    "scale": 5,
-    "model": "GigaChat-3-Ultra",
-    "at": "2026-12-01T01:01:23Z"
-   },
-   "msg_id": 2685
-  },
-  {
-   "id": "ec047e06f7f6",
-   "title": "В Египте могут запретить GTA 6",
-   "first_seen": "2026-12-01T13:01:09Z",
-   "updated": "2026-12-01T13:01:09Z",
-   "items": [
-    {
-     "id": "ec047e06f7f6",
-     "src": "gnews_ru",
-     "src_name": "Google News RU",
-     "outlet": "Tribuna.com",
-     "group": "media_ru",
-     "weight": 40,
-     "alert": true,
-     "title": "В Египте могут запретить GTA 6",
-     "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQZU1PUkpEeXNXTGRIOFNtSF8xOUFUeEZsamJzQXdsWjZOTjZVeXNBVEs2dmV1clZaNjRNWU9pMEdSNXI1RkFDUGpMTV9qVXlMdDF0S3IwTVFDZmxkOXlncUxsN1hYcVVqOU10MXNOd0REbUVsdVB5QnExOUJqZ3MyZXphZzUyNXVQQ0HSAY8BQVVfeXFMTXFCQy0tZEFrZDVKS016eWRRMlNuSTBIVURBdXVVZ1pGQU5MVlBTdExTUVpBRTdBV3NHZHJja1JrRGdPaDNGY0VxUVF1LTJHSGRQM0ZISm9vdG4wMXRObjBKTWxzeWNjdVFjdXV1d2RfaDNuNnQ0YWUyeVdhZ0xfUElIbDRZUDN5M0ZHMGFySlU?oc=5",
-     "ts": "2026-12-01T12:06:00Z",
-     "summary": ""
-    }
-   ],
-   "tags": [],
-   "score": 40,
-   "level": "PROBABLE",
-   "alerted": "",
-   "status": "new"
-  },
-  {
-   "id": "7186db32d55b",
-   "title": "Виртуальный фотограф показал Вайс-Сити и Леониду из GTA 6 с высоты птичьего полёта",
-   "first_seen": "2026-12-01T13:01:09Z",
-   "updated": "2026-12-01T13:01:09Z",
-   "items": [
-    {
-     "id": "7186db32d55b",
-     "src": "gnews_ru",
-     "src_name": "Google News RU",
-     "outlet": "Shazoo",
-     "group": "media_ru",
-     "weight": 50,
-     "alert": true,
-     "title": "Виртуальный фотограф показал Вайс-Сити и Леониду из GTA 6 с высоты птичьего полёта",
-     "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPRWZVTUdzZEREb0UwRGswVHh2ejdZN0FzczI2bF90Q2l2UHhWSnRsTVBPdWZ3WHl5UFlXS0t5UU9OcHd0TEdHVFp3bTlsbW5GamVOT0w3WExNTXJ6S1lMa1AxajlsYTZ6M3hXdFFadDl2dGRENFBNWFpLNDQwSXhoUEM5bG9JSkZDY2pUTUctVWtuSHF1TDFUVmFaeGlOTkY1QXRkZUNrbjNfcEViRUxPcXFQbkl3RHM?oc=5",
-     "ts": "2026-12-01T12:40:00Z",
-     "summary": ""
-    }
-   ],
-   "tags": [],
-   "score": 50,
-   "level": "PROBABLE",
-   "alerted": "",
-   "status": "new"
-  },
-  {
-   "id": "5adb5477e233",
-   "title": "How To Find All Girlypop Vehicles In GTA 6",
-   "first_seen": "2026-12-01T13:01:09Z",
-   "updated": "2026-12-01T13:01:09Z",
-   "items": [
-    {
-     "id": "5adb5477e233",
-     "src": "gnews_en",
-     "src_name": "Google News EN",
-     "outlet": "GameSpot",
-     "group": "media",
-     "weight": 65,
-     "alert": true,
-     "title": "How To Find All Girlypop Vehicles In GTA 6",
-     "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNay1LZFhDUHdDVUU4NkcwT3JfVC1IdlZhZm1kZUpmSUtfVlFvSmJxWXZFMWZ2bi1sQ0RSTFdiNWtsMHRTaFFuc0xOdGxlR2gtZ2FxcUFmanlNM0U1ZE4zcUVDT0JzQnRQd3ZwV1ZsbmIyeTlZa1VvUTdGZmdRbW02WnRrTQ?oc=5",
-     "ts": "2026-12-01T12:50:24Z",
-     "summary": ""
-    },
-    {
-     "id": "a9e7ae350424",
-     "src": "gnews_en",
-     "src_name": "Google News EN",
-     "outlet": "GameSpot",
-     "group": "media",
-     "weight": 65,
-     "alert": true,
-     "title": "Best Standout Vehicles To Find In GTA 6",
-     "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1seWhudk9GYkFmODJRSkhkY3JoOHdCeE9USjJ0RXRkcm5MYzFsbGxvSlFSUkNTcF9VTjBYV1J0Y2x3Yk5Dd0JWV29sQ0Frc0RNWTVpbF9pVEZBQ3lJejE5SmFWWm43SllFaGRHck9HRlJlenBrenM2Zl9RelgwLXc?oc=5",
-     "ts": "2026-12-01T12:53:01Z",
-     "summary": ""
-    }
-   ],
-   "tags": [],
-   "score": 65,
-   "level": "PROBABLE",
-   "alerted": "yellow",
-   "status": "new",
-   "ai": {
-    "title_ru": "🔥 Машины GTA 6: лучшие и «girlypop» — где искать",
-    "summary": "GameSpot выпустил два гида по транспорту в GTA 6: лучшие выдающиеся машины и все «girlypop»-авто. В материалах рассказывают, где искать эти машины и чем они выделяются.",
-    "idea": "Короткий маршрут по точкам спавна: за 30–40 секунд показываем 3–5 машин и быстрый способ их забрать. Зрителю это даёт готовый план для старта без долгих поисков.",
-    "hook": "Нужны лучшие и girlypop-машины в GTA 6? Показываю, где их взять за минуту.",
-    "stars": 3,
-    "scale": 5,
-    "model": "GigaChat-3-Ultra",
-    "at": "2026-12-01T13:01:13Z"
-   },
-   "msg_id": 2720
-  },
-  {
-   "id": "fed8566e8e2a",
-   "title": "Sony is handing out refunds on GTA 6 – here’s how to get yours",
-   "first_seen": "2026-12-01T13:01:09Z",
-   "updated": "2026-12-01T13:01:09Z",
-   "items": [
-    {
-     "id": "fed8566e8e2a",
-     "src": "gnews_en",
-     "src_name": "Google News EN",
-     "outlet": "The Independent",
-     "group": "media",
-     "weight": 50,
-     "alert": true,
-     "title": "Sony is handing out refunds on GTA 6 – here’s how to get yours",
-     "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQV2NxdlljTWlQRHNvbndwYnZ2cGRPX1dxR281WE1TZjBjS1djT3VJR2RpbGZUQXNxV3RMdmc4bE1QYWZtZjRXWElUZW5LMzdDdWZhTURfbnFCdFJNTEJmUW9BZ2VHLWs4WVVxNWpXaERqS3JWdVA2WndOR1duT0pZdXJJOE53MnlYN24zSDB4a1NXM3F6eVNoNFV2eWhmYXR5TC1BTWtDNENIU1l1Sld4ZTZpc2pFOG5lLXV4Y1ZMNHc?oc=5",
-     "ts": "2026-12-01T12:54:00Z",
-     "summary": ""
-    }
-   ],
-   "tags": [],
-   "score": 50,
-   "level": "PROBABLE",
-   "alerted": "",
-   "status": "new"
   }
  ],
  "meta": {
   "started": "2026-10-14T06:27:48Z",
-  "last_run": "2026-12-08T12:50:55Z",
+  "last_run": "2026-12-08T13:01:22Z",
   "last_log": [
-   "rockstar_site: 0/1",
-   "gnews_en: 95/100",
+   "⚠️ rockstar_site: HTTP Error 429: Too Many Requests",
+   "⚠️ gnews_en: HTTP Error 429: Too Many Requests",
    "gnews_ru: 94/100",
    "gamesbeat: 0/10",
    "vgc: 8/10",
-   "insider_gaming: 3/10",
+   "insider_gaming: 4/10",
    "⚠️ ign: syntax error: line 1, column 0",
    "eurogamer: 2/100",
    "dexerto_gta: 5/50",
