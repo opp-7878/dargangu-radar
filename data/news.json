@@ -92556,106 +92556,11 @@
    "level": "PROBABLE",
    "alerted": "",
    "status": "new"
-  },
-  {
-   "id": "be00c4930636",
-   "title": "Should You Trust Halifax or Not in GTA 6?—Dubious Provenance Mission",
-   "first_seen": "2026-12-01T22:20:49Z",
-   "updated": "2026-12-01T23:20:48Z",
-   "items": [
-    {
-     "id": "be00c4930636",
-     "src": "insider_gaming",
-     "src_name": "Insider Gaming (Tom Henderson)",
-     "outlet": "",
-     "group": "insider",
-     "weight": 65,
-     "alert": true,
-     "title": "Should You Trust Halifax or Not in GTA 6?—Dubious Provenance Mission",
-     "url": "https://insider-gaming.com/should-you-trust-halifax-in-gta-6/",
-     "ts": "2026-12-01T22:17:05Z",
-     "summary": "Should you trust Halifax in GTA for the Dubious Provanance mission? The answer is simple if you want more loot. The post Should You Trust Halifax or Not in GTA 6?—Dubious Provenance Mission appeared first on Insider Gaming ."
-    },
-    {
-     "id": "cf369ff9130c",
-     "src": "gnews_en",
-     "src_name": "Google News EN",
-     "outlet": "Insider Gaming",
-     "group": "media",
-     "weight": 65,
-     "alert": true,
-     "title": "Should You Trust Halifax or Not in GTA 6?—Dubious Provenance Mission",
-     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5EczlCMWc3ckpDSVlmZEREaU5KYm55T04yMlZyYmQ4Zl9XZWdQeVZYbl9aZ3g5WEZxT0NGbE5XMzVfZEg4M0Q2UkFIdlFkZ2JTQWtBc1JhUDYyRmV3ZFh1eThYUk95U2lyMVc1ajBB?oc=5",
-     "ts": "2026-12-01T22:17:05Z",
-     "summary": ""
-    }
-   ],
-   "tags": [],
-   "score": 73,
-   "level": "PROBABLE",
-   "alerted": "",
-   "status": "new",
-   "ai_fail": 2,
-   "ai_error": "ValueError: нет полей: title_ru"
-  },
-  {
-   "id": "8018dc6ea2b4",
-   "title": "This Xbox bundle deal at Best Buy is a cure for 'GTA 6' FOMO",
-   "first_seen": "2026-12-01T23:20:48Z",
-   "updated": "2026-12-01T23:20:48Z",
-   "items": [
-    {
-     "id": "8018dc6ea2b4",
-     "src": "gnews_en",
-     "src_name": "Google News EN",
-     "outlet": "Mashable",
-     "group": "media",
-     "weight": 50,
-     "alert": true,
-     "title": "This Xbox bundle deal at Best Buy is a cure for 'GTA 6' FOMO",
-     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1lOGdWSmZiaTNHUFpWbHZlaVdHcllZTmd0T3h0YVhHcFhBellFaUtuZ3JKN3V3ZVdraUZocWFmWDV4b0ZFckctN05zc2FZVTEyUTJtQnA1SDZBZnU3VUk3cHIyQVJYZkZ5?oc=5",
-     "ts": "2026-12-01T23:03:45Z",
-     "summary": ""
-    }
-   ],
-   "tags": [],
-   "score": 50,
-   "level": "PROBABLE",
-   "alerted": "",
-   "status": "new"
-  },
-  {
-   "id": "55b75cad81fd",
-   "title": "GTA 6 на ПК, атака через поддельное приложение GTA6Cloud, которое крадёт пароли и кошельки",
-   "first_seen": "2026-12-01T23:20:48Z",
-   "updated": "2026-12-01T23:20:48Z",
-   "items": [
-    {
-     "id": "55b75cad81fd",
-     "src": "gnews_ru",
-     "src_name": "Google News RU",
-     "outlet": "Pasquale Pillitteri",
-     "group": "media_ru",
-     "weight": 40,
-     "alert": true,
-     "title": "GTA 6 на ПК, атака через поддельное приложение GTA6Cloud, которое крадёт пароли и кошельки",
-     "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPSi1zZF9yNDNNLTJscHdaa2Q4MUNLcUFJWEowc0RyTHpMXzZwRVpXNk5yYjNUZnd3bEdlQTJJelE3WnhlVEQ2aVZYWk1UZTZwMy1UTkIwTjZHN3J2cGJJVW5pTkhWSXVjRHFyUm5GUDdQLWdHNWZCXzVYclVKOTMyTGhGRjRFVXRkR0tIQ1ZYZXNhUk1DaXJZT3Z2Z0Y?oc=5",
-     "ts": "2026-12-01T23:15:36Z",
-     "summary": ""
-    }
-   ],
-   "tags": [
-    "ПК"
-   ],
-   "score": 55,
-   "level": "PROBABLE",
-   "alerted": "dup",
-   "status": "new"
   }
  ],
  "meta": {
   "started": "2026-10-14T06:27:48Z",
-  "last_run": "2026-12-08T23:10:54Z",
+  "last_run": "2026-12-08T23:20:54Z",
   "last_log": [
    "rockstar_site: 0/2",
    "gnews_en: 96/100",
