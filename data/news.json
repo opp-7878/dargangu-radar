@@ -1,6 +1,32 @@
 {
  "stories": [
   {
+   "id": "dca7fb8fbcd6",
+   "title": "Фанаты GTA 6 исследуют жуткую пасхалку",
+   "first_seen": "2026-12-08T05:31:02Z",
+   "updated": "2026-12-08T05:31:02Z",
+   "items": [
+    {
+     "id": "dca7fb8fbcd6",
+     "src": "gnews_ru",
+     "src_name": "Google News RU",
+     "outlet": "Игромания",
+     "group": "media_ru",
+     "weight": 50,
+     "alert": true,
+     "title": "Фанаты GTA 6 исследуют жуткую пасхалку",
+     "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNdklfUXpoMHBSSlNuZktFU2t6MlNmbmQ2OW9HVF8tZkRia3kyRjBRcVdxQXRCUDFKcHRHc2habzAzbzBTMGw0cDlqdmQ3Ujcwa1dDNEQ0SVo5a2dKTjF4YXBiU0pVckVqeG9kVl9kTTZ6ejhNMHVUYzg5cVktMWpHYjhDRmdNbmFTalBoYVhGQ29uRlRl?oc=5",
+     "ts": "2026-12-08T05:25:54Z",
+     "summary": ""
+    }
+   ],
+   "tags": [],
+   "score": 50,
+   "level": "PROBABLE",
+   "alerted": "",
+   "status": "new"
+  },
+  {
    "id": "fb4815eb32ec",
    "title": "GTA 6 Excitement Causes PS1 Game To Sell For $25,000",
    "first_seen": "2026-12-07T22:01:15Z",
@@ -95282,67 +95308,15 @@
    "level": "PROBABLE",
    "alerted": "",
    "status": "new"
-  },
-  {
-   "id": "e6444b34beac",
-   "title": "GTA 6: The ultimate guide to making money fast in single-player mode",
-   "first_seen": "2026-12-01T05:30:59Z",
-   "updated": "2026-12-01T05:30:59Z",
-   "items": [
-    {
-     "id": "e6444b34beac",
-     "src": "gnews_en",
-     "src_name": "Google News EN",
-     "outlet": "Red Bull",
-     "group": "media",
-     "weight": 50,
-     "alert": true,
-     "title": "GTA 6: The ultimate guide to making money fast in single-player mode",
-     "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1tME5rdXhtSzYxTGNHYXFvVXI1QW9MQldQb092LXNLMHJZNHVIYXVpUTM0SDhZenNXLVZNeHBPVERPTDg0UWlfSmM4b3ZISndvRFhlTFNJOEtDZU5JQTd3eFBOQXdHLS1XREM4cExEMGpaaDZhSjlWTDZLdw?oc=5",
-     "ts": "2026-11-30T22:36:53Z",
-     "summary": ""
-    }
-   ],
-   "tags": [],
-   "score": 50,
-   "level": "PROBABLE",
-   "alerted": "",
-   "status": "new"
-  },
-  {
-   "id": "f48714622b9b",
-   "title": "GTA 6 launch pushes live-service game attention below 50% for the first time since 2019",
-   "first_seen": "2026-12-01T05:30:59Z",
-   "updated": "2026-12-01T05:30:59Z",
-   "items": [
-    {
-     "id": "f48714622b9b",
-     "src": "gnews_en",
-     "src_name": "Google News EN",
-     "outlet": "TweakTown",
-     "group": "media",
-     "weight": 50,
-     "alert": true,
-     "title": "GTA 6 launch pushes live-service game attention below 50% for the first time since 2019",
-     "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNRWVvVTZBREpqa2NLRE9VQzY3OXJhbkhobkZaU0JnX2tpdW8ydGRXMFZGR3k4alJRYnRYcjBKQTBreHROdjcyMElJT2hUYjV1b3J2MzcxdkFYemduTHQ5eXFkaXQybG5aQUg5UGlXSU1KaVFvU2trRXNBeVhxSzFtV1JzWWxKTkhUa2VRU3ljNUFaRUVRcHF1cGd4OWFkTUYtZ0RpNEFOVWNXVmdEVEJKbXhhQWNuUWtDc1FjMVZlNTNMcEhZMHp0OUxLS1ZELXZ5Qkg3SkEyQU1sY0U?oc=5",
-     "ts": "2026-12-01T05:27:01Z",
-     "summary": ""
-    }
-   ],
-   "tags": [],
-   "score": 50,
-   "level": "PROBABLE",
-   "alerted": "",
-   "status": "new"
   }
  ],
  "meta": {
   "started": "2026-10-14T06:27:48Z",
-  "last_run": "2026-12-08T05:20:47Z",
+  "last_run": "2026-12-08T05:31:02Z",
   "last_log": [
    "rockstar_site: 0/1",
    "gnews_en: 98/100",
-   "gnews_ru: 98/100",
+   "gnews_ru: 99/100",
    "gamesbeat: 0/10",
    "vgc: 9/10",
    "insider_gaming: 3/10",
