@@ -1,6 +1,112 @@
 {
  "stories": [
   {
+   "id": "6eaf504786e4",
+   "title": "Someone already got an unofficial GTA 6 PC port running on their Lenovo Legion Go S handheld",
+   "first_seen": "2026-12-08T10:10:47Z",
+   "updated": "2026-12-08T10:50:49Z",
+   "items": [
+    {
+     "id": "6eaf504786e4",
+     "src": "gnews_en",
+     "src_name": "Google News EN",
+     "outlet": "PC Guide",
+     "group": "media",
+     "weight": 50,
+     "alert": true,
+     "title": "Someone already got an unofficial GTA 6 PC port running on their Lenovo Legion Go S handheld",
+     "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPd2gxUnRXN2F3a3luMmo3N3g4TjU0SlBzd25sR1VVZDFES25nR05lOXVseHVwdEs1dWl0dTN6cEI3S2NmcG5Pa04tWXVSODlucVNmQTNwNGpjQnZkWElZYkdZb0JUOGc5Y3pKZENiM213U2ZtYVNmOWE5RVhnNjZTcnJmdUl2RmdNT3Nfd1VUUEZ1QjMtMzBUTm1uM1daM2Q2QlBob1BhMGF2UHU3N25EdVgwekJuRHYtdHNPQy1iWQ?oc=5",
+     "ts": "2026-12-08T10:03:32Z",
+     "summary": ""
+    },
+    {
+     "id": "4d8eeeb1baae",
+     "src": "gnews_ru",
+     "src_name": "Google News RU",
+     "outlet": "Hardwareluxx Russia",
+     "group": "media_ru",
+     "weight": 40,
+     "alert": true,
+     "title": "GTA 6: неофициальную ПК-версию запустили на портативной консоли Lenovo Legion Go S",
+     "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNSlpKWU9MSllUbDBjRklHSHlQWFRfUS0xWlFBa05UVU5wcnd3OXJMUGJ0UjhOeE4weVJQRVdyWld5TU5qaFhVWGZPODByQzNXMVhoOHhUNUQ3bmdNMWtLS2d0cUtodzFiY3h3bHZNcnpJZTRUak1oc3J5VWRaTlh2SzVUSEpvR1dKSHNDRDJYRGhYX0NfOEZZNW1rNi0weVVKUkZVeXVhbW9zN2xGLXE2ejRIU0FoWlNNSXcyanZjdUE4ejktVDQtdEpObnVMTW5NcDJqdGRQckFQVzQ?oc=5",
+     "ts": "2026-12-08T10:44:26Z",
+     "summary": ""
+    }
+   ],
+   "tags": [
+    "ПК"
+   ],
+   "score": 73,
+   "level": "PROBABLE",
+   "alerted": "dup",
+   "status": "new"
+  },
+  {
+   "id": "c5ec1daaa78a",
+   "title": "GTA 6: CyberLeek угрожает выложить полную сюжетную кампанию игры",
+   "first_seen": "2026-12-08T10:50:49Z",
+   "updated": "2026-12-08T10:50:49Z",
+   "items": [
+    {
+     "id": "c5ec1daaa78a",
+     "src": "gnews_ru",
+     "src_name": "Google News RU",
+     "outlet": "Hardwareluxx Russia",
+     "group": "media_ru",
+     "weight": 40,
+     "alert": true,
+     "title": "GTA 6: CyberLeek угрожает выложить полную сюжетную кампанию игры",
+     "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQR09pMktFOXBEaV90N2NhN1JRdHQ4RUhkT2kyRHpFcDNkTWdiS0o4OEpBZGlZa2FuRTM2N1dNT3VDY0QtV0VSUnJBTHVNekQ5dk1JQjV4ZF9aMlYzYjNkVVlPdDdpczJsZm5zYXluYngzeVBUNXIyaENGYnFqLUE1NVlIaVZNMDVZU083WUU0dnlreUU1TzZYcUgwV0stak1DdlFrLWRTSk5tSFZSd1VRbHVIT3MzZ2VqWDdVNW1yOVk0ZDJjMDlNVg?oc=5",
+     "ts": "2026-12-08T09:08:42Z",
+     "summary": ""
+    }
+   ],
+   "tags": [
+    "слив"
+   ],
+   "score": 55,
+   "level": "SPECULATION",
+   "alerted": "yellow",
+   "status": "new",
+   "ai": {
+    "title_ru": "CyberLeek грозит слить сюжет GTA 6: что известно",
+    "summary": "По данным Hardwareluxx Russia, CyberLeek угрожает выложить полную сюжетную кампанию GTA 6. Официально Rockstar это не подтверждала.",
+    "idea": "Коротко разбираем угрозу CyberLeek и чем рискуют игроки — спойлеры против хайпа. В кадре — таймер и логотип GTA 6 для напряжения.",
+    "hook": "CyberLeek снова угрожает: он обещает слить сюжет GTA 6 целиком.",
+    "stars": 4,
+    "scale": 5,
+    "model": "GigaChat-3-Ultra",
+    "at": "2026-12-08T10:50:54Z"
+   },
+   "msg_id": 3176
+  },
+  {
+   "id": "ef489d5ca8b4",
+   "title": "Менее 10% игроков добрались до финальной части GTA VI",
+   "first_seen": "2026-12-08T10:50:49Z",
+   "updated": "2026-12-08T10:50:49Z",
+   "items": [
+    {
+     "id": "ef489d5ca8b4",
+     "src": "tg_gtavistar",
+     "src_name": "TG @GTAVIStar",
+     "outlet": "",
+     "group": "telegram_ru",
+     "weight": 45,
+     "alert": true,
+     "title": "Менее 10% игроков добрались до финальной части GTA VI",
+     "url": "https://t.me/GTAVIStar/1151",
+     "ts": "2026-12-08T10:40:37Z",
+     "summary": "Менее 10% игроков добрались до финальной части GTA VI • Спустя две недели после релиза лишь около 10% игроков завершили четвёртую главу и перешли к финальной части истории Джейсона и Люсии. Такие данные показывают трекеры достижений PlayStation и Xbox. • Большинство пока не спешит завершать сюжет: игроки исследуют Леониду, выполняют побочные задания и проверяют самые разные возможности открытого мира. А вы прошли уже игру? ❤️ — да 🔥 — нет 6️⃣ GTA VI News 💝 💬 Наш чатик"
+    }
+   ],
+   "tags": [],
+   "score": 45,
+   "level": "PROBABLE",
+   "alerted": "",
+   "status": "new"
+  },
+  {
    "id": "48b7e8d514b9",
    "title": "GTA 6 First Official Post-Launch Release Arrives December 18",
    "first_seen": "2026-12-08T10:40:48Z",
@@ -458,34 +564,6 @@
    "status": "new",
    "ai_fail": 1,
    "ai_error": "ValueError: нет полей: title_ru"
-  },
-  {
-   "id": "6eaf504786e4",
-   "title": "Someone already got an unofficial GTA 6 PC port running on their Lenovo Legion Go S handheld",
-   "first_seen": "2026-12-08T10:10:47Z",
-   "updated": "2026-12-08T10:10:47Z",
-   "items": [
-    {
-     "id": "6eaf504786e4",
-     "src": "gnews_en",
-     "src_name": "Google News EN",
-     "outlet": "PC Guide",
-     "group": "media",
-     "weight": 50,
-     "alert": true,
-     "title": "Someone already got an unofficial GTA 6 PC port running on their Lenovo Legion Go S handheld",
-     "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPd2gxUnRXN2F3a3luMmo3N3g4TjU0SlBzd25sR1VVZDFES25nR05lOXVseHVwdEs1dWl0dTN6cEI3S2NmcG5Pa04tWXVSODlucVNmQTNwNGpjQnZkWElZYkdZb0JUOGc5Y3pKZENiM213U2ZtYVNmOWE5RVhnNjZTcnJmdUl2RmdNT3Nfd1VUUEZ1QjMtMzBUTm1uM1daM2Q2QlBob1BhMGF2UHU3N25EdVgwekJuRHYtdHNPQy1iWQ?oc=5",
-     "ts": "2026-12-08T10:03:32Z",
-     "summary": ""
-    }
-   ],
-   "tags": [
-    "ПК"
-   ],
-   "score": 65,
-   "level": "PROBABLE",
-   "alerted": "dup",
-   "status": "new"
   },
   {
    "id": "8387fc289a99",
@@ -94849,69 +94927,13 @@
    "level": "PROBABLE",
    "alerted": "",
    "status": "new"
-  },
-  {
-   "id": "befd13ace3db",
-   "title": "Fake GTA VI Streaming Client Delivers Rust Infostealer Targeting Passwords and Crypto Wallets",
-   "first_seen": "2026-12-01T10:50:54Z",
-   "updated": "2026-12-01T10:50:54Z",
-   "items": [
-    {
-     "id": "befd13ace3db",
-     "src": "gnews_en",
-     "src_name": "Google News EN",
-     "outlet": "GBHackers News",
-     "group": "media",
-     "weight": 50,
-     "alert": true,
-     "title": "Fake GTA VI Streaming Client Delivers Rust Infostealer Targeting Passwords and Crypto Wallets",
-     "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBYLVA0Q1k1LVdWQUZfMVB2alMydkhFd2tTbHlwbE91OG53NHJjR0tFRE1Cek9rTmlhQjJkSDlhX29ZNmtqcXBDeVVhVTJ0Zl9JRHY4eEJNONIBXEFVX3lxTE90NWVXZThHT1c2WjZHaDAxckR5ZXNDVU5obktzRV95QVVMVnZ4Tk4wWlYxRm9BX3drNHJFU3NGaXk5R3pGRmpiVWFlZkVIODVCOERoWURpVnFnZ3I4?oc=5",
-     "ts": "2026-12-01T09:56:15Z",
-     "summary": ""
-    }
-   ],
-   "tags": [],
-   "score": 50,
-   "level": "PROBABLE",
-   "alerted": "",
-   "status": "new"
-  },
-  {
-   "id": "e025bfe16c5b",
-   "title": "Rockstar добавила отсылку к сливам GTA VI",
-   "first_seen": "2026-12-01T10:50:54Z",
-   "updated": "2026-12-01T10:50:54Z",
-   "items": [
-    {
-     "id": "e025bfe16c5b",
-     "src": "tg_gtavistar",
-     "src_name": "TG @GTAVIStar",
-     "outlet": "",
-     "group": "telegram_ru",
-     "weight": 45,
-     "alert": true,
-     "title": "Rockstar добавила отсылку к сливам GTA VI",
-     "url": "https://t.me/GTAVIStar/1109",
-     "ts": "2026-12-01T10:46:11Z",
-     "summary": "Rockstar добавила отсылку к сливам GTA VI • В игре можно наткнуться на парочку грабителей, которые сильно похожи на главных героев, которые были показаны ещё в сливах 2022 года. 6️⃣ GTA VI News 💝 💬 Наш чат"
-    }
-   ],
-   "tags": [
-    "слив"
-   ],
-   "score": 60,
-   "level": "SPECULATION",
-   "alerted": "",
-   "status": "new",
-   "ai_fail": 1,
-   "ai_error": "ValueError: нет полей: title_ru"
   }
  ],
  "meta": {
   "started": "2026-10-14T06:27:48Z",
-  "last_run": "2026-12-08T10:40:52Z",
+  "last_run": "2026-12-08T10:50:54Z",
   "last_log": [
-   "rockstar_site: 0/0",
+   "rockstar_site: 0/1",
    "gnews_en: 96/100",
    "gnews_ru: 94/100",
    "gamesbeat: 0/10",
@@ -94923,7 +94945,7 @@
    "rockstarintel: 2/10",
    "gtaboom: 22/30",
    "⚠️ reddit: HTTP Error 404: Not Found",
-   "tg_gtavistar: 8/16",
+   "tg_gtavistar: 9/17",
    "tg_gta6deluxe: 8/8",
    "tg_gta6_m: 1/2",
    "tg_gta6newsdaily: 0/17"
