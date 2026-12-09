@@ -1,6 +1,971 @@
 {
  "stories": [
   {
+   "id": "6eaf504786e4",
+   "title": "GTA 6’s unofficial PC port is now running on handhelds despite Take-Two’s clampdown",
+   "first_seen": "2026-12-08T10:10:47Z",
+   "updated": "2026-12-09T01:40:44Z",
+   "items": [
+    {
+     "id": "6eaf504786e4",
+     "src": "gnews_en",
+     "src_name": "Google News EN",
+     "outlet": "PC Guide",
+     "group": "media",
+     "weight": 50,
+     "alert": true,
+     "title": "Someone already got an unofficial GTA 6 PC port running on their Lenovo Legion Go S handheld",
+     "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPd2gxUnRXN2F3a3luMmo3N3g4TjU0SlBzd25sR1VVZDFES25nR05lOXVseHVwdEs1dWl0dTN6cEI3S2NmcG5Pa04tWXVSODlucVNmQTNwNGpjQnZkWElZYkdZb0JUOGc5Y3pKZENiM213U2ZtYVNmOWE5RVhnNjZTcnJmdUl2RmdNT3Nfd1VUUEZ1QjMtMzBUTm1uM1daM2Q2QlBob1BhMGF2UHU3N25EdVgwekJuRHYtdHNPQy1iWQ?oc=5",
+     "ts": "2026-12-08T10:03:32Z",
+     "summary": ""
+    },
+    {
+     "id": "4d8eeeb1baae",
+     "src": "gnews_ru",
+     "src_name": "Google News RU",
+     "outlet": "Hardwareluxx Russia",
+     "group": "media_ru",
+     "weight": 40,
+     "alert": true,
+     "title": "GTA 6: неофициальную ПК-версию запустили на портативной консоли Lenovo Legion Go S",
+     "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNSlpKWU9MSllUbDBjRklHSHlQWFRfUS0xWlFBa05UVU5wcnd3OXJMUGJ0UjhOeE4weVJQRVdyWld5TU5qaFhVWGZPODByQzNXMVhoOHhUNUQ3bmdNMWtLS2d0cUtodzFiY3h3bHZNcnpJZTRUak1oc3J5VWRaTlh2SzVUSEpvR1dKSHNDRDJYRGhYX0NfOEZZNW1rNi0weVVKUkZVeXVhbW9zN2xGLXE2ejRIU0FoWlNNSXcyanZjdUE4ejktVDQtdEpObnVMTW5NcDJqdGRQckFQVzQ?oc=5",
+     "ts": "2026-12-08T10:44:26Z",
+     "summary": ""
+    },
+    {
+     "id": "62f83ea78c31",
+     "src": "gnews_en",
+     "src_name": "Google News EN",
+     "outlet": "Mashable",
+     "group": "media",
+     "weight": 50,
+     "alert": true,
+     "title": "'GTA 6' illegal PC port now reportedly runs on handheld systems",
+     "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPMjVwS3ZVcEVIRTUzcFVFYXdUQlNFcGJHVVFkdUYxUlV1emxPendIVjZ4WWNLR1JDQVVVcDJQYmM0YnlLWml5VTJXTGgxdksyRXF4MjhTLXVtVHFJRWxONTFKcmdXQVA4VnBIVGxSNmhJTWh1SUJxc05DYmFoSlpQNjhjekE0YWVVWURic1luTGl6TlgycGc1ZlFhTQ?oc=5",
+     "ts": "2026-12-08T11:03:45Z",
+     "summary": ""
+    },
+    {
+     "id": "5fa72b0ddeb4",
+     "src": "gnews_en",
+     "src_name": "Google News EN",
+     "outlet": "GameGPU",
+     "group": "media",
+     "weight": 50,
+     "alert": true,
+     "title": "The unofficial GTA VI port for PC was transformed with DLSS 5 at the cost of losing only 10 FPS.",
+     "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNWVNILTAwZkVCTmJmRTBXQjItSmRlTkh0WVp5ZXlsdDRsRWwxTDNrTkVFdTItMjlFd3J4T1p4ckt0b1Z6UEE1MUNDVk5YYVNfV1FPSUhCX0NMUkhZUk0xRkVfWU1KTDFxak9XZU9rcXFNQ3RPLWtIRXNtczl2R0UtVnFuV0VqMFF4eGZJZmlvUzBzaTJaZlE5eHRqaHM0a1RIdWw0MVhMVlotRUQ5X3diOUN5cUFiYTk3V1pCM0tHY3JpM3pp?oc=5",
+     "ts": "2026-12-08T11:51:19Z",
+     "summary": ""
+    },
+    {
+     "id": "51660581b747",
+     "src": "gnews_en",
+     "src_name": "Google News EN",
+     "outlet": "Notebookcheck",
+     "group": "media",
+     "weight": 50,
+     "alert": true,
+     "title": "Official GTA 6 PC port: Leaker thinks Rockstar might release game earlier but wanted to wait for next-gen CPUs",
+     "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOSWVyWm1aNmpfaWhlZXFNSnB4Ty1BTGRGMlROb09WVmwzUmp3WkJURWp6aEdOTWNRaTVvYlZXTDQ1ekg1SEdGazQ2dXpJZjJtZkhHdllURUY3dTNUcEoyZWlPU1RCRjFkZVJ5Wjc3a2RXQ3M5WUxuNVc4NWMtY29BVWxIdzJ5dHdJTFd3aENRT0Vtd0h2Q2FHSGFMMTlIT3VHQWhRbnhodTFHdzR3MU8wNGRGMFBWR3NSYi1fY0dkcURqaUM3WmFzMWdSVFVwZ1MxUnk5WkdKc0NnNkJ0R0xBWjNwckM5YlRRSWc?oc=5",
+     "ts": "2026-12-08T12:46:00Z",
+     "summary": ""
+    },
+    {
+     "id": "decf3f496f86",
+     "src": "gnews_ru",
+     "src_name": "Google News RU",
+     "outlet": "GameGPU",
+     "group": "media_ru",
+     "weight": 40,
+     "alert": true,
+     "title": "Неофициальный порт GTA VI на ПК преобразили с помощью DLSS 5 за счёт потери всего 10 FPS",
+     "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPLXI4VGlSNU5WRGxKb2ZucV9lZmxkSkhuaXlRRWlrVXNVOXdiSHdWVnBUcnprZHExdlVxUE52bk9NTl92Z2NEb1JkNnR6QVJXV2sybm1CSklSaXBYOENCOWp4ZWhGSExMLTFtUWo1QnZDVEJUbmFkejN2aXFyZGhYWEJ1V0ZVQmprVUJhMmxzOVRTQmJnaFVIdGhUZXJIbVo3cC14aE8yZEp4ZjZHbEVYUG5LUVFDWFJ3RVo0cERIeEI?oc=5",
+     "ts": "2026-12-08T11:51:19Z",
+     "summary": ""
+    },
+    {
+     "id": "c412550725ca",
+     "src": "gnews_en",
+     "src_name": "Google News EN",
+     "outlet": "GameGPU",
+     "group": "media",
+     "weight": 50,
+     "alert": true,
+     "title": "An unofficial PC port of Grand Theft Auto VI was launched on a GeForce GTX 1080 Ti graphics card with 33 FPS.",
+     "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPLWNhWXF0WWh1V3FkNlVKM1VXRFJPeHZYc0RVOFNldTFKWUF0dVJKUUFtSzZTZmF0YXBHd2FFY1lRYlNrRUp6UFd5R21rQ29FaXQ5UkhWSDRmek5VSUkzWUJKNnRaWmJEdldXRUIwZU1kRmdfd3kycmtYMXFRUEpucmxtRnZ1M0hucXRiMHQ2Unc3eFZveEl0VDBuLUo4X0trcW9rT2xBSVJUWE9BMTBCM2dHd0xzZXdQUVhBMGlqRVgtSE1ncEE?oc=5",
+     "ts": "2026-12-08T14:08:20Z",
+     "summary": ""
+    },
+    {
+     "id": "5e5f91b89a8e",
+     "src": "gnews_ru",
+     "src_name": "Google News RU",
+     "outlet": "Notebookcheck-ru.com",
+     "group": "media_ru",
+     "weight": 40,
+     "alert": true,
+     "title": "Официальный порт GTA 6 на ПК: по мнению инсайдера, Rockstar могла выпустить игру раньше, но хотела дождаться процессоров нового поколения",
+     "url": "https://news.google.com/rss/articles/CBMikgJBVV95cUxQMlUta3JLOUdIN19QaTFpbW0xUjYyYmxHYXNsSWNVb0pyMmxldjJxektSbk9WSEpUWTVOd3N2d3RzeHNqT1NPZmJSWThqRU8xbFBWWGNLMDMwN01JTWhVazBPTkhOX3E5YzhpamFFQXNGUm15aUhpTVA0UkZTX0dfZ3pVRGt1OXBlbHlRN19vaXcwZExYOWR0MFk0a2VFb043NXU4SmNvWGNKYy11bUE2SnY1OXYwQjlpZGRwT0Y2Sjl1M1lVOVdfN1d4cXd6ak01X2REekVFZXI0Vm4wcE5EVUdDY2ZJVEJnRDNESXpScTJxWWhDLVNEclZHY2kwYnQyOWJkeVMtSndEN0VtcExMcWpB?oc=5",
+     "ts": "2026-12-08T13:28:00Z",
+     "summary": ""
+    },
+    {
+     "id": "d56e6dbc3222",
+     "src": "gnews_en",
+     "src_name": "Google News EN",
+     "outlet": "ThePCEnthusiast",
+     "group": "media",
+     "weight": 50,
+     "alert": true,
+     "title": "GTA 6 PC Port Runs on Legion Go S and ROG Ally X Ahead of Official PC Release",
+     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5CUE9WOXBVcGhxOXlMMlF4bTlHdmkzbk9USHROZTF2Mkh2V21ZNHNYVUhhLTRyb0YxMjdld180TDZfdEdVWGh2ank4QkhMTnJSbVFZMEZLcXNLdkhTb1NDTm9fUjFoeU9RcDRKU183TDU2UQ?oc=5",
+     "ts": "2026-12-08T12:57:47Z",
+     "summary": ""
+    },
+    {
+     "id": "38776c876d12",
+     "src": "dexerto_gta",
+     "src_name": "Dexerto GTA",
+     "outlet": "",
+     "group": "media",
+     "weight": 60,
+     "alert": true,
+     "title": "GTA 6’s unofficial PC port is now running on handhelds despite Take-Two’s clampdown",
+     "url": "https://www.dexerto.com/gta/gta-6s-unofficial-pc-port-is-now-running-on-handhelds-despite-take-twos-clampdown-3434973/",
+     "ts": "2026-12-08T15:38:18Z",
+     "summary": "Unofficial PC ports for GTA 6 have been shown running on handheld devices with SteamOS and Windows, even though there have been clampdowns from Take-Two."
+    },
+    {
+     "id": "be29c8ccafb1",
+     "src": "gnews_en",
+     "src_name": "Google News EN",
+     "outlet": "shattered.io",
+     "group": "media",
+     "weight": 50,
+     "alert": true,
+     "title": "GTA VI DLSS 5 Port Test: 10 FPS Cost, 25-36 FPS",
+     "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9hTjZ0YVp2QnFDZUs3VV9lNnJROXJFY1FoT1dPb1o3N2xjZHd3YWxPWUllN041U3pMcWJyRXRjaGozMW5KOWJONWFUQmNOaEFYbnhYRTlRYUNJaEozZkhLV3VqZUpVNkZjSGdfZFNzX0puYUVYc0I5QmlFem9Jdw?oc=5",
+     "ts": "2026-12-08T15:54:56Z",
+     "summary": ""
+    },
+    {
+     "id": "50894e9671e1",
+     "src": "gnews_ru",
+     "src_name": "Google News RU",
+     "outlet": "Клуб DNS",
+     "group": "media_ru",
+     "weight": 40,
+     "alert": true,
+     "title": "MxBenchmarkPC протестировал ПК-версию GTA 6 LarpCity на RTX 5070 — уровень консолей достигнут",
+     "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNZ3lzdjFBUUs2ZFA3NFptZVhQSzd1aFI2WmVsNmdsb0hvbHFCTnJ6ZEQ2Y0VKRGZJOEFrUGNuZmRVdlRtR0pXZ3Q2WU9aMzlBZFVIenQtcmRCYUwwckRwWmVuQjZOUl9NeHVjUDJNTjVpU2Z5ODlqT0VTc2gwUm1aaUhUbzJUY1NrckZXN1M5dnpEY1EwM0dEeE1DOW9JRGptdHlMaVB0UUN3aWJf0gGsAUFVX3lxTE1neXN2MUFRSzZkUDc0Wm1lWFBLN3VoUjZaZWw2Z2xvSG9scUJOcnpkRDZjRUpEZkk4QWtQY25mZFV2VG1HSldndDZZT1ozOUFkVUh6dC1yZEJhTDByRHBaZW5CNk5SX014dWNQMk1ONWlTZnk4OWpPRVNzaDBSbVppSFRvMlRjU2tyRlc3Uzl2ekRjUTAzR0R4TUM5b0lEam10eUxpUHRRQ3dpYl8?oc=5",
+     "ts": "2026-12-08T16:24:33Z",
+     "summary": ""
+    },
+    {
+     "id": "7a6c43153caf",
+     "src": "gnews_ru",
+     "src_name": "Google News RU",
+     "outlet": "Клуб DNS",
+     "group": "media_ru",
+     "weight": 40,
+     "alert": true,
+     "title": "MxBenchmarkPC протестировал ПК-версию GTA 6 LarpCity на RTX 5070 — уровень консолей достигнут",
+     "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNendZMUY1RjVIS1BmOC1iNExwTW5Uc2ZRYUxpRXdyQUlpMG5jdU5BdElSVWxRQVRaeHlKWEhXVm1famdicHZhZmxtNFBTZVdwT2ZENDZENkU3RW9mU2pEbld5YW1wZEZaT1N6SzJhWUFzV2QzeUNGdjJMSG9oRThYUXlIWnROU1BWRjMzWXc3WEJHNWdHaXhkeXZxeVhEZmJHOXhlRXNsQQ?oc=5",
+     "ts": "2026-12-08T16:18:24Z",
+     "summary": ""
+    },
+    {
+     "id": "db9cf57ab085",
+     "src": "gnews_en",
+     "src_name": "Google News EN",
+     "outlet": "GameGPU",
+     "group": "media",
+     "weight": 50,
+     "alert": true,
+     "title": "A test of the unofficial Grand Theft Auto VI port on PC showed off a first-person view.",
+     "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOakxXdmcyVWdpSkQ5SjFuQ0pyRlNzMnpqZmlodWE4TW1ZX0lXaGxudVg1S1pEZy1JYjA1Tmhoc0hZSmRDeEpqTmo2UW9BQTBWdGppU3VZSWtlMnVQUk1uamtqNmtUSlFxYVUxWk96bUgydllFTVplc1REU1puTlVtcnFlbjNxNlNtZlFFeXZJMkt4MTU0NFJUTl9XOGhIMENLdTZ3Q0haNE5YMlhWMkEybUFGRUd5LUFQMXJtNlBIeDY?oc=5",
+     "ts": "2026-12-08T17:37:37Z",
+     "summary": ""
+    },
+    {
+     "id": "9ab8ae376d7c",
+     "src": "gnews_ru",
+     "src_name": "Google News RU",
+     "outlet": "Клуб DNS",
+     "group": "media_ru",
+     "weight": 40,
+     "alert": true,
+     "title": "MxBenchmarkPC протестировал ПК-версию GTA 6 LarpCity на RTX 5070 — уровень консолей достигнут",
+     "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE02SURDbTRQRkZMVFNqRlBIRjdPMHl2aVM1RDdTTnBoajZSZWJURnpiZUMwalFPbUZWWTlfQzlHdmpyS2Y0aVRtbmRHcVJZZ9IBrAFBVV95cUxNZ3lzdjFBUUs2ZFA3NFptZVhQSzd1aFI2WmVsNmdsb0hvbHFCTnJ6ZEQ2Y0VKRGZJOEFrUGNuZmRVdlRtR0pXZ3Q2WU9aMzlBZFVIenQtcmRCYUwwckRwWmVuQjZOUl9NeHVjUDJNTjVpU2Z5ODlqT0VTc2gwUm1aaUhUbzJUY1NrckZXN1M5dnpEY1EwM0dEeE1DOW9JRGptdHlMaVB0UUN3aWJf?oc=5",
+     "ts": "2026-12-08T16:24:29Z",
+     "summary": ""
+    },
+    {
+     "id": "dd824a85a450",
+     "src": "gnews_ru",
+     "src_name": "Google News RU",
+     "outlet": "iXBT.games",
+     "group": "media_ru",
+     "weight": 45,
+     "alert": true,
+     "title": "You're the Zoomers: The Creator of the Best GTA VI PC Port Turned Out to Be a Real Pro With Years of Experience",
+     "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQUksxS3ppSzM4ell2RzlwVVRGM2lTMXVsaWdpaVdPckhpTUtrQ0FCeHJfa1dseGZmQmJwdXFvVFFxSVRKQ1R2a0Q1ZkJ5bjl2X3ZHa1phTmpLbjdXVElTNFVKam9VME9peHdFNEs0YnRMOVhNOUZVVmd2TmZvVXY3b21EbTZXR0dyQ19FVU12bTM5M2UxOWxkSjV4X05XcndwMXBOYmF2WmRlVDY1eUpFNUdBRU51aFJzZ0hGYVExRTZpbGxpYWVlYlZXdzEwSzBsMjBET0FuZ1JTUVg5bkRTSGNoa2gxX03SAewBQVVfeXFMT19pMzY3clpLc0RUSEthMXFhb0xCU1RDRDRaZ0hTZVFGR1liM3hyaWdUMndpekcxM2xMR09XSVhpZmxHTzlCYzZVOGpORDhaaF9KVUhEcEd0RmxHYm1kcGFra2ZuQXl1M0FCN1V5STl2dlNYV2N6QW1BSWJaa09FOTBlek5RWFJaZzluU2pMUXMtWGpkNlliTVFHMnNaTWtaaTZsVENzUU40dTFOYV9hQjJ1YXFCMVlPNnB0Q3Bpa0lNVjJKSHc0bE1renFHbENjcE41elAya3FlYmtrMjYtcDhUTmdUMXFvZ24tMGM?oc=5",
+     "ts": "2026-12-08T16:51:00Z",
+     "summary": ""
+    },
+    {
+     "id": "b9f57ddf69f5",
+     "src": "gnews_en",
+     "src_name": "Google News EN",
+     "outlet": "GameGPU",
+     "group": "media",
+     "weight": 50,
+     "alert": true,
+     "title": "Grand Theft Auto VI for PC may be officially announced on December 10 at The Game Awards 2026.",
+     "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOMnlSTDAyalQ0RUxsOHJXUkp3TE84WkNjWHVOeXBEVi1XUUcyemVORkJISnBFbklJMm1KRGZnZzVZZkJlcmRha0pZdUhFNE82RW81WGZPQndZNVVHNnVoVVZBMUdQWHZGeG5kRGdKbHU2MnU0SDR5RlVuMEVjeUlDbUltZFRWQ0pUcjhFMjVyZHNqWF9SS291YktXZHRPd1VQY0JWb3lVM2dkcTZOMDdTakppTHNnRTZIcFF0eFJSRTZ3aWs?oc=5",
+     "ts": "2026-12-08T18:59:00Z",
+     "summary": ""
+    },
+    {
+     "id": "b670c6619e9d",
+     "src": "gnews_en",
+     "src_name": "Google News EN",
+     "outlet": "VideoCardz.com",
+     "group": "media",
+     "weight": 50,
+     "alert": true,
+     "title": "GTA VI comes to Samsung Smart TVs before its official PC release",
+     "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPQWdneDJNTlZwS3JkUjYwcFl4bHFja2tPR25zMkFFb3ZUV2JmM2doOFc0d3NQZlJQN3FnTTBYSFUydWY2Ulctdlc2SmdGbW90MnNQMTZMVlljb2ZMM0dnaXlQVkFXdTlvNmgzOVp2S1QyRFVrVTkzU2Q0alpYX2I3SW05OXMzUTN3UkJMXzhYSER4eVBsQ3hJ?oc=5",
+     "ts": "2026-12-08T20:09:59Z",
+     "summary": ""
+    },
+    {
+     "id": "10d89a838184",
+     "src": "gnews_ru",
+     "src_name": "Google News RU",
+     "outlet": "Клуб DNS",
+     "group": "media_ru",
+     "weight": 40,
+     "alert": true,
+     "title": "GTA 6 вышла на телевизорах Samsung раньше, чем на ПК — консоль не нужна, но есть нюанс",
+     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQMjBEZ2xNbTVoVGxZLXpvM1dlSEczQ1UxS0ViVmVVRWNBWV9zWExVTktKWnNOaVpIRC11aFctbXlYX3B1anpuRTMyRkFKSXN3MUlNbmZUaFNEeVZtUnBfNGU5NFRMa2JBaDBycmZndDZXUjlQZWpCTmdNSUs4ZGFQellTM2VmODRabDJodmJacUxfZm1ZR1FCdWl5ak9ldDdkRU9Vb21JdVVXa2PSAasBQVVfeXFMUDIwRGdsTW01aFRsWS16bzNXZUhHM0NVMUtFYlZlVUVjQVlfc1hMVU5LSlpzTmlaSEQtdWhXLW15WF9wdWp6bkUzMkZBSklzdzFJTW5mVGhTRHlWbVJwXzRlOTRUTGtiQWgwcnJmZ3Q2V1I5UGVqQk5nTUlLOGRhUHpZUzNlZjg0WmwyaHZiWnFMX2ZtWUdRQnVpeWpPZXQ3ZEVPVW9tSXVVV2tj?oc=5",
+     "ts": "2026-12-08T21:07:23Z",
+     "summary": ""
+    },
+    {
+     "id": "cd03ce0d92cd",
+     "src": "gnews_ru",
+     "src_name": "Google News RU",
+     "outlet": "Клуб DNS",
+     "group": "media_ru",
+     "weight": 40,
+     "alert": true,
+     "title": "GTA 6 вышла на телевизорах Samsung раньше, чем на ПК — консоль не нужна, но есть нюанс",
+     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOZW8zaVNBakVubjZ1clZ4THNBS0ZjM1lyLVNsRnlQV1RfRWh0WmtPZHRDMDh5RlppdkVmS3dUQ1BGc2RvLTJKVmgwRUdKOHQ3VmxGVEY1SjZpZ2VWcDE5ME5pN0N6ZWVfZlJ6MGVOdGtrVmcwZkJOd3VoX1FvUXlOdGFqUGRqN0hZVzVXczhZMXY3REtPT0QtS3hpcXNlZHZWY2RMbGNB0gGrAUFVX3lxTFAyMERnbE1tNWhUbFktem8zV2VIRzNDVTFLRWJWZVVFY0FZX3NYTFVOS0pac05pWkhELXVoVy1teVhfcHVqem5FMzJGQUpJc3cxSU1uZlRoU0R5Vm1ScF80ZTk0VExrYkFoMHJyZmd0NldSOVBlakJOZ01JSzhkYVB6WVMzZWY4NFpsMmh2YlpxTF9mbVlHUUJ1aXlqT2V0N2RFT1VvbUl1VVdrYw?oc=5",
+     "ts": "2026-12-08T20:56:36Z",
+     "summary": ""
+    },
+    {
+     "id": "bdbaf67d114c",
+     "src": "gnews_en",
+     "src_name": "Google News EN",
+     "outlet": "Aftermath",
+     "group": "media",
+     "weight": 50,
+     "alert": true,
+     "title": "Every Time I See Pissbaby PC Gamers Salivating Over An AI-Generated 'Port' Of GTA VI I Am Driven A Little More Mad",
+     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFB0ZHE0MUdRLVVrU1h3VW56QkVQRmRPZ3NJVkZaRVdBbjBKZmdqVUJUTlk5YzhRRXJ4T3h4SmpqMWt0NHlKVDhWRUxEUU1fYXVqRjNDNmZtSm1pVmtPc3VoN3I2TzU5Znc?oc=5",
+     "ts": "2026-12-08T22:54:30Z",
+     "summary": ""
+    },
+    {
+     "id": "928fd4306585",
+     "src": "gnews_ru",
+     "src_name": "Google News RU",
+     "outlet": "Клуб DNS",
+     "group": "media_ru",
+     "weight": 40,
+     "alert": true,
+     "title": "MxBenchmarkPC протестировал ПК-версию GTA 6 LarpCity на RTX 5070 — уровень консолей достигнут",
+     "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNendZMUY1RjVIS1BmOC1iNExwTW5Uc2ZRYUxpRXdyQUlpMG5jdU5BdElSVWxRQVRaeHlKWEhXVm1famdicHZhZmxtNFBTZVdwT2ZENDZENkU3RW9mU2pEbld5YW1wZEZaT1N6SzJhWUFzV2QzeUNGdjJMSG9oRThYUXlIWnROU1BWRjMzWXc3WEJHNWdHaXhkeXZxeVhEZmJHOXhlRXNsQdIBrAFBVV95cUxNZ3lzdjFBUUs2ZFA3NFptZVhQSzd1aFI2WmVsNmdsb0hvbHFCTnJ6ZEQ2Y0VKRGZJOEFrUGNuZmRVdlRtR0pXZ3Q2WU9aMzlBZFVIenQtcmRCYUwwckRwWmVuQjZOUl9NeHVjUDJNTjVpU2Z5ODlqT0VTc2gwUm1aaUhUbzJUY1NrckZXN1M5dnpEY1EwM0dEeE1DOW9JRGptdHlMaVB0UUN3aWJf?oc=5",
+     "ts": "2026-12-08T16:12:18Z",
+     "summary": ""
+    },
+    {
+     "id": "af5ceef411b3",
+     "src": "gnews_ru",
+     "src_name": "Google News RU",
+     "outlet": "CyberMeta",
+     "group": "media_ru",
+     "weight": 40,
+     "alert": true,
+     "title": "Неофициальный ПК-порт GTA 6 обновился на торрентах",
+     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQc0ZRVjNfczhSMDUxLVNfSkJrbFVsYmtvd0xBZUpqdFBad3FhVElsUUoxNjBPcHJOTWtodW1YSzBoOFp2NmloZXVHOEIyVWhmU3ZlTy1PSldrQmJnb3hYS21iZ3I5bG5CZjZvMjZDLWltNi1SWFFyWnptbnFWSkdteDFnakJYaEhpVXNSSlZ4WGQwaFNIRV9zUTlPMDh1ZE8wa2xJ?oc=5",
+     "ts": "2026-12-08T12:33:47Z",
+     "summary": ""
+    },
+    {
+     "id": "56cefa6a5d89",
+     "src": "gnews_ru",
+     "src_name": "Google News RU",
+     "outlet": "Overclockers.ru",
+     "group": "media_ru",
+     "weight": 40,
+     "alert": true,
+     "title": "Неофициальный порт GTA 6 запустили на ПК с Ryzen 5 5600X и RX 9060 XT в 60 fps и даже выше",
+     "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNa3FPbkZtdE1nTmJvaHl3czU4MjZ4TXJfWWEzR3JYd0p6a2hVR2E0MV9RbklFU2IxSS1DVkg0SXFrXzVwSmdOZDVjLXZQTGJ5cjU3aXljNm1zSnRELUozX3hsVXdubXRUT1g1RUJzWVFlWTVfWFZiOW1NbldHNDRwbkJLTHM0alZWdEM4d3FMYXV3ZGhESmNEcWJya2ttV2xKc29ub2JjVHFCT3d3TDI5YThyckthNFhQX2J4YWU1UGx4ZXFuT3YxQnQ3QXBpX3BJaENaeUtkclduMXoxUEYxUtIB3wFBVV95cUxQTVp3dWlNbDdtbk00YmtEbGl1dU1QaEVpc3VrV0x3REk4UDI2VWd5OUxhU2NhblR0dWlFblhrbkROWW84RVBGUUVVZG9WVnJlb3ZTdXdGVE5qZTB3UTBPR000dEM3X2xGZ01mLS10cWJBR2lNanJMbjM0MEVORnJTWmc3cnNhdkdiM3pVa1l1eFJicS1qZW1wUnkwQnNaQ01KYk5QQXVYdzdZNjhBS0NBdUVRa2lxa1F4VVZFdGVVQnVOX0lpc1RsUWJUUm5TeDA3RkJOZnpGM3p0QUYwTFc4?oc=5",
+     "ts": "2026-12-08T14:21:00Z",
+     "summary": ""
+    },
+    {
+     "id": "35f802e11b05",
+     "src": "gnews_ru",
+     "src_name": "Google News RU",
+     "outlet": "VGTimes",
+     "group": "media_ru",
+     "weight": 40,
+     "alert": true,
+     "title": "Автор неофициального ПК-порта GTA 6 LARP переписал его с нуля на C++ — цель 60 FPS на RTX 5090",
+     "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOVm1GVXYzUTFEcFB2Yi1LcXpOdmlVeG9pNnRWUWpnTlcwSEZMZWtuX1RuY3ZSOWlyaXJPNjNNUmdoMThOTHUzTEsxcUtuY0tFbW42ZTRza25rRGRmU3RoWVJMSGVwaXlfaE9XTFkyVHNLY2NsSHVfeWhvejlOS1hJS1VQamllY1hnWHZrSGNxbjhtNldXRDlQM05tY1ZkbEVYak51XzlUSXgwU0FVbWJQVnhhM1lVZnRGV2NaWWd3QkFXRnk1TmdzVGZwU2lzelZoc0E?oc=5",
+     "ts": "2026-12-08T20:30:03Z",
+     "summary": ""
+    }
+   ],
+   "tags": [
+    "Take-Two",
+    "ПК",
+    "анонс",
+    "слив"
+   ],
+   "score": 100,
+   "level": "PROBABLE",
+   "alerted": "dup",
+   "status": "new"
+  },
+  {
+   "id": "96a5fc7ae99d",
+   "title": "GTA 6 leads BAFTA Games Awards 2027 longlist with 12 nominations",
+   "first_seen": "2026-12-08T17:10:49Z",
+   "updated": "2026-12-09T01:40:44Z",
+   "items": [
+    {
+     "id": "96a5fc7ae99d",
+     "src": "vgc",
+     "src_name": "VGC",
+     "outlet": "",
+     "group": "media",
+     "weight": 70,
+     "alert": true,
+     "title": "GTA 6 leads BAFTA Games Awards 2027 longlist with 12 nominations",
+     "url": "https://www.videogameschronicle.com/news/gta-6-leads-bafta-games-awards-2027-longlist-with-12-nominations/",
+     "ts": "2026-12-08T17:10:10Z",
+     "summary": "The winners will be announced in April"
+    },
+    {
+     "id": "cf4f7745aa35",
+     "src": "gnews_en",
+     "src_name": "Google News EN",
+     "outlet": "Variety",
+     "group": "media",
+     "weight": 50,
+     "alert": true,
+     "title": "‘GTA 6’ Tops 2027 BAFTA Game Awards Nominations With 12 Nods",
+     "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQdXRFcm9JSWRuanNSckFUR1NZTkJzMzBCdV9HX1kwWU95STRaMVNFZ3NzNWxaT2Nacmc2WnZ5ZEdSWEFRTFl2YU5FM3d1LWo4U2otR3dYQ05mYlFBQTBPT0I5SUlwdGxvN3EwMjRXck9SYXBhTFZraFlBMkJWYWdqekZ4ekZGOG94d3lwOU5ESjZ6UGM?oc=5",
+     "ts": "2026-12-08T17:10:00Z",
+     "summary": ""
+    },
+    {
+     "id": "f8378a672619",
+     "src": "gnews_en",
+     "src_name": "Google News EN",
+     "outlet": "Video Games Chronicle",
+     "group": "media",
+     "weight": 70,
+     "alert": true,
+     "title": "GTA 6 leads BAFTA Games Awards 2027 longlist with 12 nominations",
+     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNV3JaR25uY2ItQVplZmd0X29xOUxoaUZ4ZnZ5R1h5U3FKcTZvUHM0clU4LXdBU3VhaFJGS3ZQbmFJeXlpUFJMT0Z6ajI3OWxuSzZQY3hGelB2SEJ3NTlrcmQ2blN4MU5CT1pyc2hXbkRycnk5X2poMFFtbC1GVFRoQllFU09YQnN3bkxrb0ktd25hQzdFSFVrOFVpekJ0Ylp3RzFkQjNWcWRWQQ?oc=5",
+     "ts": "2026-12-08T17:10:10Z",
+     "summary": ""
+    },
+    {
+     "id": "6c2fa428ad5c",
+     "src": "gnews_en",
+     "src_name": "Google News EN",
+     "outlet": "Inven Global",
+     "group": "media",
+     "weight": 50,
+     "alert": true,
+     "title": "GTA 6 leads 2027 BAFTA Games Awards longlist with 12 entries",
+     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOczBiaUxUVHBJM0pXcGZpWVZKTWlPTjIxRkc1ajFxbmlVX2ZiQUVnTHhvci1SbWdIUHRqU3RndW16ay15SnhuLU05UDJkc1BlOERCWlBIc0x3bzZCZFhxaGlaVlhpelNPaGpxdkE3cmtlamNSSUFJRTByRzBGM01zUXR3SEJLSmsxQWE1ZHhZdWJ4MWZKOU9UVVlFOFlMV1lQSDNnVGVR?oc=5",
+     "ts": "2026-12-08T18:14:00Z",
+     "summary": ""
+    },
+    {
+     "id": "1167755d097d",
+     "src": "gnews_en",
+     "src_name": "Google News EN",
+     "outlet": "Variety",
+     "group": "media",
+     "weight": 50,
+     "alert": true,
+     "title": "‘GTA 6’ Tops 2027 BAFTA Game Awards Nominations With 12 Nods",
+     "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQUlM0UVdSMkNXQWlmTnZqY0w1eUNneWk2LUpyRm8wbk1Ja3lLaFBOYVU2Z2dCVmtWUlIxWGRyMnl4dzVwYjd4V1Zxc2NWellCVWR6Vjg5Wll1d0hldGpUOXNvc3otWkZUejJ5T053cnFtbHgwRWFIWW9pZGEyZEZoVHdiM2k4TzFGdXVlWG9UcTNMS1do?oc=5",
+     "ts": "2026-12-08T17:10:00Z",
+     "summary": ""
+    },
+    {
+     "id": "a1b33d83ec58",
+     "src": "gnews_en",
+     "src_name": "Google News EN",
+     "outlet": "Awards Radar",
+     "group": "media",
+     "weight": 50,
+     "alert": true,
+     "title": "‘Grand Theft Auto VI’ Leads the 2027 BAFTA Game Awards Nominations",
+     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQd01vYVBKRUJmWVRzWFl5eWVtcWdlblUtZk5ZSkFCaXM4Q1pGSDc0UmZmRVR5Z2tfY2FFbjFWTHBZSlNSY0NXWUJqT0kzaHlBazJVV0lnWm1tcUlzRU1pTGFHNzFsd2RxTGpJSjUtLWRYQzY5VnpJRUJ1STJTV2d5eDVyczdvOE9jNTF1bWpYVE1DQlg4aTlXZWd3YU85akJ5MkE?oc=5",
+     "ts": "2026-12-08T20:33:56Z",
+     "summary": ""
+    }
+   ],
+   "tags": [
+    "анонс"
+   ],
+   "score": 100,
+   "level": "PROBABLE",
+   "alerted": "dup",
+   "status": "new"
+  },
+  {
+   "id": "63481e12bfbf",
+   "title": "Инсайдер утверждает, что Rockstar выпустит GTA 6 на ПК во второй половине 2027 года",
+   "first_seen": "2026-12-08T14:31:04Z",
+   "updated": "2026-12-09T01:40:44Z",
+   "items": [
+    {
+     "id": "63481e12bfbf",
+     "src": "gnews_ru",
+     "src_name": "Google News RU",
+     "outlet": "EGW.News",
+     "group": "media_ru",
+     "weight": 40,
+     "alert": true,
+     "title": "Инсайдер утверждает, что Rockstar выпустит GTA 6 на ПК во второй половине 2027 года",
+     "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPai1ZRFB4Z2lwMUl1cjlESndVb2s4SzJ3S1dLeWlWSVZ6VWZfdklKLUtKWlJIOVJpV1lfektoVFpwTVBmaTZZY1dXdzVfMkc2SFo0LTQzd2FnVkpXT21xbG1lcW5XQ3ZOSFVxUktlVG9IVVh2UEJEOXJlNW1UTFdESk5KNkczUFZvN0Z4ekpYMlA2dWRWbmZIWWVwREVIbWgx?oc=5",
+     "ts": "2026-12-08T14:18:09Z",
+     "summary": ""
+    },
+    {
+     "id": "79bc030ec67c",
+     "src": "gnews_ru",
+     "src_name": "Google News RU",
+     "outlet": "VGTimes",
+     "group": "media_ru",
+     "weight": 40,
+     "alert": true,
+     "title": "Инсайдер: неофициальные порты могут ускорить выход GTA 6 на ПК",
+     "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQb3VXdkZpdmFtUXhmWjFEZGFxcHp6N0ppY3NTMnR6WlNhek4wVVNSVkIyU0NEb1p2MFR2Zzc0WGkwWGp4SV9rZklBWDV5VFBpbW4zT3prQnRmRm1XYTNUZmRicTk4dnZ1cUxiUlNsbVFycTduUGVBVVM1Qk9XMVR1UElSTjgzSXFheWRpcnR3NC1xRkVOLVBMNA?oc=5",
+     "ts": "2026-12-08T14:16:03Z",
+     "summary": ""
+    }
+   ],
+   "tags": [
+    "ПК"
+   ],
+   "score": 63,
+   "level": "PROBABLE",
+   "alerted": "dup",
+   "status": "new"
+  },
+  {
+   "id": "08e491979c88",
+   "title": "Вышел патч 1.003.001 для GTA 6: исправлены критические баги",
+   "first_seen": "2026-12-08T13:10:55Z",
+   "updated": "2026-12-09T01:40:44Z",
+   "items": [
+    {
+     "id": "08e491979c88",
+     "src": "gnews_ru",
+     "src_name": "Google News RU",
+     "outlet": "Techora.ru",
+     "group": "media_ru",
+     "weight": 40,
+     "alert": true,
+     "title": "Вышел патч 1.003.001 для GTA 6: исправлены критические баги",
+     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBvZlJrc0E3UHgxeEhzMEhmLVR3NTlSRjFiaUhxNUZLa19YZzdwNlVxd0FMLTczZWNLaFhSRnlteGVpNG5aMXBuVEU2bXJOSC1NaGJ6YmxVeTN6MEZ6X3dvVVdKYXFTb0xRZng5YVJkOA?oc=5",
+     "ts": "2026-12-08T12:40:36Z",
+     "summary": ""
+    },
+    {
+     "id": "b47c6321aae2",
+     "src": "gnews_ru",
+     "src_name": "Google News RU",
+     "outlet": "VGTimes",
+     "group": "media_ru",
+     "weight": 40,
+     "alert": true,
+     "title": "Для GTA 6 вышел патч 1.003.001 — Rockstar рассказала, что именно он исправил",
+     "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPZGtxdmM3bERLVVJLSEdUOGstRFBLcDM4MUFya1FFV1dKRW9Gbi01QVFyZVJidlVkMnJ0TUpxNTFveFVnV1NhTE5tXzl5d2JVa0dIeUVMTmMzZ2RoSVJUb1hrUWdDYzhoYS1oUUxWQWlIeWZzNDVOaGc0RXJYQnBTb2ZzLTJkZWc2QWczTnJxQnpqdzVZdm5rUFpZckE1blQzVDM2TFd6eUtvVjJYYTFGdlRLdVkycnVwX2ZtODRsQklQbXA5ZGJzTURkcVR3SWJqZGM0emVxNE1aN2xJOUtz?oc=5",
+     "ts": "2026-12-08T11:02:08Z",
+     "summary": ""
+    }
+   ],
+   "tags": [],
+   "score": 48,
+   "level": "PROBABLE",
+   "alerted": "",
+   "status": "new"
+  },
+  {
+   "id": "fce0b89a1626",
+   "title": "Перенос сохранений GTA VI с PS5 на неофициальный ПК-порт без взлома",
+   "first_seen": "2026-12-08T07:40:51Z",
+   "updated": "2026-12-09T01:40:44Z",
+   "items": [
+    {
+     "id": "fce0b89a1626",
+     "src": "gnews_ru",
+     "src_name": "Google News RU",
+     "outlet": "Techora.ru",
+     "group": "media_ru",
+     "weight": 40,
+     "alert": true,
+     "title": "Перенос сохранений GTA VI с PS5 на неофициальный ПК-порт без взлома",
+     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBYa0RPeVVRY2poVU9JaDhpNUM1M19sYkVLd1lodnVkdDVnOU1xOERWcGQtRXlKV2pmSkJvT0ZTZEw5ZEVFWktJb096aFF3WHlfV1hiOUM2YV9OTVVqU3NTSjJ5QmtIVzhmMVAxTGdkOXJCVU1LZ1E?oc=5",
+     "ts": "2026-12-08T06:19:26Z",
+     "summary": ""
+    },
+    {
+     "id": "49455f045d3c",
+     "src": "gnews_ru",
+     "src_name": "Google News RU",
+     "outlet": "Overclockers.ru",
+     "group": "media_ru",
+     "weight": 40,
+     "alert": true,
+     "title": "ПК-порт GTA 6 протестировали на ряде видеокарт AMD и Nvidia начального и среднего классов",
+     "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOTFViWGRUdzRNZThwajZKRDJZMDVlVnJxanJId3J2TXM4WEFjOGxIcU1SYXdYaXdpNmZLRFRFTzhhQ2JaTDdfaEZIVzRWbFJDeDYzOWNMelBpWnBWNVhQTy0tWjI1NGFZWjcyWlFsNHJCUEExUHZOM28xaTZmMU54a1RNOVRhX1UwSHVjUm1DWWhvVVJGTVlkNXhjNndaWWNiVm9mdWFYX0VLczlLNl9sZlJoNmdYQm1vT0x4cFp1c0xnZHZpZnVlSDhaeDBYTDNhLXBqX1BBT3FTODdDQ3U00gHeAUFVX3lxTE9GS1ZrNWxqQy1HUGg3bWxTS21DTFVqbWV2azJjdl9DNnY0MTRadEkwR1hqMUpvRGRFc0M4cDhaS1FHUEMzQWl3UmVQTEZEZVRMNGxocHgzb014U1lpeVVpbzN3b2w5YWdjeW9iR2dTcmd5WkNRSHZ2VEdvM096RU94TXBOZ085WXNPU3RUZDVtUlpxZ21Zam90dGtQZV9UUDk5SW94LUZwNE9XOEhlbDBKVlcxNzMzOFJTQkZMZmMxVDdEWVhHbGhmTmpXSVhPUDNiLUNFcDgzeWxMeXdCZw?oc=5",
+     "ts": "2026-12-08T05:57:00Z",
+     "summary": ""
+    },
+    {
+     "id": "421c424e4d38",
+     "src": "gnews_ru",
+     "src_name": "Google News RU",
+     "outlet": "VGTimes",
+     "group": "media_ru",
+     "weight": 40,
+     "alert": true,
+     "title": "Игрок перенёс сохранение GTA 6 с PS5 на неофициальный ПК-порт — без взлома консоли",
+     "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOcXNkbVpSOERzWVBaTUROTzVJVlJDYm9EaHFxc25ZZUdGY3UyYkktVUZIYk9QMWpmZlRFYzF5U3YwdDBxeXNhU01YbFlGcW5BV0xIazdwTXJsdmhWT3FVS1luTnlYZklXcXUzeXBlbXpHMVFWdS15U3dCbGhuSVlCVTBuSGIwbUZVMk1QcmxyVVdObk05d2pmWjRvQWRXRlF1NWhBYmJpQmNOeFhpeWdvS2hTaDZFVmszd0MtODViTzZsMzM5NkM3dkQxWS1wSDZMTHJuWVhn?oc=5",
+     "ts": "2026-12-08T07:00:38Z",
+     "summary": ""
+    },
+    {
+     "id": "701dd439fa02",
+     "src": "gnews_ru",
+     "src_name": "Google News RU",
+     "outlet": "Overclockers.ru",
+     "group": "media_ru",
+     "weight": 40,
+     "alert": true,
+     "title": "ПК-порт GTA 6 протестировали на ряде видеокарт AMD и Nvidia начального и среднего классов",
+     "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPRktWazVsakMtR1BoN21sU0ttQ0xVam1ldmsyY3ZfQzZ2NDE0WnRJMEdYajFKb0RkRXNDOHA4WktRR1BDM0Fpd1JlUExGRGVUTDRsaHB4M29NeFNZaXlVaW8zd29sOWFnY3lvYkdnU3JneVpDUUh2dlRHbzNPekVPeE1wTmdPOVlzT1N0VGQ1bVJacWdtWWpvdHRrUGVfVFA5OUlveC1GcDRPVzhIZWwwSlZXMTczMzhSU0JGTGZjMVQ3RFlYR2xoZk5qV0lYT1AzYi1DRXA4M3lsTHl3QmfSAd4BQVVfeXFMT0ZLVms1bGpDLUdQaDdtbFNLbUNMVWptZXZrMmN2X0M2djQxNFp0STBHWGoxSm9EZEVzQzhwOFpLUUdQQzNBaXdSZVBMRkRlVEw0bGhweDNvTXhTWWl5VWlvM3dvbDlhZ2N5b2JHZ1NyZ3laQ1FIdnZUR28zT3pFT3hNcE5nTzlZc09TdFRkNW1SWnFnbVlqb3R0a1BlX1RQOTlJb3gtRnA0T1c4SGVsMEpWVzE3MzM4UlNCRkxmYzFUN0RZWEdsaGZOaldJWE9QM2ItQ0VwODN5bEx5d0Jn?oc=5",
+     "ts": "2026-12-08T05:57:00Z",
+     "summary": ""
+    },
+    {
+     "id": "fade749bddac",
+     "src": "gnews_ru",
+     "src_name": "Google News RU",
+     "outlet": "Overclockers.ru",
+     "group": "media_ru",
+     "weight": 40,
+     "alert": true,
+     "title": "ПК-порт GTA 6 протестировали на ряде видеокарт AMD и Nvidia начального и среднего классов",
+     "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOTFViWGRUdzRNZThwajZKRDJZMDVlVnJxanJId3J2TXM4WEFjOGxIcU1SYXdYaXdpNmZLRFRFTzhhQ2JaTDdfaEZIVzRWbFJDeDYzOWNMelBpWnBWNVhQTy0tWjI1NGFZWjcyWlFsNHJCUEExUHZOM28xaTZmMU54a1RNOVRhX1UwSHVjUm1DWWhvVVJGTVlkNXhjNndaWWNiVm9mdWFYX0VLczlLNl9sZlJoNmdYQm1vT0x4cFp1c0xnZHZpZnVlSDhaeDBYTDNhLXBqX1BBT3FTODdDQ3U0?oc=5",
+     "ts": "2026-12-08T05:57:00Z",
+     "summary": ""
+    }
+   ],
+   "tags": [
+    "ПК",
+    "дата/перенос"
+   ],
+   "score": 71,
+   "level": "PROBABLE",
+   "alerted": "dup",
+   "status": "new"
+  },
+  {
+   "id": "b4ad136a5361",
+   "title": "Что исправили в обновлении GTA 6 от 8 декабря 2026 года",
+   "first_seen": "2026-12-09T01:40:44Z",
+   "updated": "2026-12-09T01:40:44Z",
+   "items": [
+    {
+     "id": "b4ad136a5361",
+     "src": "gnews_ru",
+     "src_name": "Google News RU",
+     "outlet": "CyberMeta",
+     "group": "media_ru",
+     "weight": 40,
+     "alert": true,
+     "title": "Что исправили в обновлении GTA 6 от 8 декабря 2026 года",
+     "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQWTJRdlpUQU1TQWZzTnNpTHAxMlF1YXcwSTVOeHhjNHVzSmRIcWg5VUQ5eWMzcXMtRVBOY09jS1BOUVJsMnc5a2RpbkRwTkQ5OVk1bXpQV0M1OFh3SHBya19tRVlFOEN1MWR0QTZHVUJoa2I5YVV5eEVNQnZPVzQ0TmV4TGNGenhtdE1VLWgyZHlXUGpoakt1bDY1WjNQWlhSZE1PTkF6ZkFIa3RuZEVtMXQ1MDZ4cjA?oc=5",
+     "ts": "2026-12-08T11:25:28Z",
+     "summary": ""
+    }
+   ],
+   "tags": [],
+   "score": 40,
+   "level": "PROBABLE",
+   "alerted": "",
+   "status": "new"
+  },
+  {
+   "id": "a4d6c765172f",
+   "title": "GTA 6 превратилась в Sea of Thieves — игроки осваивают морское пиратство",
+   "first_seen": "2026-12-09T01:40:44Z",
+   "updated": "2026-12-09T01:40:44Z",
+   "items": [
+    {
+     "id": "a4d6c765172f",
+     "src": "gnews_ru",
+     "src_name": "Google News RU",
+     "outlet": "VGTimes",
+     "group": "media_ru",
+     "weight": 40,
+     "alert": true,
+     "title": "GTA 6 превратилась в Sea of Thieves — игроки осваивают морское пиратство",
+     "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOcVUyQnJvSk53NGlJLU50eUczTWdFeGFxS2F5eTVmWnUyUEZZWmM4M1dKVFVqa3hsbV92cXVPTXRTbHhHSlpKbFFDS0QyRGtJYktRc1dCZzA4djlCbWtfZUhDb29vM3RwekJhYjBEOEVqMldxVnJuZ1dGWFJuclhHQ0VsQnR3VDg1ZjNiQnQ1ZV9Id0lhWU83STl6N20xVFhLTWliWHY1a0d3dUxrV2VxcDlqbw?oc=5",
+     "ts": "2026-12-08T12:06:29Z",
+     "summary": ""
+    }
+   ],
+   "tags": [],
+   "score": 40,
+   "level": "PROBABLE",
+   "alerted": "",
+   "status": "new"
+  },
+  {
+   "id": "c687699cc7f7",
+   "title": "GTA 6 Online будет стоить 40 долларов.",
+   "first_seen": "2026-12-09T01:40:44Z",
+   "updated": "2026-12-09T01:40:44Z",
+   "items": [
+    {
+     "id": "c687699cc7f7",
+     "src": "gnews_ru",
+     "src_name": "Google News RU",
+     "outlet": "Letem světem Applem",
+     "group": "media_ru",
+     "weight": 40,
+     "alert": true,
+     "title": "GTA 6 Online будет стоить 40 долларов.",
+     "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9WQlJfRXRlcU55TWtRSVZ3dWhYbVZHQXljWTRlSl9xQkhxTGhIc2x4QjBTSkpPUlozVlp5UVl0d2x4dHYzdmpIV0JiUlJiODhlNklGX2JwMnlueUpYYkVsSW9vSEJicG1KR0lCNnRWc25qNEhU?oc=5",
+     "ts": "2026-12-08T12:38:39Z",
+     "summary": ""
+    }
+   ],
+   "tags": [
+    "Online"
+   ],
+   "score": 55,
+   "level": "PROBABLE",
+   "alerted": "late",
+   "status": "new"
+  },
+  {
+   "id": "56cc4fa05836",
+   "title": "Для GTA 6 вышел четвертый патч: что изменилось",
+   "first_seen": "2026-12-09T01:40:44Z",
+   "updated": "2026-12-09T01:40:44Z",
+   "items": [
+    {
+     "id": "56cc4fa05836",
+     "src": "gnews_ru",
+     "src_name": "Google News RU",
+     "outlet": "WTFTime.ru",
+     "group": "media_ru",
+     "weight": 40,
+     "alert": true,
+     "title": "Для GTA 6 вышел четвертый патч: что изменилось",
+     "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPd2hMMTRkbHNyU29MRW5XcEgxN1k0MzBya0RFUl9UeTdpbDEta3N1eGxqQmN3d2FVMy1BNlcyRjFRMWYzRHE5UV90a3ZRN3hhZmZ4OVFfdFl6NDNqallPenVlRDNtOUlIRmFwV2g5TmZzRTZtQlRxT0RScS1ObVN6XzJHZWRGMGJDT1I1enVn?oc=5",
+     "ts": "2026-12-08T12:50:12Z",
+     "summary": ""
+    }
+   ],
+   "tags": [],
+   "score": 40,
+   "level": "PROBABLE",
+   "alerted": "",
+   "status": "new"
+  },
+  {
+   "id": "a57bcbaa4c7d",
+   "title": "Гайд Grand Theft Auto 6 (ГТА 6) — где найти обезбол Джейсону, почему Данк не звонит и скупщик вместо Донни",
+   "first_seen": "2026-12-09T01:40:44Z",
+   "updated": "2026-12-09T01:40:44Z",
+   "items": [
+    {
+     "id": "a57bcbaa4c7d",
+     "src": "gnews_ru",
+     "src_name": "Google News RU",
+     "outlet": "Cubiq.ru",
+     "group": "media_ru",
+     "weight": 40,
+     "alert": true,
+     "title": "Гайд Grand Theft Auto 6 (ГТА 6) — где найти обезбол Джейсону, почему Данк не звонит и скупщик вместо Донни",
+     "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQbzZ6ODBPV1hINWM1VXBvd1U5eEtLM3ZTUG9PYVJtN2owTjJxUDA3YlptNXFPV3pUWmF0MkFhU0psUGdJem9WdVRVclZ2WnFlSzJNbV9oNy00NklSTTRpMDZxNmhZVHY1VU9QUTk4UFQ2aWNVaXdsaU5lM0Q1SU4yY2pVNHJfSkt2bkF6Skc2S0trSUladFYwekhqN2UtUjRXSGlHOFM1XzVPSVlpVGJfYVJsdTZFX1RwMlV5Ti10cXI?oc=5",
+     "ts": "2026-12-08T13:26:54Z",
+     "summary": ""
+    }
+   ],
+   "tags": [],
+   "score": 40,
+   "level": "PROBABLE",
+   "alerted": "",
+   "status": "new"
+  },
+  {
+   "id": "2ff8027c00c6",
+   "title": "Расстрел светофоров в GTA 6 нарушил движение: машины столкнулись на перекрёстке и устроили затор",
+   "first_seen": "2026-12-09T01:40:44Z",
+   "updated": "2026-12-09T01:40:44Z",
+   "items": [
+    {
+     "id": "2ff8027c00c6",
+     "src": "gnews_ru",
+     "src_name": "Google News RU",
+     "outlet": "VGTimes",
+     "group": "media_ru",
+     "weight": 40,
+     "alert": true,
+     "title": "Расстрел светофоров в GTA 6 нарушил движение: машины столкнулись на перекрёстке и устроили затор",
+     "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQdHFUdkNVYjdsN2laalpyN0lvRERKdGlkZzhLeVNJWjdtSjdlaER2Uy1ldkFJZEJxTTRWT3NJR3ZzRWhxMEhMd2JIc1B1aU9VRGNQUHNfOEFzOFAzMW9ZQkdhWkZDTERQTDBmUDBCOWloX1Fsdlo3anhSM1FsVEkwVUppTURUa01FdE11TVlHYWxMTXFYcngzdDlFSHRaT0JaQmdxTG5oMmFRMXBwWExWdk1NWGdqQklkejBnRUJFREtIYVdfcXdsVkkwZzk5SlItU1Jpc00tVQ?oc=5",
+     "ts": "2026-12-08T13:54:31Z",
+     "summary": ""
+    }
+   ],
+   "tags": [],
+   "score": 40,
+   "level": "PROBABLE",
+   "alerted": "",
+   "status": "new"
+  },
+  {
+   "id": "93cb53aaa25f",
+   "title": "Гайд Grand Theft Auto 6 (ГТА 6) — все задания Билли, можно ли спасти Рики, друзей Билли и как открыть сейф",
+   "first_seen": "2026-12-09T01:40:44Z",
+   "updated": "2026-12-09T01:40:44Z",
+   "items": [
+    {
+     "id": "93cb53aaa25f",
+     "src": "gnews_ru",
+     "src_name": "Google News RU",
+     "outlet": "Cubiq.ru",
+     "group": "media_ru",
+     "weight": 40,
+     "alert": true,
+     "title": "Гайд Grand Theft Auto 6 (ГТА 6) — все задания Билли, можно ли спасти Рики, друзей Билли и как открыть сейф",
+     "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPam01aG8xQ3lYQXFmZHR2OGwyWk5oR1lULXVkT0l6T0h5aXktUHo5YXo4VnNoVDN3eHRkNGthNzExR3pLRVlVaVRaUjh3dmN0MmNMb0FPQndtLW5SM1dYZm5nRm5WSjEzaFltb2NkT1hEWkZ4bEVMWDkzZmVMelVCeXZtZ0tHbDdjNFVjaVk5eURqLU9zeXE2Y0I1WW5Dbm8tUUhiNklwbUZxakdHeHgwYmFBR1gzWEZjaWRr?oc=5",
+     "ts": "2026-12-08T14:56:54Z",
+     "summary": ""
+    }
+   ],
+   "tags": [],
+   "score": 40,
+   "level": "PROBABLE",
+   "alerted": "",
+   "status": "new"
+  },
+  {
+   "id": "22a58c27f0d1",
+   "title": "41 сокровище Кентона в GTA 6 — как найти все",
+   "first_seen": "2026-12-09T01:40:44Z",
+   "updated": "2026-12-09T01:40:44Z",
+   "items": [
+    {
+     "id": "22a58c27f0d1",
+     "src": "gnews_ru",
+     "src_name": "Google News RU",
+     "outlet": "VK Play",
+     "group": "media_ru",
+     "weight": 40,
+     "alert": true,
+     "title": "41 сокровище Кентона в GTA 6 — как найти все",
+     "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNN0NZSGJHdkFLT1BKRDRHaWpUWEpqSlZCc1lyWW50d19BU05zMlNYM3JiZmdNN3JEMlNRUHM3YWhrX3V3MHFTYmU2ZThJdHB0Vno2OHFDZXZ1bXZLeXdETkt3aTY1a1hsd3pjR0ZtX1VqTTQ2MEFMWTdpMm9KRjczT0VKeVNuY0dNMGhrRHkyRVMtanN2N2dMQjJrMTVsc0g5ZEZqcG9nY0pCOU5nNW52WA?oc=5",
+     "ts": "2026-12-08T18:01:58Z",
+     "summary": ""
+    }
+   ],
+   "tags": [],
+   "score": 40,
+   "level": "PROBABLE",
+   "alerted": "",
+   "status": "new"
+  },
+  {
+   "id": "3f7eb7719905",
+   "title": "Загадка Gliding Man в GTA 6: вышки и код 69185",
+   "first_seen": "2026-12-09T01:40:44Z",
+   "updated": "2026-12-09T01:40:44Z",
+   "items": [
+    {
+     "id": "3f7eb7719905",
+     "src": "gnews_ru",
+     "src_name": "Google News RU",
+     "outlet": "Esports.ru",
+     "group": "media_ru",
+     "weight": 40,
+     "alert": true,
+     "title": "Загадка Gliding Man в GTA 6: вышки и код 69185",
+     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE8xZng3dXhTNERJeTVBM0lFZzNWQjA3SFJ3S2I3TUZtSGQ4bTd6MTAyZGJtWE11S2dMMUQ5YV9jSHQ0NmpON1ZabzFULWEyOTJyNTRtbjlzVUlWdjhNaDV0VEw1djFSMWFuVGc?oc=5",
+     "ts": "2026-12-08T18:10:15Z",
+     "summary": ""
+    }
+   ],
+   "tags": [],
+   "score": 40,
+   "level": "PROBABLE",
+   "alerted": "",
+   "status": "new"
+  },
+  {
+   "id": "649ab14d8c17",
+   "title": "Три уникальные снайперские винтовки в GTA 6: где найти",
+   "first_seen": "2026-12-09T01:40:44Z",
+   "updated": "2026-12-09T01:40:44Z",
+   "items": [
+    {
+     "id": "649ab14d8c17",
+     "src": "gnews_ru",
+     "src_name": "Google News RU",
+     "outlet": "Esports.ru",
+     "group": "media_ru",
+     "weight": 40,
+     "alert": true,
+     "title": "Три уникальные снайперские винтовки в GTA 6: где найти",
+     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5SYmtxYWhtNEMzTkZvcmlOVm5ZRG5vTmdrdkhnVnY3SmdVamFRVXh1M3MtT1pET1Vqdm11cU5lMUZ3Vy1NOVRQcnE3cEJsVmotQ1Jsd3NhSHh0VnhWd2JvYTVmUnJCWElCRXc?oc=5",
+     "ts": "2026-12-08T19:20:38Z",
+     "summary": ""
+    }
+   ],
+   "tags": [],
+   "score": 40,
+   "level": "PROBABLE",
+   "alerted": "",
+   "status": "new"
+  },
+  {
+   "id": "f88e3f4911ba",
+   "title": "Попросили поднять до 9,5, а когда отказался — поставили 10: главред иранского издания обвинил директора в подмене оценки GTA 6",
+   "first_seen": "2026-12-09T01:40:44Z",
+   "updated": "2026-12-09T01:40:44Z",
+   "items": [
+    {
+     "id": "f88e3f4911ba",
+     "src": "gnews_ru",
+     "src_name": "Google News RU",
+     "outlet": "VGTimes",
+     "group": "media_ru",
+     "weight": 40,
+     "alert": true,
+     "title": "Попросили поднять до 9,5, а когда отказался — поставили 10: главред иранского издания обвинил директора в подмене оценки GTA 6",
+     "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOcjlsTFM3bFI4bS1qNkJJcEhMZlhvY1lxbVdOOHFvTXVfdVFRYjQ3eEs2NmtHVFh3aVVFcWtSM0ZNZFRrZ1plN3AwMHdnNjNNeTNvWEYyUkpZZmFlMExCZ2hJcWNGWlpLd3BZM2RVUUdsMFhnb3VNT3d1emxJbXE5NkMwRmdGMHRvNFFnSVlheWV5STZuZlpLSzFRQzZyY21Cc0d2M0tsTGF3X3dnYU1TeEh2cnFGcXNWWXpyTjlR?oc=5",
+     "ts": "2026-12-08T22:44:10Z",
+     "summary": ""
+    }
+   ],
+   "tags": [
+    "цена/издания"
+   ],
+   "score": 55,
+   "level": "PROBABLE",
+   "alerted": "dup",
+   "status": "new"
+  },
+  {
+   "id": "304d91e5b6cd",
+   "title": "В GTA 6 исправили баг, из-за которого Лусия оставалась без штанов",
+   "first_seen": "2026-12-09T01:40:44Z",
+   "updated": "2026-12-09T01:40:44Z",
+   "items": [
+    {
+     "id": "304d91e5b6cd",
+     "src": "gnews_ru",
+     "src_name": "Google News RU",
+     "outlet": "VGTimes",
+     "group": "media_ru",
+     "weight": 40,
+     "alert": true,
+     "title": "В GTA 6 исправили баг, из-за которого Лусия оставалась без штанов",
+     "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPLXI1T0w1c3k0NC1TaDhXRDl1bG5KN0czWHljUmM2VE9LalVsSjVydjdYNGtVQTFtQWZ3ZWNhT1RQOWdUa1p3SlhKUzM3YU5TU2pBV2F5UzlNZkJVUElxVkVlTE1UbnBhUkcxaDBTZXpZTTZJOEJHcEYydDF5ZlVOd1E3U0lid2tBdGhtUF96LWY5dmFKS3dUTS1Qa0NUazQzRGVOSzIxbk1YVG1xZnRwWmU4X1g?oc=5",
+     "ts": "2026-12-08T23:33:24Z",
+     "summary": ""
+    }
+   ],
+   "tags": [],
+   "score": 40,
+   "level": "PROBABLE",
+   "alerted": "",
+   "status": "new"
+  },
+  {
+   "id": "39499757fb95",
+   "title": "GTA 6 возглавила лонг-лист BAFTA Games Awards 2027 — 12 упоминаний, включая «Лучшую игру»",
+   "first_seen": "2026-12-09T01:40:44Z",
+   "updated": "2026-12-09T01:40:44Z",
+   "items": [
+    {
+     "id": "39499757fb95",
+     "src": "gnews_ru",
+     "src_name": "Google News RU",
+     "outlet": "VGTimes",
+     "group": "media_ru",
+     "weight": 40,
+     "alert": true,
+     "title": "GTA 6 возглавила лонг-лист BAFTA Games Awards 2027 — 12 упоминаний, включая «Лучшую игру»",
+     "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQS3lXektCQ2otcFhaamVLMkdaT2NwbkJqVS15ZnpselFfcFpUX096MUpTOTNzOGpHQTg0bzdjMkg5N2pERkM3U1c1LW5zRWtoaDFkY2VXMHNOZFRwQUN3UWpObFItR3MyQWJwMzhKUHcyR1dNb3d4ckQxRnJYOGV0eUhSTUJtaXhoWURoQ1lZclh1UmNjYlI0ejgtZnJIQTQ0NUIwVTYwWQ?oc=5",
+     "ts": "2026-12-09T00:29:54Z",
+     "summary": ""
+    }
+   ],
+   "tags": [],
+   "score": 40,
+   "level": "PROBABLE",
+   "alerted": "",
+   "status": "new"
+  },
+  {
+   "id": "d3e5cfa539e2",
+   "title": "“‘Mine Left Me Because of GTA 6′”: Fans Turn Real-Life Errands Into Missions With New App",
+   "first_seen": "2026-12-09T01:40:44Z",
+   "updated": "2026-12-09T01:40:44Z",
+   "items": [
+    {
+     "id": "d3e5cfa539e2",
+     "src": "gnews_en",
+     "src_name": "Google News EN",
+     "outlet": "The Union Star",
+     "group": "media",
+     "weight": 50,
+     "alert": true,
+     "title": "“‘Mine Left Me Because of GTA 6′”: Fans Turn Real-Life Errands Into Missions With New App",
+     "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNQVg3MXpEMjJfejdMMGdwd2RhU1cxcmFGZGJzLXh3YjVNeEJsdHR1RlVwOHBmaXBOUTI4UHhFOGxFVFFBalZEcWdkTVZ5QlZfMEdNN09aOWN2Y3ZtV0NWMmZaQnF0LUplTEw2STJPaVNobUFwVUpwMVdVRVFkY09WSTh0bGg3SzJzTVlJUEI0ekZjSXpFWUxGWU1fT2NoVHFvb241WHcyRHp0b29aWG5RYWFmbVY?oc=5",
+     "ts": "2026-12-09T01:09:00Z",
+     "summary": ""
+    }
+   ],
+   "tags": [],
+   "score": 50,
+   "level": "PROBABLE",
+   "alerted": "",
+   "status": "new"
+  },
+  {
    "id": "e6e28f9fc8be",
    "title": "GTA 6 Now Playable Without a Console Via Samsung Smart TVs and Xbox Cloud Gaming",
    "first_seen": "2026-12-08T18:20:47Z",
@@ -752,310 +1717,6 @@
     "at": "2026-12-09T01:01:14Z"
    },
    "msg_id": 3241
-  },
-  {
-   "id": "6eaf504786e4",
-   "title": "GTA 6’s unofficial PC port is now running on handhelds despite Take-Two’s clampdown",
-   "first_seen": "2026-12-08T10:10:47Z",
-   "updated": "2026-12-09T01:01:11Z",
-   "items": [
-    {
-     "id": "6eaf504786e4",
-     "src": "gnews_en",
-     "src_name": "Google News EN",
-     "outlet": "PC Guide",
-     "group": "media",
-     "weight": 50,
-     "alert": true,
-     "title": "Someone already got an unofficial GTA 6 PC port running on their Lenovo Legion Go S handheld",
-     "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPd2gxUnRXN2F3a3luMmo3N3g4TjU0SlBzd25sR1VVZDFES25nR05lOXVseHVwdEs1dWl0dTN6cEI3S2NmcG5Pa04tWXVSODlucVNmQTNwNGpjQnZkWElZYkdZb0JUOGc5Y3pKZENiM213U2ZtYVNmOWE5RVhnNjZTcnJmdUl2RmdNT3Nfd1VUUEZ1QjMtMzBUTm1uM1daM2Q2QlBob1BhMGF2UHU3N25EdVgwekJuRHYtdHNPQy1iWQ?oc=5",
-     "ts": "2026-12-08T10:03:32Z",
-     "summary": ""
-    },
-    {
-     "id": "4d8eeeb1baae",
-     "src": "gnews_ru",
-     "src_name": "Google News RU",
-     "outlet": "Hardwareluxx Russia",
-     "group": "media_ru",
-     "weight": 40,
-     "alert": true,
-     "title": "GTA 6: неофициальную ПК-версию запустили на портативной консоли Lenovo Legion Go S",
-     "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNSlpKWU9MSllUbDBjRklHSHlQWFRfUS0xWlFBa05UVU5wcnd3OXJMUGJ0UjhOeE4weVJQRVdyWld5TU5qaFhVWGZPODByQzNXMVhoOHhUNUQ3bmdNMWtLS2d0cUtodzFiY3h3bHZNcnpJZTRUak1oc3J5VWRaTlh2SzVUSEpvR1dKSHNDRDJYRGhYX0NfOEZZNW1rNi0weVVKUkZVeXVhbW9zN2xGLXE2ejRIU0FoWlNNSXcyanZjdUE4ejktVDQtdEpObnVMTW5NcDJqdGRQckFQVzQ?oc=5",
-     "ts": "2026-12-08T10:44:26Z",
-     "summary": ""
-    },
-    {
-     "id": "62f83ea78c31",
-     "src": "gnews_en",
-     "src_name": "Google News EN",
-     "outlet": "Mashable",
-     "group": "media",
-     "weight": 50,
-     "alert": true,
-     "title": "'GTA 6' illegal PC port now reportedly runs on handheld systems",
-     "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPMjVwS3ZVcEVIRTUzcFVFYXdUQlNFcGJHVVFkdUYxUlV1emxPendIVjZ4WWNLR1JDQVVVcDJQYmM0YnlLWml5VTJXTGgxdksyRXF4MjhTLXVtVHFJRWxONTFKcmdXQVA4VnBIVGxSNmhJTWh1SUJxc05DYmFoSlpQNjhjekE0YWVVWURic1luTGl6TlgycGc1ZlFhTQ?oc=5",
-     "ts": "2026-12-08T11:03:45Z",
-     "summary": ""
-    },
-    {
-     "id": "5fa72b0ddeb4",
-     "src": "gnews_en",
-     "src_name": "Google News EN",
-     "outlet": "GameGPU",
-     "group": "media",
-     "weight": 50,
-     "alert": true,
-     "title": "The unofficial GTA VI port for PC was transformed with DLSS 5 at the cost of losing only 10 FPS.",
-     "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNWVNILTAwZkVCTmJmRTBXQjItSmRlTkh0WVp5ZXlsdDRsRWwxTDNrTkVFdTItMjlFd3J4T1p4ckt0b1Z6UEE1MUNDVk5YYVNfV1FPSUhCX0NMUkhZUk0xRkVfWU1KTDFxak9XZU9rcXFNQ3RPLWtIRXNtczl2R0UtVnFuV0VqMFF4eGZJZmlvUzBzaTJaZlE5eHRqaHM0a1RIdWw0MVhMVlotRUQ5X3diOUN5cUFiYTk3V1pCM0tHY3JpM3pp?oc=5",
-     "ts": "2026-12-08T11:51:19Z",
-     "summary": ""
-    },
-    {
-     "id": "51660581b747",
-     "src": "gnews_en",
-     "src_name": "Google News EN",
-     "outlet": "Notebookcheck",
-     "group": "media",
-     "weight": 50,
-     "alert": true,
-     "title": "Official GTA 6 PC port: Leaker thinks Rockstar might release game earlier but wanted to wait for next-gen CPUs",
-     "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOSWVyWm1aNmpfaWhlZXFNSnB4Ty1BTGRGMlROb09WVmwzUmp3WkJURWp6aEdOTWNRaTVvYlZXTDQ1ekg1SEdGazQ2dXpJZjJtZkhHdllURUY3dTNUcEoyZWlPU1RCRjFkZVJ5Wjc3a2RXQ3M5WUxuNVc4NWMtY29BVWxIdzJ5dHdJTFd3aENRT0Vtd0h2Q2FHSGFMMTlIT3VHQWhRbnhodTFHdzR3MU8wNGRGMFBWR3NSYi1fY0dkcURqaUM3WmFzMWdSVFVwZ1MxUnk5WkdKc0NnNkJ0R0xBWjNwckM5YlRRSWc?oc=5",
-     "ts": "2026-12-08T12:46:00Z",
-     "summary": ""
-    },
-    {
-     "id": "decf3f496f86",
-     "src": "gnews_ru",
-     "src_name": "Google News RU",
-     "outlet": "GameGPU",
-     "group": "media_ru",
-     "weight": 40,
-     "alert": true,
-     "title": "Неофициальный порт GTA VI на ПК преобразили с помощью DLSS 5 за счёт потери всего 10 FPS",
-     "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPLXI4VGlSNU5WRGxKb2ZucV9lZmxkSkhuaXlRRWlrVXNVOXdiSHdWVnBUcnprZHExdlVxUE52bk9NTl92Z2NEb1JkNnR6QVJXV2sybm1CSklSaXBYOENCOWp4ZWhGSExMLTFtUWo1QnZDVEJUbmFkejN2aXFyZGhYWEJ1V0ZVQmprVUJhMmxzOVRTQmJnaFVIdGhUZXJIbVo3cC14aE8yZEp4ZjZHbEVYUG5LUVFDWFJ3RVo0cERIeEI?oc=5",
-     "ts": "2026-12-08T11:51:19Z",
-     "summary": ""
-    },
-    {
-     "id": "c412550725ca",
-     "src": "gnews_en",
-     "src_name": "Google News EN",
-     "outlet": "GameGPU",
-     "group": "media",
-     "weight": 50,
-     "alert": true,
-     "title": "An unofficial PC port of Grand Theft Auto VI was launched on a GeForce GTX 1080 Ti graphics card with 33 FPS.",
-     "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPLWNhWXF0WWh1V3FkNlVKM1VXRFJPeHZYc0RVOFNldTFKWUF0dVJKUUFtSzZTZmF0YXBHd2FFY1lRYlNrRUp6UFd5R21rQ29FaXQ5UkhWSDRmek5VSUkzWUJKNnRaWmJEdldXRUIwZU1kRmdfd3kycmtYMXFRUEpucmxtRnZ1M0hucXRiMHQ2Unc3eFZveEl0VDBuLUo4X0trcW9rT2xBSVJUWE9BMTBCM2dHd0xzZXdQUVhBMGlqRVgtSE1ncEE?oc=5",
-     "ts": "2026-12-08T14:08:20Z",
-     "summary": ""
-    },
-    {
-     "id": "5e5f91b89a8e",
-     "src": "gnews_ru",
-     "src_name": "Google News RU",
-     "outlet": "Notebookcheck-ru.com",
-     "group": "media_ru",
-     "weight": 40,
-     "alert": true,
-     "title": "Официальный порт GTA 6 на ПК: по мнению инсайдера, Rockstar могла выпустить игру раньше, но хотела дождаться процессоров нового поколения",
-     "url": "https://news.google.com/rss/articles/CBMikgJBVV95cUxQMlUta3JLOUdIN19QaTFpbW0xUjYyYmxHYXNsSWNVb0pyMmxldjJxektSbk9WSEpUWTVOd3N2d3RzeHNqT1NPZmJSWThqRU8xbFBWWGNLMDMwN01JTWhVazBPTkhOX3E5YzhpamFFQXNGUm15aUhpTVA0UkZTX0dfZ3pVRGt1OXBlbHlRN19vaXcwZExYOWR0MFk0a2VFb043NXU4SmNvWGNKYy11bUE2SnY1OXYwQjlpZGRwT0Y2Sjl1M1lVOVdfN1d4cXd6ak01X2REekVFZXI0Vm4wcE5EVUdDY2ZJVEJnRDNESXpScTJxWWhDLVNEclZHY2kwYnQyOWJkeVMtSndEN0VtcExMcWpB?oc=5",
-     "ts": "2026-12-08T13:28:00Z",
-     "summary": ""
-    },
-    {
-     "id": "d56e6dbc3222",
-     "src": "gnews_en",
-     "src_name": "Google News EN",
-     "outlet": "ThePCEnthusiast",
-     "group": "media",
-     "weight": 50,
-     "alert": true,
-     "title": "GTA 6 PC Port Runs on Legion Go S and ROG Ally X Ahead of Official PC Release",
-     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5CUE9WOXBVcGhxOXlMMlF4bTlHdmkzbk9USHROZTF2Mkh2V21ZNHNYVUhhLTRyb0YxMjdld180TDZfdEdVWGh2ank4QkhMTnJSbVFZMEZLcXNLdkhTb1NDTm9fUjFoeU9RcDRKU183TDU2UQ?oc=5",
-     "ts": "2026-12-08T12:57:47Z",
-     "summary": ""
-    },
-    {
-     "id": "38776c876d12",
-     "src": "dexerto_gta",
-     "src_name": "Dexerto GTA",
-     "outlet": "",
-     "group": "media",
-     "weight": 60,
-     "alert": true,
-     "title": "GTA 6’s unofficial PC port is now running on handhelds despite Take-Two’s clampdown",
-     "url": "https://www.dexerto.com/gta/gta-6s-unofficial-pc-port-is-now-running-on-handhelds-despite-take-twos-clampdown-3434973/",
-     "ts": "2026-12-08T15:38:18Z",
-     "summary": "Unofficial PC ports for GTA 6 have been shown running on handheld devices with SteamOS and Windows, even though there have been clampdowns from Take-Two."
-    },
-    {
-     "id": "be29c8ccafb1",
-     "src": "gnews_en",
-     "src_name": "Google News EN",
-     "outlet": "shattered.io",
-     "group": "media",
-     "weight": 50,
-     "alert": true,
-     "title": "GTA VI DLSS 5 Port Test: 10 FPS Cost, 25-36 FPS",
-     "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9hTjZ0YVp2QnFDZUs3VV9lNnJROXJFY1FoT1dPb1o3N2xjZHd3YWxPWUllN041U3pMcWJyRXRjaGozMW5KOWJONWFUQmNOaEFYbnhYRTlRYUNJaEozZkhLV3VqZUpVNkZjSGdfZFNzX0puYUVYc0I5QmlFem9Jdw?oc=5",
-     "ts": "2026-12-08T15:54:56Z",
-     "summary": ""
-    },
-    {
-     "id": "50894e9671e1",
-     "src": "gnews_ru",
-     "src_name": "Google News RU",
-     "outlet": "Клуб DNS",
-     "group": "media_ru",
-     "weight": 40,
-     "alert": true,
-     "title": "MxBenchmarkPC протестировал ПК-версию GTA 6 LarpCity на RTX 5070 — уровень консолей достигнут",
-     "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNZ3lzdjFBUUs2ZFA3NFptZVhQSzd1aFI2WmVsNmdsb0hvbHFCTnJ6ZEQ2Y0VKRGZJOEFrUGNuZmRVdlRtR0pXZ3Q2WU9aMzlBZFVIenQtcmRCYUwwckRwWmVuQjZOUl9NeHVjUDJNTjVpU2Z5ODlqT0VTc2gwUm1aaUhUbzJUY1NrckZXN1M5dnpEY1EwM0dEeE1DOW9JRGptdHlMaVB0UUN3aWJf0gGsAUFVX3lxTE1neXN2MUFRSzZkUDc0Wm1lWFBLN3VoUjZaZWw2Z2xvSG9scUJOcnpkRDZjRUpEZkk4QWtQY25mZFV2VG1HSldndDZZT1ozOUFkVUh6dC1yZEJhTDByRHBaZW5CNk5SX014dWNQMk1ONWlTZnk4OWpPRVNzaDBSbVppSFRvMlRjU2tyRlc3Uzl2ekRjUTAzR0R4TUM5b0lEam10eUxpUHRRQ3dpYl8?oc=5",
-     "ts": "2026-12-08T16:24:33Z",
-     "summary": ""
-    },
-    {
-     "id": "7a6c43153caf",
-     "src": "gnews_ru",
-     "src_name": "Google News RU",
-     "outlet": "Клуб DNS",
-     "group": "media_ru",
-     "weight": 40,
-     "alert": true,
-     "title": "MxBenchmarkPC протестировал ПК-версию GTA 6 LarpCity на RTX 5070 — уровень консолей достигнут",
-     "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNendZMUY1RjVIS1BmOC1iNExwTW5Uc2ZRYUxpRXdyQUlpMG5jdU5BdElSVWxRQVRaeHlKWEhXVm1famdicHZhZmxtNFBTZVdwT2ZENDZENkU3RW9mU2pEbld5YW1wZEZaT1N6SzJhWUFzV2QzeUNGdjJMSG9oRThYUXlIWnROU1BWRjMzWXc3WEJHNWdHaXhkeXZxeVhEZmJHOXhlRXNsQQ?oc=5",
-     "ts": "2026-12-08T16:18:24Z",
-     "summary": ""
-    },
-    {
-     "id": "db9cf57ab085",
-     "src": "gnews_en",
-     "src_name": "Google News EN",
-     "outlet": "GameGPU",
-     "group": "media",
-     "weight": 50,
-     "alert": true,
-     "title": "A test of the unofficial Grand Theft Auto VI port on PC showed off a first-person view.",
-     "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOakxXdmcyVWdpSkQ5SjFuQ0pyRlNzMnpqZmlodWE4TW1ZX0lXaGxudVg1S1pEZy1JYjA1Tmhoc0hZSmRDeEpqTmo2UW9BQTBWdGppU3VZSWtlMnVQUk1uamtqNmtUSlFxYVUxWk96bUgydllFTVplc1REU1puTlVtcnFlbjNxNlNtZlFFeXZJMkt4MTU0NFJUTl9XOGhIMENLdTZ3Q0haNE5YMlhWMkEybUFGRUd5LUFQMXJtNlBIeDY?oc=5",
-     "ts": "2026-12-08T17:37:37Z",
-     "summary": ""
-    },
-    {
-     "id": "9ab8ae376d7c",
-     "src": "gnews_ru",
-     "src_name": "Google News RU",
-     "outlet": "Клуб DNS",
-     "group": "media_ru",
-     "weight": 40,
-     "alert": true,
-     "title": "MxBenchmarkPC протестировал ПК-версию GTA 6 LarpCity на RTX 5070 — уровень консолей достигнут",
-     "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE02SURDbTRQRkZMVFNqRlBIRjdPMHl2aVM1RDdTTnBoajZSZWJURnpiZUMwalFPbUZWWTlfQzlHdmpyS2Y0aVRtbmRHcVJZZ9IBrAFBVV95cUxNZ3lzdjFBUUs2ZFA3NFptZVhQSzd1aFI2WmVsNmdsb0hvbHFCTnJ6ZEQ2Y0VKRGZJOEFrUGNuZmRVdlRtR0pXZ3Q2WU9aMzlBZFVIenQtcmRCYUwwckRwWmVuQjZOUl9NeHVjUDJNTjVpU2Z5ODlqT0VTc2gwUm1aaUhUbzJUY1NrckZXN1M5dnpEY1EwM0dEeE1DOW9JRGptdHlMaVB0UUN3aWJf?oc=5",
-     "ts": "2026-12-08T16:24:29Z",
-     "summary": ""
-    },
-    {
-     "id": "dd824a85a450",
-     "src": "gnews_ru",
-     "src_name": "Google News RU",
-     "outlet": "iXBT.games",
-     "group": "media_ru",
-     "weight": 45,
-     "alert": true,
-     "title": "You're the Zoomers: The Creator of the Best GTA VI PC Port Turned Out to Be a Real Pro With Years of Experience",
-     "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQUksxS3ppSzM4ell2RzlwVVRGM2lTMXVsaWdpaVdPckhpTUtrQ0FCeHJfa1dseGZmQmJwdXFvVFFxSVRKQ1R2a0Q1ZkJ5bjl2X3ZHa1phTmpLbjdXVElTNFVKam9VME9peHdFNEs0YnRMOVhNOUZVVmd2TmZvVXY3b21EbTZXR0dyQ19FVU12bTM5M2UxOWxkSjV4X05XcndwMXBOYmF2WmRlVDY1eUpFNUdBRU51aFJzZ0hGYVExRTZpbGxpYWVlYlZXdzEwSzBsMjBET0FuZ1JTUVg5bkRTSGNoa2gxX03SAewBQVVfeXFMT19pMzY3clpLc0RUSEthMXFhb0xCU1RDRDRaZ0hTZVFGR1liM3hyaWdUMndpekcxM2xMR09XSVhpZmxHTzlCYzZVOGpORDhaaF9KVUhEcEd0RmxHYm1kcGFra2ZuQXl1M0FCN1V5STl2dlNYV2N6QW1BSWJaa09FOTBlek5RWFJaZzluU2pMUXMtWGpkNlliTVFHMnNaTWtaaTZsVENzUU40dTFOYV9hQjJ1YXFCMVlPNnB0Q3Bpa0lNVjJKSHc0bE1renFHbENjcE41elAya3FlYmtrMjYtcDhUTmdUMXFvZ24tMGM?oc=5",
-     "ts": "2026-12-08T16:51:00Z",
-     "summary": ""
-    },
-    {
-     "id": "b9f57ddf69f5",
-     "src": "gnews_en",
-     "src_name": "Google News EN",
-     "outlet": "GameGPU",
-     "group": "media",
-     "weight": 50,
-     "alert": true,
-     "title": "Grand Theft Auto VI for PC may be officially announced on December 10 at The Game Awards 2026.",
-     "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOMnlSTDAyalQ0RUxsOHJXUkp3TE84WkNjWHVOeXBEVi1XUUcyemVORkJISnBFbklJMm1KRGZnZzVZZkJlcmRha0pZdUhFNE82RW81WGZPQndZNVVHNnVoVVZBMUdQWHZGeG5kRGdKbHU2MnU0SDR5RlVuMEVjeUlDbUltZFRWQ0pUcjhFMjVyZHNqWF9SS291YktXZHRPd1VQY0JWb3lVM2dkcTZOMDdTakppTHNnRTZIcFF0eFJSRTZ3aWs?oc=5",
-     "ts": "2026-12-08T18:59:00Z",
-     "summary": ""
-    },
-    {
-     "id": "b670c6619e9d",
-     "src": "gnews_en",
-     "src_name": "Google News EN",
-     "outlet": "VideoCardz.com",
-     "group": "media",
-     "weight": 50,
-     "alert": true,
-     "title": "GTA VI comes to Samsung Smart TVs before its official PC release",
-     "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPQWdneDJNTlZwS3JkUjYwcFl4bHFja2tPR25zMkFFb3ZUV2JmM2doOFc0d3NQZlJQN3FnTTBYSFUydWY2Ulctdlc2SmdGbW90MnNQMTZMVlljb2ZMM0dnaXlQVkFXdTlvNmgzOVp2S1QyRFVrVTkzU2Q0alpYX2I3SW05OXMzUTN3UkJMXzhYSER4eVBsQ3hJ?oc=5",
-     "ts": "2026-12-08T20:09:59Z",
-     "summary": ""
-    },
-    {
-     "id": "10d89a838184",
-     "src": "gnews_ru",
-     "src_name": "Google News RU",
-     "outlet": "Клуб DNS",
-     "group": "media_ru",
-     "weight": 40,
-     "alert": true,
-     "title": "GTA 6 вышла на телевизорах Samsung раньше, чем на ПК — консоль не нужна, но есть нюанс",
-     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQMjBEZ2xNbTVoVGxZLXpvM1dlSEczQ1UxS0ViVmVVRWNBWV9zWExVTktKWnNOaVpIRC11aFctbXlYX3B1anpuRTMyRkFKSXN3MUlNbmZUaFNEeVZtUnBfNGU5NFRMa2JBaDBycmZndDZXUjlQZWpCTmdNSUs4ZGFQellTM2VmODRabDJodmJacUxfZm1ZR1FCdWl5ak9ldDdkRU9Vb21JdVVXa2PSAasBQVVfeXFMUDIwRGdsTW01aFRsWS16bzNXZUhHM0NVMUtFYlZlVUVjQVlfc1hMVU5LSlpzTmlaSEQtdWhXLW15WF9wdWp6bkUzMkZBSklzdzFJTW5mVGhTRHlWbVJwXzRlOTRUTGtiQWgwcnJmZ3Q2V1I5UGVqQk5nTUlLOGRhUHpZUzNlZjg0WmwyaHZiWnFMX2ZtWUdRQnVpeWpPZXQ3ZEVPVW9tSXVVV2tj?oc=5",
-     "ts": "2026-12-08T21:07:23Z",
-     "summary": ""
-    },
-    {
-     "id": "cd03ce0d92cd",
-     "src": "gnews_ru",
-     "src_name": "Google News RU",
-     "outlet": "Клуб DNS",
-     "group": "media_ru",
-     "weight": 40,
-     "alert": true,
-     "title": "GTA 6 вышла на телевизорах Samsung раньше, чем на ПК — консоль не нужна, но есть нюанс",
-     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOZW8zaVNBakVubjZ1clZ4THNBS0ZjM1lyLVNsRnlQV1RfRWh0WmtPZHRDMDh5RlppdkVmS3dUQ1BGc2RvLTJKVmgwRUdKOHQ3VmxGVEY1SjZpZ2VWcDE5ME5pN0N6ZWVfZlJ6MGVOdGtrVmcwZkJOd3VoX1FvUXlOdGFqUGRqN0hZVzVXczhZMXY3REtPT0QtS3hpcXNlZHZWY2RMbGNB0gGrAUFVX3lxTFAyMERnbE1tNWhUbFktem8zV2VIRzNDVTFLRWJWZVVFY0FZX3NYTFVOS0pac05pWkhELXVoVy1teVhfcHVqem5FMzJGQUpJc3cxSU1uZlRoU0R5Vm1ScF80ZTk0VExrYkFoMHJyZmd0NldSOVBlakJOZ01JSzhkYVB6WVMzZWY4NFpsMmh2YlpxTF9mbVlHUUJ1aXlqT2V0N2RFT1VvbUl1VVdrYw?oc=5",
-     "ts": "2026-12-08T20:56:36Z",
-     "summary": ""
-    },
-    {
-     "id": "bdbaf67d114c",
-     "src": "gnews_en",
-     "src_name": "Google News EN",
-     "outlet": "Aftermath",
-     "group": "media",
-     "weight": 50,
-     "alert": true,
-     "title": "Every Time I See Pissbaby PC Gamers Salivating Over An AI-Generated 'Port' Of GTA VI I Am Driven A Little More Mad",
-     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFB0ZHE0MUdRLVVrU1h3VW56QkVQRmRPZ3NJVkZaRVdBbjBKZmdqVUJUTlk5YzhRRXJ4T3h4SmpqMWt0NHlKVDhWRUxEUU1fYXVqRjNDNmZtSm1pVmtPc3VoN3I2TzU5Znc?oc=5",
-     "ts": "2026-12-08T22:54:30Z",
-     "summary": ""
-    },
-    {
-     "id": "928fd4306585",
-     "src": "gnews_ru",
-     "src_name": "Google News RU",
-     "outlet": "Клуб DNS",
-     "group": "media_ru",
-     "weight": 40,
-     "alert": true,
-     "title": "MxBenchmarkPC протестировал ПК-версию GTA 6 LarpCity на RTX 5070 — уровень консолей достигнут",
-     "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNendZMUY1RjVIS1BmOC1iNExwTW5Uc2ZRYUxpRXdyQUlpMG5jdU5BdElSVWxRQVRaeHlKWEhXVm1famdicHZhZmxtNFBTZVdwT2ZENDZENkU3RW9mU2pEbld5YW1wZEZaT1N6SzJhWUFzV2QzeUNGdjJMSG9oRThYUXlIWnROU1BWRjMzWXc3WEJHNWdHaXhkeXZxeVhEZmJHOXhlRXNsQdIBrAFBVV95cUxNZ3lzdjFBUUs2ZFA3NFptZVhQSzd1aFI2WmVsNmdsb0hvbHFCTnJ6ZEQ2Y0VKRGZJOEFrUGNuZmRVdlRtR0pXZ3Q2WU9aMzlBZFVIenQtcmRCYUwwckRwWmVuQjZOUl9NeHVjUDJNTjVpU2Z5ODlqT0VTc2gwUm1aaUhUbzJUY1NrckZXN1M5dnpEY1EwM0dEeE1DOW9JRGptdHlMaVB0UUN3aWJf?oc=5",
-     "ts": "2026-12-08T16:12:18Z",
-     "summary": ""
-    }
-   ],
-   "tags": [
-    "Take-Two",
-    "ПК",
-    "анонс",
-    "слив"
-   ],
-   "score": 100,
-   "level": "PROBABLE",
-   "alerted": "dup",
-   "status": "new"
   },
   {
    "id": "2574a222de90",
@@ -2105,86 +2766,6 @@
     "at": "2026-12-08T19:01:12Z"
    },
    "msg_id": 3221
-  },
-  {
-   "id": "96a5fc7ae99d",
-   "title": "GTA 6 leads BAFTA Games Awards 2027 longlist with 12 nominations",
-   "first_seen": "2026-12-08T17:10:49Z",
-   "updated": "2026-12-08T22:10:54Z",
-   "items": [
-    {
-     "id": "96a5fc7ae99d",
-     "src": "vgc",
-     "src_name": "VGC",
-     "outlet": "",
-     "group": "media",
-     "weight": 70,
-     "alert": true,
-     "title": "GTA 6 leads BAFTA Games Awards 2027 longlist with 12 nominations",
-     "url": "https://www.videogameschronicle.com/news/gta-6-leads-bafta-games-awards-2027-longlist-with-12-nominations/",
-     "ts": "2026-12-08T17:10:10Z",
-     "summary": "The winners will be announced in April"
-    },
-    {
-     "id": "cf4f7745aa35",
-     "src": "gnews_en",
-     "src_name": "Google News EN",
-     "outlet": "Variety",
-     "group": "media",
-     "weight": 50,
-     "alert": true,
-     "title": "‘GTA 6’ Tops 2027 BAFTA Game Awards Nominations With 12 Nods",
-     "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQdXRFcm9JSWRuanNSckFUR1NZTkJzMzBCdV9HX1kwWU95STRaMVNFZ3NzNWxaT2Nacmc2WnZ5ZEdSWEFRTFl2YU5FM3d1LWo4U2otR3dYQ05mYlFBQTBPT0I5SUlwdGxvN3EwMjRXck9SYXBhTFZraFlBMkJWYWdqekZ4ekZGOG94d3lwOU5ESjZ6UGM?oc=5",
-     "ts": "2026-12-08T17:10:00Z",
-     "summary": ""
-    },
-    {
-     "id": "f8378a672619",
-     "src": "gnews_en",
-     "src_name": "Google News EN",
-     "outlet": "Video Games Chronicle",
-     "group": "media",
-     "weight": 70,
-     "alert": true,
-     "title": "GTA 6 leads BAFTA Games Awards 2027 longlist with 12 nominations",
-     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNV3JaR25uY2ItQVplZmd0X29xOUxoaUZ4ZnZ5R1h5U3FKcTZvUHM0clU4LXdBU3VhaFJGS3ZQbmFJeXlpUFJMT0Z6ajI3OWxuSzZQY3hGelB2SEJ3NTlrcmQ2blN4MU5CT1pyc2hXbkRycnk5X2poMFFtbC1GVFRoQllFU09YQnN3bkxrb0ktd25hQzdFSFVrOFVpekJ0Ylp3RzFkQjNWcWRWQQ?oc=5",
-     "ts": "2026-12-08T17:10:10Z",
-     "summary": ""
-    },
-    {
-     "id": "6c2fa428ad5c",
-     "src": "gnews_en",
-     "src_name": "Google News EN",
-     "outlet": "Inven Global",
-     "group": "media",
-     "weight": 50,
-     "alert": true,
-     "title": "GTA 6 leads 2027 BAFTA Games Awards longlist with 12 entries",
-     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOczBiaUxUVHBJM0pXcGZpWVZKTWlPTjIxRkc1ajFxbmlVX2ZiQUVnTHhvci1SbWdIUHRqU3RndW16ay15SnhuLU05UDJkc1BlOERCWlBIc0x3bzZCZFhxaGlaVlhpelNPaGpxdkE3cmtlamNSSUFJRTByRzBGM01zUXR3SEJLSmsxQWE1ZHhZdWJ4MWZKOU9UVVlFOFlMV1lQSDNnVGVR?oc=5",
-     "ts": "2026-12-08T18:14:00Z",
-     "summary": ""
-    },
-    {
-     "id": "1167755d097d",
-     "src": "gnews_en",
-     "src_name": "Google News EN",
-     "outlet": "Variety",
-     "group": "media",
-     "weight": 50,
-     "alert": true,
-     "title": "‘GTA 6’ Tops 2027 BAFTA Game Awards Nominations With 12 Nods",
-     "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQUlM0UVdSMkNXQWlmTnZqY0w1eUNneWk2LUpyRm8wbk1Ja3lLaFBOYVU2Z2dCVmtWUlIxWGRyMnl4dzVwYjd4V1Zxc2NWellCVWR6Vjg5Wll1d0hldGpUOXNvc3otWkZUejJ5T053cnFtbHgwRWFIWW9pZGEyZEZoVHdiM2k4TzFGdXVlWG9UcTNMS1do?oc=5",
-     "ts": "2026-12-08T17:10:00Z",
-     "summary": ""
-    }
-   ],
-   "tags": [
-    "анонс"
-   ],
-   "score": 100,
-   "level": "PROBABLE",
-   "alerted": "dup",
-   "status": "new"
   },
   {
    "id": "b1371a3f9d36",
@@ -8655,34 +9236,6 @@
    "status": "new"
   },
   {
-   "id": "63481e12bfbf",
-   "title": "Инсайдер утверждает, что Rockstar выпустит GTA 6 на ПК во второй половине 2027 года",
-   "first_seen": "2026-12-08T14:31:04Z",
-   "updated": "2026-12-08T14:31:04Z",
-   "items": [
-    {
-     "id": "63481e12bfbf",
-     "src": "gnews_ru",
-     "src_name": "Google News RU",
-     "outlet": "EGW.News",
-     "group": "media_ru",
-     "weight": 40,
-     "alert": true,
-     "title": "Инсайдер утверждает, что Rockstar выпустит GTA 6 на ПК во второй половине 2027 года",
-     "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPai1ZRFB4Z2lwMUl1cjlESndVb2s4SzJ3S1dLeWlWSVZ6VWZfdklKLUtKWlJIOVJpV1lfektoVFpwTVBmaTZZY1dXdzVfMkc2SFo0LTQzd2FnVkpXT21xbG1lcW5XQ3ZOSFVxUktlVG9IVVh2UEJEOXJlNW1UTFdESk5KNkczUFZvN0Z4ekpYMlA2dWRWbmZIWWVwREVIbWgx?oc=5",
-     "ts": "2026-12-08T14:18:09Z",
-     "summary": ""
-    }
-   ],
-   "tags": [
-    "ПК"
-   ],
-   "score": 55,
-   "level": "PROBABLE",
-   "alerted": "dup",
-   "status": "new"
-  },
-  {
    "id": "2943b75d4cfe",
    "title": "The Rhythm Of The Night Radio Song In GTA 6 Might Be Hiding More Secrets",
    "first_seen": "2026-12-08T14:31:04Z",
@@ -9566,32 +10119,6 @@
     "at": "2026-12-08T13:01:18Z"
    },
    "msg_id": 3190
-  },
-  {
-   "id": "08e491979c88",
-   "title": "Вышел патч 1.003.001 для GTA 6: исправлены критические баги",
-   "first_seen": "2026-12-08T13:10:55Z",
-   "updated": "2026-12-08T13:10:55Z",
-   "items": [
-    {
-     "id": "08e491979c88",
-     "src": "gnews_ru",
-     "src_name": "Google News RU",
-     "outlet": "Techora.ru",
-     "group": "media_ru",
-     "weight": 40,
-     "alert": true,
-     "title": "Вышел патч 1.003.001 для GTA 6: исправлены критические баги",
-     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBvZlJrc0E3UHgxeEhzMEhmLVR3NTlSRjFiaUhxNUZLa19YZzdwNlVxd0FMLTczZWNLaFhSRnlteGVpNG5aMXBuVEU2bXJOSC1NaGJ6YmxVeTN6MEZ6X3dvVVdKYXFTb0xRZng5YVJkOA?oc=5",
-     "ts": "2026-12-08T12:40:36Z",
-     "summary": ""
-    }
-   ],
-   "tags": [],
-   "score": 40,
-   "level": "PROBABLE",
-   "alerted": "",
-   "status": "new"
   },
   {
    "id": "aea7c7033074",
@@ -12017,74 +12544,6 @@
    "score": 65,
    "level": "PROBABLE",
    "alerted": "late",
-   "status": "new"
-  },
-  {
-   "id": "fce0b89a1626",
-   "title": "Перенос сохранений GTA VI с PS5 на неофициальный ПК-порт без взлома",
-   "first_seen": "2026-12-08T07:40:51Z",
-   "updated": "2026-12-08T09:31:01Z",
-   "items": [
-    {
-     "id": "fce0b89a1626",
-     "src": "gnews_ru",
-     "src_name": "Google News RU",
-     "outlet": "Techora.ru",
-     "group": "media_ru",
-     "weight": 40,
-     "alert": true,
-     "title": "Перенос сохранений GTA VI с PS5 на неофициальный ПК-порт без взлома",
-     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBYa0RPeVVRY2poVU9JaDhpNUM1M19sYkVLd1lodnVkdDVnOU1xOERWcGQtRXlKV2pmSkJvT0ZTZEw5ZEVFWktJb096aFF3WHlfV1hiOUM2YV9OTVVqU3NTSjJ5QmtIVzhmMVAxTGdkOXJCVU1LZ1E?oc=5",
-     "ts": "2026-12-08T06:19:26Z",
-     "summary": ""
-    },
-    {
-     "id": "49455f045d3c",
-     "src": "gnews_ru",
-     "src_name": "Google News RU",
-     "outlet": "Overclockers.ru",
-     "group": "media_ru",
-     "weight": 40,
-     "alert": true,
-     "title": "ПК-порт GTA 6 протестировали на ряде видеокарт AMD и Nvidia начального и среднего классов",
-     "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOTFViWGRUdzRNZThwajZKRDJZMDVlVnJxanJId3J2TXM4WEFjOGxIcU1SYXdYaXdpNmZLRFRFTzhhQ2JaTDdfaEZIVzRWbFJDeDYzOWNMelBpWnBWNVhQTy0tWjI1NGFZWjcyWlFsNHJCUEExUHZOM28xaTZmMU54a1RNOVRhX1UwSHVjUm1DWWhvVVJGTVlkNXhjNndaWWNiVm9mdWFYX0VLczlLNl9sZlJoNmdYQm1vT0x4cFp1c0xnZHZpZnVlSDhaeDBYTDNhLXBqX1BBT3FTODdDQ3U00gHeAUFVX3lxTE9GS1ZrNWxqQy1HUGg3bWxTS21DTFVqbWV2azJjdl9DNnY0MTRadEkwR1hqMUpvRGRFc0M4cDhaS1FHUEMzQWl3UmVQTEZEZVRMNGxocHgzb014U1lpeVVpbzN3b2w5YWdjeW9iR2dTcmd5WkNRSHZ2VEdvM096RU94TXBOZ085WXNPU3RUZDVtUlpxZ21Zam90dGtQZV9UUDk5SW94LUZwNE9XOEhlbDBKVlcxNzMzOFJTQkZMZmMxVDdEWVhHbGhmTmpXSVhPUDNiLUNFcDgzeWxMeXdCZw?oc=5",
-     "ts": "2026-12-08T05:57:00Z",
-     "summary": ""
-    },
-    {
-     "id": "421c424e4d38",
-     "src": "gnews_ru",
-     "src_name": "Google News RU",
-     "outlet": "VGTimes",
-     "group": "media_ru",
-     "weight": 40,
-     "alert": true,
-     "title": "Игрок перенёс сохранение GTA 6 с PS5 на неофициальный ПК-порт — без взлома консоли",
-     "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOcXNkbVpSOERzWVBaTUROTzVJVlJDYm9EaHFxc25ZZUdGY3UyYkktVUZIYk9QMWpmZlRFYzF5U3YwdDBxeXNhU01YbFlGcW5BV0xIazdwTXJsdmhWT3FVS1luTnlYZklXcXUzeXBlbXpHMVFWdS15U3dCbGhuSVlCVTBuSGIwbUZVMk1QcmxyVVdObk05d2pmWjRvQWRXRlF1NWhBYmJpQmNOeFhpeWdvS2hTaDZFVmszd0MtODViTzZsMzM5NkM3dkQxWS1wSDZMTHJuWVhn?oc=5",
-     "ts": "2026-12-08T07:00:38Z",
-     "summary": ""
-    },
-    {
-     "id": "701dd439fa02",
-     "src": "gnews_ru",
-     "src_name": "Google News RU",
-     "outlet": "Overclockers.ru",
-     "group": "media_ru",
-     "weight": 40,
-     "alert": true,
-     "title": "ПК-порт GTA 6 протестировали на ряде видеокарт AMD и Nvidia начального и среднего классов",
-     "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPRktWazVsakMtR1BoN21sU0ttQ0xVam1ldmsyY3ZfQzZ2NDE0WnRJMEdYajFKb0RkRXNDOHA4WktRR1BDM0Fpd1JlUExGRGVUTDRsaHB4M29NeFNZaXlVaW8zd29sOWFnY3lvYkdnU3JneVpDUUh2dlRHbzNPekVPeE1wTmdPOVlzT1N0VGQ1bVJacWdtWWpvdHRrUGVfVFA5OUlveC1GcDRPVzhIZWwwSlZXMTczMzhSU0JGTGZjMVQ3RFlYR2xoZk5qV0lYT1AzYi1DRXA4M3lsTHl3QmfSAd4BQVVfeXFMT0ZLVms1bGpDLUdQaDdtbFNLbUNMVWptZXZrMmN2X0M2djQxNFp0STBHWGoxSm9EZEVzQzhwOFpLUUdQQzNBaXdSZVBMRkRlVEw0bGhweDNvTXhTWWl5VWlvM3dvbDlhZ2N5b2JHZ1NyZ3laQ1FIdnZUR28zT3pFT3hNcE5nTzlZc09TdFRkNW1SWnFnbVlqb3R0a1BlX1RQOTlJb3gtRnA0T1c4SGVsMEpWVzE3MzM4UlNCRkxmYzFUN0RZWEdsaGZOaldJWE9QM2ItQ0VwODN5bEx5d0Jn?oc=5",
-     "ts": "2026-12-08T05:57:00Z",
-     "summary": ""
-    }
-   ],
-   "tags": [
-    "ПК",
-    "дата/перенос"
-   ],
-   "score": 71,
-   "level": "PROBABLE",
-   "alerted": "dup",
    "status": "new"
   },
   {
@@ -91730,11 +92189,11 @@
  ],
  "meta": {
   "started": "2026-10-14T06:27:48Z",
-  "last_run": "2026-12-09T01:31:07Z",
+  "last_run": "2026-12-09T01:40:44Z",
   "last_log": [
-   "rockstar_site: 0/2",
-   "gnews_en: 98/100",
-   "gnews_ru: 94/100",
+   "rockstar_site: 0/1",
+   "gnews_en: 99/100",
+   "gnews_ru: 97/100",
    "gamesbeat: 1/10",
    "vgc: 7/10",
    "insider_gaming: 3/10",
