@@ -4,7 +4,7 @@
    "id": "607144d6630f",
    "title": "В Ираке запретили GTA VI",
    "first_seen": "2026-12-09T12:10:50Z",
-   "updated": "2026-12-09T19:01:10Z",
+   "updated": "2026-12-09T19:04:03Z",
    "items": [
     {
      "id": "607144d6630f",
@@ -122,12 +122,51 @@
      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5yRlRtX3dtRHRGU0wxYzV3dzhuVjNqRlF5Q01weTNCUU9wX0RJdU1wcEdPRno1dG9HLUhxU0tJd0F4QmRUVDVQdjItWGNEWFNaa01wTVF6NG9VaTA?oc=5",
      "ts": "2026-12-09T18:40:00Z",
      "summary": ""
+    },
+    {
+     "id": "7452aa601ef1",
+     "src": "gnews_ru",
+     "src_name": "Google News RU",
+     "outlet": "RTVI",
+     "group": "media_ru",
+     "weight": 40,
+     "alert": true,
+     "title": "ГТА 6 запретили в Ираке: что грозит нарушителям",
+     "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOTFhUbkNJOGxjVGt6bkRXaGpJTlNqWDhTTVEySEZHSzFJTTRBem9LQWJzX2REM0F6TVlaWVYtam5WZ1dVcjlERjhnQ2pqZGtxV3ZVV1VSaGt1VDlaWGxyNVNVdjlpVVBWMmxVdUpHVVlpbjB3VGJPNFBRbFhiYTBjN1ZB?oc=5",
+     "ts": "2026-12-09T18:04:54Z",
+     "summary": ""
     }
    ],
    "tags": [],
    "score": 65,
    "level": "PROBABLE",
    "alerted": "late",
+   "status": "new"
+  },
+  {
+   "id": "eb487636cf05",
+   "title": "You can now stream GTA VI for free on a Samsung TV",
+   "first_seen": "2026-12-09T19:04:03Z",
+   "updated": "2026-12-09T19:04:03Z",
+   "items": [
+    {
+     "id": "eb487636cf05",
+     "src": "gnews_en",
+     "src_name": "Google News EN",
+     "outlet": "Techlicious",
+     "group": "media",
+     "weight": 50,
+     "alert": true,
+     "title": "You can now stream GTA VI for free on a Samsung TV",
+     "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNYUhIX0VkVHVaU19hbURwY1Z2eUpiS1Vrb1NYUi1nN3BzVDkzV0ZPdTQzTlp6a1FWelhBdEY4NThMN3VHSGprSm1JWXczRF9iNHdJdjlSRFJlMHNhZHhJRHJrX1M3Ym1MdE5lbXNKVTdWSGN3RnI5TGZrd1F4NXU4VGZnT1VEbzRNdzExZw?oc=5",
+     "ts": "2026-12-09T19:01:43Z",
+     "summary": ""
+    }
+   ],
+   "tags": [],
+   "score": 50,
+   "level": "PROBABLE",
+   "alerted": "",
    "status": "new"
   },
   {
@@ -91047,126 +91086,11 @@
    "level": "PROBABLE",
    "alerted": "",
    "status": "new"
-  },
-  {
-   "id": "ac641015552a",
-   "title": "Muscle Cars - GTA 6 Guide",
-   "first_seen": "2026-12-02T19:01:11Z",
-   "updated": "2026-12-02T19:01:11Z",
-   "items": [
-    {
-     "id": "ac641015552a",
-     "src": "gnews_en",
-     "src_name": "Google News EN",
-     "outlet": "IGN",
-     "group": "media",
-     "weight": 70,
-     "alert": true,
-     "title": "Muscle Cars - GTA 6 Guide",
-     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE43S1R1YjVPWmxWMzVicEw1ZWxNRWF3T2tRTVZkYk8zbW5pWWEtQjRzMklkVHByUlQxZzVRQWU0dnBCemY5eUlNTGtzU0FyUHFiZDZHSm9R?oc=5",
-     "ts": "2026-12-02T17:34:49Z",
-     "summary": ""
-    }
-   ],
-   "tags": [],
-   "score": 70,
-   "level": "PROBABLE",
-   "alerted": "yellow",
-   "status": "new",
-   "ai": {
-    "title_ru": "Мускулкары в GTA 6: что известно по данным IGN",
-    "summary": "IGN опубликовали гайд по мускулкарам в GTA 6. В материале собраны известные детали об этом классе машин и их роли в игре.",
-    "idea": "Быстрый топ-5 мускулкаров GTA 6 с показом силуэтов и фактов из гайда IGN. Зрителю интересно, какие машины самые мощные и где их искать.",
-    "hook": "Мускулкары в GTA 6: что IGN уже подтвердили — топ-5 фактов за минуту.",
-    "stars": 3,
-    "scale": 5,
-    "model": "GigaChat-3-Ultra",
-    "at": "2026-12-02T19:01:16Z"
-   },
-   "msg_id": 2843
-  },
-  {
-   "id": "82bef590aebd",
-   "title": "GTA VI, Tolstoy, and Procrastination",
-   "first_seen": "2026-12-02T19:01:11Z",
-   "updated": "2026-12-02T19:01:11Z",
-   "items": [
-    {
-     "id": "82bef590aebd",
-     "src": "gnews_en",
-     "src_name": "Google News EN",
-     "outlet": "Virginia Law Weekly",
-     "group": "media",
-     "weight": 50,
-     "alert": true,
-     "title": "GTA VI, Tolstoy, and Procrastination",
-     "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOQ0RJZFFtNGJKdEJjcnhqbFlpckU2N0todS1qVjdqcjRjYl9Jem1aNlhadWlyeFY5SkJqd2dhc2FTUGw2XzZYbDdQMGRoRFZzYjJWbVkwWldxdEdqZ3J1MVpUXzR0MkFIZUNoQVFiVlhfODZBMXZFeEdxSjRqWk10dlE2aWxJU1dyRzFwVEpR?oc=5",
-     "ts": "2026-12-02T18:45:51Z",
-     "summary": ""
-    }
-   ],
-   "tags": [],
-   "score": 50,
-   "level": "PROBABLE",
-   "alerted": "",
-   "status": "new"
-  },
-  {
-   "id": "66f23bf2505f",
-   "title": "Forget Crimes, GTA 6 Players Are Spending Hours on Its Most Peaceful Activity",
-   "first_seen": "2026-12-02T19:01:11Z",
-   "updated": "2026-12-02T19:01:11Z",
-   "items": [
-    {
-     "id": "66f23bf2505f",
-     "src": "gnews_en",
-     "src_name": "Google News EN",
-     "outlet": "Polygon.com",
-     "group": "media",
-     "weight": 50,
-     "alert": true,
-     "title": "Forget Crimes, GTA 6 Players Are Spending Hours on Its Most Peaceful Activity",
-     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1ZbGh0RlJJWHFGVFQwdTRwb3BnRTJDd1dWLThTRXNVWWlrcTdibHpxWHI1Njlac3pnbnk4cndROExUOG5MeWdhUXh6MEgxbG5NM29uczFPRE5yZXM4UHRJVQ?oc=5",
-     "ts": "2026-12-02T18:48:47Z",
-     "summary": ""
-    }
-   ],
-   "tags": [],
-   "score": 50,
-   "level": "PROBABLE",
-   "alerted": "",
-   "status": "new"
-  },
-  {
-   "id": "f3d685b66d81",
-   "title": "Spieler von GTA 6 haben einen Bug entdeckt, bei dem Polizisten in der Stadt Capri herumrutschen.",
-   "first_seen": "2026-12-02T19:01:11Z",
-   "updated": "2026-12-02T19:01:11Z",
-   "items": [
-    {
-     "id": "f3d685b66d81",
-     "src": "gnews_ru",
-     "src_name": "Google News RU",
-     "outlet": "GameGPU",
-     "group": "media_ru",
-     "weight": 40,
-     "alert": true,
-     "title": "Spieler von GTA 6 haben einen Bug entdeckt, bei dem Polizisten in der Stadt Capri herumrutschen.",
-     "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNQUJSclMwazZJM1cwS2tPTjB4ajY4blZDNFVjcjhWdHJxOGVMN2ZKOVlfLUxRckg5MTlIQVdldFV4RTNOSmkzaDFrQmM1SHE2eFpnQWlreWhrVklwRjJiaTFTdHdsM25Xd0x0SW51VHNQT0dtcTZnalctckFlOFhPR3hHc1otT3BldGN6bEduVEhKX0o5c0JNR2MzN0R1MWdaN3VPTTRib0hRQTRD?oc=5",
-     "ts": "2026-12-02T18:49:11Z",
-     "summary": ""
-    }
-   ],
-   "tags": [],
-   "score": 40,
-   "level": "PROBABLE",
-   "alerted": "",
-   "status": "new"
   }
  ],
  "meta": {
   "started": "2026-10-14T06:27:48Z",
-  "last_run": "2026-12-09T19:01:11Z",
+  "last_run": "2026-12-09T19:04:03Z",
   "last_log": [
    "rockstar_site: 0/1",
    "gnews_en: 99/100",
