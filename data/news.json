@@ -1,6 +1,84 @@
 {
  "stories": [
   {
+   "id": "ef9da0bf4aa5",
+   "title": "Playing Grand Theft Auto VI no longer requires a console",
+   "first_seen": "2026-12-09T03:10:43Z",
+   "updated": "2026-12-09T03:10:43Z",
+   "items": [
+    {
+     "id": "ef9da0bf4aa5",
+     "src": "gnews_en",
+     "src_name": "Google News EN",
+     "outlet": "geekspin",
+     "group": "media",
+     "weight": 50,
+     "alert": true,
+     "title": "Playing Grand Theft Auto VI no longer requires a console",
+     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBmeEdCcXQ4Nl9XbVRZbFQxWGdjOFdIQXBPeDdITDFhRVBVa2Ytd2JpbHUxakdFSzZkSmFWQ041VWpLc1lSamh6bUZnMzdKRjhxMWI4UzE3ZUdTWjFFN3JLMHZsM2hlbEFMaVdN?oc=5",
+     "ts": "2026-12-09T00:47:08Z",
+     "summary": ""
+    }
+   ],
+   "tags": [],
+   "score": 50,
+   "level": "PROBABLE",
+   "alerted": "",
+   "status": "new"
+  },
+  {
+   "id": "524a7d5ed0bb",
+   "title": "Запретят ли GTA 6 в Казахстане? Ответ Минкультуры",
+   "first_seen": "2026-12-09T03:10:43Z",
+   "updated": "2026-12-09T03:10:43Z",
+   "items": [
+    {
+     "id": "524a7d5ed0bb",
+     "src": "gnews_ru",
+     "src_name": "Google News RU",
+     "outlet": "Central Media 24/7",
+     "group": "media_ru",
+     "weight": 40,
+     "alert": true,
+     "title": "Запретят ли GTA 6 в Казахстане? Ответ Минкультуры",
+     "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQbElrQnB5ZTEzbkdVNWdqUkNXVjFnTHctQllmbC1MOFZaOF9GN0tSUUFEYmRlY2V6ZUZXRXNnY1hBaWRQemJfSldNWVY0ZHdMeFJ1NVdpZTU4ZEtiZVNZbF9BTzE2NzZrYzhFYTJFcGItSndHY0xNM0h5UXd0dWRxNQ?oc=5",
+     "ts": "2026-12-09T03:05:00Z",
+     "summary": ""
+    }
+   ],
+   "tags": [],
+   "score": 40,
+   "level": "PROBABLE",
+   "alerted": "",
+   "status": "new"
+  },
+  {
+   "id": "d6d24d74554a",
+   "title": "Radio Host Lucy Lopez Voices Role in Grand Theft Auto VI",
+   "first_seen": "2026-12-09T03:10:43Z",
+   "updated": "2026-12-09T03:10:43Z",
+   "items": [
+    {
+     "id": "d6d24d74554a",
+     "src": "gnews_en",
+     "src_name": "Google News EN",
+     "outlet": "RADIO ONLINE",
+     "group": "media",
+     "weight": 50,
+     "alert": true,
+     "title": "Radio Host Lucy Lopez Voices Role in Grand Theft Auto VI",
+     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPNGhhSEhEdEpxck1pNUtGMDVnUzJKSl95QTQ5LTd3anprVEtFQ0g3SUgzNUJBRDh5ZVFvbmNtRy1xZTVxNE5zR3lMdk5LQzhFYXliVHl4SEQzTVNMWEZ0d3h2NnZHYkp1UzVjM1RzYllpN1AwdlZnSDJiYnNCZEVLbF84MlFpWUdHZUhIdWxzMFhyZVJnaUN5blhHQ3dIcWNUVDAxYg?oc=5",
+     "ts": "2026-12-09T03:07:00Z",
+     "summary": ""
+    }
+   ],
+   "tags": [],
+   "score": 50,
+   "level": "PROBABLE",
+   "alerted": "",
+   "status": "new"
+  },
+  {
    "id": "f9ff6fb8a96a",
    "title": "GTA 6 Details That Blew Our Minds",
    "first_seen": "2026-12-09T03:01:13Z",
@@ -92135,11 +92213,11 @@
  ],
  "meta": {
   "started": "2026-10-14T06:27:48Z",
-  "last_run": "2026-12-09T03:01:17Z",
+  "last_run": "2026-12-09T03:10:43Z",
   "last_log": [
    "rockstar_site: 0/2",
-   "gnews_en: 99/100",
-   "⚠️ gnews_ru: HTTP Error 429: Too Many Requests",
+   "gnews_en: 98/100",
+   "gnews_ru: 94/100",
    "gamesbeat: 1/10",
    "vgc: 7/10",
    "insider_gaming: 4/10",
