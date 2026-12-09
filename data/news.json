@@ -1,6 +1,69 @@
 {
  "stories": [
   {
+   "id": "db785d9663bf",
+   "title": "Sensor Tower: GTA 6 Launch Cut Call of Duty’s PlayStation Player Count by 56%",
+   "first_seen": "2026-12-09T22:40:49Z",
+   "updated": "2026-12-09T22:40:49Z",
+   "items": [
+    {
+     "id": "db785d9663bf",
+     "src": "gnews_en",
+     "src_name": "Google News EN",
+     "outlet": "eGamers.io",
+     "group": "media",
+     "weight": 50,
+     "alert": true,
+     "title": "Sensor Tower: GTA 6 Launch Cut Call of Duty’s PlayStation Player Count by 56%",
+     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOSDhXNnRYTTRhS1U4UVQ2NUlTYUFRUWRvRGx6NnRwbGhoSVBmOGFhaHpBVnZrLW5HR0xHcDlaVEJseHBQRVcybnptYzhFX0Z5ekNLeWs0QW9IWlVGZU5oOEgxYkJvdVZqeUQ4SmlZSHh6azZNRDYtcU9tMkUzLW90SGZCTVpuOV9VczlNY25ObkhJdHZsY3hmZy1B?oc=5",
+     "ts": "2026-12-09T22:30:04Z",
+     "summary": ""
+    }
+   ],
+   "tags": [],
+   "score": 50,
+   "level": "PROBABLE",
+   "alerted": "",
+   "status": "new"
+  },
+  {
+   "id": "b614498f7661",
+   "title": "GTA 6 Has Taken Over This Retirement Home",
+   "first_seen": "2026-12-09T22:40:49Z",
+   "updated": "2026-12-09T22:40:49Z",
+   "items": [
+    {
+     "id": "b614498f7661",
+     "src": "gnews_en",
+     "src_name": "Google News EN",
+     "outlet": "Kotaku",
+     "group": "media",
+     "weight": 65,
+     "alert": true,
+     "title": "GTA 6 Has Taken Over This Retirement Home",
+     "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxONXIyTUdNazQ3cWdTZ0Q4MjNQbTlVVjJkb2xoMldyak9TRk9WdnpwQmNZakJ5Q2o2Qzc5VXBhRDZEYmR6QjdpeVVabGtLd0ZDY3BxcXVrTktkYmdtWFBIT004Mm1MeDFmY204ZkZLeFdKbjNMTjhmckdCU09wUTBWb2x5Ny0?oc=5",
+     "ts": "2026-12-09T22:30:45Z",
+     "summary": ""
+    }
+   ],
+   "tags": [],
+   "score": 65,
+   "level": "PROBABLE",
+   "alerted": "yellow",
+   "status": "new",
+   "ai": {
+    "title_ru": "🔥 Дом престарелых захватила GTA 6",
+    "summary": "По данным Kotaku, в доме престарелых массово играют в GTA 6: жители обсуждают Вайс-Сити, Лусию и Джейсона. Материал подан как репортаж о том, как игра стала темой разговоров у старшего поколения.",
+    "idea": "Контраст поколений: бабушки и дедушки обсуждают GTA 6 и спорят о Лусии и Джейсоне. Это смешно и мило — хочется досмотреть.",
+    "hook": "Бабушки обсуждают Вайс-Сити и Лусию — и это не шутка.",
+    "stars": 3,
+    "scale": 5,
+    "model": "GigaChat-3-Ultra",
+    "at": "2026-12-09T22:40:52Z"
+   },
+   "msg_id": 3308
+  },
+  {
    "id": "a2d3c956efc5",
    "title": "GTA 6 Online reportedly won't come until summer 2027 at the earliest, unlike GTA 5 and Red Dead Redemption 2's quick turnarounds",
    "first_seen": "2026-12-09T14:40:52Z",
@@ -91398,37 +91461,11 @@
    "level": "PROBABLE",
    "alerted": "",
    "status": "new"
-  },
-  {
-   "id": "ba66cb0603d7",
-   "title": "GTA VI: Conquer Vice City or Rebuild the City of God?",
-   "first_seen": "2026-12-02T22:40:50Z",
-   "updated": "2026-12-02T22:40:50Z",
-   "items": [
-    {
-     "id": "ba66cb0603d7",
-     "src": "gnews_en",
-     "src_name": "Google News EN",
-     "outlet": "FSSPX Actualités",
-     "group": "media",
-     "weight": 50,
-     "alert": true,
-     "title": "GTA VI: Conquer Vice City or Rebuild the City of God?",
-     "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNMXNNbG15UEROdzNQZWpCczEtcG9JLWNCdWhTVlNsS3o3ZzdzX0kzdG5UQlNqeXhmWXhic2dFSktaUFZtZmQ3dU5VZ2M1YmFMWkViUjI3enlReGxoc056N1ZKcUh0b0RiZVR0U0cxTTkzTUNaem9OY2hQV0FlVDhGOW10RQ?oc=5",
-     "ts": "2026-12-02T12:00:00Z",
-     "summary": ""
-    }
-   ],
-   "tags": [],
-   "score": 50,
-   "level": "PROBABLE",
-   "alerted": "",
-   "status": "new"
   }
  ],
  "meta": {
   "started": "2026-10-14T06:27:48Z",
-  "last_run": "2026-12-09T22:31:08Z",
+  "last_run": "2026-12-09T22:40:53Z",
   "last_log": [
    "rockstar_site: 0/1",
    "gnews_en: 98/100",
