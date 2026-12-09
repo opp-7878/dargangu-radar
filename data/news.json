@@ -1,6 +1,106 @@
 {
  "stories": [
   {
+   "id": "b682dd64253f",
+   "title": "Carly Rae Jepsen and GTA 6 Could Save Someone's Life, According to the British Heart Foundation",
+   "first_seen": "2026-12-09T17:31:01Z",
+   "updated": "2026-12-09T17:31:01Z",
+   "items": [
+    {
+     "id": "b682dd64253f",
+     "src": "gnews_en",
+     "src_name": "Google News EN",
+     "outlet": "IGN",
+     "group": "media",
+     "weight": 70,
+     "alert": true,
+     "title": "Carly Rae Jepsen and GTA 6 Could Save Someone's Life, According to the British Heart Foundation",
+     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9Vb0Q2VC1CMzJ1dE9KcnhGT3dXQU5LYkJhcFZGaWtfREg3bHdLMHByV2d4aFdJYXU3LXU1eGU2OG50Y0E0bVhGMzNNYVJ0dklsUjNsLVBpamI2cVkybGtTNEpEZWFZZXdZVXJYZTVGeVpHemRfdkE?oc=5",
+     "ts": "2026-12-09T15:46:21Z",
+     "summary": ""
+    }
+   ],
+   "tags": [],
+   "score": 70,
+   "level": "PROBABLE",
+   "alerted": "yellow",
+   "status": "new",
+   "ai": {
+    "title_ru": "❗️ Британский фонд: GTA 6 и Карли Рэй могут спасти жизнь",
+    "summary": "Британский фонд сердца заявил, что выход GTA 6 и песня Карли Рэй Джепсен могут помочь спасти чью-то жизнь. Об этом пишет IGN. Фонд связывает внимание к релизу игры с кампанией по здоровью.",
+    "idea": "Короткий ролик о том, как хайп вокруг GTA 6 помогает фонду привлечь внимание к здоровью. Зрителю интересно, потому что игра буквально может спасти жизнь.",
+    "hook": "GTA 6 и Карли Рэй Джепсен могут спасти чью-то жизнь — вот как.",
+    "stars": 3,
+    "scale": 5,
+    "model": "GigaChat-3-Ultra",
+    "at": "2026-12-09T17:31:04Z"
+   },
+   "msg_id": 3278
+  },
+  {
+   "id": "85d1fb1e4795",
+   "title": "GTA 6 Fans Should Keep an Eye on December 10",
+   "first_seen": "2026-12-09T17:31:01Z",
+   "updated": "2026-12-09T17:31:01Z",
+   "items": [
+    {
+     "id": "85d1fb1e4795",
+     "src": "gnews_en",
+     "src_name": "Google News EN",
+     "outlet": "IMDb",
+     "group": "media",
+     "weight": 50,
+     "alert": true,
+     "title": "GTA 6 Fans Should Keep an Eye on December 10",
+     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE51clBHMV9TOVRrYnlTbEdXcG9Ram1VSkJZaWQzOGdVRG5JYlFBWlpfRDRncy1GZWxzYmplRW05bzlmdWdkOVlzaUxiYWxUVHJES1JLMk0tTEJ5NWVZbEJXMw?oc=5",
+     "ts": "2026-12-09T15:59:01Z",
+     "summary": ""
+    }
+   ],
+   "tags": [],
+   "score": 50,
+   "level": "PROBABLE",
+   "alerted": "",
+   "status": "new"
+  },
+  {
+   "id": "83f4edab46c5",
+   "title": "GTA VI Gets Its First Nationwide Ban Over “Harmful Content”",
+   "first_seen": "2026-12-09T17:31:01Z",
+   "updated": "2026-12-09T17:31:01Z",
+   "items": [
+    {
+     "id": "83f4edab46c5",
+     "src": "rockstarintel",
+     "src_name": "Rockstar INTEL",
+     "outlet": "",
+     "group": "fansite",
+     "weight": 55,
+     "alert": true,
+     "title": "GTA VI Gets Its First Nationwide Ban Over “Harmful Content”",
+     "url": "https://rockstarintel.com/gta-vi-gets-its-first-nationwide-ban-over-harmful-content/",
+     "ts": "2026-12-09T17:29:57Z",
+     "summary": "The first ban for GTA VI has taken place. Despite having a worldwide launch last month and receiving critical acclaim, not everyone is pleased with it. In a new report from Reuters, Iraq’s Communications and Media Commission have decided that the game will not be put on sale within the country. The state news agency [...] The post GTA VI Gets Its First Nationwide Ban Over “Harmful Content” appeared first on RockstarINTEL ."
+    }
+   ],
+   "tags": [],
+   "score": 55,
+   "level": "PROBABLE",
+   "alerted": "yellow",
+   "status": "new",
+   "ai": {
+    "title_ru": "❗️GTA 6 запретили в целой стране из-за «вредного контента»",
+    "summary": "Ирак запретил продажу GTA 6 на своей территории из-за «вредного контента», сообщает Reuters. Это первый национальный запрет после мирового релиза игры в прошлом месяце.",
+    "idea": "Карта мира с красным крестом на Ираке и быстрый показ спорных сцен из GTA 6. Зрителю интересно, какие страны могут последовать примеру.",
+    "hook": "Первую страну уже закрыли для GTA 6 — и это не шутка.",
+    "stars": 4,
+    "scale": 5,
+    "model": "GigaChat-3-Ultra",
+    "at": "2026-12-09T17:31:07Z"
+   },
+   "msg_id": 3279
+  },
+  {
    "id": "7a86e511653a",
    "title": "'GTA 6' Update 930.087.001: Everything that was fixed on Dec. 8",
    "first_seen": "2026-12-09T17:10:50Z",
@@ -91102,200 +91202,14 @@
    "level": "PROBABLE",
    "alerted": "",
    "status": "new"
-  },
-  {
-   "id": "796067debbd9",
-   "title": "ACS charter flew in 26,000 copies of GTA 6 for its launch day",
-   "first_seen": "2026-12-02T10:01:15Z",
-   "updated": "2026-12-02T17:31:01Z",
-   "items": [
-    {
-     "id": "796067debbd9",
-     "src": "gnews_en",
-     "src_name": "Google News EN",
-     "outlet": "Cargo Airports & Airline Services",
-     "group": "media",
-     "weight": 50,
-     "alert": true,
-     "title": "ACS charter flew in 26,000 copies of GTA 6 for its launch day",
-     "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNNnhkdEhWLTRiRm5FVkoxQWc0MXZyeEtndS1hN2VFR05PZTVNZE9KZUdRY2d6SHNYUTNXdFZBNU5ISUhRaXlqbW1SSTVNcWhMOTNUTVdJdFFnenlXeDk0WDd6bklMa0dUelVDNHBFVFpfY1VwY2RDZ1hVaE1rOXRWcFk3eU9mbl93?oc=5",
-     "ts": "2026-12-02T09:59:42Z",
-     "summary": ""
-    },
-    {
-     "id": "9bcc25f6ca43",
-     "src": "gnews_en",
-     "src_name": "Google News EN",
-     "outlet": "Air Cargo Week",
-     "group": "media",
-     "weight": 50,
-     "alert": true,
-     "title": "26,000 copies of GTA 6 flown in on ACS charter for launch day",
-     "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPcGF3OXBnTlhMZ2lPdDN3dXhic2ZITjAyU3JQWEhjRVNDOHQxTzFpeGhwOW1kOG1FaWp3NUd6UlFWeVFVclY1T3NIYjhrMUpMNlZRRThVSF9CbG5ISkNJaVk2QTg0RWhVTU1rU2FiRlZ5TG9HTDEtbmI2R2QzODl5Q241Mjg4V2xxclFnWDJHTQ?oc=5",
-     "ts": "2026-12-02T10:19:47Z",
-     "summary": ""
-    },
-    {
-     "id": "8c8ceb0df11b",
-     "src": "gnews_en",
-     "src_name": "Google News EN",
-     "outlet": "American Journal of Transportation",
-     "group": "media",
-     "weight": 50,
-     "alert": true,
-     "title": "From Vice City to Mexico – ACS charter flies in 26,000 copies of GTA 6 for launch day",
-     "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQWGdFWjhzYTUzWkM1dmZ1UUtJY1diaW0yQkZoWFJDT1lhWXU3Qjd1czdMc21RcEhzakgtcXRMNE9lNWtuSFFGREJfa1AtQllWMFQzTFlmcGdyZTRDLWhCczNJMUVBX2ZISlY2UHBvaUl1X2ppUEkyLVBqLVZjQmZVWG03cDhTSVVKZEd0bHpTakdvakpjU3NYaWdKcnNHY0FmeEtUZGZvOFBObVhx?oc=5",
-     "ts": "2026-12-02T16:32:00Z",
-     "summary": ""
-    }
-   ],
-   "tags": [],
-   "score": 66,
-   "level": "PROBABLE",
-   "alerted": "late",
-   "status": "new",
-   "ai_fail": 1,
-   "ai_error": "JSONDecodeError: Expecting ':' delimiter: line 2 column 60 (char 61)"
-  },
-  {
-   "id": "ef2d7542e2b1",
-   "title": "From Memphis to Vice City: A Memphian’s Voice in Grand Theft Auto VI",
-   "first_seen": "2026-12-02T17:31:01Z",
-   "updated": "2026-12-02T17:31:01Z",
-   "items": [
-    {
-     "id": "ef2d7542e2b1",
-     "src": "gnews_en",
-     "src_name": "Google News EN",
-     "outlet": "Choose901",
-     "group": "media",
-     "weight": 50,
-     "alert": true,
-     "title": "From Memphis to Vice City: A Memphian’s Voice in Grand Theft Auto VI",
-     "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPQU9lVHZaV0o5V0kzZVpDbTlZNWI0R1paSHpQVGZSVHlMQXk2ekItT1NYRTQ4VDFkby1LaTRLdjVaZlhXVXFvX2MzM056RTJvZ2NzSldfTFpzNUJHbVlTY0NMdTVzQjIyampWeTVLMkgyV0F1TEtTY2RpNGI3STV3ZlU0LTlEQVBFVmN3aUM3b3ZJdTQ?oc=5",
-     "ts": "2026-12-02T16:09:15Z",
-     "summary": ""
-    }
-   ],
-   "tags": [],
-   "score": 50,
-   "level": "PROBABLE",
-   "alerted": "",
-   "status": "new"
-  },
-  {
-   "id": "7cef1312815e",
-   "title": "Что изменилось на рынке развлечений и электроники после выхода GTA 6",
-   "first_seen": "2026-12-02T17:31:01Z",
-   "updated": "2026-12-02T17:31:01Z",
-   "items": [
-    {
-     "id": "7cef1312815e",
-     "src": "gnews_ru",
-     "src_name": "Google News RU",
-     "outlet": "Банки.ру",
-     "group": "media_ru",
-     "weight": 40,
-     "alert": true,
-     "title": "Что изменилось на рынке развлечений и электроники после выхода GTA 6",
-     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5rY1d2dmVGWE1oNFFYVE1FLURkbzZnVzZqbG16RVBjOTFfMVMyQ3J0RGx2MGhfSXZzLW5DOTloeHdPWUdxYzJ6Wk5rZnQ3clZ6S3VYWW1n?oc=5",
-     "ts": "2026-12-02T16:19:22Z",
-     "summary": ""
-    }
-   ],
-   "tags": [],
-   "score": 40,
-   "level": "PROBABLE",
-   "alerted": "",
-   "status": "new"
-  },
-  {
-   "id": "7887bd76767d",
-   "title": "GTA 6 PS5 Update Adds This Cool New Feature",
-   "first_seen": "2026-12-02T17:31:01Z",
-   "updated": "2026-12-02T17:31:01Z",
-   "items": [
-    {
-     "id": "7887bd76767d",
-     "src": "gnews_en",
-     "src_name": "Google News EN",
-     "outlet": "Yahoo Tech",
-     "group": "media",
-     "weight": 50,
-     "alert": true,
-     "title": "GTA 6 PS5 Update Adds This Cool New Feature",
-     "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9IS0F3UVA4M3A3SURNazlhMGFDOHliXzlBclVoNFZSS2ZLc1VNUnRUQnZ0ZThYemhYVlVkNG1Sd2Y4bUFTRVplY01xSmdpdFZ1SjNKZVRSUk9pTkt6NTdGUWtjS2YyVkZ5Sl9XbC1KejlvZkFJUHUweTlUdG8zdw?oc=5",
-     "ts": "2026-12-02T16:32:51Z",
-     "summary": ""
-    }
-   ],
-   "tags": [],
-   "score": 50,
-   "level": "PROBABLE",
-   "alerted": "",
-   "status": "new"
-  },
-  {
-   "id": "46f9621a96ab",
-   "title": "The world is already crazy enough without GTA VI giving people these kinds of ideas... Writer: Mhedi",
-   "first_seen": "2026-12-02T17:31:01Z",
-   "updated": "2026-12-02T17:31:01Z",
-   "items": [
-    {
-     "id": "46f9621a96ab",
-     "src": "gnews_en",
-     "src_name": "Google News EN",
-     "outlet": "X",
-     "group": "media",
-     "weight": 50,
-     "alert": true,
-     "title": "The world is already crazy enough without GTA VI giving people these kinds of ideas... Writer: Mhedi",
-     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE0zdGxjNDNyRjBDcTZTbnVMUkszZk1vdHVPTlpKODViaTU3ZGN1OU9MZFVBLTh1bUU1RGF4WkhKWVF4UTVYSExJcE9UVnkxb0oyTGdfeVlkYTRvaFFYREp0dDIwMy1NbmM5R1V2dQ?oc=5",
-     "ts": "2026-12-02T17:23:23Z",
-     "summary": ""
-    }
-   ],
-   "tags": [],
-   "score": 50,
-   "level": "PROBABLE",
-   "alerted": "",
-   "status": "new"
-  },
-  {
-   "id": "b818292842bd",
-   "title": "All GTA 6 Nude Scenes—Every Sex Scene in GTA 6",
-   "first_seen": "2026-12-02T17:31:01Z",
-   "updated": "2026-12-02T17:31:01Z",
-   "items": [
-    {
-     "id": "b818292842bd",
-     "src": "insider_gaming",
-     "src_name": "Insider Gaming (Tom Henderson)",
-     "outlet": "",
-     "group": "insider",
-     "weight": 65,
-     "alert": true,
-     "title": "All GTA 6 Nude Scenes—Every Sex Scene in GTA 6",
-     "url": "https://insider-gaming.com/gta-6-nude-sex-scenes/",
-     "ts": "2026-12-02T17:23:58Z",
-     "summary": "GTA 6 has an assortment of nude scenes and interactions, and we've put together a hub of all the videos you were going to find anyway. The post All GTA 6 Nude Scenes—Every Sex Scene in GTA 6 appeared first on Insider Gaming ."
-    }
-   ],
-   "tags": [],
-   "score": 65,
-   "level": "PROBABLE",
-   "alerted": "",
-   "status": "new",
-   "ai_fail": 1,
-   "ai_error": "ValueError: выдуманные числа: 18"
   }
  ],
  "meta": {
   "started": "2026-10-14T06:27:48Z",
-  "last_run": "2026-12-09T17:20:56Z",
+  "last_run": "2026-12-09T17:31:08Z",
   "last_log": [
    "rockstar_site: 0/1",
-   "gnews_en: 99/100",
+   "gnews_en: 98/100",
    "gnews_ru: 97/100",
    "gamesbeat: 1/10",
    "vgc: 2/10",
@@ -91303,10 +91217,10 @@
    "⚠️ ign: syntax error: line 1, column 0",
    "eurogamer: 3/100",
    "dexerto_gta: 8/50",
-   "rockstarintel: 8/10",
+   "rockstarintel: 9/10",
    "gtaboom: 26/30",
    "⚠️ reddit: HTTP Error 404: Not Found",
-   "tg_gtavistar: 11/13",
+   "tg_gtavistar: 10/13",
    "tg_gta6deluxe: 10/10",
    "tg_gta6_m: 1/3",
    "tg_gta6newsdaily: 0/17"
