@@ -1,242 +1,10 @@
 {
  "stories": [
   {
-   "id": "d8d5c5c8420a",
-   "title": "GTA 6’s radio is hiding a creepy message about ‘a town you should not see’",
-   "first_seen": "2026-12-09T08:40:48Z",
-   "updated": "2026-12-09T18:31:01Z",
-   "items": [
-    {
-     "id": "d8d5c5c8420a",
-     "src": "gnews_en",
-     "src_name": "Google News EN",
-     "outlet": "GAMINGbible",
-     "group": "media",
-     "weight": 50,
-     "alert": true,
-     "title": "GTA 6’s radio is hiding a creepy message about ‘a town you should not see’",
-     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQdjRUUDlRemdyZE1sRjQwcHM2OFdDZEE0dDNTVk9hOGpxcmFJNE1mMEdJb3VLUThUWjZKS2cxNE5WeW9pd3pLemNoQ0hrU204YWRmOEtMOFJUeXBJZE5neVlrNElHNS1oWE0tVGl3QU9ZODlTYmR1QnFHOEZxbjExVUhsUnB1T19meF8yUXZZV2FKNTV1dnpLQjI5UUM1X1hHQjRMaA?oc=5",
-     "ts": "2026-12-09T08:00:00Z",
-     "summary": ""
-    },
-    {
-     "id": "5ec2332401cb",
-     "src": "gnews_en",
-     "src_name": "Google News EN",
-     "outlet": "IMDb",
-     "group": "media",
-     "weight": 50,
-     "alert": true,
-     "title": "GTA 6 Creepy Radio Message Is Leading Players On A Hunt For A Hidden Town",
-     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE8wUkxsd29yS240VHRZSWRKM0FaNG1GeEhsVWJpRmZkcFBVN1EtWDhZek9kNF8xdkhtempLNk5UdTNSMS1obDBjN21hRGNRTzFCUFNTZUJlS1I0Q0dyek1RMEdMeFhaYzA?oc=5",
-     "ts": "2026-12-09T17:00:31Z",
-     "summary": ""
-    }
-   ],
-   "tags": [],
-   "score": 58,
-   "level": "PROBABLE",
-   "alerted": "late",
-   "status": "new"
-  },
-  {
-   "id": "72352fb6ae5f",
-   "title": "Глава Take-Two рассказал о планах Rockstar после GTA 6",
-   "first_seen": "2026-12-09T18:31:01Z",
-   "updated": "2026-12-09T18:31:01Z",
-   "items": [
-    {
-     "id": "72352fb6ae5f",
-     "src": "gnews_ru",
-     "src_name": "Google News RU",
-     "outlet": "Plugged In Ru",
-     "group": "media_ru",
-     "weight": 40,
-     "alert": true,
-     "title": "Глава Take-Two рассказал о планах Rockstar после GTA 6",
-     "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNMTlNUkRCQm1tczZqampablZWaGNXQ3FJUzQ5d1dxX3BWWFNNVHhvNkhfUGtUTTBjaUVuZ1pDTXZvSWlsazBueXFwTF9FcGN0aFlsem9uZ3lXSWlLeV93cHN3cDcxR19pRTVhU1BpUjJBZzV5VDY0QWFib2NYZElTSjd4ZkJ0c3dLZDFLMzRzTQ?oc=5",
-     "ts": "2026-12-09T16:38:59Z",
-     "summary": ""
-    }
-   ],
-   "tags": [
-    "Take-Two"
-   ],
-   "score": 55,
-   "level": "PROBABLE",
-   "alerted": "yellow",
-   "status": "new",
-   "ai": {
-    "title_ru": "Глава Take-Two: что будет с Rockstar после GTA 6",
-    "summary": "Глава Take-Two Штраус Зельник рассказал о планах Rockstar после выхода GTA 6. По его словам, студия продолжит развивать крупные проекты и поддерживать игры-сервисы. Об этом сообщает Plugged In Ru.",
-    "idea": "Коротко о будущем Rockstar после GTA 6: крупные игры и игры-сервисы. Зрителю важно понять, ждать ли новые хиты и как будут поддерживать GTA 6.",
-    "hook": "Что будет с Rockstar после GTA 6? Глава Take-Two дал ответ.",
-    "stars": 3,
-    "scale": 5,
-    "model": "GigaChat-3-Ultra",
-    "at": "2026-12-09T18:31:06Z"
-   },
-   "msg_id": 3286
-  },
-  {
-   "id": "e0182f80c09f",
-   "title": "A distorted voice in a new GTA 6 radio song appears to give players directions",
-   "first_seen": "2026-12-09T18:31:01Z",
-   "updated": "2026-12-09T18:31:01Z",
-   "items": [
-    {
-     "id": "e0182f80c09f",
-     "src": "gnews_en",
-     "src_name": "Google News EN",
-     "outlet": "eGamers.io",
-     "group": "media",
-     "weight": 50,
-     "alert": true,
-     "title": "A distorted voice in a new GTA 6 radio song appears to give players directions",
-     "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPcUItb0x4VXlyM3Bib2J0X2ttMEhKWlpzOGk5S3Vya0xKRl9TREpGSDNiYnJJeHdpS2dSZDA4TUplWGlteExxV3NjeVVucFpUd0JKOC1SdG1UZVVYMDlZTG1VeGJJcVFnYU5oU0E1LWdOSV9uclFfWWJkMkRqc2NXVnJwckQ4a1lIYUVEN0RDaXd3RGw1cnNsX3dubF8tNGs?oc=5",
-     "ts": "2026-12-09T17:30:31Z",
-     "summary": ""
-    }
-   ],
-   "tags": [],
-   "score": 50,
-   "level": "PROBABLE",
-   "alerted": "",
-   "status": "new"
-  },
-  {
-   "id": "da58d4c66bb4",
-   "title": "Кнопка \"Изучить\" и статус физического состояния – как эффект тетриса проявляется у игроков GTA 6",
-   "first_seen": "2026-12-09T18:31:01Z",
-   "updated": "2026-12-09T18:31:01Z",
-   "items": [
-    {
-     "id": "da58d4c66bb4",
-     "src": "gnews_ru",
-     "src_name": "Google News RU",
-     "outlet": "Shazoo",
-     "group": "media_ru",
-     "weight": 50,
-     "alert": true,
-     "title": "Кнопка \"Изучить\" и статус физического состояния – как эффект тетриса проявляется у игроков GTA 6",
-     "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQRFJhbjU4NnRIUWFzbWVKY0JmUUdzcG1OcXJkaEUyZ0d3T2hHRzRma0RCYkxDaEhnWTdmX29ua0JPQkpLQTkyQmhKYjZnbjRJVGxoZmljUUZXa3NpUzZZcTlWa3d0M1BZby15MmZSS2hMc01iTW9WZEhmM3JiTkx6eVg4SkNmbU9GQkpCMTJlelV5Z2pPQjNqVEdnbGpzNmcxaVhvclZsWDh3ZkZnOEU0SHZUeGtpdE5aS05lc3FvQkVTRlVIRlhCcEhHNmU?oc=5",
-     "ts": "2026-12-09T18:20:00Z",
-     "summary": ""
-    }
-   ],
-   "tags": [],
-   "score": 50,
-   "level": "PROBABLE",
-   "alerted": "",
-   "status": "new"
-  },
-  {
-   "id": "bce83a815a73",
-   "title": "How To Get All Secret Romance Scenes In GTA 6",
-   "first_seen": "2026-12-09T18:31:01Z",
-   "updated": "2026-12-09T18:31:01Z",
-   "items": [
-    {
-     "id": "bce83a815a73",
-     "src": "gnews_en",
-     "src_name": "Google News EN",
-     "outlet": "GameSpot",
-     "group": "media",
-     "weight": 65,
-     "alert": true,
-     "title": "How To Get All Secret Romance Scenes In GTA 6",
-     "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNVnA3OGlYLUhVeTZpVTBoR0hkQy1RRmpRLWZXY0NMN2dYLVNHcXRzRXFjOERKVDA5WXRGLTY3eFVYLWZfZXVXWHUtSWNoQ2JEQnlqS2ZjVVU1cHV1cGppcklvZ2JBSkNLeExMRVZ3a3UzZnJtSXpTQ1NNMTNPQ3E2M0hxdWxwdXM?oc=5",
-     "ts": "2026-12-09T18:21:59Z",
-     "summary": ""
-    }
-   ],
-   "tags": [],
-   "score": 65,
-   "level": "PROBABLE",
-   "alerted": "yellow",
-   "status": "new",
-   "ai": {
-    "title_ru": "Все секретные сцены свиданий в GTA 6: как открыть",
-    "summary": "GameSpot рассказал, как открыть все секретные сцены свиданий в GTA 6. Издание описало условия и выборы, которые влияют на появление этих сцен.",
-    "idea": "Короткий гайд: 3–4 ключевых выбора и где ждать секретные сцены. Зрителю интересно не пропустить контент и перепройти выборы.",
-    "hook": "Хочешь все секретные сцены свиданий в GTA 6? Вот что нужно делать.",
-    "stars": 3,
-    "scale": 5,
-    "model": "GigaChat-3-Ultra",
-    "at": "2026-12-09T18:31:04Z"
-   },
-   "msg_id": 3285
-  },
-  {
-   "id": "2141eed27e55",
-   "title": "GTA 6 May Have Just Revealed a Major GTA 7 Clue",
-   "first_seen": "2026-12-09T18:20:46Z",
-   "updated": "2026-12-09T18:20:46Z",
-   "items": [
-    {
-     "id": "2141eed27e55",
-     "src": "gnews_en",
-     "src_name": "Google News EN",
-     "outlet": "IMDb",
-     "group": "media",
-     "weight": 50,
-     "alert": true,
-     "title": "GTA 6 May Have Just Revealed a Major GTA 7 Clue",
-     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5kNUZkMzFjcXhtdmZNdjJvT3FYMjNWand0MlduazU3OHFmLUtsQ3g1M0dlUVNlWUFWY1R3YXU1UnJtSW1EMUxUaHlOR3dyQjZPZXoyNHJyTUg2bDlyak9ydlNMVWZ4LWc?oc=5",
-     "ts": "2026-12-09T17:00:30Z",
-     "summary": ""
-    }
-   ],
-   "tags": [
-    "анонс"
-   ],
-   "score": 65,
-   "level": "PROBABLE",
-   "alerted": "yellow",
-   "status": "new",
-   "ai": {
-    "title_ru": "❗️GTA 6 раскрыла подсказку о GTA 7? Новый след",
-    "summary": "По данным IMDb, в материалах GTA 6 заметили возможную подсказку о GTA 7. Официально Rockstar это не подтверждала — речь о фанатской находке.",
-    "idea": "Разбираем «улику» из IMDb: что именно нашли и насколько это похоже на стиль Rockstar. Зрителю интересно — шанс заглянуть на шаг вперёд.",
-    "hook": "В GTA 6 нашли намёк на GTA 7 — смотри, что заметили фанаты.",
-    "stars": 3,
-    "scale": 5,
-    "model": "GigaChat-3-Ultra",
-    "at": "2026-12-09T18:20:49Z"
-   },
-   "msg_id": 3284
-  },
-  {
-   "id": "8e2a5def5162",
-   "title": "All 67 Transgressor GTA 6 Locations – Wyman’s Cars Quest Explained",
-   "first_seen": "2026-12-09T18:20:46Z",
-   "updated": "2026-12-09T18:20:46Z",
-   "items": [
-    {
-     "id": "8e2a5def5162",
-     "src": "gnews_en",
-     "src_name": "Google News EN",
-     "outlet": "VICE",
-     "group": "media",
-     "weight": 50,
-     "alert": true,
-     "title": "All 67 Transgressor GTA 6 Locations – Wyman’s Cars Quest Explained",
-     "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPZE5pZEY1eWkzWERIR052MFpVel9fZmNyc3NlMFFyc2JHekY0QWNuTm1rOXNzZlhZSE1tUGlxTXN4UGM5eU5ZRUtPNE5aQVdjcVZHanBwYWxkRW9OcDdURDNZM282dk8wNk45UUFvVzhMVHQtZUcwcUJaQnlNdkFrRkRyR2Q4bF9ia3c?oc=5",
-     "ts": "2026-12-09T18:10:24Z",
-     "summary": ""
-    }
-   ],
-   "tags": [],
-   "score": 50,
-   "level": "PROBABLE",
-   "alerted": "",
-   "status": "new"
-  },
-  {
    "id": "c5b06c747e21",
    "title": "AI-powered GTA VI clones underscore the urgency of Rockstar’s Q1 2027 PC release plans",
    "first_seen": "2026-12-09T07:01:08Z",
-   "updated": "2026-12-09T18:10:47Z",
+   "updated": "2026-12-09T18:40:48Z",
    "items": [
     {
      "id": "c5b06c747e21",
@@ -523,6 +291,19 @@
      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPaEhXbnhITlVCNExFQVA0MkxlWVF2YXE0ZnZjc0JUcGVac29VZThoaVEyZ3QtMFlja1YwNUVJRGhaTHcwQ3BTdldUdXlKcVZiblRzYTFXb01aQ1JyeFVRNWZMX2R0cVFzQVRzMDZsM3F1VmxmMzJZRElmbm9pQm96azNTajhqS2NfcEpiVHlSM1R3eEhveUpMcjNabk1VOGVTNU5IWWtWTDRlTWlZeXhzbkFCRQ?oc=5",
      "ts": "2026-12-09T17:54:07Z",
      "summary": ""
+    },
+    {
+     "id": "f41ffc68bbf5",
+     "src": "gamesbeat",
+     "src_name": "GamesBeat",
+     "outlet": "",
+     "group": "media",
+     "weight": 75,
+     "alert": true,
+     "title": "AI-powered GTA VI clones underscore the urgency of Rockstar’s Q1 2027 PC release plans",
+     "url": "https://gamesbeat.com/ai-powered-gta-vi-clones-underscore-the-urgency-of-rockstars-q1-2027-pc-release-plans/",
+     "ts": "2026-12-09T17:31:54Z",
+     "summary": "The rise of AI-powered game clones and ports is making it more imperative than ever for the makers of major console games — including Grand... The post AI-powered GTA VI clones underscore the urgency of Rockstar’s Q1 2027 PC release plans appeared first on GamesBeat ."
     }
    ],
    "tags": [
@@ -532,6 +313,405 @@
    "score": 100,
    "level": "HIGH CONFIDENCE",
    "alerted": "dup",
+   "status": "new"
+  },
+  {
+   "id": "796895e4b17d",
+   "title": "Google опубликовал самые популярные запросы 2026 года: в топе GTA 6, Эрлинг Холанд и бесследно исчезнувшая 84-летняя женщина",
+   "first_seen": "2026-12-09T18:40:48Z",
+   "updated": "2026-12-09T18:40:48Z",
+   "items": [
+    {
+     "id": "796895e4b17d",
+     "src": "gnews_ru",
+     "src_name": "Google News RU",
+     "outlet": "Т—Ж",
+     "group": "media_ru",
+     "weight": 40,
+     "alert": true,
+     "title": "Google опубликовал самые популярные запросы 2026 года: в топе GTA 6, Эрлинг Холанд и бесследно исчезнувшая 84-летняя женщина",
+     "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBmUjRQaVFHOTF0RFczd1lIQS1rWEtoeWZncDlkcXdLcXlqTThISEw0aWpxYkl4cFZCaHl1ZHh2QmhzMzNmSFI3UHhBR3FxUEE?oc=5",
+     "ts": "2026-12-09T17:29:15Z",
+     "summary": ""
+    }
+   ],
+   "tags": [],
+   "score": 40,
+   "level": "PROBABLE",
+   "alerted": "",
+   "status": "new"
+  },
+  {
+   "id": "384a241cafbb",
+   "title": "Lucia’s Parental Strife In GTA 6 Captures The Second-Generation Experience",
+   "first_seen": "2026-12-09T18:40:48Z",
+   "updated": "2026-12-09T18:40:48Z",
+   "items": [
+    {
+     "id": "384a241cafbb",
+     "src": "gnews_en",
+     "src_name": "Google News EN",
+     "outlet": "Kotaku",
+     "group": "media",
+     "weight": 65,
+     "alert": true,
+     "title": "Lucia’s Parental Strife In GTA 6 Captures The Second-Generation Experience",
+     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPcXNlekVBb2FjOTBSamw2QUF1Y3BKTzFhYi1BQXU1WndNQms0cWZfc2JTSXVRdWxCMjVoTFo3RnVWSXlRRVFLbXNzeW9vYmpRM0NYa1hIZmt1S3RWZ0VqcEQ0Sl9PMnRYbVpUVjRUREtRWS1OSGNFTXJseW11dDhXYXZiRTh1c1F2UFRYb1poOWpVVlU1MExVb0tSeVdGS21zTzh5dm5B?oc=5",
+     "ts": "2026-12-09T18:30:15Z",
+     "summary": ""
+    }
+   ],
+   "tags": [],
+   "score": 65,
+   "level": "PROBABLE",
+   "alerted": "yellow",
+   "status": "new",
+   "ai": {
+    "title_ru": "Лусия и родители в GTA 6: конфликт второго поколения",
+    "summary": "По статье Kotaku, сюжетная линия Лусии в GTA 6 показывает конфликт второго поколения: её отношения с родителями и давление ожиданий. Издание отмечает, как это влияет на мотивацию героини и темы истории.",
+    "idea": "Короткая нарезка сцен Лусии с семьёй и титры с вопросом зрителям — чей конфликт второго поколения в играх им ближе и почему.",
+    "hook": "Лусия в GTA 6 — не просто преступница, а конфликт второго поколения.",
+    "stars": 3,
+    "scale": 5,
+    "model": "GigaChat-3-Ultra",
+    "at": "2026-12-09T18:40:53Z"
+   },
+   "msg_id": 3287
+  },
+  {
+   "id": "d9601573bbae",
+   "title": "GTA VI sends UK card spending to its highest level since April 2025, says Barclays",
+   "first_seen": "2026-12-09T18:40:48Z",
+   "updated": "2026-12-09T18:40:48Z",
+   "items": [
+    {
+     "id": "d9601573bbae",
+     "src": "gnews_en",
+     "src_name": "Google News EN",
+     "outlet": "eGamers.io",
+     "group": "media",
+     "weight": 50,
+     "alert": true,
+     "title": "GTA VI sends UK card spending to its highest level since April 2025, says Barclays",
+     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNbm9BUnZ2OVl2dXhWQ0pONDAtMmRmeld4LTQwU0dJMlEwUzRTVVlGZXZDUzVVOEhMLXVTekl4LWZxalRHaXMteHQ4U2RSbGRhYTd2R0J0eUFhbzctdTdFZm9aREdZWkVLZUxWcG10UWhSb1o4VlkyVGRDNXE3OHZGTlk5S3d5eWNSUkotbGNyYVJwWVVQSHRFcXlQcng0LUUtNjc0?oc=5",
+     "ts": "2026-12-09T18:30:31Z",
+     "summary": ""
+    }
+   ],
+   "tags": [],
+   "score": 50,
+   "level": "PROBABLE",
+   "alerted": "",
+   "status": "new"
+  },
+  {
+   "id": "2006e40590c1",
+   "title": "How Michael McDonald Became a Major Part of ‘Grand Theft Auto VI’",
+   "first_seen": "2026-12-09T18:40:48Z",
+   "updated": "2026-12-09T18:40:48Z",
+   "items": [
+    {
+     "id": "2006e40590c1",
+     "src": "gnews_en",
+     "src_name": "Google News EN",
+     "outlet": "Ultimate Classic Rock",
+     "group": "media",
+     "weight": 50,
+     "alert": true,
+     "title": "How Michael McDonald Became a Major Part of ‘Grand Theft Auto VI’",
+     "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9Zc1hMZUg5XzFFMEszVHJObUI1OWpBYjBqY2xObDUtcHVUZUZoR1kzZ3FULTFnekx1ZFNLdjhPaU1pSXNJNmVCbllJVEVYLUoxbTlodUJUUHBYREJjdzBLY05Zc1FnQ2lsOTI4WnJqUkNaNEE0S21ZWg?oc=5",
+     "ts": "2026-12-09T18:30:36Z",
+     "summary": ""
+    }
+   ],
+   "tags": [],
+   "score": 50,
+   "level": "PROBABLE",
+   "alerted": "",
+   "status": "new"
+  },
+  {
+   "id": "638240b74c68",
+   "title": "GTA 6 Wasn't the Only Masterpiece This Year: The 22 Best Video Games of 2026",
+   "first_seen": "2026-12-09T18:40:48Z",
+   "updated": "2026-12-09T18:40:48Z",
+   "items": [
+    {
+     "id": "638240b74c68",
+     "src": "gnews_en",
+     "src_name": "Google News EN",
+     "outlet": "PCMag",
+     "group": "media",
+     "weight": 50,
+     "alert": true,
+     "title": "GTA 6 Wasn't the Only Masterpiece This Year: The 22 Best Video Games of 2026",
+     "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5GU19OVkFpMlRfbVVhZWxaNTUyWWNoVHktSnBjWmxaY2ZQMFFvSFZHOWZlejdGRFNnVDJrNE0tSVhhWm1iSzYwRmRrYVVhQlVxVU1LczhUdGNyZ0tFTzdJNXJ3?oc=5",
+     "ts": "2026-12-09T18:32:25Z",
+     "summary": ""
+    }
+   ],
+   "tags": [],
+   "score": 50,
+   "level": "PROBABLE",
+   "alerted": "",
+   "status": "new"
+  },
+  {
+   "id": "126fee0d6462",
+   "title": "Is GTA 6 Banned in China? No, but It's Never Been Approved Either",
+   "first_seen": "2026-12-09T18:40:48Z",
+   "updated": "2026-12-09T18:40:48Z",
+   "items": [
+    {
+     "id": "126fee0d6462",
+     "src": "gtaboom",
+     "src_name": "GTA Boom",
+     "outlet": "",
+     "group": "fansite",
+     "weight": 45,
+     "alert": true,
+     "title": "Is GTA 6 Banned in China? No, but It's Never Been Approved Either",
+     "url": "https://www.gtaboom.com/is-gta-6-banned-in-china-no-but-its-never-been-approved-either-d406",
+     "ts": "2026-12-09T18:35:24Z",
+     "summary": "Mainland China players get GTA 6 via imported consoles and regional accounts despite no local sales approval, while Iraq bans it and fines sellers."
+    }
+   ],
+   "tags": [],
+   "score": 45,
+   "level": "PROBABLE",
+   "alerted": "",
+   "status": "new"
+  },
+  {
+   "id": "d8d5c5c8420a",
+   "title": "GTA 6’s radio is hiding a creepy message about ‘a town you should not see’",
+   "first_seen": "2026-12-09T08:40:48Z",
+   "updated": "2026-12-09T18:31:01Z",
+   "items": [
+    {
+     "id": "d8d5c5c8420a",
+     "src": "gnews_en",
+     "src_name": "Google News EN",
+     "outlet": "GAMINGbible",
+     "group": "media",
+     "weight": 50,
+     "alert": true,
+     "title": "GTA 6’s radio is hiding a creepy message about ‘a town you should not see’",
+     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQdjRUUDlRemdyZE1sRjQwcHM2OFdDZEE0dDNTVk9hOGpxcmFJNE1mMEdJb3VLUThUWjZKS2cxNE5WeW9pd3pLemNoQ0hrU204YWRmOEtMOFJUeXBJZE5neVlrNElHNS1oWE0tVGl3QU9ZODlTYmR1QnFHOEZxbjExVUhsUnB1T19meF8yUXZZV2FKNTV1dnpLQjI5UUM1X1hHQjRMaA?oc=5",
+     "ts": "2026-12-09T08:00:00Z",
+     "summary": ""
+    },
+    {
+     "id": "5ec2332401cb",
+     "src": "gnews_en",
+     "src_name": "Google News EN",
+     "outlet": "IMDb",
+     "group": "media",
+     "weight": 50,
+     "alert": true,
+     "title": "GTA 6 Creepy Radio Message Is Leading Players On A Hunt For A Hidden Town",
+     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE8wUkxsd29yS240VHRZSWRKM0FaNG1GeEhsVWJpRmZkcFBVN1EtWDhZek9kNF8xdkhtempLNk5UdTNSMS1obDBjN21hRGNRTzFCUFNTZUJlS1I0Q0dyek1RMEdMeFhaYzA?oc=5",
+     "ts": "2026-12-09T17:00:31Z",
+     "summary": ""
+    }
+   ],
+   "tags": [],
+   "score": 58,
+   "level": "PROBABLE",
+   "alerted": "late",
+   "status": "new"
+  },
+  {
+   "id": "72352fb6ae5f",
+   "title": "Глава Take-Two рассказал о планах Rockstar после GTA 6",
+   "first_seen": "2026-12-09T18:31:01Z",
+   "updated": "2026-12-09T18:31:01Z",
+   "items": [
+    {
+     "id": "72352fb6ae5f",
+     "src": "gnews_ru",
+     "src_name": "Google News RU",
+     "outlet": "Plugged In Ru",
+     "group": "media_ru",
+     "weight": 40,
+     "alert": true,
+     "title": "Глава Take-Two рассказал о планах Rockstar после GTA 6",
+     "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNMTlNUkRCQm1tczZqampablZWaGNXQ3FJUzQ5d1dxX3BWWFNNVHhvNkhfUGtUTTBjaUVuZ1pDTXZvSWlsazBueXFwTF9FcGN0aFlsem9uZ3lXSWlLeV93cHN3cDcxR19pRTVhU1BpUjJBZzV5VDY0QWFib2NYZElTSjd4ZkJ0c3dLZDFLMzRzTQ?oc=5",
+     "ts": "2026-12-09T16:38:59Z",
+     "summary": ""
+    }
+   ],
+   "tags": [
+    "Take-Two"
+   ],
+   "score": 55,
+   "level": "PROBABLE",
+   "alerted": "yellow",
+   "status": "new",
+   "ai": {
+    "title_ru": "Глава Take-Two: что будет с Rockstar после GTA 6",
+    "summary": "Глава Take-Two Штраус Зельник рассказал о планах Rockstar после выхода GTA 6. По его словам, студия продолжит развивать крупные проекты и поддерживать игры-сервисы. Об этом сообщает Plugged In Ru.",
+    "idea": "Коротко о будущем Rockstar после GTA 6: крупные игры и игры-сервисы. Зрителю важно понять, ждать ли новые хиты и как будут поддерживать GTA 6.",
+    "hook": "Что будет с Rockstar после GTA 6? Глава Take-Two дал ответ.",
+    "stars": 3,
+    "scale": 5,
+    "model": "GigaChat-3-Ultra",
+    "at": "2026-12-09T18:31:06Z"
+   },
+   "msg_id": 3286
+  },
+  {
+   "id": "e0182f80c09f",
+   "title": "A distorted voice in a new GTA 6 radio song appears to give players directions",
+   "first_seen": "2026-12-09T18:31:01Z",
+   "updated": "2026-12-09T18:31:01Z",
+   "items": [
+    {
+     "id": "e0182f80c09f",
+     "src": "gnews_en",
+     "src_name": "Google News EN",
+     "outlet": "eGamers.io",
+     "group": "media",
+     "weight": 50,
+     "alert": true,
+     "title": "A distorted voice in a new GTA 6 radio song appears to give players directions",
+     "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPcUItb0x4VXlyM3Bib2J0X2ttMEhKWlpzOGk5S3Vya0xKRl9TREpGSDNiYnJJeHdpS2dSZDA4TUplWGlteExxV3NjeVVucFpUd0JKOC1SdG1UZVVYMDlZTG1VeGJJcVFnYU5oU0E1LWdOSV9uclFfWWJkMkRqc2NXVnJwckQ4a1lIYUVEN0RDaXd3RGw1cnNsX3dubF8tNGs?oc=5",
+     "ts": "2026-12-09T17:30:31Z",
+     "summary": ""
+    }
+   ],
+   "tags": [],
+   "score": 50,
+   "level": "PROBABLE",
+   "alerted": "",
+   "status": "new"
+  },
+  {
+   "id": "da58d4c66bb4",
+   "title": "Кнопка \"Изучить\" и статус физического состояния – как эффект тетриса проявляется у игроков GTA 6",
+   "first_seen": "2026-12-09T18:31:01Z",
+   "updated": "2026-12-09T18:31:01Z",
+   "items": [
+    {
+     "id": "da58d4c66bb4",
+     "src": "gnews_ru",
+     "src_name": "Google News RU",
+     "outlet": "Shazoo",
+     "group": "media_ru",
+     "weight": 50,
+     "alert": true,
+     "title": "Кнопка \"Изучить\" и статус физического состояния – как эффект тетриса проявляется у игроков GTA 6",
+     "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQRFJhbjU4NnRIUWFzbWVKY0JmUUdzcG1OcXJkaEUyZ0d3T2hHRzRma0RCYkxDaEhnWTdmX29ua0JPQkpLQTkyQmhKYjZnbjRJVGxoZmljUUZXa3NpUzZZcTlWa3d0M1BZby15MmZSS2hMc01iTW9WZEhmM3JiTkx6eVg4SkNmbU9GQkpCMTJlelV5Z2pPQjNqVEdnbGpzNmcxaVhvclZsWDh3ZkZnOEU0SHZUeGtpdE5aS05lc3FvQkVTRlVIRlhCcEhHNmU?oc=5",
+     "ts": "2026-12-09T18:20:00Z",
+     "summary": ""
+    }
+   ],
+   "tags": [],
+   "score": 50,
+   "level": "PROBABLE",
+   "alerted": "",
+   "status": "new"
+  },
+  {
+   "id": "bce83a815a73",
+   "title": "How To Get All Secret Romance Scenes In GTA 6",
+   "first_seen": "2026-12-09T18:31:01Z",
+   "updated": "2026-12-09T18:31:01Z",
+   "items": [
+    {
+     "id": "bce83a815a73",
+     "src": "gnews_en",
+     "src_name": "Google News EN",
+     "outlet": "GameSpot",
+     "group": "media",
+     "weight": 65,
+     "alert": true,
+     "title": "How To Get All Secret Romance Scenes In GTA 6",
+     "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNVnA3OGlYLUhVeTZpVTBoR0hkQy1RRmpRLWZXY0NMN2dYLVNHcXRzRXFjOERKVDA5WXRGLTY3eFVYLWZfZXVXWHUtSWNoQ2JEQnlqS2ZjVVU1cHV1cGppcklvZ2JBSkNLeExMRVZ3a3UzZnJtSXpTQ1NNMTNPQ3E2M0hxdWxwdXM?oc=5",
+     "ts": "2026-12-09T18:21:59Z",
+     "summary": ""
+    }
+   ],
+   "tags": [],
+   "score": 65,
+   "level": "PROBABLE",
+   "alerted": "yellow",
+   "status": "new",
+   "ai": {
+    "title_ru": "Все секретные сцены свиданий в GTA 6: как открыть",
+    "summary": "GameSpot рассказал, как открыть все секретные сцены свиданий в GTA 6. Издание описало условия и выборы, которые влияют на появление этих сцен.",
+    "idea": "Короткий гайд: 3–4 ключевых выбора и где ждать секретные сцены. Зрителю интересно не пропустить контент и перепройти выборы.",
+    "hook": "Хочешь все секретные сцены свиданий в GTA 6? Вот что нужно делать.",
+    "stars": 3,
+    "scale": 5,
+    "model": "GigaChat-3-Ultra",
+    "at": "2026-12-09T18:31:04Z"
+   },
+   "msg_id": 3285
+  },
+  {
+   "id": "2141eed27e55",
+   "title": "GTA 6 May Have Just Revealed a Major GTA 7 Clue",
+   "first_seen": "2026-12-09T18:20:46Z",
+   "updated": "2026-12-09T18:20:46Z",
+   "items": [
+    {
+     "id": "2141eed27e55",
+     "src": "gnews_en",
+     "src_name": "Google News EN",
+     "outlet": "IMDb",
+     "group": "media",
+     "weight": 50,
+     "alert": true,
+     "title": "GTA 6 May Have Just Revealed a Major GTA 7 Clue",
+     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5kNUZkMzFjcXhtdmZNdjJvT3FYMjNWand0MlduazU3OHFmLUtsQ3g1M0dlUVNlWUFWY1R3YXU1UnJtSW1EMUxUaHlOR3dyQjZPZXoyNHJyTUg2bDlyak9ydlNMVWZ4LWc?oc=5",
+     "ts": "2026-12-09T17:00:30Z",
+     "summary": ""
+    }
+   ],
+   "tags": [
+    "анонс"
+   ],
+   "score": 65,
+   "level": "PROBABLE",
+   "alerted": "yellow",
+   "status": "new",
+   "ai": {
+    "title_ru": "❗️GTA 6 раскрыла подсказку о GTA 7? Новый след",
+    "summary": "По данным IMDb, в материалах GTA 6 заметили возможную подсказку о GTA 7. Официально Rockstar это не подтверждала — речь о фанатской находке.",
+    "idea": "Разбираем «улику» из IMDb: что именно нашли и насколько это похоже на стиль Rockstar. Зрителю интересно — шанс заглянуть на шаг вперёд.",
+    "hook": "В GTA 6 нашли намёк на GTA 7 — смотри, что заметили фанаты.",
+    "stars": 3,
+    "scale": 5,
+    "model": "GigaChat-3-Ultra",
+    "at": "2026-12-09T18:20:49Z"
+   },
+   "msg_id": 3284
+  },
+  {
+   "id": "8e2a5def5162",
+   "title": "All 67 Transgressor GTA 6 Locations – Wyman’s Cars Quest Explained",
+   "first_seen": "2026-12-09T18:20:46Z",
+   "updated": "2026-12-09T18:20:46Z",
+   "items": [
+    {
+     "id": "8e2a5def5162",
+     "src": "gnews_en",
+     "src_name": "Google News EN",
+     "outlet": "VICE",
+     "group": "media",
+     "weight": 50,
+     "alert": true,
+     "title": "All 67 Transgressor GTA 6 Locations – Wyman’s Cars Quest Explained",
+     "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPZE5pZEY1eWkzWERIR052MFpVel9fZmNyc3NlMFFyc2JHekY0QWNuTm1rOXNzZlhZSE1tUGlxTXN4UGM5eU5ZRUtPNE5aQVdjcVZHanBwYWxkRW9OcDdURDNZM282dk8wNk45UUFvVzhMVHQtZUcwcUJaQnlNdkFrRkRyR2Q4bF9ia3c?oc=5",
+     "ts": "2026-12-09T18:10:24Z",
+     "summary": ""
+    }
+   ],
+   "tags": [],
+   "score": 50,
+   "level": "PROBABLE",
+   "alerted": "",
    "status": "new"
   },
   {
@@ -90943,63 +91123,11 @@
    "level": "PROBABLE",
    "alerted": "",
    "status": "new"
-  },
-  {
-   "id": "3dc7c764a6c7",
-   "title": "Лимитированная PlayStation 5 Pro в стиле GTA VI не поступит в свободную продажу",
-   "first_seen": "2026-12-02T18:40:50Z",
-   "updated": "2026-12-02T18:40:50Z",
-   "items": [
-    {
-     "id": "3dc7c764a6c7",
-     "src": "gnews_ru",
-     "src_name": "Google News RU",
-     "outlet": "GameGPU",
-     "group": "media_ru",
-     "weight": 40,
-     "alert": true,
-     "title": "Лимитированная PlayStation 5 Pro в стиле GTA VI не поступит в свободную продажу",
-     "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNNkRDVTU2d2ZDRzcxX09EMU1CNjZfdU02ZG9HUmFDNFRKLXI1dEExNTJ5VlVlZFNZYXFiRmRqb0s0VE5GcG0yM1RrTmhsVHdCRkg0ZzdiQWpaSHBtdldBNFl5VHp3dXlBZmxSVmlYdEtCYzhDYV9jVTN1NV9BN3BWcEpobXFTR0wxa0dmbUh3MFVMdG5iYWRxNG43VVM5cVR1OWZSOXFfZDFXRi1ENFlzWnRR?oc=5",
-     "ts": "2026-12-02T16:28:09Z",
-     "summary": ""
-    }
-   ],
-   "tags": [],
-   "score": 40,
-   "level": "PROBABLE",
-   "alerted": "",
-   "status": "new"
-  },
-  {
-   "id": "51db19461e8b",
-   "title": "Использование видеопамяти в порте GTA VI выросло с 4,2 до 6,5 ГБ",
-   "first_seen": "2026-12-02T18:40:50Z",
-   "updated": "2026-12-02T18:40:50Z",
-   "items": [
-    {
-     "id": "51db19461e8b",
-     "src": "gnews_ru",
-     "src_name": "Google News RU",
-     "outlet": "GameGPU",
-     "group": "media_ru",
-     "weight": 40,
-     "alert": true,
-     "title": "Использование видеопамяти в порте GTA VI выросло с 4,2 до 6,5 ГБ",
-     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQVUNnUVlaRWc4UUZhNWoyX2ZxRC1mYTlhOXgxWWlwSkJfUXhmX3NwcHl6bFRoZU1uMjI0YjZJT25ldEwxMElqd2xRN01HZ09uOFRqOVJEZ1lfcUczRTVKX1M1RmVUZDY3aDBLaGVkZ2gtX1FPZnhTSXM2a3l4eXg0U0pGYjl4U1k2c0VYTEpCVXJuUko5N2hzc2VB?oc=5",
-     "ts": "2026-12-02T18:16:52Z",
-     "summary": ""
-    }
-   ],
-   "tags": [],
-   "score": 40,
-   "level": "PROBABLE",
-   "alerted": "",
-   "status": "new"
   }
  ],
  "meta": {
   "started": "2026-10-14T06:27:48Z",
-  "last_run": "2026-12-09T18:31:07Z",
+  "last_run": "2026-12-09T18:40:53Z",
   "last_log": [
    "rockstar_site: 0/1",
    "gnews_en: 99/100",
@@ -91011,7 +91139,7 @@
    "eurogamer: 3/100",
    "dexerto_gta: 8/50",
    "rockstarintel: 9/10",
-   "gtaboom: 27/30",
+   "gtaboom: 28/30",
    "⚠️ reddit: HTTP Error 404: Not Found",
    "tg_gtavistar: 9/13",
    "tg_gta6deluxe: 8/8",
