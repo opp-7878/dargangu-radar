@@ -1,6 +1,95 @@
 {
  "stories": [
   {
+   "id": "de5af68ca602",
+   "title": "Why Rockstar Wanted GTA 6 to Start You as a \"Grimy\" Low-End Car Thief on Purpose",
+   "first_seen": "2026-12-09T19:50:45Z",
+   "updated": "2026-12-09T19:50:45Z",
+   "items": [
+    {
+     "id": "de5af68ca602",
+     "src": "gtaboom",
+     "src_name": "GTA Boom",
+     "outlet": "",
+     "group": "fansite",
+     "weight": 45,
+     "alert": true,
+     "title": "Why Rockstar Wanted GTA 6 to Start You as a \"Grimy\" Low-End Car Thief on Purpose",
+     "url": "https://www.gtaboom.com/why-rockstar-wanted-gta-6-to-start-you-as-a-grimy-low-end-car-thief-on-purpose-d99a",
+     "ts": "2026-12-09T19:38:49Z",
+     "summary": "Rob Nelson says Lucia starts broke to make car theft something you work at; Chapter 3’s Key Cloner unlocks five figure payouts from Randy."
+    }
+   ],
+   "tags": [],
+   "score": 45,
+   "level": "PROBABLE",
+   "alerted": "",
+   "status": "new"
+  },
+  {
+   "id": "4a9dafe71837",
+   "title": "How to get the Pegassi Toros in GTA 6 (Randy's wishlist)",
+   "first_seen": "2026-12-09T19:50:45Z",
+   "updated": "2026-12-09T19:50:45Z",
+   "items": [
+    {
+     "id": "4a9dafe71837",
+     "src": "gnews_en",
+     "src_name": "Google News EN",
+     "outlet": "PC Gamer",
+     "group": "media",
+     "weight": 65,
+     "alert": true,
+     "title": "How to get the Pegassi Toros in GTA 6 (Randy's wishlist)",
+     "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOMk1PTWxzblRFeHFTTUNrWXhyNmZLRVA0ZGM1SkdZa3RlNGZielB3X25jWlItcmVneGszT0hpOHBYLWlwNE10SUVuOGxXSERIQmFhXzkxbTlxMnBCREw1ZnZ0d0wzOWptNTB2ckVIT3paLVFZb2NxbXdJZE9PSVAxaVdn?oc=5",
+     "ts": "2026-12-09T19:39:00Z",
+     "summary": ""
+    }
+   ],
+   "tags": [],
+   "score": 65,
+   "level": "PROBABLE",
+   "alerted": "yellow",
+   "status": "new",
+   "ai": {
+    "title_ru": "Как получить Pegassi Toros в GTA 6: список Рэнди",
+    "summary": "PC Gamer рассказал, как получить Pegassi Toros в GTA 6 через список желаний Рэнди. Речь о способе получения машины, детали — в материале издания.",
+    "idea": "Короткая инструкция: где взять Pegassi Toros через список Рэнди и как быстро забрать тачку в игре.",
+    "hook": "Хочешь Pegassi Toros в GTA 6? Вот быстрый способ.",
+    "stars": 3,
+    "scale": 5,
+    "model": "GigaChat-3-Ultra",
+    "at": "2026-12-09T19:50:48Z"
+   },
+   "msg_id": 3292
+  },
+  {
+   "id": "82f7d0041760",
+   "title": "Jason and Lucia pardoned: Pigs named after GTA VI given clemency in Miami-Dade",
+   "first_seen": "2026-12-09T19:50:45Z",
+   "updated": "2026-12-09T19:50:45Z",
+   "items": [
+    {
+     "id": "82f7d0041760",
+     "src": "gnews_en",
+     "src_name": "Google News EN",
+     "outlet": "WUSF",
+     "group": "media",
+     "weight": 50,
+     "alert": true,
+     "title": "Jason and Lucia pardoned: Pigs named after GTA VI given clemency in Miami-Dade",
+     "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPN2RMYWVMNE9EVV85UWlDYXFZcGdjZDNHa1V6TUZoNDJkMXNMN1pNang3OXBqRjJQWVNYYjJ1VWcxRTY1b2RTN2x6akRvX0hyS01yMEdEdXpRTGZkVzdkM0lwOVZDX052OXdocjNyRDhWU0FtSEJjdEZxQWJ5aXZZZm5YZHNFbm9SXzVVMHFxc3poUjJ0SUVVQU5uVVlBQVRLLTN6OWdJNTZpdzd0RFpwU1RGdC1VYlBMYnNrWnlOcw?oc=5",
+     "ts": "2026-12-09T19:43:00Z",
+     "summary": ""
+    }
+   ],
+   "tags": [],
+   "score": 50,
+   "level": "PROBABLE",
+   "alerted": "",
+   "status": "new"
+  },
+  {
    "id": "c5b06c747e21",
    "title": "AI-powered GTA VI clones underscore the urgency of Rockstar’s Q1 2027 PC release plans",
    "first_seen": "2026-12-09T07:01:08Z",
@@ -91503,19 +91592,19 @@
  ],
  "meta": {
   "started": "2026-10-14T06:27:48Z",
-  "last_run": "2026-12-09T19:41:01Z",
+  "last_run": "2026-12-09T19:50:48Z",
   "last_log": [
    "rockstar_site: 0/1",
    "gnews_en: 99/100",
    "gnews_ru: 98/100",
-   "gamesbeat: 0/10",
+   "gamesbeat: 1/10",
    "vgc: 3/10",
    "insider_gaming: 0/10",
    "⚠️ ign: syntax error: line 1, column 0",
    "eurogamer: 3/100",
    "dexerto_gta: 9/50",
    "rockstarintel: 9/10",
-   "gtaboom: 28/30",
+   "gtaboom: 29/30",
    "⚠️ reddit: HTTP Error 404: Not Found",
    "tg_gtavistar: 8/13",
    "tg_gta6deluxe: 8/8",
