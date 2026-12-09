@@ -1,6 +1,43 @@
 {
  "stories": [
   {
+   "id": "f9ff6fb8a96a",
+   "title": "GTA 6 Details That Blew Our Minds",
+   "first_seen": "2026-12-09T03:01:13Z",
+   "updated": "2026-12-09T03:01:13Z",
+   "items": [
+    {
+     "id": "f9ff6fb8a96a",
+     "src": "gnews_en",
+     "src_name": "Google News EN",
+     "outlet": "IGN",
+     "group": "media",
+     "weight": 70,
+     "alert": true,
+     "title": "GTA 6 Details That Blew Our Minds",
+     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5XWkVqNHNtZ1VfYURPR05Hc3JrTFMyekFHLThYVkNKbVM0Rm1hWHlSV0xKZ3d5cnN4M29KV0gtYTI1MHRqdmw3Z3JmdkdnMTJJNVN3S0ZXamhreUhMVk1EX2tCMDVEd1Z3bFZaSQ?oc=5",
+     "ts": "2026-12-09T02:31:13Z",
+     "summary": ""
+    }
+   ],
+   "tags": [],
+   "score": 70,
+   "level": "PROBABLE",
+   "alerted": "yellow",
+   "status": "new",
+   "ai": {
+    "title_ru": "Детали GTA 6, которые взорвут вам мозг — что пишет IGN",
+    "summary": "IGN собрал детали GTA 6, которые впечатлили редакцию. В материале — новые подробности об игре, которые обсуждают игроки. По данным IGN.",
+    "idea": "Короткий топ-3 самых безумных детали из материала IGN с быстрыми нарезками и реакцией. Зрителю интересно узнать, что именно так удивило редакцию IGN.",
+    "hook": "Три детали GTA 6, от которых IGN в шоке — и вы тоже.",
+    "stars": 4,
+    "scale": 5,
+    "model": "GigaChat-3-Ultra",
+    "at": "2026-12-09T03:01:17Z"
+   },
+   "msg_id": 3243
+  },
+  {
    "id": "3b59e9db9b8f",
    "title": "Исполнители главных ролей в игре \"GTA VI\" Мэнни Л. Перес и Дилан Рурк подписали контракты с агентством UTA",
    "first_seen": "2026-12-09T02:50:46Z",
@@ -92094,41 +92131,15 @@
    "level": "PROBABLE",
    "alerted": "",
    "status": "new"
-  },
-  {
-   "id": "7d45ecb461c8",
-   "title": "После выхода GTA VI мастерская перестала принимать консоли в ремонт до конца 2026 года",
-   "first_seen": "2026-12-02T03:01:14Z",
-   "updated": "2026-12-02T03:01:14Z",
-   "items": [
-    {
-     "id": "7d45ecb461c8",
-     "src": "gnews_ru",
-     "src_name": "Google News RU",
-     "outlet": "iXBT.games",
-     "group": "media_ru",
-     "weight": 45,
-     "alert": true,
-     "title": "После выхода GTA VI мастерская перестала принимать консоли в ремонт до конца 2026 года",
-     "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOajJmQng1QVhKd2tZOG5XbnVtbkVDcFNrMi1laTFGVTdybEtfSWN2bC1vOUExc3ZwTDhPYW92WWQ4QVhlWHY0dXVCcWx3bE9PT0FldDlzb2tKUDFNX2tjSFlvdlZob09xUTdvXzZWQmdmRUtRODNtRUZvOF9GTmxkbHJZMWoxZzdQbENvek8xbG1SZkpQS2YwY1Z0SWY4VGE0cmZkV29jajZxeHJhVmhDYjBqaV8wekMwclpESFV2YUVERUQt0gHKAUFVX3lxTFBRWExZQTdLU3ZqTVVEUUJqekthSW1rR2h5RXJVVHBfOHpfRnpLV1VFekRvV0dFQ295bGJSdVBqdUNJd2xybHNzTWU2S002UjJ4NW1IUTY1d3l2SlgtWXNTUmVkeFUxUXdoMWxQWkVnVjZaY09uYnU4bHZVbGxVMkFvNFhYZlBYaHg4UExWUmJMLUoxQzJELVJBWWljTFNvY1NfRTRDbG92VGQwLWRZY3IwZU13bGtwdG0yQlpYWlF2c05rc1M5bUZCYVE?oc=5",
-     "ts": "2026-12-02T02:52:00Z",
-     "summary": ""
-    }
-   ],
-   "tags": [],
-   "score": 45,
-   "level": "PROBABLE",
-   "alerted": "",
-   "status": "new"
   }
  ],
  "meta": {
   "started": "2026-10-14T06:27:48Z",
-  "last_run": "2026-12-09T02:50:46Z",
+  "last_run": "2026-12-09T03:01:17Z",
   "last_log": [
    "rockstar_site: 0/2",
    "gnews_en: 99/100",
-   "gnews_ru: 94/100",
+   "⚠️ gnews_ru: HTTP Error 429: Too Many Requests",
    "gamesbeat: 1/10",
    "vgc: 7/10",
    "insider_gaming: 4/10",
