@@ -1,6 +1,101 @@
 {
  "stories": [
   {
+   "id": "f709f7061514",
+   "title": "Adam Silver reveals how GTA VI poses a challenge for the NBA",
+   "first_seen": "2026-12-09T07:40:48Z",
+   "updated": "2026-12-09T07:40:48Z",
+   "items": [
+    {
+     "id": "f709f7061514",
+     "src": "gnews_en",
+     "src_name": "Google News EN",
+     "outlet": "BasketNews.com",
+     "group": "media",
+     "weight": 50,
+     "alert": true,
+     "title": "Adam Silver reveals how GTA VI poses a challenge for the NBA",
+     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQWVdLWGNXOHFlQ1JBQVMwN3JOTVctMXNQeU8zUVVKYS1hZ21kY2k3X2pwbjJMRGlkR25yWXRlYjBiSUdTU2NIVFJzUTVWODB6UnZoQS1Nd0NzN2JfZUI5RGtkWk1oVm4wY1hTamQ0d2VieG1LeFVRaTBwd2FiSkJQUllLSkJMdFNPYUttc0FtR2RVSU5xTHppVVl6M2FXMk1mTFE5S01YeXdwLUU?oc=5",
+     "ts": "2026-12-09T07:31:26Z",
+     "summary": ""
+    }
+   ],
+   "tags": [
+    "анонс"
+   ],
+   "score": 65,
+   "level": "PROBABLE",
+   "alerted": "",
+   "status": "new",
+   "ai_fail": 1,
+   "ai_error": "ValueError: нет полей: title_ru"
+  },
+  {
+   "id": "f516320905a0",
+   "title": "В GTA VI нашли баг, позволяющий зарабатывать бесконечные деньги",
+   "first_seen": "2026-12-09T07:40:48Z",
+   "updated": "2026-12-09T07:40:48Z",
+   "items": [
+    {
+     "id": "f516320905a0",
+     "src": "tg_gtavistar",
+     "src_name": "TG @GTAVIStar",
+     "outlet": "",
+     "group": "telegram_ru",
+     "weight": 45,
+     "alert": true,
+     "title": "В GTA VI нашли баг, позволяющий зарабатывать бесконечные деньги",
+     "url": "https://t.me/GTAVIStar/1155",
+     "ts": "2026-12-09T07:33:06Z",
+     "summary": "В GTA VI нашли баг, позволяющий зарабатывать бесконечные деньги • С помощью простого трюка стоимость добычи в сумке можно увеличить вплоть до $130 000. Для этого достаточно повторять несколько действий: Присядьте. Сбросьте сумку с помеченными купюрами или…"
+    }
+   ],
+   "tags": [
+    "цена/издания"
+   ],
+   "score": 60,
+   "level": "PROBABLE",
+   "alerted": "yellow",
+   "status": "new",
+   "ai": {
+    "title_ru": "Баг на бесконечные деньги в GTA 6: до $130 000 за сумку",
+    "summary": "В GTA 6 нашли баг, позволяющий зарабатывать бесконечные деньги — до $130 000 за сумку с помеченными купюрами. Для этого нужно присесть, сбросить сумку и повторять действия. Об этом сообщил канал @GTAVIStar.",
+    "idea": "Покажем баг по шагам и посчитаем, сколько набегает за минуту — зрителям важно увидеть быстрый фарм без риска бана.",
+    "hook": "Баг в GTA 6 делает тебя миллионером за минуту — смотри, как повторить.",
+    "stars": 4,
+    "scale": 5,
+    "model": "GigaChat-3-Ultra",
+    "at": "2026-12-09T07:40:55Z"
+   },
+   "msg_id": 3246
+  },
+  {
+   "id": "96730b2c89f0",
+   "title": "Может кто-то скажет ему....",
+   "first_seen": "2026-12-09T07:40:48Z",
+   "updated": "2026-12-09T07:40:48Z",
+   "items": [
+    {
+     "id": "96730b2c89f0",
+     "src": "tg_gtavistar",
+     "src_name": "TG @GTAVIStar",
+     "outlet": "",
+     "group": "telegram_ru",
+     "weight": 45,
+     "alert": true,
+     "title": "Может кто-то скажет ему....",
+     "url": "https://t.me/GTAVIStar/1156",
+     "ts": "2026-12-09T07:36:08Z",
+     "summary": "Может кто-то скажет ему.... 🤪"
+    }
+   ],
+   "tags": [],
+   "score": 45,
+   "level": "PROBABLE",
+   "alerted": "",
+   "status": "new"
+  },
+  {
    "id": "19c912a86b0d",
    "title": "GTA VI теперь можно запускать на телевизорах Samsung без консоли",
    "first_seen": "2026-12-08T18:50:50Z",
@@ -91684,89 +91779,11 @@
    "level": "PROBABLE",
    "alerted": "dup",
    "status": "new"
-  },
-  {
-   "id": "b60c29083312",
-   "title": "Игрок совершил невозможное в GTA VI: прошёл всю кампанию без убийств",
-   "first_seen": "2026-12-01T23:50:44Z",
-   "updated": "2026-12-02T07:40:52Z",
-   "items": [
-    {
-     "id": "b60c29083312",
-     "src": "gnews_ru",
-     "src_name": "Google News RU",
-     "outlet": "Gosrf.ru",
-     "group": "media_ru",
-     "weight": 40,
-     "alert": true,
-     "title": "Игрок прошёл сюжет GTA 6 без убийств",
-     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBSOEF2NHFib29UN2JMb0N6VURDVjI0dmJIU2tvMEpyaUdBWFhQV3RaMlREXzdzS2Q2NURLaDhmb2h5bWdnRFVreDFLdHBFSjZvbTNkWHo1LW5OY3RWWFJhQ0l4XzZnQVlEdEw5QQ?oc=5",
-     "ts": "2026-12-01T23:47:47Z",
-     "summary": ""
-    },
-    {
-     "id": "15dd4e40f80f",
-     "src": "gnews_ru",
-     "src_name": "Google News RU",
-     "outlet": "iXBT.games",
-     "group": "media_ru",
-     "weight": 45,
-     "alert": true,
-     "title": "Игрок совершил невозможное в GTA VI: прошёл всю кампанию без убийств",
-     "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPWXAyRVljMVRSU1BGeTdsNVVwaVBGY1BFcnBoN2c1WEVtUlY1cWVYZWdDcWp6SUxhNkVkUTZMbUY5Z0VUTnRuOTNRU0FrcldYSGRlRTZ2MnlES3dKaktON2RwM2VMUkx5Z0ptbHVfQzFsRGY5cXFnVldoa0ExanE2NEl3cFlBclpLa2ZrQjB4Y1pYM0JRTVhuZzdDM0MwaUYwV1V2ZDhmbHl5ODBSTGc?oc=5",
-     "ts": "2026-12-02T07:01:00Z",
-     "summary": ""
-    },
-    {
-     "id": "728b3599c670",
-     "src": "gnews_ru",
-     "src_name": "Google News RU",
-     "outlet": "iXBT.games",
-     "group": "media_ru",
-     "weight": 45,
-     "alert": true,
-     "title": "Игрок совершил невозможное в GTA VI: прошёл всю кампанию без убийств",
-     "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPWXAyRVljMVRSU1BGeTdsNVVwaVBGY1BFcnBoN2c1WEVtUlY1cWVYZWdDcWp6SUxhNkVkUTZMbUY5Z0VUTnRuOTNRU0FrcldYSGRlRTZ2MnlES3dKaktON2RwM2VMUkx5Z0ptbHVfQzFsRGY5cXFnVldoa0ExanE2NEl3cFlBclpLa2ZrQjB4Y1pYM0JRTVhuZzdDM0MwaUYwV1V2ZDhmbHl5ODBSTGfSAbMBQVVfeXFMTTU1aDJaR1gySVQtbC1GdGk5N3ZOYTFkMnA5OU5HZ1Q2U2RFNzV3emFvVE9iMHFIY1MzejhOZW0tczB0emxvVjBYNWNLVkRzOUZvN3o5WW1qS2xYS09xNDB2aXJhNmo1WlhUOFJZdVFTdlJ2SE1JdGduQ25NcjFNX2RJNnJkS0dLNktXaWkzdklFanJOcGs4U1Y3VHpTWXdzOXRCRjhXdFBqMTVZWFYwcGlGbDg?oc=5",
-     "ts": "2026-12-02T07:01:00Z",
-     "summary": ""
-    }
-   ],
-   "tags": [],
-   "score": 53,
-   "level": "PROBABLE",
-   "alerted": "",
-   "status": "new"
-  },
-  {
-   "id": "72b07438f664",
-   "title": "Сколько миссий в GTA 6: полный список заданий по главам",
-   "first_seen": "2026-12-02T07:40:52Z",
-   "updated": "2026-12-02T07:40:52Z",
-   "items": [
-    {
-     "id": "72b07438f664",
-     "src": "gnews_ru",
-     "src_name": "Google News RU",
-     "outlet": "Plugged In Ru",
-     "group": "media_ru",
-     "weight": 40,
-     "alert": true,
-     "title": "Сколько миссий в GTA 6: полный список заданий по главам",
-     "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOMzFCZ2oyQXNKUFhIaEFHMmdObEUzQldQRDhBMExFam52Y3Exdy1pYlZnMFpwaUVjd2VHdWdfOE44Z0hFVjlPU3JGYUw2ajlIR1YtMUUzajgtREh2RE50RUFBRFVVR0E1YnAzcllyVWQxMkJzV0dBS2VWUTRTRUlpYmMxQWYwVUhObFJNbFlfVQ?oc=5",
-     "ts": "2026-12-02T07:30:00Z",
-     "summary": ""
-    }
-   ],
-   "tags": [],
-   "score": 40,
-   "level": "PROBABLE",
-   "alerted": "",
-   "status": "new"
   }
  ],
  "meta": {
   "started": "2026-10-14T06:27:48Z",
-  "last_run": "2026-12-09T07:31:03Z",
+  "last_run": "2026-12-09T07:40:55Z",
   "last_log": [
    "rockstar_site: 0/2",
    "gnews_en: 98/100",
@@ -91780,7 +91797,7 @@
    "rockstarintel: 4/10",
    "gtaboom: 22/30",
    "⚠️ reddit: HTTP Error 404: Not Found",
-   "tg_gtavistar: 10/17",
+   "tg_gtavistar: 12/17",
    "tg_gta6deluxe: 9/9",
    "tg_gta6_m: 2/3",
    "tg_gta6newsdaily: 0/17"
