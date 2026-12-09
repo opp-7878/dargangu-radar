@@ -2,9 +2,9 @@
  "stories": [
   {
    "id": "a1b7d512795a",
-   "title": "GTA 6 Is Already Winning Game of the Year Awards Before The Game Awards",
+   "title": "GTA 6 Is Already Winning Game of the Year Honors Ahead of The Game Awards",
    "first_seen": "2026-12-09T17:50:47Z",
-   "updated": "2026-12-09T17:50:47Z",
+   "updated": "2026-12-09T18:01:09Z",
    "items": [
     {
      "id": "a1b7d512795a",
@@ -18,19 +18,43 @@
      "url": "https://www.gtaboom.com/gta-6-is-already-winning-game-of-the-year-awards-before-the-game-awards-1c09",
      "ts": "2026-12-09T17:46:28Z",
      "summary": "Grand Theft Auto VI launched on BAFTA’s eligibility deadline and now leads the 2027 BAFTA Games Awards longlist with 12 entries."
+    },
+    {
+     "id": "aaae1bac5728",
+     "src": "gnews_en",
+     "src_name": "Google News EN",
+     "outlet": "GTA BOOM",
+     "group": "media",
+     "weight": 50,
+     "alert": true,
+     "title": "GTA 6 Is Already Winning Game of the Year Honors Ahead of The Game Awards",
+     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOUDRwTG5nT0NzdklnR0Y3V3d1aTY2NmVYdjg5QmdQd0xjbzQ1VUNQaWYxZ3dlQlFncGVub1ByTjkzZFl4YTBZbGRLNDZ5bWFDeUh0N1FObEs0cEVYUnFXYndEMmZlRnZtcl8zTExqQ2diSEVXTHVCV3Uzc25yTU9GaXBUZEpmdWtxZ2kxeFNNYWJNd1hQU05TSnQ5Yk5PQTl5Y2c?oc=5",
+     "ts": "2026-12-09T17:46:29Z",
+     "summary": ""
     }
    ],
    "tags": [],
-   "score": 45,
+   "score": 58,
    "level": "PROBABLE",
-   "alerted": "",
-   "status": "new"
+   "alerted": "yellow",
+   "status": "new",
+   "ai": {
+    "title_ru": "GTA 6 уже рвёт BAFTA: 12 номинаций до The Game Awards",
+    "summary": "По данным GTA Boom, GTA 6 вошла в лонг-лист BAFTA Games Awards 2027 с 12 номинациями. Игра попала в список, так как вышла до дедлайна BAFTA, и уже лидирует по числу номинаций перед The Game Awards.",
+    "idea": "Короткий ролик-«гонка» номинаций: BAFTA vs The Game Awards. Зрителю интересно, возьмёт ли GTA 6 главный приз и где это случится.",
+    "hook": "GTA 6 ещё не вышла на ПК, но уже рвёт BAFTA — 12 номинаций!",
+    "stars": 4,
+    "scale": 5,
+    "model": "GigaChat-3-Ultra",
+    "at": "2026-12-09T18:01:12Z"
+   },
+   "msg_id": 3282
   },
   {
    "id": "c5b06c747e21",
    "title": "AI-powered GTA VI clones underscore the urgency of Rockstar’s Q1 2027 PC release plans",
    "first_seen": "2026-12-09T07:01:08Z",
-   "updated": "2026-12-09T17:40:53Z",
+   "updated": "2026-12-09T18:01:09Z",
    "items": [
     {
      "id": "c5b06c747e21",
@@ -265,6 +289,32 @@
      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPQlpNLWlBeENLOUVMMkx4NlplaUpkMlE5YXMzcXpCRGdES1JTUlV6ckhzLVJONlg4MTNuWDBQUW5YUHBUcUdkTVpobkxNaVVuZEs5elBDNi02ZDBpbkFaZmNMZkl4WFlaZkVJRnlhRzYtU29DUUtNbHBaZGViMUtwek1MbWIwSml0cjJYOTduU3lEb2tjZTEwc3l1Z0J3cUhhQTM0TjBDY190bFVL?oc=5",
      "ts": "2026-12-09T17:33:47Z",
      "summary": ""
+    },
+    {
+     "id": "373a18cc1410",
+     "src": "gnews_en",
+     "src_name": "Google News EN",
+     "outlet": "GTA BOOM",
+     "group": "media",
+     "weight": 50,
+     "alert": true,
+     "title": "Those Rockstar Steam Entries Everyone Is Sharing Are for GTA 4",
+     "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOUzN3d2l1UW5ESVVzdkxUd1dhYlN3WUpLMGgtUFhCMGZBd1VxQjhWcEF5QjRRVmNKUjY2d0piU1dkdnFhYjlWOUNSVm9wSE1VQmFjYklLdGZKS0xmN3Y1b0tpalZSWEw2T0otYzNtekpLdXczaWVEZ2dHUFlBWXoteWotYmZKWl9BTDIwZGM0MkdRbjROOWVxeGZyck9rRWhEamgyX1djQVY?oc=5",
+     "ts": "2026-12-09T16:47:10Z",
+     "summary": ""
+    },
+    {
+     "id": "17807ee1c145",
+     "src": "gnews_ru",
+     "src_name": "Google News RU",
+     "outlet": "iXBT.games",
+     "group": "media_ru",
+     "weight": 45,
+     "alert": true,
+     "title": "Rockstar broke Red Dead Redemption 2 and GTA V on PC again — players are unhappy with the updates",
+     "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQbWpna2E5QXp2NktkM2FEOXNqcTJMd1p3dVRVREljM0VkMTUtOHdsX1B5UGxMbGluci1xVVJjWjZQTEVjQlBYb2E3WkFFcU91STBTNzMtb2N3MlVyQ3lTOUhsWGpES0VReTZKbmFzTUVIZDh1SkthMDU3dlYzQlpoNUQ0eXhQUk5KanRjTzAxWUJsd1NZc2RzREx3ZEJNQXVROEh5ZzFEejkySTZfWWVRX19xTjZwNG14SmxESWZmaVdBQmlLX2xjTWFtUmZramxFbmViONIB2gFBVV95cUxQNUxaWEFXU193S1pHTEZ3LTZHN1NOWGhKdGU5ckN3dldEYTRvWjF3Rkw5ZC1iY0dBOTQxb0pENzF6VVctbU1oRjY2SUZ0a3hJejBWM2FiVHpwMU5LdGdrUU5RbVZHTEliS0dlNTFLeWlMZ0dfcUtTVVc4eko0dGZCWlNqOFFmTjdLRnZxaVBqdWZTNjl5QUk0MTVya0QzaWNwOFUzbGRqMFA4b2V2by0tMl9pZWlFSFI3alpMMXRKSVN4aUtVak00WnhsclFWSUVFX1ZCX1dmQzVZUQ?oc=5",
+     "ts": "2026-12-09T17:31:00Z",
+     "summary": ""
     }
    ],
    "tags": [
@@ -277,414 +327,10 @@
    "status": "new"
   },
   {
-   "id": "2f411e032f73",
-   "title": "GTA 6 лидирует по числу номинаций в лонг-листе BAFTA Games Awards — премия говорит «ок» играм с ИИ",
-   "first_seen": "2026-12-09T07:20:46Z",
-   "updated": "2026-12-09T17:40:53Z",
-   "items": [
-    {
-     "id": "2f411e032f73",
-     "src": "gnews_ru",
-     "src_name": "Google News RU",
-     "outlet": "Игромания",
-     "group": "media_ru",
-     "weight": 50,
-     "alert": true,
-     "title": "GTA 6 лидирует по числу номинаций в лонг-листе BAFTA Games Awards — премия говорит «ок» играм с ИИ",
-     "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOV0RSazN2c0pMQVRDdmYwZHpSdTA4cUFYRmI5b2ZWQ3dWc214RU9IQXZWSTJiVGM1S1VQZU4zWWNmYTUyVWpTYlNTbDFvMUY1QWRLaHVlYnFDRXZYZERneUNrS3RTWUduLUZZQlh2M2hoM1JRR0NGcmp2MnhGVGR2dXRKRU9TaHhpcWdBSDM4S0xWRXZ4SzRXVVJSbW5SLVJITDh5bmFIcEhidFhGNmR3Nm1NVjh6bUNRQzdaeVBORXU3ZmtfRGt6RnZvbVB0dDBh?oc=5",
-     "ts": "2026-12-09T07:11:00Z",
-     "summary": ""
-    },
-    {
-     "id": "722f81312ca5",
-     "src": "gnews_ru",
-     "src_name": "Google News RU",
-     "outlet": "sport-express.net",
-     "group": "media_ru",
-     "weight": 40,
-     "alert": true,
-     "title": "GTA 6 лидирует по числу номинаций в лонг-листе BAFTA Games Awards 2027. Спорт-Экспресс",
-     "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNcEZVd05rbmp3QjdwU2J2VGg2TWxNb2xHNEtoV2tfaC15SmxDTUd2OWJYZmdVNTZfZlA3SEgxSUUxV3FkRWYyZnlfb28tLUpJN3E3MnBqYzJ1R0FsODJwSTNER0FGbnNMS2U4ak16SXdfaTY4eV8ydXRuZm52aF9sRXNvaDh5QzZXRHhVNHJ5WXpqVU5LUTh2Ykk1UEo2SUNBUUtweEhRcGlEOFJncDJZSGtwWV85Z3ZobkRWblNaVk5RclNuNmJuY2xhWTZVNW1xUGJN?oc=5",
-     "ts": "2026-12-09T16:00:02Z",
-     "summary": ""
-    }
-   ],
-   "tags": [],
-   "score": 58,
-   "level": "PROBABLE",
-   "alerted": "late",
-   "status": "new"
-  },
-  {
-   "id": "ebeb08fe5154",
-   "title": "В Ираке ввели запрет на распространение GTA VI",
-   "first_seen": "2026-12-09T17:40:53Z",
-   "updated": "2026-12-09T17:40:53Z",
-   "items": [
-    {
-     "id": "ebeb08fe5154",
-     "src": "gnews_ru",
-     "src_name": "Google News RU",
-     "outlet": "TRT на русском",
-     "group": "media_ru",
-     "weight": 40,
-     "alert": true,
-     "title": "В Ираке ввели запрет на распространение GTA VI",
-     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFAzQUhPeUpZWTltVXBCZkF2eEp2dzIzUWxCZ09VUmJsYlZyQXZCNEQ2N1dRM0xkWGdOdGFmR3hkZWlNcnA5VWVDS1FFSDhXTTdNSjAxQ3l4WUVUMTg?oc=5",
-     "ts": "2026-12-09T13:20:18Z",
-     "summary": ""
-    }
-   ],
-   "tags": [],
-   "score": 40,
-   "level": "PROBABLE",
-   "alerted": "",
-   "status": "new"
-  },
-  {
-   "id": "5df2208771cc",
-   "title": "GTA 6 Has a New Money Glitch Following the December 8 Patch",
-   "first_seen": "2026-12-09T17:40:53Z",
-   "updated": "2026-12-09T17:40:53Z",
-   "items": [
-    {
-     "id": "5df2208771cc",
-     "src": "gnews_en",
-     "src_name": "Google News EN",
-     "outlet": "OpenCritic",
-     "group": "media",
-     "weight": 50,
-     "alert": true,
-     "title": "GTA 6 Has a New Money Glitch Following the December 8 Patch",
-     "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPeHFsbURqTHJhUFNsMFRHQ0pkOVhHX3Z1c04wRGVFbjRTTUdDVFlzUUVXcjMtQnVvaWw4b0lWVkkwZDVVSDlyelUta3BXYnpoSTFFT19BbWRJelkxOWhtMlV6aTlhWkhUR05SY014czV0NDdleXJpSzBZelFtNDZkdjkzWG9GTllRaWtOUkVUZFZGTVNNRVlHUA?oc=5",
-     "ts": "2026-12-09T16:42:32Z",
-     "summary": ""
-    }
-   ],
-   "tags": [],
-   "score": 50,
-   "level": "PROBABLE",
-   "alerted": "",
-   "status": "new"
-  },
-  {
-   "id": "3a61253abb42",
-   "title": "3 of the Craziest Easter Eggs in GTA 6 You Probably Haven’t Found Yet",
-   "first_seen": "2026-12-09T17:40:53Z",
-   "updated": "2026-12-09T17:40:53Z",
-   "items": [
-    {
-     "id": "3a61253abb42",
-     "src": "gnews_en",
-     "src_name": "Google News EN",
-     "outlet": "VICE",
-     "group": "media",
-     "weight": 50,
-     "alert": true,
-     "title": "3 of the Craziest Easter Eggs in GTA 6 You Probably Haven’t Found Yet",
-     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPeFUyR3Fnc05QdkVzOTBKVl9OZ0tLdzZEMl94eWZnRXdKN3lQTjFGSHFnSGtrdHlKVnpDSEdGSG1EZmJyN2dxaVNzblNZNG1DMGVxbW1PdG1UcUU5UG41WFhDM0lXVHM5NGpfakpEeFppWHlsWGpGS2NJYzBGeVEtTFR0azNic21JVy02Q203YUFLeXUtdG5tQVdmaDJZdTlxMGlZ?oc=5",
-     "ts": "2026-12-09T17:29:00Z",
-     "summary": ""
-    }
-   ],
-   "tags": [],
-   "score": 50,
-   "level": "PROBABLE",
-   "alerted": "",
-   "status": "new"
-  },
-  {
-   "id": "0a0de0340259",
-   "title": "Собрали для вас 9 легендарных животных — при охоте за них дадут 250.000 долларов сохраняйте и фармите бабки 😀 Подписаться | Наш чат 😀",
-   "first_seen": "2026-12-09T17:40:53Z",
-   "updated": "2026-12-09T17:40:53Z",
-   "items": [
-    {
-     "id": "0a0de0340259",
-     "src": "tg_gta6deluxe",
-     "src_name": "TG @gta6deluxe",
-     "outlet": "",
-     "group": "telegram_ru",
-     "weight": 55,
-     "alert": true,
-     "title": "Собрали для вас 9 легендарных животных — при охоте за них дадут 250.000 долларов сохраняйте и фармите бабки 😀 Подписаться | Наш чат 😀",
-     "url": "https://t.me/gta6deluxe/2712",
-     "ts": "2026-12-09T17:32:03Z",
-     "summary": "⚡️ Собрали для вас 9 легендарных животных — при охоте за них дадут 250.000 долларов сохраняйте и фармите бабки 😀 Подписаться | Наш чат 😀"
-    }
-   ],
-   "tags": [],
-   "score": 55,
-   "level": "PROBABLE",
-   "alerted": "yellow",
-   "status": "new",
-   "ai": {
-    "title_ru": "9 легендарных животных в GTA 6: награда 250 000$",
-    "summary": "По данным TG @gta6deluxe, в GTA 6 за охоту на 9 легендарных животных дадут 250 000 долларов. Источник предлагает сохранить список и фармить деньги.",
-    "idea": "Короткий гайд: где искать 9 легендарных животных и сколько платят за каждого. Зрителю важно быстро узнать места и забрать 250 000$.",
-    "hook": "9 легендарных животных в GTA 6 — и 250 000 долларов за них.",
-    "stars": 3,
-    "scale": 5,
-    "model": "GigaChat-3-Ultra",
-    "at": "2026-12-09T17:40:59Z"
-   },
-   "msg_id": 3281
-  },
-  {
-   "id": "34977f167bdf",
-   "title": "GTA 6 The End of the Road walkthrough",
-   "first_seen": "2026-12-09T17:40:53Z",
-   "updated": "2026-12-09T17:40:53Z",
-   "items": [
-    {
-     "id": "34977f167bdf",
-     "src": "gnews_en",
-     "src_name": "Google News EN",
-     "outlet": "Video Games Chronicle",
-     "group": "media",
-     "weight": 70,
-     "alert": true,
-     "title": "GTA 6 The End of the Road walkthrough",
-     "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNUXN4eUl3SnJ3c3VWYkRScXV6bEgwZk1uREVGSUNHOGh4UGV3QzZnVTg2Njlwc0NGVjJZbnp2Sjhuc2lSTzJyUXdrTmR0TkZpYnBScjhUVmhiUElCSzhNVS15X21CSHQtdngybURJdTVteUNLeTlOd2dYdllEdzlIRzBBT0psd0k?oc=5",
-     "ts": "2026-12-09T17:32:07Z",
-     "summary": ""
-    },
-    {
-     "id": "732b91a489bc",
-     "src": "vgc",
-     "src_name": "VGC",
-     "outlet": "",
-     "group": "media",
-     "weight": 70,
-     "alert": true,
-     "title": "GTA 6 The End of the Road walkthrough",
-     "url": "https://www.videogameschronicle.com/guide/gta-6-the-end-of-the-road-walkthrough/",
-     "ts": "2026-12-09T17:32:07Z",
-     "summary": "Here's how to complete the final mission in GTA 6"
-    }
-   ],
-   "tags": [],
-   "score": 78,
-   "level": "PROBABLE",
-   "alerted": "yellow",
-   "status": "new",
-   "ai": {
-    "title_ru": "Прохождение финала GTA 6: миссия The End of the Road",
-    "summary": "Video Games Chronicle опубликовала руководство по прохождению финальной миссии The End of the Road в GTA 6. В материале пошагово объясняют, как завершить задание.",
-    "idea": "Короткий разбор финала The End of the Road с ключевыми решениями и результатом. Зрителю важно понять, как пройти финал без спойлеров лишнего.",
-    "hook": "Финал GTA 6 застрял? Показываю, как пройти The End of the Road.",
-    "stars": 4,
-    "scale": 5,
-    "model": "GigaChat-3-Ultra",
-    "at": "2026-12-09T17:40:57Z"
-   },
-   "msg_id": 3280
-  },
-  {
-   "id": "b682dd64253f",
-   "title": "Carly Rae Jepsen and GTA 6 Could Save Someone's Life, According to the British Heart Foundation",
-   "first_seen": "2026-12-09T17:31:01Z",
-   "updated": "2026-12-09T17:31:01Z",
-   "items": [
-    {
-     "id": "b682dd64253f",
-     "src": "gnews_en",
-     "src_name": "Google News EN",
-     "outlet": "IGN",
-     "group": "media",
-     "weight": 70,
-     "alert": true,
-     "title": "Carly Rae Jepsen and GTA 6 Could Save Someone's Life, According to the British Heart Foundation",
-     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9Vb0Q2VC1CMzJ1dE9KcnhGT3dXQU5LYkJhcFZGaWtfREg3bHdLMHByV2d4aFdJYXU3LXU1eGU2OG50Y0E0bVhGMzNNYVJ0dklsUjNsLVBpamI2cVkybGtTNEpEZWFZZXdZVXJYZTVGeVpHemRfdkE?oc=5",
-     "ts": "2026-12-09T15:46:21Z",
-     "summary": ""
-    }
-   ],
-   "tags": [],
-   "score": 70,
-   "level": "PROBABLE",
-   "alerted": "yellow",
-   "status": "new",
-   "ai": {
-    "title_ru": "❗️ Британский фонд: GTA 6 и Карли Рэй могут спасти жизнь",
-    "summary": "Британский фонд сердца заявил, что выход GTA 6 и песня Карли Рэй Джепсен могут помочь спасти чью-то жизнь. Об этом пишет IGN. Фонд связывает внимание к релизу игры с кампанией по здоровью.",
-    "idea": "Короткий ролик о том, как хайп вокруг GTA 6 помогает фонду привлечь внимание к здоровью. Зрителю интересно, потому что игра буквально может спасти жизнь.",
-    "hook": "GTA 6 и Карли Рэй Джепсен могут спасти чью-то жизнь — вот как.",
-    "stars": 3,
-    "scale": 5,
-    "model": "GigaChat-3-Ultra",
-    "at": "2026-12-09T17:31:04Z"
-   },
-   "msg_id": 3278
-  },
-  {
-   "id": "85d1fb1e4795",
-   "title": "GTA 6 Fans Should Keep an Eye on December 10",
-   "first_seen": "2026-12-09T17:31:01Z",
-   "updated": "2026-12-09T17:31:01Z",
-   "items": [
-    {
-     "id": "85d1fb1e4795",
-     "src": "gnews_en",
-     "src_name": "Google News EN",
-     "outlet": "IMDb",
-     "group": "media",
-     "weight": 50,
-     "alert": true,
-     "title": "GTA 6 Fans Should Keep an Eye on December 10",
-     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE51clBHMV9TOVRrYnlTbEdXcG9Ram1VSkJZaWQzOGdVRG5JYlFBWlpfRDRncy1GZWxzYmplRW05bzlmdWdkOVlzaUxiYWxUVHJES1JLMk0tTEJ5NWVZbEJXMw?oc=5",
-     "ts": "2026-12-09T15:59:01Z",
-     "summary": ""
-    }
-   ],
-   "tags": [],
-   "score": 50,
-   "level": "PROBABLE",
-   "alerted": "",
-   "status": "new"
-  },
-  {
-   "id": "83f4edab46c5",
-   "title": "GTA VI Gets Its First Nationwide Ban Over “Harmful Content”",
-   "first_seen": "2026-12-09T17:31:01Z",
-   "updated": "2026-12-09T17:31:01Z",
-   "items": [
-    {
-     "id": "83f4edab46c5",
-     "src": "rockstarintel",
-     "src_name": "Rockstar INTEL",
-     "outlet": "",
-     "group": "fansite",
-     "weight": 55,
-     "alert": true,
-     "title": "GTA VI Gets Its First Nationwide Ban Over “Harmful Content”",
-     "url": "https://rockstarintel.com/gta-vi-gets-its-first-nationwide-ban-over-harmful-content/",
-     "ts": "2026-12-09T17:29:57Z",
-     "summary": "The first ban for GTA VI has taken place. Despite having a worldwide launch last month and receiving critical acclaim, not everyone is pleased with it. In a new report from Reuters, Iraq’s Communications and Media Commission have decided that the game will not be put on sale within the country. The state news agency [...] The post GTA VI Gets Its First Nationwide Ban Over “Harmful Content” appeared first on RockstarINTEL ."
-    }
-   ],
-   "tags": [],
-   "score": 55,
-   "level": "PROBABLE",
-   "alerted": "yellow",
-   "status": "new",
-   "ai": {
-    "title_ru": "❗️GTA 6 запретили в целой стране из-за «вредного контента»",
-    "summary": "Ирак запретил продажу GTA 6 на своей территории из-за «вредного контента», сообщает Reuters. Это первый национальный запрет после мирового релиза игры в прошлом месяце.",
-    "idea": "Карта мира с красным крестом на Ираке и быстрый показ спорных сцен из GTA 6. Зрителю интересно, какие страны могут последовать примеру.",
-    "hook": "Первую страну уже закрыли для GTA 6 — и это не шутка.",
-    "stars": 4,
-    "scale": 5,
-    "model": "GigaChat-3-Ultra",
-    "at": "2026-12-09T17:31:07Z"
-   },
-   "msg_id": 3279
-  },
-  {
-   "id": "7a86e511653a",
-   "title": "'GTA 6' Update 930.087.001: Everything that was fixed on Dec. 8",
-   "first_seen": "2026-12-09T17:10:50Z",
-   "updated": "2026-12-09T17:20:48Z",
-   "items": [
-    {
-     "id": "7a86e511653a",
-     "src": "gnews_en",
-     "src_name": "Google News EN",
-     "outlet": "Mashable",
-     "group": "media",
-     "weight": 50,
-     "alert": true,
-     "title": "'GTA 6' Update 930.087.001: Everything that was fixed on Dec. 8",
-     "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5PVWNmU1VGZl9lTEplVDNCM0RhRlJBTWEyREFOSWFTa3NFaWFCNDFlcXpHNlBxWEk1REpTQ29nNF9VVHdaUThXOEFsNjdoU0RKNjE3LS0wbi10eGc3Z1hNN1NsTUNqVUNHMlBQNWh6SDFBZnRDcFJoaDVKSQ?oc=5",
-     "ts": "2026-12-09T16:52:28Z",
-     "summary": ""
-    },
-    {
-     "id": "144445639390",
-     "src": "gnews_en",
-     "src_name": "Google News EN",
-     "outlet": "Mashable SEA",
-     "group": "media",
-     "weight": 50,
-     "alert": true,
-     "title": "'GTA 6' Update 930.087.001: Everything that was fixed on Dec. 8",
-     "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNMHd3VnB2OVVjLXYyOWR6bEpLdDIxWG02SmlGZTVPUll2cXFHbDZpa2dYTGRzNk9VSUNickZ5UzVyY0h0YTZTY0lVYUU2SUhsN1p3dDNLVkJCR3NjeEg5VWEyNmJVN2JwdWRPTEk4QmxCNjhkZUZRSUpUTVd4dE1VTWo1ZVVJeXlXQS1nd3FCZWlPTHJPZmMwMg?oc=5",
-     "ts": "2026-12-09T16:32:23Z",
-     "summary": ""
-    }
-   ],
-   "tags": [],
-   "score": 58,
-   "level": "PROBABLE",
-   "alerted": "yellow",
-   "status": "new",
-   "ai": {
-    "title_ru": "Патч 930.087.001 для GTA 6: что исправили 8 декабря",
-    "summary": "8 декабря вышел патч 930.087.001 для GTA 6. Mashable и Mashable SEA опубликовали списки исправлений обновления.",
-    "idea": "Короткий обзор патча с таймерами: что починили и стало ли лучше. Зрителю важно понять, стоит ли качать и как это влияет на игру.",
-    "hook": "Патч 930.087.001 для GTA 6 вышел вчера — что реально починили?",
-    "stars": 3,
-    "scale": 5,
-    "model": "GigaChat-3-Ultra",
-    "at": "2026-12-09T17:20:52Z"
-   },
-   "msg_id": 3276
-  },
-  {
-   "id": "ee441110b2c4",
-   "title": "'GTA 6' has a deeply disturbing chapter 2 mission hidden in plain sight",
-   "first_seen": "2026-12-09T17:10:50Z",
-   "updated": "2026-12-09T17:20:48Z",
-   "items": [
-    {
-     "id": "ee441110b2c4",
-     "src": "gnews_en",
-     "src_name": "Google News EN",
-     "outlet": "Mashable",
-     "group": "media",
-     "weight": 50,
-     "alert": true,
-     "title": "'GTA 6' has a deeply disturbing chapter 2 mission hidden in plain sight",
-     "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxONFBzMG9rNnhSd2g5cjNfTmdUMWE3Njh1MnJSVUpQRUVDOUs3UXEyVWhkUjBFVTU3YXlmbGJyR1RwRUtfaGw4ejhtZFhuakUtd1FlMHRRN1J2U3NUQ0o3WkloTmRURjFSRE13cnY5QVRxM3ZEbXhkZ0l3RXpKSm0yTkVQaG1yR1A1Wnc2Ty1oejRpbmZWOWtz?oc=5",
-     "ts": "2026-12-09T16:58:20Z",
-     "summary": ""
-    },
-    {
-     "id": "a3e79e081984",
-     "src": "gnews_en",
-     "src_name": "Google News EN",
-     "outlet": "Mashable SEA",
-     "group": "media",
-     "weight": 50,
-     "alert": true,
-     "title": "'GTA 6' has a deeply disturbing chapter 2 mission hidden in plain sight",
-     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQd2FueXZwbjVOczJ4bVU2aFdtUGxKaDRPOEtqNzR0YWhjc2VucVRpSlFOdlBVSGxPbEw1LWpLRkNIek5wME9jd1c2VmJsNzdKeHlmYmtPcmlwMXBaX2hpLVpncnRTTVJ4UlBGOUZuN2NSa3RLamE2YkdaU28wNjBOTTY0SjhkcW84UDJGZHFOdU4xVnFBdVhHS3Q0ZDVpR0hTY0s1OFRMcE5CQQ?oc=5",
-     "ts": "2026-12-09T16:37:16Z",
-     "summary": ""
-    }
-   ],
-   "tags": [],
-   "score": 58,
-   "level": "PROBABLE",
-   "alerted": "yellow",
-   "status": "new",
-   "ai": {
-    "title_ru": "В GTA 6 нашли жуткую миссию 2 главы, спрятанную на виду",
-    "summary": "По данным Mashable, в GTA 6 есть глубоко тревожная миссия второй главы, спрятанная на виду. Об этом пишет Mashable и Mashable SEA, отмечая, что сцена легко пропустить при обычном прохождении.",
-    "idea": "Короткий разбор скрытой миссии 2 главы: где её найти и почему она шокирует. Зрителю интересно из-за редкой детали сюжета и эффекта неожиданности.",
-    "hook": "Пропустили миссию 2 главы в GTA 6? Вот почему её называют жуткой.",
-    "stars": 3,
-    "scale": 5,
-    "model": "GigaChat-3-Ultra",
-    "at": "2026-12-09T17:20:56Z"
-   },
-   "msg_id": 3277
-  },
-  {
    "id": "e6e28f9fc8be",
    "title": "GTA 6 Now Playable Without a Console Via Samsung Smart TVs and Xbox Cloud Gaming",
    "first_seen": "2026-12-08T18:20:47Z",
-   "updated": "2026-12-09T17:20:48Z",
+   "updated": "2026-12-09T18:01:09Z",
    "items": [
     {
      "id": "e6e28f9fc8be",
@@ -1491,6 +1137,19 @@
      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQemxVRjlQWHlMVnV1Y2lxWUJ2N1hBTkg4aW14Y1lVTG5MWk14QnBjNV8wOFZaRTYxblNyYnd2R0I1VVRXNTJKNnp6N0V1RmpzTDJDeHB4MU5vaXFYQzZtZHEzUVRDcFZXQ01SSnh6RnNsV09IVEJaWmhoNkhwTXNya3JlM3JsamZDcndFSjEyVWV5R1Yta1dUTjNaZjbSAaIBQVVfeXFMTkZRT01vVXFraEZ3cHVuWjA0T1FrQldGVGkwMWVKTHJHcFp1TmN4VXpfdVlNaDY0bTM3dzEtRFcwUXV1WVRhTlhzSGU5ZnpKaDc1N2Y1bUlXZ3RNdFI3VW1kdWE0a2REZ3BsN1phU0JiaFZKc3FZUHRfQzh3Vjh3M2JKMGRzZTFjUWVNSkhlMm1mcWhFVkJPWUxPajJhVVRKNEd3?oc=5",
      "ts": "2026-12-09T12:52:24Z",
      "summary": ""
+    },
+    {
+     "id": "6055da459338",
+     "src": "gnews_en",
+     "src_name": "Google News EN",
+     "outlet": "GSMArena.com",
+     "group": "media",
+     "weight": 50,
+     "alert": true,
+     "title": "GTA VI comes to Samsung Smart TVs via Xbox Cloud Gaming - GSMArena.com news",
+     "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPVU9EOU40OFZEYlFEb0RtcUFlSG5GQTBCTWhaeHhJdFFrd3Z6YU1nRk9WMGlCa0g3azZrSnYtY2V0NVFOTUtlUjAyMEFrdWwyR0hiVjdlZVFCVEJYbjktZUZfSmlremQxc2lvMl9wSUEyNG8yRjB6cEIwRnR5cVJzVzZrc1l4MDcxNTZuWVp4NjBLX01ZcGE5cUVaSdIBlwFBVV95cUxOUXU5aEFoeDdVeUlJeEo1TjZKaXZxbGlGQl8tcTlQOHFaTUJqaHU0ZEJmT2IyR2hxOWlGS3pxbk9NUVZNaERBUmdYLVJhSVk3Y3k4S04tcExXVnJrNGE1NVlvN0QxRkVDTGwwZzNVZUw3d19Db2tiTmM5U2VSZkdEcDNrdmVTYjRxOVpWLUpTWnhoRm5qeHhF?oc=5",
+     "ts": "2026-12-09T17:49:02Z",
+     "summary": ""
     }
    ],
    "tags": [
@@ -1513,6 +1172,921 @@
    },
    "msg_id": 3218,
    "upgraded": true
+  },
+  {
+   "id": "7a057f24f5e8",
+   "title": "How to Find and Complete the Saw Easter Egg in GTA 6—Location, Tips, and More",
+   "first_seen": "2026-12-09T01:20:48Z",
+   "updated": "2026-12-09T18:01:09Z",
+   "items": [
+    {
+     "id": "7a057f24f5e8",
+     "src": "gnews_en",
+     "src_name": "Google News EN",
+     "outlet": "Insider Gaming",
+     "group": "media",
+     "weight": 65,
+     "alert": true,
+     "title": "How to Find and Complete the Saw Easter Egg in GTA 6—Location, Tips, and More",
+     "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9nVlpBQ0tqck9fcXZ4SWhwMXhvYXBJek9fcWpTa1Z2NnNoRnJFVUpaSkt5Vkc3eExQeWJrT1pIT1FFN0lrbzNhYTFtcm9GUEV5dXZTTHFTeE5LTlA4?oc=5",
+     "ts": "2026-12-09T01:17:14Z",
+     "summary": ""
+    },
+    {
+     "id": "bab0412de7e2",
+     "src": "insider_gaming",
+     "src_name": "Insider Gaming (Tom Henderson)",
+     "outlet": "",
+     "group": "insider",
+     "weight": 65,
+     "alert": true,
+     "title": "How to Find and Complete the Saw Easter Egg in GTA 6—Location, Tips, and More",
+     "url": "https://insider-gaming.com/gta-6-saw-easter-egg/",
+     "ts": "2026-12-09T01:17:14Z",
+     "summary": "GTA 6 has a Saw easter egg and this guide not only explains how you to find it but also how to complete it. The post How to Find and Complete the Saw Easter Egg in GTA 6—Location, Tips, and More appeared first on Insider Gaming ."
+    },
+    {
+     "id": "049f5e0c7d04",
+     "src": "gnews_en",
+     "src_name": "Google News EN",
+     "outlet": "Insider Gaming",
+     "group": "media",
+     "weight": 65,
+     "alert": true,
+     "title": "How to Find and Throw the Easter Egg in GTA 6",
+     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5BbFdrd3VGUVpkVnZacEhrcTZXYVFrYUN5NFZBZTZ2eVMyV01WYjZPd0lGazhyZWczaU0xak91eGFCU1MxdGR2bE4zdEN2UXFBNVpXWlVyaWJCX25kcVIw?oc=5",
+     "ts": "2026-12-09T01:41:50Z",
+     "summary": ""
+    },
+    {
+     "id": "01efe449813d",
+     "src": "insider_gaming",
+     "src_name": "Insider Gaming (Tom Henderson)",
+     "outlet": "",
+     "group": "insider",
+     "weight": 65,
+     "alert": true,
+     "title": "How to Find and Throw the Easter Egg in GTA 6",
+     "url": "https://insider-gaming.com/gta-6-easter-egg-throw/",
+     "ts": "2026-12-09T01:41:50Z",
+     "summary": "GTA 6 has an easter egg where you need to find and throw a literal easter egg to trigger a cutscene. Here are more details. The post How to Find and Throw the Easter Egg in GTA 6 appeared first on Insider Gaming ."
+    },
+    {
+     "id": "edb9acccda96",
+     "src": "gnews_en",
+     "src_name": "Google News EN",
+     "outlet": "PlayDayOne",
+     "group": "media",
+     "weight": 50,
+     "alert": true,
+     "title": "GTA 6 Saw Easter Egg: Where to Find and Complete the Jigsaw Challenge",
+     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE02Rk5md0Rtd1I5alZPSmt3QlQwMlNrN2dKRDYyajA4ZG1OM3N5OTlZZDRLWk9jNU5lM0xXQjU0Z2V6akE2alpZb2M4MlVUa0oxTVNwaXF0YmJsQnBKS29BeC1ZSnktOWFCbElFZ0taLXVHTVJRdXc?oc=5",
+     "ts": "2026-12-09T14:16:51Z",
+     "summary": ""
+    },
+    {
+     "id": "d443540c5a3c",
+     "src": "gnews_en",
+     "src_name": "Google News EN",
+     "outlet": "TheGamer",
+     "group": "media",
+     "weight": 50,
+     "alert": true,
+     "title": "GTA 6 Has A Nostalgic Easter Egg For GTA 4 Fans To Find",
+     "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPZ0pJOVNIcEd4eHZUNkRqY0JjaVBzM2RseUNMMWlhYjhsS3Z6dlhaYnpFRzdLaUtYdXlrUlQ4LS16eWtacVJWc1F0bGxWWHBwLTdUak1wcFRITEtPQmZGZkJwOW9EMElGczlsZ1A0dlE4Q3RtblBWdTZJWnp6YkpKSF9NcmlGRmIxRzBqbkJQT28?oc=5",
+     "ts": "2026-12-09T16:47:25Z",
+     "summary": ""
+    }
+   ],
+   "tags": [],
+   "score": 89,
+   "level": "PROBABLE",
+   "alerted": "yellow",
+   "status": "new",
+   "ai_fail": 1,
+   "ai_error": "ValueError: нет полей: title_ru",
+   "ai": {
+    "title_ru": "Пасхалки в GTA 6: «Пила» и бросок яйца — где искать",
+    "summary": "По данным Insider Gaming, в GTA 6 есть две пасхалки: отсылка к «Пиле» с поиском и выполнением, а также скрытое яйцо, которое нужно найти и бросить для кат-сцены. Гайд подготовил Том Хендерсон.",
+    "idea": "Покажем места и шаги за 30 секунд: где искать «Пилу» и как бросить яйцо, чтобы сработала кат-сцена. Зрителю интересно повторить с первого раза.",
+    "hook": "Две пасхалки в GTA 6: «Пила» и яйцо. Показываю, где и как.",
+    "stars": 3,
+    "scale": 5,
+    "model": "GigaChat-3-Ultra",
+    "at": "2026-12-09T01:50:55Z"
+   },
+   "msg_id": 3242
+  },
+  {
+   "id": "cad2b37d6f2d",
+   "title": "Where to find bulletproof cars in GTA 6",
+   "first_seen": "2026-12-08T22:31:05Z",
+   "updated": "2026-12-09T18:01:09Z",
+   "items": [
+    {
+     "id": "cad2b37d6f2d",
+     "src": "gnews_en",
+     "src_name": "Google News EN",
+     "outlet": "Polygon.com",
+     "group": "media",
+     "weight": 50,
+     "alert": true,
+     "title": "Where to find bulletproof cars in GTA 6",
+     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9XakJjRTJkSVlKSlBZaUQ3cWFKb0FWRUtQQk5hcmthSi1JNDJGczIyUTdJUklfQ3dWeTR5TGFBZVhtaVlZMWw3WHlWNTY1TU5BS1JOdzRYT2ZzR2ZLRnRMWHlZckd6T1RQclE?oc=5",
+     "ts": "2026-12-08T22:16:32Z",
+     "summary": ""
+    },
+    {
+     "id": "704e6c49666b",
+     "src": "gnews_en",
+     "src_name": "Google News EN",
+     "outlet": "The Tab",
+     "group": "media",
+     "weight": 50,
+     "alert": true,
+     "title": "There are three bulletproof cars in GTA 6 – here’s what they are and where to find them",
+     "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQaWNVc1h6NnRqMnl3d3BIMmF2eDBwSzctaTJ2azNaOEhjZ2hZcVVSQkU0NW83cVBwdVRmTFY4YXpTYmFHZWJ6YUlEbzJXb3pKRHhHQ0QtUXBLcHk5dUlCZXI1c3o2dlhDVHdrUEg0Znk2TUhRcFVQSzZtT2VkOERxQXlqbXlCRWtWYjltN3dicjNtNnpXWElIZzdXalRKVEU0dkR6d1Z6M21Ua3lCZU9PcnIwZnk?oc=5",
+     "ts": "2026-12-09T15:47:28Z",
+     "summary": ""
+    }
+   ],
+   "tags": [],
+   "score": 58,
+   "level": "PROBABLE",
+   "alerted": "late",
+   "status": "new"
+  },
+  {
+   "id": "fce2d7cd9840",
+   "title": "The best motorcycles and dirt bikes to get in GTA 6, and where to find them",
+   "first_seen": "2026-12-09T18:01:09Z",
+   "updated": "2026-12-09T18:01:09Z",
+   "items": [
+    {
+     "id": "fce2d7cd9840",
+     "src": "gnews_en",
+     "src_name": "Google News EN",
+     "outlet": "The Tab",
+     "group": "media",
+     "weight": 50,
+     "alert": true,
+     "title": "The best motorcycles and dirt bikes to get in GTA 6, and where to find them",
+     "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQVHZIa3k4eXltYmtRZ2wwZ0I0Qk1BNzN5NVIwLUd5VlE2c3llLU1hamt2R0k3WnM3WFJvN3BNOWdXWFVIajd4Y01xWXhweEt2SU04Sk9BQmtuVnhOY3Q4SUdsWU5kRGRUbjJ6bTdUX1dLVEdnT3JHMUI0RmJhYW9CQ0txZXduSHhWcEVqalBsZ2haZVE0eWs0TWs4eEo0SFRhVzZNY3lZWQ?oc=5",
+     "ts": "2026-12-09T12:48:52Z",
+     "summary": ""
+    }
+   ],
+   "tags": [],
+   "score": 50,
+   "level": "PROBABLE",
+   "alerted": "",
+   "status": "new"
+  },
+  {
+   "id": "f6a59f1cceab",
+   "title": "Bank of America flips on Roblox stock after GTA 6 test",
+   "first_seen": "2026-12-09T18:01:09Z",
+   "updated": "2026-12-09T18:01:09Z",
+   "items": [
+    {
+     "id": "f6a59f1cceab",
+     "src": "gnews_en",
+     "src_name": "Google News EN",
+     "outlet": "TheStreet",
+     "group": "media",
+     "weight": 50,
+     "alert": true,
+     "title": "Bank of America flips on Roblox stock after GTA 6 test",
+     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxONzA3TS10YmxXbWVrY2EycjhlenVPcWplRERDdkhqT1FWOWxEckpQNHdUSXZLeVE4WjIzVGx3ellWLXFuOWljZ2llYXhmdF9ldWRRalVUMjJBdnFNOHFUbExjUUVpYXVsTHVYSHM1VWp2T0RVM1JnWTdhNGtwZW1QclptVVowWEhKUzJVOTRIOWJuck91US1pbzA0LWVPdw?oc=5",
+     "ts": "2026-12-09T13:17:00Z",
+     "summary": ""
+    }
+   ],
+   "tags": [],
+   "score": 50,
+   "level": "PROBABLE",
+   "alerted": "",
+   "status": "new"
+  },
+  {
+   "id": "cb79a668bc87",
+   "title": "GTA 6 has a fortune teller who can reveal your biggest secrets, so here’s where to find her",
+   "first_seen": "2026-12-09T18:01:09Z",
+   "updated": "2026-12-09T18:01:09Z",
+   "items": [
+    {
+     "id": "cb79a668bc87",
+     "src": "gnews_en",
+     "src_name": "Google News EN",
+     "outlet": "The Tab",
+     "group": "media",
+     "weight": 50,
+     "alert": true,
+     "title": "GTA 6 has a fortune teller who can reveal your biggest secrets, so here’s where to find her",
+     "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOQmo5TW1pSDZxQ3pVa0NyVU1ZZzBpM29YbkoyUWUxUGF3U0llSXFuUzVoWlZLWU1sOGRKcW5KdmRBOU54WWFheU5naXhMOFBVS0M4Y193ckZoOGNlZlhFMGF2Ui1VTlBxb2tpZklFc05vWDdrWURnU0pLbFloM0t4dEhZRDF2a1M5cW5MVDVWMVgzUXA0cDFGcUN6REdUbkt4YWUxR0QycTAwMDFKTjBjZU4yRkhOSkFtQldN?oc=5",
+     "ts": "2026-12-09T14:53:37Z",
+     "summary": ""
+    }
+   ],
+   "tags": [
+    "анонс"
+   ],
+   "score": 65,
+   "level": "PROBABLE",
+   "alerted": "late",
+   "status": "new"
+  },
+  {
+   "id": "f8361868f804",
+   "title": "How to Find the Invisible Block In GTA 6 & Unlock the Mario & Luigi Hats",
+   "first_seen": "2026-12-09T18:01:09Z",
+   "updated": "2026-12-09T18:01:09Z",
+   "items": [
+    {
+     "id": "f8361868f804",
+     "src": "gnews_en",
+     "src_name": "Google News EN",
+     "outlet": "ComicBook.com",
+     "group": "media",
+     "weight": 50,
+     "alert": true,
+     "title": "How to Find the Invisible Block In GTA 6 & Unlock the Mario & Luigi Hats",
+     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQanRWU1hOQTlYUE51Nk9TUHVnbGw4M1M1bzJlNmRJR3ltbzhlTUlKQkpFMTNMRTd2VGVybGdUdk50M1pHbmc5a3YxQndtcmxRTjVoSzJ6akIxQVg5bGdIVXB3UXJ2YV9oTlBEdldCQUdLNWtPU0h1Z0loOFRMcmhfSGMtWlB0N01Xb1d0ekdrcWpRQVpGZ2txbHA5d3Z1SjBPM1oxYU9Xbi1UZw?oc=5",
+     "ts": "2026-12-09T15:00:00Z",
+     "summary": ""
+    }
+   ],
+   "tags": [],
+   "score": 50,
+   "level": "PROBABLE",
+   "alerted": "",
+   "status": "new"
+  },
+  {
+   "id": "3e8753197823",
+   "title": "Rafi Silver On Playing GTA 6’s Karim, The Secrecy Of The Role, And Embracing Fallout’s Bobby Basement",
+   "first_seen": "2026-12-09T18:01:09Z",
+   "updated": "2026-12-09T18:01:09Z",
+   "items": [
+    {
+     "id": "3e8753197823",
+     "src": "gnews_en",
+     "src_name": "Google News EN",
+     "outlet": "TheGamer",
+     "group": "media",
+     "weight": 50,
+     "alert": true,
+     "title": "Rafi Silver On Playing GTA 6’s Karim, The Secrecy Of The Role, And Embracing Fallout’s Bobby Basement",
+     "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPY3lrbFNwZGxISFQ0NTN4cVotMF9Od0xVNzVSZ0g3QVh3R2JQM29VR0c0NWxmd210blAzUFlWUGZyZ2FKTmd3Y1o2X2Zfc2c2dHZoMkMwMG9aMjQ3cElvWEVhMUV6V1pHZkx4RmlqaEpDTERFZ3NrYWtXXzR5WHp4UjUxb1JWR1Q0WmprZ3lITi1qa0E3ODNOVUJqZWVKVzNzTllCMjdnNVpIWWdJTTZGVV9PaURLMnlhaTF0Yw?oc=5",
+     "ts": "2026-12-09T15:00:19Z",
+     "summary": ""
+    }
+   ],
+   "tags": [],
+   "score": 50,
+   "level": "PROBABLE",
+   "alerted": "",
+   "status": "new"
+  },
+  {
+   "id": "80b8b8575d9c",
+   "title": "What happened on Belpoint Island in GTA 6 and how to solve the creepy mystery",
+   "first_seen": "2026-12-09T18:01:09Z",
+   "updated": "2026-12-09T18:01:09Z",
+   "items": [
+    {
+     "id": "80b8b8575d9c",
+     "src": "gnews_en",
+     "src_name": "Google News EN",
+     "outlet": "The Tab",
+     "group": "media",
+     "weight": 50,
+     "alert": true,
+     "title": "What happened on Belpoint Island in GTA 6 and how to solve the creepy mystery",
+     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQbHZQV01uLWxfX0lDbkM5S2RRWXlpVjh6Y1VJUTNUaVR4VXVyWUk5UkowRUhfVTMyNnl5YkVyU3ppbmROU1ZzemtBeURtY1ZLcDBneFZiLWptZGVFVkZ3dXkwSEZMd1FORko4cEQ5ZS1kZWNhM1ZhbEZMc19yeFFQYW9fU3dyb0dTdGJCa0lBNXNpbE1GcVoyLWthLTRzdExXQWxseDliNWw1XzA?oc=5",
+     "ts": "2026-12-09T15:44:44Z",
+     "summary": ""
+    }
+   ],
+   "tags": [],
+   "score": 50,
+   "level": "PROBABLE",
+   "alerted": "",
+   "status": "new"
+  },
+  {
+   "id": "7c42809709c0",
+   "title": "GTA VI was a social experiment, and some of us failed in increasingly disturbing ways",
+   "first_seen": "2026-12-09T18:01:09Z",
+   "updated": "2026-12-09T18:01:09Z",
+   "items": [
+    {
+     "id": "7c42809709c0",
+     "src": "gnews_en",
+     "src_name": "Google News EN",
+     "outlet": "The Tab",
+     "group": "media",
+     "weight": 50,
+     "alert": true,
+     "title": "GTA VI was a social experiment, and some of us failed in increasingly disturbing ways",
+     "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOUmlXTy1JUUhaaEVtTVhKY3NoYjhmZkh5cWN6RjFPMFJpWG5KbUlFUnBhVXkxd2lObWpKOXdRcTFBR3VyYm40MDI1QTJLbThOdDVHUXF4b1YwSlVBSHdXcWZLa2hsakduSUhOdUt2ZmlfX0xUbUF5dGdFUmVxUFNWQ1JZWml2S1l0Y2tzMmN4bGY0ZzJhS25zQzg2c3hncFVZVFRCQmJhRGpOLVpQeWU4aWZ0WHo?oc=5",
+     "ts": "2026-12-09T15:58:03Z",
+     "summary": ""
+    }
+   ],
+   "tags": [],
+   "score": 50,
+   "level": "PROBABLE",
+   "alerted": "",
+   "status": "new"
+  },
+  {
+   "id": "dcc7459d9479",
+   "title": "GTA 6 Has the NBA Commissioner Rethinking Basketball Broadcasts",
+   "first_seen": "2026-12-09T18:01:09Z",
+   "updated": "2026-12-09T18:01:09Z",
+   "items": [
+    {
+     "id": "dcc7459d9479",
+     "src": "gnews_en",
+     "src_name": "Google News EN",
+     "outlet": "GTA BOOM",
+     "group": "media",
+     "weight": 50,
+     "alert": true,
+     "title": "GTA 6 Has the NBA Commissioner Rethinking Basketball Broadcasts",
+     "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNR1NUYnFKVGZqQkxwN0hlZ3pfOGZTT0NjckRGRVdLX1dZZUZHTnVfdnpBNnJ2ZnFDeVZQdVdaWXJzd2lxUDNzT3ZQMmFRbS16TmRFTms5RmxSYVRRQUJjU1VnTnEteWhWQ1hfdmp2Y2dRLUNwdks5TjN2bE5mZHhoX29CVTllOS1JaGxKU0VyM3E4dnlvV0VaYnVEcjZEYm8?oc=5",
+     "ts": "2026-12-09T16:20:57Z",
+     "summary": ""
+    }
+   ],
+   "tags": [],
+   "score": 50,
+   "level": "PROBABLE",
+   "alerted": "",
+   "status": "new"
+  },
+  {
+   "id": "c34ea44de9f2",
+   "title": "NBA news: How Adam Silver is using GTA 6 as an inspiration to overhaul TV broadcasts",
+   "first_seen": "2026-12-09T18:01:09Z",
+   "updated": "2026-12-09T18:01:09Z",
+   "items": [
+    {
+     "id": "c34ea44de9f2",
+     "src": "gnews_en",
+     "src_name": "Google News EN",
+     "outlet": "ClutchPoints",
+     "group": "media",
+     "weight": 50,
+     "alert": true,
+     "title": "NBA news: How Adam Silver is using GTA 6 as an inspiration to overhaul TV broadcasts",
+     "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQejdLSk5PaGJnTXI4dEd4OTdxRFB4cXFUblIzdkd1THFIaGFlSzhLOE9XT1ZmSF91eEQ3UXVpMVdfbHY1cVBKWVhiRlVUT0lZeGc0OHlzR3lPY1pXUG9zWDBnMDctczVZQnNxUXNEdUFKRWtQbFlRRmQxcF9uQmVwTUlpTHRDUkotLUJSNFNHRDBrZGdXTFZPVm9uRTNSaUJ6UEkzN1M5VWd6WXp2cWlYVGIybXhOYm42T2FCRkpn?oc=5",
+     "ts": "2026-12-09T16:23:52Z",
+     "summary": ""
+    }
+   ],
+   "tags": [],
+   "score": 50,
+   "level": "PROBABLE",
+   "alerted": "",
+   "status": "new"
+  },
+  {
+   "id": "4c5a33e9bf8b",
+   "title": "GTA 6 is dominating pop culture, and now one woman is using that to inspire men to be better partners in the real world: 'We have Lucia at home'",
+   "first_seen": "2026-12-09T18:01:09Z",
+   "updated": "2026-12-09T18:01:09Z",
+   "items": [
+    {
+     "id": "4c5a33e9bf8b",
+     "src": "gnews_en",
+     "src_name": "Google News EN",
+     "outlet": "Operation Sports",
+     "group": "media",
+     "weight": 50,
+     "alert": true,
+     "title": "GTA 6 is dominating pop culture, and now one woman is using that to inspire men to be better partners in the real world: 'We have Lucia at home'",
+     "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxPc3dMSHhjMGlKZEVDOTloUjVXUWFzVW5GbFc3M01iX2dzTTRFS25qUE9xaVp3RkF1OVJudFRaQ1hnRktWTGhvOWxZbnRMenVJb1I2aEJRNjBFUDhRa0lXVDNjWGRxS05saV9LVkFGU0luN2lXaHVmbDJOSHphYjNkMGRDajh3UnZ1b0FNS3FTR0lfRUp4ZFVtNXZVSlBnMTdEcE1fcE1QYWRJdWRfcnhCN2NMaXVqalB0cUEwQnp1ZUZOSEw0OS13bWJMZW5lV0ZCUTJ1T2kyZUptV0pteGxVRm55VXdiaVI2ZE9QaVR5LTh5ZHVDekRwQzFlMl9iaGx3YWRF?oc=5",
+     "ts": "2026-12-09T16:30:00Z",
+     "summary": ""
+    }
+   ],
+   "tags": [],
+   "score": 50,
+   "level": "PROBABLE",
+   "alerted": "",
+   "status": "new"
+  },
+  {
+   "id": "f2c1a1f35fcd",
+   "title": "Where to find a GTA 6 Ascot Paragon for Randy",
+   "first_seen": "2026-12-09T18:01:09Z",
+   "updated": "2026-12-09T18:01:09Z",
+   "items": [
+    {
+     "id": "f2c1a1f35fcd",
+     "src": "gnews_en",
+     "src_name": "Google News EN",
+     "outlet": "GamesRadar+",
+     "group": "media",
+     "weight": 50,
+     "alert": true,
+     "title": "Where to find a GTA 6 Ascot Paragon for Randy",
+     "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1rbFU1SmhEU3hmbENpaTMzTVNPaVUtU3dXYTRPMkNGdEpxZjFBSjNORkw0M05fWm81cUY4dmpSQ3ZQVW1vTGxnVnlMc3ZtYUdCTFN0UzN3bVZDX25ZZnB6c040RWo2ZF9Ic2ZvQk1FdGtjNEZfVThQUDN3?oc=5",
+     "ts": "2026-12-09T16:42:20Z",
+     "summary": ""
+    }
+   ],
+   "tags": [],
+   "score": 50,
+   "level": "PROBABLE",
+   "alerted": "",
+   "status": "new"
+  },
+  {
+   "id": "059592506cba",
+   "title": "Miami pardons pigs named after GTA VI characters for Noche Buena",
+   "first_seen": "2026-12-09T18:01:09Z",
+   "updated": "2026-12-09T18:01:09Z",
+   "items": [
+    {
+     "id": "059592506cba",
+     "src": "gnews_en",
+     "src_name": "Google News EN",
+     "outlet": "USA Today",
+     "group": "media",
+     "weight": 50,
+     "alert": true,
+     "title": "Miami pardons pigs named after GTA VI characters for Noche Buena",
+     "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNem51Nnd1NllaZ2xVa2pVMW1PelI3cFkyUDFaZVN4X1R5UHlfbm5sd1hYRXVFampiWVo4SVljZmt5Y21RRGtxT1FXX1lXelRTUDhoUDZWSTVWMmxvQVVNcWI3UkE1WGZEUDdGWXE0VTYteWJJSE8tenVQR3FfWHBwWmRzXzVfd2pWWVJxa0RFSFQ2cDZidkFKeWdBd3FfczZwUXdrWkhzOGtiUjhTWThUcFQzVHdXQ0VSaUxr?oc=5",
+     "ts": "2026-12-09T17:17:00Z",
+     "summary": ""
+    }
+   ],
+   "tags": [],
+   "score": 50,
+   "level": "PROBABLE",
+   "alerted": "",
+   "status": "new"
+  },
+  {
+   "id": "564dfad4cb2a",
+   "title": "GTA 6’s new patch: Here’s what third update since release addresses",
+   "first_seen": "2026-12-09T18:01:09Z",
+   "updated": "2026-12-09T18:01:09Z",
+   "items": [
+    {
+     "id": "564dfad4cb2a",
+     "src": "gnews_en",
+     "src_name": "Google News EN",
+     "outlet": "SILive.com",
+     "group": "media",
+     "weight": 50,
+     "alert": true,
+     "title": "GTA 6’s new patch: Here’s what third update since release addresses",
+     "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOUW5Eek1ENzZoWWNybTk2YUI5aEdWeXotck84clItLVJQTTc4U2hoSUk1X3g0TXN6N2RKQThtNjBVRG1KcE1GcVRRMldJbmFCRVFKblFvdkljbk8weFlaYWJiU3EwN1FfTkdURHZ4VGZfVjNkUFJwdTV1U05aanRSNjRfNm9oeWwzYVlHb29KcGU2d0xuOE94RWRELV9iS3pnRGczUFJySDBfQVlWQ2xhUGdwemY?oc=5",
+     "ts": "2026-12-09T17:49:00Z",
+     "summary": ""
+    }
+   ],
+   "tags": [],
+   "score": 50,
+   "level": "PROBABLE",
+   "alerted": "",
+   "status": "new"
+  },
+  {
+   "id": "e13060f413f8",
+   "title": "Adam Silver Is Clearly Terminally Online After Suggesting GTA 6 Has Inspired Him To Rethink How NBA Games Are Broadcast. Wait What?!?!",
+   "first_seen": "2026-12-09T18:01:09Z",
+   "updated": "2026-12-09T18:01:09Z",
+   "items": [
+    {
+     "id": "e13060f413f8",
+     "src": "gnews_en",
+     "src_name": "Google News EN",
+     "outlet": "Barstool Sports",
+     "group": "media",
+     "weight": 50,
+     "alert": true,
+     "title": "Adam Silver Is Clearly Terminally Online After Suggesting GTA 6 Has Inspired Him To Rethink How NBA Games Are Broadcast. Wait What?!?!",
+     "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxON3Q5ZXlxZlZWcUs1TU12Zkg3V0J1MHYtVWk3T1liOTdNUW52bmNhWjNqemo1cHE2cHVRcnNBMmhOVnFGcWwzQ01GeU9Wd2NadHNUMWdzbVZWaEFhbERZVmJzcHVIbnAxM20tLS1seWhzU0JUVHRUN0c3Q3JCTFJmOW1ZNGc5UjZLeC00SHp1VkRhRHhMQ3dyVnRWOGZUcVNjb1ExVHAyZV9iUlZ0NXMwcy1zdnRycTVhUU9fdg?oc=5",
+     "ts": "2026-12-09T17:51:01Z",
+     "summary": ""
+    }
+   ],
+   "tags": [
+    "Online"
+   ],
+   "score": 65,
+   "level": "PROBABLE",
+   "alerted": "dup",
+   "status": "new"
+  },
+  {
+   "id": "2f411e032f73",
+   "title": "GTA 6 лидирует по числу номинаций в лонг-листе BAFTA Games Awards — премия говорит «ок» играм с ИИ",
+   "first_seen": "2026-12-09T07:20:46Z",
+   "updated": "2026-12-09T17:40:53Z",
+   "items": [
+    {
+     "id": "2f411e032f73",
+     "src": "gnews_ru",
+     "src_name": "Google News RU",
+     "outlet": "Игромания",
+     "group": "media_ru",
+     "weight": 50,
+     "alert": true,
+     "title": "GTA 6 лидирует по числу номинаций в лонг-листе BAFTA Games Awards — премия говорит «ок» играм с ИИ",
+     "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOV0RSazN2c0pMQVRDdmYwZHpSdTA4cUFYRmI5b2ZWQ3dWc214RU9IQXZWSTJiVGM1S1VQZU4zWWNmYTUyVWpTYlNTbDFvMUY1QWRLaHVlYnFDRXZYZERneUNrS3RTWUduLUZZQlh2M2hoM1JRR0NGcmp2MnhGVGR2dXRKRU9TaHhpcWdBSDM4S0xWRXZ4SzRXVVJSbW5SLVJITDh5bmFIcEhidFhGNmR3Nm1NVjh6bUNRQzdaeVBORXU3ZmtfRGt6RnZvbVB0dDBh?oc=5",
+     "ts": "2026-12-09T07:11:00Z",
+     "summary": ""
+    },
+    {
+     "id": "722f81312ca5",
+     "src": "gnews_ru",
+     "src_name": "Google News RU",
+     "outlet": "sport-express.net",
+     "group": "media_ru",
+     "weight": 40,
+     "alert": true,
+     "title": "GTA 6 лидирует по числу номинаций в лонг-листе BAFTA Games Awards 2027. Спорт-Экспресс",
+     "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNcEZVd05rbmp3QjdwU2J2VGg2TWxNb2xHNEtoV2tfaC15SmxDTUd2OWJYZmdVNTZfZlA3SEgxSUUxV3FkRWYyZnlfb28tLUpJN3E3MnBqYzJ1R0FsODJwSTNER0FGbnNMS2U4ak16SXdfaTY4eV8ydXRuZm52aF9sRXNvaDh5QzZXRHhVNHJ5WXpqVU5LUTh2Ykk1UEo2SUNBUUtweEhRcGlEOFJncDJZSGtwWV85Z3ZobkRWblNaVk5RclNuNmJuY2xhWTZVNW1xUGJN?oc=5",
+     "ts": "2026-12-09T16:00:02Z",
+     "summary": ""
+    }
+   ],
+   "tags": [],
+   "score": 58,
+   "level": "PROBABLE",
+   "alerted": "late",
+   "status": "new"
+  },
+  {
+   "id": "ebeb08fe5154",
+   "title": "В Ираке ввели запрет на распространение GTA VI",
+   "first_seen": "2026-12-09T17:40:53Z",
+   "updated": "2026-12-09T17:40:53Z",
+   "items": [
+    {
+     "id": "ebeb08fe5154",
+     "src": "gnews_ru",
+     "src_name": "Google News RU",
+     "outlet": "TRT на русском",
+     "group": "media_ru",
+     "weight": 40,
+     "alert": true,
+     "title": "В Ираке ввели запрет на распространение GTA VI",
+     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFAzQUhPeUpZWTltVXBCZkF2eEp2dzIzUWxCZ09VUmJsYlZyQXZCNEQ2N1dRM0xkWGdOdGFmR3hkZWlNcnA5VWVDS1FFSDhXTTdNSjAxQ3l4WUVUMTg?oc=5",
+     "ts": "2026-12-09T13:20:18Z",
+     "summary": ""
+    }
+   ],
+   "tags": [],
+   "score": 40,
+   "level": "PROBABLE",
+   "alerted": "",
+   "status": "new"
+  },
+  {
+   "id": "5df2208771cc",
+   "title": "GTA 6 Has a New Money Glitch Following the December 8 Patch",
+   "first_seen": "2026-12-09T17:40:53Z",
+   "updated": "2026-12-09T17:40:53Z",
+   "items": [
+    {
+     "id": "5df2208771cc",
+     "src": "gnews_en",
+     "src_name": "Google News EN",
+     "outlet": "OpenCritic",
+     "group": "media",
+     "weight": 50,
+     "alert": true,
+     "title": "GTA 6 Has a New Money Glitch Following the December 8 Patch",
+     "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPeHFsbURqTHJhUFNsMFRHQ0pkOVhHX3Z1c04wRGVFbjRTTUdDVFlzUUVXcjMtQnVvaWw4b0lWVkkwZDVVSDlyelUta3BXYnpoSTFFT19BbWRJelkxOWhtMlV6aTlhWkhUR05SY014czV0NDdleXJpSzBZelFtNDZkdjkzWG9GTllRaWtOUkVUZFZGTVNNRVlHUA?oc=5",
+     "ts": "2026-12-09T16:42:32Z",
+     "summary": ""
+    }
+   ],
+   "tags": [],
+   "score": 50,
+   "level": "PROBABLE",
+   "alerted": "",
+   "status": "new"
+  },
+  {
+   "id": "3a61253abb42",
+   "title": "3 of the Craziest Easter Eggs in GTA 6 You Probably Haven’t Found Yet",
+   "first_seen": "2026-12-09T17:40:53Z",
+   "updated": "2026-12-09T17:40:53Z",
+   "items": [
+    {
+     "id": "3a61253abb42",
+     "src": "gnews_en",
+     "src_name": "Google News EN",
+     "outlet": "VICE",
+     "group": "media",
+     "weight": 50,
+     "alert": true,
+     "title": "3 of the Craziest Easter Eggs in GTA 6 You Probably Haven’t Found Yet",
+     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPeFUyR3Fnc05QdkVzOTBKVl9OZ0tLdzZEMl94eWZnRXdKN3lQTjFGSHFnSGtrdHlKVnpDSEdGSG1EZmJyN2dxaVNzblNZNG1DMGVxbW1PdG1UcUU5UG41WFhDM0lXVHM5NGpfakpEeFppWHlsWGpGS2NJYzBGeVEtTFR0azNic21JVy02Q203YUFLeXUtdG5tQVdmaDJZdTlxMGlZ?oc=5",
+     "ts": "2026-12-09T17:29:00Z",
+     "summary": ""
+    }
+   ],
+   "tags": [],
+   "score": 50,
+   "level": "PROBABLE",
+   "alerted": "",
+   "status": "new"
+  },
+  {
+   "id": "0a0de0340259",
+   "title": "Собрали для вас 9 легендарных животных — при охоте за них дадут 250.000 долларов сохраняйте и фармите бабки 😀 Подписаться | Наш чат 😀",
+   "first_seen": "2026-12-09T17:40:53Z",
+   "updated": "2026-12-09T17:40:53Z",
+   "items": [
+    {
+     "id": "0a0de0340259",
+     "src": "tg_gta6deluxe",
+     "src_name": "TG @gta6deluxe",
+     "outlet": "",
+     "group": "telegram_ru",
+     "weight": 55,
+     "alert": true,
+     "title": "Собрали для вас 9 легендарных животных — при охоте за них дадут 250.000 долларов сохраняйте и фармите бабки 😀 Подписаться | Наш чат 😀",
+     "url": "https://t.me/gta6deluxe/2712",
+     "ts": "2026-12-09T17:32:03Z",
+     "summary": "⚡️ Собрали для вас 9 легендарных животных — при охоте за них дадут 250.000 долларов сохраняйте и фармите бабки 😀 Подписаться | Наш чат 😀"
+    }
+   ],
+   "tags": [],
+   "score": 55,
+   "level": "PROBABLE",
+   "alerted": "yellow",
+   "status": "new",
+   "ai": {
+    "title_ru": "9 легендарных животных в GTA 6: награда 250 000$",
+    "summary": "По данным TG @gta6deluxe, в GTA 6 за охоту на 9 легендарных животных дадут 250 000 долларов. Источник предлагает сохранить список и фармить деньги.",
+    "idea": "Короткий гайд: где искать 9 легендарных животных и сколько платят за каждого. Зрителю важно быстро узнать места и забрать 250 000$.",
+    "hook": "9 легендарных животных в GTA 6 — и 250 000 долларов за них.",
+    "stars": 3,
+    "scale": 5,
+    "model": "GigaChat-3-Ultra",
+    "at": "2026-12-09T17:40:59Z"
+   },
+   "msg_id": 3281
+  },
+  {
+   "id": "34977f167bdf",
+   "title": "GTA 6 The End of the Road walkthrough",
+   "first_seen": "2026-12-09T17:40:53Z",
+   "updated": "2026-12-09T17:40:53Z",
+   "items": [
+    {
+     "id": "34977f167bdf",
+     "src": "gnews_en",
+     "src_name": "Google News EN",
+     "outlet": "Video Games Chronicle",
+     "group": "media",
+     "weight": 70,
+     "alert": true,
+     "title": "GTA 6 The End of the Road walkthrough",
+     "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNUXN4eUl3SnJ3c3VWYkRScXV6bEgwZk1uREVGSUNHOGh4UGV3QzZnVTg2Njlwc0NGVjJZbnp2Sjhuc2lSTzJyUXdrTmR0TkZpYnBScjhUVmhiUElCSzhNVS15X21CSHQtdngybURJdTVteUNLeTlOd2dYdllEdzlIRzBBT0psd0k?oc=5",
+     "ts": "2026-12-09T17:32:07Z",
+     "summary": ""
+    },
+    {
+     "id": "732b91a489bc",
+     "src": "vgc",
+     "src_name": "VGC",
+     "outlet": "",
+     "group": "media",
+     "weight": 70,
+     "alert": true,
+     "title": "GTA 6 The End of the Road walkthrough",
+     "url": "https://www.videogameschronicle.com/guide/gta-6-the-end-of-the-road-walkthrough/",
+     "ts": "2026-12-09T17:32:07Z",
+     "summary": "Here's how to complete the final mission in GTA 6"
+    }
+   ],
+   "tags": [],
+   "score": 78,
+   "level": "PROBABLE",
+   "alerted": "yellow",
+   "status": "new",
+   "ai": {
+    "title_ru": "Прохождение финала GTA 6: миссия The End of the Road",
+    "summary": "Video Games Chronicle опубликовала руководство по прохождению финальной миссии The End of the Road в GTA 6. В материале пошагово объясняют, как завершить задание.",
+    "idea": "Короткий разбор финала The End of the Road с ключевыми решениями и результатом. Зрителю важно понять, как пройти финал без спойлеров лишнего.",
+    "hook": "Финал GTA 6 застрял? Показываю, как пройти The End of the Road.",
+    "stars": 4,
+    "scale": 5,
+    "model": "GigaChat-3-Ultra",
+    "at": "2026-12-09T17:40:57Z"
+   },
+   "msg_id": 3280
+  },
+  {
+   "id": "b682dd64253f",
+   "title": "Carly Rae Jepsen and GTA 6 Could Save Someone's Life, According to the British Heart Foundation",
+   "first_seen": "2026-12-09T17:31:01Z",
+   "updated": "2026-12-09T17:31:01Z",
+   "items": [
+    {
+     "id": "b682dd64253f",
+     "src": "gnews_en",
+     "src_name": "Google News EN",
+     "outlet": "IGN",
+     "group": "media",
+     "weight": 70,
+     "alert": true,
+     "title": "Carly Rae Jepsen and GTA 6 Could Save Someone's Life, According to the British Heart Foundation",
+     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9Vb0Q2VC1CMzJ1dE9KcnhGT3dXQU5LYkJhcFZGaWtfREg3bHdLMHByV2d4aFdJYXU3LXU1eGU2OG50Y0E0bVhGMzNNYVJ0dklsUjNsLVBpamI2cVkybGtTNEpEZWFZZXdZVXJYZTVGeVpHemRfdkE?oc=5",
+     "ts": "2026-12-09T15:46:21Z",
+     "summary": ""
+    }
+   ],
+   "tags": [],
+   "score": 70,
+   "level": "PROBABLE",
+   "alerted": "yellow",
+   "status": "new",
+   "ai": {
+    "title_ru": "❗️ Британский фонд: GTA 6 и Карли Рэй могут спасти жизнь",
+    "summary": "Британский фонд сердца заявил, что выход GTA 6 и песня Карли Рэй Джепсен могут помочь спасти чью-то жизнь. Об этом пишет IGN. Фонд связывает внимание к релизу игры с кампанией по здоровью.",
+    "idea": "Короткий ролик о том, как хайп вокруг GTA 6 помогает фонду привлечь внимание к здоровью. Зрителю интересно, потому что игра буквально может спасти жизнь.",
+    "hook": "GTA 6 и Карли Рэй Джепсен могут спасти чью-то жизнь — вот как.",
+    "stars": 3,
+    "scale": 5,
+    "model": "GigaChat-3-Ultra",
+    "at": "2026-12-09T17:31:04Z"
+   },
+   "msg_id": 3278
+  },
+  {
+   "id": "85d1fb1e4795",
+   "title": "GTA 6 Fans Should Keep an Eye on December 10",
+   "first_seen": "2026-12-09T17:31:01Z",
+   "updated": "2026-12-09T17:31:01Z",
+   "items": [
+    {
+     "id": "85d1fb1e4795",
+     "src": "gnews_en",
+     "src_name": "Google News EN",
+     "outlet": "IMDb",
+     "group": "media",
+     "weight": 50,
+     "alert": true,
+     "title": "GTA 6 Fans Should Keep an Eye on December 10",
+     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE51clBHMV9TOVRrYnlTbEdXcG9Ram1VSkJZaWQzOGdVRG5JYlFBWlpfRDRncy1GZWxzYmplRW05bzlmdWdkOVlzaUxiYWxUVHJES1JLMk0tTEJ5NWVZbEJXMw?oc=5",
+     "ts": "2026-12-09T15:59:01Z",
+     "summary": ""
+    }
+   ],
+   "tags": [],
+   "score": 50,
+   "level": "PROBABLE",
+   "alerted": "",
+   "status": "new"
+  },
+  {
+   "id": "83f4edab46c5",
+   "title": "GTA VI Gets Its First Nationwide Ban Over “Harmful Content”",
+   "first_seen": "2026-12-09T17:31:01Z",
+   "updated": "2026-12-09T17:31:01Z",
+   "items": [
+    {
+     "id": "83f4edab46c5",
+     "src": "rockstarintel",
+     "src_name": "Rockstar INTEL",
+     "outlet": "",
+     "group": "fansite",
+     "weight": 55,
+     "alert": true,
+     "title": "GTA VI Gets Its First Nationwide Ban Over “Harmful Content”",
+     "url": "https://rockstarintel.com/gta-vi-gets-its-first-nationwide-ban-over-harmful-content/",
+     "ts": "2026-12-09T17:29:57Z",
+     "summary": "The first ban for GTA VI has taken place. Despite having a worldwide launch last month and receiving critical acclaim, not everyone is pleased with it. In a new report from Reuters, Iraq’s Communications and Media Commission have decided that the game will not be put on sale within the country. The state news agency [...] The post GTA VI Gets Its First Nationwide Ban Over “Harmful Content” appeared first on RockstarINTEL ."
+    }
+   ],
+   "tags": [],
+   "score": 55,
+   "level": "PROBABLE",
+   "alerted": "yellow",
+   "status": "new",
+   "ai": {
+    "title_ru": "❗️GTA 6 запретили в целой стране из-за «вредного контента»",
+    "summary": "Ирак запретил продажу GTA 6 на своей территории из-за «вредного контента», сообщает Reuters. Это первый национальный запрет после мирового релиза игры в прошлом месяце.",
+    "idea": "Карта мира с красным крестом на Ираке и быстрый показ спорных сцен из GTA 6. Зрителю интересно, какие страны могут последовать примеру.",
+    "hook": "Первую страну уже закрыли для GTA 6 — и это не шутка.",
+    "stars": 4,
+    "scale": 5,
+    "model": "GigaChat-3-Ultra",
+    "at": "2026-12-09T17:31:07Z"
+   },
+   "msg_id": 3279
+  },
+  {
+   "id": "7a86e511653a",
+   "title": "'GTA 6' Update 930.087.001: Everything that was fixed on Dec. 8",
+   "first_seen": "2026-12-09T17:10:50Z",
+   "updated": "2026-12-09T17:20:48Z",
+   "items": [
+    {
+     "id": "7a86e511653a",
+     "src": "gnews_en",
+     "src_name": "Google News EN",
+     "outlet": "Mashable",
+     "group": "media",
+     "weight": 50,
+     "alert": true,
+     "title": "'GTA 6' Update 930.087.001: Everything that was fixed on Dec. 8",
+     "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5PVWNmU1VGZl9lTEplVDNCM0RhRlJBTWEyREFOSWFTa3NFaWFCNDFlcXpHNlBxWEk1REpTQ29nNF9VVHdaUThXOEFsNjdoU0RKNjE3LS0wbi10eGc3Z1hNN1NsTUNqVUNHMlBQNWh6SDFBZnRDcFJoaDVKSQ?oc=5",
+     "ts": "2026-12-09T16:52:28Z",
+     "summary": ""
+    },
+    {
+     "id": "144445639390",
+     "src": "gnews_en",
+     "src_name": "Google News EN",
+     "outlet": "Mashable SEA",
+     "group": "media",
+     "weight": 50,
+     "alert": true,
+     "title": "'GTA 6' Update 930.087.001: Everything that was fixed on Dec. 8",
+     "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNMHd3VnB2OVVjLXYyOWR6bEpLdDIxWG02SmlGZTVPUll2cXFHbDZpa2dYTGRzNk9VSUNickZ5UzVyY0h0YTZTY0lVYUU2SUhsN1p3dDNLVkJCR3NjeEg5VWEyNmJVN2JwdWRPTEk4QmxCNjhkZUZRSUpUTVd4dE1VTWo1ZVVJeXlXQS1nd3FCZWlPTHJPZmMwMg?oc=5",
+     "ts": "2026-12-09T16:32:23Z",
+     "summary": ""
+    }
+   ],
+   "tags": [],
+   "score": 58,
+   "level": "PROBABLE",
+   "alerted": "yellow",
+   "status": "new",
+   "ai": {
+    "title_ru": "Патч 930.087.001 для GTA 6: что исправили 8 декабря",
+    "summary": "8 декабря вышел патч 930.087.001 для GTA 6. Mashable и Mashable SEA опубликовали списки исправлений обновления.",
+    "idea": "Короткий обзор патча с таймерами: что починили и стало ли лучше. Зрителю важно понять, стоит ли качать и как это влияет на игру.",
+    "hook": "Патч 930.087.001 для GTA 6 вышел вчера — что реально починили?",
+    "stars": 3,
+    "scale": 5,
+    "model": "GigaChat-3-Ultra",
+    "at": "2026-12-09T17:20:52Z"
+   },
+   "msg_id": 3276
+  },
+  {
+   "id": "ee441110b2c4",
+   "title": "'GTA 6' has a deeply disturbing chapter 2 mission hidden in plain sight",
+   "first_seen": "2026-12-09T17:10:50Z",
+   "updated": "2026-12-09T17:20:48Z",
+   "items": [
+    {
+     "id": "ee441110b2c4",
+     "src": "gnews_en",
+     "src_name": "Google News EN",
+     "outlet": "Mashable",
+     "group": "media",
+     "weight": 50,
+     "alert": true,
+     "title": "'GTA 6' has a deeply disturbing chapter 2 mission hidden in plain sight",
+     "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxONFBzMG9rNnhSd2g5cjNfTmdUMWE3Njh1MnJSVUpQRUVDOUs3UXEyVWhkUjBFVTU3YXlmbGJyR1RwRUtfaGw4ejhtZFhuakUtd1FlMHRRN1J2U3NUQ0o3WkloTmRURjFSRE13cnY5QVRxM3ZEbXhkZ0l3RXpKSm0yTkVQaG1yR1A1Wnc2Ty1oejRpbmZWOWtz?oc=5",
+     "ts": "2026-12-09T16:58:20Z",
+     "summary": ""
+    },
+    {
+     "id": "a3e79e081984",
+     "src": "gnews_en",
+     "src_name": "Google News EN",
+     "outlet": "Mashable SEA",
+     "group": "media",
+     "weight": 50,
+     "alert": true,
+     "title": "'GTA 6' has a deeply disturbing chapter 2 mission hidden in plain sight",
+     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQd2FueXZwbjVOczJ4bVU2aFdtUGxKaDRPOEtqNzR0YWhjc2VucVRpSlFOdlBVSGxPbEw1LWpLRkNIek5wME9jd1c2VmJsNzdKeHlmYmtPcmlwMXBaX2hpLVpncnRTTVJ4UlBGOUZuN2NSa3RLamE2YkdaU28wNjBOTTY0SjhkcW84UDJGZHFOdU4xVnFBdVhHS3Q0ZDVpR0hTY0s1OFRMcE5CQQ?oc=5",
+     "ts": "2026-12-09T16:37:16Z",
+     "summary": ""
+    }
+   ],
+   "tags": [],
+   "score": 58,
+   "level": "PROBABLE",
+   "alerted": "yellow",
+   "status": "new",
+   "ai": {
+    "title_ru": "В GTA 6 нашли жуткую миссию 2 главы, спрятанную на виду",
+    "summary": "По данным Mashable, в GTA 6 есть глубоко тревожная миссия второй главы, спрятанная на виду. Об этом пишет Mashable и Mashable SEA, отмечая, что сцена легко пропустить при обычном прохождении.",
+    "idea": "Короткий разбор скрытой миссии 2 главы: где её найти и почему она шокирует. Зрителю интересно из-за редкой детали сюжета и эффекта неожиданности.",
+    "hook": "Пропустили миссию 2 главы в GTA 6? Вот почему её называют жуткой.",
+    "stars": 3,
+    "scale": 5,
+    "model": "GigaChat-3-Ultra",
+    "at": "2026-12-09T17:20:56Z"
+   },
+   "msg_id": 3277
   },
   {
    "id": "5bf4915b79ec",
@@ -4201,97 +4775,6 @@
    "level": "PROBABLE",
    "alerted": "dup",
    "status": "new"
-  },
-  {
-   "id": "7a057f24f5e8",
-   "title": "How to Find and Complete the Saw Easter Egg in GTA 6—Location, Tips, and More",
-   "first_seen": "2026-12-09T01:20:48Z",
-   "updated": "2026-12-09T14:31:00Z",
-   "items": [
-    {
-     "id": "7a057f24f5e8",
-     "src": "gnews_en",
-     "src_name": "Google News EN",
-     "outlet": "Insider Gaming",
-     "group": "media",
-     "weight": 65,
-     "alert": true,
-     "title": "How to Find and Complete the Saw Easter Egg in GTA 6—Location, Tips, and More",
-     "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9nVlpBQ0tqck9fcXZ4SWhwMXhvYXBJek9fcWpTa1Z2NnNoRnJFVUpaSkt5Vkc3eExQeWJrT1pIT1FFN0lrbzNhYTFtcm9GUEV5dXZTTHFTeE5LTlA4?oc=5",
-     "ts": "2026-12-09T01:17:14Z",
-     "summary": ""
-    },
-    {
-     "id": "bab0412de7e2",
-     "src": "insider_gaming",
-     "src_name": "Insider Gaming (Tom Henderson)",
-     "outlet": "",
-     "group": "insider",
-     "weight": 65,
-     "alert": true,
-     "title": "How to Find and Complete the Saw Easter Egg in GTA 6—Location, Tips, and More",
-     "url": "https://insider-gaming.com/gta-6-saw-easter-egg/",
-     "ts": "2026-12-09T01:17:14Z",
-     "summary": "GTA 6 has a Saw easter egg and this guide not only explains how you to find it but also how to complete it. The post How to Find and Complete the Saw Easter Egg in GTA 6—Location, Tips, and More appeared first on Insider Gaming ."
-    },
-    {
-     "id": "049f5e0c7d04",
-     "src": "gnews_en",
-     "src_name": "Google News EN",
-     "outlet": "Insider Gaming",
-     "group": "media",
-     "weight": 65,
-     "alert": true,
-     "title": "How to Find and Throw the Easter Egg in GTA 6",
-     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5BbFdrd3VGUVpkVnZacEhrcTZXYVFrYUN5NFZBZTZ2eVMyV01WYjZPd0lGazhyZWczaU0xak91eGFCU1MxdGR2bE4zdEN2UXFBNVpXWlVyaWJCX25kcVIw?oc=5",
-     "ts": "2026-12-09T01:41:50Z",
-     "summary": ""
-    },
-    {
-     "id": "01efe449813d",
-     "src": "insider_gaming",
-     "src_name": "Insider Gaming (Tom Henderson)",
-     "outlet": "",
-     "group": "insider",
-     "weight": 65,
-     "alert": true,
-     "title": "How to Find and Throw the Easter Egg in GTA 6",
-     "url": "https://insider-gaming.com/gta-6-easter-egg-throw/",
-     "ts": "2026-12-09T01:41:50Z",
-     "summary": "GTA 6 has an easter egg where you need to find and throw a literal easter egg to trigger a cutscene. Here are more details. The post How to Find and Throw the Easter Egg in GTA 6 appeared first on Insider Gaming ."
-    },
-    {
-     "id": "edb9acccda96",
-     "src": "gnews_en",
-     "src_name": "Google News EN",
-     "outlet": "PlayDayOne",
-     "group": "media",
-     "weight": 50,
-     "alert": true,
-     "title": "GTA 6 Saw Easter Egg: Where to Find and Complete the Jigsaw Challenge",
-     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE02Rk5md0Rtd1I5alZPSmt3QlQwMlNrN2dKRDYyajA4ZG1OM3N5OTlZZDRLWk9jNU5lM0xXQjU0Z2V6akE2alpZb2M4MlVUa0oxTVNwaXF0YmJsQnBKS29BeC1ZSnktOWFCbElFZ0taLXVHTVJRdXc?oc=5",
-     "ts": "2026-12-09T14:16:51Z",
-     "summary": ""
-    }
-   ],
-   "tags": [],
-   "score": 81,
-   "level": "PROBABLE",
-   "alerted": "yellow",
-   "status": "new",
-   "ai_fail": 1,
-   "ai_error": "ValueError: нет полей: title_ru",
-   "ai": {
-    "title_ru": "Пасхалки в GTA 6: «Пила» и бросок яйца — где искать",
-    "summary": "По данным Insider Gaming, в GTA 6 есть две пасхалки: отсылка к «Пиле» с поиском и выполнением, а также скрытое яйцо, которое нужно найти и бросить для кат-сцены. Гайд подготовил Том Хендерсон.",
-    "idea": "Покажем места и шаги за 30 секунд: где искать «Пилу» и как бросить яйцо, чтобы сработала кат-сцена. Зрителю интересно повторить с первого раза.",
-    "hook": "Две пасхалки в GTA 6: «Пила» и яйцо. Показываю, где и как.",
-    "stars": 3,
-    "scale": 5,
-    "model": "GigaChat-3-Ultra",
-    "at": "2026-12-09T01:50:55Z"
-   },
-   "msg_id": 3242
   },
   {
    "id": "c30a5b54b4cb",
@@ -12273,32 +12756,6 @@
    ],
    "tags": [],
    "score": 40,
-   "level": "PROBABLE",
-   "alerted": "",
-   "status": "new"
-  },
-  {
-   "id": "cad2b37d6f2d",
-   "title": "Where to find bulletproof cars in GTA 6",
-   "first_seen": "2026-12-08T22:31:05Z",
-   "updated": "2026-12-08T22:31:05Z",
-   "items": [
-    {
-     "id": "cad2b37d6f2d",
-     "src": "gnews_en",
-     "src_name": "Google News EN",
-     "outlet": "Polygon.com",
-     "group": "media",
-     "weight": 50,
-     "alert": true,
-     "title": "Where to find bulletproof cars in GTA 6",
-     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9XakJjRTJkSVlKSlBZaUQ3cWFKb0FWRUtQQk5hcmthSi1JNDJGczIyUTdJUklfQ3dWeTR5TGFBZVhtaVlZMWw3WHlWNTY1TU5BS1JOdzRYT2ZzR2ZLRnRMWHlZckd6T1RQclE?oc=5",
-     "ts": "2026-12-08T22:16:32Z",
-     "summary": ""
-    }
-   ],
-   "tags": [],
-   "score": 50,
    "level": "PROBABLE",
    "alerted": "",
    "status": "new"
@@ -91120,131 +91577,14 @@
    "level": "PROBABLE",
    "alerted": "",
    "status": "new"
-  },
-  {
-   "id": "25019bbf199a",
-   "title": "GTA 6’s reported graphics downgrade analyzed by Digital Foundry",
-   "first_seen": "2026-12-01T18:20:57Z",
-   "updated": "2026-12-02T17:50:50Z",
-   "items": [
-    {
-     "id": "25019bbf199a",
-     "src": "gnews_en",
-     "src_name": "Google News EN",
-     "outlet": "Notebookcheck",
-     "group": "media",
-     "weight": 50,
-     "alert": true,
-     "title": "GTA 6’s reported graphics downgrade analyzed by Digital Foundry",
-     "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQbmtMWlFpVXp2QXRsZWE5Rl94U1Y1Q0tRbTVORVJtNTN4dnhzVkc0MGxabUxJdUQtbkF1TzRuVVNoWEw1VnlTREh4bi1SQ080cmhkeFdGSzdwSGJRQV9ZR3ZiZTA2MFdxNlVLZDliR2txdk9FY25wb19WTHJBcHkxaVhwYjV6Qm5ta1hZdnhreEdibG5Oc1NOcEM2SW04THdHeTZZamVENWZEbWxW?oc=5",
-     "ts": "2026-12-01T17:39:00Z",
-     "summary": ""
-    },
-    {
-     "id": "5f19969bba45",
-     "src": "gtaboom",
-     "src_name": "GTA Boom",
-     "outlet": "",
-     "group": "fansite",
-     "weight": 45,
-     "alert": true,
-     "title": "Digital Foundry Says the GTA 6 Patch Downgrade Was Just the Weather",
-     "url": "https://www.gtaboom.com/digital-foundry-says-the-gta-6-patch-downgrade-was-just-the-weather-7ddb",
-     "ts": "2026-12-02T17:42:05Z",
-     "summary": "Digital Foundry found no downgrade in its GTA 6 tests of 1.002.002, which fixed stuck weather and let clouds roll in again."
-    }
-   ],
-   "tags": [],
-   "score": 58,
-   "level": "PROBABLE",
-   "alerted": "late",
-   "status": "new"
-  },
-  {
-   "id": "80c08203b18b",
-   "title": "GTA 6: How to complete the ‘Find Cars for Wyman’ mission",
-   "first_seen": "2026-12-02T17:50:50Z",
-   "updated": "2026-12-02T17:50:50Z",
-   "items": [
-    {
-     "id": "80c08203b18b",
-     "src": "gnews_en",
-     "src_name": "Google News EN",
-     "outlet": "Traxion.GG",
-     "group": "media",
-     "weight": 50,
-     "alert": true,
-     "title": "GTA 6: How to complete the ‘Find Cars for Wyman’ mission",
-     "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBUcklwUEtKaEFLQ0l5RFo3QTZXS0tic3hpeVFIWXZ3S1BHRnhwdmR1a3pNV2J1eDdGZkcyVnlOWU5pb3QxZ2ZmRm1yNmcyYUlCbWVtZC1hRlo2ZElnVzZYR0ZCX3BVTVBfYVV1a0RGcUFCbU9uM1FNa2Zia3Njdw?oc=5",
-     "ts": "2026-12-02T17:43:52Z",
-     "summary": ""
-    }
-   ],
-   "tags": [],
-   "score": 50,
-   "level": "PROBABLE",
-   "alerted": "",
-   "status": "new"
-  },
-  {
-   "id": "ce75a6a3e139",
-   "title": "GTA VI Top Fun Trophy: How Drone Racing Works",
-   "first_seen": "2026-12-02T17:50:49Z",
-   "updated": "2026-12-02T17:50:49Z",
-   "items": [
-    {
-     "id": "ce75a6a3e139",
-     "src": "gnews_en",
-     "src_name": "Google News EN",
-     "outlet": "destroy all fanboys!",
-     "group": "media",
-     "weight": 50,
-     "alert": true,
-     "title": "GTA VI Top Fun Trophy: How Drone Racing Works",
-     "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNQlZPS2Z5d1puNmZpYm5ZVkpTNEt4b3c1QldWTzV6dW5fU1FzQmRIVjZFSUhRcUpjX1psd1F0M3ZDdUJJU0V4a1NVTW11YVdSVHItTl9CdGtfbnZlRHVYTFdhRklFb0ZCQmF1bm4ydlBBT2NxWXFjSDhjREFNOG1BSEtwbw?oc=5",
-     "ts": "2026-12-02T17:27:23Z",
-     "summary": ""
-    }
-   ],
-   "tags": [],
-   "score": 50,
-   "level": "PROBABLE",
-   "alerted": "",
-   "status": "new"
-  },
-  {
-   "id": "d513f27c0564",
-   "title": "All Meditation Spots in GTA 6",
-   "first_seen": "2026-12-02T17:50:49Z",
-   "updated": "2026-12-02T17:50:49Z",
-   "items": [
-    {
-     "id": "d513f27c0564",
-     "src": "gnews_en",
-     "src_name": "Google News EN",
-     "outlet": "Rock Paper Shotgun",
-     "group": "media",
-     "weight": 50,
-     "alert": true,
-     "title": "All Meditation Spots in GTA 6",
-     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5NN1BWNHJ1c1F0VVJiUTNFWnBjd1F1N1k3Z29zNFBsaENnaXVzS1dwRUVkNEVmejZoVzVaZlZrMGJHc29pTGlaU0lXR2Q1WGhhODdvQ3U0UFBMUllKckF5aHBremZtcWVTV2VV?oc=5",
-     "ts": "2026-12-02T17:35:30Z",
-     "summary": ""
-    }
-   ],
-   "tags": [],
-   "score": 50,
-   "level": "PROBABLE",
-   "alerted": "",
-   "status": "new"
   }
  ],
  "meta": {
   "started": "2026-10-14T06:27:48Z",
-  "last_run": "2026-12-09T17:50:47Z",
+  "last_run": "2026-12-09T18:01:13Z",
   "last_log": [
    "rockstar_site: 0/1",
-   "gnews_en: 98/100",
+   "gnews_en: 99/100",
    "gnews_ru: 97/100",
    "gamesbeat: 1/10",
    "vgc: 3/10",
@@ -91260,7 +91600,7 @@
    "tg_gta6_m: 1/3",
    "tg_gta6newsdaily: 0/17"
   ],
-  "digest": "2026-12-09@9",
+  "digest": "2026-12-09@21",
   "tg_offset": 854319078
  }
 }
