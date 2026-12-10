@@ -1,52 +1,10 @@
 {
  "stories": [
   {
-   "id": "ac17b89f98a1",
-   "title": "Продажи GTA VI за день достигли $3,79 млрд, изменив правила для инвесторов",
-   "first_seen": "2026-12-09T11:01:19Z",
-   "updated": "2026-12-10T10:31:09Z",
-   "items": [
-    {
-     "id": "ac17b89f98a1",
-     "src": "gnews_ru",
-     "src_name": "Google News RU",
-     "outlet": "Techora.ru",
-     "group": "media_ru",
-     "weight": 40,
-     "alert": true,
-     "title": "Продажи GTA VI за день достигли $3,79 млрд, изменив правила для инвесторов",
-     "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBJR3dOUXl1aFk2U2toc21reG96OHY1QUF0VE1zNkFVRHhlcXV5MjZMYVNQZlM2TU5OUE5sRVJUcGZJSGlKbkhpdzZHWWQtTFBJdDFxU1pEQmp6SGZwd01SbkVmSEtTSW81SHFhM3ptVzNKaVJ1?oc=5",
-     "ts": "2026-12-09T10:44:29Z",
-     "summary": ""
-    },
-    {
-     "id": "827d2f70a079",
-     "src": "gnews_ru",
-     "src_name": "Google News RU",
-     "outlet": "Techora.ru",
-     "group": "media_ru",
-     "weight": 40,
-     "alert": true,
-     "title": "GTA VI вышла после двух переносов с рекордными $3,79 млрд за день",
-     "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBfcUQtVjk0RUFsc2UtNV9BNGdpSzdSV1IzMkNxS09WMDZVUTlVOTk5U21jNGExbGFMdG9vQTVFNTVDSndlVHdXRXloNWdvZktzbkxfZmgxQXEwWm9TdmVvTFhxYU9UdllsSTFFWDlZS3FZeVRZc0tldFBR?oc=5",
-     "ts": "2026-12-10T10:23:35Z",
-     "summary": ""
-    }
-   ],
-   "tags": [
-    "дата/перенос",
-    "цена/издания"
-   ],
-   "score": 55,
-   "level": "PROBABLE",
-   "alerted": "dup",
-   "status": "new"
-  },
-  {
    "id": "a2d3c956efc5",
    "title": "GTA 6 Online reportedly won't come until summer 2027 at the earliest, unlike GTA 5 and Red Dead Redemption 2's quick turnarounds",
    "first_seen": "2026-12-09T14:40:52Z",
-   "updated": "2026-12-10T10:20:51Z",
+   "updated": "2026-12-10T10:40:53Z",
    "items": [
     {
      "id": "a2d3c956efc5",
@@ -541,6 +499,19 @@
      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQXzBlV014ZENJaVJkTGx2d1gwbG15bVNNdXN6NkppaHV6cktiNGx6MExkZFg5VklfNEgtUXh0MjZwdkw2STIzQkdEcXRjNXlxRGVUWFNrMlpaYkxBRWd4UkVsamt3a0UtVFNJVXZhRDd2LVU4OWg0QktUWHh6WmVMZ1lzVk9hSHlIOWo4bXowbUhuVkptQkR3ZFFNRDlLdw?oc=5",
      "ts": "2026-12-10T10:14:20Z",
      "summary": ""
+    },
+    {
+     "id": "3bea3f6c6a2d",
+     "src": "gnews_en",
+     "src_name": "Google News EN",
+     "outlet": "Nexus Hub",
+     "group": "media",
+     "weight": 50,
+     "alert": true,
+     "title": "GTA VI Online Won’t Release Until Summer 2027 at The Earliest – Report",
+     "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOaVk4UzgtZVpDNm5BckJZMDl2ekhiN1NJeHd4cGZHR0JGQlRna2Z6bGJ4Y3ZNZERWNVJSZ01CMXlNcXRnTGZCcUpuX0lwcDA3ZkYyV21lZlpWdTl6V282cGxpa3loRjNVRTctOEpMUlhOVUM4UF9jOFc2azRKWDRTQWt0RHJRQVpzUUk1U0V2Ny1xN1JWMHhwbC1rb1p6WkdvU2luLTFzU0ZEc2czazI0?oc=5",
+     "ts": "2026-12-10T09:19:17Z",
+     "summary": ""
     }
    ],
    "tags": [
@@ -549,6 +520,48 @@
    ],
    "score": 100,
    "level": "HIGH CONFIDENCE",
+   "alerted": "dup",
+   "status": "new"
+  },
+  {
+   "id": "ac17b89f98a1",
+   "title": "Продажи GTA VI за день достигли $3,79 млрд, изменив правила для инвесторов",
+   "first_seen": "2026-12-09T11:01:19Z",
+   "updated": "2026-12-10T10:31:09Z",
+   "items": [
+    {
+     "id": "ac17b89f98a1",
+     "src": "gnews_ru",
+     "src_name": "Google News RU",
+     "outlet": "Techora.ru",
+     "group": "media_ru",
+     "weight": 40,
+     "alert": true,
+     "title": "Продажи GTA VI за день достигли $3,79 млрд, изменив правила для инвесторов",
+     "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBJR3dOUXl1aFk2U2toc21reG96OHY1QUF0VE1zNkFVRHhlcXV5MjZMYVNQZlM2TU5OUE5sRVJUcGZJSGlKbkhpdzZHWWQtTFBJdDFxU1pEQmp6SGZwd01SbkVmSEtTSW81SHFhM3ptVzNKaVJ1?oc=5",
+     "ts": "2026-12-09T10:44:29Z",
+     "summary": ""
+    },
+    {
+     "id": "827d2f70a079",
+     "src": "gnews_ru",
+     "src_name": "Google News RU",
+     "outlet": "Techora.ru",
+     "group": "media_ru",
+     "weight": 40,
+     "alert": true,
+     "title": "GTA VI вышла после двух переносов с рекордными $3,79 млрд за день",
+     "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBfcUQtVjk0RUFsc2UtNV9BNGdpSzdSV1IzMkNxS09WMDZVUTlVOTk5U21jNGExbGFMdG9vQTVFNTVDSndlVHdXRXloNWdvZktzbkxfZmgxQXEwWm9TdmVvTFhxYU9UdllsSTFFWDlZS3FZeVRZc0tldFBR?oc=5",
+     "ts": "2026-12-10T10:23:35Z",
+     "summary": ""
+    }
+   ],
+   "tags": [
+    "дата/перенос",
+    "цена/издания"
+   ],
+   "score": 55,
+   "level": "PROBABLE",
    "alerted": "dup",
    "status": "new"
   },
@@ -90353,11 +90366,11 @@
  ],
  "meta": {
   "started": "2026-10-14T06:27:48Z",
-  "last_run": "2026-12-10T10:31:09Z",
+  "last_run": "2026-12-10T10:40:53Z",
   "last_log": [
    "rockstar_site: 0/3",
    "gnews_en: 98/100",
-   "gnews_ru: 96/100",
+   "gnews_ru: 95/100",
    "gamesbeat: 1/10",
    "vgc: 3/10",
    "insider_gaming: 2/10",
@@ -90367,7 +90380,7 @@
    "rockstarintel: 10/10",
    "gtaboom: 30/30",
    "⚠️ reddit: HTTP Error 404: Not Found",
-   "tg_gtavistar: 9/13",
+   "tg_gtavistar: 8/13",
    "tg_gta6deluxe: 8/8",
    "tg_gta6_m: 1/3",
    "tg_gta6newsdaily: 0/17"
