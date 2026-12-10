@@ -1,6 +1,409 @@
 {
  "stories": [
   {
+   "id": "be2e6b7cd752",
+   "title": "Iraq bans ‘Grand Theft Auto VI,’ citing public morality",
+   "first_seen": "2026-12-10T22:10:50Z",
+   "updated": "2026-12-10T23:01:13Z",
+   "items": [
+    {
+     "id": "be2e6b7cd752",
+     "src": "gnews_en",
+     "src_name": "Google News EN",
+     "outlet": "The Washington Post",
+     "group": "media",
+     "weight": 50,
+     "alert": true,
+     "title": "Iraq bans ‘Grand Theft Auto VI,’ citing public morality",
+     "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQOWtfOGRoTWM4bXhZZ0dnWGpudDBURDRRWUdFcmpJY3c1TlJ5bnVUYjlhbTVWQmxTUEN0LVd6Q2J0OTVUSWk5bEFKOWNPUXdnRHRYN1lXbFpXby1STFdUQ3diSHJaVkJhdDI1VnFpZTJndS1TdEdGNmpyZzViY043bEUxWmtyc2wxQUNKS3B6VVJHeV9jSXpyZG85Rm54X1hOVU54MTd1Y2ZoWm9EcnRIQU9fMVlCemJndUtQWU5n?oc=5",
+     "ts": "2026-12-10T22:02:06Z",
+     "summary": ""
+    },
+    {
+     "id": "638d411906a7",
+     "src": "gnews_en",
+     "src_name": "Google News EN",
+     "outlet": "The Independent",
+     "group": "media",
+     "weight": 50,
+     "alert": true,
+     "title": "Iraq bans Grand Theft Auto VI for ‘violating public morals’",
+     "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOVGpKS2o0RlpGcUhENkxXRWJOS1UzR25UeV9YR1FXckhvN25YUmtuN2ZTTFlzZThPaXFmTkNPeTFwU08wQWg2cGpkV2hMTW9MOEY3dVRyVmFubHZORXVaWGlOTFpUUGJZdU8wd201YThjSGNyY3hYM0o2elJjanROSzNwUlVTdG44VWE5OGFHU1Q3RC1YZ2h1cUR0SQ?oc=5",
+     "ts": "2026-12-10T22:56:00Z",
+     "summary": ""
+    }
+   ],
+   "tags": [],
+   "score": 58,
+   "level": "PROBABLE",
+   "alerted": "yellow",
+   "status": "new",
+   "ai": {
+    "title_ru": "❗️ GTA 6 запретили в Ираке из-за морали",
+    "summary": "Ирак запретил GTA 6, заявив о нарушении общественной морали. Об этом сообщили The Washington Post и The Independent.",
+    "idea": "Карта мира, Ирак перечёркнут, кадры GTA 6 — почему страны запрещают игру и что это значит для нас.",
+    "hook": "GTA 6 официально запретили в целой стране — вот что произошло.",
+    "stars": 3,
+    "scale": 5,
+    "model": "GigaChat-3-Ultra",
+    "at": "2026-12-10T23:01:16Z"
+   },
+   "msg_id": 3342
+  },
+  {
+   "id": "39973c3b3ac8",
+   "title": "The Game Awards 2026 live report - all the big game reveals while GTA 6 maybe wins everything",
+   "first_seen": "2026-12-10T13:01:44Z",
+   "updated": "2026-12-10T23:01:13Z",
+   "items": [
+    {
+     "id": "39973c3b3ac8",
+     "src": "eurogamer",
+     "src_name": "Eurogamer",
+     "outlet": "",
+     "group": "media",
+     "weight": 70,
+     "alert": true,
+     "title": "The Game Awards 2026 live report - all the big game reveals while GTA 6 maybe wins everything",
+     "url": "https://www.eurogamer.net/the-game-awards-2026-live-report-news-announcements",
+     "ts": "2026-12-10T12:55:00Z",
+     "summary": "Prepare your pots of coffee, it's The Game Awards 2026, which takes place tonight at an ungodly hour for Europeans (though a more palatable time if you're in the Americas) and we'll be covering the news and announcements live as they happen, right here. Read more"
+    },
+    {
+     "id": "088abe5130c3",
+     "src": "gnews_en",
+     "src_name": "Google News EN",
+     "outlet": "9to5Toys",
+     "group": "media",
+     "weight": 50,
+     "alert": true,
+     "title": "The Game Awards 2026 LIVE: World premiere reveals, music of GTA VI, more",
+     "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNMndOcUptWkZCbWNBQ0RpWVNBTF9mMFF1eDU5MFJRZXctZ0FGQ2QzeGJkRzdhYVg3NUhLbXlpNGx3eTRJOW1wdlZ5ZHl6RGJvOERtTTNRMXo0UThwa0ZIX1dCYTM5RExXbE9oMlE3WTFlT05WUU5fbkxrVVBZQnlNVEhiZ0hZc25J?oc=5",
+     "ts": "2026-12-10T19:55:00Z",
+     "summary": ""
+    }
+   ],
+   "tags": [
+    "анонс"
+   ],
+   "score": 93,
+   "level": "PROBABLE",
+   "alerted": "dup",
+   "status": "new"
+  },
+  {
+   "id": "68606fb9b18e",
+   "title": "Five mandatory cars in GTA 6 that guarantee success, whether you're escaping cops or robbing",
+   "first_seen": "2026-12-10T23:01:13Z",
+   "updated": "2026-12-10T23:01:13Z",
+   "items": [
+    {
+     "id": "68606fb9b18e",
+     "src": "gnews_en",
+     "src_name": "Google News EN",
+     "outlet": "The Tab",
+     "group": "media",
+     "weight": 50,
+     "alert": true,
+     "title": "Five mandatory cars in GTA 6 that guarantee success, whether you're escaping cops or robbing",
+     "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQYzl5U2VjeVV5ZEVvOGNOYTMtRGpTMURFZ3NqNmw5Q1JHUjZ0SGt3Y2lJaWM2em5VY1E5MldKdlNKWnVBOXYwWXNyNlhJNl9qN1N0N09md0pMSVBqYVlJLWhabDZucG15ZGZjLWJXMXJCRW9nN1I2T2U0Ylg4cW5vSWdBZjhUdkdldllKUWkxcmVEQS1QVmEweWk0ejFkYkZmTXQ4d2tDOGE2VmNZR1VXTVRHbTdhWmdicWN4Uw?oc=5",
+     "ts": "2026-12-10T16:01:15Z",
+     "summary": ""
+    }
+   ],
+   "tags": [],
+   "score": 50,
+   "level": "PROBABLE",
+   "alerted": "",
+   "status": "new"
+  },
+  {
+   "id": "a2ff9bee8ed3",
+   "title": "GTA 6 - How to get Brian’s 1922 Unique Weapon Variant and a free garage spot",
+   "first_seen": "2026-12-10T23:01:13Z",
+   "updated": "2026-12-10T23:01:13Z",
+   "items": [
+    {
+     "id": "a2ff9bee8ed3",
+     "src": "gnews_en",
+     "src_name": "Google News EN",
+     "outlet": "Xbox Achievements",
+     "group": "media",
+     "weight": 50,
+     "alert": true,
+     "title": "GTA 6 - How to get Brian’s 1922 Unique Weapon Variant and a free garage spot",
+     "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQbFMtYXhhYk44aXZmNWtnZU9aTkI3TW02UmRoV1V4UGpJb0FQemdPLTNFdlpSSUhGQTFFazdxU1hHdjJKcy1acXBEVjlDWXMzMkh2bVJXUnhuT2U4WWJnbWVXaURUVGwxQlVQQ1hTSHRmZGhEdkFLRGZ5bFhhWmp0eWJOVXczcFhtRGNwUkc1X3VLeXlKWXZ6b3dqOVBCdnFyQkM5cThKNFlyZWpZZVF2WmN1RlVTekxVVFJHcWU4R1YybkRmMXk5QzNXNU1kRGw2Unc?oc=5",
+     "ts": "2026-12-10T17:59:02Z",
+     "summary": ""
+    }
+   ],
+   "tags": [],
+   "score": 50,
+   "level": "PROBABLE",
+   "alerted": "",
+   "status": "new"
+  },
+  {
+   "id": "3aeacbd04a0b",
+   "title": "Woman Uses Lucia In ‘GTA VI’ To Pull Off Diabolical Prank When Her Boyfriend Isn’t Around To See If He Will Notice",
+   "first_seen": "2026-12-10T23:01:13Z",
+   "updated": "2026-12-10T23:01:13Z",
+   "items": [
+    {
+     "id": "3aeacbd04a0b",
+     "src": "gnews_en",
+     "src_name": "Google News EN",
+     "outlet": "BroBible",
+     "group": "media",
+     "weight": 50,
+     "alert": true,
+     "title": "Woman Uses Lucia In ‘GTA VI’ To Pull Off Diabolical Prank When Her Boyfriend Isn’t Around To See If He Will Notice",
+     "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNWjgtVzR2WC10eUVkdzZTRkRWaTM4S2hCdjVUUU5fTmY2ZVlLYU80QTNlR3g1UFVpY1FvbUFuZ2g5ZzNBRGMtQ1pyX29JMG1MSUhJQkhkT1h0NDdKVE1aeUxuMlBhM0NOQWMwb3BQeWp5SVk0UDVtbVNKeXZyWnRfSFpYR2wyVnBmWFdfVTQ4M3ZId1BJX0ZlTQ?oc=5",
+     "ts": "2026-12-10T18:16:16Z",
+     "summary": ""
+    }
+   ],
+   "tags": [],
+   "score": 50,
+   "level": "PROBABLE",
+   "alerted": "",
+   "status": "new"
+  },
+  {
+   "id": "6cd470d41fe4",
+   "title": "GTA 6 - All Garages Locations - How to get 25 parking spots",
+   "first_seen": "2026-12-10T23:01:13Z",
+   "updated": "2026-12-10T23:01:13Z",
+   "items": [
+    {
+     "id": "6cd470d41fe4",
+     "src": "gnews_en",
+     "src_name": "Google News EN",
+     "outlet": "Xbox Achievements",
+     "group": "media",
+     "weight": 50,
+     "alert": true,
+     "title": "GTA 6 - All Garages Locations - How to get 25 parking spots",
+     "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOa2hCRHhOWThkVkxSUGNoSF8teGNSUzBqREpXNlhRMTlxVGxRdTlxRXBjMlg1Z2F4QmxvV3o4NTRPMGZHMTdfMVpaNmY2SG9ISjlIRlAzbnA2NGJ5Y2pJUkwxSVNiRTBwVG44QTlJNHRheU1WcTk3YkFvVWtsRmhrYjAza0FmVTdBaFNUWGVuQm9NbGwzSTJyVl9sUDB0WWZQRVV3dHVjREh4X0ZiY0oxeURfdWYtUQ?oc=5",
+     "ts": "2026-12-10T18:44:40Z",
+     "summary": ""
+    }
+   ],
+   "tags": [],
+   "score": 50,
+   "level": "PROBABLE",
+   "alerted": "",
+   "status": "new"
+  },
+  {
+   "id": "195cb4204aac",
+   "title": "WWE Star Rhea Ripley Responds to GTA 6 Character Speculation",
+   "first_seen": "2026-12-10T23:01:13Z",
+   "updated": "2026-12-10T23:01:13Z",
+   "items": [
+    {
+     "id": "195cb4204aac",
+     "src": "gnews_en",
+     "src_name": "Google News EN",
+     "outlet": "ComicBook.com",
+     "group": "media",
+     "weight": 50,
+     "alert": true,
+     "title": "WWE Star Rhea Ripley Responds to GTA 6 Character Speculation",
+     "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPS3cxM3N1eFJfLTJGakZZREZjRHlvdnhheUQ1RW1KcEhpSU9ZYXZmSnZldTFya193OWs5cmVvQ0IyQWk3SUY3NXh0RjEtaHlXN19KTHJrazZxMXpSY0VoRGpVU3dsZ01kN1NiR21YMUZDbnVLYU5kMnJYMzUxVUFzRDd1UUVmcmxYM29uNjM3OU9GOHRxQmVXUU9rRQ?oc=5",
+     "ts": "2026-12-10T19:06:03Z",
+     "summary": ""
+    }
+   ],
+   "tags": [],
+   "score": 50,
+   "level": "PROBABLE",
+   "alerted": "",
+   "status": "new"
+  },
+  {
+   "id": "34634fb54e8e",
+   "title": "No Xbox, no problem: 5 Best Samsung smart TVs for GTA VI over the cloud",
+   "first_seen": "2026-12-10T23:01:13Z",
+   "updated": "2026-12-10T23:01:13Z",
+   "items": [
+    {
+     "id": "34634fb54e8e",
+     "src": "gnews_en",
+     "src_name": "Google News EN",
+     "outlet": "Gadget Flow",
+     "group": "media",
+     "weight": 50,
+     "alert": true,
+     "title": "No Xbox, no problem: 5 Best Samsung smart TVs for GTA VI over the cloud",
+     "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQNDluX1EtZmRLVFAxS0ZGMjNadTlNWXU2dThmc0VWazdjY3R6SHYxQU5ab1RwSHI2ZXpwMWtTcS1EdFRkamgyTndreVhvcnpFSnJFV3J4c3d5RlM3Z0hEai1BMnF1T2FFS1JIMEhCZmhVNWtaYmNjM3BJYVJuUGhldE5YOWhoQ0U?oc=5",
+     "ts": "2026-12-10T19:14:31Z",
+     "summary": ""
+    }
+   ],
+   "tags": [],
+   "score": 50,
+   "level": "PROBABLE",
+   "alerted": "",
+   "status": "new"
+  },
+  {
+   "id": "d7429311bb8a",
+   "title": "GeForce RTX 3050 ran Grand Theft Auto VI at 1080p with RT and 40 FPS frame rate",
+   "first_seen": "2026-12-10T23:01:13Z",
+   "updated": "2026-12-10T23:01:13Z",
+   "items": [
+    {
+     "id": "d7429311bb8a",
+     "src": "gnews_en",
+     "src_name": "Google News EN",
+     "outlet": "GameGPU",
+     "group": "media",
+     "weight": 50,
+     "alert": true,
+     "title": "GeForce RTX 3050 ran Grand Theft Auto VI at 1080p with RT and 40 FPS frame rate",
+     "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNX25KeFdKU0hVVHlURFdMZVNZRTJ0WEl4eUM5SzV5MW1KcHd5WlI5SzAzN3NxYmZtZFA5MVhJdEZzTXpBN3hfU25QQkxWcXZfT3c0TjVlV1NRYTdLRE9ZQ3A2Y1NzSzcycWFtanJleTZYVzBxbXN0T3F5TllTLWN0VGt6ak5pMmlnZUxqRkZqdWZXYWxHS0hLdGtvZDhrbTd3b2ZpcThtS1J5ZTZ6YXMxVk5QRGJlaEtCbGJ1M0pFZw?oc=5",
+     "ts": "2026-12-10T19:24:02Z",
+     "summary": ""
+    }
+   ],
+   "tags": [],
+   "score": 50,
+   "level": "PROBABLE",
+   "alerted": "",
+   "status": "new"
+  },
+  {
+   "id": "d20e3349e4d8",
+   "title": "GTA 6 Players Find New Money Glitch After Patch & It’s Just As Good As Before",
+   "first_seen": "2026-12-10T23:01:13Z",
+   "updated": "2026-12-10T23:01:13Z",
+   "items": [
+    {
+     "id": "d20e3349e4d8",
+     "src": "gnews_en",
+     "src_name": "Google News EN",
+     "outlet": "ComicBook.com",
+     "group": "media",
+     "weight": 50,
+     "alert": true,
+     "title": "GTA 6 Players Find New Money Glitch After Patch & It’s Just As Good As Before",
+     "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQRkdkcnNHemdfLWZUTGtyc1Q3Z1NNbGNIYWs1OGFlLU9qNWV5eEV1SG1Vd2N0X3FHWk9MV2t3QTllRUI1eklIek00MWs5Q0lUai1HTks4S2FaaThDd0JVNjhmQk05d3U0U1RoaHB6OEV3YV9ycV92UkEzLVNxZEVqYmFTb2FxVlYzcjdQTG16Z1U0YTdTNEJKZDNiR1R4YVlXNkIxcFNxSEc4Tjd0SDRBb29n?oc=5",
+     "ts": "2026-12-10T20:00:00Z",
+     "summary": ""
+    }
+   ],
+   "tags": [],
+   "score": 50,
+   "level": "PROBABLE",
+   "alerted": "",
+   "status": "new"
+  },
+  {
+   "id": "e4de84dc4d81",
+   "title": "Grand Theft Auto VI becomes a huge hit, and NBA commissioner Adam Silver says its success could inspire a new approach to NBA telecasts",
+   "first_seen": "2026-12-10T23:01:13Z",
+   "updated": "2026-12-10T23:01:13Z",
+   "items": [
+    {
+     "id": "e4de84dc4d81",
+     "src": "gnews_en",
+     "src_name": "Google News EN",
+     "outlet": "Operation Sports",
+     "group": "media",
+     "weight": 50,
+     "alert": true,
+     "title": "Grand Theft Auto VI becomes a huge hit, and NBA commissioner Adam Silver says its success could inspire a new approach to NBA telecasts",
+     "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxQQmY3MWd4X3ZMTWt4MjRHM1ZuYVlibkdYQ29NME1SN1lRaHNTdzVxMEdvRGN3M0MzOGRfR3J5LU5YZWowRGtWNVdnTEV0RjZTNXFSVE5XS3BTcFZzUWRZNHc1dXpGZGpGRlJfZ0Y3LUVsOFZiczh1eW9ZTHNjS3h1Vlc2U1RaNlJGaDZqV0lldHZxWkFUX0s1LURuVlBzX3FUcFVUWXhKZFNYMTcwdlpmeWZvbVByNVBhcjdzdXBPZEsyd2Rhc3pyQTcwN1hIWTUtSmtJR3RKcVl4ZEhKQWtqVnJKZTVyanBTOWFMU04wUXZvOTJwTTdMTHo5cw?oc=5",
+     "ts": "2026-12-10T21:00:00Z",
+     "summary": ""
+    }
+   ],
+   "tags": [],
+   "score": 50,
+   "level": "PROBABLE",
+   "alerted": "",
+   "status": "new"
+  },
+  {
+   "id": "e34bf73bc264",
+   "title": "GTA 6 Declasse Mamba GT Location - Randy's Wish List Guide",
+   "first_seen": "2026-12-10T23:01:13Z",
+   "updated": "2026-12-10T23:01:13Z",
+   "items": [
+    {
+     "id": "e34bf73bc264",
+     "src": "gnews_en",
+     "src_name": "Google News EN",
+     "outlet": "VULKK",
+     "group": "media",
+     "weight": 50,
+     "alert": true,
+     "title": "GTA 6 Declasse Mamba GT Location - Randy's Wish List Guide",
+     "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBzQmR2RHhsR1NER2dQLTBjZFZlaUJnbDRaMGpFeWNTV3lwaHRDR1B6WEd1N2JHTllLSnYyMW13cWNFNlF2QW9oeHBtY0lnWmFUTVZMZ3NqVzZiTzZfOVQ3cWhSaWxzMVEzZHNEMThaWXc4Wkg4OVZYR3RB?oc=5",
+     "ts": "2026-12-10T21:28:41Z",
+     "summary": ""
+    }
+   ],
+   "tags": [],
+   "score": 50,
+   "level": "PROBABLE",
+   "alerted": "",
+   "status": "new"
+  },
+  {
+   "id": "bfb69a64dc6e",
+   "title": "Why Does the Music Change in GTA 6? Justice’s Adaptive Soundtrack Explained",
+   "first_seen": "2026-12-10T23:01:13Z",
+   "updated": "2026-12-10T23:01:13Z",
+   "items": [
+    {
+     "id": "bfb69a64dc6e",
+     "src": "gnews_en",
+     "src_name": "Google News EN",
+     "outlet": "RouteNote",
+     "group": "media",
+     "weight": 50,
+     "alert": true,
+     "title": "Why Does the Music Change in GTA 6? Justice’s Adaptive Soundtrack Explained",
+     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPd0ZBd3ZPNEM0S1ZDSVdnUlpvSVd5TG5vVmdERlIwaHFMTTEtaDJLMWlwcnRNM3VVVDZoT0NQb2FxclBsV2RaOTNLYTlhM0szVHgzWDdYanJxTW1qZ3huRlJDdDJmZ1AtOU5LR2VvQWN3ZnJFYVJuQXhKUnJmUEZGOWk2UGFOeFpDekZWWVUyTE1oSTQ4NTBObFZMRHRZTkZJRWhpbw?oc=5",
+     "ts": "2026-12-10T22:50:00Z",
+     "summary": ""
+    }
+   ],
+   "tags": [],
+   "score": 50,
+   "level": "PROBABLE",
+   "alerted": "",
+   "status": "new"
+  },
+  {
+   "id": "635f838a1452",
+   "title": "North Middle School Principal Says GTA 6 Could Be Why There's an Uptick of Racial Slurs at School",
+   "first_seen": "2026-12-10T23:01:13Z",
+   "updated": "2026-12-10T23:01:13Z",
+   "items": [
+    {
+     "id": "635f838a1452",
+     "src": "gnews_en",
+     "src_name": "Google News EN",
+     "outlet": "Montana Talks",
+     "group": "media",
+     "weight": 50,
+     "alert": true,
+     "title": "North Middle School Principal Says GTA 6 Could Be Why There's an Uptick of Racial Slurs at School",
+     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9Jd3ByWHM2N0NaRi1FWFFYUkRwdFdWYXJybERrREZiU3VBdnF2emhuVVRSa19HY3EyOHV6MU50YmRNelpsT1FwcGd2NDRRU2hnZElMSHVKVXlWLUVqRTM5UVF6SnExN05kRTRyRTFPYw?oc=5",
+     "ts": "2026-12-10T22:53:35Z",
+     "summary": ""
+    }
+   ],
+   "tags": [],
+   "score": 50,
+   "level": "PROBABLE",
+   "alerted": "",
+   "status": "new"
+  },
+  {
    "id": "84ed9011defb",
    "title": "Travis Scott Spotted Filming Music Video in Miami With GTA 6 Lucia Actress Manni L. Perez",
    "first_seen": "2026-12-09T23:31:00Z",
@@ -889,32 +1292,6 @@
    ],
    "tags": [],
    "score": 40,
-   "level": "PROBABLE",
-   "alerted": "",
-   "status": "new"
-  },
-  {
-   "id": "be2e6b7cd752",
-   "title": "Iraq bans ‘Grand Theft Auto VI,’ citing public morality",
-   "first_seen": "2026-12-10T22:10:50Z",
-   "updated": "2026-12-10T22:10:50Z",
-   "items": [
-    {
-     "id": "be2e6b7cd752",
-     "src": "gnews_en",
-     "src_name": "Google News EN",
-     "outlet": "The Washington Post",
-     "group": "media",
-     "weight": 50,
-     "alert": true,
-     "title": "Iraq bans ‘Grand Theft Auto VI,’ citing public morality",
-     "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQOWtfOGRoTWM4bXhZZ0dnWGpudDBURDRRWUdFcmpJY3c1TlJ5bnVUYjlhbTVWQmxTUEN0LVd6Q2J0OTVUSWk5bEFKOWNPUXdnRHRYN1lXbFpXby1STFdUQ3diSHJaVkJhdDI1VnFpZTJndS1TdEdGNmpyZzViY043bEUxWmtyc2wxQUNKS3B6VVJHeV9jSXpyZG85Rm54X1hOVU54MTd1Y2ZoWm9EcnRIQU9fMVlCemJndUtQWU5n?oc=5",
-     "ts": "2026-12-10T22:02:06Z",
-     "summary": ""
-    }
-   ],
-   "tags": [],
-   "score": 50,
    "level": "PROBABLE",
    "alerted": "",
    "status": "new"
@@ -6608,34 +6985,6 @@
    "score": 50,
    "level": "PROBABLE",
    "alerted": "",
-   "status": "new"
-  },
-  {
-   "id": "39973c3b3ac8",
-   "title": "The Game Awards 2026 live report - all the big game reveals while GTA 6 maybe wins everything",
-   "first_seen": "2026-12-10T13:01:44Z",
-   "updated": "2026-12-10T13:01:44Z",
-   "items": [
-    {
-     "id": "39973c3b3ac8",
-     "src": "eurogamer",
-     "src_name": "Eurogamer",
-     "outlet": "",
-     "group": "media",
-     "weight": 70,
-     "alert": true,
-     "title": "The Game Awards 2026 live report - all the big game reveals while GTA 6 maybe wins everything",
-     "url": "https://www.eurogamer.net/the-game-awards-2026-live-report-news-announcements",
-     "ts": "2026-12-10T12:55:00Z",
-     "summary": "Prepare your pots of coffee, it's The Game Awards 2026, which takes place tonight at an ungodly hour for Europeans (though a more palatable time if you're in the Americas) and we'll be covering the news and announcements live as they happen, right here. Read more"
-    }
-   ],
-   "tags": [
-    "анонс"
-   ],
-   "score": 85,
-   "level": "PROBABLE",
-   "alerted": "dup",
    "status": "new"
   },
   {
@@ -85764,220 +86113,14 @@
    "level": "PROBABLE",
    "alerted": "",
    "status": "new"
-  },
-  {
-   "id": "9811d4925c5c",
-   "title": "GTA 6 - ALL BACKYARD WRESTLING CARDS Locations",
-   "first_seen": "2026-12-03T23:01:11Z",
-   "updated": "2026-12-03T23:01:11Z",
-   "items": [
-    {
-     "id": "9811d4925c5c",
-     "src": "gnews_en",
-     "src_name": "Google News EN",
-     "outlet": "YouTube",
-     "group": "media",
-     "weight": 50,
-     "alert": true,
-     "title": "GTA 6 - ALL BACKYARD WRESTLING CARDS Locations",
-     "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTFBhNnRGZmJxOEJNbTBZQkNydGptWlM1TE1mYlhQbzdXYlIzZzIzS0hWSG01OUNvNmtIY1Q0Q2VQU0RJUQ?oc=5",
-     "ts": "2026-12-03T20:51:53Z",
-     "summary": ""
-    }
-   ],
-   "tags": [],
-   "score": 50,
-   "level": "PROBABLE",
-   "alerted": "",
-   "status": "new"
-  },
-  {
-   "id": "11da68f17dd4",
-   "title": "‘GTA 6’ Cut ‘Call of Duty’ and ‘Cyberpunk’ Players in Half",
-   "first_seen": "2026-12-03T16:40:49Z",
-   "updated": "2026-12-03T22:50:49Z",
-   "items": [
-    {
-     "id": "11da68f17dd4",
-     "src": "gtaboom",
-     "src_name": "GTA Boom",
-     "outlet": "",
-     "group": "fansite",
-     "weight": 45,
-     "alert": true,
-     "title": "Call of Duty, Cyberpunk and Battlefield 6 Lost Over Half Their PlayStation Players to GTA 6",
-     "url": "https://www.gtaboom.com/call-of-duty-cyberpunk-and-battlefield-6-lost-over-half-their-playstation-players-to-gta-6-0639",
-     "ts": "2026-12-03T16:36:32Z",
-     "summary": "Daily PlayStation players fell 63% for Cyberpunk 2077, 57% for Battlefield 6 and 56% for Call of Duty after GTA 6 launched, Sensor Tower estimates."
-    },
-    {
-     "id": "f321abd753f3",
-     "src": "gnews_en",
-     "src_name": "Google News EN",
-     "outlet": "Forbes",
-     "group": "media",
-     "weight": 60,
-     "alert": true,
-     "title": "‘GTA 6’ Cut ‘Call of Duty’ and ‘Cyberpunk’ Players in Half",
-     "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOV0JVV0Rta0xkZGI1elNSeUdDUW96OWpQZy1IX2U0RlFzMFR5MmZidHh5dHdqMkJQS2hRNGdLZTllRXY5bHQ0cmo5c1YwWk0tMENWWnZmSE9wS2pQVk5jMFVZVGpUYlJZb0JULXVSRVlnU3RtUUZDeGxIamczYzNhMzRjMUFINkh1TjZPcVY3VEJ0V0l3NWk3U3NCSXhxaVJTS3kzaHo3RVJ2NmVEdVZSWnNTYnA3Sm1CMVlMSWl3QWRaQ3VmbHgyNHZ3NWp2ZW5tWncxeW1n?oc=5",
-     "ts": "2026-12-03T22:16:22Z",
-     "summary": ""
-    },
-    {
-     "id": "bdc6a08f3211",
-     "src": "gnews_en",
-     "src_name": "Google News EN",
-     "outlet": "Yahoo Finance",
-     "group": "media",
-     "weight": 50,
-     "alert": true,
-     "title": "In Its First 11 Days, ‘GTA 6’ Cut ‘Call Of Duty’ And ‘Cyberpunk’ PlayStation Players In Half",
-     "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNeF9mNURYaHhwS2VJU1VYVDRhWTJOV0ZRZGpvS0xkWFZoZ2MyZmtwclBlR0VoUXc1U3JuVjRhd2UxX1JMMmZkelAwa3RZR1E2Rk5rZTBwMGs4T2UtQjM4V3BOMEE0bmZfbzIzdHA3bHIxNVB6aXM3ZlBVcHZnaUs4M0VHUmhrT2pGc19pNE1RWmo?oc=5",
-     "ts": "2026-12-03T22:16:22Z",
-     "summary": ""
-    },
-    {
-     "id": "a4aa2c9f3079",
-     "src": "gnews_en",
-     "src_name": "Google News EN",
-     "outlet": "Yahoo Finance Singapore",
-     "group": "media",
-     "weight": 50,
-     "alert": true,
-     "title": "In Its First 11 Days, ‘GTA 6’ Cut ‘Call Of Duty’ And ‘Cyberpunk’ PlayStation Players In Half, And It Could Get Worse",
-     "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9XUldIeFZoWkI1QnlmY2dfS3NGTkJ5Zkl5SFRWM1NmZ3hSM0xFWmhQaDVweld5T05VcTNPWVM0OE1xRWJhdG1CS01QbDRBVVdaUlBneXZHMm9SRzhkUkxjNm1MNnA2a0xGbFhWaGJLeEUwaTRTMUpr?oc=5",
-     "ts": "2026-12-03T22:16:22Z",
-     "summary": ""
-    }
-   ],
-   "tags": [],
-   "score": 84,
-   "level": "PROBABLE",
-   "alerted": "late",
-   "status": "new"
-  },
-  {
-   "id": "f2e644328224",
-   "title": "GTA 6: где найти спорткар Ascot Queen Bee Paragon",
-   "first_seen": "2026-12-03T22:50:49Z",
-   "updated": "2026-12-03T22:50:49Z",
-   "items": [
-    {
-     "id": "f2e644328224",
-     "src": "gnews_ru",
-     "src_name": "Google News RU",
-     "outlet": "games.gg",
-     "group": "media_ru",
-     "weight": 40,
-     "alert": true,
-     "title": "GTA 6: где найти спорткар Ascot Queen Bee Paragon",
-     "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNNTMyWWszVTk0dWt2cVlvSmVoOWNvdFpWYnliaWRnVTIyN3JUV0lrdmRPV3JGd0NHaVVvdnNaX1pXcHBfOW4xU1dvZ01nc0J5UG9rQmJNWHcxaVBIWHdMQm5DeldveFRoaVQxNUpXVjZQdUlWVWwtRk9QR3ZGN2ZETGJSTy1QclMwdXVIWVpCV1E2OTdZbjJHZmZtSFU4YVZWOGNQUktZNjRBS2hhR29TalUxSU1MRFJIX1NSaERKZG9aVE8zbkE?oc=5",
-     "ts": "2026-12-03T22:17:22Z",
-     "summary": ""
-    }
-   ],
-   "tags": [],
-   "score": 40,
-   "level": "PROBABLE",
-   "alerted": "",
-   "status": "new"
-  },
-  {
-   "id": "8164a72584f0",
-   "title": "Содиректор Rockstar: экономика GTA 6 основана на RDR2",
-   "first_seen": "2026-12-03T22:50:49Z",
-   "updated": "2026-12-03T22:50:49Z",
-   "items": [
-    {
-     "id": "8164a72584f0",
-     "src": "gnews_ru",
-     "src_name": "Google News RU",
-     "outlet": "Techora.ru",
-     "group": "media_ru",
-     "weight": 40,
-     "alert": true,
-     "title": "Содиректор Rockstar: экономика GTA 6 основана на RDR2",
-     "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQbVc3SVU4UDQ5U05hRk5Qclo4b1JrUGd5SFlsSGI4em42RzRtTWFBRExNV2JCZGFQUkNlSU9HY2U1VTlIYzVmVnZYYTRZclBvRjV2aTJmT2xqejBudGg0UWlURlV0Y2stclBWVUVGNTVDT05aWk1SejJnNzdJYW83aUdVTjhrQQ?oc=5",
-     "ts": "2026-12-03T22:35:15Z",
-     "summary": ""
-    }
-   ],
-   "tags": [],
-   "score": 40,
-   "level": "PROBABLE",
-   "alerted": "",
-   "status": "new"
-  },
-  {
-   "id": "8b9110878343",
-   "title": "How to rob ATMs in GTA 6",
-   "first_seen": "2026-12-03T22:50:49Z",
-   "updated": "2026-12-03T22:50:49Z",
-   "items": [
-    {
-     "id": "8b9110878343",
-     "src": "gnews_en",
-     "src_name": "Google News EN",
-     "outlet": "Polygon.com",
-     "group": "media",
-     "weight": 50,
-     "alert": true,
-     "title": "How to rob ATMs in GTA 6",
-     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBYTTcyU0VWTF9MOVJsZjNVVGI2TEF0dE9ZQ1h1dnBmN2p3dlVROGtOQ0NxN0Zha3RLR0JTUWdYTmJ6Y3ZkSjdLU0ZsSWhlM3VxRWFJaGI0TmNXQmxNQkFhcDhlZTNUQnNVQVdCdUlRUE4?oc=5",
-     "ts": "2026-12-03T22:40:30Z",
-     "summary": ""
-    }
-   ],
-   "tags": [],
-   "score": 50,
-   "level": "PROBABLE",
-   "alerted": "",
-   "status": "new"
-  },
-  {
-   "id": "ac91540595b4",
-   "title": "GTA 6 Locks Players Out of Casinos, But That May Change in the Future",
-   "first_seen": "2026-12-03T22:50:49Z",
-   "updated": "2026-12-03T22:50:49Z",
-   "items": [
-    {
-     "id": "ac91540595b4",
-     "src": "gnews_en",
-     "src_name": "Google News EN",
-     "outlet": "IGN",
-     "group": "media",
-     "weight": 70,
-     "alert": true,
-     "title": "GTA 6 Locks Players Out of Casinos, But That May Change in the Future",
-     "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBtb29Oa2N4Q3lQcGk2YXoxaG1ndUtyYUYzeE5Na2JUdF84dGl3WVpNcEdraVpFUVhNdENwbW5hTS00QWN4dmY2VnVFNm5QeUt0VFFoWXRtOXhKQS1IYjNwUkw0bVotLU42VnN2OTlKc2NVRXFtRXhUb0tn?oc=5",
-     "ts": "2026-12-03T22:44:34Z",
-     "summary": ""
-    }
-   ],
-   "tags": [],
-   "score": 70,
-   "level": "PROBABLE",
-   "alerted": "yellow",
-   "status": "new",
-   "ai": {
-    "title_ru": "❗️Казино в GTA 6 закрыто: что известно",
-    "summary": "По данным IGN, в GTA 6 игроки не могут зайти в казино, но это может измениться в будущем. Официально Rockstar это не подтверждала. Пока неясно, временная ли это мера или часть релиза.",
-    "idea": "Короткий разбор: почему казино закрыто и как это менялось в GTA Online — чего ждать игрокам. Зрителю важно понять, облом ли это или задел под будущие обновления.",
-    "hook": "Казино в GTA 6 закрыто на запуске — вот что об этом известно.",
-    "stars": 3,
-    "scale": 5,
-    "model": "GigaChat-3-Ultra",
-    "at": "2026-12-03T22:50:54Z"
-   },
-   "msg_id": 2955
   }
  ],
  "meta": {
   "started": "2026-10-14T06:27:48Z",
-  "last_run": "2026-12-10T22:50:47Z",
+  "last_run": "2026-12-10T23:01:16Z",
   "last_log": [
-   "rockstar_site: 0/7",
-   "gnews_en: 99/100",
+   "rockstar_site: 0/5",
+   "gnews_en: 97/100",
    "gnews_ru: 92/100",
    "gamesbeat: 1/10",
    "vgc: 4/10",
