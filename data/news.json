@@ -1,6 +1,58 @@
 {
  "stories": [
   {
+   "id": "f4f50a0bdf2b",
+   "title": "GTA VI Leads To PS5 Shortages",
+   "first_seen": "2026-12-10T08:20:47Z",
+   "updated": "2026-12-10T08:20:47Z",
+   "items": [
+    {
+     "id": "f4f50a0bdf2b",
+     "src": "gnews_en",
+     "src_name": "Google News EN",
+     "outlet": "TheFutureParty",
+     "group": "media",
+     "weight": 50,
+     "alert": true,
+     "title": "GTA VI Leads To PS5 Shortages",
+     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9YRjhBVnJWbGdpU08wb1pGREFKTkFRLXA5UTJ6QWFWRUJscF9DMlN2QjlSV0pmWnNhV19wcEN3dGVucnZYTXhCTGo0NGU3SjladmF2WlBUZzlrSGFmTVEyNWhlbzJtTEJTaUg4?oc=5",
+     "ts": "2026-12-10T08:00:53Z",
+     "summary": ""
+    }
+   ],
+   "tags": [],
+   "score": 50,
+   "level": "PROBABLE",
+   "alerted": "",
+   "status": "new"
+  },
+  {
+   "id": "693e206f8678",
+   "title": "Почему девушки запрещают парням играть в GTA VI и ревнуют к Лусии?",
+   "first_seen": "2026-12-10T08:20:47Z",
+   "updated": "2026-12-10T08:20:47Z",
+   "items": [
+    {
+     "id": "693e206f8678",
+     "src": "gnews_ru",
+     "src_name": "Google News RU",
+     "outlet": "Mobile-review.com",
+     "group": "media_ru",
+     "weight": 40,
+     "alert": true,
+     "title": "Почему девушки запрещают парням играть в GTA VI и ревнуют к Лусии?",
+     "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOY2toMTJZQmY3bFZBb0tBRGlfamEyR1diWlZmR0JMMXNobzcwVXdPaV8zcWphSUE2N1h4UEdUSmNtWEVmdWlhanJKV1BWbnR3eFVqdXpKTnlBVmFjOEhkOUQ1amtZOXBNdDRMUzNVbFJrTlQwaDhYSEVfbVF3Y1NGTVh3VThHWjBxbUs4ZGkwSjYzOWZic3FzNGE0S1VQSG40N19wRWJNaHpVaFV6M0RSUEZIX01IV1k?oc=5",
+     "ts": "2026-12-10T08:10:48Z",
+     "summary": ""
+    }
+   ],
+   "tags": [],
+   "score": 40,
+   "level": "PROBABLE",
+   "alerted": "",
+   "status": "new"
+  },
+  {
    "id": "a2d3c956efc5",
    "title": "GTA 6 Online reportedly won't come until summer 2027 at the earliest, unlike GTA 5 and Red Dead Redemption 2's quick turnarounds",
    "first_seen": "2026-12-09T14:40:52Z",
@@ -90494,37 +90546,11 @@
    "status": "new",
    "ai_fail": 1,
    "ai_error": "URLError: <urlopen error timed out>"
-  },
-  {
-   "id": "8e293b4fb780",
-   "title": "Rockstar Focused On Timelessness Rather Than “6-7 Memes” For GTA 6",
-   "first_seen": "2026-12-03T08:20:47Z",
-   "updated": "2026-12-03T08:20:47Z",
-   "items": [
-    {
-     "id": "8e293b4fb780",
-     "src": "gnews_en",
-     "src_name": "Google News EN",
-     "outlet": "OpenCritic",
-     "group": "media",
-     "weight": 50,
-     "alert": true,
-     "title": "Rockstar Focused On Timelessness Rather Than “6-7 Memes” For GTA 6",
-     "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPWnRHSHVuV0VlWUZpSTYzTmdERVNla050ZE5EQmlWWnhsTkRYWDg5OUhpZU11c0ZJMGRlTU5mck9mTVNIZm84X3FSeGJ1T0thbGV1U2dDQkRhNEswTzVjNDJtTUowbFhKUE9rRDV0Qk9VN1JNa3BzQklwTEZvdHNEOU1mMWNLdTNnTHJJbVFjeFpIbjd6OWgwaXJjMTY4YWM?oc=5",
-     "ts": "2026-12-03T08:10:59Z",
-     "summary": ""
-    }
-   ],
-   "tags": [],
-   "score": 50,
-   "level": "PROBABLE",
-   "alerted": "",
-   "status": "new"
   }
  ],
  "meta": {
   "started": "2026-10-14T06:27:48Z",
-  "last_run": "2026-12-10T08:14:37Z",
+  "last_run": "2026-12-10T08:20:47Z",
   "last_log": [
    "rockstar_site: 0/2",
    "gnews_en: 98/100",
