@@ -4,7 +4,7 @@
    "id": "a2d3c956efc5",
    "title": "GTA 6 Online reportedly won't come until summer 2027 at the earliest, unlike GTA 5 and Red Dead Redemption 2's quick turnarounds",
    "first_seen": "2026-12-09T14:40:52Z",
-   "updated": "2026-12-10T10:40:53Z",
+   "updated": "2026-12-10T10:50:48Z",
    "items": [
     {
      "id": "a2d3c956efc5",
@@ -512,16 +512,137 @@
      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOaVk4UzgtZVpDNm5BckJZMDl2ekhiN1NJeHd4cGZHR0JGQlRna2Z6bGJ4Y3ZNZERWNVJSZ01CMXlNcXRnTGZCcUpuX0lwcDA3ZkYyV21lZlpWdTl6V282cGxpa3loRjNVRTctOEpMUlhOVUM4UF9jOFc2azRKWDRTQWt0RHJRQVpzUUk1U0V2Ny1xN1JWMHhwbC1rb1p6WkdvU2luLTFzU0ZEc2czazI0?oc=5",
      "ts": "2026-12-10T09:19:17Z",
      "summary": ""
+    },
+    {
+     "id": "3b73b7ed9e27",
+     "src": "gnews_en",
+     "src_name": "Google News EN",
+     "outlet": "ScreenRant",
+     "group": "media",
+     "weight": 50,
+     "alert": true,
+     "title": "GTA 6 Online Mode Release Window Leak Confirms We're In For A Long Wait",
+     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5QV1FPM1duYk9MMXFuV2hmRmU1ZnhNR0FCWlNIdWNOdHVqc3NxUWZ3NENrTTRDVnFtdHRzWVp3NWI5dUl3MGVCSTFxM1E0UDNFSVpHZWJNeHZjcFdBR2VxRUxEMWlaRm1NeWVyaFJnYw?oc=5",
+     "ts": "2026-12-10T10:43:56Z",
+     "summary": ""
     }
    ],
    "tags": [
     "Online",
-    "дата/перенос"
+    "анонс",
+    "дата/перенос",
+    "слив"
    ],
    "score": 100,
    "level": "HIGH CONFIDENCE",
    "alerted": "dup",
    "status": "new"
+  },
+  {
+   "id": "ce1e67ba0f05",
+   "title": "Ирак запретил GTA VI и пригрозил продавцам штрафом в $20 тысяч",
+   "first_seen": "2026-12-09T15:10:55Z",
+   "updated": "2026-12-10T10:50:48Z",
+   "items": [
+    {
+     "id": "ce1e67ba0f05",
+     "src": "gnews_ru",
+     "src_name": "Google News RU",
+     "outlet": "airpress.kz",
+     "group": "media_ru",
+     "weight": 40,
+     "alert": true,
+     "title": "Ирак запретил GTA VI и пригрозил продавцам штрафом в $20 тысяч",
+     "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5aMERNYzBJeDc2dnRVZjBMN3o4SDAwTDdOb1NmM2gtR1daZVlBM1lMYjZwYjlkeDAySHAtb2VOdlhaSjZ2Mm0wUFUxRnUtbHcyRUYzejF2MkNkVEM0T2lhdUVWTEZadE1yOFNXZGFBUTVfUE8ydDJoeg?oc=5",
+     "ts": "2026-12-09T14:50:28Z",
+     "summary": ""
+    },
+    {
+     "id": "18383b9b5f78",
+     "src": "gnews_ru",
+     "src_name": "Google News RU",
+     "outlet": "Yeni Müsavat - Onlayn ictimai-siyasi qəzet",
+     "group": "media_ru",
+     "weight": 40,
+     "alert": true,
+     "title": "Ирак запретил GTA 6: нарушителям грозит штраф до 20 тысяч долларов",
+     "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPeGJ3azUyZDNRVU05N1BNZ3A2T2lzVFVKdlh3anlqT2ROUlBpNF9kd3FTUXZNLVcwTXJkY1NfQkJ2Q2t0SFRJVmlHR2JlZlpSWENhb0Z0ZVNSZ1dYWXI5U095X2J4V1M2LTNKM21NZVNweURxb0hCWEs3Ujl6OGFSX0xIaGw3VjBteW5GY0p2bmVJUVJLMkkyWVB5WDQ3Y0M1dkRZUXZQbGxVMHNxbDh4NA?oc=5",
+     "ts": "2026-12-10T08:42:00Z",
+     "summary": ""
+    }
+   ],
+   "tags": [
+    "цена/издания"
+   ],
+   "score": 63,
+   "level": "PROBABLE",
+   "alerted": "yellow",
+   "status": "new",
+   "ai": {
+    "title_ru": "❗️Ирак запретил GTA 6: штраф $20 тысяч",
+    "summary": "Ирак запретил GTA 6 и пригрозил продавцам штрафом до 20 тысяч долларов. Об этом сообщает airpress.kz.",
+    "idea": "Карта мира с подсветкой Ирака и счётчиком штрафа — коротко и наглядно. Зрителю интересно, где ещё могут запретить игру и как это влияет на релиз.",
+    "hook": "Ирак запретил GTA 6 и выставил продавцам штраф в 20 тысяч долларов.",
+    "stars": 3,
+    "scale": 5,
+    "model": "GigaChat-3-Ultra",
+    "at": "2026-12-09T15:11:03Z"
+   },
+   "msg_id": 3268
+  },
+  {
+   "id": "e430dbc7c5c4",
+   "title": "Главные киноотсылки GTA VI",
+   "first_seen": "2026-12-10T10:50:48Z",
+   "updated": "2026-12-10T10:50:48Z",
+   "items": [
+    {
+     "id": "e430dbc7c5c4",
+     "src": "gnews_ru",
+     "src_name": "Google News RU",
+     "outlet": "КиноРепортер",
+     "group": "media_ru",
+     "weight": 40,
+     "alert": true,
+     "title": "Главные киноотсылки GTA VI",
+     "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9sU3pZSThlYzlvLTdSQUJTb0VoNC0xRWMtLTBDSEtXRzFQQnpXaGF6WUJNRUMyQjRCdmpBbHFHckIxQm5QVjRabkh3VUxZQdIBU0FVX3lxTE1JUEpLamczNVMtR0JSaFhWbGFrWHBwOEYyWUUyRTM3cXo3UkJWOVlseUlkYlpLTF9wMHo1WFg4bkhqOU0xS2NTbTdLWm9tZF9lNTg4?oc=5",
+     "ts": "2026-12-10T05:33:00Z",
+     "summary": ""
+    }
+   ],
+   "tags": [],
+   "score": 40,
+   "level": "PROBABLE",
+   "alerted": "",
+   "status": "new"
+  },
+  {
+   "id": "f228d68f6783",
+   "title": "'They're in Love With Jason' — GTA 6 Is a Hit in This French Retirement Home, Particularly With an 82-Year-Old Grandmother Who Lost Her Husband Just 8 Months Ago",
+   "first_seen": "2026-12-10T10:50:48Z",
+   "updated": "2026-12-10T10:50:48Z",
+   "items": [
+    {
+     "id": "f228d68f6783",
+     "src": "gnews_en",
+     "src_name": "Google News EN",
+     "outlet": "IGN",
+     "group": "media",
+     "weight": 70,
+     "alert": true,
+     "title": "'They're in Love With Jason' — GTA 6 Is a Hit in This French Retirement Home, Particularly With an 82-Year-Old Grandmother Who Lost Her Husband Just 8 Months Ago",
+     "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE0yb2VpQzlvWGhQVVNma3lJOWVCdU5Jb2FqVzJuVUpqXzBDU0wxbzJJQkp4ajJqQUVUeDFwbVUzVnRvVWZyOTdQZ0JqMzA0YTdzSGY0UG5iN2NYaXkzWlRXYV9ORGRrTk43QlZOYW5icm5BNExHcHZjVA?oc=5",
+     "ts": "2026-12-10T10:40:09Z",
+     "summary": ""
+    }
+   ],
+   "tags": [],
+   "score": 70,
+   "level": "PROBABLE",
+   "alerted": "",
+   "status": "new",
+   "ai_fail": 1,
+   "ai_error": "URLError: <urlopen error timed out>"
   },
   {
    "id": "ac17b89f98a1",
@@ -11833,45 +11954,6 @@
    "level": "PROBABLE",
    "alerted": "",
    "status": "new"
-  },
-  {
-   "id": "ce1e67ba0f05",
-   "title": "Ирак запретил GTA VI и пригрозил продавцам штрафом в $20 тысяч",
-   "first_seen": "2026-12-09T15:10:55Z",
-   "updated": "2026-12-09T15:10:55Z",
-   "items": [
-    {
-     "id": "ce1e67ba0f05",
-     "src": "gnews_ru",
-     "src_name": "Google News RU",
-     "outlet": "airpress.kz",
-     "group": "media_ru",
-     "weight": 40,
-     "alert": true,
-     "title": "Ирак запретил GTA VI и пригрозил продавцам штрафом в $20 тысяч",
-     "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5aMERNYzBJeDc2dnRVZjBMN3o4SDAwTDdOb1NmM2gtR1daZVlBM1lMYjZwYjlkeDAySHAtb2VOdlhaSjZ2Mm0wUFUxRnUtbHcyRUYzejF2MkNkVEM0T2lhdUVWTEZadE1yOFNXZGFBUTVfUE8ydDJoeg?oc=5",
-     "ts": "2026-12-09T14:50:28Z",
-     "summary": ""
-    }
-   ],
-   "tags": [
-    "цена/издания"
-   ],
-   "score": 55,
-   "level": "PROBABLE",
-   "alerted": "yellow",
-   "status": "new",
-   "ai": {
-    "title_ru": "❗️Ирак запретил GTA 6: штраф $20 тысяч",
-    "summary": "Ирак запретил GTA 6 и пригрозил продавцам штрафом до 20 тысяч долларов. Об этом сообщает airpress.kz.",
-    "idea": "Карта мира с подсветкой Ирака и счётчиком штрафа — коротко и наглядно. Зрителю интересно, где ещё могут запретить игру и как это влияет на релиз.",
-    "hook": "Ирак запретил GTA 6 и выставил продавцам штраф в 20 тысяч долларов.",
-    "stars": 3,
-    "scale": 5,
-    "model": "GigaChat-3-Ultra",
-    "at": "2026-12-09T15:11:03Z"
-   },
-   "msg_id": 3268
   },
   {
    "id": "1fae925dae2b",
@@ -90145,232 +90227,15 @@
    "level": "PROBABLE",
    "alerted": "",
    "status": "new"
-  },
-  {
-   "id": "d52340c91b44",
-   "title": "Here's where to steal the Piccia Furia for Randy in GTA 6",
-   "first_seen": "2026-12-03T10:50:51Z",
-   "updated": "2026-12-03T10:50:51Z",
-   "items": [
-    {
-     "id": "d52340c91b44",
-     "src": "gnews_en",
-     "src_name": "Google News EN",
-     "outlet": "PC Gamer",
-     "group": "media",
-     "weight": 65,
-     "alert": true,
-     "title": "Here's where to steal the Piccia Furia for Randy in GTA 6",
-     "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPNUgxVDNLbG9UNkhIVzAtMkRTWlJUazE3WWNFZzdtN2lLRkppRmx6bGxhMHlFbDgwYU1tZmhjWHVRLThvb2RiejY4MTZfc2JvTjBmY0Q4UWJMWVVFM3VOVFdoMWd2RHhpa0xpVnhBTnNLY0RJUHBJQ2VhVlJDYlJFcw?oc=5",
-     "ts": "2026-12-03T10:37:03Z",
-     "summary": ""
-    }
-   ],
-   "tags": [],
-   "score": 65,
-   "level": "PROBABLE",
-   "alerted": "yellow",
-   "status": "new",
-   "ai": {
-    "title_ru": "Где угнать Piccia Furia для Рэнди в GTA 6",
-    "summary": "PC Gamer рассказал, где угнать Piccia Furia для Рэнди в GTA 6. Издание опубликовало место и условия задания, без спойлеров сюжета.",
-    "idea": "Быстрый маршрут до Piccia Furia и угон для Рэнди: где искать, как забрать и уехать без розыска. Зрителю важно не тратить время на поиски.",
-    "hook": "Нужна Piccia Furia для Рэнди? Показываю, где её взять без розыска.",
-    "stars": 3,
-    "scale": 5,
-    "model": "GigaChat-3-Ultra",
-    "at": "2026-12-03T10:50:54Z"
-   },
-   "msg_id": 2894
-  },
-  {
-   "id": "ab4843fd75e7",
-   "title": "Игроки GTA 6 избивают прохожих ради очков, которых нет в магазинах",
-   "first_seen": "2026-12-03T10:50:51Z",
-   "updated": "2026-12-03T10:50:51Z",
-   "items": [
-    {
-     "id": "ab4843fd75e7",
-     "src": "gnews_ru",
-     "src_name": "Google News RU",
-     "outlet": "Shazoo",
-     "group": "media_ru",
-     "weight": 50,
-     "alert": true,
-     "title": "Игроки GTA 6 избивают прохожих ради очков, которых нет в магазинах",
-     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNRENsSnVqVnNsUkZ6aHdiUnNHbWRtTUxTb0VxbWk0cTRDRnM0MWdiSHlYLVE2cmZmTEJTMnFxbmQ2WXEtRFlTcWxDbl9seHppY0RIZGVFRjJ6VHhDWGFlX0JrU3V0Zkd1QVh2Zm1DQkRfdHRSRVAwN2tid185WWcwd0dKWFpiZmVzNDJpV1JFVVNjRW1aYVJ1bWpKNkR5X3VKci05Wg?oc=5",
-     "ts": "2026-12-03T10:40:00Z",
-     "summary": ""
-    }
-   ],
-   "tags": [],
-   "score": 50,
-   "level": "PROBABLE",
-   "alerted": "",
-   "status": "new"
-  },
-  {
-   "id": "5df9553ee71c",
-   "title": "Game Mode: ‘Grand Theft Auto VI’ Is Finally Here : 1A",
-   "first_seen": "2026-12-02T18:50:53Z",
-   "updated": "2026-12-03T10:40:57Z",
-   "items": [
-    {
-     "id": "5df9553ee71c",
-     "src": "gnews_en",
-     "src_name": "Google News EN",
-     "outlet": "NPR",
-     "group": "media",
-     "weight": 50,
-     "alert": true,
-     "title": "Game Mode: ‘Grand Theft Auto VI’ Is Finally Here : 1A",
-     "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNaHNEbE1jMkZCMkhSNFg5SDRsV3RTNVo5WnhVRWtLR0prWmU3b1IwMGtCYlRyQ29FUW8xUVZIYkZaSGwxQm9idGpQUWt0dXcxSi1iLUF2Z1VSTjZwekZid2RuREZCN2NFbVotMjFNOWtWbVFfUjBYN2JFbEtlcXplemJTM0FTVG1NWHFzV29ZTGs5T3B6?oc=5",
-     "ts": "2026-12-02T18:41:28Z",
-     "summary": ""
-    },
-    {
-     "id": "9531fd51f0c3",
-     "src": "gnews_en",
-     "src_name": "Google News EN",
-     "outlet": "1A | Speak Freely",
-     "group": "media",
-     "weight": 50,
-     "alert": true,
-     "title": "Game Mode: ‘Grand Theft Auto VI’ is finally here",
-     "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBuMTBOYVRrTzA2R1hDOUxScUZrcUFBcUpXNmVjbmttR1p5SHhqcmRhc3RfdUE0MllIR2p0cVlpaTQzMXFyVENnbjdhTlVtZ0pkNmRBbWp1ZGNnTjhORWhkSm1uZ19sMGNKU1JMdlFZNF93SHpvSTNPa0U0ZHMzdw?oc=5",
-     "ts": "2026-12-02T16:51:28Z",
-     "summary": ""
-    },
-    {
-     "id": "1d22858c25ff",
-     "src": "gnews_en",
-     "src_name": "Google News EN",
-     "outlet": "WAMU",
-     "group": "media",
-     "weight": 50,
-     "alert": true,
-     "title": "Game Mode: ‘Grand Theft Auto VI’ is finally here",
-     "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQdWFmek5Odmh4eGlTajFmbHQ2bVlWd0JnLTlHRUM4cDlfYktSdnNIMGVNd3phRjRWWlo5eWFFMkFNWlpXUnNfM2Y5UTN1WHNsS2o2aU0zeHFyX19VTE5EZmFlbnBtNk1ad1hCU0FZNDFlRmRiRldtN2xaLUZCWEpKekE0ckU?oc=5",
-     "ts": "2026-12-03T10:31:37Z",
-     "summary": ""
-    }
-   ],
-   "tags": [],
-   "score": 66,
-   "level": "PROBABLE",
-   "alerted": "yellow",
-   "status": "new",
-   "ai": {
-    "title_ru": "GTA 6 уже вышла: что обсуждают в эфире NPR",
-    "summary": "В эфире NPR и 1A вышел выпуск, посвящённый релизу GTA 6. Ведущие обсудили старт игры и реакцию игроков. Это подкаст о выходе, а не новая информация от Rockstar.",
-    "idea": "Короткая нарезка ярких фраз из эфира NPR с геймплей-кадром GTA 6. Зрителю интересно услышать, как обсуждают релиз на федеральном радио.",
-    "hook": "Федеральное радио обсуждает GTA 6 в день релиза — вот что прозвучало.",
-    "stars": 3,
-    "scale": 5,
-    "model": "GigaChat-3-Ultra",
-    "at": "2026-12-02T19:20:56Z"
-   },
-   "msg_id": 2846
-  },
-  {
-   "id": "0de7ed2868d9",
-   "title": "GTA 6 boosted GTA 5 Steam players by +70%, Red Dead Redemption 2 players by +100%",
-   "first_seen": "2026-12-03T10:40:57Z",
-   "updated": "2026-12-03T10:40:57Z",
-   "items": [
-    {
-     "id": "0de7ed2868d9",
-     "src": "gnews_en",
-     "src_name": "Google News EN",
-     "outlet": "TweakTown",
-     "group": "media",
-     "weight": 50,
-     "alert": true,
-     "title": "GTA 6 boosted GTA 5 Steam players by +70%, Red Dead Redemption 2 players by +100%",
-     "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNXzh4OTF5a1o5T2tSMU9iRzF3VUhFdDA4OW5CQ3hudXZHU1VwOGpxa1R1QmI3dUZzV1liYzhVb3JXYWdyRFhzYVdPMklOVlZiUHZxajhRQmlUN3NCLU5PSmNBTmxfMEJxWVB0UnlWZC0yUU4xeWVxSlluWU94QnJEWUVFLUcxMTNxOWlaX3RvTnVhRkFoS3c3VzNrVUhmUGExanF1UkNHNnFhdVJ3WDUzTGlUREV4VU9CUU5CNUNiTklPQU1KXzZTVEFtZUhXWDhScFRmU2dBRS1ZdFZGNWFuM2dWRFJWdw?oc=5",
-     "ts": "2026-12-03T10:29:03Z",
-     "summary": ""
-    }
-   ],
-   "tags": [
-    "ПК"
-   ],
-   "score": 65,
-   "level": "PROBABLE",
-   "alerted": "dup",
-   "status": "new"
-  },
-  {
-   "id": "b369a7c484df",
-   "title": "A man who claimed to be the protagonist of GTA VI ends up arrested for stealing a car and committing two break-ins",
-   "first_seen": "2026-12-03T10:40:57Z",
-   "updated": "2026-12-03T10:40:57Z",
-   "items": [
-    {
-     "id": "b369a7c484df",
-     "src": "gnews_en",
-     "src_name": "Google News EN",
-     "outlet": "MARCA",
-     "group": "media",
-     "weight": 50,
-     "alert": true,
-     "title": "A man who claimed to be the protagonist of GTA VI ends up arrested for stealing a car and committing two break-ins",
-     "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxNeTI2c0RpaTJtbzdvejR4REllQS1lcG5QcGVPWDNhVG9PdGdnZGQwMTBLU3c0QzlxZ2kzOHc5NVZtVEhyVTV2ZlRWSWNCZ29XdDR5VlNaRm5hS00xd3ZkLURoV0J5ZEc3WHZUNFA3OEM3TS1lYVpGdUk2dFlYRDZyeUZXWm1XQjM3VUo3RW5aLUk4Vk1OWk9tX2VXSWEyclZRNGJPTzUxb1FtMUNyTEZWa190TDg2YUtVeEZQdW5JSGpkR3gtVUgySFRYMXFWcXc4MnV1dFE1NEp6U0IzbERyd19FWWtGMWg3RWhMZi0wcDV6cGs1VS1wWkczYlVhcXFEWFF30gGDAkFVX3lxTFBTOWE3Nmd6WjBDTFlndkRQQUNIYm1tR0xSZHYzZ3dmZE1BVnNTZmxRdHlrSHlPU0dMcFNIQ1o3Q0xzTlpmcUxsZUxVbWxraF9QeFR3ODluM1Zxai14UnZSWHd5ZHNOOHdrQ1hHajhhZm9HbXJtcjBxNkJtOEZkMlZVNXZCRWxmSDZxZUxhMlRqYi1sdDd5MEM1TTRNbW4wWFg3MG5vcGhvMXFqVHR6c2JLdURhRmFjLW1QZzlPNENwWTJxbU05Q3FSckQwX3gzckZxTm41T3FnVkpFUS1WUllNZmp6ZElnRUN5Sy1ROVp5cmFqYXExQ2pzMjQ0OHhEVXFnYlE?oc=5",
-     "ts": "2026-12-03T10:33:51Z",
-     "summary": ""
-    }
-   ],
-   "tags": [],
-   "score": 50,
-   "level": "PROBABLE",
-   "alerted": "",
-   "status": "new"
-  },
-  {
-   "id": "83e85febc097",
-   "title": "Это лучшая интерактивная карта для GTA VI — на ней вы увидете все коллекционные предметы, эксклюзивные тачки, легендарное оружие, сокровища и многое другое Сам ",
-   "first_seen": "2026-12-03T10:40:57Z",
-   "updated": "2026-12-03T10:40:57Z",
-   "items": [
-    {
-     "id": "83e85febc097",
-     "src": "tg_gta6deluxe",
-     "src_name": "TG @gta6deluxe",
-     "outlet": "",
-     "group": "telegram_ru",
-     "weight": 55,
-     "alert": true,
-     "title": "Это лучшая интерактивная карта для GTA VI — на ней вы увидете все коллекционные предметы, эксклюзивные тачки, легендарное оружие, сокровища и многое другое Сам ",
-     "url": "https://t.me/gta6deluxe/2600",
-     "ts": "2026-12-03T10:35:08Z",
-     "summary": "⚡️ Это лучшая интерактивная карта для GTA VI — на ней вы увидете все коллекционные предметы, эксклюзивные тачки, легендарное оружие, сокровища и многое другое Сам сайт находится — тут. Сохраняем и пользуемся, чтобы пройти игру на 100% 😀 Подписаться | Наш…"
-    }
-   ],
-   "tags": [],
-   "score": 55,
-   "level": "PROBABLE",
-   "alerted": "yellow",
-   "status": "new",
-   "ai": {
-    "title_ru": "🗺️ Лучшая интерактивная карта GTA 6: всё для 100%",
-    "summary": "По сообщению канала @gta6deluxe, появилась интерактивная карта GTA VI со всеми коллекционными предметами, эксклюзивными машинами, легендарным оружием и сокровищами. Она поможет пройти игру на 100%.",
-    "idea": "Короткая демонстрация карты с быстрым поиском коллекционок и машин — зритель сразу видит, как сэкономить время на 100% прохождении.",
-    "hook": "Смотри, где лежат все коллекционки и тачки в GTA 6 — карта за 10 секунд.",
-    "stars": 3,
-    "scale": 5,
-    "model": "GigaChat-3-Ultra",
-    "at": "2026-12-03T10:41:01Z"
-   },
-   "msg_id": 2893
   }
  ],
  "meta": {
   "started": "2026-10-14T06:27:48Z",
-  "last_run": "2026-12-10T10:40:53Z",
+  "last_run": "2026-12-10T10:52:19Z",
   "last_log": [
-   "rockstar_site: 0/3",
+   "rockstar_site: 0/2",
    "gnews_en: 98/100",
-   "gnews_ru: 95/100",
+   "gnews_ru: 96/100",
    "gamesbeat: 1/10",
    "vgc: 3/10",
    "insider_gaming: 2/10",
