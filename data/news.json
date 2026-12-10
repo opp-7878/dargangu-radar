@@ -4,7 +4,7 @@
    "id": "a2d3c956efc5",
    "title": "GTA 6 Online reportedly won't come until summer 2027 at the earliest, unlike GTA 5 and Red Dead Redemption 2's quick turnarounds",
    "first_seen": "2026-12-09T14:40:52Z",
-   "updated": "2026-12-10T10:10:50Z",
+   "updated": "2026-12-10T10:20:51Z",
    "items": [
     {
      "id": "a2d3c956efc5",
@@ -486,6 +486,19 @@
      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOdDUwV2xpWllJZ2pwOEZkQm1oaDlDUEQ3cDNWTGRhYlNjT0R3TTFpSi1EZ2VpWDRmeldGVGRiX0s1X0RZWmxYSkdtYXdBMGFCTVRtY1lnLVoxZjl5TEU3N2tQTW1QNDNrb1NUY3dRN3BMTmJQMmlORnBZd3ZBUnJETnN1YzNzdUNkLVJaQkVKWnN1aGF1Q0Z5OTk2MEZ0eHNOcFpF?oc=5",
      "ts": "2026-12-10T10:00:00Z",
      "summary": ""
+    },
+    {
+     "id": "1f74e8b56130",
+     "src": "gnews_en",
+     "src_name": "Google News EN",
+     "outlet": "GamingBolt",
+     "group": "media",
+     "weight": 50,
+     "alert": true,
+     "title": "GTA 6’s Online Mode is Targeting Summer 2027, Possibly Launching Later – Rumor",
+     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQXzBlV014ZENJaVJkTGx2d1gwbG15bVNNdXN6NkppaHV6cktiNGx6MExkZFg5VklfNEgtUXh0MjZwdkw2STIzQkdEcXRjNXlxRGVUWFNrMlpaYkxBRWd4UkVsamt3a0UtVFNJVXZhRDd2LVU4OWg0QktUWHh6WmVMZ1lzVk9hSHlIOWo4bXowbUhuVkptQkR3ZFFNRDlLdw?oc=5",
+     "ts": "2026-12-10T10:14:20Z",
+     "summary": ""
     }
    ],
    "tags": [
@@ -495,6 +508,206 @@
    "score": 100,
    "level": "HIGH CONFIDENCE",
    "alerted": "dup",
+   "status": "new"
+  },
+  {
+   "id": "b1637ce22902",
+   "title": "Rockstar Delayed ‘GTA 6’ Twice Before November 19, 2026",
+   "first_seen": "2026-12-10T09:40:49Z",
+   "updated": "2026-12-10T10:20:50Z",
+   "items": [
+    {
+     "id": "b1637ce22902",
+     "src": "gnews_en",
+     "src_name": "Google News EN",
+     "outlet": "Forbes",
+     "group": "media",
+     "weight": 60,
+     "alert": true,
+     "title": "Rockstar Delayed ‘GTA 6’ Twice Before November 19, 2026",
+     "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNOG00U09SNGs4Zm01OXZjdWhFc2RQTlVBeHQ4eTZrcU9abUFPcG5SNW5GTF8zU2tMWWtsTi1QbnJrNUpJQXNJNjZDUFEtUmFVSnh4NnEwS2ZQOXZvNnRCVnBCOFdwc0VjLXpfQk90UzhISGd0SjRTcDdGWlJha1RqcnFFaVp0X1ctd05ZMjUyOUVGc2N5R3BEMnVrWkw0R1E2aVVKUEtDZDMzQkZPTFVuOUpUeC0tSHJDbWYzU2d3LVZUTlpKVUFmQURsMjFCM2tWdWhENmNTWW8xUQ?oc=5",
+     "ts": "2026-12-10T09:33:37Z",
+     "summary": ""
+    },
+    {
+     "id": "0d737fb4601f",
+     "src": "gnews_en",
+     "src_name": "Google News EN",
+     "outlet": "Yahoo Tech",
+     "group": "media",
+     "weight": 50,
+     "alert": true,
+     "title": "Rockstar Pushed ‘GTA 6’ Back Twice, From Fall 2025 To May 2026 And Then To November 19, 2026",
+     "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOOER0SDNTNl9ZN3FWZWUzWkVPT2staWVGSHVEUWsxYTUxQzR4aFZicVRKVkxQT2dRanJrckhXM2w5MF9HbjlSZUh1ekt1amFUWVMyN0d5MWtoX0ZJc2QyY2xSdE1Bd09SVG54N3J6MmloWk02VC12NVpKSlNMZURxWXZTNHRfNFE?oc=5",
+     "ts": "2026-12-10T09:33:37Z",
+     "summary": ""
+    }
+   ],
+   "tags": [
+    "дата/перенос"
+   ],
+   "score": 83,
+   "level": "PROBABLE",
+   "alerted": "yellow",
+   "status": "new",
+   "ai_fail": 1,
+   "ai_error": "ValueError: нет полей: title_ru",
+   "ai": {
+    "title_ru": "GTA 6 переносили ДВАЖДЫ до 19 ноября 2026",
+    "summary": "По данным Forbes, Rockstar переносила дату выхода GTA 6 дважды, прежде чем остановиться на 19 ноября 2026. Официально это не проговаривали, но именно так игра добралась до релиза.",
+    "idea": "Короткая хронология переносов GTA 6 с датами на экране и реакцией Даргана — зрителям нравится узнавать, как игра «дошла» до релиза.",
+    "hook": "Слушай, GTA 6 переносили ДВАЖДЫ, прежде чем мы получили 19 ноября 2026.",
+    "stars": 4,
+    "scale": 5,
+    "model": "GigaChat-3-Ultra",
+    "at": "2026-12-10T09:40:55Z"
+   },
+   "msg_id": 3323
+  },
+  {
+   "id": "4ccd56f6c18c",
+   "title": "Kotaku: мультиплеер GTA 6 может выйти не раньше лета 2027 года",
+   "first_seen": "2026-12-09T20:10:48Z",
+   "updated": "2026-12-10T10:20:50Z",
+   "items": [
+    {
+     "id": "4ccd56f6c18c",
+     "src": "gnews_ru",
+     "src_name": "Google News RU",
+     "outlet": "Techora.ru",
+     "group": "media_ru",
+     "weight": 40,
+     "alert": true,
+     "title": "Мультиплеер GTA VI может выйти не раньше лета 2027",
+     "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE56SDhGb0tKMm1CZnJ3cnN0aUJuYklYbW1SNmZZbjhTa0lERXp2eFNNNGNWZ2ZGR3NGbHExaENGMWh6QnUyU1Z4a09tTnBiRHUzSDlXUFBOSGx6c1FjZGhFT3NRY1dFUk10SlNMLWs1eUZ3eWNRQkJN?oc=5",
+     "ts": "2026-12-09T20:01:18Z",
+     "summary": ""
+    },
+    {
+     "id": "d3d8de2ccab5",
+     "src": "gnews_ru",
+     "src_name": "Google News RU",
+     "outlet": "airpress.kz",
+     "group": "media_ru",
+     "weight": 40,
+     "alert": true,
+     "title": "GTA 6 Online может выйти не раньше лета 2027 года — Kotaku",
+     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE52RWdYYUdEdjEwSVFYSXY3dnRHUDQtaDM3aXdGN19Vdy1CbEx1STFaWjhiTHdmYTItcUNMaFRBWG1EZFZ6aFBIMy1kSEhGR1YtN0hCSGRzNC12WnlmN2FLZndQeEZmY2Rrc2puWm5n?oc=5",
+     "ts": "2026-12-10T03:50:21Z",
+     "summary": ""
+    },
+    {
+     "id": "ed5a375f6fff",
+     "src": "tg_gtavistar",
+     "src_name": "TG @GTAVIStar",
+     "outlet": "",
+     "group": "telegram_ru",
+     "weight": 45,
+     "alert": true,
+     "title": "GTA Online 2 может выйти только летом 2027 года",
+     "url": "https://t.me/GTAVIStar/1163",
+     "ts": "2026-12-10T06:28:43Z",
+     "summary": "GTA Online 2 может выйти только летом 2027 года • По данным Kotaku, мультиплеер GTA VI всё ещё находится на ранней стадии готовности и нуждается примерно в шести месяцах доработки. • Один из источников издания отметил, что игрокам пока и в текущей GTA Online есть чем заняться, поэтому Rockstar не собирается торопиться с запуском новой версии. 6️⃣ GTA VI News 💝 💬 Наш чатик"
+    },
+    {
+     "id": "918f35fbf16c",
+     "src": "gnews_ru",
+     "src_name": "Google News RU",
+     "outlet": "Shazoo",
+     "group": "media_ru",
+     "weight": 50,
+     "alert": true,
+     "title": "Kotaku: мультиплеер GTA 6 может выйти не раньше лета 2027 года",
+     "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPdDVaSnpaMHZ2XzZkNE1yb1ZOVnlsbWVqaENyUTRxVkpmM0MtUnI5dkJ5TWhlcmJnczl4d011TVhzRXVFU2FUdlh3ampRSlZmVVREejdGcmQ1WHhRaGRoWTVNalpqY0IyTG94c04wV0hJOW12amtFamtlSG5VamNXUDRlWXNUV3ZOQlZnYVBkVkZsbmdDYW4yQXhsTQ?oc=5",
+     "ts": "2026-12-10T06:40:00Z",
+     "summary": ""
+    },
+    {
+     "id": "8adca51472f2",
+     "src": "gnews_ru",
+     "src_name": "Google News RU",
+     "outlet": "Shazoo",
+     "group": "media_ru",
+     "weight": 50,
+     "alert": true,
+     "title": "Мультиплеер GTA 6 может выйти не раньше лета 2027 года",
+     "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQcmoxbURvWGZkN001VXN0ZmNHWWM2Z0xLREZRbEJaMWJLUmlDRzZSNU53NV83Tzc1cnNhcHBoc21GVFZETHl1NkxMS2hqN25FNkVSdDg1cTVtWGVkcF9BdE9fd1dSS2ZXbDVoblZDTDhqOXZYSjY5LUJ4TWMwU1BNVC1aNUxsQ3FlX01UNHl0c1dkZw?oc=5",
+     "ts": "2026-12-10T06:40:00Z",
+     "summary": ""
+    },
+    {
+     "id": "67d60065a3b2",
+     "src": "gnews_ru",
+     "src_name": "Google News RU",
+     "outlet": "EGW.News",
+     "group": "media_ru",
+     "weight": 40,
+     "alert": true,
+     "title": "Сообщается, что запуск GTA 6 Online запланирован на лето 2027 года",
+     "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNNUo3clN2M3gwTmFZNlNCb1hBQzlSY0dPUWlfRnpHQUlGdmxSX191eHhNYzJGd2hPVjVhWjIzcnN5TUVjd20wb09FbXd2V0g1SXZwbjJrSDlraVhmWm9jX3VldGdEZGFYUTRCS0h3MEZuWHY3S2Y3UnBZTEpKUTFaTWhRUzdfQlRacGlPTGR3NGVpR25fOXl0ckxLTV9YSVFH?oc=5",
+     "ts": "2026-12-10T06:57:26Z",
+     "summary": ""
+    },
+    {
+     "id": "60ee4c969c4b",
+     "src": "gnews_ru",
+     "src_name": "Google News RU",
+     "outlet": "Notebookcheck-ru.com",
+     "group": "media_ru",
+     "weight": 40,
+     "alert": true,
+     "title": "GTA 6 Online может выйти позже, чем ожидали фанаты, следует из нового отчёта",
+     "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQV2tmVWc4M3hzOG84LWdDREV2U3lYY2RsUkwtTGI5ZGVISlU0MlktSVpzdHlVYTBIS2dPS3RzMm50SXI5WTM5WGlEMVBPejFsR2ZkN1Blc2NnZm1SYWpSYXdBaU9VR05UY1dCQzN3M3pQdGhkczY0eFpmTVVXcFFYc3BwUzFHWFA5OEdSQ2l0LW5tdjJtVHJnUk1nV1UyVmNWMWR0V1FvLS1GRmw1dE9OMXpZUHpMRHowNjh1UDJwSE50eEp5cTNz?oc=5",
+     "ts": "2026-12-10T03:52:00Z",
+     "summary": ""
+    },
+    {
+     "id": "bcd24f96fe1d",
+     "src": "gnews_ru",
+     "src_name": "Google News RU",
+     "outlet": "Shazoo",
+     "group": "media_ru",
+     "weight": 50,
+     "alert": true,
+     "title": "Мультиплеер GTA 6 может выйти не раньше лета 2027 года",
+     "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOUi1DNXdPNWVYTnVlSHNoMDdwUVZ6Yk9WNGpNX05qV0VaVlpLbzJYazhCUnRRMnJjbzE0YkZWYVVfcTJzdGF0WkZpYkpLQVRPZGRHSGZPbEZlU3g1Y1NkR09LNVNwd1I2UDNsZTRjdS01ODQydnJCdHMzNGRGYUlkQXlsRGphRV9FOC1zNnBVZVdISmlTbjdKSVlCNGpiWlUzRmJHU3NmRQ?oc=5",
+     "ts": "2026-12-10T06:40:00Z",
+     "summary": ""
+    }
+   ],
+   "tags": [
+    "Online",
+    "цена/издания"
+   ],
+   "score": 90,
+   "level": "PROBABLE",
+   "alerted": "late",
+   "status": "new"
+  },
+  {
+   "id": "81a054795df5",
+   "title": "GTA 6 - Driveshaft Devanity Unique Vehicle Location",
+   "first_seen": "2026-12-10T10:20:50Z",
+   "updated": "2026-12-10T10:20:50Z",
+   "items": [
+    {
+     "id": "81a054795df5",
+     "src": "gnews_en",
+     "src_name": "Google News EN",
+     "outlet": "YouTube",
+     "group": "media",
+     "weight": 50,
+     "alert": true,
+     "title": "GTA 6 - Driveshaft Devanity Unique Vehicle Location",
+     "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE9IdWVTZEJ2cFpEOWFCUms0aElUaHRtRUlfS0MtUVRlbVNoLVhTOWdmb29QNWFNT2FOSUtsQlV5NUZEUQ?oc=5",
+     "ts": "2026-12-10T08:15:26Z",
+     "summary": ""
+    }
+   ],
+   "tags": [],
+   "score": 50,
+   "level": "PROBABLE",
+   "alerted": "",
    "status": "new"
   },
   {
@@ -800,47 +1013,6 @@
    "level": "PROBABLE",
    "alerted": "",
    "status": "new"
-  },
-  {
-   "id": "b1637ce22902",
-   "title": "Rockstar Delayed ‘GTA 6’ Twice Before November 19, 2026",
-   "first_seen": "2026-12-10T09:40:49Z",
-   "updated": "2026-12-10T09:40:49Z",
-   "items": [
-    {
-     "id": "b1637ce22902",
-     "src": "gnews_en",
-     "src_name": "Google News EN",
-     "outlet": "Forbes",
-     "group": "media",
-     "weight": 60,
-     "alert": true,
-     "title": "Rockstar Delayed ‘GTA 6’ Twice Before November 19, 2026",
-     "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNOG00U09SNGs4Zm01OXZjdWhFc2RQTlVBeHQ4eTZrcU9abUFPcG5SNW5GTF8zU2tMWWtsTi1QbnJrNUpJQXNJNjZDUFEtUmFVSnh4NnEwS2ZQOXZvNnRCVnBCOFdwc0VjLXpfQk90UzhISGd0SjRTcDdGWlJha1RqcnFFaVp0X1ctd05ZMjUyOUVGc2N5R3BEMnVrWkw0R1E2aVVKUEtDZDMzQkZPTFVuOUpUeC0tSHJDbWYzU2d3LVZUTlpKVUFmQURsMjFCM2tWdWhENmNTWW8xUQ?oc=5",
-     "ts": "2026-12-10T09:33:37Z",
-     "summary": ""
-    }
-   ],
-   "tags": [
-    "дата/перенос"
-   ],
-   "score": 75,
-   "level": "PROBABLE",
-   "alerted": "yellow",
-   "status": "new",
-   "ai_fail": 1,
-   "ai_error": "ValueError: нет полей: title_ru",
-   "ai": {
-    "title_ru": "GTA 6 переносили ДВАЖДЫ до 19 ноября 2026",
-    "summary": "По данным Forbes, Rockstar переносила дату выхода GTA 6 дважды, прежде чем остановиться на 19 ноября 2026. Официально это не проговаривали, но именно так игра добралась до релиза.",
-    "idea": "Короткая хронология переносов GTA 6 с датами на экране и реакцией Даргана — зрителям нравится узнавать, как игра «дошла» до релиза.",
-    "hook": "Слушай, GTA 6 переносили ДВАЖДЫ, прежде чем мы получили 19 ноября 2026.",
-    "stars": 4,
-    "scale": 5,
-    "model": "GigaChat-3-Ultra",
-    "at": "2026-12-10T09:40:55Z"
-   },
-   "msg_id": 3323
   },
   {
    "id": "addd32e99792",
@@ -1466,113 +1638,6 @@
     "at": "2026-12-10T08:40:49Z"
    },
    "msg_id": 3321
-  },
-  {
-   "id": "4ccd56f6c18c",
-   "title": "Kotaku: мультиплеер GTA 6 может выйти не раньше лета 2027 года",
-   "first_seen": "2026-12-09T20:10:48Z",
-   "updated": "2026-12-10T08:31:03Z",
-   "items": [
-    {
-     "id": "4ccd56f6c18c",
-     "src": "gnews_ru",
-     "src_name": "Google News RU",
-     "outlet": "Techora.ru",
-     "group": "media_ru",
-     "weight": 40,
-     "alert": true,
-     "title": "Мультиплеер GTA VI может выйти не раньше лета 2027",
-     "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE56SDhGb0tKMm1CZnJ3cnN0aUJuYklYbW1SNmZZbjhTa0lERXp2eFNNNGNWZ2ZGR3NGbHExaENGMWh6QnUyU1Z4a09tTnBiRHUzSDlXUFBOSGx6c1FjZGhFT3NRY1dFUk10SlNMLWs1eUZ3eWNRQkJN?oc=5",
-     "ts": "2026-12-09T20:01:18Z",
-     "summary": ""
-    },
-    {
-     "id": "d3d8de2ccab5",
-     "src": "gnews_ru",
-     "src_name": "Google News RU",
-     "outlet": "airpress.kz",
-     "group": "media_ru",
-     "weight": 40,
-     "alert": true,
-     "title": "GTA 6 Online может выйти не раньше лета 2027 года — Kotaku",
-     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE52RWdYYUdEdjEwSVFYSXY3dnRHUDQtaDM3aXdGN19Vdy1CbEx1STFaWjhiTHdmYTItcUNMaFRBWG1EZFZ6aFBIMy1kSEhGR1YtN0hCSGRzNC12WnlmN2FLZndQeEZmY2Rrc2puWm5n?oc=5",
-     "ts": "2026-12-10T03:50:21Z",
-     "summary": ""
-    },
-    {
-     "id": "ed5a375f6fff",
-     "src": "tg_gtavistar",
-     "src_name": "TG @GTAVIStar",
-     "outlet": "",
-     "group": "telegram_ru",
-     "weight": 45,
-     "alert": true,
-     "title": "GTA Online 2 может выйти только летом 2027 года",
-     "url": "https://t.me/GTAVIStar/1163",
-     "ts": "2026-12-10T06:28:43Z",
-     "summary": "GTA Online 2 может выйти только летом 2027 года • По данным Kotaku, мультиплеер GTA VI всё ещё находится на ранней стадии готовности и нуждается примерно в шести месяцах доработки. • Один из источников издания отметил, что игрокам пока и в текущей GTA Online есть чем заняться, поэтому Rockstar не собирается торопиться с запуском новой версии. 6️⃣ GTA VI News 💝 💬 Наш чатик"
-    },
-    {
-     "id": "918f35fbf16c",
-     "src": "gnews_ru",
-     "src_name": "Google News RU",
-     "outlet": "Shazoo",
-     "group": "media_ru",
-     "weight": 50,
-     "alert": true,
-     "title": "Kotaku: мультиплеер GTA 6 может выйти не раньше лета 2027 года",
-     "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPdDVaSnpaMHZ2XzZkNE1yb1ZOVnlsbWVqaENyUTRxVkpmM0MtUnI5dkJ5TWhlcmJnczl4d011TVhzRXVFU2FUdlh3ampRSlZmVVREejdGcmQ1WHhRaGRoWTVNalpqY0IyTG94c04wV0hJOW12amtFamtlSG5VamNXUDRlWXNUV3ZOQlZnYVBkVkZsbmdDYW4yQXhsTQ?oc=5",
-     "ts": "2026-12-10T06:40:00Z",
-     "summary": ""
-    },
-    {
-     "id": "8adca51472f2",
-     "src": "gnews_ru",
-     "src_name": "Google News RU",
-     "outlet": "Shazoo",
-     "group": "media_ru",
-     "weight": 50,
-     "alert": true,
-     "title": "Мультиплеер GTA 6 может выйти не раньше лета 2027 года",
-     "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQcmoxbURvWGZkN001VXN0ZmNHWWM2Z0xLREZRbEJaMWJLUmlDRzZSNU53NV83Tzc1cnNhcHBoc21GVFZETHl1NkxMS2hqN25FNkVSdDg1cTVtWGVkcF9BdE9fd1dSS2ZXbDVoblZDTDhqOXZYSjY5LUJ4TWMwU1BNVC1aNUxsQ3FlX01UNHl0c1dkZw?oc=5",
-     "ts": "2026-12-10T06:40:00Z",
-     "summary": ""
-    },
-    {
-     "id": "67d60065a3b2",
-     "src": "gnews_ru",
-     "src_name": "Google News RU",
-     "outlet": "EGW.News",
-     "group": "media_ru",
-     "weight": 40,
-     "alert": true,
-     "title": "Сообщается, что запуск GTA 6 Online запланирован на лето 2027 года",
-     "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNNUo3clN2M3gwTmFZNlNCb1hBQzlSY0dPUWlfRnpHQUlGdmxSX191eHhNYzJGd2hPVjVhWjIzcnN5TUVjd20wb09FbXd2V0g1SXZwbjJrSDlraVhmWm9jX3VldGdEZGFYUTRCS0h3MEZuWHY3S2Y3UnBZTEpKUTFaTWhRUzdfQlRacGlPTGR3NGVpR25fOXl0ckxLTV9YSVFH?oc=5",
-     "ts": "2026-12-10T06:57:26Z",
-     "summary": ""
-    },
-    {
-     "id": "60ee4c969c4b",
-     "src": "gnews_ru",
-     "src_name": "Google News RU",
-     "outlet": "Notebookcheck-ru.com",
-     "group": "media_ru",
-     "weight": 40,
-     "alert": true,
-     "title": "GTA 6 Online может выйти позже, чем ожидали фанаты, следует из нового отчёта",
-     "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQV2tmVWc4M3hzOG84LWdDREV2U3lYY2RsUkwtTGI5ZGVISlU0MlktSVpzdHlVYTBIS2dPS3RzMm50SXI5WTM5WGlEMVBPejFsR2ZkN1Blc2NnZm1SYWpSYXdBaU9VR05UY1dCQzN3M3pQdGhkczY0eFpmTVVXcFFYc3BwUzFHWFA5OEdSQ2l0LW5tdjJtVHJnUk1nV1UyVmNWMWR0V1FvLS1GRmw1dE9OMXpZUHpMRHowNjh1UDJwSE50eEp5cTNz?oc=5",
-     "ts": "2026-12-10T03:52:00Z",
-     "summary": ""
-    }
-   ],
-   "tags": [
-    "Online",
-    "цена/издания"
-   ],
-   "score": 90,
-   "level": "PROBABLE",
-   "alerted": "late",
-   "status": "new"
   },
   {
    "id": "2cd117927287",
@@ -90348,405 +90413,13 @@
    "level": "PROBABLE",
    "alerted": "",
    "status": "new"
-  },
-  {
-   "id": "03c10da75068",
-   "title": "Catholic teachers urge parents to look closely at Grand Theft Auto VI",
-   "first_seen": "2026-12-02T12:10:49Z",
-   "updated": "2026-12-03T10:20:46Z",
-   "items": [
-    {
-     "id": "03c10da75068",
-     "src": "gnews_en",
-     "src_name": "Google News EN",
-     "outlet": "EWTN News",
-     "group": "media",
-     "weight": 50,
-     "alert": true,
-     "title": "Catholic teachers urge parents to look closely at Grand Theft Auto VI",
-     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOV0NENXlFZHB0LXBsUkRScF9MMVNyTUlWdUt0SjgtRFJOcWIzbDdrNFFwLTZVbG9OUzN3cHlPZkxrYmFzdzZWWjZPSEprRVhGbHF6MU9aaTVIVG02OWJEcXREWjU2VEVhclVrWUVGTThWbUZudms1SmZMSWlfbjlMSmNZLWlRX1ZuQkQxVmJuRGlVN0FKcUJGMXFqUDQwYUdBN0xUSnJB?oc=5",
-     "ts": "2026-12-02T12:00:00Z",
-     "summary": ""
-    },
-    {
-     "id": "3aed65211b09",
-     "src": "gnews_en",
-     "src_name": "Google News EN",
-     "outlet": "National Catholic Register",
-     "group": "media",
-     "weight": 50,
-     "alert": true,
-     "title": "Catholic Teachers Urge Parents to Look Closely at Grand Theft Auto VI",
-     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOQTJ0MVoxcFVxMmluZ3ltbGE2OHE2Y0JUNlgtRGJyT1dMamtlUGlwX2dSNE9LRU5DYkhEQW9QRmJPVXhHUXBaVy13aEg5ekxBM1djUVRXNjlPR0l0RVQ3YkdPc1ktN1lVMVRFalV1cDVaQ1JKTUYtNEZ4ZjcwMWZrMGQxcUg1czZLM21zSWQxaHlfQjNkbXQwSWs0OHJ3M1NXNXc?oc=5",
-     "ts": "2026-12-02T14:34:17Z",
-     "summary": ""
-    },
-    {
-     "id": "e046eb094d4a",
-     "src": "gnews_en",
-     "src_name": "Google News EN",
-     "outlet": "Eurasia Review",
-     "group": "media",
-     "weight": 50,
-     "alert": true,
-     "title": "Catholic Teachers Urge Parents To Look Closely At Grand Theft Auto VI",
-     "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNUS1fYUd2WFUxNk1ndjJaUHhNdTFUVU82eHU5U0lCTGF5OWtKNW1HYWRYUjV1Qkg3N29JOWlmbzRwR0MzOW1KV1hVYi1pZ0RpZm5TMl9YbVFvam9aVTFMMTZzVDlFWWFmbkNUUWUteXZITnJfcVA2T21EblluUVlKc3pxMjd4WkdEMW5MNEhOV1JmejJkblVoMEc0WEdVbDhlQUk5REp0QWRRQlA2RHc?oc=5",
-     "ts": "2026-12-03T01:53:06Z",
-     "summary": ""
-    }
-   ],
-   "tags": [],
-   "score": 66,
-   "level": "PROBABLE",
-   "alerted": "late",
-   "status": "new"
-  },
-  {
-   "id": "f82bfd6505cb",
-   "title": "Полиция нагрянула к разработчику порта GTA 6 за кражу токенов на $600 тыс",
-   "first_seen": "2026-12-03T10:20:46Z",
-   "updated": "2026-12-03T10:20:46Z",
-   "items": [
-    {
-     "id": "f82bfd6505cb",
-     "src": "gnews_ru",
-     "src_name": "Google News RU",
-     "outlet": "Techora.ru",
-     "group": "media_ru",
-     "weight": 40,
-     "alert": true,
-     "title": "Полиция нагрянула к разработчику порта GTA 6 за кражу токенов на $600 тыс",
-     "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOY0pFdXZZRGlpRF9TanVWcUNoaF90R1d1a3FxYkR0NFZ5LUNJZEhZTzkwdEdEY24wbkw4RnJ1V2hmdU1Id1ktbEptRVlxdEpscHB3YmJ2OTBmUHZWbk94b3d5bGRuTUI0ak5ha3l5V0Y2eWJueVMtelRtd1phWDEtTzZVbjlCRVB1?oc=5",
-     "ts": "2026-12-03T10:09:45Z",
-     "summary": ""
-    }
-   ],
-   "tags": [
-    "цена/издания"
-   ],
-   "score": 55,
-   "level": "PROBABLE",
-   "alerted": "yellow",
-   "status": "new",
-   "ai": {
-    "title_ru": "Полиция нагрянула к разработчику порта GTA 6: кража токенов на $600 тыс",
-    "summary": "Полиция провела обыск у разработчика порта GTA 6 по делу о краже токенов на 600 тысяч долларов. Об этом сообщает Techora.ru.",
-    "idea": "Короткий разбор: как кража токенов у разработчика порта GTA 6 может повлиять на сроки и безопасность ПК-версии. Зрителю важно понять риски и что это значит для ожидания.",
-    "hook": "Разработчик порта GTA 6 попал под обыск — украли токены на 600 тысяч.",
-    "stars": 3,
-    "scale": 5,
-    "model": "GigaChat-3-Ultra",
-    "at": "2026-12-03T10:20:49Z"
-   },
-   "msg_id": 2891
-  },
-  {
-   "id": "094a30719941",
-   "title": "GTA 6's Critical Acclaim Is Now Official",
-   "first_seen": "2026-12-03T10:20:46Z",
-   "updated": "2026-12-03T10:20:46Z",
-   "items": [
-    {
-     "id": "094a30719941",
-     "src": "gnews_en",
-     "src_name": "Google News EN",
-     "outlet": "OpenCritic",
-     "group": "media",
-     "weight": 50,
-     "alert": true,
-     "title": "GTA 6's Critical Acclaim Is Now Official",
-     "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9QVlZ1YzAyNUlrYWZpSmlMMzYzMjlMQklsd2FUeE9CNzVKNU9FWlZsTTVQNTVrSzZKZzRBSXlXdHFkYkdOclV1Z3lnUXd1dDU1RDZZZnM0YXVWaHByeG9SczFEZ0FoSWM4UFZBNk5TVjhja3JOS2UtTTByR00yQQ?oc=5",
-     "ts": "2026-12-03T10:10:49Z",
-     "summary": ""
-    }
-   ],
-   "tags": [],
-   "score": 50,
-   "level": "PROBABLE",
-   "alerted": "",
-   "status": "new"
-  },
-  {
-   "id": "a179c1cb2e1f",
-   "title": "🧠 Стримерша силой мысли угнала военный истребитель в GTA 6 Специальная гарнитура считывает электрическую активность мозга с помощью чего она может управлять игр",
-   "first_seen": "2026-12-03T10:20:46Z",
-   "updated": "2026-12-03T10:20:46Z",
-   "items": [
-    {
-     "id": "a179c1cb2e1f",
-     "src": "tg_gta6deluxe",
-     "src_name": "TG @gta6deluxe",
-     "outlet": "",
-     "group": "telegram_ru",
-     "weight": 55,
-     "alert": true,
-     "title": "🧠 Стримерша силой мысли угнала военный истребитель в GTA 6 Специальная гарнитура считывает электрическую активность мозга с помощью чего она может управлять игр",
-     "url": "https://t.me/gta6deluxe/2598",
-     "ts": "2026-12-03T10:19:49Z",
-     "summary": "🧠 Стримерша силой мысли угнала военный истребитель в GTA 6 Специальная гарнитура считывает электрическую активность мозга с помощью чего она может управлять игрой головой, а не контроллером. Далось ей это, конечно, не легко, но сам факт... 🔫 — вот же делать не#уй тянке 😀 — базара нет, это сильно 😀 Подписаться | Наш чат 😀"
-    }
-   ],
-   "tags": [],
-   "score": 55,
-   "level": "PROBABLE",
-   "alerted": "yellow",
-   "status": "new",
-   "ai": {
-    "title_ru": "Стримерша угнала истребитель в GTA 6 силой мысли",
-    "summary": "Стримерша смогла угнать военный истребитель в GTA 6, управляя игрой силой мысли через специальную гарнитуру. Устройство считывает электрическую активность мозга, позволяя контролировать игру головой. Об этом сообщил Telegram-канал @gta6deluxe.",
-    "idea": "Показываем нарезку полёта и реакцию чата, объясняя, как работает гарнитура. Зрителю интересно увидеть необычное управление и реакцию сообщества.",
-    "hook": "Смотри: истребитель в GTA 6 взлетает без рук — только силой мысли.",
-    "stars": 3,
-    "scale": 5,
-    "model": "GigaChat-3-Ultra",
-    "at": "2026-12-03T10:20:52Z"
-   },
-   "msg_id": 2892
-  },
-  {
-   "id": "bb4ff5e7792b",
-   "title": "GTA 6 Players Want More Things to Spend Money on, but What They Really Want Is a Totally Different Game",
-   "first_seen": "2026-12-03T09:31:04Z",
-   "updated": "2026-12-03T10:10:51Z",
-   "items": [
-    {
-     "id": "bb4ff5e7792b",
-     "src": "ign",
-     "src_name": "IGN",
-     "outlet": "",
-     "group": "media",
-     "weight": 70,
-     "alert": true,
-     "title": "GTA 6 Players Want More Things to Spend Money on, but What They Really Want Is a Totally Different Game",
-     "url": "https://www.ign.com/articles/gta-6-players-want-more-things-to-spend-money-on-but-what-they-really-want-is-a-totally-different-game",
-     "ts": "2026-12-03T09:26:12Z",
-     "summary": "With Jason and Lucia leaving town, why would they be seeking to build a business empire?"
-    },
-    {
-     "id": "29affe4d3b2d",
-     "src": "gnews_en",
-     "src_name": "Google News EN",
-     "outlet": "IGN Nordic",
-     "group": "media",
-     "weight": 50,
-     "alert": true,
-     "title": "GTA 6 Players Want More Things to Spend Money on, but What They Really Want Is a Totally Different Game",
-     "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNaXplZ0lXeE8weGE5dkRwZG14Z1dWOE5VcHhwNEViWlZLWUw5X2ltM2dhX2h3ZzFsSWs3aVVEVWIyd1NaUHk4UXlNZFAtUEc0MERCNEJ3bVZJVkN4ZzdEUE4teWNZbGxLMUh6WEQ3OHV6MlJieldDXzVBUS1GZzlJQThWalY0MDN1QkRvZzNwZ0xOcnlhLTFGR19VMXVCa1pjYXpQRm5WOUNoU3d6eHBjZmdvSFU3Y29VRnhKQi13Z2xZWXNpMGVqZVYyLW9oOHdXNEV4TVNmMDFRN0RuVVN6M0NQWmM?oc=5",
-     "ts": "2026-12-03T09:37:46Z",
-     "summary": ""
-    },
-    {
-     "id": "b08a9175427a",
-     "src": "gnews_en",
-     "src_name": "Google News EN",
-     "outlet": "IGN",
-     "group": "media",
-     "weight": 70,
-     "alert": true,
-     "title": "GTA 6 Players Want More Things to Spend Money on, but What They Really Want Is a Totally Different Game",
-     "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPQnJISVgwamVhOVhLZzVwSjZNM1NvUFE3dWhFOFdXZVdTYnRmVGdLR0NnR1pfeTM2TzJpaTYtcWNBM09zdEFsdDJZcDUxUDFwQ3laYXN1SmZFWkZJVVh1b1J1dWZvbTBTd1lwYjBHeW9kS1FPTFVsa0h3Nm5pSUFVSzZraS1kOGZIRGc4c2VCT1AtSUItZ3BZVzZwUEIwRGE2Wnd3MDRKRWs4UFJudVZFZGg3bkR3WURsVnIxYnF5cUFHQ3NDQ2tkYTI0TQ?oc=5",
-     "ts": "2026-12-03T09:26:14Z",
-     "summary": ""
-    },
-    {
-     "id": "96ad574fd1ae",
-     "src": "gnews_en",
-     "src_name": "Google News EN",
-     "outlet": "IGN Southeast Asia",
-     "group": "media",
-     "weight": 50,
-     "alert": true,
-     "title": "GTA 6 Players Want More Things to Spend Money on, but What They Really Want Is a Totally Different Game",
-     "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxNODlCV2c5Y3haeUtlT2ZLdW1JaGxuZzM0dzVCMDRwS0x2S0dpVE9TemN4NVFKRTVfUTFVRDBlVWRfUUM5dnFsaHg0LUFNdHNPaGhXeVZua3o0Zmo5N052ZlJtTjBRZWQxTGs3eW9tbml4Q1I3UnJYUHdyOG1lVTFXdUJkalB2dnRrSXdfVjg1b0lpSURzWnpXcmNpMGtLVGxCWkRCOWdWNDI1bWYtTElJNnJhZ01IRXRkN0pUWHNTaTBsa2F1ZUxLaVo5TERQRFhwODJMZzMwT3ZpSjRvQ0RiMEt4VG40cE41OU9rbUZMSTl6bkE?oc=5",
-     "ts": "2026-12-03T10:02:09Z",
-     "summary": ""
-    }
-   ],
-   "tags": [],
-   "score": 94,
-   "level": "PROBABLE",
-   "alerted": "yellow",
-   "status": "new",
-   "ai": {
-    "title_ru": "Игроки GTA 6 спорят: зачем строить империю, если герои уезжают?",
-    "summary": "По данным IGN, игроки GTA 6 хотят больше способов тратить деньги, но сомневаются в идее строить бизнес-империю. Зрители отмечают, что Джейсон и Лусия покидают город, и задаются вопросом, зачем им тогда бизнес.",
-    "idea": "Угол: зачем строить бизнес-империю, если герои уезжают? Коротко разбираем противоречие и просим зрителей назвать, на что тратить деньги.",
-    "hook": "Зачем строить бизнес-империю, если Джейсон и Лусия уезжают из города?",
-    "stars": 3,
-    "scale": 5,
-    "model": "GigaChat-3-Ultra",
-    "at": "2026-12-03T09:31:09Z"
-   },
-   "msg_id": 2888
-  },
-  {
-   "id": "705c7081c5b6",
-   "title": "GTA VI’s Cut Third Protagonist Uncovered in Leaked Files",
-   "first_seen": "2026-12-03T09:50:48Z",
-   "updated": "2026-12-03T10:10:51Z",
-   "items": [
-    {
-     "id": "705c7081c5b6",
-     "src": "rockstarintel",
-     "src_name": "Rockstar INTEL",
-     "outlet": "",
-     "group": "fansite",
-     "weight": 55,
-     "alert": true,
-     "title": "GTA VI’s Cut Third Protagonist Uncovered in Leaked Files",
-     "url": "https://rockstarintel.com/gta-vis-cut-third-protagonist-uncovered-in-leaked-files/",
-     "ts": "2026-12-03T09:45:33Z",
-     "summary": "Information on GTA VI’s cut third protagonist has been discovered. This comes as Rockstar themselves admit the amount of playerable characters changed over the course of Grand Theft Auto VI’s development. Following the leaked XBOX build of GTA VI by cyberleek, people are digging into the game’s files and seeing what new information they can [...] The post GTA VI’s Cut Third Protagonist Uncovered in Leaked Files appeared first on RockstarINTEL ."
-    },
-    {
-     "id": "2cd23cc14e65",
-     "src": "gnews_en",
-     "src_name": "Google News EN",
-     "outlet": "RockstarINTEL",
-     "group": "media",
-     "weight": 55,
-     "alert": true,
-     "title": "GTA VI’s Cut Third Protagonist Uncovered in Leaked Files",
-     "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQc3VsbHFRZll0ZFpsakdBY21fYm5XZ0xtMU01YUF2V2xjcUNqYXNHUUZJcEh1VUN2NXc2cFZUQzF2d2s0T2xiSWRtRDVfaU1PNnNrVmZJS2FibzQtTWgtcjgzYlFRa2RzTlZLdVNhRzhqeE16RDRFdHdwUy1XUThkbDd4dFNfelRta0E?oc=5",
-     "ts": "2026-12-03T09:45:33Z",
-     "summary": ""
-    }
-   ],
-   "tags": [
-    "слив"
-   ],
-   "score": 78,
-   "level": "SPECULATION",
-   "alerted": "dup",
-   "status": "new"
-  },
-  {
-   "id": "56c63ee800a5",
-   "title": "Where to sell cars in GTA 6 explained",
-   "first_seen": "2026-12-02T17:40:46Z",
-   "updated": "2026-12-03T10:10:51Z",
-   "items": [
-    {
-     "id": "56c63ee800a5",
-     "src": "gnews_en",
-     "src_name": "Google News EN",
-     "outlet": "Radio Times",
-     "group": "media",
-     "weight": 50,
-     "alert": true,
-     "title": "Where to sell cars in GTA 6 explained",
-     "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9Db1NtWE5KLW95QURXaTRsZ3J6Qm5FTjl6c1VURWRRYjQwOElLZ25Qc0Q0TEJ1X252TWE3UGM3WnpHU25LbHJ1M25FczlQdUdHNjRrWjJsQy01VW5FUDBxRzAxbzhHX2tfZmxGSWNHZm5CelVRMElBeUZn?oc=5",
-     "ts": "2026-12-02T17:38:42Z",
-     "summary": ""
-    },
-    {
-     "id": "d0b439ee9c99",
-     "src": "gnews_en",
-     "src_name": "Google News EN",
-     "outlet": "Radio Times",
-     "group": "media",
-     "weight": 50,
-     "alert": true,
-     "title": "Where to sell jewellery in GTA 6 explained",
-     "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOelBFdlp1OWZtN1psaGNKTEh1STFCWjFQWm0zbkdxTHA3cjN1QnFkNUZGQmpScVZPSDFNOVJ4TmYtdzFLanZRVzdoZWJQYndsMGpjekpjdTBESHFnRVc1T3M4SVF3aHRSNGczejBTLXBZd1hiRjVrSWN1MnNfeVN2dA?oc=5",
-     "ts": "2026-12-03T10:06:43Z",
-     "summary": ""
-    }
-   ],
-   "tags": [],
-   "score": 50,
-   "level": "PROBABLE",
-   "alerted": "",
-   "status": "new"
-  },
-  {
-   "id": "ba77b6d41001",
-   "title": "ACS Charter доставила чартерным рейсом 26000 копий GTA 6 в день её выхода",
-   "first_seen": "2026-12-03T10:10:51Z",
-   "updated": "2026-12-03T10:10:51Z",
-   "items": [
-    {
-     "id": "ba77b6d41001",
-     "src": "gnews_ru",
-     "src_name": "Google News RU",
-     "outlet": "BizavNews",
-     "group": "media_ru",
-     "weight": 40,
-     "alert": true,
-     "title": "ACS Charter доставила чартерным рейсом 26000 копий GTA 6 в день её выхода",
-     "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE1DaVN6VlB0VFYzVVBJUk5hTUpTV0tQaEJMdlk2MWozOE5iN0h6d0RhVEtVSk1wakRjWm1oaUJIb3Z3VWlO?oc=5",
-     "ts": "2026-12-03T07:48:01Z",
-     "summary": ""
-    }
-   ],
-   "tags": [],
-   "score": 40,
-   "level": "PROBABLE",
-   "alerted": "",
-   "status": "new"
-  },
-  {
-   "id": "e1c2a03a08b5",
-   "title": "How Grand Theft Auto VI Is Better Than a Steel Factory",
-   "first_seen": "2026-12-03T10:10:51Z",
-   "updated": "2026-12-03T10:10:51Z",
-   "items": [
-    {
-     "id": "e1c2a03a08b5",
-     "src": "gnews_en",
-     "src_name": "Google News EN",
-     "outlet": "Bloomberg.com",
-     "group": "media",
-     "weight": 50,
-     "alert": true,
-     "title": "How Grand Theft Auto VI Is Better Than a Steel Factory",
-     "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOVmtSWDViNmk4VF9ULTJCZGlseWtGWE45TnRvQWJxbjhENVY1OU5CME45TjRiakZyZ3JMSFhhcDlIMFkxRTM2R2pTVVNVZWZUZHpzWVBaRUxpbGJRdW44MGxJaWFxcGd4OHVwZ1N5RzE2c3NNbjZaN2ZvX1FQV29iaF9scEZPMmpRRWNYc2dPR0VhQzhVSkV4RnBfaUFmeE04cmdRenFBV3Q5X0FjTFV5LWJWYllKbWMz?oc=5",
-     "ts": "2026-12-03T10:00:04Z",
-     "summary": ""
-    }
-   ],
-   "tags": [],
-   "score": 50,
-   "level": "PROBABLE",
-   "alerted": "",
-   "status": "new"
-  },
-  {
-   "id": "3fb8804df6b3",
-   "title": "В GTA VI может появиться рождественская атмосфера",
-   "first_seen": "2026-12-03T10:10:51Z",
-   "updated": "2026-12-03T10:10:51Z",
-   "items": [
-    {
-     "id": "3fb8804df6b3",
-     "src": "tg_gtavistar",
-     "src_name": "TG @GTAVIStar",
-     "outlet": "",
-     "group": "telegram_ru",
-     "weight": 45,
-     "alert": true,
-     "title": "В GTA VI может появиться рождественская атмосфера",
-     "url": "https://t.me/GTAVIStar/1125",
-     "ts": "2026-12-03T10:04:24Z",
-     "summary": "В GTA VI может появиться рождественская атмосфера • По данным Insider Gaming, Rockstar может добавить в Леониду праздничные детали к Рождеству. Поводом для таких предположений стала необычная находка: незадолго до Дня благодарения на игровых радиостанциях появились тематические рекламные объявления. • Теперь игроки ждут рождественских рекламных роликов, украшенных улиц и других сезонных мелочей. 6️⃣ GTA VI News 💝 💬 Наш чат"
-    }
-   ],
-   "tags": [
-    "анонс"
-   ],
-   "score": 60,
-   "level": "PROBABLE",
-   "alerted": "",
-   "status": "new",
-   "ai_fail": 1,
-   "ai_error": "JSONDecodeError: Expecting ':' delimiter: line 2 column 70 (char 71)"
   }
  ],
  "meta": {
   "started": "2026-10-14T06:27:48Z",
-  "last_run": "2026-12-10T10:10:50Z",
+  "last_run": "2026-12-10T10:20:51Z",
   "last_log": [
-   "rockstar_site: 0/1",
+   "rockstar_site: 0/3",
    "gnews_en: 98/100",
    "gnews_ru: 96/100",
    "gamesbeat: 1/10",
