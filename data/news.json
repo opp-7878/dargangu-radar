@@ -1,6 +1,32 @@
 {
  "stories": [
   {
+   "id": "9a8ed183f5a6",
+   "title": "The moment Mandy went viral... - GTA 6",
+   "first_seen": "2026-12-10T05:01:06Z",
+   "updated": "2026-12-10T05:01:06Z",
+   "items": [
+    {
+     "id": "9a8ed183f5a6",
+     "src": "gnews_en",
+     "src_name": "Google News EN",
+     "outlet": "Polygon.com",
+     "group": "media",
+     "weight": 50,
+     "alert": true,
+     "title": "The moment Mandy went viral... - GTA 6",
+     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE8wVEM5VHpTVW44akpJUDNlV1NpdmphNlJrYlkxUl9MT01Udkp1dHU0aGktN3phRTI5Y05oNmQtOHJDcGdHOHBIU1BnZWoyRXFsSDhqUWF1Sk5yQmE1bUFIVDdvcDF2TGs4QVdmQlU2U3FYZw?oc=5",
+     "ts": "2026-12-10T00:22:55Z",
+     "summary": ""
+    }
+   ],
+   "tags": [],
+   "score": 50,
+   "level": "PROBABLE",
+   "alerted": "",
+   "status": "new"
+  },
+  {
    "id": "c5b06c747e21",
    "title": "AI-powered GTA VI clones underscore the urgency of Rockstar’s Q1 2027 PC release plans",
    "first_seen": "2026-12-09T07:01:08Z",
@@ -91181,65 +91207,13 @@
    "level": "PROBABLE",
    "alerted": "",
    "status": "new"
-  },
-  {
-   "id": "3b55cca5186e",
-   "title": "Rockstar Spent More on GTA 6 Music Licenses than Clair Obscur Cost to Develop",
-   "first_seen": "2026-12-03T04:50:51Z",
-   "updated": "2026-12-03T04:50:51Z",
-   "items": [
-    {
-     "id": "3b55cca5186e",
-     "src": "gnews_en",
-     "src_name": "Google News EN",
-     "outlet": "IMDb",
-     "group": "media",
-     "weight": 50,
-     "alert": true,
-     "title": "Rockstar Spent More on GTA 6 Music Licenses than Clair Obscur Cost to Develop",
-     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBTVmpuWFpHdnhZamp1TUpka0VxeG5YNlFkTC14SWlqQjBqaGdiN1FBdHJSaGo1ME9kZndrOHlCYWtwakFURHZ4TktHbi0ydHQ2MHE3b1BBaFpQcmlFalNQLXFVbUxEd0k?oc=5",
-     "ts": "2026-12-03T03:16:11Z",
-     "summary": ""
-    }
-   ],
-   "tags": [],
-   "score": 50,
-   "level": "PROBABLE",
-   "alerted": "",
-   "status": "new"
-  },
-  {
-   "id": "fdcac9900acd",
-   "title": "Misogyny in the media: Why GTA VI doesn’t get free pass",
-   "first_seen": "2026-12-03T04:50:51Z",
-   "updated": "2026-12-03T04:50:51Z",
-   "items": [
-    {
-     "id": "fdcac9900acd",
-     "src": "gnews_en",
-     "src_name": "Google News EN",
-     "outlet": "alestlelive.com",
-     "group": "media",
-     "weight": 50,
-     "alert": true,
-     "title": "Misogyny in the media: Why GTA VI doesn’t get free pass",
-     "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNN05ZdXhXSGM4blZZNEJjblpocUZRcENpeEw5alJicTFObFJwV0Jjb1FfWmJrMkZxbWJORFVWci1xWGtZQWpFU3RmVjFQMWhhSXBUdHhWWVVKRy0ycmltZGZDYVd4Q2lMa3ZpbnljZW10U2lLY0IzN2h2UXhORXFGYmVYY1k1Z0J4THZYS1l3?oc=5",
-     "ts": "2026-12-03T04:34:00Z",
-     "summary": ""
-    }
-   ],
-   "tags": [],
-   "score": 50,
-   "level": "PROBABLE",
-   "alerted": "",
-   "status": "new"
   }
  ],
  "meta": {
   "started": "2026-10-14T06:27:48Z",
-  "last_run": "2026-12-10T04:50:43Z",
+  "last_run": "2026-12-10T05:01:06Z",
   "last_log": [
-   "rockstar_site: 0/1",
+   "rockstar_site: 0/2",
    "gnews_en: 98/100",
    "gnews_ru: 96/100",
    "gamesbeat: 1/10",
