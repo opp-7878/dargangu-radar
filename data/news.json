@@ -1,6 +1,69 @@
 {
  "stories": [
   {
+   "id": "967a748f5723",
+   "title": "Doja Cat Isn't in GTA 6, But Has Joined 007 First Light for a New Mission",
+   "first_seen": "2026-12-11T02:31:00Z",
+   "updated": "2026-12-11T03:10:49Z",
+   "items": [
+    {
+     "id": "967a748f5723",
+     "src": "gnews_en",
+     "src_name": "Google News EN",
+     "outlet": "IGN Nordic",
+     "group": "media",
+     "weight": 50,
+     "alert": true,
+     "title": "Doja Cat Isn't in GTA 6, But Has Joined 007 First Light for a New Mission",
+     "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNRDQxaDNmQXBPQ24yRzJVenVlcVBGaDhPMmducFJEY1RZSGFoaTJPS3hYVUhibUV1ejlZc1VYMlJlcjZmMjZpUWl6ZlVnYmxfUGM4Z2lONFlmcnJOU2ZQV3g3czRKS0dibHhSM29Bci05LWdMSldPcWdrV1RhNl90dUtaNFZhSU1NSkhXOEpUaTBZR1JMZVBOWHhxaXpBNnpyeHFqby1jYXBtcVdsTmdYZHg1bw?oc=5",
+     "ts": "2026-12-11T02:28:34Z",
+     "summary": ""
+    },
+    {
+     "id": "715a976ad6b2",
+     "src": "ign",
+     "src_name": "IGN",
+     "outlet": "",
+     "group": "media",
+     "weight": 70,
+     "alert": true,
+     "title": "Doja Cat Isn't in GTA 6, But Has Joined 007 First Light for a New Mission",
+     "url": "https://www.ign.com/articles/doja-cat-isnt-in-gta-6-but-has-joined-007-first-light-for-a-new-mission",
+     "ts": "2026-12-11T02:15:50Z",
+     "summary": "Doja Cat has joined the cast of 007 First Light as a brand-new character in a new mission, Crown of Aleph."
+    },
+    {
+     "id": "f1c7a6630f6e",
+     "src": "gnews_en",
+     "src_name": "Google News EN",
+     "outlet": "IGN Southeast Asia",
+     "group": "media",
+     "weight": 50,
+     "alert": true,
+     "title": "Doja Cat Isn't in GTA 6, But Has Joined 007 First Light for a New Mission",
+     "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPUDljRE5zTURkbVBfVUVXbi03ZDJXRmI1djFNOVBGUjNlTFI4b25PbjhuQThTWUF2MlpURHVoZjV0RWlncnUzbDhUZC1uQk9NRFUtT05UVm5SNUNjaEphYVB4NzVwRUZmTUk5ejZoSWJXWUI5QWNveFBKRTBldFEzeUlaMWJhbmVVX3I2Vzdib0JRU3IzRUZpX0hrRjNGWHJtQ1VSNW5WV0dqdDA1eWFV?oc=5",
+     "ts": "2026-12-11T02:40:57Z",
+     "summary": ""
+    }
+   ],
+   "tags": [],
+   "score": 86,
+   "level": "PROBABLE",
+   "alerted": "yellow",
+   "status": "new",
+   "ai": {
+    "title_ru": "Doja Cat не в GTA 6: певица появится в 007 First Light",
+    "summary": "Doja Cat не появится в GTA 6, но присоединилась к 007 First Light как новый персонаж в миссии Crown of Aleph. Об этом сообщает IGN со ссылкой на разработчиков.",
+    "idea": "Коротко разруливаем слух про Doja Cat в GTA 6 и показываем, где она реально будет — в 007 First Light. Зрителю важно не путать игры и знать, где ждать камео.",
+    "hook": "Слышал, Doja Cat в GTA 6? Разбираемся, где она на самом деле.",
+    "stars": 3,
+    "scale": 5,
+    "model": "GigaChat-3-Ultra",
+    "at": "2026-12-11T02:40:51Z"
+   },
+   "msg_id": 3366
+  },
+  {
    "id": "1cfb243a8d52",
    "title": "GTA VI забрала ещё одну награду — на сей раз за лучший аудиодизайн 6️⃣ GTA VI News 💝 💬 Наш чатик",
    "first_seen": "2026-12-11T02:40:47Z",
@@ -156,56 +219,6 @@
    "level": "PROBABLE",
    "alerted": "",
    "status": "new"
-  },
-  {
-   "id": "967a748f5723",
-   "title": "Doja Cat Isn't in GTA 6, But Has Joined 007 First Light for a New Mission",
-   "first_seen": "2026-12-11T02:31:00Z",
-   "updated": "2026-12-11T02:40:47Z",
-   "items": [
-    {
-     "id": "967a748f5723",
-     "src": "gnews_en",
-     "src_name": "Google News EN",
-     "outlet": "IGN Nordic",
-     "group": "media",
-     "weight": 50,
-     "alert": true,
-     "title": "Doja Cat Isn't in GTA 6, But Has Joined 007 First Light for a New Mission",
-     "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNRDQxaDNmQXBPQ24yRzJVenVlcVBGaDhPMmducFJEY1RZSGFoaTJPS3hYVUhibUV1ejlZc1VYMlJlcjZmMjZpUWl6ZlVnYmxfUGM4Z2lONFlmcnJOU2ZQV3g3czRKS0dibHhSM29Bci05LWdMSldPcWdrV1RhNl90dUtaNFZhSU1NSkhXOEpUaTBZR1JMZVBOWHhxaXpBNnpyeHFqby1jYXBtcVdsTmdYZHg1bw?oc=5",
-     "ts": "2026-12-11T02:28:34Z",
-     "summary": ""
-    },
-    {
-     "id": "715a976ad6b2",
-     "src": "ign",
-     "src_name": "IGN",
-     "outlet": "",
-     "group": "media",
-     "weight": 70,
-     "alert": true,
-     "title": "Doja Cat Isn't in GTA 6, But Has Joined 007 First Light for a New Mission",
-     "url": "https://www.ign.com/articles/doja-cat-isnt-in-gta-6-but-has-joined-007-first-light-for-a-new-mission",
-     "ts": "2026-12-11T02:15:50Z",
-     "summary": "Doja Cat has joined the cast of 007 First Light as a brand-new character in a new mission, Crown of Aleph."
-    }
-   ],
-   "tags": [],
-   "score": 78,
-   "level": "PROBABLE",
-   "alerted": "yellow",
-   "status": "new",
-   "ai": {
-    "title_ru": "Doja Cat не в GTA 6: певица появится в 007 First Light",
-    "summary": "Doja Cat не появится в GTA 6, но присоединилась к 007 First Light как новый персонаж в миссии Crown of Aleph. Об этом сообщает IGN со ссылкой на разработчиков.",
-    "idea": "Коротко разруливаем слух про Doja Cat в GTA 6 и показываем, где она реально будет — в 007 First Light. Зрителю важно не путать игры и знать, где ждать камео.",
-    "hook": "Слышал, Doja Cat в GTA 6? Разбираемся, где она на самом деле.",
-    "stars": 3,
-    "scale": 5,
-    "model": "GigaChat-3-Ultra",
-    "at": "2026-12-11T02:40:51Z"
-   },
-   "msg_id": 3366
   },
   {
    "id": "303d1f2e4983",
@@ -86233,7 +86246,7 @@
  ],
  "meta": {
   "started": "2026-10-14T06:27:48Z",
-  "last_run": "2026-12-11T03:01:21Z",
+  "last_run": "2026-12-11T03:10:49Z",
   "last_log": [
    "rockstar_site: 0/7",
    "gnews_en: 96/100",
