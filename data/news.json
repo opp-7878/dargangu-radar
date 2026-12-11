@@ -86858,78 +86858,15 @@
    "level": "PROBABLE",
    "alerted": "",
    "status": "new"
-  },
-  {
-   "id": "2bbad53e2f46",
-   "title": "Grand Theft Auto VI players spot game’s similarities to real-life place in NC",
-   "first_seen": "2026-12-04T13:30:58Z",
-   "updated": "2026-12-04T21:01:09Z",
-   "items": [
-    {
-     "id": "2bbad53e2f46",
-     "src": "gnews_en",
-     "src_name": "Google News EN",
-     "outlet": "Charlotte Observer",
-     "group": "media",
-     "weight": 50,
-     "alert": true,
-     "title": "Grand Theft Auto VI players spot game’s similarities to real-life place in NC",
-     "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE82NGxsYXdpYXM0VnVWck9hQmxMWFdSNUU0T2dBaGJ6WXpxM05vUGlTa0hyOUt5eV84TDM1RnJleXhkWDZfem5WSTdvZ0t4S09CdFV4dnFRM1l4ZDJKaEpLelFucW9GSThWTENXeDR6cG5WVU94NW9tUw?oc=5",
-     "ts": "2026-12-04T13:25:14Z",
-     "summary": ""
-    },
-    {
-     "id": "cb122854af5a",
-     "src": "gnews_en",
-     "src_name": "Google News EN",
-     "outlet": "NewsBreak: Local News & Alerts",
-     "group": "media",
-     "weight": 50,
-     "alert": true,
-     "title": "Grand Theft Auto VI players spot game's similarities to real-life place in NC",
-     "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPVzBtMlpnSUN6UEJoRGhnTHQ4a0tBREVGWmdmZHFTaDNKMm5BRzN4UER5ZlBsbHdfaVdiMlpHWjljcnAwdEp6d3RCUVk5YUV4akRYMFJVWVNrNW9sWllPdDNlc1ZwaS1NQWVxR0dzMkNNWEpHVjNXTmlSM25SSURLTGNjckd5UXhBWmZGNnpGUzlGNFBSODNWUGktMnVrNGdDTmx1U0hqd3ctN0M2MnlCQzUtU1N6OXlTR3VjUWFJdjMzdzZDdVhKOWs5R0pLUl9HUHBVOXBTYXlySlJj?oc=5",
-     "ts": "2026-12-04T13:25:59Z",
-     "summary": ""
-    },
-    {
-     "id": "c600f378fbd7",
-     "src": "gnews_en",
-     "src_name": "Google News EN",
-     "outlet": "Charlotte Observer",
-     "group": "media",
-     "weight": 50,
-     "alert": true,
-     "title": "Grand Theft Auto VI players spot game’s similarities to real-life place in NC",
-     "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE4xdWpVX2gxT0lRT0lLWHJSVV9waW1GS2FBQ0VnZlo0ci0tX2wzMnRYZEpnNmptU29heklfamhzaS10dGlQNERLOFE1dmItelkxNTlXcXJzSW12cGhfNFNJR2hjRVVDWlhoeFNEX0Y3RVJsRFFiUkI2ZQ?oc=5",
-     "ts": "2026-12-04T13:25:14Z",
-     "summary": ""
-    }
-   ],
-   "tags": [],
-   "score": 58,
-   "level": "PROBABLE",
-   "alerted": "yellow",
-   "status": "new",
-   "ai": {
-    "title_ru": "Игроки GTA 6 нашли в игре место, похожее на город в Северной Каролине",
-    "summary": "Игроки заметили в GTA 6 локацию, которая напоминает реальный город в Северной Каролине, пишет Charlotte Observer. Об этом же сообщает NewsBreak. Rockstar пока не комментировала находку.",
-    "idea": "Сравнение кадра из GTA 6 с фото города в Северной Каролине: показываем 3–4 совпадения и просим зрителей угадать место.",
-    "hook": "Узнаёте этот город в GTA 6? Игроки нашли точную копию в Северной Каролине.",
-    "stars": 3,
-    "scale": 5,
-    "model": "GigaChat-3-Ultra",
-    "at": "2026-12-04T14:31:00Z"
-   },
-   "msg_id": 2986
   }
  ],
  "meta": {
   "started": "2026-10-14T06:27:48Z",
-  "last_run": "2026-12-11T20:50:51Z",
+  "last_run": "2026-12-11T21:01:11Z",
   "last_log": [
    "rockstar_site: 0/8",
    "gnews_en: 99/100",
-   "gnews_ru: 94/100",
+   "gnews_ru: 93/100",
    "gamesbeat: 1/10",
    "vgc: 1/10",
    "insider_gaming: 0/10",
@@ -86937,7 +86874,7 @@
    "eurogamer: 3/100",
    "dexerto_gta: 6/50",
    "rockstarintel: 7/10",
-   "gtaboom: 24/30",
+   "gtaboom: 23/30",
    "⚠️ reddit: HTTP Error 404: Not Found",
    "tg_gtavistar: 16/16",
    "tg_gta6deluxe: 12/14",
