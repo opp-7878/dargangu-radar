@@ -1,6 +1,56 @@
 {
  "stories": [
   {
+   "id": "6e9dd1d9cfa2",
+   "title": "GTA 6 is No Longer The Highest-Rated Game of All Time",
+   "first_seen": "2026-12-11T00:40:48Z",
+   "updated": "2026-12-11T00:40:48Z",
+   "items": [
+    {
+     "id": "6e9dd1d9cfa2",
+     "src": "gnews_en",
+     "src_name": "Google News EN",
+     "outlet": "Insider Gaming",
+     "group": "media",
+     "weight": 65,
+     "alert": true,
+     "title": "GTA 6 is No Longer The Highest-Rated Game of All Time",
+     "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5JMV9aWU5LbGwyOWUxQjYzMTFNUkR1TVU3b25qUS1PaGVWcnlkSHU4SlNzdVNqdXM5YTR3R25VSGtnRC1pUW1OTXdIUjFYNjQtQ0FLdUxsRDJJN1NIdTBGWWFlbWRaM1BsWlFENVNSaEQ2RFkyRF9yUGVTUQ?oc=5",
+     "ts": "2026-12-11T00:31:52Z",
+     "summary": ""
+    },
+    {
+     "id": "7eb9026b3323",
+     "src": "insider_gaming",
+     "src_name": "Insider Gaming (Tom Henderson)",
+     "outlet": "",
+     "group": "insider",
+     "weight": 65,
+     "alert": true,
+     "title": "GTA 6 is No Longer The Highest-Rated Game of All Time",
+     "url": "https://insider-gaming.com/gta-6-no-longer-highest-rated-game-all-time/",
+     "ts": "2026-12-11T00:31:52Z",
+     "summary": "On Metacritic, one slightly negative review has allowed GTA 6 to drop into second-place in the overall rankings, behind Ocarina of Time. The post GTA 6 is No Longer The Highest-Rated Game of All Time appeared first on Insider Gaming ."
+    }
+   ],
+   "tags": [],
+   "score": 73,
+   "level": "PROBABLE",
+   "alerted": "yellow",
+   "status": "new",
+   "ai": {
+    "title_ru": "GTA 6 уступила Ocarina of Time первое место на Metacritic",
+    "summary": "По данным Insider Gaming, GTA 6 больше не самая высокооценённая игра на Metacritic. Один слегка негативный отзыв опустил её на второе место, уступив Ocarina of Time.",
+    "idea": "Короткий разбор: как один «слабый» отзыв сдвинул GTA 6 с первого места на Metacritic. Зрителю интересно, насколько рейтинг вообще отражает качество.",
+    "hook": "Один отзыв — и GTA 6 больше не лучшая игра на Metacritic.",
+    "stars": 3,
+    "scale": 5,
+    "model": "GigaChat-3-Ultra",
+    "at": "2026-12-11T00:40:51Z"
+   },
+   "msg_id": 3354
+  },
+  {
    "id": "6e19c4e5b6f4",
    "title": "«Такое историческое событие заслуживает особого внимания»: разработчики Palworld получили официальный отпуск, чтобы наиграться в GTA VI",
    "first_seen": "2026-12-11T00:31:03Z",
@@ -86473,14 +86523,14 @@
  ],
  "meta": {
   "started": "2026-10-14T06:27:48Z",
-  "last_run": "2026-12-11T00:31:07Z",
+  "last_run": "2026-12-11T00:40:52Z",
   "last_log": [
-   "rockstar_site: 0/7",
-   "gnews_en: 96/100",
+   "rockstar_site: 0/6",
+   "gnews_en: 97/100",
    "gnews_ru: 93/100",
    "gamesbeat: 1/10",
    "vgc: 5/10",
-   "insider_gaming: 4/10",
+   "insider_gaming: 5/10",
    "ign: 0/20",
    "eurogamer: 4/100",
    "dexerto_gta: 7/50",
