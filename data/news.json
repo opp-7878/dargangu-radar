@@ -4,7 +4,7 @@
    "id": "303d1f2e4983",
    "title": "Manni L. Perez Wins Best Performance for GTA 6’s Lucia at The Game Awards",
    "first_seen": "2026-12-11T01:20:51Z",
-   "updated": "2026-12-11T01:31:05Z",
+   "updated": "2026-12-11T01:38:54Z",
    "items": [
     {
      "id": "303d1f2e4983",
@@ -31,11 +31,24 @@
      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOckd3TXpzaGFaQ1Y1OThTVkU2RkFZMDd4eDVjbDlIQlBubHZXa09fbVNnZmE2X1hWYXU3ZTRXRmlzSFczOENqZm4xbURXWXdoSmtIam85ZGhvYkdYSGd5b094WVNQLTB3aG84Y3VRWXc5dm9UVkpGYXh2Yk9NMjNVb1k0ZTkxV0FhT1hydHkyM1FEZUlSOW1JVTRKTnctM0lLZmc?oc=5",
      "ts": "2026-12-11T01:24:44Z",
      "summary": ""
+    },
+    {
+     "id": "e4975f59a442",
+     "src": "ign",
+     "src_name": "IGN",
+     "outlet": "",
+     "group": "media",
+     "weight": 70,
+     "alert": true,
+     "title": "Manni L. Perez Wins Best Performance for GTA 6’s Lucia at The Game Awards",
+     "url": "https://www.ign.com/articles/manni-l-perez-wins-best-performance-for-gta-6s-lucia-at-the-game-awards",
+     "ts": "2026-12-11T01:24:42Z",
+     "summary": "Perez stars in GTA 6 as co-leading character Lucia Caminos."
     }
    ],
    "tags": [],
-   "score": 78,
-   "level": "PROBABLE",
+   "score": 86,
+   "level": "HIGH CONFIDENCE",
    "alerted": "yellow",
    "status": "new",
    "ai": {
@@ -48,13 +61,14 @@
     "model": "GigaChat-3-Ultra",
     "at": "2026-12-11T01:20:57Z"
    },
-   "msg_id": 3358
+   "msg_id": 3358,
+   "upgraded": true
   },
   {
    "id": "0e723665da1a",
    "title": "GTA 6 nabs first TGA win as Lucia star Manni L. Perez nets 'best performance' win",
    "first_seen": "2026-12-11T01:31:05Z",
-   "updated": "2026-12-11T01:31:05Z",
+   "updated": "2026-12-11T01:38:54Z",
    "items": [
     {
      "id": "0e723665da1a",
@@ -68,13 +82,113 @@
      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPZno2emNDMUI1TUUxZjRKd3FhRXl0NHpjVlFwTjlaYm1RWnZmSWVPcmlBSUtIZUhFSGQ0d0VHcmdXdzlsajY0YnNkVTZMZnNPZlVyMXN3dVVzbnhRU2NTZGpSOXQ4N3o4ZVpOTGJOZS1IVmtWSGViMkZPRlVDX1psVU44UFBVbWQ2UE45QUlVZ1ZlRHc4XzBCRlpCRXd6MzNWRndudUs5M3lERlRKRVZQdWRn?oc=5",
      "ts": "2026-12-11T01:20:10Z",
      "summary": ""
+    },
+    {
+     "id": "8199eabca47e",
+     "src": "gnews_en",
+     "src_name": "Google News EN",
+     "outlet": "Polygon.com",
+     "group": "media",
+     "weight": 50,
+     "alert": true,
+     "title": "'GTA 6' Lucia Star Manni Perez Has Something to Say After Her Big TGA Win",
+     "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPN2RmeTExZzVsTVA2amIzdmY4UDdkd1lPbG9Cb3N2clNqUmIxTzZyYkQta0djU0dRSXFWWEZIR2RJMHFKSzZtcTIyWnBHZVRaTjRmWVV3cFZKM3F0aWRiZnBUcE5oTG02dWhxVW9TalVLd1Zka1ZJZWdLNE9nVmVSQXNER252MlE?oc=5",
+     "ts": "2026-12-11T01:21:00Z",
+     "summary": ""
     }
    ],
    "tags": [],
-   "score": 50,
+   "score": 58,
+   "level": "PROBABLE",
+   "alerted": "yellow",
+   "status": "new",
+   "ai": {
+    "title_ru": "Лусия забрала первую награду GTA 6 на The Game Awards",
+    "summary": "Актриса Манни Л. Перес, сыгравшая Лусию, получила награду за лучшую роль на The Game Awards. По данным Polygon и GAMINGbible, это первая победа GTA 6 на церемонии.",
+    "idea": "Короткий ролик о первой актёрской награде GTA 6: реакция Манни Л. Перес и почему это важно для игры. Зрителю интересно — первая крупная победа проекта перед релизом.",
+    "hook": "Лусия только что взяла первую награду GTA 6 на The Game Awards.",
+    "stars": 4,
+    "scale": 5,
+    "model": "GigaChat-3-Ultra",
+    "at": "2026-12-11T01:38:58Z"
+   },
+   "msg_id": 3362
+  },
+  {
+   "id": "66fa2d93aa67",
+   "title": "GTA 6 получила первую награду на The Game Awards 2026: Манни Л. Перес победила в номинации «Лучшая актёрская игра» за роль Лусии",
+   "first_seen": "2026-12-11T01:38:54Z",
+   "updated": "2026-12-11T01:38:54Z",
+   "items": [
+    {
+     "id": "66fa2d93aa67",
+     "src": "gnews_ru",
+     "src_name": "Google News RU",
+     "outlet": "VGTimes",
+     "group": "media_ru",
+     "weight": 40,
+     "alert": true,
+     "title": "GTA 6 получила первую награду на The Game Awards 2026: Манни Л. Перес победила в номинации «Лучшая актёрская игра» за роль Лусии",
+     "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOUHBGUHFoeTA5MnB0Q0NrcnI5VlBhVUY1cDBSS2dsNmRobTlyVTA4aDJvd1I5aVpGSUlfaWlqd1U5NzN0bTRRUGZzZTNIXzhzOFFiN1ctY1lSN211cXZXT3h4UEtFak5JZE9VN2JNVjRvajNhcXVNcGMtRlgweEw4LUFSUjJBQlhtY005djVTcHBrRWFBQzZ5dkhfdGdySjBmYWFEaXg2YVNUM3phZlotMDFJbnZObGE0TWlyX3V1VlNCM0RCdnNJ?oc=5",
+     "ts": "2026-12-11T01:25:34Z",
+     "summary": ""
+    }
+   ],
+   "tags": [],
+   "score": 40,
    "level": "PROBABLE",
    "alerted": "",
    "status": "new"
+  },
+  {
+   "id": "135206c7cd20",
+   "title": "GTA 6 Performance Featuring The Weeknd Opens Up The Game Awards, Features Late-Game Spoilers",
+   "first_seen": "2026-12-11T01:20:51Z",
+   "updated": "2026-12-11T01:38:53Z",
+   "items": [
+    {
+     "id": "135206c7cd20",
+     "src": "gnews_en",
+     "src_name": "Google News EN",
+     "outlet": "IGN",
+     "group": "media",
+     "weight": 70,
+     "alert": true,
+     "title": "GTA 6 Performance Featuring The Weeknd Opens Up The Game Awards, Features Late-Game Spoilers",
+     "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQbi1NWl9Oa2VadW14cXVqQXI3Z0wxNWR6ckw2R05sTUFjc2VVY0R1U3RWbXBwa3ZtMEpoRFNFYmpMVUVaWl9rdjNzTzU4b3RVN1pKVUVOcG5VN0FTUDhpbFBqeEtlLUdKcGZYQ1VGUUo2Y3VkUGxHMzZ4WVVWLThHcUlvbmxvdlNscG0tdDFlWTY3bFBBX1ZUbExwaDNhTmM?oc=5",
+     "ts": "2026-12-11T01:17:03Z",
+     "summary": ""
+    },
+    {
+     "id": "66d0fb667984",
+     "src": "ign",
+     "src_name": "IGN",
+     "outlet": "",
+     "group": "media",
+     "weight": 70,
+     "alert": true,
+     "title": "The Weeknd Opens The Game Awards 2026 With Spoilery GTA 6 Performance",
+     "url": "https://www.ign.com/articles/the-weeknd-opens-the-game-awards-2026-with-spoilery-gta-6-performance",
+     "ts": "2026-12-11T01:16:34Z",
+     "summary": "Pop and R&B star The Weeknd opened up The Game Awards 2026 with a GTA 6 performance that also happened to feature some very spoilery moments from late in the game."
+    }
+   ],
+   "tags": [],
+   "score": 78,
+   "level": "PROBABLE",
+   "alerted": "yellow",
+   "status": "new",
+   "ai": {
+    "title_ru": "❗️GTA 6 на The Game Awards: выступление The Weeknd и спойлеры",
+    "summary": "По данным IGN, GTA 6 откроет The Game Awards выступлением The Weeknd в режиме Performance. Сообщается, что в показе будут спойлеры к поздней игре.",
+    "idea": "Короткий разбор: что именно покажут на The Game Awards и почему стоит смотреть до конца. Зрителю важно знать про спойлеры и выступление.",
+    "hook": "GTA 6 откроет The Game Awards: The Weeknd и спойлеры финала.",
+    "stars": 4,
+    "scale": 5,
+    "model": "GigaChat-3-Ultra",
+    "at": "2026-12-11T01:20:54Z"
+   },
+   "msg_id": 3357
   },
   {
    "id": "3841a1256d70",
@@ -138,43 +252,6 @@
     "at": "2026-12-11T01:21:00Z"
    },
    "msg_id": 3359
-  },
-  {
-   "id": "135206c7cd20",
-   "title": "GTA 6 Performance Featuring The Weeknd Opens Up The Game Awards, Features Late-Game Spoilers",
-   "first_seen": "2026-12-11T01:20:51Z",
-   "updated": "2026-12-11T01:20:51Z",
-   "items": [
-    {
-     "id": "135206c7cd20",
-     "src": "gnews_en",
-     "src_name": "Google News EN",
-     "outlet": "IGN",
-     "group": "media",
-     "weight": 70,
-     "alert": true,
-     "title": "GTA 6 Performance Featuring The Weeknd Opens Up The Game Awards, Features Late-Game Spoilers",
-     "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQbi1NWl9Oa2VadW14cXVqQXI3Z0wxNWR6ckw2R05sTUFjc2VVY0R1U3RWbXBwa3ZtMEpoRFNFYmpMVUVaWl9rdjNzTzU4b3RVN1pKVUVOcG5VN0FTUDhpbFBqeEtlLUdKcGZYQ1VGUUo2Y3VkUGxHMzZ4WVVWLThHcUlvbmxvdlNscG0tdDFlWTY3bFBBX1ZUbExwaDNhTmM?oc=5",
-     "ts": "2026-12-11T01:17:03Z",
-     "summary": ""
-    }
-   ],
-   "tags": [],
-   "score": 70,
-   "level": "PROBABLE",
-   "alerted": "yellow",
-   "status": "new",
-   "ai": {
-    "title_ru": "❗️GTA 6 на The Game Awards: выступление The Weeknd и спойлеры",
-    "summary": "По данным IGN, GTA 6 откроет The Game Awards выступлением The Weeknd в режиме Performance. Сообщается, что в показе будут спойлеры к поздней игре.",
-    "idea": "Короткий разбор: что именно покажут на The Game Awards и почему стоит смотреть до конца. Зрителю важно знать про спойлеры и выступление.",
-    "hook": "GTA 6 откроет The Game Awards: The Weeknd и спойлеры финала.",
-    "stars": 4,
-    "scale": 5,
-    "model": "GigaChat-3-Ultra",
-    "at": "2026-12-11T01:20:54Z"
-   },
-   "msg_id": 3357
   },
   {
    "id": "c0e74c337669",
@@ -86454,7 +86531,7 @@
  ],
  "meta": {
   "started": "2026-10-14T06:27:48Z",
-  "last_run": "2026-12-11T01:31:05Z",
+  "last_run": "2026-12-11T01:38:58Z",
   "last_log": [
    "rockstar_site: 0/7",
    "gnews_en: 96/100",
@@ -86462,7 +86539,7 @@
    "gamesbeat: 1/10",
    "vgc: 4/10",
    "insider_gaming: 4/10",
-   "ign: 0/20",
+   "ign: 2/20",
    "eurogamer: 4/100",
    "dexerto_gta: 7/50",
    "rockstarintel: 10/10",
