@@ -1,6 +1,108 @@
 {
  "stories": [
   {
+   "id": "e739c1f060dc",
+   "title": "GTA 6 Converted 350k PS4 Players to Upgrade to PS5, Up 70% Year-Over-Year",
+   "first_seen": "2026-12-11T01:01:17Z",
+   "updated": "2026-12-11T01:01:17Z",
+   "items": [
+    {
+     "id": "e739c1f060dc",
+     "src": "gnews_en",
+     "src_name": "Google News EN",
+     "outlet": "Push Square",
+     "group": "media",
+     "weight": 50,
+     "alert": true,
+     "title": "GTA 6 Converted 350k PS4 Players to Upgrade to PS5, Up 70% Year-Over-Year",
+     "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPc3JBcVpjUUFGbEFfdTgwZmYzaWI3b0FTWHl5dDRRN3N2bTFmTTMzUzVWMUZheng5T0xrbk5kSmgweFdmaU9seEJtM0ZBYjRQTmpUbEZGem9UMDBxZDVYZlItblJSem5LNVBkazJuNkxxWk1uUDZDdzRrNmJoc2hkcW9TNS1LcVdNSjBPdWh0ck5GcFJ2c01PeVlTNWEyZnJ0ZV90NEQ3SEdod040WTVqSEVGWkJoN2hfZmc?oc=5",
+     "ts": "2026-12-10T19:00:00Z",
+     "summary": ""
+    }
+   ],
+   "tags": [],
+   "score": 50,
+   "level": "PROBABLE",
+   "alerted": "",
+   "status": "new"
+  },
+  {
+   "id": "11476d5a3877",
+   "title": "PlayStation Confirms Grand Theft Auto VI Led November's PS5 Download Charts in the US and EU",
+   "first_seen": "2026-12-11T01:01:17Z",
+   "updated": "2026-12-11T01:01:17Z",
+   "items": [
+    {
+     "id": "11476d5a3877",
+     "src": "gnews_en",
+     "src_name": "Google News EN",
+     "outlet": "IMDb",
+     "group": "media",
+     "weight": 50,
+     "alert": true,
+     "title": "PlayStation Confirms Grand Theft Auto VI Led November's PS5 Download Charts in the US and EU",
+     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1SOG5DRE44QWFHa005akJFSi1sZkJBYXJSdTVsNGkwTENuLW5HZWg4alFNY3RFNFJ4ZkZDSkx3Qml6cWdsTDdSWDhvNnFKWkwzUG8zNWRieXM0MzdQRUQ0TENQUjctXzA?oc=5",
+     "ts": "2026-12-11T00:13:57Z",
+     "summary": ""
+    }
+   ],
+   "tags": [
+    "анонс"
+   ],
+   "score": 65,
+   "level": "PROBABLE",
+   "alerted": "yellow",
+   "status": "new",
+   "ai": {
+    "title_ru": "GTA 6 возглавила чарты загрузок PS5 в ноябре",
+    "summary": "По данным IMDb со ссылкой на PlayStation, GTA 6 стала лидером ноябрьских чартов загрузок PS5 в США и ЕС. Это первый официальный намёк на интерес к игре после релиза.",
+    "idea": "Короткая нарезка: карта Леониды, шкала загрузок взлетает, реакция чата. Зрителю важно увидеть, что GTA 6 уже в топе загрузок — значит, релиз зашёл.",
+    "hook": "GTA 6 официально на первом месте в чартах загрузок PS5 за ноябрь.",
+    "stars": 4,
+    "scale": 5,
+    "model": "GigaChat-3-Ultra",
+    "at": "2026-12-11T01:01:21Z"
+   },
+   "msg_id": 3355
+  },
+  {
+   "id": "42bbee19cfd0",
+   "title": "GTA 6 ПРОИГРАЛА ПЕРВУЮ НОМИНАЦИЮ НА THE GAME AWARDS — лучший визуальный стиль Победу забрала Зельда",
+   "first_seen": "2026-12-11T01:01:17Z",
+   "updated": "2026-12-11T01:01:17Z",
+   "items": [
+    {
+     "id": "42bbee19cfd0",
+     "src": "tg_gta6deluxe",
+     "src_name": "TG @gta6deluxe",
+     "outlet": "",
+     "group": "telegram_ru",
+     "weight": 55,
+     "alert": true,
+     "title": "GTA 6 ПРОИГРАЛА ПЕРВУЮ НОМИНАЦИЮ НА THE GAME AWARDS — лучший визуальный стиль Победу забрала Зельда",
+     "url": "https://t.me/gta6deluxe/2736",
+     "ts": "2026-12-11T01:00:30Z",
+     "summary": "❗️ GTA 6 ПРОИГРАЛА ПЕРВУЮ НОМИНАЦИЮ НА THE GAME AWARDS — лучший визуальный стиль Победу забрала Зельда"
+    }
+   ],
+   "tags": [],
+   "score": 55,
+   "level": "PROBABLE",
+   "alerted": "yellow",
+   "status": "new",
+   "ai": {
+    "title_ru": "❗️ GTA 6 проиграла первую номинацию TGA: визуальный стиль взяла Зельда",
+    "summary": "На The Game Awards GTA 6 проиграла в первой номинации «Лучший визуальный стиль» — победу взяла Зельда. Об этом сообщил Telegram-канал @gta6deluxe.",
+    "idea": "Короткая дуэль кадров GTA 6 и Зельды с быстрым голосованием зрителей: кто красивее на TGA. Зрителю интересно увидеть сравнение и мгновенно выбрать сторону.",
+    "hook": "GTA 6 уже проиграла первую номинацию на The Game Awards — и это Зельда.",
+    "stars": 3,
+    "scale": 5,
+    "model": "GigaChat-3-Ultra",
+    "at": "2026-12-11T01:01:24Z"
+   },
+   "msg_id": 3356
+  },
+  {
    "id": "34634fb54e8e",
    "title": "No Xbox, no problem: 5 Best Samsung smart TVs for GTA VI over the cloud",
    "first_seen": "2026-12-10T23:01:13Z",
@@ -86302,11 +86404,11 @@
  ],
  "meta": {
   "started": "2026-10-14T06:27:48Z",
-  "last_run": "2026-12-11T00:50:54Z",
+  "last_run": "2026-12-11T01:01:24Z",
   "last_log": [
    "rockstar_site: 0/7",
    "gnews_en: 97/100",
-   "gnews_ru: 93/100",
+   "⚠️ gnews_ru: HTTP Error 429: Too Many Requests",
    "gamesbeat: 1/10",
    "vgc: 5/10",
    "insider_gaming: 5/10",
@@ -86317,7 +86419,7 @@
    "gtaboom: 29/30",
    "⚠️ reddit: HTTP Error 404: Not Found",
    "tg_gtavistar: 7/13",
-   "tg_gta6deluxe: 7/7",
+   "tg_gta6deluxe: 8/8",
    "tg_gta6_m: 0/2",
    "tg_gta6newsdaily: 1/17"
   ],
