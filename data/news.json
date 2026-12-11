@@ -1,6 +1,32 @@
 {
  "stories": [
   {
+   "id": "f23388c61d83",
+   "title": "Google Search Trends 2026: Claude and GTA 6 Make It Into the Top 10",
+   "first_seen": "2026-12-11T04:01:11Z",
+   "updated": "2026-12-11T04:01:11Z",
+   "items": [
+    {
+     "id": "f23388c61d83",
+     "src": "gnews_en",
+     "src_name": "Google News EN",
+     "outlet": "Basic Tutorials",
+     "group": "media",
+     "weight": 50,
+     "alert": true,
+     "title": "Google Search Trends 2026: Claude and GTA 6 Make It Into the Top 10",
+     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOX3pYRDJQQWd1Yjg0V1dwbkZtWU15a2ZOMS1DZC1HMzNTSGptQ1pQM2oxbEhidkdfbGxrbUJfRTVndkowLWQydWRUZEdxcFVlRVlYMDBGa0dGZElWUTdHNXhpTl9DTDFfd3NpTE9ZRGFJdTR1NzJ3VnJDNl9DWnc1SVI0MFlOOGJWVXV4QURVRzhZSlRFaXNNdXFFbFdibXk5c0E?oc=5",
+     "ts": "2026-12-11T03:45:58Z",
+     "summary": ""
+    }
+   ],
+   "tags": [],
+   "score": 50,
+   "level": "PROBABLE",
+   "alerted": "",
+   "status": "new"
+  },
+  {
    "id": "303d1f2e4983",
    "title": "Manni L. Perez Wins Best Performance for GTA 6’s Lucia at The Game Awards",
    "first_seen": "2026-12-11T01:20:51Z",
@@ -86432,39 +86458,13 @@
    "level": "PROBABLE",
    "alerted": "dup",
    "status": "new"
-  },
-  {
-   "id": "1948a01bee75",
-   "title": "Far-Right Slovak Politician Shoots Pride Flag in ‘GTA VI’ Video",
-   "first_seen": "2026-12-04T04:01:05Z",
-   "updated": "2026-12-04T04:01:05Z",
-   "items": [
-    {
-     "id": "1948a01bee75",
-     "src": "gnews_en",
-     "src_name": "Google News EN",
-     "outlet": "Metro Weekly",
-     "group": "media",
-     "weight": 50,
-     "alert": true,
-     "title": "Far-Right Slovak Politician Shoots Pride Flag in ‘GTA VI’ Video",
-     "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQQXh0LU1kQm5XRUlDT0ZWTURTSmhzdFl2SHVuZVVDWFN4d05hZ25mMm40bkk4SGoyaHdjZVpwSDdLNnJ3bWlCWnE5ZmR0SGpZcThhNzZTMUVRTGowTlpJbUoyLS0yY05sTENhNnJtOTBOWmJBVDhkdDB3d3RWNVBqVkpFTzlnbG56SWc?oc=5",
-     "ts": "2026-12-04T03:57:50Z",
-     "summary": ""
-    }
-   ],
-   "tags": [],
-   "score": 50,
-   "level": "PROBABLE",
-   "alerted": "",
-   "status": "new"
   }
  ],
  "meta": {
   "started": "2026-10-14T06:27:48Z",
-  "last_run": "2026-12-11T03:50:56Z",
+  "last_run": "2026-12-11T04:01:11Z",
   "last_log": [
-   "rockstar_site: 0/7",
+   "⚠️ rockstar_site: HTTP Error 429: Too Many Requests",
    "gnews_en: 96/100",
    "gnews_ru: 92/100",
    "gamesbeat: 0/10",
