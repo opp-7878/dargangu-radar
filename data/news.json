@@ -1,6 +1,32 @@
 {
  "stories": [
   {
+   "id": "c4dd35bc4e69",
+   "title": "Как получить достижение «Чудаки и прочие незнакомцы» в GTA 6 — все побочки",
+   "first_seen": "2026-12-11T23:01:22Z",
+   "updated": "2026-12-11T23:01:22Z",
+   "items": [
+    {
+     "id": "c4dd35bc4e69",
+     "src": "gnews_ru",
+     "src_name": "Google News RU",
+     "outlet": "VK Play",
+     "group": "media_ru",
+     "weight": 40,
+     "alert": true,
+     "title": "Как получить достижение «Чудаки и прочие незнакомцы» в GTA 6 — все побочки",
+     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNQXRGemRsc2VoNWFhODBzUDNKUFRnQ19jY3QtUnpoTi1tcjhpWFYxOXlBNTVmSlQteUx5c2pxTldoYnM4NlI0S1V2Q2xZbnZDWklwTDB0VERpOHFjLTYyVXVlVVdfOW43QTBjRTFIZFFTQTNnV2twTjREVENkM2ZORTJsWllscjhNTnpNdVRobV9QSWc2UzR2ZHVhS05xWWt6Wko0V2k2ejczSjQ?oc=5",
+     "ts": "2026-12-11T14:26:18Z",
+     "summary": ""
+    }
+   ],
+   "tags": [],
+   "score": 40,
+   "level": "PROBABLE",
+   "alerted": "",
+   "status": "new"
+  },
+  {
    "id": "9b0be16efe45",
    "title": "Cheryl Stern on Playing Peggy in ‘GTA VI’ and the Power of Perseverance",
    "first_seen": "2026-12-11T22:20:50Z",
@@ -86581,67 +86607,15 @@
    "level": "PROBABLE",
    "alerted": "",
    "status": "new"
-  },
-  {
-   "id": "28e223fa3999",
-   "title": "Sony начала продавать восстановленные PS5 на фоне дефицита консолей из-за GTA 6",
-   "first_seen": "2026-12-04T23:01:11Z",
-   "updated": "2026-12-04T23:01:11Z",
-   "items": [
-    {
-     "id": "28e223fa3999",
-     "src": "gnews_ru",
-     "src_name": "Google News RU",
-     "outlet": "Журнал Ситилинк",
-     "group": "media_ru",
-     "weight": 40,
-     "alert": true,
-     "title": "Sony начала продавать восстановленные PS5 на фоне дефицита консолей из-за GTA 6",
-     "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPb3lfQTFhaVJ1S0hCcExCVXdpeG9vOXhEWkI2bWs3Y3dxaUJSd1FyaTdOM1hZR3FJT0RIZlR4V1ZJekx1dWVCdHBrQmNFY1NvWl9tWFZJVlhRX2l0cDR1cndEanB2QVJLV1F1MGtQNHN6ZGw2N3pPb2d0RXFDUzY3Sl9LZHV5WHQyLXN5Zy1SOG9QZlkwdEZ4b3N3RVpfXzhGVm83MnNtRFBDMlk4TE4xQnlDMFhncHM1?oc=5",
-     "ts": "2026-12-04T21:17:16Z",
-     "summary": ""
-    }
-   ],
-   "tags": [],
-   "score": 40,
-   "level": "PROBABLE",
-   "alerted": "",
-   "status": "new"
-  },
-  {
-   "id": "9d280dd836b8",
-   "title": "Репетитор из Иркутска сделал аналог GTA 6 — игру «Ирк 6»",
-   "first_seen": "2026-12-04T23:01:11Z",
-   "updated": "2026-12-04T23:01:11Z",
-   "items": [
-    {
-     "id": "9d280dd836b8",
-     "src": "gnews_ru",
-     "src_name": "Google News RU",
-     "outlet": "Люди Байкала",
-     "group": "media_ru",
-     "weight": 40,
-     "alert": true,
-     "title": "Репетитор из Иркутска сделал аналог GTA 6 — игру «Ирк 6»",
-     "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQWmdINmN4elNBclVIZHJZdHR2b1pFT2ttcloxYkJqM3lSUlV1V2VLM25oNVF0ajBSdUd4dzhzVXhxb3R1OVhwUFFxZjc3cnJxTFpUZVdUaGpQOVZBUzJMWm94RWw3QWREZHFBVUd0akQwUjFJZWNMc2xrV3gxaWljUlc0dlJZT2N6Smo0VEl4QzFyeFhs?oc=5",
-     "ts": "2026-12-04T22:52:37Z",
-     "summary": ""
-    }
-   ],
-   "tags": [],
-   "score": 40,
-   "level": "PROBABLE",
-   "alerted": "",
-   "status": "new"
   }
  ],
  "meta": {
   "started": "2026-10-14T06:27:48Z",
-  "last_run": "2026-12-11T22:51:09Z",
+  "last_run": "2026-12-11T23:01:22Z",
   "last_log": [
-   "⚠️ rockstar_site: HTTP Error 503: Service Unavailable",
-   "⚠️ gnews_en: HTTP Error 503: Service Unavailable",
-   "⚠️ gnews_ru: HTTP Error 503: Service Unavailable",
+   "rockstar_site: 0/7",
+   "⚠️ gnews_en: HTTP Error 429: Too Many Requests",
+   "gnews_ru: 94/100",
    "gamesbeat: 1/10",
    "vgc: 1/10",
    "insider_gaming: 0/10",
@@ -86649,7 +86623,7 @@
    "eurogamer: 3/100",
    "dexerto_gta: 6/50",
    "rockstarintel: 5/10",
-   "gtaboom: 23/30",
+   "gtaboom: 22/30",
    "⚠️ reddit: HTTP Error 404: Not Found",
    "tg_gtavistar: 16/16",
    "tg_gta6deluxe: 12/14",
