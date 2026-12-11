@@ -1,6 +1,84 @@
 {
  "stories": [
   {
+   "id": "fae23352c2d6",
+   "title": "GTA 6: could video games be helping to normalise steroid use?",
+   "first_seen": "2026-12-11T12:01:10Z",
+   "updated": "2026-12-11T19:31:06Z",
+   "items": [
+    {
+     "id": "fae23352c2d6",
+     "src": "gnews_en",
+     "src_name": "Google News EN",
+     "outlet": "The Conversation",
+     "group": "media",
+     "weight": 50,
+     "alert": true,
+     "title": "GTA 6: could video games be helping to normalise steroid use?",
+     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPeWVUT3dGM2NsT19wYlRhY2FpbHdBMTJfbVI2a2VVZE1nbkhjTzJTR2hGTE1KSDRQbUZDT25jVmJMaEpQb1BTWlNDV08tV2xJWTZNeklJM2hxVVVKVlYxTWQyRlF5aUhQNnRoVzB0UHVDMFdvX2ZRVy0tWllVVWRjdmIyOGY2SGJCZ3pVekVUMUV2c1l5ZFF5S0N3?oc=5",
+     "ts": "2026-12-11T11:35:03Z",
+     "summary": ""
+    },
+    {
+     "id": "e01c4e347c24",
+     "src": "gnews_en",
+     "src_name": "Google News EN",
+     "outlet": "Medical Xpress",
+     "group": "media",
+     "weight": 50,
+     "alert": true,
+     "title": "GTA 6: Could video games be helping to normalize steroid use?",
+     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9DLVFqNnZlSGJnTnpqalNsLUpTbVF4YmJRSEV3X3dWVFJ6VHo2ejJDNnZXb08yS3kyYjJQSGZvV2IxbzAzRWVUSTI1QlNfTTZJNU92WWJ4dmlSeWhfcVJNeklVOUNjc2dITjV3NEJ0NFoyXzRWQ0E?oc=5",
+     "ts": "2026-12-11T18:40:03Z",
+     "summary": ""
+    }
+   ],
+   "tags": [],
+   "score": 58,
+   "level": "PROBABLE",
+   "alerted": "late",
+   "status": "new"
+  },
+  {
+   "id": "b7da06450f64",
+   "title": "Best Console for GTA 6: PS5 $649.99 vs Pro $899.99",
+   "first_seen": "2026-12-11T19:31:06Z",
+   "updated": "2026-12-11T19:31:06Z",
+   "items": [
+    {
+     "id": "b7da06450f64",
+     "src": "gnews_en",
+     "src_name": "Google News EN",
+     "outlet": "shattered.io",
+     "group": "media",
+     "weight": 50,
+     "alert": true,
+     "title": "Best Console for GTA 6: PS5 $649.99 vs Pro $899.99",
+     "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNV1RBLVdXRFBTOGhrQ3dZTTYzWkdHbnpCMlZkQ2dSb01hamhHTVROZ0R3bGREQVdkNXNxQ1JLdFN3UFRTUy1ya1U3M2VGdHhvU2FoazdIY2FKc2lnelRKei1XcWU5OU5SaUt2Qk1fNXdYSnpBVjRuNmlkOE1odkpOT3h3?oc=5",
+     "ts": "2026-12-11T19:20:29Z",
+     "summary": ""
+    }
+   ],
+   "tags": [
+    "цена/издания"
+   ],
+   "score": 65,
+   "level": "PROBABLE",
+   "alerted": "yellow",
+   "status": "new",
+   "ai": {
+    "title_ru": "Сколько стоит PS5 для GTA 6: $649.99 против Pro за $899.99",
+    "summary": "По данным shattered.io, базовая PS5 стоит $649.99, а Pro — $899.99. Издание сравнивает консоли для GTA 6.",
+    "idea": "Сравнение цен PS5 и Pro для GTA 6: за что переплата и стоит ли обновляться к релизу.",
+    "hook": "Собираешь сетап к GTA 6? Смотри, сколько сейчас стоят PS5 и Pro.",
+    "stars": 3,
+    "scale": 5,
+    "model": "GigaChat-3-Ultra",
+    "at": "2026-12-11T19:31:11Z"
+   },
+   "msg_id": 3414
+  },
+  {
    "id": "e659c903cfd9",
    "title": "GTA VI получила отдельный музыкальный альбом. В цифровой версии более 50 треков",
    "first_seen": "2026-12-11T19:20:44Z",
@@ -8139,32 +8217,6 @@
     "at": "2026-12-11T11:40:54Z"
    },
    "msg_id": 3391
-  },
-  {
-   "id": "fae23352c2d6",
-   "title": "GTA 6: could video games be helping to normalise steroid use?",
-   "first_seen": "2026-12-11T12:01:10Z",
-   "updated": "2026-12-11T12:01:10Z",
-   "items": [
-    {
-     "id": "fae23352c2d6",
-     "src": "gnews_en",
-     "src_name": "Google News EN",
-     "outlet": "The Conversation",
-     "group": "media",
-     "weight": 50,
-     "alert": true,
-     "title": "GTA 6: could video games be helping to normalise steroid use?",
-     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPeWVUT3dGM2NsT19wYlRhY2FpbHdBMTJfbVI2a2VVZE1nbkhjTzJTR2hGTE1KSDRQbUZDT25jVmJMaEpQb1BTWlNDV08tV2xJWTZNeklJM2hxVVVKVlYxTWQyRlF5aUhQNnRoVzB0UHVDMFdvX2ZRVy0tWllVVWRjdmIyOGY2SGJCZ3pVekVUMUV2c1l5ZFF5S0N3?oc=5",
-     "ts": "2026-12-11T11:35:03Z",
-     "summary": ""
-    }
-   ],
-   "tags": [],
-   "score": 50,
-   "level": "PROBABLE",
-   "alerted": "",
-   "status": "new"
   },
   {
    "id": "69c052f49647",
@@ -87068,444 +87120,15 @@
    "level": "PROBABLE",
    "alerted": "",
    "status": "new"
-  },
-  {
-   "id": "0b4286611486",
-   "title": "Should You Kill or Spare Felipe in GTA 6? Bad Driver Side Mission, Explained",
-   "first_seen": "2026-12-03T19:50:50Z",
-   "updated": "2026-12-04T19:30:59Z",
-   "items": [
-    {
-     "id": "0b4286611486",
-     "src": "gnews_en",
-     "src_name": "Google News EN",
-     "outlet": "space4games",
-     "group": "media",
-     "weight": 50,
-     "alert": true,
-     "title": "GTA 6: Should you kill or spare Felipe? Rewards and consequences",
-     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5RZFZIVmpFaUxSX05IbHNGQnBMaUI4clFNV19fVHpiakZJVlg0M2Fpd1lTSlVMVk1KV0dQWFBMQzdkREowcWVfOHFiLUhCSHFjdWpfcVJ5clluS19KdEROdHFMZ1diTjJCcW1zUGlhLXM?oc=5",
-     "ts": "2026-12-03T17:59:24Z",
-     "summary": ""
-    },
-    {
-     "id": "c1c276b4c688",
-     "src": "insider_gaming",
-     "src_name": "Insider Gaming (Tom Henderson)",
-     "outlet": "",
-     "group": "insider",
-     "weight": 65,
-     "alert": true,
-     "title": "Should You Kill or Spare Felipe in GTA 6? Bad Driver Side Mission, Explained",
-     "url": "https://insider-gaming.com/should-you-kill-or-spare-felipe-in-gta-6-bad-driver-side-mission-explained/",
-     "ts": "2026-12-04T19:25:17Z",
-     "summary": "In Grand Theft Auto 6, further through the story, you're met with a decision that you might need to make in a split second. The post Should You Kill or Spare Felipe in GTA 6? Bad Driver Side Mission, Explained appeared first on Insider Gaming ."
-    }
-   ],
-   "tags": [],
-   "score": 73,
-   "level": "PROBABLE",
-   "alerted": "late",
-   "status": "new"
-  },
-  {
-   "id": "4d8f1343b7c0",
-   "title": "Grand Theft Auto VI – Where to Find the Meteor Duster Plane",
-   "first_seen": "2026-12-04T19:30:59Z",
-   "updated": "2026-12-04T19:30:59Z",
-   "items": [
-    {
-     "id": "4d8f1343b7c0",
-     "src": "gnews_en",
-     "src_name": "Google News EN",
-     "outlet": "Gamer Social Club",
-     "group": "media",
-     "weight": 50,
-     "alert": true,
-     "title": "Grand Theft Auto VI – Where to Find the Meteor Duster Plane",
-     "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQblZvVG1kcGU3TmpzcEpRc0JEamo4UnVEYzAyWUJYdGktVFRPS0NlWHJDU2JackQzZlFVOEVMQWxLdGxrQnNRTnBMcmhOQ3JRT0VoZFZsNFhOdDliV3ZrYlEwaTFzUG9IdUIxMkZHcENRZHZ0YXVTNzM2bS1ORGFRbkY1OXZaaXNoZUE1Szk4N21OeTZ1c3kzV0pfeWk?oc=5",
-     "ts": "2026-12-04T17:49:57Z",
-     "summary": ""
-    }
-   ],
-   "tags": [],
-   "score": 50,
-   "level": "PROBABLE",
-   "alerted": "",
-   "status": "new"
-  },
-  {
-   "id": "21eb923be873",
-   "title": "Paralyzed Neuralink Patient Plays Grand Theft Auto VI Using Nothing but His Thoughts",
-   "first_seen": "2026-12-04T19:30:59Z",
-   "updated": "2026-12-04T19:30:59Z",
-   "items": [
-    {
-     "id": "21eb923be873",
-     "src": "gnews_en",
-     "src_name": "Google News EN",
-     "outlet": "Gadget Review",
-     "group": "media",
-     "weight": 50,
-     "alert": true,
-     "title": "Paralyzed Neuralink Patient Plays Grand Theft Auto VI Using Nothing but His Thoughts",
-     "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNNWJGVVJ1OG5uZHFvcUh5d2VFWHZxbExlNzNRX3BuR3o5SXFMOFNiVGlRSXFpZzRmNWViZV9GcWNtOFYtZUx1YlFuMi1jVWpuRlJla3piRWVQM250WDZtMDJPaExpLVhzRHpNaVNpUzByczhGVF90WmxsMzJxMlR1TEVyek9UNUFianpfV2doOWZpamNDUGhLY25ldDF0WDhKRGJvT2FjNUFnVjZfU0J2bTlQWQ?oc=5",
-     "ts": "2026-12-04T18:46:45Z",
-     "summary": ""
-    }
-   ],
-   "tags": [],
-   "score": 50,
-   "level": "PROBABLE",
-   "alerted": "",
-   "status": "new"
-  },
-  {
-   "id": "033d26aa6555",
-   "title": "GTA 6’s Gay-Friendly Safe Spaces Can’t Stop Players From Bringing Hate",
-   "first_seen": "2026-12-04T19:30:59Z",
-   "updated": "2026-12-04T19:30:59Z",
-   "items": [
-    {
-     "id": "033d26aa6555",
-     "src": "gnews_en",
-     "src_name": "Google News EN",
-     "outlet": "Instinct Magazine",
-     "group": "media",
-     "weight": 50,
-     "alert": true,
-     "title": "GTA 6’s Gay-Friendly Safe Spaces Can’t Stop Players From Bringing Hate",
-     "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9JVmsyNVZ1Z1A3Qloxd3I3eHllZ0d6UXEtRjRFRlVKUFNyNGpGLXJBXzVHaHA3SEpPcWFmcjNLcThLeDJpSFdpRHVxNlFtNDY5ZlMtWjJmbFBFWmd6eTE0Q29XMVZVOHJfbGlvU05VSFRSUTRZSkFr?oc=5",
-     "ts": "2026-12-04T19:14:02Z",
-     "summary": ""
-    }
-   ],
-   "tags": [],
-   "score": 50,
-   "level": "PROBABLE",
-   "alerted": "",
-   "status": "new"
-  },
-  {
-   "id": "c8e99340cf51",
-   "title": "GTA 6 Chapter 4: Everything to do before starting Chapter 5",
-   "first_seen": "2026-12-04T11:10:50Z",
-   "updated": "2026-12-04T19:20:50Z",
-   "items": [
-    {
-     "id": "c8e99340cf51",
-     "src": "gnews_en",
-     "src_name": "Google News EN",
-     "outlet": "GAMINGbible",
-     "group": "media",
-     "weight": 50,
-     "alert": true,
-     "title": "GTA 6 Chapter 4: Everything to do before starting Chapter 5",
-     "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNU2tmQ0gzMFBPYjlOWDY5ZXhlUndtTXVacy0yRWZDTU8xQTVyTEdRb050VWJxTFpWWU45SG1kd0pWY1JVcEpHWFBXQ0tiS0VzYVJkRldLY0QxUlFHYW9iZzFnQjd4YTExTlpOMnBuVEE1N29NN2QtYUVNWXRKU1k4c3MwcG8zc2llVGgyZkFBVmZEMzRIdTNKLThHUQ?oc=5",
-     "ts": "2026-12-04T11:00:00Z",
-     "summary": ""
-    },
-    {
-     "id": "dc88d88f1286",
-     "src": "gnews_en",
-     "src_name": "Google News EN",
-     "outlet": "Eurogamer.net",
-     "group": "media",
-     "weight": 50,
-     "alert": true,
-     "title": "What to do before finishing Chapter 4 in GTA 6",
-     "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5VUldhbVJPREVUVlpneUIxOXRod2I5UVJ4eEc1NnZ6anpOUE1FVjB4ZDJuVjJ3MlV5QWp3dlhGbEdITGZLcVpJNkVFU1lON3dmM0xrdW9pcm9GQkZmeElUTEZJdXhQLU1ldGlqQm1RYWNhdDBpaV9rMA?oc=5",
-     "ts": "2026-12-04T13:52:10Z",
-     "summary": ""
-    },
-    {
-     "id": "2309ed7130d5",
-     "src": "gnews_en",
-     "src_name": "Google News EN",
-     "outlet": "Eurogamer.net",
-     "group": "media",
-     "weight": 50,
-     "alert": true,
-     "title": "What to do before finishing Chapter 2 in GTA 6",
-     "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE11ckNrTWNtOWNCSFJEUjZKUG1yU0EyR3Z4TjN0Rjlya3had3dDWlVnTjZSZnRINHlnUk5JYnFlZVl3RFcyN25VTVpCLXY4aUtwOEtzbHU5MDFBdEo5XzNWbkVZNGRqa0dKRzJjT2RZNmk2d0c4N2JHQQ?oc=5",
-     "ts": "2026-12-04T11:48:00Z",
-     "summary": ""
-    },
-    {
-     "id": "eb03aff0bbf1",
-     "src": "gnews_en",
-     "src_name": "Google News EN",
-     "outlet": "GamesRadar+",
-     "group": "media",
-     "weight": 50,
-     "alert": true,
-     "title": "Everything to do in GTA 6 before the end of Chapter 1",
-     "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9RcmJlUHZEQkdiQkdjcFFGTlJwUDBRUzFwWGhIVkZyLVRuQXJWY0xIYVBGX19Ua3NPOFpjak5HUjVyNDF3OUZDaUpudElEUkpNM0FzUDBUMUVDc0pZSWhfZm4zdXV4enUyaDdTVDZlUVJ5dVJpQ0p0aA?oc=5",
-     "ts": "2026-12-04T16:27:37Z",
-     "summary": ""
-    }
-   ],
-   "tags": [],
-   "score": 66,
-   "level": "PROBABLE",
-   "alerted": "late",
-   "status": "new"
-  },
-  {
-   "id": "7d009564c61d",
-   "title": "GTA VI вторую неделю подряд возглавляет японский чарт физических продаж",
-   "first_seen": "2026-12-03T20:31:06Z",
-   "updated": "2026-12-04T19:20:50Z",
-   "items": [
-    {
-     "id": "7d009564c61d",
-     "src": "gnews_ru",
-     "src_name": "Google News RU",
-     "outlet": "iXBT.games",
-     "group": "media_ru",
-     "weight": 45,
-     "alert": true,
-     "title": "GTA VI вторую неделю подряд возглавляет японский чарт физических продаж",
-     "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQSmhyZ3h4VnNKT2JtSHYxMnZYcXFmeHBHTDBkTFNyQ1hqZEhnVjFURExNb05FdlY0WDAtX3ZjZDRJVnlGdHFKTFpZT29MUlNTY1N5ak1TejNSZEwtdmhGVUtpdGo0b2xVTV9BSXRwalNGRVItMWltWVpId0FRUTVsWnVQWU1iYThUWU1vSkNqNnRxd2x6SV9LeGg4NTNGcHJfQ1B1bS1JNnVKY215UUgzalJ4LTIwRGvSAbwBQVVfeXFMUExOS3Y4WXJ5SjRKaEpGdG80cnhWVFVVemZmX1g0a2FWOHlVOFhBNFpqWEZKbXRHNWc2UVJ5TWNpREsyT1N5dzV6b0RCZ2pXb2I2aGtRLUxsdXFoT1NmdDN4WWpSUlc3RGYtY3hHUHp1LTJDMGh3cjlORGt5Q1ZhOW5TMWNIejJkRUV1aFpqZ3NCX0lMLWJ5WG13UGFLN2c3bXZCZHYwWmtXcW1SSjJRTmc1RGdsR3phSGwyZUg?oc=5",
-     "ts": "2026-12-03T19:03:00Z",
-     "summary": ""
-    },
-    {
-     "id": "c2de6180e4a0",
-     "src": "gnews_ru",
-     "src_name": "Google News RU",
-     "outlet": "Tribuna UA",
-     "group": "media_ru",
-     "weight": 40,
-     "alert": true,
-     "title": "GTA 6 вторую неделю подряд возглавляет японский рейтинг физических продаж Famitsu",
-     "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOZEZIY3BDMTBCS2c4Sk8yU1pUWFJmV1Q5NWdXMy02WjBNT1l2NjJvY2dORTZxRWtwTTZaTlNRSGlURklUbFVjZE91WnZwNTVrRWphNHE0RGFZazdTRG5IX2tpVnV6Tnlyd3JraXpHMnJrbWRuVmtlSFl3dmh0bjVQOXB2WF96QjZQMEhudlNOckhNc1BWSk1HdS1HTlBvV2lFallaX2NwUdIBrAFBVV95cUxPS3BpSnBpU0s5U1Z6TWQ0djdRaDZObjNkMzBtUlRBaTN2NHlwdk9BQ1pyZ0wtNjdvb1RaUmc4Rm5NaVgxOFNQUE9XalZTQmpvTWtWaVlNYUh1V0tjeW5UNnUtemJQOUtvZUlnMVVVOGRpalBQMDJfQ1ZMUWF0Z080cDB3b19nRk1UNWdHZWVUREJtTlJ5SFI0NXVCbkN4N1R6WVRGeEt6ZktZb1h5?oc=5",
-     "ts": "2026-12-04T17:22:00Z",
-     "summary": ""
-    }
-   ],
-   "tags": [],
-   "score": 53,
-   "level": "PROBABLE",
-   "alerted": "",
-   "status": "new"
-  },
-  {
-   "id": "dea9ba82a5cf",
-   "title": "В Китае негативно отреагировали на появление флага Тайваня в GTA VI",
-   "first_seen": "2026-12-04T19:20:50Z",
-   "updated": "2026-12-04T19:20:50Z",
-   "items": [
-    {
-     "id": "dea9ba82a5cf",
-     "src": "gnews_ru",
-     "src_name": "Google News RU",
-     "outlet": "Первоуральск Он-Лайн",
-     "group": "media_ru",
-     "weight": 40,
-     "alert": true,
-     "title": "В Китае негативно отреагировали на появление флага Тайваня в GTA VI",
-     "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQbnpVT1pISWFqZHRhc3FGTGJUUE53WXYtODZ4VnBvZ2lScEZTZzJTXzNPYUFTUUZ0c0R2S09SaVJaVzVtTk1fd1FZUXR4cDVTa2RvMDNzQmxTODduOXdQN05BeFZjbVVFXzlRYkV4bGF0VmhOa1NSZnc0ZU1yaEdaYnZLLXpLMHdORGJoUjlFVjNVZkhqZHZnc0xOb3g4b182NFYyemE2SVpRa21pUTJB?oc=5",
-     "ts": "2026-12-04T12:38:09Z",
-     "summary": ""
-    }
-   ],
-   "tags": [],
-   "score": 40,
-   "level": "PROBABLE",
-   "alerted": "",
-   "status": "new"
-  },
-  {
-   "id": "89e1f764af48",
-   "title": "New GTA 6 Discovery Could Point to Liberty City DLC",
-   "first_seen": "2026-12-04T19:20:50Z",
-   "updated": "2026-12-04T19:20:50Z",
-   "items": [
-    {
-     "id": "89e1f764af48",
-     "src": "gnews_en",
-     "src_name": "Google News EN",
-     "outlet": "ComicBook.com",
-     "group": "media",
-     "weight": 50,
-     "alert": true,
-     "title": "New GTA 6 Discovery Could Point to Liberty City DLC",
-     "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNRE83WjNSeXJQSHhVQWRMajdWd1dxSnZfUzI5aEJMdWVDODJnZ0VBR3BWcnN5RDEyVEhuVllKYlNzZHZkaTVkVkthQlBMQ1BlQU0ybW83dkY4dEZfMXMtdzlmZXoyS1J5b2V1dUtoNjh0d0dEZzBUSm9rTGt1UXRVamt1LTZmVDBhZVdGYjJnOA?oc=5",
-     "ts": "2026-12-04T14:35:23Z",
-     "summary": ""
-    }
-   ],
-   "tags": [],
-   "score": 50,
-   "level": "PROBABLE",
-   "alerted": "",
-   "status": "new"
-  },
-  {
-   "id": "c0a0d005751e",
-   "title": "GTA 6: Should You Trust Halifax Or Not? All Outcomes & Rewards Explained",
-   "first_seen": "2026-12-04T19:20:50Z",
-   "updated": "2026-12-04T19:20:50Z",
-   "items": [
-    {
-     "id": "c0a0d005751e",
-     "src": "gnews_en",
-     "src_name": "Google News EN",
-     "outlet": "ComicBook.com",
-     "group": "media",
-     "weight": 50,
-     "alert": true,
-     "title": "GTA 6: Should You Trust Halifax Or Not? All Outcomes & Rewards Explained",
-     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxORm9PZnF0TksxZ1FqSW0wTlhZdzBpTXA2eW00dzdXSUxaVkpHWUZBcWRYLXBnQktLSWNfbjBEekJsNlFxVi1wMXk1UmF3Rm1ZQXUtODRSVGZ2bWJibnRqX2hXUFhGQW9oSW5jZEJGTzNLc1puNDJwTVozNlNrTUdwUTRsUVNPOEt5cnRvaHJOYXFsTW51Rkxsc0dKaW10MkZWZUxfa3RtX0JUUQ?oc=5",
-     "ts": "2026-12-04T15:00:00Z",
-     "summary": ""
-    }
-   ],
-   "tags": [],
-   "score": 50,
-   "level": "PROBABLE",
-   "alerted": "",
-   "status": "new"
-  },
-  {
-   "id": "33230955c0cf",
-   "title": "How Many Kitty Litter Labs Are There in GTA 6? Every Location & Reward",
-   "first_seen": "2026-12-04T19:20:50Z",
-   "updated": "2026-12-04T19:20:50Z",
-   "items": [
-    {
-     "id": "33230955c0cf",
-     "src": "gnews_en",
-     "src_name": "Google News EN",
-     "outlet": "ComicBook.com",
-     "group": "media",
-     "weight": 50,
-     "alert": true,
-     "title": "How Many Kitty Litter Labs Are There in GTA 6? Every Location & Reward",
-     "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOOU5KUEliX0ZEN3dORHBTY0t2c2hCUzNvYmdDZkpmWDNTczMzU2hmS0NObU9na0M2Uzk5SEw2THRoNWpmbXFnZWFQandSSGZscE1hNzJlOXZ4Y1R5V2lFX0lvbjQ0SjFxdUR4bl9xQ3o3c0ZQUmtXYl9mWHo2eEs5NndLdktFb3dYREhOcmxtd1JZbWVTOUk3Y2dnNkszM3lzVzRRNjVhNzc?oc=5",
-     "ts": "2026-12-04T16:00:00Z",
-     "summary": ""
-    }
-   ],
-   "tags": [],
-   "score": 50,
-   "level": "PROBABLE",
-   "alerted": "",
-   "status": "new"
-  },
-  {
-   "id": "99d62bafb728",
-   "title": "Time To Locate The Pegassi Infernus In GTA 6",
-   "first_seen": "2026-12-04T19:20:50Z",
-   "updated": "2026-12-04T19:20:50Z",
-   "items": [
-    {
-     "id": "99d62bafb728",
-     "src": "gnews_en",
-     "src_name": "Google News EN",
-     "outlet": "TheGamer",
-     "group": "media",
-     "weight": 50,
-     "alert": true,
-     "title": "Time To Locate The Pegassi Infernus In GTA 6",
-     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQT2ZObXg2SnNYYU5MNWpHdTlUcnY1VEhnUU13aGo5N1Rya2ZteWRKTWFDVjRzenZEdUdnend2eVBxa3RYMFN0ZWJ5U2tJUnVJTFRmbnBYOHp2OUFVaXZmUkhBUVMtZ19BV0ZITTRsV0ZmTmd2WFpWZjE3ZHAtSUluOWYxZDRpLVN0bmo3OTVGdFF3Njg5SUU3eVozYll0YVRRdDY0ZEd3?oc=5",
-     "ts": "2026-12-04T16:03:02Z",
-     "summary": ""
-    }
-   ],
-   "tags": [],
-   "score": 50,
-   "level": "PROBABLE",
-   "alerted": "",
-   "status": "new"
-  },
-  {
-   "id": "aa6872719e63",
-   "title": "GTA 6: How to Get the Spider-Man Car (Spiderweb Coquette)",
-   "first_seen": "2026-12-04T19:20:50Z",
-   "updated": "2026-12-04T19:20:50Z",
-   "items": [
-    {
-     "id": "aa6872719e63",
-     "src": "gnews_en",
-     "src_name": "Google News EN",
-     "outlet": "FandomWire",
-     "group": "media",
-     "weight": 50,
-     "alert": true,
-     "title": "GTA 6: How to Get the Spider-Man Car (Spiderweb Coquette)",
-     "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBET0tQeGRtZE9hZlRubnBMVUZiZ1pmTlRWMUdSNll0azhVRVp0MEdoZHY3YU11ODIyRkw5b1lIY1o0ZGI3ZzNxejRZWm9SbE9rSE82VXJPLUZULUN5MldNbGtYNDY0aXFrN2xDYkdxRkNmendVaXY5Vm4yUC1jVnc?oc=5",
-     "ts": "2026-12-04T17:00:25Z",
-     "summary": ""
-    }
-   ],
-   "tags": [],
-   "score": 50,
-   "level": "PROBABLE",
-   "alerted": "",
-   "status": "new"
-  },
-  {
-   "id": "85dfe8e2e02a",
-   "title": "How to tell which GTA 6 buildings you can enter for hidden loot and more",
-   "first_seen": "2026-12-04T19:20:50Z",
-   "updated": "2026-12-04T19:20:50Z",
-   "items": [
-    {
-     "id": "85dfe8e2e02a",
-     "src": "gnews_en",
-     "src_name": "Google News EN",
-     "outlet": "GamesRadar+",
-     "group": "media",
-     "weight": 50,
-     "alert": true,
-     "title": "How to tell which GTA 6 buildings you can enter for hidden loot and more",
-     "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE02dTVVSlJKdndSRHlfRHZILUxiMF9ENFRhRmMwNXhZbUxpY1l3UmNRWERmZVJhM19iY1BCUER1OE9kbU85ODRjLURZVjhJSmsyNmh3Y09HLUY3NHM0ZEVBbzVUay0xS1h4UlNDVjdHS1NNV3dBaTlvUFNLUFg?oc=5",
-     "ts": "2026-12-04T17:43:16Z",
-     "summary": ""
-    }
-   ],
-   "tags": [],
-   "score": 50,
-   "level": "PROBABLE",
-   "alerted": "",
-   "status": "new"
-  },
-  {
-   "id": "9bc8b6808aa2",
-   "title": "Rockstar Nearly Cut One of GTA 6’s Most Popular Side Questlines Before Release",
-   "first_seen": "2026-12-04T19:20:50Z",
-   "updated": "2026-12-04T19:20:50Z",
-   "items": [
-    {
-     "id": "9bc8b6808aa2",
-     "src": "gnews_en",
-     "src_name": "Google News EN",
-     "outlet": "ComicBook.com",
-     "group": "media",
-     "weight": 50,
-     "alert": true,
-     "title": "Rockstar Nearly Cut One of GTA 6’s Most Popular Side Questlines Before Release",
-     "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPZ0NtV3VaRVE0WWhSZ2g3QkRNZElCN0tPaGh2akFQb3hXVjROQXJ4R2N3TmFubnZrZjNUdkZEMHZ6MUcwc0czVmV0Nnc2dUhqZkI1S2pfNWo1cGE4dkszMURsc2VmU2Y3UjRTbGcwU19qb2pCcDNGQUFSMkxoNFhJRDVkNzVXRG0tZE9ySDBtWHpGUmdZVVdxeDk4Y3M?oc=5",
-     "ts": "2026-12-04T18:00:05Z",
-     "summary": ""
-    }
-   ],
-   "tags": [],
-   "score": 50,
-   "level": "PROBABLE",
-   "alerted": "",
-   "status": "new"
   }
  ],
  "meta": {
   "started": "2026-10-14T06:27:48Z",
-  "last_run": "2026-12-11T19:20:44Z",
+  "last_run": "2026-12-11T19:31:12Z",
   "last_log": [
    "rockstar_site: 0/8",
    "gnews_en: 99/100",
-   "gnews_ru: 92/100",
+   "gnews_ru: 93/100",
    "gamesbeat: 1/10",
    "vgc: 1/10",
    "insider_gaming: 0/10",
