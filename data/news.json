@@ -85362,41 +85362,15 @@
    "level": "PROBABLE",
    "alerted": "",
    "status": "new"
-  },
-  {
-   "id": "4e59c6111e43",
-   "title": "GTA 6 Lead Dev Says The Game’s Quieter And Slower Parts Are His Favorite",
-   "first_seen": "2026-12-05T23:01:10Z",
-   "updated": "2026-12-05T23:01:10Z",
-   "items": [
-    {
-     "id": "4e59c6111e43",
-     "src": "gnews_en",
-     "src_name": "Google News EN",
-     "outlet": "Tech4Gamers",
-     "group": "media",
-     "weight": 50,
-     "alert": true,
-     "title": "GTA 6 Lead Dev Says The Game’s Quieter And Slower Parts Are His Favorite",
-     "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOdjMwR3dFSFNPdDRCeW02M252ZllzZ3BFcjR1ck1lcFNsd1pKTWY1bTFRUnQzd1E0cHNmUkVFMTYxcWtrNkp2UFRmLWxfRTI5blRnWk5Mc2NyZ1JzSmdOdjJ1TFFidVFHcUdfeVE0QThualF0R1BBaXAtU0RTUXIwcjRncDZuTmpud01Nc21iclFlR0JGaEVLM3E1c0E?oc=5",
-     "ts": "2026-12-05T22:47:28Z",
-     "summary": ""
-    }
-   ],
-   "tags": [],
-   "score": 50,
-   "level": "PROBABLE",
-   "alerted": "",
-   "status": "new"
   }
  ],
  "meta": {
   "started": "2026-10-14T06:27:48Z",
-  "last_run": "2026-12-12T22:50:43Z",
+  "last_run": "2026-12-12T23:01:17Z",
   "last_log": [
-   "rockstar_site: 0/5",
-   "gnews_en: 96/100",
-   "gnews_ru: 71/100",
+   "⚠️ rockstar_site: HTTP Error 429: Too Many Requests",
+   "⚠️ gnews_en: HTTP Error 429: Too Many Requests",
+   "gnews_ru: 69/100",
    "gamesbeat: 0/10",
    "vgc: 1/10",
    "insider_gaming: 4/10",
