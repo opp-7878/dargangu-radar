@@ -1,6 +1,32 @@
 {
  "stories": [
   {
+   "id": "3416caa16fb5",
+   "title": "Gamers can't stop showing up, gawking at 'real life' locations from 'Grand Theft Auto VI'",
+   "first_seen": "2026-12-12T02:10:44Z",
+   "updated": "2026-12-12T02:10:44Z",
+   "items": [
+    {
+     "id": "3416caa16fb5",
+     "src": "gnews_en",
+     "src_name": "Google News EN",
+     "outlet": "Fox News",
+     "group": "media",
+     "weight": 50,
+     "alert": true,
+     "title": "Gamers can't stop showing up, gawking at 'real life' locations from 'Grand Theft Auto VI'",
+     "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNa0lmT3RKT1p0bXprdnlNWEFrbk1LanhXVHFhcmE4RklNWlVpSmQtcG9TUVhmV1lHY0dLUUZYQjJUY3BfRjIyNVd1SkI5ZUVEZ2xZVWttbV9HbUFBYzZ5aGpsaEw0TnNMYjdPZVBldURlSGN5cFRhakhFeS1aNDBUaTFBQ29nS0ZOTWIwbWg5Z1BFVFRxbm5aOGVrenhpc3RKZ01YMXQ3WXgyajBJZDFzZnFJUmZUdw?oc=5",
+     "ts": "2026-12-12T01:52:11Z",
+     "summary": ""
+    }
+   ],
+   "tags": [],
+   "score": 50,
+   "level": "PROBABLE",
+   "alerted": "",
+   "status": "new"
+  },
+  {
    "id": "761ea9e86301",
    "title": "Обзор игровых наушников SVEN AP-W2000MV: и в GTA 6 поиграть, и музыку в автобусе послушать",
    "first_seen": "2026-12-11T17:40:50Z",
@@ -86176,67 +86202,11 @@
    "level": "PROBABLE",
    "alerted": "",
    "status": "new"
-  },
-  {
-   "id": "3e300b49b187",
-   "title": "How GTA VI popped all the filter bubbles",
-   "first_seen": "2026-12-05T02:10:44Z",
-   "updated": "2026-12-05T02:10:44Z",
-   "items": [
-    {
-     "id": "3e300b49b187",
-     "src": "gnews_en",
-     "src_name": "Google News EN",
-     "outlet": "Garbage Media",
-     "group": "media",
-     "weight": 50,
-     "alert": true,
-     "title": "How GTA VI popped all the filter bubbles",
-     "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5hbElLYVhEQWxNdGJiR3NMT0ZCNEFITUUzTW1WdlNVTGplV0hvLUZuVF8zenN5cFhRb1JYeHVDYktCTURLdHd4ekRETUhWU0NiZ3hRWGpEdVk3UjV6SjgyaE1XaDNaQ0VwajVwTkl1WXZwNWhfRGo1U201MA?oc=5",
-     "ts": "2026-12-04T20:05:19Z",
-     "summary": ""
-    }
-   ],
-   "tags": [],
-   "score": 50,
-   "level": "PROBABLE",
-   "alerted": "",
-   "status": "new"
-  },
-  {
-   "id": "2bb70a89c96e",
-   "title": "Limited-edition: The GTA 6 DualSense PS5 Controller is up at Best Buy for Black Friday",
-   "first_seen": "2026-12-05T02:10:44Z",
-   "updated": "2026-12-05T02:10:44Z",
-   "items": [
-    {
-     "id": "2bb70a89c96e",
-     "src": "gnews_en",
-     "src_name": "Google News EN",
-     "outlet": "Mashable",
-     "group": "media",
-     "weight": 50,
-     "alert": true,
-     "title": "Limited-edition: The GTA 6 DualSense PS5 Controller is up at Best Buy for Black Friday",
-     "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE56dG5uaDg4ZXlPV3lJTHZoUWxSXzg1cEk1SGtrdkxfRGo5dUtxNmRjU05sa2gtMGdXcHF4a0ZSQ1lzbDllMFFJYjdia3FjYWlCd29VS01tZXJMVDBOM1dYN1RSTDlHR2xySVg5WGtwTDRlbF9KVV9SYkxXZVhYZw?oc=5",
-     "ts": "2026-12-05T00:31:54Z",
-     "summary": ""
-    }
-   ],
-   "tags": [
-    "цена/издания"
-   ],
-   "score": 65,
-   "level": "PROBABLE",
-   "alerted": "",
-   "status": "new",
-   "ai_fail": 1,
-   "ai_error": "ValueError: нет полей: title_ru"
   }
  ],
  "meta": {
   "started": "2026-10-14T06:27:48Z",
-  "last_run": "2026-12-12T02:01:18Z",
+  "last_run": "2026-12-12T02:10:44Z",
   "last_log": [
    "rockstar_site: 0/7",
    "gnews_en: 97/100",
