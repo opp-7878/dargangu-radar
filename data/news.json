@@ -1,6 +1,45 @@
 {
  "stories": [
   {
+   "id": "5fcfcfdf3c52",
+   "title": "GTA VI players have a new way to skip an expensive Xbox purchase",
+   "first_seen": "2026-12-11T20:01:11Z",
+   "updated": "2026-12-12T06:40:48Z",
+   "items": [
+    {
+     "id": "5fcfcfdf3c52",
+     "src": "gnews_en",
+     "src_name": "Google News EN",
+     "outlet": "TheStreet",
+     "group": "media",
+     "weight": 50,
+     "alert": true,
+     "title": "GTA VI players have a new way to skip an expensive Xbox purchase",
+     "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1pcXNINks4SjdYR0FiQ3VyR3NqWUFlQ3BEWVJLbnIzNHdLZ2xFLTVPVW56UDN0NzRWMHRTcEFRVjZpQkVRYmJIdE1NSlN1QU01aWtzQnVzR29zQV9WNjZBSExsMDZPOExJWjNNNXBtazkzR3d2czFqeA?oc=5",
+     "ts": "2026-12-11T14:47:00Z",
+     "summary": ""
+    },
+    {
+     "id": "db83bf1b6be1",
+     "src": "gnews_en",
+     "src_name": "Google News EN",
+     "outlet": "Yahoo Finance Australia",
+     "group": "media",
+     "weight": 50,
+     "alert": true,
+     "title": "GTA VI players have a new way to skip an expensive Xbox purchase",
+     "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE11eVlvT2FTR1NvVVllYzhFRGNKeF8xTWZ4VGxqZ3ItRU9JcmczZHI0Q2p3cGVTX0lzRlZkV1JHY3lLaEdNSjFVdTZYTzloNmFrUF9nRXFYTjN5a0FzOGFOUnFXRzRIdFRnVXgydGtxTl9GNDVhTGZ2QUlHUmI?oc=5",
+     "ts": "2026-12-11T17:47:00Z",
+     "summary": ""
+    }
+   ],
+   "tags": [],
+   "score": 58,
+   "level": "PROBABLE",
+   "alerted": "late",
+   "status": "new"
+  },
+  {
    "id": "fc507d0fe2e6",
    "title": "GTA 6 Leak Recap: 90 Videos, 1 Rockstar Statement",
    "first_seen": "2026-12-12T06:31:00Z",
@@ -5620,32 +5659,6 @@
    ],
    "tags": [],
    "score": 40,
-   "level": "PROBABLE",
-   "alerted": "",
-   "status": "new"
-  },
-  {
-   "id": "5fcfcfdf3c52",
-   "title": "GTA VI players have a new way to skip an expensive Xbox purchase",
-   "first_seen": "2026-12-11T20:01:11Z",
-   "updated": "2026-12-11T20:01:11Z",
-   "items": [
-    {
-     "id": "5fcfcfdf3c52",
-     "src": "gnews_en",
-     "src_name": "Google News EN",
-     "outlet": "TheStreet",
-     "group": "media",
-     "weight": 50,
-     "alert": true,
-     "title": "GTA VI players have a new way to skip an expensive Xbox purchase",
-     "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1pcXNINks4SjdYR0FiQ3VyR3NqWUFlQ3BEWVJLbnIzNHdLZ2xFLTVPVW56UDN0NzRWMHRTcEFRVjZpQkVRYmJIdE1NSlN1QU01aWtzQnVzR29zQV9WNjZBSExsMDZPOExJWjNNNXBtazkzR3d2czFqeA?oc=5",
-     "ts": "2026-12-11T14:47:00Z",
-     "summary": ""
-    }
-   ],
-   "tags": [],
-   "score": 50,
    "level": "PROBABLE",
    "alerted": "",
    "status": "new"
@@ -84802,41 +84815,15 @@
    "level": "PROBABLE",
    "alerted": "late",
    "status": "new"
-  },
-  {
-   "id": "ae30e46a9fd5",
-   "title": "«Однозначно новая вершина». Вот что белорусы думают про GTA VI",
-   "first_seen": "2026-12-05T06:40:46Z",
-   "updated": "2026-12-05T06:40:46Z",
-   "items": [
-    {
-     "id": "ae30e46a9fd5",
-     "src": "gnews_ru",
-     "src_name": "Google News RU",
-     "outlet": "Onlíner",
-     "group": "media_ru",
-     "weight": 40,
-     "alert": true,
-     "title": "«Однозначно новая вершина». Вот что белорусы думают про GTA VI",
-     "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5lYWx2dmpDX3V6SFZaQ2ZUNXNIN2JJNEZjT3U4bXQtS2x4LWcxNzNLbkhEYk9xeTFaQjRBcG5XY1lVMEFRM0pxX1d0WFhGWFNCcWw2NE1mMnVvLWRmOE5pUE1B?oc=5",
-     "ts": "2026-12-05T05:00:12Z",
-     "summary": ""
-    }
-   ],
-   "tags": [],
-   "score": 40,
-   "level": "PROBABLE",
-   "alerted": "",
-   "status": "new"
   }
  ],
  "meta": {
   "started": "2026-10-14T06:27:48Z",
-  "last_run": "2026-12-12T06:31:00Z",
+  "last_run": "2026-12-12T06:40:48Z",
   "last_log": [
    "rockstar_site: 0/6",
-   "gnews_en: 95/100",
-   "gnews_ru: 91/100",
+   "gnews_en: 96/100",
+   "gnews_ru: 92/100",
    "gamesbeat: 0/10",
    "vgc: 1/10",
    "insider_gaming: 1/10",
@@ -84846,7 +84833,7 @@
    "rockstarintel: 5/10",
    "gtaboom: 12/30",
    "⚠️ reddit: HTTP Error 404: Not Found",
-   "tg_gtavistar: 16/16",
+   "tg_gtavistar: 15/16",
    "tg_gta6deluxe: 12/14",
    "tg_gta6_m: 0/2",
    "tg_gta6newsdaily: 2/17"
