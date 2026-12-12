@@ -1,6 +1,34 @@
 {
  "stories": [
   {
+   "id": "4b483411dcf6",
+   "title": "BAFTA Announces 2027 Games Awards Longlist, GTA 6 Gets 12 Nominations",
+   "first_seen": "2026-12-12T04:50:45Z",
+   "updated": "2026-12-12T04:50:45Z",
+   "items": [
+    {
+     "id": "4b483411dcf6",
+     "src": "gnews_en",
+     "src_name": "Google News EN",
+     "outlet": "IMDb",
+     "group": "media",
+     "weight": 50,
+     "alert": true,
+     "title": "BAFTA Announces 2027 Games Awards Longlist, GTA 6 Gets 12 Nominations",
+     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5Sb21FTHBFaFlHMi1uSlVudXd0RlQ0Ml9RM3BCWUxsczhhbjdORWpVekpHR0l2X2p1X1VKd2doMnN2OThuMzFUM1kyZ21oU0xkRlNkRnBVTV9TTjVOQ1h6bXdGTThMUXc?oc=5",
+     "ts": "2026-12-12T04:00:42Z",
+     "summary": ""
+    }
+   ],
+   "tags": [
+    "анонс"
+   ],
+   "score": 65,
+   "level": "PROBABLE",
+   "alerted": "dup",
+   "status": "new"
+  },
+  {
    "id": "2d3a89bf2768",
    "title": "The Game Awards 2026 - All winners revealed and GTA 6 is crowned Game of the Year",
    "first_seen": "2026-12-12T04:40:50Z",
@@ -85234,11 +85262,11 @@
  ],
  "meta": {
   "started": "2026-10-14T06:27:48Z",
-  "last_run": "2026-12-12T04:40:50Z",
+  "last_run": "2026-12-12T04:50:45Z",
   "last_log": [
    "rockstar_site: 0/7",
    "gnews_en: 97/100",
-   "gnews_ru: 92/100",
+   "gnews_ru: 93/100",
    "gamesbeat: 0/10",
    "vgc: 1/10",
    "insider_gaming: 1/10",
