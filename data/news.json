@@ -1,6 +1,32 @@
 {
  "stories": [
   {
+   "id": "9ee0274b4656",
+   "title": "GTA 6 Wasn't the Only Masterpiece This Year: The 22 Best Video Games of 2026",
+   "first_seen": "2026-12-12T04:20:54Z",
+   "updated": "2026-12-12T04:20:54Z",
+   "items": [
+    {
+     "id": "9ee0274b4656",
+     "src": "gnews_en",
+     "src_name": "Google News EN",
+     "outlet": "PCMag Middle East",
+     "group": "media",
+     "weight": 50,
+     "alert": true,
+     "title": "GTA 6 Wasn't the Only Masterpiece This Year: The 22 Best Video Games of 2026",
+     "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOblRjQ2pIUkVnaHhYUmxJOTJmd2tpVUlxX2t6a09oWmpLZE45MFJCYVRlMUZRd0lDdG04RU1ta2VwMXI2RzhNY2pTckJvVUZQMnRoQmw3RUszb1FhYy1DbHlWX0xMSnJOeUhFS0Y3MUd0VzFUbGdpVTdpaXd2d19rSzdPeEJWb0V0Y0twc3ZQc1JNbEgxRk9JTUlYVHZtMUtheVJ3M3dQemZWRGZZZUE?oc=5",
+     "ts": "2026-12-12T04:15:41Z",
+     "summary": ""
+    }
+   ],
+   "tags": [],
+   "score": 50,
+   "level": "PROBABLE",
+   "alerted": "",
+   "status": "new"
+  },
+  {
    "id": "0c0a15875138",
    "title": "First mixed GTA 6 review sends Metacritic score further behind Ocarina of Time",
    "first_seen": "2026-12-12T04:10:47Z",
@@ -85310,7 +85336,7 @@
  ],
  "meta": {
   "started": "2026-10-14T06:27:48Z",
-  "last_run": "2026-12-12T04:10:47Z",
+  "last_run": "2026-12-12T04:20:54Z",
   "last_log": [
    "rockstar_site: 0/7",
    "gnews_en: 97/100",
@@ -85323,7 +85349,7 @@
    "dexerto_gta: 6/50",
    "rockstarintel: 5/10",
    "gtaboom: 12/30",
-   "⚠️ reddit: HTTP Error 404: Not Found",
+   "⚠️ reddit: HTTP Error 429: Too Many Requests",
    "tg_gtavistar: 16/16",
    "tg_gta6deluxe: 12/14",
    "tg_gta6_m: 0/2",
