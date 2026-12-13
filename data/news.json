@@ -1,6 +1,58 @@
 {
  "stories": [
   {
+   "id": "da21bfdcf05a",
+   "title": "Угроза пиратства перед релизом GTA 6: хакер взломал свежую прошивку PS5 версии 14.10",
+   "first_seen": "2026-12-13T12:31:05Z",
+   "updated": "2026-12-13T12:31:05Z",
+   "items": [
+    {
+     "id": "da21bfdcf05a",
+     "src": "gnews_ru",
+     "src_name": "Google News RU",
+     "outlet": "GoHa.Ru",
+     "group": "media_ru",
+     "weight": 40,
+     "alert": true,
+     "title": "Угроза пиратства перед релизом GTA 6: хакер взломал свежую прошивку PS5 версии 14.10",
+     "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQY2Vhemt4N1BqOUdhTFAycDZzUExtc19IN0dBQUczS2FETmdSTnE0UzNxOXlEMnhIR2ZROWxuTjc3UDc0aHUxSkY2WmF4TDl0SHQ2VklaVU9CSlBqRV8ydmxzbWNsN2M0X1U1dUVkNk12b0hKVHlHeGlaQXRieTFtbHVmd0R2QmxZR3ZySGROYW5UaWwxM3lTNktGSDVpOFdxRDJnZ0NwR2VHbkk3dWN1Uzd3?oc=5",
+     "ts": "2026-12-13T10:49:24Z",
+     "summary": ""
+    }
+   ],
+   "tags": [],
+   "score": 40,
+   "level": "PROBABLE",
+   "alerted": "",
+   "status": "new"
+  },
+  {
+   "id": "3b4750491c19",
+   "title": "The Weeknd Drops ‘GTA VI’ Song ‘My Only Vice,’ Performs It at Game Awards",
+   "first_seen": "2026-12-13T12:31:05Z",
+   "updated": "2026-12-13T12:31:05Z",
+   "items": [
+    {
+     "id": "3b4750491c19",
+     "src": "gnews_en",
+     "src_name": "Google News EN",
+     "outlet": "That Grape Juice",
+     "group": "media",
+     "weight": 50,
+     "alert": true,
+     "title": "The Weeknd Drops ‘GTA VI’ Song ‘My Only Vice,’ Performs It at Game Awards",
+     "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQRllyR28wTkFuYXZWS1o3ZThDcVhRS09CZHpfaWU4b0xIdW9IZUNDYnVaRHNXeHZRZXBTbXFaVE4xMm93d01xaTVudmZVVGxMVTNodV9PUW95SDdpWHFEU1RFTURodTZKZGdKX1dyVmFzZHJNU0tPRDlVV280SzhCeGRDMHNwTUg2d05VMDN3V0xCVG9UMDFj?oc=5",
+     "ts": "2026-12-13T12:09:43Z",
+     "summary": ""
+    }
+   ],
+   "tags": [],
+   "score": 50,
+   "level": "PROBABLE",
+   "alerted": "",
+   "status": "new"
+  },
+  {
    "id": "a9b886ce8bcb",
    "title": "The GeForce GTX 1060 ran GTA 6 at 22 FPS even on a slow HDD.",
    "first_seen": "2026-12-13T11:40:48Z",
@@ -84309,11 +84361,11 @@
  ],
  "meta": {
   "started": "2026-10-14T06:27:48Z",
-  "last_run": "2026-12-13T12:20:49Z",
+  "last_run": "2026-12-13T12:31:05Z",
   "last_log": [
    "rockstar_site: 0/4",
-   "gnews_en: 95/100",
-   "gnews_ru: 71/100",
+   "gnews_en: 96/100",
+   "gnews_ru: 74/100",
    "gamesbeat: 0/10",
    "vgc: 0/10",
    "insider_gaming: 0/10",
