@@ -1,6 +1,32 @@
 {
  "stories": [
   {
+   "id": "87e080ee9536",
+   "title": "Grandma finds joy in GTA VI as she grieves the loss of her husband",
+   "first_seen": "2026-12-13T19:01:10Z",
+   "updated": "2026-12-13T19:01:10Z",
+   "items": [
+    {
+     "id": "87e080ee9536",
+     "src": "gnews_en",
+     "src_name": "Google News EN",
+     "outlet": "Fox News",
+     "group": "media",
+     "weight": 50,
+     "alert": true,
+     "title": "Grandma finds joy in GTA VI as she grieves the loss of her husband",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5OUmlrRXNGejFBQUQ0dlFYdmd5TklXWWdSODQ3QURmRWt2SU5vZlZTUGljSUZyb01DZHBtQkdoZWI3aEx2ZEREWWNhc1h2VkVyNUJhdnJn?oc=5",
+     "ts": "2026-12-13T18:52:41Z",
+     "summary": ""
+    }
+   ],
+   "tags": [],
+   "score": 50,
+   "level": "PROBABLE",
+   "alerted": "",
+   "status": "new"
+  },
+  {
    "id": "71d02934d0f1",
    "title": "Officials warn of dangerous pink cocaine, with eerie similarity to GTA 6’s ‘kitty litter’",
    "first_seen": "2026-12-13T18:40:47Z",
@@ -83405,7 +83431,7 @@
  ],
  "meta": {
   "started": "2026-10-14T06:27:48Z",
-  "last_run": "2026-12-13T18:50:49Z",
+  "last_run": "2026-12-13T19:01:10Z",
   "last_log": [
    "rockstar_site: 0/3",
    "gnews_en: 97/100",
@@ -83420,7 +83446,7 @@
    "gtaboom: 16/30",
    "⚠️ reddit: HTTP Error 404: Not Found",
    "tg_gtavistar: 8/16",
-   "tg_gta6deluxe: 10/11",
+   "tg_gta6deluxe: 9/11",
    "tg_gta6_m: 1/1",
    "tg_gta6newsdaily: 0/17"
   ],
