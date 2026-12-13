@@ -85364,67 +85364,15 @@
    "level": "PROBABLE",
    "alerted": "",
    "status": "new"
-  },
-  {
-   "id": "29590fb9ca55",
-   "title": "GTA 6: Should You Save Caden 0 on the Freeway?",
-   "first_seen": "2026-12-06T00:01:12Z",
-   "updated": "2026-12-06T00:01:12Z",
-   "items": [
-    {
-     "id": "29590fb9ca55",
-     "src": "gnews_en",
-     "src_name": "Google News EN",
-     "outlet": "IMDb",
-     "group": "media",
-     "weight": 50,
-     "alert": true,
-     "title": "GTA 6: Should You Save Caden 0 on the Freeway?",
-     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBFS1FTVTFHNmY4ck90V3M2cVFRT29CbkZOSkFZcWtVY1A0N2ZHcm1GOE1kazVSME1ZYTZ4WXdsM1FTZFdDNTgzQzNlYTFSUlhfY3A4TWhzMl95eEt3VFJ3d1RvMTBjZjQ?oc=5",
-     "ts": "2026-12-05T15:31:18Z",
-     "summary": ""
-    }
-   ],
-   "tags": [],
-   "score": 50,
-   "level": "PROBABLE",
-   "alerted": "",
-   "status": "new"
-  },
-  {
-   "id": "09d39dbb5836",
-   "title": "Grand Theft Auto VI will receive a winter season and snow cover in future updates.",
-   "first_seen": "2026-12-05T23:50:47Z",
-   "updated": "2026-12-05T23:50:47Z",
-   "items": [
-    {
-     "id": "09d39dbb5836",
-     "src": "gnews_en",
-     "src_name": "Google News EN",
-     "outlet": "GameGPU",
-     "group": "media",
-     "weight": 50,
-     "alert": true,
-     "title": "Grand Theft Auto VI will receive a winter season and snow cover in future updates.",
-     "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOc2p5NkltZlg3TWZHRDFGWWw2d1pHNVdIVzczS1V0WlhCQ1hWS2VlN0NfajNYMnJ5QUhZLWRqTkxrMnZ5MUdwU3RXa1NmUUUzRHI5Ny1ZdUtGVzllNENyY3gzeDFGSUtseVY3TS14ekF1bzREbXRrYlhxZ1NjS0t0MHV3RExlVUJfUWtWcGVDZ3FMS0NQdXhmaERlbHZWSXN6TUZLODNnY013NzFrUURLUzZEbFdGRlNWVHZTaw?oc=5",
-     "ts": "2026-12-05T23:40:09Z",
-     "summary": ""
-    }
-   ],
-   "tags": [],
-   "score": 50,
-   "level": "PROBABLE",
-   "alerted": "",
-   "status": "new"
   }
  ],
  "meta": {
   "started": "2026-10-14T06:27:48Z",
-  "last_run": "2026-12-12T23:50:46Z",
+  "last_run": "2026-12-13T00:01:20Z",
   "last_log": [
-   "rockstar_site: 0/4",
-   "gnews_en: 96/100",
-   "gnews_ru: 71/100",
+   "rockstar_site: 0/5",
+   "⚠️ gnews_en: HTTP Error 429: Too Many Requests",
+   "⚠️ gnews_ru: HTTP Error 429: Too Many Requests",
    "gamesbeat: 0/10",
    "vgc: 1/10",
    "insider_gaming: 4/10",
