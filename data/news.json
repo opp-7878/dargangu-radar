@@ -1,6 +1,234 @@
 {
  "stories": [
   {
+   "id": "2491076009e7",
+   "title": "Finish Randy's Final GTA 6 Mission at Millport to Earn $25,000",
+   "first_seen": "2026-12-13T11:31:01Z",
+   "updated": "2026-12-13T13:10:53Z",
+   "items": [
+    {
+     "id": "2491076009e7",
+     "src": "gtaboom",
+     "src_name": "GTA Boom",
+     "outlet": "",
+     "group": "fansite",
+     "weight": 45,
+     "alert": true,
+     "title": "GTA 6 Delivery Day Walkthrough for Randy's Final Mission and $25,000 Payout",
+     "url": "https://www.gtaboom.com/gta-6-delivery-day-walkthrough-e2c0",
+     "ts": "2026-12-13T11:28:32Z",
+     "summary": "Start Delivery Day at Randy’s showroom, fend off the chase as Lucia and hand over the cars at Millport to earn $25,000 in BuckMe checking."
+    },
+    {
+     "id": "ae8b19faf723",
+     "src": "gnews_en",
+     "src_name": "Google News EN",
+     "outlet": "GTA BOOM",
+     "group": "media",
+     "weight": 50,
+     "alert": true,
+     "title": "Finish Randy's Final GTA 6 Mission at Millport to Earn $25,000",
+     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9Qam55ck9EZXlva1BMbHlYTE1kRDBTeWRkbjk2NTRnZWhidUh2bDRvVWpzQjdCVzhrSDJ2WDR5cXpNZGh0UXBxVUFRbVpTc0luYTRFM3Y0ejFubmFhTEtmNlhXQnpLMXNnZm4w?oc=5",
+     "ts": "2026-12-13T11:28:33Z",
+     "summary": ""
+    }
+   ],
+   "tags": [
+    "цена/издания"
+   ],
+   "score": 73,
+   "level": "PROBABLE",
+   "alerted": "yellow",
+   "status": "new",
+   "ai_fail": 1,
+   "ai_error": "JSONDecodeError: Expecting ':' delimiter: line 2 column 61 (char 62)",
+   "ai": {
+    "title_ru": "Финальная миссия Рэнди в GTA 6: 25 000 баксов за доставку",
+    "summary": "По данным GTA Boom, в GTA 6 есть финальная миссия Рэнди в Милпорте: доставьте машины, отбейте погоню за Лусией и получите 25 000 долларов на BuckMe. Награда зачисляется после сдачи авто в Милпорте.",
+    "idea": "Короткий гайд: как пройти финальную миссию Рэнди и забрать 25 000$. Покажем старт, погоню и чек — зрителям пригодится быстрый фарм.",
+    "hook": "Как за 2 минуты закрыть финал Рэнди и забрать 25 000 баксов.",
+    "stars": 3,
+    "scale": 5,
+    "model": "GigaChat-3-Ultra",
+    "at": "2026-12-13T13:10:57Z"
+   },
+   "msg_id": 3477
+  },
+  {
+   "id": "e2e2c3ecd0ce",
+   "title": "«GTA VI» получила восемь наград The Game Awards 2026",
+   "first_seen": "2026-12-12T13:40:46Z",
+   "updated": "2026-12-13T13:10:53Z",
+   "items": [
+    {
+     "id": "e2e2c3ecd0ce",
+     "src": "gnews_ru",
+     "src_name": "Google News RU",
+     "outlet": "Operativ Məlumat Mərkəzi",
+     "group": "media_ru",
+     "weight": 40,
+     "alert": true,
+     "title": "«GTA VI» получила восемь наград The Game Awards 2026",
+     "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOSWdtMHJnZkVPMFFocWpwUk9IVFZxWjVlcTNIYzB4RC1pbzZteUVvZlUyOTRrbDgxYUYwWjlvLWhfaWVHeTV1R0NXVVNkQUdvTnBrRGNERkQxMmJselNUeFdDTUczcjNMdUpXalZYN05UOVZpY19MYUMwenVUTEp2UmJZdDdydXpUMXo5TmFRSQ?oc=5",
+     "ts": "2026-12-11T14:53:16Z",
+     "summary": ""
+    },
+    {
+     "id": "ac8658052c3a",
+     "src": "gnews_ru",
+     "src_name": "Google News RU",
+     "outlet": "prospect.com.ru",
+     "group": "media_ru",
+     "weight": 40,
+     "alert": true,
+     "title": "The Game Awards 2026: GTA VI стала игрой года и завоевала восемь наград",
+     "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQdXp6bUhQSVcyVTVDcjhsdk54bUdYVVNwQlEwel9Xc0pUNXU5T3B2UmpGdC1BTW9MMmxfekdtTDJTazNfMWZKbzNRNG1fdlBlSHhZTngzcmJUV2ZDcnYya092U3JBY1h4V1V1TDUtcVhuZ3BoRlY0N045OGw2VnozOWdyMEZwLUVITWloLThWUXA3R1ZoOGVoUjZ5ek1YYzVXS18wWWRVZXhUUzRSaVJicQ?oc=5",
+     "ts": "2026-12-12T07:21:45Z",
+     "summary": ""
+    },
+    {
+     "id": "d00dd5b7a0bd",
+     "src": "gnews_ru",
+     "src_name": "Google News RU",
+     "outlet": "Techora.ru",
+     "group": "media_ru",
+     "weight": 40,
+     "alert": true,
+     "title": "GTA VI получила 8 наград и стала игрой года на TGA 2026",
+     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFB0WkRaaFdtYUpFZGU4LTNPS2FhOTB4WHdpMThKb2hIR2NOUG1sQnpEdlVZWmdhSEp5aGxUbGZQWGdPdlBWd3l3ZVB2dG1QLXFuWnZFRlNpT210azFqdnBqb1VITUxQb3d5OEZJVGNPRQ?oc=5",
+     "ts": "2026-12-13T07:30:31Z",
+     "summary": ""
+    },
+    {
+     "id": "a9aaa896a631",
+     "src": "gnews_ru",
+     "src_name": "Google News RU",
+     "outlet": "СП - Бельцкий независимый портал",
+     "group": "media_ru",
+     "weight": 40,
+     "alert": true,
+     "title": "GTA 6 признали игрой года: она получила 8 наград The Game Awards 2026",
+     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQb3ItUUY0YjlZUDhoZzZyX202YXBLU0djTWRQbXpwYl9qcjBfSkV5dFFyUWN3YVhhWTBNem1fN2w3aGZyUEhsWlRIS3R2djRuNV9nQUl1SlI1SEJJcDlxaEZ4WU04VVdseUhQaUlkaTB1SjdMNEx6cW9VZHhuWDZIUmJjVDh0c0k3WDV5QzFJUG1hVlJKam0zUERHb2podHE2R25haFd3?oc=5",
+     "ts": "2026-12-13T12:47:02Z",
+     "summary": ""
+    }
+   ],
+   "tags": [],
+   "score": 64,
+   "level": "PROBABLE",
+   "alerted": "late",
+   "status": "new"
+  },
+  {
+   "id": "9df854f79e47",
+   "title": "Пасхалка в GTA 6 может намекать на будущие локации франшизы",
+   "first_seen": "2026-12-13T13:10:53Z",
+   "updated": "2026-12-13T13:10:53Z",
+   "items": [
+    {
+     "id": "9df854f79e47",
+     "src": "gnews_ru",
+     "src_name": "Google News RU",
+     "outlet": "EGW.News",
+     "group": "media_ru",
+     "weight": 40,
+     "alert": true,
+     "title": "Пасхалка в GTA 6 может намекать на будущие локации франшизы",
+     "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxONXVOZjRtTlJHZ3Y4dF9IV0p1R2E2U2kxQ0p2NVo2b3VMT2FNVTRhbXd6c0FTVnA2SVd5emI1d05kYVZSSm9mT0dNa182ZmVKYkd0UjhCcUl3MWZBZWlWTEtoWVFJS0JoYWNlQkxoTWVxOW43U2VMU2lGcldJZHdfVVBRSF9vVl9MdWVUMkNvaXJ4MHZYMUFiUTNUQXpHYTRR?oc=5",
+     "ts": "2026-12-13T12:05:46Z",
+     "summary": ""
+    }
+   ],
+   "tags": [],
+   "score": 40,
+   "level": "PROBABLE",
+   "alerted": "",
+   "status": "new"
+  },
+  {
+   "id": "84319bda7fe1",
+   "title": "Grand Theft Auto 6 Manifests One of Its Best Side Quest by Taking Aim at an Insidious Scam",
+   "first_seen": "2026-12-13T13:10:53Z",
+   "updated": "2026-12-13T13:10:53Z",
+   "items": [
+    {
+     "id": "84319bda7fe1",
+     "src": "gnews_en",
+     "src_name": "Google News EN",
+     "outlet": "IGN",
+     "group": "media",
+     "weight": 70,
+     "alert": true,
+     "title": "Grand Theft Auto 6 Manifests One of Its Best Side Quest by Taking Aim at an Insidious Scam",
+     "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOeXVOWDBzU3JRa2N0UEdzRE90engtalU3UDAtWjdwbjBWRjFmZ1NZbmZwYW4yLUVTdUlKQlByMkc5eC10YmhFYXF5eXZqSk93Y1M1M3o4UmxQYUJxYTdjRGpSckJ3NmU3S1pVUFBzRjBPRXQyWHNOSzdFcnFneE94Tml1YlFqUHNraWdpTi1halB5a2JfSXQtcm5ScFpaZXhUV2M2Ql9VNHVaMUxLUmc?oc=5",
+     "ts": "2026-12-13T12:30:00Z",
+     "summary": ""
+    }
+   ],
+   "tags": [],
+   "score": 70,
+   "level": "PROBABLE",
+   "alerted": "",
+   "status": "new",
+   "ai_fail": 1,
+   "ai_error": "ValueError: нет полей: title_ru"
+  },
+  {
+   "id": "986ef7a5787f",
+   "title": "Когда реализм начинает вредить играм? Разбираемся на примере GTA 6",
+   "first_seen": "2026-12-13T13:10:53Z",
+   "updated": "2026-12-13T13:10:53Z",
+   "items": [
+    {
+     "id": "986ef7a5787f",
+     "src": "gnews_ru",
+     "src_name": "Google News RU",
+     "outlet": "VGTimes",
+     "group": "media_ru",
+     "weight": 40,
+     "alert": true,
+     "title": "Когда реализм начинает вредить играм? Разбираемся на примере GTA 6",
+     "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFA3TTNUeWw5NnJ2UUR5R1pCY0wxWDZkS3BGek4yRlVwVTJzd2VEd0hjbG9MbEhmU2xJUktGSVozY0xJeUxPMjZOUWN3ckgwNVhOaVhKc3NvNmgxMWctT0l1OTVFbjFBU1VtWmZFcGF4OTBldU0wSG44cUtqdnQ?oc=5",
+     "ts": "2026-12-13T13:00:00Z",
+     "summary": ""
+    }
+   ],
+   "tags": [],
+   "score": 40,
+   "level": "PROBABLE",
+   "alerted": "",
+   "status": "new"
+  },
+  {
+   "id": "5b3061513b3e",
+   "title": "Fans finish GTA 6 on PC using a leaked Xbox build",
+   "first_seen": "2026-12-13T13:10:53Z",
+   "updated": "2026-12-13T13:10:53Z",
+   "items": [
+    {
+     "id": "5b3061513b3e",
+     "src": "gnews_en",
+     "src_name": "Google News EN",
+     "outlet": "Notebookcheck",
+     "group": "media",
+     "weight": 50,
+     "alert": true,
+     "title": "Fans finish GTA 6 on PC using a leaked Xbox build",
+     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNYXJhY2ZvZ0g3YkUwMFpkYkxaaFBvZThrc1VOczJ5ZU00LWJqUmpiWmdpeXRyTlpkOEx4M213aFRVZENFT2RUUUx2azB5SlIyXzU0ekQ4aTM5a0trRkJuUEhuV1R4dHhJWlF2R3N4LVN2a0l4bU9nX2pzSDVsS21fY29YcE5kdDVuRFRZVkgtaWtKSFBMR1F5azlR?oc=5",
+     "ts": "2026-12-13T13:04:00Z",
+     "summary": ""
+    }
+   ],
+   "tags": [
+    "ПК",
+    "слив"
+   ],
+   "score": 65,
+   "level": "SPECULATION",
+   "alerted": "dup",
+   "status": "new"
+  },
+  {
    "id": "f50392327c71",
    "title": "Miami mayor pardons two Christmas pigs named after GTA 6’s Jason and Lucia",
    "first_seen": "2026-12-13T13:01:37Z",
@@ -1294,36 +1522,6 @@
     "at": "2026-12-13T11:31:17Z"
    },
    "msg_id": 3475
-  },
-  {
-   "id": "2491076009e7",
-   "title": "GTA 6 Delivery Day Walkthrough for Randy's Final Mission and $25,000 Payout",
-   "first_seen": "2026-12-13T11:31:01Z",
-   "updated": "2026-12-13T11:31:01Z",
-   "items": [
-    {
-     "id": "2491076009e7",
-     "src": "gtaboom",
-     "src_name": "GTA Boom",
-     "outlet": "",
-     "group": "fansite",
-     "weight": 45,
-     "alert": true,
-     "title": "GTA 6 Delivery Day Walkthrough for Randy's Final Mission and $25,000 Payout",
-     "url": "https://www.gtaboom.com/gta-6-delivery-day-walkthrough-e2c0",
-     "ts": "2026-12-13T11:28:32Z",
-     "summary": "Start Delivery Day at Randy’s showroom, fend off the chase as Lucia and hand over the cars at Millport to earn $25,000 in BuckMe checking."
-    }
-   ],
-   "tags": [
-    "цена/издания"
-   ],
-   "score": 60,
-   "level": "PROBABLE",
-   "alerted": "",
-   "status": "new",
-   "ai_fail": 1,
-   "ai_error": "JSONDecodeError: Expecting ':' delimiter: line 2 column 61 (char 62)"
   },
   {
    "id": "84849898a993",
@@ -2780,58 +2978,6 @@
    "score": 40,
    "level": "PROBABLE",
    "alerted": "",
-   "status": "new"
-  },
-  {
-   "id": "e2e2c3ecd0ce",
-   "title": "«GTA VI» получила восемь наград The Game Awards 2026",
-   "first_seen": "2026-12-12T13:40:46Z",
-   "updated": "2026-12-13T08:01:11Z",
-   "items": [
-    {
-     "id": "e2e2c3ecd0ce",
-     "src": "gnews_ru",
-     "src_name": "Google News RU",
-     "outlet": "Operativ Məlumat Mərkəzi",
-     "group": "media_ru",
-     "weight": 40,
-     "alert": true,
-     "title": "«GTA VI» получила восемь наград The Game Awards 2026",
-     "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOSWdtMHJnZkVPMFFocWpwUk9IVFZxWjVlcTNIYzB4RC1pbzZteUVvZlUyOTRrbDgxYUYwWjlvLWhfaWVHeTV1R0NXVVNkQUdvTnBrRGNERkQxMmJselNUeFdDTUczcjNMdUpXalZYN05UOVZpY19MYUMwenVUTEp2UmJZdDdydXpUMXo5TmFRSQ?oc=5",
-     "ts": "2026-12-11T14:53:16Z",
-     "summary": ""
-    },
-    {
-     "id": "ac8658052c3a",
-     "src": "gnews_ru",
-     "src_name": "Google News RU",
-     "outlet": "prospect.com.ru",
-     "group": "media_ru",
-     "weight": 40,
-     "alert": true,
-     "title": "The Game Awards 2026: GTA VI стала игрой года и завоевала восемь наград",
-     "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQdXp6bUhQSVcyVTVDcjhsdk54bUdYVVNwQlEwel9Xc0pUNXU5T3B2UmpGdC1BTW9MMmxfekdtTDJTazNfMWZKbzNRNG1fdlBlSHhZTngzcmJUV2ZDcnYya092U3JBY1h4V1V1TDUtcVhuZ3BoRlY0N045OGw2VnozOWdyMEZwLUVITWloLThWUXA3R1ZoOGVoUjZ5ek1YYzVXS18wWWRVZXhUUzRSaVJicQ?oc=5",
-     "ts": "2026-12-12T07:21:45Z",
-     "summary": ""
-    },
-    {
-     "id": "d00dd5b7a0bd",
-     "src": "gnews_ru",
-     "src_name": "Google News RU",
-     "outlet": "Techora.ru",
-     "group": "media_ru",
-     "weight": 40,
-     "alert": true,
-     "title": "GTA VI получила 8 наград и стала игрой года на TGA 2026",
-     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFB0WkRaaFdtYUpFZGU4LTNPS2FhOTB4WHdpMThKb2hIR2NOUG1sQnpEdlVZWmdhSEp5aGxUbGZQWGdPdlBWd3l3ZVB2dG1QLXFuWnZFRlNpT210azFqdnBqb1VITUxQb3d5OEZJVGNPRQ?oc=5",
-     "ts": "2026-12-13T07:30:31Z",
-     "summary": ""
-    }
-   ],
-   "tags": [],
-   "score": 56,
-   "level": "PROBABLE",
-   "alerted": "late",
    "status": "new"
   },
   {
@@ -84236,69 +84382,15 @@
    "level": "PROBABLE",
    "alerted": "",
    "status": "new"
-  },
-  {
-   "id": "a2fd181bcd7c",
-   "title": "GTA 6 намекает, что седьмая часть вернёт игроков в Либерти-Сити",
-   "first_seen": "2026-12-06T13:10:48Z",
-   "updated": "2026-12-06T13:10:48Z",
-   "items": [
-    {
-     "id": "a2fd181bcd7c",
-     "src": "gnews_ru",
-     "src_name": "Google News RU",
-     "outlet": "EGW.News",
-     "group": "media_ru",
-     "weight": 40,
-     "alert": true,
-     "title": "GTA 6 намекает, что седьмая часть вернёт игроков в Либерти-Сити",
-     "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPVW1tZGRLY3lRaDVTcDFTMEFsZnhDckpFWXhONmdGWVJicWVoRXBmcHdvYmx3ak81UGNoQXp1LTZfampuZEpCc1FsX2paTG00THUwdmtqNUVqSTlnMl9JUkZhOG5jVEh0ZXY2RF9neWU5ZzJaWHY3SXB5Q25UdkVSVzFqbHhfZjlWSVY5ZDNmalROLUJIMkh6ZWNWbkNPLWRD?oc=5",
-     "ts": "2026-12-06T11:00:12Z",
-     "summary": ""
-    }
-   ],
-   "tags": [],
-   "score": 40,
-   "level": "PROBABLE",
-   "alerted": "",
-   "status": "new"
-  },
-  {
-   "id": "b572922fbf1f",
-   "title": "Rockstar Almost Cut 'GTA 6''s Cellerica Missions Before Launch",
-   "first_seen": "2026-12-06T13:10:48Z",
-   "updated": "2026-12-06T13:10:48Z",
-   "items": [
-    {
-     "id": "b572922fbf1f",
-     "src": "gnews_en",
-     "src_name": "Google News EN",
-     "outlet": "Forbes",
-     "group": "media",
-     "weight": 60,
-     "alert": true,
-     "title": "Rockstar Almost Cut 'GTA 6''s Cellerica Missions Before Launch",
-     "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNbGZVY05fTkQ1LU5sT0k4akhRc0JXbHZnSXZSbzlVMHhodFdJSjBQMWlMbklwWHd4THJOYUg4YkhlUHhRMWpCdWJ6NWJIc3pMck4zdkQ2RVJrT1JYenlLZDhKeERnN2NSOG5JRG56XzNWcWkxYlV6NWZwSFhwUVZabnhRSjB1dTlmOTdrVENEcXowQVdCdU41Zm5MeHJMN29NemdvdGxlbVFpSTNOeDMwOTVMX2dSdk9SdFc3dklYcmt5bHM3MlBPelpMRlFoTEdIN1ZDMHRHUQ?oc=5",
-     "ts": "2026-12-06T13:00:49Z",
-     "summary": ""
-    }
-   ],
-   "tags": [],
-   "score": 60,
-   "level": "PROBABLE",
-   "alerted": "",
-   "status": "new",
-   "ai_fail": 1,
-   "ai_error": "ValueError: нет полей: title_ru"
   }
  ],
  "meta": {
   "started": "2026-10-14T06:27:48Z",
-  "last_run": "2026-12-13T13:01:37Z",
+  "last_run": "2026-12-13T13:11:00Z",
   "last_log": [
-   "⚠️ rockstar_site: HTTP Error 503: Service Unavailable",
-   "⚠️ gnews_en: HTTP Error 503: Service Unavailable",
-   "⚠️ gnews_ru: HTTP Error 503: Service Unavailable",
+   "rockstar_site: 0/4",
+   "gnews_en: 96/100",
+   "gnews_ru: 76/100",
    "gamesbeat: 0/10",
    "vgc: 0/10",
    "insider_gaming: 0/10",
