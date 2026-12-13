@@ -4,7 +4,7 @@
    "id": "1743f08da644",
    "title": "Police use of GTA VI trend highlights broader issue with forces’ social media: expert",
    "first_seen": "2026-12-13T21:10:45Z",
-   "updated": "2026-12-13T21:31:01Z",
+   "updated": "2026-12-13T21:40:47Z",
    "items": [
     {
      "id": "1743f08da644",
@@ -31,10 +31,23 @@
      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOczgwR0hULUplajFYUWZjejY4Z29ISmcycmc2dkhyUzJZUnp3QWpVSDFrd1U1ZUpLSDduc0o4a1ltVG5zZkNKbzVoQTNIUnQ3cmh3Y1Rhc0ZfQU4xMUloaFlxWHluT25VaWdEZ1hYcVE4ZnBpVGRldXRTTDRkaDVyYms0QVFVd3UzazdiWlhRYVNzWFY4bHRLbk9aS1huTGNSdndsb3N0ajVVdlB6YmRLNlI0bE44WXRDTXFIdXI1SQ?oc=5",
      "ts": "2026-12-13T21:00:00Z",
      "summary": ""
+    },
+    {
+     "id": "b0feb3e792d3",
+     "src": "gnews_en",
+     "src_name": "Google News EN",
+     "outlet": "meadowlakeNOW",
+     "group": "media",
+     "weight": 50,
+     "alert": true,
+     "title": "Police use of GTA VI trend highlights broader issue with forces’ social media: expert",
+     "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxORHI0cmNZSzJPaGNIQ0h6RlBSaDFuMzRzSWx3UDNCTW0zb3hUR1VhWGs0OUFQWWkzcGwzRGNBcmZqaTdJOUV3MW51MVRsc3pvMkVkZktMbGlPQ1BGYURGbGdMczg3MGtta0ZENk1FOWphMDlFS1Nlb1U0QjZJRUMwcElKMGY3UjNkRTNtSTZDc3NzbzhaRE42RmF4Mk9GbjdIQ05lUExPeXhZQzJPNTNTNmg0N2JDMUxxMVRsbWJB?oc=5",
+     "ts": "2026-12-13T21:06:20Z",
+     "summary": ""
     }
    ],
    "tags": [],
-   "score": 58,
+   "score": 66,
    "level": "PROBABLE",
    "alerted": "yellow",
    "status": "new",
@@ -49,6 +62,60 @@
     "at": "2026-12-13T21:31:04Z"
    },
    "msg_id": 3495
+  },
+  {
+   "id": "c6db0457c269",
+   "title": "GTA 6 Online is reportedly still months away",
+   "first_seen": "2026-12-13T21:40:47Z",
+   "updated": "2026-12-13T21:40:47Z",
+   "items": [
+    {
+     "id": "c6db0457c269",
+     "src": "gnews_en",
+     "src_name": "Google News EN",
+     "outlet": "IMDb",
+     "group": "media",
+     "weight": 50,
+     "alert": true,
+     "title": "GTA 6 Online is reportedly still months away",
+     "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE52cy02dTNiUzZvUldVaE0xTHNYYVkweVAzQk5jSVljZVRvR3laaHl5UEN4ZlMtbFkzTkFQbW1iZmdBTDREeHE1OXkySllVQQ?oc=5",
+     "ts": "2026-12-13T13:05:08Z",
+     "summary": ""
+    }
+   ],
+   "tags": [
+    "Online"
+   ],
+   "score": 65,
+   "level": "PROBABLE",
+   "alerted": "late",
+   "status": "new"
+  },
+  {
+   "id": "318ebeb4db46",
+   "title": "10 Things to do After Beating GTA 6",
+   "first_seen": "2026-12-13T21:40:47Z",
+   "updated": "2026-12-13T21:40:47Z",
+   "items": [
+    {
+     "id": "318ebeb4db46",
+     "src": "gnews_en",
+     "src_name": "Google News EN",
+     "outlet": "DualShockers",
+     "group": "media",
+     "weight": 50,
+     "alert": true,
+     "title": "10 Things to do After Beating GTA 6",
+     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9LVWppM1NQM01RajZoN051VUIxYWtDXzRwQ0dVUzRoSk41TTF2QnQ4UC1aX3pnd3N1SVBJbjJKb2xqMjEtYkVSRkJCME9obHRMTEx3UC16Q3pCaDVFQl9VaXY2VkpOckVUdEgzenlfQQ?oc=5",
+     "ts": "2026-12-13T21:30:00Z",
+     "summary": ""
+    }
+   ],
+   "tags": [],
+   "score": 50,
+   "level": "PROBABLE",
+   "alerted": "",
+   "status": "new"
   },
   {
    "id": "03a218e7b33f",
@@ -83254,11 +83321,11 @@
  ],
  "meta": {
   "started": "2026-10-14T06:27:48Z",
-  "last_run": "2026-12-13T21:31:05Z",
+  "last_run": "2026-12-13T21:40:47Z",
   "last_log": [
-   "rockstar_site: 0/4",
-   "gnews_en: 98/100",
-   "gnews_ru: 84/100",
+   "rockstar_site: 0/5",
+   "gnews_en: 97/100",
+   "gnews_ru: 82/100",
    "gamesbeat: 0/10",
    "vgc: 1/10",
    "insider_gaming: 1/10",
