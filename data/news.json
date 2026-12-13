@@ -1,6 +1,32 @@
 {
  "stories": [
   {
+   "id": "286ca51a4f8c",
+   "title": "Выстрел по зависшему голубю в GTA 6 приводил к вылету игры",
+   "first_seen": "2026-12-13T03:01:16Z",
+   "updated": "2026-12-13T03:01:16Z",
+   "items": [
+    {
+     "id": "286ca51a4f8c",
+     "src": "gnews_ru",
+     "src_name": "Google News RU",
+     "outlet": "Наша Газета Крым",
+     "group": "media_ru",
+     "weight": 40,
+     "alert": true,
+     "title": "Выстрел по зависшему голубю в GTA 6 приводил к вылету игры",
+     "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQeGNSQzNYNWhqQUxCUDgtcDF6aUN0R2lDcWExa1BFS3FVMDNyS1pVT19KMlRQWWNSNk0taDZDU1BOWHlqMEdFUm1zT3hoWTdHQnR6WnJQUnFPYkQ1NlRiNVFxVnlMaXlnTVl1WF91OU9oaDNOZFJraGtpcG1XaGRwTjI3TkZaZ1BKTjlta29ta1dMZjdGLWc?oc=5",
+     "ts": "2026-12-13T02:46:15Z",
+     "summary": ""
+    }
+   ],
+   "tags": [],
+   "score": 40,
+   "level": "PROBABLE",
+   "alerted": "",
+   "status": "new"
+  },
+  {
    "id": "892606c02dad",
    "title": "GTA 6 online release date rumours: Rockstar fans face a long wait",
    "first_seen": "2026-12-12T13:20:47Z",
@@ -85414,41 +85440,15 @@
    "ai_fail": 2,
    "ai_error": "JSONDecodeError: Expecting ':' delimiter: line 2 column 72 (char 73)",
    "msg_id": 3069
-  },
-  {
-   "id": "c5ed3196017a",
-   "title": "Моддер вернул в GTA VI вырезанную механику в духе The Last of Us Part II",
-   "first_seen": "2026-12-06T03:01:08Z",
-   "updated": "2026-12-06T03:01:08Z",
-   "items": [
-    {
-     "id": "c5ed3196017a",
-     "src": "gnews_ru",
-     "src_name": "Google News RU",
-     "outlet": "iXBT.games",
-     "group": "media_ru",
-     "weight": 45,
-     "alert": true,
-     "title": "Моддер вернул в GTA VI вырезанную механику в духе The Last of Us Part II",
-     "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPT3AzWmd2NnRNWC1EUFRMRkdETXBRVHFBQjRLdHJZVXFRLVR3c2tlWVRzS3FsMEVxR1FlelVZTURqSDRmbzJncFdVel9NWEUzWFhvVEtEajlzbDJhQng2YzB0WjlFTW8wMWV5XzBDSFlMeDdwQ1FWaHJhSWkwdlA0N2h0Y2cwUUZmbU1GQ1ZjNE9FSlMyS29NcHh5TmRRcW9wb3RwdnJOWC1xN1NEUlhwXzFyRdIBuAFBVV95cUxNa2EzUVRJMFJXQ2pTNmkzSUJfSnRHM3NHMlU0ZmRROWIyU2pYWmZidWZ4Qi1rWU9yYzVTbDYzM2g2QTBfMlBfRWZ0Zm1fR1dJLXlVSDJ0aUdhbERxdS04UG8zeWNreFZLdEltUjZfN01xUW1xeDJTbjd3WGQyd0FSMHZFNzU2WFFZd2doSnd0NXEyVDlvSkZXaU9VREpQV21FWHlHN2dEdEtyYS1STjYzbGd6V05hNjY4?oc=5",
-     "ts": "2026-12-06T00:56:00Z",
-     "summary": ""
-    }
-   ],
-   "tags": [],
-   "score": 45,
-   "level": "PROBABLE",
-   "alerted": "",
-   "status": "new"
   }
  ],
  "meta": {
   "started": "2026-10-14T06:27:48Z",
-  "last_run": "2026-12-13T02:50:45Z",
+  "last_run": "2026-12-13T03:01:16Z",
   "last_log": [
    "rockstar_site: 0/5",
    "gnews_en: 97/100",
-   "gnews_ru: 62/100",
+   "gnews_ru: 73/100",
    "gamesbeat: 0/10",
    "vgc: 1/10",
    "insider_gaming: 4/10",
@@ -85458,7 +85458,7 @@
    "rockstarintel: 4/10",
    "gtaboom: 3/30",
    "⚠️ reddit: HTTP Error 404: Not Found",
-   "tg_gtavistar: 16/16",
+   "tg_gtavistar: 15/16",
    "tg_gta6deluxe: 9/10",
    "tg_gta6_m: 0/2",
    "tg_gta6newsdaily: 1/17"
