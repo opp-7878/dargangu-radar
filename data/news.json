@@ -1,6 +1,32 @@
 {
  "stories": [
   {
+   "id": "e5ea728c7d90",
+   "title": "GTA 6 Fans Are Getting a Nostalgic Rock Treat From Def Leppard in the Game's Finale",
+   "first_seen": "2026-12-13T00:10:47Z",
+   "updated": "2026-12-13T00:10:47Z",
+   "items": [
+    {
+     "id": "e5ea728c7d90",
+     "src": "gnews_en",
+     "src_name": "Google News EN",
+     "outlet": "AOL.com",
+     "group": "media",
+     "weight": 50,
+     "alert": true,
+     "title": "GTA 6 Fans Are Getting a Nostalgic Rock Treat From Def Leppard in the Game's Finale",
+     "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1JVlNfS1ZyZzJLcENfeUJ3NmFoMVVpTU1xUVhSN3BHb2ppcTBxd1pzeUxOV3J1NWNiSzZEUWRYOEh6aEQ4Z0p2d1I0S1h4Rkp3ZlpUT0N2QWZ3SVdFUC1FX0pGTWNwQ2FrMFZFVmRSYjRrNVk3b05nM0x4Wko?oc=5",
+     "ts": "2026-12-12T20:36:40Z",
+     "summary": ""
+    }
+   ],
+   "tags": [],
+   "score": 50,
+   "level": "PROBABLE",
+   "alerted": "",
+   "status": "new"
+  },
+  {
    "id": "e51b673e5bd9",
    "title": "GTA 6 Streaming Guidelines In China Prohibit Car Theft, Murder, And Attacking Cops",
    "first_seen": "2026-12-12T23:50:46Z",
@@ -85338,41 +85364,15 @@
    "level": "PROBABLE",
    "alerted": "",
    "status": "new"
-  },
-  {
-   "id": "7aa533971f33",
-   "title": "GTA 6 devs say they want players ‘to be constantly presented with a feeling of wonder’ as they experience the ‘high-stakes’ and ‘quiet’ moments the game has to offer — ‘We’ve tried to play with people’s expectations’",
-   "first_seen": "2026-12-06T00:10:47Z",
-   "updated": "2026-12-06T00:10:47Z",
-   "items": [
-    {
-     "id": "7aa533971f33",
-     "src": "gnews_en",
-     "src_name": "Google News EN",
-     "outlet": "Yahoo Tech",
-     "group": "media",
-     "weight": 50,
-     "alert": true,
-     "title": "GTA 6 devs say they want players ‘to be constantly presented with a feeling of wonder’ as they experience the ‘high-stakes’ and ‘quiet’ moments the game has to offer — ‘We’ve tried to play with people’s expectations’",
-     "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQVXg0bkFvS1dJRDJnV25MNjdrRkhIUlRhMU9WSTk0bnlobkFaSkxJTHdHMFh6MEduTmZLOWQxOFlzRFVuNjgydk05QUhLbS1Lc05RbFVTTnNFTTUwM0l6MkNDc2lpQzBSbFhsYWpHWnFNYlBKUjhRdkRpdDhlb3VyZ2JCNA?oc=5",
-     "ts": "2026-12-05T22:00:00Z",
-     "summary": ""
-    }
-   ],
-   "tags": [],
-   "score": 50,
-   "level": "PROBABLE",
-   "alerted": "",
-   "status": "new"
   }
  ],
  "meta": {
   "started": "2026-10-14T06:27:48Z",
-  "last_run": "2026-12-13T00:01:20Z",
+  "last_run": "2026-12-13T00:10:47Z",
   "last_log": [
    "rockstar_site: 0/5",
-   "⚠️ gnews_en: HTTP Error 429: Too Many Requests",
-   "⚠️ gnews_ru: HTTP Error 429: Too Many Requests",
+   "gnews_en: 96/100",
+   "gnews_ru: 72/100",
    "gamesbeat: 0/10",
    "vgc: 1/10",
    "insider_gaming: 4/10",
@@ -85385,7 +85385,7 @@
    "tg_gtavistar: 16/16",
    "tg_gta6deluxe: 9/10",
    "tg_gta6_m: 0/2",
-   "tg_gta6newsdaily: 2/17"
+   "tg_gta6newsdaily: 1/17"
   ],
   "digest": "2026-12-12@21",
   "tg_offset": 854319078
