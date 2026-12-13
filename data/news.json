@@ -1,6 +1,32 @@
 {
  "stories": [
   {
+   "id": "f50392327c71",
+   "title": "Miami mayor pardons two Christmas pigs named after GTA 6’s Jason and Lucia",
+   "first_seen": "2026-12-13T13:01:37Z",
+   "updated": "2026-12-13T13:01:37Z",
+   "items": [
+    {
+     "id": "f50392327c71",
+     "src": "dexerto_gta",
+     "src_name": "Dexerto GTA",
+     "outlet": "",
+     "group": "media",
+     "weight": 60,
+     "alert": true,
+     "title": "Miami mayor pardons two Christmas pigs named after GTA 6’s Jason and Lucia",
+     "url": "https://www.dexerto.com/gta/miami-mayor-pardons-two-christmas-pigs-named-after-gta-6s-jason-and-lucia-3436190/",
+     "ts": "2026-12-12T15:28:53Z",
+     "summary": "Two pigs named after GTA 6 protagonists Jason and Lucia have been spared from becoming Christmas dinner after receiving a pardon from Miami-Dade County’s mayor."
+    }
+   ],
+   "tags": [],
+   "score": 60,
+   "level": "PROBABLE",
+   "alerted": "late",
+   "status": "new"
+  },
+  {
    "id": "1ac010a9142c",
    "title": "One of GTA 6’s Best Side Quest Could Not Happen Without Lucia in the Driver’s Seat",
    "first_seen": "2026-12-13T12:41:11Z",
@@ -84264,138 +84290,21 @@
    "status": "new",
    "ai_fail": 1,
    "ai_error": "ValueError: нет полей: title_ru"
-  },
-  {
-   "id": "893b569367b6",
-   "title": "CircoLoco Records announces ‘Vice City Dreamin” album from GTA VI’s radio station",
-   "first_seen": "2026-12-06T13:01:07Z",
-   "updated": "2026-12-06T13:01:07Z",
-   "items": [
-    {
-     "id": "893b569367b6",
-     "src": "gnews_en",
-     "src_name": "Google News EN",
-     "outlet": "We Rave You",
-     "group": "media",
-     "weight": 50,
-     "alert": true,
-     "title": "CircoLoco Records announces ‘Vice City Dreamin” album from GTA VI’s radio station",
-     "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE05TUUxZzhCTk83UW5GNzZBMzBETEYwb0xXaFhTSERDd3hHRUFpR1JUWnd2cVJSYlBwNmlTb2diYTRvcE1COVlhWGlnc3ZYX1NPX3F4djBXU1g5QnQ0aU1yOFR0eVhVOVNEaDZab0EySndPdVY5aU1vOFlrTXQ?oc=5",
-     "ts": "2026-12-06T10:45:09Z",
-     "summary": ""
-    }
-   ],
-   "tags": [
-    "анонс"
-   ],
-   "score": 65,
-   "level": "PROBABLE",
-   "alerted": "yellow",
-   "status": "new",
-   "ai": {
-    "title_ru": "В GTA 6 будет альбом Vice City Dreamin’ от CircoLoco",
-    "summary": "Лейбл CircoLoco Records анонсировал альбом Vice City Dreamin’ для радиостанции из GTA 6, пишет We Rave You. Это первый музыкальный релиз, привязанный к игре. Официально Rockstar треклист и дату выхода альбома не раскрывали.",
-    "idea": "Короткая нарезка стиля CircoLoco с логотипом радиостанции GTA 6 и реакцией «это Вайс-Сити». Зрителю интересно услышать, как звучит саундтрек игры до релиза.",
-    "hook": "Саундтрек GTA 6 оживает: CircoLoco выпустили альбом Vice City Dreamin’.",
-    "stars": 4,
-    "scale": 5,
-    "model": "GigaChat-3-Ultra",
-    "at": "2026-12-06T13:01:11Z"
-   },
-   "msg_id": 3079
-  },
-  {
-   "id": "ab5d90640802",
-   "title": "GTA 6 Development Archive: What the BnF Holds",
-   "first_seen": "2026-12-06T13:01:07Z",
-   "updated": "2026-12-06T13:01:07Z",
-   "items": [
-    {
-     "id": "ab5d90640802",
-     "src": "gnews_en",
-     "src_name": "Google News EN",
-     "outlet": "NeoTeo",
-     "group": "media",
-     "weight": 50,
-     "alert": true,
-     "title": "GTA 6 Development Archive: What the BnF Holds",
-     "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQVEZPSUd4S2ktZ0xuRVpZYzk2eUpWczFjd3FpV0xNYkwwSlo0MDR6SkRCWjlwZkgwUE04bXpIRUNLT1VaSEh0amNFZTVsY1E1RHl1bk10dV8td3Z3ZF96NjdKb2Y4eDNsNmtnQU9CaXVzLVJEcXZHU2RaNGY4NF9BcmZjVDl0ZFZacVBsUg?oc=5",
-     "ts": "2026-12-06T12:52:24Z",
-     "summary": ""
-    }
-   ],
-   "tags": [],
-   "score": 50,
-   "level": "PROBABLE",
-   "alerted": "",
-   "status": "new"
-  },
-  {
-   "id": "3a3d123ccdcd",
-   "title": "Grand Theft Auto VI: How gaming technology is helping everyone from scientists to filmmakers",
-   "first_seen": "2026-12-06T13:01:07Z",
-   "updated": "2026-12-06T13:01:07Z",
-   "items": [
-    {
-     "id": "3a3d123ccdcd",
-     "src": "gnews_en",
-     "src_name": "Google News EN",
-     "outlet": "Stuff South Africa",
-     "group": "media",
-     "weight": 50,
-     "alert": true,
-     "title": "Grand Theft Auto VI: How gaming technology is helping everyone from scientists to filmmakers",
-     "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQQ2tjNGlHamdQNnpra3VSNXFOeXM1S3R3OHZqNlFzX3F4bmdyTVJCaU1GQTRVVHNMT3ZRQ3QyYXVIMjZRY3RUaWdFMVJtRjU4aEg1dkg3TWJRdV9iY19ienpOM0hheVh1aDZkQzFjVG9UN0FlQ1FDazBGZllZTmx4aENOaUNpYUhGWjdCQzJ1MVN5cXdIVHdxTDRURUtOU29lSmM5Uy1oWWtuT05MU25yQllGNFF4NTRIMGJsZGx1Rjc?oc=5",
-     "ts": "2026-12-06T12:55:16Z",
-     "summary": ""
-    }
-   ],
-   "tags": [],
-   "score": 50,
-   "level": "PROBABLE",
-   "alerted": "",
-   "status": "new"
-  },
-  {
-   "id": "2eb2f65331f6",
-   "title": "GTA 6 Liberty City Map Found in Minigame, No DLC Yet",
-   "first_seen": "2026-12-06T13:01:07Z",
-   "updated": "2026-12-06T13:01:07Z",
-   "items": [
-    {
-     "id": "2eb2f65331f6",
-     "src": "gnews_en",
-     "src_name": "Google News EN",
-     "outlet": "shattered.io",
-     "group": "media",
-     "weight": 50,
-     "alert": true,
-     "title": "GTA 6 Liberty City Map Found in Minigame, No DLC Yet",
-     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQQjdjdDc1QnU5U1d6RlZrT1lOVmRKVjhFY2hzdkdObnlEV2VqaFhjVlBaMUNvNVRCZHo5cVl2V2NjR0pkaHV3X1hRQmc2YnFReThFOWFhcmY0ZFo1eFliYkxXbkM3MklQemNXdHlnQzRCTi1XcHdXMkhQVnNnTlE4aFFQMm8zMU1pRmZnUVBzeGNkUzRFUEhoYnh5VEZKQQ?oc=5",
-     "ts": "2026-12-06T12:59:16Z",
-     "summary": ""
-    }
-   ],
-   "tags": [],
-   "score": 50,
-   "level": "PROBABLE",
-   "alerted": "",
-   "status": "new"
   }
  ],
  "meta": {
   "started": "2026-10-14T06:27:48Z",
-  "last_run": "2026-12-13T12:50:56Z",
+  "last_run": "2026-12-13T13:01:37Z",
   "last_log": [
-   "rockstar_site: 0/4",
-   "gnews_en: 96/100",
-   "gnews_ru: 74/100",
+   "⚠️ rockstar_site: HTTP Error 503: Service Unavailable",
+   "⚠️ gnews_en: HTTP Error 503: Service Unavailable",
+   "⚠️ gnews_ru: HTTP Error 503: Service Unavailable",
    "gamesbeat: 0/10",
    "vgc: 0/10",
    "insider_gaming: 0/10",
    "ign: 2/20",
    "eurogamer: 1/100",
-   "dexerto_gta: 4/50",
+   "dexerto_gta: 5/50",
    "rockstarintel: 3/10",
    "gtaboom: 16/30",
    "⚠️ reddit: HTTP Error 404: Not Found",
