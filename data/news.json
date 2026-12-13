@@ -84252,41 +84252,15 @@
    "level": "PROBABLE",
    "alerted": "",
    "status": "new"
-  },
-  {
-   "id": "d39b3c367345",
-   "title": "For the character Brian in GTA 6, 15,000 sentences were recorded.",
-   "first_seen": "2026-12-06T14:31:05Z",
-   "updated": "2026-12-06T14:31:05Z",
-   "items": [
-    {
-     "id": "d39b3c367345",
-     "src": "gnews_en",
-     "src_name": "Google News EN",
-     "outlet": "virus.hr",
-     "group": "media",
-     "weight": 50,
-     "alert": true,
-     "title": "For the character Brian in GTA 6, 15,000 sentences were recorded.",
-     "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPNGxBRm5nRXdObnhfUVZaQWs0cExSc29WaHlMZ1VGb3lQY1ZaYVdKUjFPeGM2TDl3MEJSTmlVSFFXSzVPeTJ4UEhQQzZhdXZvMy1SanhGamNYS1hjSzZIam1tMmI3Vlc4MzBmN0R5U08xRS1PWnNVRmJqQlVlUl8xb2ZxRjBQU1A2dlNRWWROSnRVSkNiMmVr?oc=5",
-     "ts": "2026-12-06T13:29:54Z",
-     "summary": ""
-    }
-   ],
-   "tags": [],
-   "score": 50,
-   "level": "PROBABLE",
-   "alerted": "",
-   "status": "new"
   }
  ],
  "meta": {
   "started": "2026-10-14T06:27:48Z",
-  "last_run": "2026-12-13T14:20:48Z",
+  "last_run": "2026-12-13T14:31:31Z",
   "last_log": [
-   "rockstar_site: 0/4",
-   "gnews_en: 95/100",
-   "gnews_ru: 79/100",
+   "⚠️ rockstar_site: HTTP Error 503: Service Unavailable",
+   "⚠️ gnews_en: HTTP Error 503: Service Unavailable",
+   "⚠️ gnews_ru: HTTP Error 503: Service Unavailable",
    "gamesbeat: 0/10",
    "vgc: 0/10",
    "insider_gaming: 2/10",
