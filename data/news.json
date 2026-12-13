@@ -1,6 +1,34 @@
 {
  "stories": [
   {
+   "id": "6155019150cd",
+   "title": "GTA 6 Online may not arrive until summer 2027. Don’t idle the getaway car.",
+   "first_seen": "2026-12-13T20:20:47Z",
+   "updated": "2026-12-13T20:20:47Z",
+   "items": [
+    {
+     "id": "6155019150cd",
+     "src": "gnews_en",
+     "src_name": "Google News EN",
+     "outlet": "Digg",
+     "group": "media",
+     "weight": 50,
+     "alert": true,
+     "title": "GTA 6 Online may not arrive until summer 2027. Don’t idle the getaway car.",
+     "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE1zSU5VUG5sWnFxTE1SRTZET0ppQ0VTN2R6Z1A1Q3poem9jQi1kbUd1SFcxOVpqVVJBbTNNLU1XTXYwRzljMzdB?oc=5",
+     "ts": "2026-12-13T20:15:00Z",
+     "summary": ""
+    }
+   ],
+   "tags": [
+    "Online"
+   ],
+   "score": 65,
+   "level": "PROBABLE",
+   "alerted": "dup",
+   "status": "new"
+  },
+  {
    "id": "63ba7771eb93",
    "title": "Despite Global Success, One Country Banned GTA 6 as “Harmful Digital Content”",
    "first_seen": "2026-12-13T20:01:07Z",
@@ -83329,87 +83357,11 @@
    "level": "PROBABLE",
    "alerted": "late",
    "status": "new"
-  },
-  {
-   "id": "18059853f381",
-   "title": "GTA 6 Child’s Play mission walkthrough: How to rescue Rafa and deal with Gustavo",
-   "first_seen": "2026-12-06T20:10:48Z",
-   "updated": "2026-12-06T20:10:48Z",
-   "items": [
-    {
-     "id": "18059853f381",
-     "src": "gnews_en",
-     "src_name": "Google News EN",
-     "outlet": "Video Games Chronicle",
-     "group": "media",
-     "weight": 70,
-     "alert": true,
-     "title": "GTA 6 Child’s Play mission walkthrough: How to rescue Rafa and deal with Gustavo",
-     "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE4tc2FOcEMxVTFmUFh5ZEpRZFdvVHBUYzROVnR1WkRkUEdoOFVDUlp4am04RDQzUUQxblNKRkdrWEhYM0FxSFJNZFNhWTY2S2FGUVBlZ1RIVV9RT09Ob1VCbEdmZWUwMTNTdFZCYmpxRXpXY1hjdkF1anprRlY?oc=5",
-     "ts": "2026-12-06T20:02:50Z",
-     "summary": ""
-    },
-    {
-     "id": "f1d8523ae7f5",
-     "src": "vgc",
-     "src_name": "VGC",
-     "outlet": "",
-     "group": "media",
-     "weight": 70,
-     "alert": true,
-     "title": "GTA 6 Child’s Play mission walkthrough: How to rescue Rafa and deal with Gustavo",
-     "url": "https://www.videogameschronicle.com/guide/gta-6-childs-play-walkthrough/",
-     "ts": "2026-12-06T20:02:50Z",
-     "summary": "Here's how to rescue Rafa, escape the kidnappers, chase Gustavo and earn the Family Matters trophy"
-    }
-   ],
-   "tags": [],
-   "score": 78,
-   "level": "PROBABLE",
-   "alerted": "yellow",
-   "status": "new",
-   "ai": {
-    "title_ru": "Прохождение миссии Child’s Play в GTA 6: как спасти Рафу",
-    "summary": "По данным Video Games Chronicle, вышел разбор миссии Child’s Play в GTA 6. В нём показывают, как спасти Рафу, уйти от похитителей, догнать Густаво и получить трофей Family Matters.",
-    "idea": "Короткий гайд по миссии Child’s Play: быстрый план спасения Рафы и погони за Густаво. Зрителю пригодится, чтобы пройти без ошибок и забрать трофей.",
-    "hook": "Как спасти Рафу и догнать Густаво в миссии Child’s Play — смотри.",
-    "stars": 3,
-    "scale": 5,
-    "model": "GigaChat-3-Ultra",
-    "at": "2026-12-06T20:10:54Z"
-   },
-   "msg_id": 3102
-  },
-  {
-   "id": "1553e931c399",
-   "title": "Grand Theft Auto VI is an unprecedented experience that deserves its place among the best games ever made",
-   "first_seen": "2026-12-06T20:10:48Z",
-   "updated": "2026-12-06T20:10:48Z",
-   "items": [
-    {
-     "id": "1553e931c399",
-     "src": "gnews_en",
-     "src_name": "Google News EN",
-     "outlet": "The AU Review",
-     "group": "media",
-     "weight": 50,
-     "alert": true,
-     "title": "Grand Theft Auto VI is an unprecedented experience that deserves its place among the best games ever made",
-     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE4tVWZUMHNjQzB4cEY0bTRsYnhqb281MmVESmVBQWdpSHQyX2ZKY2dDZ3pqS2V2WTZRemlvaFZXSlJrV3VrLTRPdWMzY0hLZDlFenVhUGNnQ3dfMTFublFoc2doWl9rTU5kenlTR2p3?oc=5",
-     "ts": "2026-12-06T20:04:47Z",
-     "summary": ""
-    }
-   ],
-   "tags": [],
-   "score": 50,
-   "level": "PROBABLE",
-   "alerted": "",
-   "status": "new"
   }
  ],
  "meta": {
   "started": "2026-10-14T06:27:48Z",
-  "last_run": "2026-12-13T20:10:47Z",
+  "last_run": "2026-12-13T20:20:47Z",
   "last_log": [
    "rockstar_site: 0/3",
    "gnews_en: 98/100",
