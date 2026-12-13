@@ -1,6 +1,43 @@
 {
  "stories": [
   {
+   "id": "1ac010a9142c",
+   "title": "One of GTA 6’s Best Side Quest Could Not Happen Without Lucia in the Driver’s Seat",
+   "first_seen": "2026-12-13T12:41:11Z",
+   "updated": "2026-12-13T12:41:11Z",
+   "items": [
+    {
+     "id": "1ac010a9142c",
+     "src": "ign",
+     "src_name": "IGN",
+     "outlet": "",
+     "group": "media",
+     "weight": 70,
+     "alert": true,
+     "title": "One of GTA 6’s Best Side Quest Could Not Happen Without Lucia in the Driver’s Seat",
+     "url": "https://www.ign.com/articles/one-of-gta-6s-best-side-quest-could-not-happen-without-lucia-in-the-drivers-seat",
+     "ts": "2026-12-13T12:30:00Z",
+     "summary": "One of GTA 6's greatest side quests is manifested because it puts Lucia in the driver's seat."
+    }
+   ],
+   "tags": [],
+   "score": 70,
+   "level": "PROBABLE",
+   "alerted": "yellow",
+   "status": "new",
+   "ai": {
+    "title_ru": "Лучший сайд-квест GTA 6 не случился бы без Лусии за рулём",
+    "summary": "По данным IGN, один из лучших побочных квестов GTA 6 построен вокруг Лусии за рулём. Издание подчёркивает, что именно её роль водителя делает задание особенным.",
+    "idea": "Короткая нарезка под быстрый монтаж: почему этот квест работает именно с Лусией за рулём. Зрителю интересно, чем она меняет геймплей.",
+    "hook": "Лучший сайд-квест GTA 6 не случился бы без Лусии за рулём — вот почему.",
+    "stars": 3,
+    "scale": 5,
+    "model": "GigaChat-3-Ultra",
+    "at": "2026-12-13T12:41:14Z"
+   },
+   "msg_id": 3476
+  },
+  {
    "id": "da21bfdcf05a",
    "title": "Угроза пиратства перед релизом GTA 6: хакер взломал свежую прошивку PS5 версии 14.10",
    "first_seen": "2026-12-13T12:31:05Z",
@@ -84305,71 +84342,19 @@
    "level": "PROBABLE",
    "alerted": "",
    "status": "new"
-  },
-  {
-   "id": "b23a16a9735c",
-   "title": "Grand Theft Auto VI dominates the holiday season",
-   "first_seen": "2026-12-06T12:40:43Z",
-   "updated": "2026-12-06T12:40:43Z",
-   "items": [
-    {
-     "id": "b23a16a9735c",
-     "src": "gnews_en",
-     "src_name": "Google News EN",
-     "outlet": "The Morning Sun",
-     "group": "media",
-     "weight": 50,
-     "alert": true,
-     "title": "Grand Theft Auto VI dominates the holiday season",
-     "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNbVJ5SE01clpqdGswaHR0bjJCcDhHc3VwUk9pMjBTYUdZWUFhaUpWOXdSOS04N0NnN1RjcFkzS1NHbk1pRVphWHlCT1JPcTJ6bXVOeGRteW45SW9HVnQtajlNZkJ5X1g2eWRyYWdsLWp4cW1oTjFQZDFTSmFKZmNZYVV4RjBMZ0lqOHR1Z3J4NVhESEp4?oc=5",
-     "ts": "2026-12-06T12:34:33Z",
-     "summary": ""
-    }
-   ],
-   "tags": [],
-   "score": 50,
-   "level": "PROBABLE",
-   "alerted": "",
-   "status": "new"
-  },
-  {
-   "id": "36a0acc2fc5a",
-   "title": "10 Best Radio Stations in GTA VI, Ranked",
-   "first_seen": "2026-12-06T12:40:43Z",
-   "updated": "2026-12-06T12:40:43Z",
-   "items": [
-    {
-     "id": "36a0acc2fc5a",
-     "src": "gnews_en",
-     "src_name": "Google News EN",
-     "outlet": "DualShockers",
-     "group": "media",
-     "weight": 50,
-     "alert": true,
-     "title": "10 Best Radio Stations in GTA VI, Ranked",
-     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5kZlQtX0FfUmdHZFpmcmQ3cEJUeW5HNk5XWHFqUWdiY2pHeS1hbFIzcGRrclhKaHB4Z1pjWnZwcjhPUXBDaUJvdWV3R2dVRmNtVl94ZDNJTFJxNFpBWTF2bW5EMkoxcGRRNFpTWTlOX1podXM?oc=5",
-     "ts": "2026-12-06T12:39:44Z",
-     "summary": ""
-    }
-   ],
-   "tags": [],
-   "score": 50,
-   "level": "PROBABLE",
-   "alerted": "",
-   "status": "new"
   }
  ],
  "meta": {
   "started": "2026-10-14T06:27:48Z",
-  "last_run": "2026-12-13T12:31:05Z",
+  "last_run": "2026-12-13T12:41:15Z",
   "last_log": [
-   "rockstar_site: 0/4",
-   "gnews_en: 96/100",
-   "gnews_ru: 74/100",
+   "⚠️ rockstar_site: HTTP Error 503: Service Unavailable",
+   "⚠️ gnews_en: HTTP Error 503: Service Unavailable",
+   "⚠️ gnews_ru: HTTP Error 503: Service Unavailable",
    "gamesbeat: 0/10",
    "vgc: 0/10",
    "insider_gaming: 0/10",
-   "ign: 1/20",
+   "ign: 2/20",
    "eurogamer: 1/100",
    "dexerto_gta: 4/50",
    "rockstarintel: 3/10",
