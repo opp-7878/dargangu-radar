@@ -1,6 +1,85 @@
 {
  "stories": [
   {
+   "id": "62a40e0e8371",
+   "title": "Is Record GTA VI Sales Altering The Investment Case For Take Two (TTWO)?",
+   "first_seen": "2026-12-12T20:20:47Z",
+   "updated": "2026-12-13T06:40:47Z",
+   "items": [
+    {
+     "id": "62a40e0e8371",
+     "src": "gnews_en",
+     "src_name": "Google News EN",
+     "outlet": "Simply Wall St",
+     "group": "media",
+     "weight": 50,
+     "alert": true,
+     "title": "Is Record GTA VI Sales Altering The Investment Case For Take Two (TTWO)?",
+     "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOY0tVUnJuR1oxREZ5RDFVSkFwaHBiU3RnT1duS0NMUUJmVHEzakVFc2djbEdHaVZuU0N4ZlZsZjFOb2lsTm12X0ROZDBUdzM3SVVtYW5DTnlKX3dvQkpPMXFHWUpqc0FhWTgtN1pwV0I4WFdNREhEeTJiYWI3SWludnUzcnFQZXhuTm42M1lKakpsUmg4WWU0bVNGb093V2ozSlJhT1VGV191VVJTN09ZNElTbzhIZkp0dWVielFCRFFQRnEwRURBdVlNZ1d1bUJJVGZrazNBVjlMUkgzdWc?oc=5",
+     "ts": "2026-12-12T20:12:34Z",
+     "summary": ""
+    },
+    {
+     "id": "456403e887ec",
+     "src": "gnews_ru",
+     "src_name": "Google News RU",
+     "outlet": "PlayGround.ru",
+     "group": "media_ru",
+     "weight": 40,
+     "alert": true,
+     "title": "Take-Two добралась до LarpCity - издатель пытается заблокировать один из популярных неофициальных ПК-портов GTA VI",
+     "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOMmZMdnBzSVFkNm5INTdldE02NlFZbmdVY3V4N1hNQVRvVkpGYXNiYVpkalNaaTFsTkFFc1ZfbE9ZX2tWcU9tWWpvaTBnRldBc2ZoTHhtQTZKZE94SnJuYk1NYzhHakpweVlNQ2RORm5DZHdFS0xtaDdXOTFPbm92RkdUb2RJWWQ4a0psVFlPa3B5MVdsSHZ5djhYVDJvREFfZTQzeEl5S1F6cUx2eXYyV1pCbEg2X3NjSWdRSTNwZDZ6Tk9QTVVlWDl1RU8tVnJCU0ZWQzdJeDh2eDMyMGF5NmxoMXZ0VDhlckNzSA?oc=5",
+     "ts": "2026-12-13T06:33:58Z",
+     "summary": ""
+    }
+   ],
+   "tags": [
+    "Take-Two",
+    "ПК"
+   ],
+   "score": 73,
+   "level": "PROBABLE",
+   "alerted": "yellow",
+   "status": "new",
+   "ai": {
+    "title_ru": "Рекордные продажи GTA 6 меняют оценку Take-Two",
+    "summary": "По данным Simply Wall St, рекордные продажи GTA 6 меняют инвестиционный кейс Take-Two (TTWO). Аналитики обсуждают, как это влияет на оценку компании и ожидания инвесторов.",
+    "idea": "Коротко объясняем, почему рекордные продажи GTA 6 важны для Take-Two и акций TTWO. Зрителю интересно, как игра влияет на деньги и оценку компании.",
+    "hook": "GTA 6 бьёт рекорды — и вот что это значит для Take-Two.",
+    "stars": 3,
+    "scale": 5,
+    "model": "GigaChat-3-Ultra",
+    "at": "2026-12-12T20:20:54Z"
+   },
+   "msg_id": 3458
+  },
+  {
+   "id": "84132d5e3b64",
+   "title": "Amazon CloudFront Saw a 4x Traffic Surge During GTA VI Launch",
+   "first_seen": "2026-12-13T06:40:47Z",
+   "updated": "2026-12-13T06:40:47Z",
+   "items": [
+    {
+     "id": "84132d5e3b64",
+     "src": "gnews_en",
+     "src_name": "Google News EN",
+     "outlet": "infoq.com",
+     "group": "media",
+     "weight": 50,
+     "alert": true,
+     "title": "Amazon CloudFront Saw a 4x Traffic Surge During GTA VI Launch",
+     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE0xMmZwU19wQjFMUG9oMEhGZzZ4OWZOT0stcWhRd3dyWU9jbmtDY1M1MnJBS1R2N3VaRVh3aEtnMnhtVGtRSjN3SVVNdy1acS0tMEJYUTR2SzN6Y2RsM2dqaHBCWldvQ2haSkE1WQ?oc=5",
+     "ts": "2026-12-13T06:31:29Z",
+     "summary": ""
+    }
+   ],
+   "tags": [],
+   "score": 50,
+   "level": "PROBABLE",
+   "alerted": "",
+   "status": "new"
+  },
+  {
    "id": "a6a6339fd9f9",
    "title": "Игроков GTA 6 на Xbox блокируют за непристойное название достижения",
    "first_seen": "2026-12-13T06:30:59Z",
@@ -2560,45 +2639,6 @@
    "status": "new",
    "ai_fail": 1,
    "ai_error": "JSONDecodeError: Expecting ':' delimiter: line 2 column 54 (char 55)"
-  },
-  {
-   "id": "62a40e0e8371",
-   "title": "Is Record GTA VI Sales Altering The Investment Case For Take Two (TTWO)?",
-   "first_seen": "2026-12-12T20:20:47Z",
-   "updated": "2026-12-12T20:20:47Z",
-   "items": [
-    {
-     "id": "62a40e0e8371",
-     "src": "gnews_en",
-     "src_name": "Google News EN",
-     "outlet": "Simply Wall St",
-     "group": "media",
-     "weight": 50,
-     "alert": true,
-     "title": "Is Record GTA VI Sales Altering The Investment Case For Take Two (TTWO)?",
-     "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOY0tVUnJuR1oxREZ5RDFVSkFwaHBiU3RnT1duS0NMUUJmVHEzakVFc2djbEdHaVZuU0N4ZlZsZjFOb2lsTm12X0ROZDBUdzM3SVVtYW5DTnlKX3dvQkpPMXFHWUpqc0FhWTgtN1pwV0I4WFdNREhEeTJiYWI3SWludnUzcnFQZXhuTm42M1lKakpsUmg4WWU0bVNGb093V2ozSlJhT1VGV191VVJTN09ZNElTbzhIZkp0dWVielFCRFFQRnEwRURBdVlNZ1d1bUJJVGZrazNBVjlMUkgzdWc?oc=5",
-     "ts": "2026-12-12T20:12:34Z",
-     "summary": ""
-    }
-   ],
-   "tags": [
-    "Take-Two"
-   ],
-   "score": 65,
-   "level": "PROBABLE",
-   "alerted": "yellow",
-   "status": "new",
-   "ai": {
-    "title_ru": "Рекордные продажи GTA 6 меняют оценку Take-Two",
-    "summary": "По данным Simply Wall St, рекордные продажи GTA 6 меняют инвестиционный кейс Take-Two (TTWO). Аналитики обсуждают, как это влияет на оценку компании и ожидания инвесторов.",
-    "idea": "Коротко объясняем, почему рекордные продажи GTA 6 важны для Take-Two и акций TTWO. Зрителю интересно, как игра влияет на деньги и оценку компании.",
-    "hook": "GTA 6 бьёт рекорды — и вот что это значит для Take-Two.",
-    "stars": 3,
-    "scale": 5,
-    "model": "GigaChat-3-Ultra",
-    "at": "2026-12-12T20:20:54Z"
-   },
-   "msg_id": 3458
   },
   {
    "id": "7edde3c995ab",
@@ -83994,11 +84034,11 @@
  ],
  "meta": {
   "started": "2026-10-14T06:27:48Z",
-  "last_run": "2026-12-13T06:30:59Z",
+  "last_run": "2026-12-13T06:40:47Z",
   "last_log": [
    "rockstar_site: 0/4",
    "gnews_en: 96/100",
-   "gnews_ru: 68/100",
+   "gnews_ru: 66/100",
    "gamesbeat: 0/10",
    "vgc: 0/10",
    "insider_gaming: 4/10",
