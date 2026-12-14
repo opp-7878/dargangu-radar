@@ -1,6 +1,106 @@
 {
  "stories": [
   {
+   "id": "df6c4f0f0075",
+   "title": "Xbox responds as GTA 6 players get banned for completing missions",
+   "first_seen": "2026-12-14T11:01:16Z",
+   "updated": "2026-12-14T11:01:16Z",
+   "items": [
+    {
+     "id": "df6c4f0f0075",
+     "src": "dexerto_gta",
+     "src_name": "Dexerto GTA",
+     "outlet": "",
+     "group": "media",
+     "weight": 60,
+     "alert": true,
+     "title": "Xbox responds as GTA 6 players get banned for completing missions",
+     "url": "https://www.dexerto.com/gta/xbox-responds-as-gta-6-players-get-banned-for-completing-missions-3436383/",
+     "ts": "2026-12-14T10:07:46Z",
+     "summary": "Xbox has responded after a number of Grand Theft Auto 6 players have been banned for simply unlocking an achievement that comes with completing Chapter 2."
+    }
+   ],
+   "tags": [],
+   "score": 60,
+   "level": "PROBABLE",
+   "alerted": "yellow",
+   "status": "new",
+   "ai": {
+    "title_ru": "Игроков GTA 6 банят за прохождение 2 главы — ответ Xbox",
+    "summary": "Xbox прокомментировала баны в GTA 6: игроков блокировали за разблокировку достижения при завершении 2 главы. По данным Dexerto, проблема связана с автоматическими санкциями за получение ачивки.",
+    "idea": "Короткий разбор: за что прилетели баны, как отреагировал Xbox и что делать игрокам. Зрителю важно понять, как не словить бан и когда починят.",
+    "hook": "Банят за прохождение GTA 6? Разбираем, что ответил Xbox.",
+    "stars": 4,
+    "scale": 5,
+    "model": "GigaChat-3-Ultra",
+    "at": "2026-12-14T11:01:20Z"
+   },
+   "msg_id": 3525
+  },
+  {
+   "id": "f13275e0def1",
+   "title": "GTA 6 boss says focusing story on a romance was a “rebellious act”",
+   "first_seen": "2026-12-14T11:01:16Z",
+   "updated": "2026-12-14T11:01:16Z",
+   "items": [
+    {
+     "id": "f13275e0def1",
+     "src": "dexerto_gta",
+     "src_name": "Dexerto GTA",
+     "outlet": "",
+     "group": "media",
+     "weight": 60,
+     "alert": true,
+     "title": "GTA 6 boss says focusing story on a romance was a “rebellious act”",
+     "url": "https://www.dexerto.com/gta/gta-6-boss-says-focusing-story-on-a-romance-was-a-rebellious-act-3436382/",
+     "ts": "2026-12-14T10:51:46Z",
+     "summary": "Rockstar North boss Rob Nelson has explained why GTA 6 puts Jason and Lucia’s relationship at the heart of the story."
+    }
+   ],
+   "tags": [],
+   "score": 60,
+   "level": "PROBABLE",
+   "alerted": "yellow",
+   "status": "new",
+   "ai": {
+    "title_ru": "GTA 6: почему история Джейсона и Лусии — бунт",
+    "summary": "Глава Rockstar North Роб Нельсон объяснил, что сделать романтику Джейсона и Лусии центром сюжета — это «бунт». По его словам, студия сознательно поставила их отношения в сердце истории.",
+    "idea": "Коротко разбираем, почему фокус на паре — бунт для GTA, и как это меняет ожидания от сюжета.",
+    "hook": "Бунт в GTA 6: почему история держится на Джейсоне и Лусии.",
+    "stars": 3,
+    "scale": 5,
+    "model": "GigaChat-3-Ultra",
+    "at": "2026-12-14T11:01:22Z"
+   },
+   "msg_id": 3526
+  },
+  {
+   "id": "6478482366cb",
+   "title": "Обычный день в Вайс-Сити Куда улетел этот человек до сих пор тайна 6️⃣ GTA VI News 💝 💬 Наш чатик",
+   "first_seen": "2026-12-14T11:01:16Z",
+   "updated": "2026-12-14T11:01:16Z",
+   "items": [
+    {
+     "id": "6478482366cb",
+     "src": "tg_gtavistar",
+     "src_name": "TG @GTAVIStar",
+     "outlet": "",
+     "group": "telegram_ru",
+     "weight": 45,
+     "alert": true,
+     "title": "Обычный день в Вайс-Сити Куда улетел этот человек до сих пор тайна 6️⃣ GTA VI News 💝 💬 Наш чатик",
+     "url": "https://t.me/GTAVIStar/1200",
+     "ts": "2026-12-14T10:58:15Z",
+     "summary": "Обычный день в Вайс-Сити Куда улетел этот человек до сих пор тайна 6️⃣ GTA VI News 💝 💬 Наш чатик"
+    }
+   ],
+   "tags": [],
+   "score": 45,
+   "level": "PROBABLE",
+   "alerted": "",
+   "status": "new"
+  },
+  {
    "id": "e1c5e75d803b",
    "title": "GTA 6: Our guide to completing your card collection, series by series",
    "first_seen": "2026-12-14T10:50:46Z",
@@ -83380,21 +83480,21 @@
  ],
  "meta": {
   "started": "2026-10-14T06:27:48Z",
-  "last_run": "2026-12-14T10:50:46Z",
+  "last_run": "2026-12-14T11:01:23Z",
   "last_log": [
-   "rockstar_site: 0/3",
-   "gnews_en: 98/100",
-   "gnews_ru: 81/100",
+   "rockstar_site: 0/4",
+   "⚠️ gnews_en: HTTP Error 429: Too Many Requests",
+   "gnews_ru: 78/97",
    "gamesbeat: 0/10",
    "vgc: 6/10",
    "insider_gaming: 1/10",
    "ign: 3/20",
    "eurogamer: 0/100",
-   "dexerto_gta: 3/50",
+   "dexerto_gta: 5/50",
    "rockstarintel: 7/10",
    "gtaboom: 21/30",
    "⚠️ reddit: HTTP Error 404: Not Found",
-   "tg_gtavistar: 8/16",
+   "tg_gtavistar: 9/16",
    "tg_gta6deluxe: 8/11",
    "tg_gta6_m: 1/1",
    "tg_gta6newsdaily: 0/17"
