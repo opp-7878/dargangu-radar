@@ -1,6 +1,86 @@
 {
  "stories": [
   {
+   "id": "9fffb9572b4f",
+   "title": "Why did Xbox ban players over a GTA 6 achievement? Profiles were reported, and Xbox is lifting the bans",
+   "first_seen": "2026-12-14T15:31:02Z",
+   "updated": "2026-12-14T15:31:02Z",
+   "items": [
+    {
+     "id": "9fffb9572b4f",
+     "src": "gnews_en",
+     "src_name": "Google News EN",
+     "outlet": "Nacionale",
+     "group": "media",
+     "weight": 50,
+     "alert": true,
+     "title": "Why did Xbox ban players over a GTA 6 achievement? Profiles were reported, and Xbox is lifting the bans",
+     "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPdzh4cVRfUWItc3luTUFCV2dJWnpYcEZUcXE2d2VFQWlVZnY4T2dBdWJ6UnRpWHc4MzcwNWRiR242a1ZqSFh1bktocURUdU9Db2NGcVRhbnhzMjJmX2tycnd4ZDdCNkQ3UXo5Q21iTXBuTVdpQV9jNmZ6NWRyeFN3bnFPLXc3UHZsZ2NSR0RrZzQ5YmkzcDQw?oc=5",
+     "ts": "2026-12-14T15:23:04Z",
+     "summary": ""
+    }
+   ],
+   "tags": [],
+   "score": 50,
+   "level": "PROBABLE",
+   "alerted": "",
+   "status": "new"
+  },
+  {
+   "id": "9bc6f379548b",
+   "title": "Разработчик GTA 6 LARP не станет ухудшать графику ради слабых ПК — он хочет добиться качества консольной версии",
+   "first_seen": "2026-12-14T15:31:02Z",
+   "updated": "2026-12-14T15:31:02Z",
+   "items": [
+    {
+     "id": "9bc6f379548b",
+     "src": "gnews_ru",
+     "src_name": "Google News RU",
+     "outlet": "VGTimes",
+     "group": "media_ru",
+     "weight": 40,
+     "alert": true,
+     "title": "Разработчик GTA 6 LARP не станет ухудшать графику ради слабых ПК — он хочет добиться качества консольной версии",
+     "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQWUp1T0I2LU02V2NDZjZTcUM3bm9jejEyTi10UEZzTHkyTkplX2o1OXNGQmVFVnJfRW1ZY1p2SEZUVWFtcjN5RHpCdGVydU1kc19mbTN6eGlKNTF6aDRvdzkzZGpsUklDc3E2T0YyLXB4VVlCMDVUa1NZTHFIVjJHUU5vVGhzdEVJV2lpQ0lVVmVkSHhzeGVEcjYydDlDWUxELTFxcWlWNmNwcXdtT2pPSkkxdmNCLTJhQlhQUnQxNDJUd0xwVXR4NkZFeXhnY3NDUXRYSWpkTnU1VS1QWUlxeWlmWk9vcXJYeUE?oc=5",
+     "ts": "2026-12-14T15:25:50Z",
+     "summary": ""
+    }
+   ],
+   "tags": [
+    "ПК"
+   ],
+   "score": 55,
+   "level": "PROBABLE",
+   "alerted": "dup",
+   "status": "new"
+  },
+  {
+   "id": "09366a43e84e",
+   "title": "What lessons should the games industry take from GTA 6? | Year in Review",
+   "first_seen": "2026-12-14T15:31:02Z",
+   "updated": "2026-12-14T15:31:02Z",
+   "items": [
+    {
+     "id": "09366a43e84e",
+     "src": "gnews_en",
+     "src_name": "Google News EN",
+     "outlet": "GamesIndustry.biz",
+     "group": "media",
+     "weight": 50,
+     "alert": true,
+     "title": "What lessons should the games industry take from GTA 6? | Year in Review",
+     "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNaHM0NWJRbGJpTkFCWlZHZU9yd1FQcHpyaFZQN1JYOHRWc0thbHJTWF8zS3ZRUEtpVU5nenNBWjRTNTJJQndueHMtS2VLZzBBSzZnWUtSRFNrWnJYaDY2M1Q2eVJnM0xuYlNSdE1ES2tXQmctQURkWVlWVTExeXhoZ01ibVBzY0p0dDBwS0xFamltVzFGaGc5ODF4b0VXUTNa?oc=5",
+     "ts": "2026-12-14T15:27:00Z",
+     "summary": ""
+    }
+   ],
+   "tags": [],
+   "score": 50,
+   "level": "PROBABLE",
+   "alerted": "",
+   "status": "new"
+  },
+  {
    "id": "a9aabcffc8ce",
    "title": "In 'Grand Theft Auto VI,' a setting called 'high contrast shaders' can help players with visual or cognitive disabilities identify allies, antagonists and threats.",
    "first_seen": "2026-12-14T15:20:49Z",
@@ -83976,22 +84056,22 @@
  ],
  "meta": {
   "started": "2026-10-14T06:27:48Z",
-  "last_run": "2026-12-14T15:20:49Z",
+  "last_run": "2026-12-14T15:31:02Z",
   "last_log": [
-   "rockstar_site: 0/3",
-   "gnews_en: 96/100",
+   "rockstar_site: 0/4",
+   "gnews_en: 95/100",
    "gnews_ru: 95/100",
    "gamesbeat: 0/10",
    "vgc: 6/10",
    "insider_gaming: 2/10",
    "ign: 2/20",
    "eurogamer: 0/100",
-   "dexerto_gta: 6/50",
+   "dexerto_gta: 5/50",
    "rockstarintel: 7/10",
    "gtaboom: 21/30",
    "⚠️ reddit: HTTP Error 404: Not Found",
    "tg_gtavistar: 9/16",
-   "tg_gta6deluxe: 10/13",
+   "tg_gta6deluxe: 9/13",
    "tg_gta6_m: 1/1",
    "tg_gta6newsdaily: 0/17"
   ],
