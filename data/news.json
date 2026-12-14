@@ -1,6 +1,84 @@
 {
  "stories": [
   {
+   "id": "9d7e9af12716",
+   "title": "«Я не стала миллионершей»: исполнительница роли Лусии в GTA 6 — о доходах",
+   "first_seen": "2026-12-14T10:20:50Z",
+   "updated": "2026-12-14T10:20:50Z",
+   "items": [
+    {
+     "id": "9d7e9af12716",
+     "src": "gnews_ru",
+     "src_name": "Google News RU",
+     "outlet": "VK Play",
+     "group": "media_ru",
+     "weight": 40,
+     "alert": true,
+     "title": "«Я не стала миллионершей»: исполнительница роли Лусии в GTA 6 — о доходах",
+     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOMjJaTXZ5TFNNbVlnVVB4TllERlpObzB1SWlVUUZiWHdRTlN3MnBFQ3lZd1dqcVpyRXhpbTJna1B2TUpkUjlMQXQxR0hrMW1vdjBOcW01QTh0U2JHU3g2RVJGZEQzN2NKamlzaEwwRDhsbVR0NFRwUzlEcnM0a1gteUN1alY0VmtxYlJnczJfbk1XS3ZXU0pacGxjd3dNY0l1RHpwZQ?oc=5",
+     "ts": "2026-12-14T08:14:44Z",
+     "summary": ""
+    }
+   ],
+   "tags": [],
+   "score": 40,
+   "level": "PROBABLE",
+   "alerted": "",
+   "status": "new"
+  },
+  {
+   "id": "2a46d6a35a37",
+   "title": "Тома Уоррена из The Verge тоже забанили в XBOX за достижение «С****и, жопы, наркоденьги» в GTA 6",
+   "first_seen": "2026-12-14T10:20:50Z",
+   "updated": "2026-12-14T10:20:50Z",
+   "items": [
+    {
+     "id": "2a46d6a35a37",
+     "src": "gnews_ru",
+     "src_name": "Google News RU",
+     "outlet": "GoHa.Ru",
+     "group": "media_ru",
+     "weight": 40,
+     "alert": true,
+     "title": "Тома Уоррена из The Verge тоже забанили в XBOX за достижение «С****и, жопы, наркоденьги» в GTA 6",
+     "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPb3BCNGZSMzIxbUtzYkVrYnBjRGZjZ2xuVWxUUTdjMzZvWXZiOVRlWGZuWVlhdjhkcHdMYS1FdHVRWkU1aVdpMzJYRHVWYzVlamJ0SGRyV1MtNVdzamRxUEVNQVhkNmxxaXFWUFN5QVJ6TWVPOGR6VllfQ1VmQlZmYnhma2lNMDVBcmlEZ2JPN2U1Y0hMWF9HTjRFZjFyOXpMM3R5NzZ0bkp4dTZTejZsT0NUc3QyM2J1?oc=5",
+     "ts": "2026-12-14T10:07:00Z",
+     "summary": ""
+    }
+   ],
+   "tags": [],
+   "score": 40,
+   "level": "PROBABLE",
+   "alerted": "",
+   "status": "new"
+  },
+  {
+   "id": "bb241828a954",
+   "title": "Продюсер GTA 6 рассказал о важном уроке RDR 2",
+   "first_seen": "2026-12-14T10:20:50Z",
+   "updated": "2026-12-14T10:20:50Z",
+   "items": [
+    {
+     "id": "bb241828a954",
+     "src": "gnews_ru",
+     "src_name": "Google News RU",
+     "outlet": "Igromania.ru",
+     "group": "media_ru",
+     "weight": 40,
+     "alert": true,
+     "title": "Продюсер GTA 6 рассказал о важном уроке RDR 2",
+     "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPRkxtSGZuRDlGZ2dFajVZWGNBZGphcTg1MEcwYkFtY1hBMUl2TU8yUGdfVmFnR2stMFExQUF2N3I5RlB4X1RxVUVQMWdYZ2ZpRnhJZENPMFhFVUNnNXFnSk1qOUlJUEhoeE8tQzFhc3prZG9DdDgteUVZci12VmJQVXN1c0JZVnBVTmVNZ2lDaTdSZ0dya0ZZTFNMdzl5dTJ1SWVHQ19TZXg2Ym9melE?oc=5",
+     "ts": "2026-12-14T10:11:03Z",
+     "summary": ""
+    }
+   ],
+   "tags": [],
+   "score": 40,
+   "level": "PROBABLE",
+   "alerted": "",
+   "status": "new"
+  },
+  {
    "id": "475ab4495401",
    "title": "Xbox says players are being ‘incorrectly suspended’ after earning GTA 6 achievement with swearing in its title",
    "first_seen": "2026-12-14T10:10:47Z",
@@ -83166,11 +83244,11 @@
  ],
  "meta": {
   "started": "2026-10-14T06:27:48Z",
-  "last_run": "2026-12-14T10:10:54Z",
+  "last_run": "2026-12-14T10:20:50Z",
   "last_log": [
-   "rockstar_site: 0/2",
-   "gnews_en: 98/100",
-   "gnews_ru: 78/98",
+   "rockstar_site: 0/4",
+   "⚠️ gnews_en: HTTP Error 429: Too Many Requests",
+   "gnews_ru: 82/100",
    "gamesbeat: 0/10",
    "vgc: 6/10",
    "insider_gaming: 1/10",
@@ -83181,7 +83259,7 @@
    "gtaboom: 21/30",
    "⚠️ reddit: HTTP Error 404: Not Found",
    "tg_gtavistar: 8/16",
-   "tg_gta6deluxe: 9/11",
+   "tg_gta6deluxe: 8/11",
    "tg_gta6_m: 1/1",
    "tg_gta6newsdaily: 0/17"
   ],
