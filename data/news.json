@@ -1,6 +1,43 @@
 {
  "stories": [
   {
+   "id": "a12989b97781",
+   "title": "Xbox walks back profanity suspensions over GTA 6 achievement",
+   "first_seen": "2026-12-14T10:40:54Z",
+   "updated": "2026-12-14T10:40:54Z",
+   "items": [
+    {
+     "id": "a12989b97781",
+     "src": "gnews_en",
+     "src_name": "Google News EN",
+     "outlet": "The Verge",
+     "group": "media",
+     "weight": 65,
+     "alert": true,
+     "title": "Xbox walks back profanity suspensions over GTA 6 achievement",
+     "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPYll4QVpmLUQxdmlXcGg4YlFXRllDYU0zRW5uX3FJOWxkckY5N3BOaDJSS1ZkeHpybjVPNUhSRVBUMC1iMEZKN0l3UVVoQzdYeFcwUXFUeUZod0oxdUtnRXpnNVhHc3pNOTlwaXY2c08yOFdZdFVQVm5BcGsxVWo1eU5tMnFvb2ZiZXNMMkhB?oc=5",
+     "ts": "2026-12-14T10:36:50Z",
+     "summary": ""
+    }
+   ],
+   "tags": [],
+   "score": 65,
+   "level": "PROBABLE",
+   "alerted": "yellow",
+   "status": "new",
+   "ai": {
+    "title_ru": "Xbox извинился за блокировки из-за достижений GTA 6",
+    "summary": "The Verge сообщает, что Xbox отменил блокировки за мат в названиях достижений GTA 6 и извинился. Ранее игроков банили за нецензурную лексику в именах трофеев.",
+    "idea": "Показать экран блокировки и извинение Xbox, объяснив, что теперь можно смело называть достижения GTA 6 как хочешь.",
+    "hook": "Xbox забанил за мат в достижениях GTA 6, а потом извинился.",
+    "stars": 3,
+    "scale": 5,
+    "model": "GigaChat-3-Ultra",
+    "at": "2026-12-14T10:40:57Z"
+   },
+   "msg_id": 3524
+  },
+  {
    "id": "8a20f73d8dbd",
    "title": "The 5 biggest 'GTA 6' moments of 2026",
    "first_seen": "2026-12-14T10:10:47Z",
@@ -83359,11 +83396,11 @@
  ],
  "meta": {
   "started": "2026-10-14T06:27:48Z",
-  "last_run": "2026-12-14T10:31:02Z",
+  "last_run": "2026-12-14T10:40:58Z",
   "last_log": [
    "rockstar_site: 0/2",
-   "gnews_en: 97/100",
-   "gnews_ru: 82/100",
+   "gnews_en: 98/100",
+   "gnews_ru: 81/99",
    "gamesbeat: 0/10",
    "vgc: 6/10",
    "insider_gaming: 1/10",
