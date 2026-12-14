@@ -1,6 +1,47 @@
 {
  "stories": [
   {
+   "id": "7fb362d37634",
+   "title": "Microsoft Confirms Xbox Bug Causing GTA 6 Players to Be Banned - How to Protect Your Account",
+   "first_seen": "2026-12-14T15:40:53Z",
+   "updated": "2026-12-14T19:20:47Z",
+   "items": [
+    {
+     "id": "7fb362d37634",
+     "src": "gnews_en",
+     "src_name": "Google News EN",
+     "outlet": "ComicBook.com",
+     "group": "media",
+     "weight": 50,
+     "alert": true,
+     "title": "Microsoft Confirms Xbox Bug Causing GTA 6 Players to Be Banned - How to Protect Your Account",
+     "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQYjJMUEZCajU3Tm9FYkpqNndUR3VuTXozZnQtUzlNaW9ZM1lWVllCdzI2SmxKYkV5Qjl2R2hRenp5cXQ2X2dvdlVKaDNqeFIwYjNSUEFXenZTU1N0SVV0SW9TYVVobVdxeTZJYzcxVkd2Z2J3WFlpSmdlcXJENU1uSVlmd1hSY0piZVBDMXBSZFJva3hqeDFzajFKdkZPc1RhLTJTVWlpYnJNZ0N2WGlHNk1RRHF1UzlmRUNJSUtFNk15SlE?oc=5",
+     "ts": "2026-12-14T14:12:43Z",
+     "summary": ""
+    },
+    {
+     "id": "bbbaee55bd0b",
+     "src": "gnews_en",
+     "src_name": "Google News EN",
+     "outlet": "Hip-Hop Wired",
+     "group": "media",
+     "weight": 50,
+     "alert": true,
+     "title": "XBOX Confirms Accounts Being Banned Due To ‘GTA 6’ Achievement",
+     "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQb0tjTVFJWTNMNnRiazV3SVJCaF8xNVgwZ0s5SUdRM2FqVU1ZTm5BYzhiZjV3dWpCMkVWcktkNXQ1RWNFelQtSnQyWWhYV0JidTFjdElLNmkwQUVXRkQ2ZklQTEUtcnl0eHRDV1BhQXlEODRlWl9hYnpvZXdtQzdnTFVNclJfMU5yYmprb1VzWTFrbV9rZTUyUQ?oc=5",
+     "ts": "2026-12-14T19:04:11Z",
+     "summary": ""
+    }
+   ],
+   "tags": [
+    "анонс"
+   ],
+   "score": 73,
+   "level": "PROBABLE",
+   "alerted": "dup",
+   "status": "new"
+  },
+  {
    "id": "bb69c42e4f4a",
    "title": "GTA 6 Players Discover You Can Rob Stores Using a Manure Spreader",
    "first_seen": "2026-12-14T18:31:05Z",
@@ -3835,34 +3876,6 @@
    "score": 58,
    "level": "PROBABLE",
    "alerted": "late",
-   "status": "new"
-  },
-  {
-   "id": "7fb362d37634",
-   "title": "Microsoft Confirms Xbox Bug Causing GTA 6 Players to Be Banned - How to Protect Your Account",
-   "first_seen": "2026-12-14T15:40:53Z",
-   "updated": "2026-12-14T15:40:53Z",
-   "items": [
-    {
-     "id": "7fb362d37634",
-     "src": "gnews_en",
-     "src_name": "Google News EN",
-     "outlet": "ComicBook.com",
-     "group": "media",
-     "weight": 50,
-     "alert": true,
-     "title": "Microsoft Confirms Xbox Bug Causing GTA 6 Players to Be Banned - How to Protect Your Account",
-     "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQYjJMUEZCajU3Tm9FYkpqNndUR3VuTXozZnQtUzlNaW9ZM1lWVllCdzI2SmxKYkV5Qjl2R2hRenp5cXQ2X2dvdlVKaDNqeFIwYjNSUEFXenZTU1N0SVV0SW9TYVVobVdxeTZJYzcxVkd2Z2J3WFlpSmdlcXJENU1uSVlmd1hSY0piZVBDMXBSZFJva3hqeDFzajFKdkZPc1RhLTJTVWlpYnJNZ0N2WGlHNk1RRHF1UzlmRUNJSUtFNk15SlE?oc=5",
-     "ts": "2026-12-14T14:12:43Z",
-     "summary": ""
-    }
-   ],
-   "tags": [
-    "анонс"
-   ],
-   "score": 65,
-   "level": "PROBABLE",
-   "alerted": "dup",
    "status": "new"
   },
   {
@@ -84317,10 +84330,10 @@
  ],
  "meta": {
   "started": "2026-10-14T06:27:48Z",
-  "last_run": "2026-12-14T19:11:00Z",
+  "last_run": "2026-12-14T19:20:47Z",
   "last_log": [
    "rockstar_site: 0/4",
-   "gnews_en: 95/100",
+   "gnews_en: 96/100",
    "gnews_ru: 98/100",
    "gamesbeat: 0/10",
    "vgc: 5/10",
