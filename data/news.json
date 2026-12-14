@@ -1,6 +1,32 @@
 {
  "stories": [
   {
+   "id": "e9bb7a0bbb6f",
+   "title": "Мэр округа Майами-Дейд помиловала двух поросят с именами героев GTA VI",
+   "first_seen": "2026-12-14T04:31:05Z",
+   "updated": "2026-12-14T04:31:05Z",
+   "items": [
+    {
+     "id": "e9bb7a0bbb6f",
+     "src": "gnews_ru",
+     "src_name": "Google News RU",
+     "outlet": "Дзен",
+     "group": "media_ru",
+     "weight": 40,
+     "alert": true,
+     "title": "Мэр округа Майами-Дейд помиловала двух поросят с именами героев GTA VI",
+     "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFBrckhVUEprb1JWZkJZaUxibC1hODRSX1BQUmVYNElUYWpIeDdFNWo4TjZ0dWh5UENhYkk1dzgyOTF5Ry05N211QW9n?oc=5",
+     "ts": "2026-12-13T16:24:20Z",
+     "summary": ""
+    }
+   ],
+   "tags": [],
+   "score": 40,
+   "level": "PROBABLE",
+   "alerted": "",
+   "status": "new"
+  },
+  {
    "id": "425fec820134",
    "title": "Take-Two cracks down on unofficial GTA 6 PC port",
    "first_seen": "2026-12-13T13:31:02Z",
@@ -83330,11 +83356,11 @@
  ],
  "meta": {
   "started": "2026-10-14T06:27:48Z",
-  "last_run": "2026-12-14T04:20:46Z",
+  "last_run": "2026-12-14T04:31:05Z",
   "last_log": [
-   "rockstar_site: 0/7",
+   "rockstar_site: 0/5",
    "gnews_en: 99/100",
-   "gnews_ru: 69/100",
+   "gnews_ru: 78/100",
    "gamesbeat: 0/10",
    "vgc: 5/10",
    "insider_gaming: 1/10",
