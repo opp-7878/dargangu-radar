@@ -1,6 +1,186 @@
 {
  "stories": [
   {
+   "id": "df761e187084",
+   "title": "Oops: AI Accidentally Bans Xbox GTA 6 Players for a Really Stupid Reason",
+   "first_seen": "2026-12-14T17:10:54Z",
+   "updated": "2026-12-14T17:20:46Z",
+   "items": [
+    {
+     "id": "df761e187084",
+     "src": "gnews_en",
+     "src_name": "Google News EN",
+     "outlet": "PCMag",
+     "group": "media",
+     "weight": 50,
+     "alert": true,
+     "title": "Oops: AI Accidentally Bans Xbox GTA 6 Players for a Really Stupid Reason",
+     "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPV3BzZ2phcTE2NElCaGhreEg3OWZwRkNPVVFCdHNiejViUkhjR2I2QWk3cFNDdENjRHZOd3JkVkxCVXNVcWk3VVBtbVhHVkZmWG4wc1ZaLXJ0Y1RKSDRnb2VYUzhPdFJ4UXhyLTBzSUhXLUhudVFBb2JWYW5lc19kLTdaSHFxWl95eWNKWlNpNDRHNjdGM2piMDNiWGhiV3M?oc=5",
+     "ts": "2026-12-14T17:05:02Z",
+     "summary": ""
+    },
+    {
+     "id": "d105373c2344",
+     "src": "gnews_en",
+     "src_name": "Google News EN",
+     "outlet": "PCMag Australia",
+     "group": "media",
+     "weight": 50,
+     "alert": true,
+     "title": "Oops: AI Accidentally Bans Xbox GTA 6 Players for a Really Stupid Reason",
+     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNSzRGNVNlamc3VnVKOU1sUkpxNG54eTliMHdBYzlNNHYydWhibUo2YzZRMkpJbHVGdEI2M3lNWE1UcEFaZ2FCN043ejl5MGhUN1Z5aUM4T1I5QnpjVG1ybDlQTjF3WnNXaTc2NnBoWDNtc2lON2RuVGlxeE5DeGJUMFBHWjdoYlNETm56QXFrd04zXzd6dDNZdW9PVkVfeEVRTE9RQg?oc=5",
+     "ts": "2026-12-14T17:04:42Z",
+     "summary": ""
+    }
+   ],
+   "tags": [],
+   "score": 58,
+   "level": "PROBABLE",
+   "alerted": "yellow",
+   "status": "new",
+   "ai": {
+    "title_ru": "ИИ случайно банит игроков GTA 6 на Xbox — причина смешная",
+    "summary": "По данным PCMag, система античита на Xbox случайно банит игроков GTA 6 из-за ошибки ИИ. Причина бана оказалась нелепой, детали уточняют журналисты PCMag и PCMag Australia.",
+    "idea": "Короткая нарезка: бан, смешная причина, реакция чата. Зрителю важно знать, что это баг и как его избежать.",
+    "hook": "Тебя забанили в GTA 6 на Xbox? ИИ решил, что ты читер — по глупой причине.",
+    "stars": 3,
+    "scale": 5,
+    "model": "GigaChat-3-Ultra",
+    "at": "2026-12-14T17:20:49Z"
+   },
+   "msg_id": 3554
+  },
+  {
+   "id": "b25767e9bda4",
+   "title": "Should you help Mattia in GTA 6?",
+   "first_seen": "2026-12-14T14:20:46Z",
+   "updated": "2026-12-14T17:20:45Z",
+   "items": [
+    {
+     "id": "b25767e9bda4",
+     "src": "gnews_en",
+     "src_name": "Google News EN",
+     "outlet": "Eurogamer.net",
+     "group": "media",
+     "weight": 50,
+     "alert": true,
+     "title": "Should you help Mattia in GTA 6?",
+     "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE8yUmQ4WFYtdmlmd2tzQWd0TkVmcmRZRWtJSE1Cd29YOEZyWVhRd3hSNUU3R3Q5RkR3REJkRjFNcVpWVEhuRGFWb0MwNlIxNnZ2a2ZXeXBsbkRVNU9lWHByN25FVQ?oc=5",
+     "ts": "2026-12-14T14:08:10Z",
+     "summary": ""
+    },
+    {
+     "id": "90b4b3fae211",
+     "src": "gnews_en",
+     "src_name": "Google News EN",
+     "outlet": "Eurogamer.net",
+     "group": "media",
+     "weight": 50,
+     "alert": true,
+     "title": "Should you shoot Mattia in GTA 6?",
+     "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBuUHRTeFVBRHRWVGpMczJWRHg4YWJUYVVlYzVkeFh6UGV6RmdmWlVqUVpac2MtbHZ1d0lPNEJtSzRBcnQ5WmFrZjhXcDZSNzl4Tl9HQU5aaw?oc=5",
+     "ts": "2026-12-14T14:08:10Z",
+     "summary": ""
+    },
+    {
+     "id": "473847aa21a3",
+     "src": "gnews_en",
+     "src_name": "Google News EN",
+     "outlet": "GamesRadar+",
+     "group": "media",
+     "weight": 50,
+     "alert": true,
+     "title": "Should you help Mattia or not in GTA 6?",
+     "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQa1RQNFUxb1JpTnZpYTBCeEJ4aXhSOTRJV2dLZTZ2V1FPNWd5bl9CdzB6cUNKOHNCazhjVTZ0U0JNdEVabXkwbHRlSjFLY3lSWFNRUjl5YV9JZENfNWw4VkhOLTlSVVkwUXRobDlUQXUxZGFLVWNhelBLV2xPZzFWSQ?oc=5",
+     "ts": "2026-12-14T16:34:52Z",
+     "summary": ""
+    }
+   ],
+   "tags": [],
+   "score": 58,
+   "level": "PROBABLE",
+   "alerted": "late",
+   "status": "new"
+  },
+  {
+   "id": "563e3d64ccb4",
+   "title": "GTA 6 deals are back in action, and now they're cheaper than Black Friday",
+   "first_seen": "2026-12-14T17:20:45Z",
+   "updated": "2026-12-14T17:20:45Z",
+   "items": [
+    {
+     "id": "563e3d64ccb4",
+     "src": "gnews_en",
+     "src_name": "Google News EN",
+     "outlet": "GamesRadar+",
+     "group": "media",
+     "weight": 50,
+     "alert": true,
+     "title": "GTA 6 deals are back in action, and now they're cheaper than Black Friday",
+     "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQem9CXzljY3dPX0VxT2xLOEctQnRxWHU0UzVwSHVYY0xfVlVqcDNsWUR1OXR3UURVUEFQb1V0WW9hY2ZhRkZYbmRvUWE0R1FiSjRCNUV4RU8yTmpjM1J5SThLOElHVWlxMFJpazZzNlpXM0FnZ1lnTlZxcXFIeUl2OW5OOGlfUk4zei1iSExwbjVhdWxvM19ROHgzcFJRek9ROWVHN3ZnZDR4alphOEM3b0ZQa0RDNGRLRjJPT3hR?oc=5",
+     "ts": "2026-12-14T15:40:04Z",
+     "summary": ""
+    }
+   ],
+   "tags": [],
+   "score": 50,
+   "level": "PROBABLE",
+   "alerted": "",
+   "status": "new"
+  },
+  {
+   "id": "1c79f0f98b6c",
+   "title": "GTA 6 car tier list: The best vehicles ranked by their stats, from S-tier to D-tier",
+   "first_seen": "2026-12-14T17:20:45Z",
+   "updated": "2026-12-14T17:20:45Z",
+   "items": [
+    {
+     "id": "1c79f0f98b6c",
+     "src": "gnews_en",
+     "src_name": "Google News EN",
+     "outlet": "The Tab",
+     "group": "media",
+     "weight": 50,
+     "alert": true,
+     "title": "GTA 6 car tier list: The best vehicles ranked by their stats, from S-tier to D-tier",
+     "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQc3hOcDN6WVdfQl9mZGstSXB3alRKTkJMUUwyRWF2U3JRc1U4RVNSNWhMN1Y0eEhnU3BUOGVRV1ZvNkwzN08yaTBXUndtQ1BLTzJJWEtuRzg1emFIaHVxMld5Z1BYYTE5Nkd1c0daVEhWTXEtWmRHXy1fVXNrRnY0WWpVY1l6QUU0UjQwTDgwUjZiSWwwZGg3SWlEejNyYXhnTkdYYThDaURfb2dNY04yVw?oc=5",
+     "ts": "2026-12-14T16:39:49Z",
+     "summary": ""
+    }
+   ],
+   "tags": [],
+   "score": 50,
+   "level": "PROBABLE",
+   "alerted": "",
+   "status": "new"
+  },
+  {
+   "id": "7488a0dfc082",
+   "title": "GTA 6 Players Found a New Infinite Spawn Money Glitch – Where To Go & How to Do It",
+   "first_seen": "2026-12-14T17:20:45Z",
+   "updated": "2026-12-14T17:20:45Z",
+   "items": [
+    {
+     "id": "7488a0dfc082",
+     "src": "gnews_en",
+     "src_name": "Google News EN",
+     "outlet": "ComicBook.com",
+     "group": "media",
+     "weight": 50,
+     "alert": true,
+     "title": "GTA 6 Players Found a New Infinite Spawn Money Glitch – Where To Go & How to Do It",
+     "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPQkMwcXVNNjBKbDVYak5xbVRQMHZBZUZpeEk3WFBjampGa2xmYkVSV0xtb185OUZJdmVPLXQ1TzRLeU9xSmVhc0NzMk12ZnltV3M0WXJ6X1FrUHVhVXZ0MWFsUlFDU2xzTDFnbzFlZ19YMFI2cm55MGd3cUk4QVBQSTNWdDRzeDJYc2xqZ1Z0cFF3cndlY1JrLXQtb1Rzd0xhUExXNjZRQ08zM09Sa05obGlSOA?oc=5",
+     "ts": "2026-12-14T16:51:11Z",
+     "summary": ""
+    }
+   ],
+   "tags": [],
+   "score": 50,
+   "level": "PROBABLE",
+   "alerted": "",
+   "status": "new"
+  },
+  {
    "id": "7fd5f9764e03",
    "title": "Someone Is Playing Pokémon Inside GTA 6’s In-Game Phone",
    "first_seen": "2026-12-14T17:01:21Z",
@@ -210,32 +390,6 @@
      "title": "GTA 6 achievement bans are being fixed, says Xbox Support, after gamers hit with 48-hour suspensions",
      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNczhMR1ZJeTA4NGNKdld2SXlCVmFLaXl3YWxibUl5TnlobnQ5MDl0bEdBc0JpQ1FYY3dsN2MtWk5WeXIzY2gzYkFheTlmblNnb0E1M1JEbzB0MzQ3N0lKbnoyb3htNmtUbFQzbHNLRGdQalhFT2FkQlA3NTc2YjNEZW5ab2lLa0I4QXppQ3VpUVpQT09xdFp2d2tyenhEMmNELXhSSEVCbnhNSV9UWWxhWkpaSFU5WlBJRUowSFU3TmNMSnF3Q0ww?oc=5",
      "ts": "2026-12-14T17:01:38Z",
-     "summary": ""
-    }
-   ],
-   "tags": [],
-   "score": 50,
-   "level": "PROBABLE",
-   "alerted": "",
-   "status": "new"
-  },
-  {
-   "id": "df761e187084",
-   "title": "Oops: AI Accidentally Bans Xbox GTA 6 Players for a Really Stupid Reason",
-   "first_seen": "2026-12-14T17:10:54Z",
-   "updated": "2026-12-14T17:10:54Z",
-   "items": [
-    {
-     "id": "df761e187084",
-     "src": "gnews_en",
-     "src_name": "Google News EN",
-     "outlet": "PCMag",
-     "group": "media",
-     "weight": 50,
-     "alert": true,
-     "title": "Oops: AI Accidentally Bans Xbox GTA 6 Players for a Really Stupid Reason",
-     "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPV3BzZ2phcTE2NElCaGhreEg3OWZwRkNPVVFCdHNiejViUkhjR2I2QWk3cFNDdENjRHZOd3JkVkxCVXNVcWk3VVBtbVhHVkZmWG4wc1ZaLXJ0Y1RKSDRnb2VYUzhPdFJ4UXhyLTBzSUhXLUhudVFBb2JWYW5lc19kLTdaSHFxWl95eWNKWlNpNDRHNjdGM2piMDNiWGhiV3M?oc=5",
-     "ts": "2026-12-14T17:05:02Z",
      "summary": ""
     }
    ],
@@ -3610,45 +3764,6 @@
      "title": "Best Handling Car in GTA 6 – How to Get the Perfect Getaway Vehicle",
      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQRllIeTBHVHE2ZDBVTWdDRkJjY1Q2cGo4bkxVVjRtel9HMG5LM0JoZ1NrUWRxYkFTZWJVYnAwMXl2RGtwQ3Q1V3Nsc1JuTnNSNTBiM01ZVVgtYTNLZGxqZG5jWkZXaTVWaXhwSGpxaUFqTHFlckFJZ0pZdjh6SnNGcjhUajhoMk0?oc=5",
      "ts": "2026-12-14T14:28:57Z",
-     "summary": ""
-    }
-   ],
-   "tags": [],
-   "score": 50,
-   "level": "PROBABLE",
-   "alerted": "",
-   "status": "new"
-  },
-  {
-   "id": "b25767e9bda4",
-   "title": "Should you help Mattia in GTA 6?",
-   "first_seen": "2026-12-14T14:20:46Z",
-   "updated": "2026-12-14T14:20:46Z",
-   "items": [
-    {
-     "id": "b25767e9bda4",
-     "src": "gnews_en",
-     "src_name": "Google News EN",
-     "outlet": "Eurogamer.net",
-     "group": "media",
-     "weight": 50,
-     "alert": true,
-     "title": "Should you help Mattia in GTA 6?",
-     "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE8yUmQ4WFYtdmlmd2tzQWd0TkVmcmRZRWtJSE1Cd29YOEZyWVhRd3hSNUU3R3Q5RkR3REJkRjFNcVpWVEhuRGFWb0MwNlIxNnZ2a2ZXeXBsbkRVNU9lWHByN25FVQ?oc=5",
-     "ts": "2026-12-14T14:08:10Z",
-     "summary": ""
-    },
-    {
-     "id": "90b4b3fae211",
-     "src": "gnews_en",
-     "src_name": "Google News EN",
-     "outlet": "Eurogamer.net",
-     "group": "media",
-     "weight": 50,
-     "alert": true,
-     "title": "Should you shoot Mattia in GTA 6?",
-     "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBuUHRTeFVBRHRWVGpMczJWRHg4YWJUYVVlYzVkeFh6UGV6RmdmWlVqUVpac2MtbHZ1d0lPNEJtSzRBcnQ5WmFrZjhXcDZSNzl4Tl9HQU5aaw?oc=5",
-     "ts": "2026-12-14T14:08:10Z",
      "summary": ""
     }
    ],
@@ -83988,250 +84103,15 @@
    "level": "PROBABLE",
    "alerted": "",
    "status": "new"
-  },
-  {
-   "id": "64d630098d41",
-   "title": "GTA 6 gave Steam a weaker November than the previous year for the first time ever and 83% of new Steam games failed to crack 10 concurrent players, but it's still on track for a record-breaking 2026",
-   "first_seen": "2026-12-06T19:50:43Z",
-   "updated": "2026-12-07T17:20:48Z",
-   "items": [
-    {
-     "id": "64d630098d41",
-     "src": "gnews_en",
-     "src_name": "Google News EN",
-     "outlet": "PC Gamer",
-     "group": "media",
-     "weight": 65,
-     "alert": true,
-     "title": "GTA 6 gave Steam a weaker November than the previous year for the first time ever and 83% of new Steam games failed to crack 10 concurrent players, but it's still on track for a record-breaking 2026",
-     "url": "https://news.google.com/rss/articles/CBMi6wJBVV95cUxQRXhpSENlUkFscjd3NHUzdlAzcFBWaFRIV3JKVXQ3cmJ3NzF2SXBxZUEwMF9yRFIxTXFPRDgwckV3WTFOZ0Q1ZXN5dnh4U0hFTnVqNC1rU05JbDEtOW1DaUExZUVPY29HRHY5bzBWMzJnZ3NEanBNdkV3bEl3VmlnQXpEcFdUUnRwVFpJQ09Ea3V3M3ZrU045OGtETTN0OEswTDlPRVRwLWo4emNPdUhBN0J5QVUxeFhjaEh0ZzNCX0dkeXdDdmMzWURVdy1yYV9RVUNsWVNyWUhrM3h4RlBvbW92cEgwX3NuNlF2dVZpNkhnMEhBUXhqUXltNlp3TmRTOUJNbmNEMDQ5UklURjlvcnM4OWZNSEJ4Q3N2NTNtdVVRenctcEF5cGFUMlVXRkgxdzlrRXNzaEdwOGxjLU1oLXhGdjlpXzhGa0w5U2pDYkw0TVY4a3Rod0lDLTVxaE5KZDYzWm03ZlZxU1E?oc=5",
-     "ts": "2026-12-06T19:39:10Z",
-     "summary": ""
-    },
-    {
-     "id": "9be549738ef0",
-     "src": "gnews_en",
-     "src_name": "Google News EN",
-     "outlet": "Martin Cid Magazine",
-     "group": "media",
-     "weight": 50,
-     "alert": true,
-     "title": "GTA 6 Handed Steam Its First Weaker November, and the Money Is Only Delayed",
-     "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQc2NGdTdqZ3BNdUtaMGkzcXUyLVo3U1Y5OXRxdXNZNXBGQWllOXJ2WXZQLXZTaXdlUDJDM0M3T2pTLXZPSXpKRjJ4d2x4OHpTcFdTaXVUVm9Oc1ZpVndYNUZKcEd5UkVlVk8zOXR1ZzRmc2djN05LTnFiZ1FSODdrYnRBZEdsdw?oc=5",
-     "ts": "2026-12-07T09:42:23Z",
-     "summary": ""
-    }
-   ],
-   "tags": [
-    "ПК",
-    "дата/перенос"
-   ],
-   "score": 88,
-   "level": "PROBABLE",
-   "alerted": "yellow",
-   "status": "new",
-   "ai": {
-    "title_ru": "GTA 6 тянет Steam вверх: ноябрь слабее, но 2026 бьёт рекорды",
-    "summary": "По данным PC Gamer, ноябрь 2026 стал для Steam слабее прошлогоднего впервые, а 83% новых игр не набрали и 10 одновременных игроков. При этом платформа идёт к рекордному 2026 году во многом благодаря ожиданиям GTA 6.",
-    "idea": "Сравним ноябрь 2026 с прошлым годом и покажем, как GTA 6 тянет Steam к рекордам — коротко и с графиками. Зрителю важно понять, почему платформа растёт, хотя ноябрь просел.",
-    "hook": "Ноябрь в Steam слабее прошлого года, но 2026 бьёт рекорды — из-за GTA 6.",
-    "stars": 4,
-    "scale": 5,
-    "model": "GigaChat-3-Ultra",
-    "at": "2026-12-06T19:50:46Z"
-   },
-   "msg_id": 3100
-  },
-  {
-   "id": "53800d4ffc90",
-   "title": "Большинство игроков не доиграли сюжет GTA VI",
-   "first_seen": "2026-12-07T17:20:48Z",
-   "updated": "2026-12-07T17:20:48Z",
-   "items": [
-    {
-     "id": "53800d4ffc90",
-     "src": "gnews_ru",
-     "src_name": "Google News RU",
-     "outlet": "INFOX.ru",
-     "group": "media_ru",
-     "weight": 40,
-     "alert": true,
-     "title": "Большинство игроков не доиграли сюжет GTA VI",
-     "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPQ0ExNWVQOXktMDBJRnhTNG5Ud0djUzNQc1lDOVdReVAyeEVHclJsS2Z3cEdvWXJPSm1XbmhnWXVmNVI0RmpoYnpsbTlfUkRpRGJYWWNXRmNlS2xsSUY4M2NKSkt5VGpnRlg4YkVKQlpnMG83U2JVN1FnTE5MbWRBczdTVnptdlHSAYwBQVVfeXFMTTRuSGJTblBsWlA0VTkxRW9aUUJKMnZHSmxYcTB1NnFfSWlDWnBfVm1PQ3BJSkp1UjhmRFRKbUVwQjFjUDFvazNkX2FmR2w5QndmMDdQOUpwdEZXT1IzVUdVU3lRcEpxTmhwU0w5QjRfQkd0U3BVNWJuNHUwb1lobFdxUG1BV2hYZFNtZUE?oc=5",
-     "ts": "2026-12-07T09:56:05Z",
-     "summary": ""
-    }
-   ],
-   "tags": [],
-   "score": 40,
-   "level": "PROBABLE",
-   "alerted": "",
-   "status": "new"
-  },
-  {
-   "id": "b0e0cef74a98",
-   "title": "Jason and Lucia's improvised night-long robbery spree across Vice City was the best date I've had in GTA 6 so far",
-   "first_seen": "2026-12-07T17:20:48Z",
-   "updated": "2026-12-07T17:20:48Z",
-   "items": [
-    {
-     "id": "b0e0cef74a98",
-     "src": "gnews_en",
-     "src_name": "Google News EN",
-     "outlet": "GamesRadar+",
-     "group": "media",
-     "weight": 50,
-     "alert": true,
-     "title": "Jason and Lucia's improvised night-long robbery spree across Vice City was the best date I've had in GTA 6 so far",
-     "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxPeGJkRjFSTUJJTGpLc1BYbXd6c0pPbEFyYmJjVGVOd2JmdzlLWlZGRFdrVFZ3NVI0UjZsaGwwZ2hhQk5MWEYyTDFLT3JteTZaa2VqLVZXOGRqSUFXTzJKY0gyLVlmV3ZKSU43eTJpZEdvSzNoSVhFQ2lieGdkY2FoWjV1ZHpURFdqQktIeW9XN3JYeUlvZ01qMTQwLVcyTjdNdHdfeTNpUFJmaWhxU2tabXZnSUZ6djRLblY5SXMxRUVPVkRpQk96dzdvUnV6d09HR2VZV2xIbFZlQ3FXb2RPR19hOFhJTkJ6clpkZ1NmYWxES2Jo?oc=5",
-     "ts": "2026-12-07T15:00:00Z",
-     "summary": ""
-    }
-   ],
-   "tags": [],
-   "score": 50,
-   "level": "PROBABLE",
-   "alerted": "",
-   "status": "new"
-  },
-  {
-   "id": "16f5e8acae95",
-   "title": "Grand Theft Auto VI Dodo, Rise: Taylor Felt Discusses Her Song SECRET and More - Interview",
-   "first_seen": "2026-12-07T17:20:48Z",
-   "updated": "2026-12-07T17:20:48Z",
-   "items": [
-    {
-     "id": "16f5e8acae95",
-     "src": "gnews_en",
-     "src_name": "Google News EN",
-     "outlet": "Netto's Game Room",
-     "group": "media",
-     "weight": 50,
-     "alert": true,
-     "title": "Grand Theft Auto VI Dodo, Rise: Taylor Felt Discusses Her Song SECRET and More - Interview",
-     "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQWlMtb0NDR0lVcDBodjNOV29JR0VDWXowZkl3MXByMUhBZzR0dUc5SVRfRjVXSGlzTVZWejV3SEZNQXVoM2lMdXlReHJaS0lfbUlGX1hhRGgwV2ZCYkFtdEZ5MzhRUmNQdVFqVTZlMkpQU25IWV81VXQwcDg3VGhsRGpybU0zajA?oc=5",
-     "ts": "2026-12-07T17:09:00Z",
-     "summary": ""
-    }
-   ],
-   "tags": [],
-   "score": 50,
-   "level": "PROBABLE",
-   "alerted": "",
-   "status": "new"
-  },
-  {
-   "id": "004b3cc46ec2",
-   "title": "Hit the Streets in Style with This New ‘GTA VI’ Merch",
-   "first_seen": "2026-12-07T17:20:48Z",
-   "updated": "2026-12-07T17:20:48Z",
-   "items": [
-    {
-     "id": "004b3cc46ec2",
-     "src": "gnews_en",
-     "src_name": "Google News EN",
-     "outlet": "The Pop Insider",
-     "group": "media",
-     "weight": 50,
-     "alert": true,
-     "title": "Hit the Streets in Style with This New ‘GTA VI’ Merch",
-     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5GelVsYnNkWU91RlZFMlJ6dWY5LU1ObFdaVFBOWDBtNXNDclFnalJ0bFZBOGFvcGlDOG9QdVp5Y3RPYi13S2N5VXJaVjRlZ1B0WWlCTnJHODhQTnRONi1BamxJZjF6S21xX01fM0t3?oc=5",
-     "ts": "2026-12-07T17:09:01Z",
-     "summary": ""
-    }
-   ],
-   "tags": [],
-   "score": 50,
-   "level": "PROBABLE",
-   "alerted": "",
-   "status": "new"
-  },
-  {
-   "id": "7c5c86d7c9ac",
-   "title": "GTA 6 Nile monitor location: Where to find Nile monitors explained",
-   "first_seen": "2026-12-07T17:20:48Z",
-   "updated": "2026-12-07T17:20:48Z",
-   "items": [
-    {
-     "id": "7c5c86d7c9ac",
-     "src": "gnews_en",
-     "src_name": "Google News EN",
-     "outlet": "Radio Times",
-     "group": "media",
-     "weight": 50,
-     "alert": true,
-     "title": "GTA 6 Nile monitor location: Where to find Nile monitors explained",
-     "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBuRXJScmRlVGVPdDdCd20xazNiZFlMNU9Ydk9FbjVuX1VmUzZNV0NwOXR3c0k5V3JQbEl3VWV3WnRTYVo3MXJBdXdZTTkzb0ZTd0hkbWlfVG9IVnNxY3laOUhGaGI1QnZQd3FIOWFIMnVGVVIwSFIwZG4wWGtYdw?oc=5",
-     "ts": "2026-12-07T17:13:27Z",
-     "summary": ""
-    }
-   ],
-   "tags": [],
-   "score": 50,
-   "level": "PROBABLE",
-   "alerted": "",
-   "status": "new"
-  },
-  {
-   "id": "801e86f9ba09",
-   "title": "GTA 6 Kaleidoscope FM: All 18 Cover Songs and the Famous Originals Behind Them",
-   "first_seen": "2026-12-07T17:20:48Z",
-   "updated": "2026-12-07T17:20:48Z",
-   "items": [
-    {
-     "id": "801e86f9ba09",
-     "src": "gnews_en",
-     "src_name": "Google News EN",
-     "outlet": "RouteNote",
-     "group": "media",
-     "weight": 50,
-     "alert": true,
-     "title": "GTA 6 Kaleidoscope FM: All 18 Cover Songs and the Famous Originals Behind Them",
-     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNNmNyMVgyWlotdWZrcVdUWGp3bjhfaGJOcF84ZEFacWU5ckVzVXNwV2pmZ0ppN2Zkalh6MFFyUlNEVXVtemItVjY2bGxRS3B6ZU9PY1hBZTl3dVppTFBZdTJSOS0zclFJYmdLYl8tYWVYc3dYUlpiTnlLSDYtT1pwbzN3MHNWU3RRN1hyeVI1aFU4OE1BV0ZFamdnOURqV1JmRVFfaENGMk5oZw?oc=5",
-     "ts": "2026-12-07T17:16:00Z",
-     "summary": ""
-    }
-   ],
-   "tags": [],
-   "score": 50,
-   "level": "PROBABLE",
-   "alerted": "",
-   "status": "new"
-  },
-  {
-   "id": "46eca2bb253c",
-   "title": "GTABase — настоящая энциклопедия GTA VI: карты, миссии, транспорт и чит-коды",
-   "first_seen": "2026-12-07T17:20:48Z",
-   "updated": "2026-12-07T17:20:48Z",
-   "items": [
-    {
-     "id": "46eca2bb253c",
-     "src": "tg_gtavistar",
-     "src_name": "TG @GTAVIStar",
-     "outlet": "",
-     "group": "telegram_ru",
-     "weight": 45,
-     "alert": true,
-     "title": "GTABase — настоящая энциклопедия GTA VI: карты, миссии, транспорт и чит-коды",
-     "url": "https://t.me/GTAVIStar/1144",
-     "ts": "2026-12-07T17:19:32Z",
-     "summary": "GTABase — настоящая энциклопедия GTA VI: карты, миссии, транспорт и чит-коды • На GTABase собрали масштабную базу данных по GTA VI, которая пригодится практически каждому игроку. Там есть интерактивная карта с полезными точками, подробные прохождения сюжетных и дополнительных заданий. • Также можно изучить характеристики всех автомобилей, мотоциклов и других видов транспорта, ознакомиться с каталогом оружия и снаряжения, а ещё посмотреть информацию о героях, жилье и животных. 🔗 Перейти к базе знаний 6️⃣ GTA VI News 💝 💬 Наш чатик"
-    }
-   ],
-   "tags": [],
-   "score": 45,
-   "level": "PROBABLE",
-   "alerted": "",
-   "status": "new"
   }
  ],
  "meta": {
   "started": "2026-10-14T06:27:48Z",
-  "last_run": "2026-12-14T17:10:57Z",
+  "last_run": "2026-12-14T17:20:50Z",
   "last_log": [
    "rockstar_site: 0/3",
-   "gnews_en: 96/100",
-   "gnews_ru: 96/100",
+   "gnews_en: 98/100",
+   "gnews_ru: 97/100",
    "gamesbeat: 0/10",
    "vgc: 6/10",
    "insider_gaming: 2/10",
