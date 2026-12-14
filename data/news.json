@@ -1,6 +1,32 @@
 {
  "stories": [
   {
+   "id": "fd7af850af7b",
+   "title": "Epic Games COO says generative AI could have made GTA 6 map in months",
+   "first_seen": "2026-12-14T23:01:14Z",
+   "updated": "2026-12-14T23:01:14Z",
+   "items": [
+    {
+     "id": "fd7af850af7b",
+     "src": "gnews_en",
+     "src_name": "Google News EN",
+     "outlet": "Notebookcheck",
+     "group": "media",
+     "weight": 50,
+     "alert": true,
+     "title": "Epic Games COO says generative AI could have made GTA 6 map in months",
+     "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQZmQxTjVNYVl5QWZ0U0NlWEJCeFpKcWU2RDJEU0hWaTFJSVYycXhEeXZjNUlUSUgtMmh2UC1ZUU9tMzdNSDZQSDRIVGZuYTM1TWcyZ09zZ1hJbjV5aXZYY1hDRldSdzN6Uk9QNTZRSjJDVXVQaDVkeGlnYWhJSWVKV1FZS2NKeU9lMTFudUhGc0s5NjVhMnB4bUtIQ0RvZzlXWEo2alNPYm1UVzdDajI0aGVfMVU?oc=5",
+     "ts": "2026-12-14T22:47:00Z",
+     "summary": ""
+    }
+   ],
+   "tags": [],
+   "score": 50,
+   "level": "PROBABLE",
+   "alerted": "",
+   "status": "new"
+  },
+  {
    "id": "2c8d81ae53ba",
    "title": "GTA VI Players Got Banned on Xbox Because of an Achievement",
    "first_seen": "2026-12-14T06:01:10Z",
@@ -83539,11 +83565,11 @@
  ],
  "meta": {
   "started": "2026-10-14T06:27:48Z",
-  "last_run": "2026-12-14T22:50:47Z",
+  "last_run": "2026-12-14T23:01:14Z",
   "last_log": [
-   "rockstar_site: 0/6",
-   "gnews_en: 96/100",
-   "gnews_ru: 94/100",
+   "rockstar_site: 0/5",
+   "gnews_en: 94/100",
+   "⚠️ gnews_ru: HTTP Error 429: Too Many Requests",
    "gamesbeat: 0/10",
    "vgc: 5/10",
    "insider_gaming: 0/10",
