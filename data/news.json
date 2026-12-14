@@ -83254,41 +83254,15 @@
    "level": "PROBABLE",
    "alerted": "",
    "status": "new"
-  },
-  {
-   "id": "19f360f1d489",
-   "title": "GTA 6 Has Snow in Its Files, Tire Tracks and All",
-   "first_seen": "2026-12-07T00:01:08Z",
-   "updated": "2026-12-07T00:01:08Z",
-   "items": [
-    {
-     "id": "19f360f1d489",
-     "src": "gtaboom",
-     "src_name": "GTA Boom",
-     "outlet": "",
-     "group": "fansite",
-     "weight": 45,
-     "alert": true,
-     "title": "GTA 6 Has Snow in Its Files, Tire Tracks and All",
-     "url": "https://www.gtaboom.com/gta-6-has-snow-in-its-files-tire-tracks-and-all-c2de",
-     "ts": "2026-12-06T23:58:18Z",
-     "summary": "A modder says he got unused snow working in Grand Theft Auto VI by swapping out the sand deformation effects, though it didn’t render properly."
-    }
-   ],
-   "tags": [],
-   "score": 45,
-   "level": "PROBABLE",
-   "alerted": "",
-   "status": "new"
   }
  ],
  "meta": {
   "started": "2026-10-14T06:27:48Z",
-  "last_run": "2026-12-13T23:50:47Z",
+  "last_run": "2026-12-14T00:01:15Z",
   "last_log": [
-   "rockstar_site: 0/3",
-   "gnews_en: 97/100",
-   "gnews_ru: 80/100",
+   "rockstar_site: 0/4",
+   "gnews_en: 98/100",
+   "⚠️ gnews_ru: HTTP Error 429: Too Many Requests",
    "gamesbeat: 0/10",
    "vgc: 1/10",
    "insider_gaming: 1/10",
