@@ -1,6 +1,32 @@
 {
  "stories": [
   {
+   "id": "c44c504c8e26",
+   "title": "All PEDAL POWER Vehicle Locations GTA 6",
+   "first_seen": "2026-12-14T14:50:51Z",
+   "updated": "2026-12-14T14:50:51Z",
+   "items": [
+    {
+     "id": "c44c504c8e26",
+     "src": "gnews_en",
+     "src_name": "Google News EN",
+     "outlet": "YouTube",
+     "group": "media",
+     "weight": 50,
+     "alert": true,
+     "title": "All PEDAL POWER Vehicle Locations GTA 6",
+     "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE9icEZ4MFJYSWMtcmJ1SW9NeGhaUzRtTlNhMmVrQzA1enBpQURVZHZDa09zZzhMN256TnNMZ0tEZHU2QQ?oc=5",
+     "ts": "2026-12-14T11:00:23Z",
+     "summary": ""
+    }
+   ],
+   "tags": [],
+   "score": 50,
+   "level": "PROBABLE",
+   "alerted": "",
+   "status": "new"
+  },
+  {
    "id": "79f28d420775",
    "title": "Игроков GTA VI начали банить в Xbox за получение сюжетного достижения",
    "first_seen": "2026-12-13T17:40:47Z",
@@ -83834,41 +83860,15 @@
     "at": "2026-12-07T15:01:23Z"
    },
    "msg_id": 3122
-  },
-  {
-   "id": "781c62201d9c",
-   "title": "GTA 6 Pegassi Toros location",
-   "first_seen": "2026-12-07T14:50:49Z",
-   "updated": "2026-12-07T14:50:49Z",
-   "items": [
-    {
-     "id": "781c62201d9c",
-     "src": "gnews_en",
-     "src_name": "Google News EN",
-     "outlet": "Eurogamer.net",
-     "group": "media",
-     "weight": 50,
-     "alert": true,
-     "title": "GTA 6 Pegassi Toros location",
-     "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9mNHprZDRkWjNjRXREZW44UjRnbDAxU3VBcFJObThRbTVzazA1WWpUbG0yOHpUVUg5OUNxWUVWQ0RpRkh3WFZVQ21xak1LWTJGRmkzWDBST2w3T1hwRDNIdl9nUEw?oc=5",
-     "ts": "2026-12-07T12:52:20Z",
-     "summary": ""
-    }
-   ],
-   "tags": [],
-   "score": 50,
-   "level": "PROBABLE",
-   "alerted": "",
-   "status": "new"
   }
  ],
  "meta": {
   "started": "2026-10-14T06:27:48Z",
-  "last_run": "2026-12-14T14:40:55Z",
+  "last_run": "2026-12-14T14:50:51Z",
   "last_log": [
    "rockstar_site: 0/2",
-   "gnews_en: 97/100",
-   "gnews_ru: 94/100",
+   "gnews_en: 95/100",
+   "gnews_ru: 93/100",
    "gamesbeat: 0/10",
    "vgc: 6/10",
    "insider_gaming: 2/10",
