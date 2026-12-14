@@ -83866,41 +83866,15 @@
    "level": "PROBABLE",
    "alerted": "",
    "status": "new"
-  },
-  {
-   "id": "252660162f45",
-   "title": "GTA 6: стоит ли убивать Энди — выбор и последствия",
-   "first_seen": "2026-12-07T21:01:19Z",
-   "updated": "2026-12-07T21:01:19Z",
-   "items": [
-    {
-     "id": "252660162f45",
-     "src": "gnews_ru",
-     "src_name": "Google News RU",
-     "outlet": "games.gg",
-     "group": "media_ru",
-     "weight": 40,
-     "alert": true,
-     "title": "GTA 6: стоит ли убивать Энди — выбор и последствия",
-     "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxNVUNBazY1NS1CSk4za1R6TF9KdktzWVhnTGMycHdZcjB4WjRPREo4VWMzczNISlAyRmowekNtUjdleGh3UWJOb0JsQXdZOC1hQ3drQVhVYlllZWNUQ0E2ZVZhcDJsRVRaUlFSN185UG9XLUJDQzhrWW5VQ1JzdjhqS0NPRlBLdm5HSTMzRTBzLTgyY0owa0Job2hmTDNxbExJSjJZZWhZQjUwT25rbW9vaEFVVGQ4N1IzTGZodHVOVFNpTHAwVHB6bG9RRE9wZ0tBLUlxQ05hVHRMdXVXaXdvdGp1M1lZb2luMzV3Q0FSYndKbS1YamdHNw?oc=5",
-     "ts": "2026-12-07T20:37:15Z",
-     "summary": ""
-    }
-   ],
-   "tags": [],
-   "score": 40,
-   "level": "PROBABLE",
-   "alerted": "",
-   "status": "new"
   }
  ],
  "meta": {
   "started": "2026-10-14T06:27:48Z",
-  "last_run": "2026-12-14T20:50:58Z",
+  "last_run": "2026-12-14T21:01:19Z",
   "last_log": [
    "rockstar_site: 0/4",
-   "gnews_en: 95/100",
-   "gnews_ru: 95/100",
+   "⚠️ gnews_en: HTTP Error 429: Too Many Requests",
+   "gnews_ru: 96/100",
    "gamesbeat: 0/10",
    "vgc: 5/10",
    "insider_gaming: 0/10",
