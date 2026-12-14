@@ -1,6 +1,82 @@
 {
  "stories": [
   {
+   "id": "2c8d81ae53ba",
+   "title": "GTA 6 has an achievement so profane that Xbox's auto-mod accidentally banned players for it",
+   "first_seen": "2026-12-14T06:01:10Z",
+   "updated": "2026-12-14T07:50:54Z",
+   "items": [
+    {
+     "id": "2c8d81ae53ba",
+     "src": "gnews_en",
+     "src_name": "Google News EN",
+     "outlet": "XDA",
+     "group": "media",
+     "weight": 50,
+     "alert": true,
+     "title": "GTA 6 has an achievement so profane that Xbox's auto-mod accidentally banned players for it",
+     "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE42RzZ0c3FzbW5TdWVrZF8zZlpvbGg3VmJ5Rl9Pa2FLQWp2QUMtd0FSTFIwU2ZyZHJPY3FRd19ER0I3c1E5NXcyTmhvR2FfWTNOeUw1N05vdkJiOWtDQ3ZUZTh5SQ?oc=5",
+     "ts": "2026-12-14T05:58:06Z",
+     "summary": ""
+    },
+    {
+     "id": "babba159b829",
+     "src": "gnews_en",
+     "src_name": "Google News EN",
+     "outlet": "VideoCardz.com",
+     "group": "media",
+     "weight": 50,
+     "alert": true,
+     "title": "Xbox admits it banned GTA VI players for earning an achievement with profanity",
+     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPcWdteFU0bG1GSWc2MUtkVzdERUVoMnFNZjhUYmszVDIwYVY4OG5XejVKVGdoTzR1Rm9WQUh0S01VSzdUWEUzSmZGRzNTZ1NmWS01R0V1SFRrVXhHSWhHakxEX0ozQ1dXdFdReEpHZEt0SWx1MmNRMy16SGY5Z24xNlYzME1LRXdZTWhYQUx0MGNXdE04YTlGMVFlRVprb1hyV3lnTTNWWUdlQQ?oc=5",
+     "ts": "2026-12-14T07:49:22Z",
+     "summary": ""
+    }
+   ],
+   "tags": [],
+   "score": 58,
+   "level": "PROBABLE",
+   "alerted": "yellow",
+   "status": "new",
+   "ai": {
+    "title_ru": "❗️Достижение GTA 6 с матом: Xbox банил игроков",
+    "summary": "По данным XDA и VideoCardz, Xbox признал, что автоматически банил игроков за получение достижения с нецензурной лексикой в GTA 6. Разработчики и Xbox уже в курсе ситуации.",
+    "idea": "Короткий ролик с экраном блокировки Xbox и подписью «бан за ачивку». Объясняем, что достижение с матом сработало как триггер авто-модерации.",
+    "hook": "Получил ачивку в GTA 6 — и Xbox дал бан. Вот что случилось.",
+    "stars": 4,
+    "scale": 5,
+    "model": "GigaChat-3-Ultra",
+    "at": "2026-12-14T07:50:58Z"
+   },
+   "msg_id": 3516
+  },
+  {
+   "id": "b7a5a4c0033b",
+   "title": "Стоит ли платить Эдди Акосте и как безопасно сбежать с крыши в GTA 6 - вложение в крипту",
+   "first_seen": "2026-12-14T07:50:54Z",
+   "updated": "2026-12-14T07:50:54Z",
+   "items": [
+    {
+     "id": "b7a5a4c0033b",
+     "src": "gnews_ru",
+     "src_name": "Google News RU",
+     "outlet": "PlayGround.ru",
+     "group": "media_ru",
+     "weight": 40,
+     "alert": true,
+     "title": "Стоит ли платить Эдди Акосте и как безопасно сбежать с крыши в GTA 6 - вложение в крипту",
+     "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOWkpGMlNXVzI2WVZDSWZrZ0FJUnZRWFRpTkRzaVRIT1k2ZlNEQ2tFSXdHU2tqUzJRUnQ0aUxsb3B2aHRITWlCZUFPWG5Ra2pvRUswNTdoSFFablF3QUU5Z1hGSFp2TTQ4OEJON3lWQjFZTy11UGJMdmJyWHJsVGJILWJxcGhRVDFfbnQ2Vk9tMWF2U2JZV0EzV2VQQXpVS3ctZ3JmU2pZVG1WekNzdTZRekZQVldhRUEyTzVmM0V3QVB5RHBreGEySGd4RkcwUQ?oc=5",
+     "ts": "2026-12-14T07:31:48Z",
+     "summary": ""
+    }
+   ],
+   "tags": [],
+   "score": 40,
+   "level": "PROBABLE",
+   "alerted": "",
+   "status": "new"
+  },
+  {
    "id": "550bc1c3a60b",
    "title": "Microsoft Issues Statement After AI Moderation Incorrectly Banned Xbox Users for Unlocking Profanity-Riddled GTA 6 Achievement",
    "first_seen": "2026-12-14T07:40:43Z",
@@ -791,32 +867,6 @@
    "score": 55,
    "level": "PROBABLE",
    "alerted": "dup",
-   "status": "new"
-  },
-  {
-   "id": "2c8d81ae53ba",
-   "title": "GTA 6 has an achievement so profane that Xbox's auto-mod accidentally banned players for it",
-   "first_seen": "2026-12-14T06:01:10Z",
-   "updated": "2026-12-14T06:01:10Z",
-   "items": [
-    {
-     "id": "2c8d81ae53ba",
-     "src": "gnews_en",
-     "src_name": "Google News EN",
-     "outlet": "XDA",
-     "group": "media",
-     "weight": 50,
-     "alert": true,
-     "title": "GTA 6 has an achievement so profane that Xbox's auto-mod accidentally banned players for it",
-     "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE42RzZ0c3FzbW5TdWVrZF8zZlpvbGg3VmJ5Rl9Pa2FLQWp2QUMtd0FSTFIwU2ZyZHJPY3FRd19ER0I3c1E5NXcyTmhvR2FfWTNOeUw1N05vdkJiOWtDQ3ZUZTh5SQ?oc=5",
-     "ts": "2026-12-14T05:58:06Z",
-     "summary": ""
-    }
-   ],
-   "tags": [],
-   "score": 50,
-   "level": "PROBABLE",
-   "alerted": "",
    "status": "new"
   },
   {
@@ -83215,119 +83265,15 @@
    "level": "PROBABLE",
    "alerted": "",
    "status": "new"
-  },
-  {
-   "id": "af8ca5cbda69",
-   "title": "Купил GTA 6, начал стримить и полез разбираться, что нейросети реально делают с видео",
-   "first_seen": "2026-12-07T07:50:47Z",
-   "updated": "2026-12-07T07:50:47Z",
-   "items": [
-    {
-     "id": "af8ca5cbda69",
-     "src": "gnews_ru",
-     "src_name": "Google News RU",
-     "outlet": "Хабр",
-     "group": "media_ru",
-     "weight": 40,
-     "alert": true,
-     "title": "Купил GTA 6, начал стримить и полез разбираться, что нейросети реально делают с видео",
-     "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9MbVM3Q0hQaURHQ2JmYkNEalI1QjM5MElmMmhWSU9ETzdwZzNSbERBa1B0dnlFc3ZRU0pzWU5BT3d4ZW1JVF9XYVJ3Y0M5Z9IBWEFVX3lxTE1uTXBkUHZOVU00MnBRbm9tVE82YW1rbzFkekpheGZZV0NTY0hxdmQ2S0ZId3p4NWN6YTZsQnBMcHB1cndQNTRnWjZCWVNETE9mdnVvaEtKSUg?oc=5",
-     "ts": "2026-12-07T07:29:03Z",
-     "summary": ""
-    }
-   ],
-   "tags": [],
-   "score": 40,
-   "level": "PROBABLE",
-   "alerted": "",
-   "status": "new"
-  },
-  {
-   "id": "69b4c5654a49",
-   "title": "В GTA 6 нашли целый город, спрятанный внутри мини-игры",
-   "first_seen": "2026-12-07T07:50:47Z",
-   "updated": "2026-12-07T07:50:47Z",
-   "items": [
-    {
-     "id": "69b4c5654a49",
-     "src": "gnews_ru",
-     "src_name": "Google News RU",
-     "outlet": "CyberMeta",
-     "group": "media_ru",
-     "weight": 40,
-     "alert": true,
-     "title": "В GTA 6 нашли целый город, спрятанный внутри мини-игры",
-     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQdE5CWGZzQzBGd3NfY0lRX3Q1dGdobGQ1OGRxeWxMMGhGS2l3NEp1MjdFaE45dnJCdzNjWHhzT0Yzc2dZdTRJQUZVTkZhOGF1UFJQVlBlV3p0bEhSS1lMQVhpcjVWUVRxT0hHZ0t3d0tLVmRwMEJTc290Tk1NZkt3dUdBMnlSQi14RGFhbTd1bzJOTmpNdU0tT0ZZeE9oUkhiVndOdw?oc=5",
-     "ts": "2026-12-07T07:42:46Z",
-     "summary": ""
-    }
-   ],
-   "tags": [],
-   "score": 40,
-   "level": "PROBABLE",
-   "alerted": "",
-   "status": "new"
-  },
-  {
-   "id": "4390143a65fc",
-   "title": "Rockstar объяснила, зачем в GTA 6 так много отношений Джейсона и Лусии",
-   "first_seen": "2026-12-07T07:50:47Z",
-   "updated": "2026-12-07T07:50:47Z",
-   "items": [
-    {
-     "id": "4390143a65fc",
-     "src": "gnews_ru",
-     "src_name": "Google News RU",
-     "outlet": "CyberMeta",
-     "group": "media_ru",
-     "weight": 40,
-     "alert": true,
-     "title": "Rockstar объяснила, зачем в GTA 6 так много отношений Джейсона и Лусии",
-     "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPNHhYVEtKcWRJTGh6dXR3N1RZNDlaOWE3c2FWcGJCTDdVV1lsclA4OVM1ZEt0U0JMWVBhVTdwMnhDcHktUEpiVWNTQktUeGlZYjg4QzFmRmludE0zYWc1a3NGeWh3SlJNMm5NdUp0NFB5YTk2TXJ4dDljTndfWGpmWVI1ODdVYkpfbGE2LWxMeXRyZVRGZDkwUTlUc0xYMnl2UzRZYXMzbVpscHh5N3Y2LVdjMkE4RXo1S0U4?oc=5",
-     "ts": "2026-12-07T07:43:41Z",
-     "summary": ""
-    }
-   ],
-   "tags": [],
-   "score": 40,
-   "level": "PROBABLE",
-   "alerted": "",
-   "status": "new"
-  },
-  {
-   "id": "1ec7eeecb416",
-   "title": "Rockstar Games передала диск с GTA VI и документами Национальной библиотеке Франции",
-   "first_seen": "2026-12-07T07:50:47Z",
-   "updated": "2026-12-07T07:50:47Z",
-   "items": [
-    {
-     "id": "1ec7eeecb416",
-     "src": "gnews_ru",
-     "src_name": "Google News RU",
-     "outlet": "Techora.ru",
-     "group": "media_ru",
-     "weight": 40,
-     "alert": true,
-     "title": "Rockstar Games передала диск с GTA VI и документами Национальной библиотеке Франции",
-     "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9tYVdyYTh3QVZpM09SOEpHckNDRExILWFud0t2TUVodVpBSUwwNUFxY3E5RHdaX19udDFfd0dGdHVpaEp5MHpXTHBMaHIxSVQxSy1wSWNKUS1WZXJBNDJHUUFPRFoxQlRaa0ZzMHBhaGJVTk41NUgxWA?oc=5",
-     "ts": "2026-12-07T07:44:27Z",
-     "summary": ""
-    }
-   ],
-   "tags": [],
-   "score": 40,
-   "level": "PROBABLE",
-   "alerted": "",
-   "status": "new"
   }
  ],
  "meta": {
   "started": "2026-10-14T06:27:48Z",
-  "last_run": "2026-12-14T07:40:50Z",
+  "last_run": "2026-12-14T07:50:58Z",
   "last_log": [
-   "rockstar_site: 0/7",
+   "rockstar_site: 0/6",
    "gnews_en: 97/100",
-   "gnews_ru: 76/98",
+   "gnews_ru: 75/97",
    "gamesbeat: 0/10",
    "vgc: 5/10",
    "insider_gaming: 1/10",
@@ -83338,7 +83284,7 @@
    "gtaboom: 21/30",
    "⚠️ reddit: HTTP Error 404: Not Found",
    "tg_gtavistar: 9/16",
-   "tg_gta6deluxe: 9/11",
+   "tg_gta6deluxe: 8/11",
    "tg_gta6_m: 1/1",
    "tg_gta6newsdaily: 0/17"
   ],
