@@ -1,6 +1,95 @@
 {
  "stories": [
   {
+   "id": "f14554eafdac",
+   "title": "Fake GTA VI downloads on GitHub spread three malware strains",
+   "first_seen": "2026-12-14T03:40:46Z",
+   "updated": "2026-12-14T05:31:03Z",
+   "items": [
+    {
+     "id": "f14554eafdac",
+     "src": "gnews_en",
+     "src_name": "Google News EN",
+     "outlet": "SecurityBrief Australia",
+     "group": "media",
+     "weight": 50,
+     "alert": true,
+     "title": "Fake GTA VI downloads on GitHub spread three malware strains",
+     "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPTU9zYjVhUWp5U2RodjQzM0tHc213a09ROThuOVNUSXFOS0p1UHU3WUZGWGF3T1MyMGdaMUFibmY1elNyeGRIX2Jzbm1MY1oxeHhYeThMNWdRamE3VktrS0VVWl9KeFN4RFRta0FESUFwNTdHSUFYd0dpRGt6VEFRSDYyOGx0N3cyb1dpY2tnTGVudEdUN1dHS2ZQRQ?oc=5",
+     "ts": "2026-12-14T03:27:18Z",
+     "summary": ""
+    },
+    {
+     "id": "c9753fd00a37",
+     "src": "gnews_en",
+     "src_name": "Google News EN",
+     "outlet": "IT Brief Australia",
+     "group": "media",
+     "weight": 50,
+     "alert": true,
+     "title": "Fake GTA VI downloads on GitHub spread three malware strains",
+     "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxONXh0TERpbndrLTdza0xZYkhnemliSi1KQXdEQlA4ZkF3aF8zVzAxUGV0TDN3RnVHUnBRbDdnaUNoTjZaMDNONUg3M2t4RlJGRGVuc05WdkR4ZTFjLUFHd3gzd1ZXWW42LTlDMWFVUEdBVE1BbGIwU1dRMHpEampDMmMwZkpIRGE2MVhTN3h6RHpCRnM?oc=5",
+     "ts": "2026-12-14T03:27:18Z",
+     "summary": ""
+    },
+    {
+     "id": "c303bea1ba66",
+     "src": "gnews_en",
+     "src_name": "Google News EN",
+     "outlet": "SecurityBrief New Zealand",
+     "group": "media",
+     "weight": 50,
+     "alert": true,
+     "title": "Fake GTA VI downloads on GitHub spread three malware strains",
+     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNak9EYlNSMy1kSjNDVnlubFFKZENsSjFXTXF0aU1JNWt0bGFpVnU5Vm9pR2Zjc3paeWtaV2NybTVoX2FiWndYdEVKbUp6RHRfM2QwS3ZFRkJNWUoxWF83azF3ZHZJcmtUR2s3RVBEVEhCNVB3MnVYVGZjSHFDQ1JaanNIYk9IM2d5SWJtQ3A1R2syeHhvQmhVQ1pB?oc=5",
+     "ts": "2026-12-14T03:27:18Z",
+     "summary": ""
+    }
+   ],
+   "tags": [],
+   "score": 66,
+   "level": "PROBABLE",
+   "alerted": "yellow",
+   "status": "new",
+   "ai": {
+    "title_ru": "❗️Фейковые GTA 6 на GitHub заражают ПК тремя вирусами",
+    "summary": "По данным SecurityBrief Australia и IT Brief Australia, на GitHub распространяют фейковые загрузки GTA 6 с тремя видами вредоносного ПО. Rockstar это не подтверждала — речь о подделках.",
+    "idea": "Показываем, как выглядит фейковая страница и чем она опасна, плюс даём быстрый чек-лист проверки. Зрителю важно не словить вирус перед релизом.",
+    "hook": "Ищешь GTA 6 на GitHub? Остановись — там три вируса.",
+    "stars": 4,
+    "scale": 5,
+    "model": "GigaChat-3-Ultra",
+    "at": "2026-12-14T04:49:43Z"
+   },
+   "msg_id": 3510
+  },
+  {
+   "id": "1cd80b8289b2",
+   "title": "«Почему я не могу уехать?»: в GTA 6 нашли NPC, который понял, что живёт в видеоигре",
+   "first_seen": "2026-12-14T05:31:03Z",
+   "updated": "2026-12-14T05:31:03Z",
+   "items": [
+    {
+     "id": "1cd80b8289b2",
+     "src": "gnews_ru",
+     "src_name": "Google News RU",
+     "outlet": "VGTimes",
+     "group": "media_ru",
+     "weight": 40,
+     "alert": true,
+     "title": "«Почему я не могу уехать?»: в GTA 6 нашли NPC, который понял, что живёт в видеоигре",
+     "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOVkE2S3VZQUlQSjRENnByQWdzQjUyUHVhWlJmUFhsaXVDY0dGV0U4Q05LTS1PN09aM3NpdFJOSEhOQldUNUFUZ3dOMkpYcTFlUE40TXZiVDdGZWRheG43MFRYVHpkeDBvYm9hY1lQUkxVRTRKM2ZWVVVSUmdKTXpKT2ZTc3NDMHVxM2s5Z1ZJOWFweVV3cEZvRTEtalZRc2VmekhnenUyYw?oc=5",
+     "ts": "2026-12-14T05:26:59Z",
+     "summary": ""
+    }
+   ],
+   "tags": [],
+   "score": 40,
+   "level": "PROBABLE",
+   "alerted": "",
+   "status": "new"
+  },
+  {
    "id": "59f0561fc7dc",
    "title": "GTA VI Soundtrack: Listen to the 51-Track Justice Score",
    "first_seen": "2026-12-14T03:40:46Z",
@@ -166,56 +255,6 @@
    "level": "PROBABLE",
    "alerted": "",
    "status": "new"
-  },
-  {
-   "id": "f14554eafdac",
-   "title": "Fake GTA VI downloads on GitHub spread three malware strains",
-   "first_seen": "2026-12-14T03:40:46Z",
-   "updated": "2026-12-14T04:49:40Z",
-   "items": [
-    {
-     "id": "f14554eafdac",
-     "src": "gnews_en",
-     "src_name": "Google News EN",
-     "outlet": "SecurityBrief Australia",
-     "group": "media",
-     "weight": 50,
-     "alert": true,
-     "title": "Fake GTA VI downloads on GitHub spread three malware strains",
-     "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPTU9zYjVhUWp5U2RodjQzM0tHc213a09ROThuOVNUSXFOS0p1UHU3WUZGWGF3T1MyMGdaMUFibmY1elNyeGRIX2Jzbm1MY1oxeHhYeThMNWdRamE3VktrS0VVWl9KeFN4RFRta0FESUFwNTdHSUFYd0dpRGt6VEFRSDYyOGx0N3cyb1dpY2tnTGVudEdUN1dHS2ZQRQ?oc=5",
-     "ts": "2026-12-14T03:27:18Z",
-     "summary": ""
-    },
-    {
-     "id": "c9753fd00a37",
-     "src": "gnews_en",
-     "src_name": "Google News EN",
-     "outlet": "IT Brief Australia",
-     "group": "media",
-     "weight": 50,
-     "alert": true,
-     "title": "Fake GTA VI downloads on GitHub spread three malware strains",
-     "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxONXh0TERpbndrLTdza0xZYkhnemliSi1KQXdEQlA4ZkF3aF8zVzAxUGV0TDN3RnVHUnBRbDdnaUNoTjZaMDNONUg3M2t4RlJGRGVuc05WdkR4ZTFjLUFHd3gzd1ZXWW42LTlDMWFVUEdBVE1BbGIwU1dRMHpEampDMmMwZkpIRGE2MVhTN3h6RHpCRnM?oc=5",
-     "ts": "2026-12-14T03:27:18Z",
-     "summary": ""
-    }
-   ],
-   "tags": [],
-   "score": 58,
-   "level": "PROBABLE",
-   "alerted": "yellow",
-   "status": "new",
-   "ai": {
-    "title_ru": "❗️Фейковые GTA 6 на GitHub заражают ПК тремя вирусами",
-    "summary": "По данным SecurityBrief Australia и IT Brief Australia, на GitHub распространяют фейковые загрузки GTA 6 с тремя видами вредоносного ПО. Rockstar это не подтверждала — речь о подделках.",
-    "idea": "Показываем, как выглядит фейковая страница и чем она опасна, плюс даём быстрый чек-лист проверки. Зрителю важно не словить вирус перед релизом.",
-    "hook": "Ищешь GTA 6 на GitHub? Остановись — там три вируса.",
-    "stars": 4,
-    "scale": 5,
-    "model": "GigaChat-3-Ultra",
-    "at": "2026-12-14T04:49:43Z"
-   },
-   "msg_id": 3510
   },
   {
    "id": "d689cdb8cba2",
@@ -83389,41 +83428,15 @@
    "level": "PROBABLE",
    "alerted": "",
    "status": "new"
-  },
-  {
-   "id": "b4160c295d23",
-   "title": "GTA 6 Potentially Teases GTA 7’s Location With a Hidden Liberty City Postcard",
-   "first_seen": "2026-12-07T05:30:56Z",
-   "updated": "2026-12-07T05:30:56Z",
-   "items": [
-    {
-     "id": "b4160c295d23",
-     "src": "gnews_en",
-     "src_name": "Google News EN",
-     "outlet": "IMDb",
-     "group": "media",
-     "weight": 50,
-     "alert": true,
-     "title": "GTA 6 Potentially Teases GTA 7’s Location With a Hidden Liberty City Postcard",
-     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5iaTF2dWFCLTR1VDBtQ2tsOGRxaVRGOFF5Y2doZ2ZNZUZuSUlRMmVIaVZocXAxU3o2SGZjTlZrS2x3Y0ZFR1VaeUw4dWp1Zm1MWDVSN18wV29Hd3dBU2hsNQ?oc=5",
-     "ts": "2026-12-07T03:33:29Z",
-     "summary": ""
-    }
-   ],
-   "tags": [],
-   "score": 50,
-   "level": "PROBABLE",
-   "alerted": "",
-   "status": "new"
   }
  ],
  "meta": {
   "started": "2026-10-14T06:27:48Z",
-  "last_run": "2026-12-14T05:20:47Z",
+  "last_run": "2026-12-14T05:31:03Z",
   "last_log": [
    "rockstar_site: 0/5",
-   "gnews_en: 97/100",
-   "gnews_ru: 68/100",
+   "gnews_en: 99/100",
+   "gnews_ru: 77/100",
    "gamesbeat: 0/10",
    "vgc: 5/10",
    "insider_gaming: 1/10",
