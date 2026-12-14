@@ -1,6 +1,43 @@
 {
  "stories": [
   {
+   "id": "483ff4d5c7fd",
+   "title": "Should you kill or spare Halifax in GTA 6?",
+   "first_seen": "2026-12-14T01:20:49Z",
+   "updated": "2026-12-14T01:20:49Z",
+   "items": [
+    {
+     "id": "483ff4d5c7fd",
+     "src": "vgc",
+     "src_name": "VGC",
+     "outlet": "",
+     "group": "media",
+     "weight": 70,
+     "alert": true,
+     "title": "Should you kill or spare Halifax in GTA 6?",
+     "url": "https://www.videogameschronicle.com/guide/should-you-shoot-halifax-in-gta-6-kill-or-spare-him-in-dubious-provenance/",
+     "ts": "2026-12-13T23:00:05Z",
+     "summary": "What happens if you shoot Benjamin Halifax?"
+    }
+   ],
+   "tags": [],
+   "score": 70,
+   "level": "PROBABLE",
+   "alerted": "yellow",
+   "status": "new",
+   "ai": {
+    "title_ru": "❗️Стрелять или пощадить? Что будет с Halifax в GTA 6",
+    "summary": "По данным VGC, в GTA 6 можно убить или пощадить персонажа Бенджамина Халифакса. Издание разбирает, что произойдёт при каждом выборе.",
+    "idea": "Короткий разбор двух исходов: убить или пощадить Халифакса. Зрителю интересно узнать, какой выбор выгоднее и к чему он приведёт.",
+    "hook": "Убить или пощадить Халифакса в GTA 6? Вот что будет.",
+    "stars": 3,
+    "scale": 5,
+    "model": "GigaChat-3-Ultra",
+    "at": "2026-12-14T01:20:52Z"
+   },
+   "msg_id": 3505
+  },
+  {
    "id": "9979516afb2f",
    "title": "В фанатских ПК-портах GTA VI нашли 16 неработающих настроек — иногда «низкие» обеспечивают лучшее качество",
    "first_seen": "2026-12-13T15:30:59Z",
@@ -82908,121 +82945,17 @@
     "at": "2026-12-07T01:31:03Z"
    },
    "msg_id": 3107
-  },
-  {
-   "id": "294b4833fef0",
-   "title": "GTA 6 is two weeks old, but nearly 90% of players haven't reached Chapter 4. Is Rockstar's biggest game too big to finish?",
-   "first_seen": "2026-12-06T12:10:46Z",
-   "updated": "2026-12-07T01:20:45Z",
-   "items": [
-    {
-     "id": "294b4833fef0",
-     "src": "gnews_en",
-     "src_name": "Google News EN",
-     "outlet": "The Economic Times",
-     "group": "media",
-     "weight": 50,
-     "alert": true,
-     "title": "GTA 6 is two weeks old, but nearly 90% of players haven't reached Chapter 4. Is Rockstar's biggest game too big to finish?",
-     "url": "https://news.google.com/rss/articles/CBMipwJBVV95cUxNYm1zeDBhZzdqUkNJa0RwVlNzdnRULUtkNXp0UEpIb0w2S1NLaXJhOFZfekxtc0NlUXhUaDhlSVNmeG8ybFVwUXlEWjNIcDl5ZzNGNmJ2Tng2d3g3ODlNTjRLcXlEZVBwWldNYjNMRlVEOGZFYkdRU0lrbzh5R1FKcFByWXBuYmpfd1NwWVZHVVphT1VfYWJJVGVTc1h4QTY3ZUZwNGs4bjZFTWxMYkU2dWVMNmx5UEV5bXhKZjBXVnRSM2xlTGNsZnlZUHh4dC1zZHZDN25WZjAtSHhyTjBJVld5eFBqUUhfdi1uNmt6ZHBPWFZvTmpPNS1aVl9WTzZNRWZaTzZidnRmNzY0TkRUZm1CeU4yQ0x5WXVuRXcwZFpFazNPdWdZ?oc=5",
-     "ts": "2026-12-06T11:46:53Z",
-     "summary": ""
-    },
-    {
-     "id": "b2a4508509d0",
-     "src": "gnews_en",
-     "src_name": "Google News EN",
-     "outlet": "The Economic Times",
-     "group": "media",
-     "weight": 50,
-     "alert": true,
-     "title": "GTA 6 is two weeks old, but nearly 90% of players haven't reached Chapter 4. Is Rockstar's biggest game to",
-     "url": "https://news.google.com/rss/articles/CBMipwJBVV95cUxNYm1zeDBhZzdqUkNJa0RwVlNzdnRULUtkNXp0UEpIb0w2S1NLaXJhOFZfekxtc0NlUXhUaDhlSVNmeG8ybFVwUXlEWjNIcDl5ZzNGNmJ2Tng2d3g3ODlNTjRLcXlEZVBwWldNYjNMRlVEOGZFYkdRU0lrbzh5R1FKcFByWXBuYmpfd1NwWVZHVVphT1VfYWJJVGVTc1h4QTY3ZUZwNGs4bjZFTWxMYkU2dWVMNmx5UEV5bXhKZjBXVnRSM2xlTGNsZnlZUHh4dC1zZHZDN25WZjAtSHhyTjBJVld5eFBqUUhfdi1uNmt6ZHBPWFZvTmpPNS1aVl9WTzZNRWZaTzZidnRmNzY0TkRUZm1CeU4yQ0x5WXVuRXcwZFpFazNPdWdZ0gGsAkFVX3lxTFBZY2JPQ2xZczhnSTFVZjNoY1ZWb1RMVFpGelhhcjQ1WlhoVHAwYUhaTUFZLWFUQlJxT0pSXzJWLWlmeWdNU0dOYzh4Ui03aHVLMGJqVTY0VndxZVdTc3poSFBrS1JfTjJPRWhUSkpPWmU1NlREc2hacy1FZVpJZU9udGljQk5iZTE5bHFqX29FZW5LcGtBVEtDYnF1SDVWYzNtbHd4N0IxMmJkY2ladVhiYVp4dXF1ZVlYcENwVzZTV0lZOVlhNFYxRGNpUDJ0VE5qaUgwQ2t0cll0WE1TZE93eHV0cUlMczQwMC0xdkp0RG02aDVSZ0xYU2lNT01wNXE4S1R6aWhuTk5oWXJiMkFzRUh4aTRFM1lhZDN5Qks3dkJrNXNBM1RYbWRBWA?oc=5",
-     "ts": "2026-12-06T11:46:53Z",
-     "summary": ""
-    },
-    {
-     "id": "27c6691a9539",
-     "src": "gnews_en",
-     "src_name": "Google News EN",
-     "outlet": "Men's Journal",
-     "group": "media",
-     "weight": 50,
-     "alert": true,
-     "title": "Two Weeks In, Nearly 90% of GTA 6 Players Still Haven’t Reached Chapter 4",
-     "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPTWIyZEt1R1RvNjVXMlVTM3Q5NW9SUzhENUY4WUZ2Tnc0dldrR0lwNzJPMnZSQUxidXNZTlpiSzNGWTcxOERRVHhjRU5IZm5zMDNFNFo1YTdqSG5aRjUwenRQT1NyWURJTG9KRHZoWklYNUZVeXZIcnZHS1l6SVhPbFpneV9FOFB0VkdvZ0taNm10NXo2VDZqSWNnS2taNzZKdHJfTXRhOTk4c1FKeUxOWVlR?oc=5",
-     "ts": "2026-12-06T15:08:34Z",
-     "summary": ""
-    },
-    {
-     "id": "f49006f2ff75",
-     "src": "gnews_en",
-     "src_name": "Google News EN",
-     "outlet": "Yahoo Tech",
-     "group": "media",
-     "weight": 50,
-     "alert": true,
-     "title": "Two Weeks In, Nearly 90% of GTA 6 Players Still Haven’t Reached Chapter 4",
-     "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQUUw4M08tUlM3QTlOc0Zra2RzUWNHdWJJOEJvSmx3RTFaN1U1R29jQmw5Mm9fYWtqSWl1bGVFdG9ZY2QwVHlCcHc5c21tdks3NGJfQUhSemJ0NWZTMEg3NlZCRnp3WkYyal9sUWl2dXVWdlNZdmIycWYxWUFnTEtiSklJQQ?oc=5",
-     "ts": "2026-12-06T15:08:34Z",
-     "summary": ""
-    },
-    {
-     "id": "ab4d0efccc66",
-     "src": "gnews_en",
-     "src_name": "Google News EN",
-     "outlet": "IMDb",
-     "group": "media",
-     "weight": 50,
-     "alert": true,
-     "title": "90% of GTA 6 Players Haven't Seen the End of Chapter 4",
-     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFAwM0NLc3NKNGEtTVlkSDNBNEZkUE92aU1xUGpxNWNaeW5pejYweHFsZm1pTUhTTElpUVVTSUwxc1E2WDFsaERETThEd05vdVlpSW5fMGJabjRtaUJLTFl3ZnFSQTY2VjA?oc=5",
-     "ts": "2026-12-06T18:37:48Z",
-     "summary": ""
-    }
-   ],
-   "tags": [],
-   "score": 74,
-   "level": "PROBABLE",
-   "alerted": "late",
-   "status": "new"
-  },
-  {
-   "id": "61bbc2e871c1",
-   "title": "В GTA 6 проход в скрытый город Либерти-Сити нашли и показали",
-   "first_seen": "2026-12-07T01:11:51Z",
-   "updated": "2026-12-07T01:11:51Z",
-   "items": [
-    {
-     "id": "61bbc2e871c1",
-     "src": "gnews_ru",
-     "src_name": "Google News RU",
-     "outlet": "Gamebomb",
-     "group": "media_ru",
-     "weight": 40,
-     "alert": true,
-     "title": "В GTA 6 проход в скрытый город Либерти-Сити нашли и показали",
-     "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFBBYnRlVmR2bERWTFNDOW9OSnlpTTlNdXV5TldFZFhaeHN6REExVVFRT1hncXBhRFQyaDAtY0NhSTN1VnVENmxR?oc=5",
-     "ts": "2026-12-07T01:07:03Z",
-     "summary": ""
-    }
-   ],
-   "tags": [],
-   "score": 40,
-   "level": "PROBABLE",
-   "alerted": "",
-   "status": "new"
   }
  ],
  "meta": {
   "started": "2026-10-14T06:27:48Z",
-  "last_run": "2026-12-14T01:10:54Z",
+  "last_run": "2026-12-14T01:20:52Z",
   "last_log": [
-   "rockstar_site: 0/5",
-   "gnews_en: 98/100",
-   "gnews_ru: 76/100",
+   "rockstar_site: 0/6",
+   "gnews_en: 97/100",
+   "gnews_ru: 74/100",
    "gamesbeat: 0/10",
-   "vgc: 4/10",
+   "vgc: 5/10",
    "insider_gaming: 1/10",
    "ign: 2/20",
    "eurogamer: 0/100",
