@@ -1,6 +1,32 @@
 {
  "stories": [
   {
+   "id": "47c342c59d6e",
+   "title": "‘GTA 6’ Officially Sets a Brand-New Release for March 2027",
+   "first_seen": "2026-12-14T01:50:46Z",
+   "updated": "2026-12-14T01:50:46Z",
+   "items": [
+    {
+     "id": "47c342c59d6e",
+     "src": "gnews_en",
+     "src_name": "Google News EN",
+     "outlet": "Collider",
+     "group": "media",
+     "weight": 50,
+     "alert": true,
+     "title": "‘GTA 6’ Officially Sets a Brand-New Release for March 2027",
+     "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9qQndYdENDa0RYSkg2VDIzWUtBOUxsYXJ3dXlZUEl5RnNpYk1XQkk5OEQyYl84ZXhvQXFpTUdzNkNyY3VIRkoxSUpIbnQzend4U1R4V2NFX2lzcEdhdERCU1ZWTEtxdFJEekVPUFNGU1J4VFZYcHRRSQ?oc=5",
+     "ts": "2026-12-14T01:45:00Z",
+     "summary": ""
+    }
+   ],
+   "tags": [],
+   "score": 50,
+   "level": "PROBABLE",
+   "alerted": "",
+   "status": "new"
+  },
+  {
    "id": "9979516afb2f",
    "title": "В фанатских ПК-портах GTA VI нашли 16 неработающих настроек — иногда «низкие» обеспечивают лучшее качество",
    "first_seen": "2026-12-13T15:30:59Z",
@@ -82847,11 +82873,11 @@
  ],
  "meta": {
   "started": "2026-10-14T06:27:48Z",
-  "last_run": "2026-12-14T01:40:47Z",
+  "last_run": "2026-12-14T01:50:46Z",
   "last_log": [
-   "rockstar_site: 0/4",
+   "rockstar_site: 0/5",
    "gnews_en: 98/100",
-   "gnews_ru: 73/100",
+   "gnews_ru: 74/100",
    "gamesbeat: 0/10",
    "vgc: 5/10",
    "insider_gaming: 1/10",
