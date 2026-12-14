@@ -83174,45 +83174,15 @@
    "level": "PROBABLE",
    "alerted": "",
    "status": "new"
-  },
-  {
-   "id": "2d042415dcd1",
-   "title": "Greensboro police logged a 33% drop in auto theft calls the week after GTA 6 launched and say they cannot confirm the game caused it",
-   "first_seen": "2026-12-07T00:30:59Z",
-   "updated": "2026-12-07T00:30:59Z",
-   "items": [
-    {
-     "id": "2d042415dcd1",
-     "src": "gnews_en",
-     "src_name": "Google News EN",
-     "outlet": "Make Tech Easier",
-     "group": "media",
-     "weight": 50,
-     "alert": true,
-     "title": "Greensboro police logged a 33% drop in auto theft calls the week after GTA 6 launched and say they cannot confirm the game caused it",
-     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5QYmVCNjk4RUx6bm9HMjFHNno1d1RkaVNza3VPVDZUcHdiOTZvSDBoMHFDbEJWX1lqOTdvM0RmNElFRlR3M0RtQWNKS3NuRGJHRnc0UFFtaGxXLXJmS2N0aHp3eVZHNzVT?oc=5",
-     "ts": "2026-12-07T00:29:19Z",
-     "summary": ""
-    }
-   ],
-   "tags": [
-    "анонс"
-   ],
-   "score": 65,
-   "level": "PROBABLE",
-   "alerted": "",
-   "status": "new",
-   "ai_fail": 1,
-   "ai_error": "ValueError: нет полей: title_ru"
   }
  ],
  "meta": {
   "started": "2026-10-14T06:27:48Z",
-  "last_run": "2026-12-14T00:30:55Z",
+  "last_run": "2026-12-14T00:40:43Z",
   "last_log": [
    "rockstar_site: 0/5",
    "gnews_en: 97/100",
-   "gnews_ru: 79/100",
+   "gnews_ru: 66/100",
    "gamesbeat: 0/10",
    "vgc: 2/10",
    "insider_gaming: 1/10",
