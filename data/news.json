@@ -1,6 +1,303 @@
 {
  "stories": [
   {
+   "id": "e9c43fec5eb7",
+   "title": "Florida man busted for burglary says he was trying to recreate GTA 6 crimes in real life to make money",
+   "first_seen": "2026-12-14T16:40:46Z",
+   "updated": "2026-12-14T17:31:03Z",
+   "items": [
+    {
+     "id": "e9c43fec5eb7",
+     "src": "dexerto_gta",
+     "src_name": "Dexerto GTA",
+     "outlet": "",
+     "group": "media",
+     "weight": 60,
+     "alert": true,
+     "title": "Florida man busted for burglary says he was trying to recreate GTA 6 crimes in real life to make money",
+     "url": "https://www.dexerto.com/gta/florida-man-busted-for-burglary-says-he-was-trying-to-recreate-gta-6-crimes-in-real-life-to-make-money-3436554/",
+     "ts": "2026-12-14T16:36:50Z",
+     "summary": "A Florida man was arrested after trying to reenact crimes from GTA 6, telling police he was tired of being poor after robbing banks in game."
+    },
+    {
+     "id": "47cbf2f10fcc",
+     "src": "gnews_en",
+     "src_name": "Google News EN",
+     "outlet": "Hits 96",
+     "group": "media",
+     "weight": 50,
+     "alert": true,
+     "title": "Florida Man Arrested After Trying to Live Out ‘GTA VI’ In Real Life",
+     "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOZ0M4dkV4Z3NuTnVzZkt4Q0tRUVR1cWc1U0pTaDl3X2szYkg2akJEWTJLV1JVM0dvOTRVQnBpX29McEJvN0hONDNzS2RWemw2OUFmeHpsQ05LQ21sTDRTazZoWmZDUzI4dmZ4b1lZNXdhdHFBOHdLUVRfUnVQenUtRFljb3BPd2dLM3ZtRVlad2tveDQ?oc=5",
+     "ts": "2026-12-14T17:12:52Z",
+     "summary": ""
+    }
+   ],
+   "tags": [],
+   "score": 68,
+   "level": "PROBABLE",
+   "alerted": "yellow",
+   "status": "new",
+   "ai": {
+    "title_ru": "Во Флориде вор решил повторить ограбления из GTA 6 в жизни",
+    "summary": "Во Флориде арестовали мужчину, который пытался воссоздать ограбления из GTA 6 в реальной жизни ради денег. По данным Dexerto, он сказал полиции, что устал быть бедным после ограблений банков в игре.",
+    "idea": "Короткая зарисовка: «жизнь — не GTA», с титрами и реакцией на цитату про «устал быть бедным». Зрителю зайдёт контраст между игрой и реальными последствиями.",
+    "hook": "Во Флориде вор решил, что GTA 6 — это инструкция к ограблениям.",
+    "stars": 3,
+    "scale": 5,
+    "model": "GigaChat-3-Ultra",
+    "at": "2026-12-14T16:40:52Z"
+   },
+   "msg_id": 3547
+  },
+  {
+   "id": "a67ed65dcefe",
+   "title": "Фальшивые PC-порты GTA 6 заражают кошельки и логины",
+   "first_seen": "2026-12-14T17:31:03Z",
+   "updated": "2026-12-14T17:31:03Z",
+   "items": [
+    {
+     "id": "a67ed65dcefe",
+     "src": "gnews_ru",
+     "src_name": "Google News RU",
+     "outlet": "games.gg",
+     "group": "media_ru",
+     "weight": 40,
+     "alert": true,
+     "title": "Фальшивые PC-порты GTA 6 заражают кошельки и логины",
+     "url": "https://news.google.com/rss/articles/CBMi9gNBVV95cUxNUWFWQWpFTHJuTkVIUDFPbER2ZjQ5RzRoeDc5MjE4aGdRSklaLUlOTEtyMF9sZ19yMFVUMkl2bDV2QmQ2ZDlXYU1CZDM5MmtZQ1dVb0pnQXFTZmswQUdfMlZoU2xFd3ZvZ0FLU1d0eHE1LVZNOW03LVpNZEdaUEItRFlTanpHdUtCeVRZQVJFbExNVmloNUFUd2h3SjRNVl9mRS1yQ2szb1hOMVNtM3MxODlxWVJGZXRDcFF6TnlJS1VWcU9wQnBoSmxfRDdVQzFOX183YTNMTFM2bjFoM1Y3MXFhQkRNdUt5TWlxM01rTUdoNncweDV5SnZzRGpOMERleEhJdWdQaFZqZUtCSk5qa0RTdHlEUGtOSnNiLUxzN1BKZ0hkcEZrRm5xUVIxcm43ZklUeTZZNjBoUTFnSk1waXZ5bWxwd0N6ZzNKRG51VVVISW83QmpTVTFtQXBxTXpKdGp0WGFzTnJDcW1tNkM1MmZEa0VPQVF0ZVc4WXFZdDh2d0xrZmZVUEw4UHROWUNxN2w3UEhmLVFfLWVBdzJ3aVhlUUdEQXJ4TF9GUmtTUnhFVXZ4SlBvQ0NfcFhIS1JmeWlDZ2RqWTZwaDFBb2lqUnM2TGVkd243YU54dVhlN0tJdTVnVnl4SlJ0MUJoQi1OXzNlamN3?oc=5",
+     "ts": "2026-12-14T16:30:13Z",
+     "summary": ""
+    }
+   ],
+   "tags": [
+    "ПК"
+   ],
+   "score": 55,
+   "level": "PROBABLE",
+   "alerted": "dup",
+   "status": "new"
+  },
+  {
+   "id": "bc6be7b681c7",
+   "title": "Xbox Players Are Getting Suspended for Doing What GTA 6 Tells Them to Do",
+   "first_seen": "2026-12-14T17:31:03Z",
+   "updated": "2026-12-14T17:31:03Z",
+   "items": [
+    {
+     "id": "bc6be7b681c7",
+     "src": "gnews_en",
+     "src_name": "Google News EN",
+     "outlet": "DualShockers",
+     "group": "media",
+     "weight": 50,
+     "alert": true,
+     "title": "Xbox Players Are Getting Suspended for Doing What GTA 6 Tells Them to Do",
+     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOWVVYTEhTQXh6Q3ROdklZWHJOZ1JneU03N3V5bmR6LU9HRFRTMkpieG9DV1VFSDFZYV90My15clNlYzBYSWQ1dGZKNlV4cUZQMHFJOVFnRVBIZTBvbHgzMHFfZTY2OFF5MUdKQzZDVnd0YWJqVHllcElDUE90U0t6VFI5dnFZdFoxYjBNMXFGTVpjZnd3LW1zMmg3SlIyWExKMk13bA?oc=5",
+     "ts": "2026-12-14T17:18:00Z",
+     "summary": ""
+    }
+   ],
+   "tags": [],
+   "score": 50,
+   "level": "PROBABLE",
+   "alerted": "",
+   "status": "new"
+  },
+  {
+   "id": "c9a35d09b541",
+   "title": "GTA 6 Now Runs Better on High-End PCs Than on PS5 Pro and Xbox Series X",
+   "first_seen": "2026-12-14T17:31:03Z",
+   "updated": "2026-12-14T17:31:03Z",
+   "items": [
+    {
+     "id": "c9a35d09b541",
+     "src": "gnews_en",
+     "src_name": "Google News EN",
+     "outlet": "DSOGaming",
+     "group": "media",
+     "weight": 50,
+     "alert": true,
+     "title": "GTA 6 Now Runs Better on High-End PCs Than on PS5 Pro and Xbox Series X",
+     "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQMVNTaEtURGFjNEhoVFFpWE9Lb2ROUFlhTWJmbFZXVlVKTEpyUGMzanctbENwbFNibzlPOUViV2ExY2ZFR2pZd3k3NlR3eEFYbmVBTHk4R0lzd0psbmoxYl84NVFteklaM2c5SENINUY1YlNGSUhFR2NabkUyQnRYRXFUbUtGWnFZMExKNTZZeWdUUmZCeERQNlpwQjkyRnBWZVpXaElhUDBia3F1Mm51d3BkSm9XUjA?oc=5",
+     "ts": "2026-12-14T17:18:30Z",
+     "summary": ""
+    }
+   ],
+   "tags": [],
+   "score": 50,
+   "level": "PROBABLE",
+   "alerted": "",
+   "status": "new"
+  },
+  {
+   "id": "5b3c9740c621",
+   "title": "Житель Флориды хотел повторить преступления из GTA 6 — из-за опьянения он не понимал, где игра, а где реальность",
+   "first_seen": "2026-12-14T17:31:03Z",
+   "updated": "2026-12-14T17:31:03Z",
+   "items": [
+    {
+     "id": "5b3c9740c621",
+     "src": "gnews_ru",
+     "src_name": "Google News RU",
+     "outlet": "VGTimes",
+     "group": "media_ru",
+     "weight": 40,
+     "alert": true,
+     "title": "Житель Флориды хотел повторить преступления из GTA 6 — из-за опьянения он не понимал, где игра, а где реальность",
+     "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOY1Mzc0czS1N2cnJVV1BrR3piZnJHM2tjbnMzYkozMktYa2hnazNQREhDcktPekF4bGNRVDJ1RWlTUWgxU3M0NXhScW1DWkxtRkdVcTE3LWI0bUNOQUwwaG1PRXhFazY3Y09ZUXlKU1BoaDh2aU9xd0JDaFY2OU9hM3BkOWhDcWkxcVc3ZjlBNVp1SlhvanF5WmhTNU5UN1ZoTE1jYkNHQUJjb2JuVm1kTkgyV2VmaktDS0k0Q0JFXzNZbUJ1cWExU0JJUVc0VzNaV2lsdzBXQ0Mwd0lmRExJVmw5VTk?oc=5",
+     "ts": "2026-12-14T17:23:41Z",
+     "summary": ""
+    }
+   ],
+   "tags": [],
+   "score": 40,
+   "level": "PROBABLE",
+   "alerted": "",
+   "status": "new"
+  },
+  {
+   "id": "eac5facfa10a",
+   "title": "Собрали для вас 7 секретных и мистических мест, которые разбросаны по всей Леониде Тут есть и клоун-убийца (Пенивайс), портал в GTA: Vice City, НЛО и другие сох",
+   "first_seen": "2026-12-14T17:31:03Z",
+   "updated": "2026-12-14T17:31:03Z",
+   "items": [
+    {
+     "id": "eac5facfa10a",
+     "src": "tg_gta6deluxe",
+     "src_name": "TG @gta6deluxe",
+     "outlet": "",
+     "group": "telegram_ru",
+     "weight": 55,
+     "alert": true,
+     "title": "Собрали для вас 7 секретных и мистических мест, которые разбросаны по всей Леониде Тут есть и клоун-убийца (Пенивайс), портал в GTA: Vice City, НЛО и другие сох",
+     "url": "https://t.me/gta6deluxe/2781",
+     "ts": "2026-12-14T17:24:16Z",
+     "summary": "⚡️ Собрали для вас 7 секретных и мистических мест, которые разбросаны по всей Леониде Тут есть и клоун-убийца (Пенивайс), портал в GTA: Vice City, НЛО и другие сохраняй и изучай эту мистику 🫤 😀 Подписаться | Наш чат 😀"
+    }
+   ],
+   "tags": [],
+   "score": 55,
+   "level": "PROBABLE",
+   "alerted": "yellow",
+   "status": "new",
+   "ai": {
+    "title_ru": "7 секретных мест Леониды: НЛО, Пенивайс и портал в Vice City",
+    "summary": "По сообщению канала @gta6deluxe, в Леониде нашли 7 секретных и мистических мест: клоун-убийца Пенивайс, портал в GTA: Vice City и НЛО. Автор предлагает сохранить и изучить эти локации.",
+    "idea": "Быстрый рейд по 7 мистическим местам Леониды с таймкодами: НЛО, Пенивайс, портал в Vice City. Зрителю интересно сразу проверить эти точки в игре.",
+    "hook": "7 мистических мест Леониды — Пенивайс, НЛО и портал в Vice City. Поехали!",
+    "stars": 3,
+    "scale": 5,
+    "model": "GigaChat-3-Ultra",
+    "at": "2026-12-14T17:31:06Z"
+   },
+   "msg_id": 3555
+  },
+  {
+   "id": "acdfa72a6026",
+   "title": "What We Got Right and Wrong About GTA 6 Before Launch",
+   "first_seen": "2026-12-14T17:31:03Z",
+   "updated": "2026-12-14T17:31:03Z",
+   "items": [
+    {
+     "id": "acdfa72a6026",
+     "src": "gnews_en",
+     "src_name": "Google News EN",
+     "outlet": "GTA BOOM",
+     "group": "media",
+     "weight": 50,
+     "alert": true,
+     "title": "What We Got Right and Wrong About GTA 6 Before Launch",
+     "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNcWJvVFZpN200aWJXeE1mMDBmSDNId2cxWThQVHVZZTNob3EzX0oxTlUwSjhVRUxtN2R5eGVXemtEdWk5WWc0eDRORFNIUGxJeVg0OWQ5eF9QZFdmSFB6b3I5eXpfc285YzhxdFpJVW5XYldyVlRWTzVNOWVoUkNpS3Q2bUZfd1YyeEVkMldNRHZqOXZMN0E?oc=5",
+     "ts": "2026-12-14T17:24:28Z",
+     "summary": ""
+    }
+   ],
+   "tags": [],
+   "score": 50,
+   "level": "PROBABLE",
+   "alerted": "",
+   "status": "new"
+  },
+  {
+   "id": "cb94b4171384",
+   "title": "Our Early GTA 6 Predictions, Graded: What We Got Right and Wrong",
+   "first_seen": "2026-12-14T17:31:03Z",
+   "updated": "2026-12-14T17:31:03Z",
+   "items": [
+    {
+     "id": "cb94b4171384",
+     "src": "gtaboom",
+     "src_name": "GTA Boom",
+     "outlet": "",
+     "group": "fansite",
+     "weight": 45,
+     "alert": true,
+     "title": "Our Early GTA 6 Predictions, Graded: What We Got Right and Wrong",
+     "url": "https://www.gtaboom.com/our-early-gta-6-predictions-graded-what-we-got-right-and-wrong-d184",
+     "ts": "2026-12-14T17:25:33Z",
+     "summary": "With GTA 6 out for nearly four weeks, we've graded every call we made before launch and outside forecasts we covered and the bets our readers placed."
+    }
+   ],
+   "tags": [],
+   "score": 45,
+   "level": "PROBABLE",
+   "alerted": "",
+   "status": "new"
+  },
+  {
+   "id": "4555d30402e3",
+   "title": "GTA 6: как разблокировать две секретные радиостанции? Где найти пять плакатов?",
+   "first_seen": "2026-12-14T17:31:02Z",
+   "updated": "2026-12-14T17:31:02Z",
+   "items": [
+    {
+     "id": "4555d30402e3",
+     "src": "gnews_ru",
+     "src_name": "Google News RU",
+     "outlet": "Sortir à Paris",
+     "group": "media_ru",
+     "weight": 40,
+     "alert": true,
+     "title": "GTA 6: как разблокировать две секретные радиостанции? Где найти пять плакатов?",
+     "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQMmkzUVRVSW9yT01hRk14UGR3eDNQd2FzX2liVjhIZnJQZFh1SnNiRmRud1dCbGc1dDlMRi1rMkE0THBWdWt5ZUpQWHB4aUp5LXVqV1EzSjU1ZXB5c3BEdi1LbEFqdnVYa3RLWXZqSDVpZldpbW92NVVERHJHNzZ4bW85aVp2RGFFSnVOQmZlSGNTZWEwa1ZGN1QyTGJ6V0JtSXFrNEZOaDVpRWhPS2lTU195bWVwSi02YjE4aGhJM3lXNjdWUmhHMF9IMUpfNlVjeWNjN3pzQ0o?oc=5",
+     "ts": "2026-12-14T16:22:35Z",
+     "summary": ""
+    }
+   ],
+   "tags": [],
+   "score": 40,
+   "level": "PROBABLE",
+   "alerted": "",
+   "status": "new"
+  },
+  {
+   "id": "f5a2f1fe8adf",
+   "title": "GTA 6: как открыть сейф на севшем на мель яхте Belpoint?",
+   "first_seen": "2026-12-14T17:31:02Z",
+   "updated": "2026-12-14T17:31:02Z",
+   "items": [
+    {
+     "id": "f5a2f1fe8adf",
+     "src": "gnews_ru",
+     "src_name": "Google News RU",
+     "outlet": "Sortir à Paris",
+     "group": "media_ru",
+     "weight": 40,
+     "alert": true,
+     "title": "GTA 6: как открыть сейф на севшем на мель яхте Belpoint?",
+     "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPZWQ0V25hdW0wRzQ5LUExM2lITGNWTUdfNTlvalQ1NU9GT2x5UW9iRlhMVEFDRFk1ci1oWjN0S1RzY3pmbHB2T0hnS3pERjBMcHo5Z1o4Y1F6TVl0bUtGdnlaQmxsLWJpbjhmVWdfdWlZLVJWWmdOMVYzVnZiRjVuNU1NMkllMHlhS2tiSk9qSFpVb2tsRGE1M2RLVGdxRnJqbE01ZlljOGJLREhmTW5RdUZmVk5CYVVhWXVqaWROcEt6R1dF?oc=5",
+     "ts": "2026-12-14T16:23:34Z",
+     "summary": ""
+    }
+   ],
+   "tags": [],
+   "score": 40,
+   "level": "PROBABLE",
+   "alerted": "",
+   "status": "new"
+  },
+  {
    "id": "df761e187084",
    "title": "Oops: AI Accidentally Bans Xbox GTA 6 Players for a Really Stupid Reason",
    "first_seen": "2026-12-14T17:10:54Z",
@@ -1388,43 +1685,6 @@
    "level": "PROBABLE",
    "alerted": "",
    "status": "new"
-  },
-  {
-   "id": "e9c43fec5eb7",
-   "title": "Florida man busted for burglary says he was trying to recreate GTA 6 crimes in real life to make money",
-   "first_seen": "2026-12-14T16:40:46Z",
-   "updated": "2026-12-14T16:40:46Z",
-   "items": [
-    {
-     "id": "e9c43fec5eb7",
-     "src": "dexerto_gta",
-     "src_name": "Dexerto GTA",
-     "outlet": "",
-     "group": "media",
-     "weight": 60,
-     "alert": true,
-     "title": "Florida man busted for burglary says he was trying to recreate GTA 6 crimes in real life to make money",
-     "url": "https://www.dexerto.com/gta/florida-man-busted-for-burglary-says-he-was-trying-to-recreate-gta-6-crimes-in-real-life-to-make-money-3436554/",
-     "ts": "2026-12-14T16:36:50Z",
-     "summary": "A Florida man was arrested after trying to reenact crimes from GTA 6, telling police he was tired of being poor after robbing banks in game."
-    }
-   ],
-   "tags": [],
-   "score": 60,
-   "level": "PROBABLE",
-   "alerted": "yellow",
-   "status": "new",
-   "ai": {
-    "title_ru": "Во Флориде вор решил повторить ограбления из GTA 6 в жизни",
-    "summary": "Во Флориде арестовали мужчину, который пытался воссоздать ограбления из GTA 6 в реальной жизни ради денег. По данным Dexerto, он сказал полиции, что устал быть бедным после ограблений банков в игре.",
-    "idea": "Короткая зарисовка: «жизнь — не GTA», с титрами и реакцией на цитату про «устал быть бедным». Зрителю зайдёт контраст между игрой и реальными последствиями.",
-    "hook": "Во Флориде вор решил, что GTA 6 — это инструкция к ограблениям.",
-    "stars": 3,
-    "scale": 5,
-    "model": "GigaChat-3-Ultra",
-    "at": "2026-12-14T16:40:52Z"
-   },
-   "msg_id": 3547
   },
   {
    "id": "227dedd49a1d",
@@ -84025,89 +84285,11 @@
    "level": "PROBABLE",
    "alerted": "late",
    "status": "new"
-  },
-  {
-   "id": "ee84c2c923fe",
-   "title": "FlightReacts GTA 6 Funny Moments (Rage & Fights)",
-   "first_seen": "2026-12-07T17:31:03Z",
-   "updated": "2026-12-07T17:31:03Z",
-   "items": [
-    {
-     "id": "ee84c2c923fe",
-     "src": "gnews_en",
-     "src_name": "Google News EN",
-     "outlet": "YouTube",
-     "group": "media",
-     "weight": 50,
-     "alert": true,
-     "title": "FlightReacts GTA 6 Funny Moments (Rage & Fights)",
-     "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTFBVaFNDZGtpOTNWblFVRERJNHdNa3ViYkhwV05jZ2lEQ3J5b3dQUXdHWGRSOUoybE0tUi11QWNIUDQ3Zw?oc=5",
-     "ts": "2026-12-07T16:26:07Z",
-     "summary": ""
-    }
-   ],
-   "tags": [],
-   "score": 50,
-   "level": "PROBABLE",
-   "alerted": "",
-   "status": "new"
-  },
-  {
-   "id": "73868fc1a37a",
-   "title": "'GTA 6' fans, don't feel guilty about robbing Peggy's scooter!",
-   "first_seen": "2026-12-07T17:31:03Z",
-   "updated": "2026-12-07T17:31:03Z",
-   "items": [
-    {
-     "id": "73868fc1a37a",
-     "src": "gnews_en",
-     "src_name": "Google News EN",
-     "outlet": "Mashable SEA",
-     "group": "media",
-     "weight": 50,
-     "alert": true,
-     "title": "'GTA 6' fans, don't feel guilty about robbing Peggy's scooter!",
-     "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQblpiTU11cWNfTkVpbWpHNHdIV1FhNDF2Sm9hNUw4Z192SkllS0k5YnVuVEVHSU5jbi1lSFMtWGxqY0liVGR4Y0x2VFI4dEJNeFJEUEpxaHViX0RIT0xRUlB4NVdNTEx2WXo5aUFaalh3STFSc2NycE95MWtZeEFKU1lDNDJ4WWpUVkZiU0Jia0hJbTN5T0Fjbw?oc=5",
-     "ts": "2026-12-07T16:57:35Z",
-     "summary": ""
-    }
-   ],
-   "tags": [],
-   "score": 50,
-   "level": "PROBABLE",
-   "alerted": "",
-   "status": "new"
-  },
-  {
-   "id": "ffc6c8e9d879",
-   "title": "Cравнение скриншота с 2025 года и финальной версии игры Где лучше?",
-   "first_seen": "2026-12-07T17:31:03Z",
-   "updated": "2026-12-07T17:31:03Z",
-   "items": [
-    {
-     "id": "ffc6c8e9d879",
-     "src": "tg_gtavistar",
-     "src_name": "TG @GTAVIStar",
-     "outlet": "",
-     "group": "telegram_ru",
-     "weight": 45,
-     "alert": true,
-     "title": "Cравнение скриншота с 2025 года и финальной версии игры Где лучше?",
-     "url": "https://t.me/GTAVIStar/1145",
-     "ts": "2026-12-07T17:27:01Z",
-     "summary": "Cравнение скриншота с 2025 года и финальной версии игры Где лучше? 🔥 — на первом скриншоте ❤️ — финальная версия лучше 6️⃣ GTA VI News 💝 💬 Наш чатик"
-    }
-   ],
-   "tags": [],
-   "score": 45,
-   "level": "PROBABLE",
-   "alerted": "",
-   "status": "new"
   }
  ],
  "meta": {
   "started": "2026-10-14T06:27:48Z",
-  "last_run": "2026-12-14T17:20:50Z",
+  "last_run": "2026-12-14T17:31:06Z",
   "last_log": [
    "rockstar_site: 0/3",
    "gnews_en: 98/100",
@@ -84119,10 +84301,10 @@
    "eurogamer: 0/100",
    "dexerto_gta: 6/50",
    "rockstarintel: 7/10",
-   "gtaboom: 23/30",
+   "gtaboom: 24/30",
    "⚠️ reddit: HTTP Error 404: Not Found",
    "tg_gtavistar: 8/16",
-   "tg_gta6deluxe: 8/13",
+   "tg_gta6deluxe: 9/11",
    "tg_gta6_m: 1/1",
    "tg_gta6newsdaily: 0/17"
   ],
