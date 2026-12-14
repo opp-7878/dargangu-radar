@@ -83738,41 +83738,15 @@
    "level": "PROBABLE",
    "alerted": "",
    "status": "new"
-  },
-  {
-   "id": "e6fc0c8ee59b",
-   "title": "Rockstar раскрыла время запуска GTA 6",
-   "first_seen": "2026-12-07T20:20:50Z",
-   "updated": "2026-12-07T20:20:50Z",
-   "items": [
-    {
-     "id": "e6fc0c8ee59b",
-     "src": "gnews_ru",
-     "src_name": "Google News RU",
-     "outlet": "Plugged In Ru",
-     "group": "media_ru",
-     "weight": 40,
-     "alert": true,
-     "title": "Rockstar раскрыла время запуска GTA 6",
-     "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE13OENIZndUanlWc1VlNWtySnVNaU9neDRoSGRvRG9qVkF5RkRuMy04cnZia0J5Q3NpWW5WWkpPRWpOV3NiTTFYbzM5Ni1GaUtCdFQxeHdDdkMzYVB4U1c5Y2lWMUM0MHdxbjE1MXNnNFd4emE2YTJJMVdn?oc=5",
-     "ts": "2026-12-07T18:53:02Z",
-     "summary": ""
-    }
-   ],
-   "tags": [],
-   "score": 40,
-   "level": "PROBABLE",
-   "alerted": "",
-   "status": "new"
   }
  ],
  "meta": {
   "started": "2026-10-14T06:27:48Z",
-  "last_run": "2026-12-14T20:20:45Z",
+  "last_run": "2026-12-14T20:30:59Z",
   "last_log": [
-   "rockstar_site: 0/4",
-   "gnews_en: 96/100",
-   "gnews_ru: 91/100",
+   "rockstar_site: 0/5",
+   "⚠️ gnews_en: HTTP Error 429: Too Many Requests",
+   "gnews_ru: 96/100",
    "gamesbeat: 0/10",
    "vgc: 5/10",
    "insider_gaming: 1/10",
