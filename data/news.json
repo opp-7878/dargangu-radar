@@ -1,6 +1,82 @@
 {
  "stories": [
   {
+   "id": "550bc1c3a60b",
+   "title": "Microsoft Issues Statement After AI Moderation Incorrectly Banned Xbox Users for Unlocking Profanity-Riddled GTA 6 Achievement",
+   "first_seen": "2026-12-14T07:40:43Z",
+   "updated": "2026-12-14T07:40:43Z",
+   "items": [
+    {
+     "id": "550bc1c3a60b",
+     "src": "ign",
+     "src_name": "IGN",
+     "outlet": "",
+     "group": "media",
+     "weight": 70,
+     "alert": true,
+     "title": "Microsoft Issues Statement After AI Moderation Incorrectly Banned Xbox Users for Unlocking Profanity-Riddled GTA 6 Achievement",
+     "url": "https://www.ign.com/articles/microsoft-issues-statement-after-ai-moderation-incorrectly-banned-xbox-users-for-unlocking-profanity-riddled-gta-6-achievement",
+     "ts": "2026-12-14T07:25:26Z",
+     "summary": "Microsoft has admitted its AI moderation tools incorrectly banned Xbox users for unlocking a profanity-riddled GTA 6 achievement after trolls hunted public profiles to report."
+    }
+   ],
+   "tags": [],
+   "score": 70,
+   "level": "PROBABLE",
+   "alerted": "yellow",
+   "status": "new",
+   "ai": {
+    "title_ru": "Microsoft извинилась за баны Xbox из-за ругательного достижения GTA 6",
+    "summary": "Microsoft признала, что её ИИ-модерация ошибочно банила пользователей Xbox за разблокировку ругательного достижения в GTA 6. По данным IGN, жалобы массово отправляли тролли, охотясь за публичными профилями.",
+    "idea": "Короткий разбор: как тролли «сдали» игроков и почему ИИ выдал баны. Зрителю интересно, как не попасть под раздачу и что делает Microsoft.",
+    "hook": "ИИ забанил Xbox за достижение GTA 6 — вот что произошло.",
+    "stars": 3,
+    "scale": 5,
+    "model": "GigaChat-3-Ultra",
+    "at": "2026-12-14T07:40:46Z"
+   },
+   "msg_id": 3514
+  },
+  {
+   "id": "dccb1e3f5839",
+   "title": "GTA 6 перестала быть лучшей игрой на Metacritic после оценки издания, которое ненавидит видеоигры",
+   "first_seen": "2026-12-14T07:40:43Z",
+   "updated": "2026-12-14T07:40:43Z",
+   "items": [
+    {
+     "id": "dccb1e3f5839",
+     "src": "gnews_ru",
+     "src_name": "Google News RU",
+     "outlet": "Shazoo",
+     "group": "media_ru",
+     "weight": 50,
+     "alert": true,
+     "title": "GTA 6 перестала быть лучшей игрой на Metacritic после оценки издания, которое ненавидит видеоигры",
+     "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQUURnTjBFb2RkaEFPYXcyNlFubThBc0NMdFM0N2JLZ28wZkRpb3Q4Z3VMQmZLZGY0NUplSTNfamx1VjBJTUN6dmNQakFJeUFqUjRZUll6blVPbHNTcEVtWTNhVG43M3paVTRsNkloV2JpTi1rMzBaZWlpRUJGRkxTSVdRQUdRQlY1eXF3MkVJOWtRdkhNRW4wSnJIaTVBcUo3Wl8wOUxCX1dJR240aUNBNkh1dDJHNmtUTkxaNHI4UFh4Q0FZeEVnMW51d2g?oc=5",
+     "ts": "2026-12-14T07:30:00Z",
+     "summary": ""
+    }
+   ],
+   "tags": [
+    "цена/издания"
+   ],
+   "score": 65,
+   "level": "PROBABLE",
+   "alerted": "yellow",
+   "status": "new",
+   "ai": {
+    "title_ru": "GTA 6 потеряла первое место на Metacritic из-за одной оценки",
+    "summary": "По данным Shazoo, GTA 6 перестала быть лучшей игрой на Metacritic после того, как одно издание поставило низкую оценку. Речь о ресурсе, который, как отмечают в источнике, известен критичным отношением к видеоиграм.",
+    "idea": "Короткий разбор, как одна оценка уронила средний балл GTA 6 на Metacritic, с показом скрина и реакции игроков. Зрителю интересно, кто «уронил» рейтинг и насколько это справедливо.",
+    "hook": "Одна оценка — и GTA 6 больше не лучшая на Metacritic. Кто виноват?",
+    "stars": 3,
+    "scale": 5,
+    "model": "GigaChat-3-Ultra",
+    "at": "2026-12-14T07:40:49Z"
+   },
+   "msg_id": 3515
+  },
+  {
    "id": "f563569f1372",
    "title": "Megahit 'Grand Theft Auto VI' Wins Game of the Year at Game Awards",
    "first_seen": "2026-12-13T16:30:59Z",
@@ -83243,45 +83319,19 @@
    "level": "PROBABLE",
    "alerted": "",
    "status": "new"
-  },
-  {
-   "id": "db26c783e926",
-   "title": "GTA 6 на Xbox Series X работает лучше, чем на базовой PS5 — тесты Digital Foundry",
-   "first_seen": "2026-12-07T07:40:50Z",
-   "updated": "2026-12-07T07:40:50Z",
-   "items": [
-    {
-     "id": "db26c783e926",
-     "src": "gnews_ru",
-     "src_name": "Google News RU",
-     "outlet": "VGTimes",
-     "group": "media_ru",
-     "weight": 40,
-     "alert": true,
-     "title": "GTA 6 на Xbox Series X работает лучше, чем на базовой PS5 — тесты Digital Foundry",
-     "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQWlBmbEIzU01sQmhZcFk3QTJBS25rRlhRcG1sRVc2TmQ4SkR2ZmZfVGZmY2lLS2ZsZk84MzNuY2gzR0J4aWMxRFc4TWJFUV93djd4VldqZkdxSnNETUJFc2o0R0dxS1VkYjZiaFd4N2tUM20wbTJfUHo4LWt6M3dEeXdFajRhS0p1QUhFTjZpQXI1MEFvTnIwVUdfekF2ZW9MbU1DeGFfNExERExrSUJ1dUxPXzN3ci13MDVCbFdaNm1SQQ?oc=5",
-     "ts": "2026-12-07T07:31:18Z",
-     "summary": ""
-    }
-   ],
-   "tags": [],
-   "score": 40,
-   "level": "PROBABLE",
-   "alerted": "",
-   "status": "new"
   }
  ],
  "meta": {
   "started": "2026-10-14T06:27:48Z",
-  "last_run": "2026-12-14T07:31:04Z",
+  "last_run": "2026-12-14T07:40:50Z",
   "last_log": [
-   "rockstar_site: 0/6",
+   "rockstar_site: 0/7",
    "gnews_en: 97/100",
-   "gnews_ru: 77/100",
+   "gnews_ru: 76/98",
    "gamesbeat: 0/10",
    "vgc: 5/10",
    "insider_gaming: 1/10",
-   "ign: 2/20",
+   "ign: 3/20",
    "eurogamer: 0/100",
    "dexerto_gta: 3/50",
    "rockstarintel: 6/10",
