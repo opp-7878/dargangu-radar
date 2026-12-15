@@ -1,6 +1,32 @@
 {
  "stories": [
   {
+   "id": "2149a855b749",
+   "title": "GTA 6’s No Flushers Bunker Hides a Flooded Room Beneath Partridge Bay’s Coast",
+   "first_seen": "2026-12-15T09:50:49Z",
+   "updated": "2026-12-15T09:50:49Z",
+   "items": [
+    {
+     "id": "2149a855b749",
+     "src": "gnews_en",
+     "src_name": "Google News EN",
+     "outlet": "GTA BOOM",
+     "group": "media",
+     "weight": 50,
+     "alert": true,
+     "title": "GTA 6’s No Flushers Bunker Hides a Flooded Room Beneath Partridge Bay’s Coast",
+     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1jVGdEcTJqT3cwaUtrQ3FQYzg3U2tqVkdkQlkwMlQzTnpRamJWM29LbjZJak9xaGs5cXFmc0htM1VlMmdXSGc4TkNwdkFvSzZBb0RUQW9mVnRONFZHdm1pQlF4NXFiYUxBQjlVOHc1UQ?oc=5",
+     "ts": "2026-12-15T02:07:43Z",
+     "summary": ""
+    }
+   ],
+   "tags": [],
+   "score": 50,
+   "level": "PROBABLE",
+   "alerted": "",
+   "status": "new"
+  },
+  {
    "id": "c3b998a0509b",
    "title": "GTA 6: все треки Cocoteo FM — полный плейлист радиостанции",
    "first_seen": "2026-12-15T03:20:44Z",
@@ -83158,40 +83184,14 @@
     "at": "2026-12-08T09:50:57Z"
    },
    "msg_id": 3174
-  },
-  {
-   "id": "d0d5132a846c",
-   "title": "GTA 6 guide: A full walkthrough of all our tips and advice on Vice City systems",
-   "first_seen": "2026-12-08T09:40:50Z",
-   "updated": "2026-12-08T09:40:50Z",
-   "items": [
-    {
-     "id": "d0d5132a846c",
-     "src": "gnews_en",
-     "src_name": "Google News EN",
-     "outlet": "PC Gamer",
-     "group": "media",
-     "weight": 65,
-     "alert": true,
-     "title": "GTA 6 guide: A full walkthrough of all our tips and advice on Vice City systems",
-     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE15SkZlSFJwOUdjR191YmVGdVhTM2NXZkthSjJRc3B6ZkR4LWJiUEFxa3RXLWlYUGNBd2tmdjN6MkZLMXZ1TzlMX2V5N015dHRtZ1BPOFp1UUEzUUZLd1d6UU5RX3NCY21WM2VV?oc=5",
-     "ts": "2026-12-07T22:59:45Z",
-     "summary": ""
-    }
-   ],
-   "tags": [],
-   "score": 65,
-   "level": "PROBABLE",
-   "alerted": "late",
-   "status": "new"
   }
  ],
  "meta": {
   "started": "2026-10-14T06:27:48Z",
-  "last_run": "2026-12-15T09:40:49Z",
+  "last_run": "2026-12-15T09:50:49Z",
   "last_log": [
-   "rockstar_site: 0/8",
-   "gnews_en: 98/100",
+   "rockstar_site: 0/7",
+   "gnews_en: 96/100",
    "gnews_ru: 93/100",
    "gamesbeat: 0/10",
    "vgc: 5/10",
