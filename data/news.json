@@ -4,7 +4,7 @@
    "id": "2d7e6238befa",
    "title": "GTA 6 Side Job Payouts & Bonuses by Employer: Pete, Billy, Yasmani, Moses, Tyrone and Vicki",
    "first_seen": "2026-12-15T02:20:45Z",
-   "updated": "2026-12-15T02:20:45Z",
+   "updated": "2026-12-15T02:30:59Z",
    "items": [
     {
      "id": "2d7e6238befa",
@@ -18,17 +18,150 @@
      "url": "https://www.gtaboom.com/gta-6-side-job-payouts-by-employer-6468",
      "ts": "2026-12-15T02:11:44Z",
      "summary": "Pete's planes pay up to $20,000 and Vicki pays $50 for Girls' Trip. What every side job from Pete, Billy, Yasmani, Moses..."
+    },
+    {
+     "id": "ab756cca1dd9",
+     "src": "gnews_en",
+     "src_name": "Google News EN",
+     "outlet": "GTA BOOM",
+     "group": "media",
+     "weight": 50,
+     "alert": true,
+     "title": "GTA 6 Side Job Payouts & Bonuses by Employer: Pete, Billy, Yasmani, Moses, Tyrone and Vicki",
+     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9id1FGOTd1aDdDSVppTnFXTEt2cVVmTFU5amRyeFZqNkhpdGRpT19WSjFqZlA2eHExV3JRYk13ak1LaGRocHB6R3poYjNUeHE3dWJjdmtLOFVFSzBPeVdzZHFMcGVzYU0tYkFud1M2ZF8?oc=5",
+     "ts": "2026-12-15T02:25:48Z",
+     "summary": ""
     }
    ],
    "tags": [
     "цена/издания"
    ],
-   "score": 60,
+   "score": 73,
+   "level": "PROBABLE",
+   "alerted": "yellow",
+   "status": "new",
+   "ai_fail": 2,
+   "ai_error": "ValueError: нет полей: title_ru",
+   "msg_id": 3577
+  },
+  {
+   "id": "f2ee28df4dce",
+   "title": "What Every GTA 6 Story Mission Pays or Costs",
+   "first_seen": "2026-12-15T02:20:45Z",
+   "updated": "2026-12-15T02:30:59Z",
+   "items": [
+    {
+     "id": "f2ee28df4dce",
+     "src": "gtaboom",
+     "src_name": "GTA Boom",
+     "outlet": "",
+     "group": "fansite",
+     "weight": 45,
+     "alert": true,
+     "title": "GTA 6 Story Mode Mission Payouts and Costs in Story Order",
+     "url": "https://www.gtaboom.com/gta-6-story-mission-payouts-in-order-f4d4",
+     "ts": "2026-12-15T02:15:51Z",
+     "summary": "What each GTA 6 Story mission pays, bills or offers, chapter by chapter, so you can budget for the $15,000 Vice City savings target and Abe’s..."
+    },
+    {
+     "id": "ffc6368ab1b7",
+     "src": "gnews_en",
+     "src_name": "Google News EN",
+     "outlet": "GTA BOOM",
+     "group": "media",
+     "weight": 50,
+     "alert": true,
+     "title": "What Every GTA 6 Story Mission Pays or Costs",
+     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBWVUdBUGV4Q2ZEcmV4ZHFUMU5KSzBDTzdRYWptX2pIekVZTVM0SS1DN2lEYThIMk5TZUJxaksxajJyNGM0UlU2M3lRWnhSRnVNYnJaazN2Zko2akxuekVHRTl6MUh0S2FZRDlIalh3bjJVZDA?oc=5",
+     "ts": "2026-12-15T02:27:48Z",
+     "summary": ""
+    }
+   ],
+   "tags": [
+    "цена/издания"
+   ],
+   "score": 73,
+   "level": "PROBABLE",
+   "alerted": "yellow",
+   "status": "new",
+   "ai": {
+    "title_ru": "Сколько платят за миссии в GTA 6: цифры и цели",
+    "summary": "По данным GTA Boom, опубликован список выплат за сюжетные миссии GTA 6 и расходов. Цель накопить 15 000 долларов на Vice City достижима по ходу сюжета.",
+    "idea": "Короткий разбор: сколько платят за миссии и на что реально хватает. Зрителю важно понять, быстро ли копятся деньги и есть ли дефицит.",
+    "hook": "Сколько платят за миссии в GTA 6? Считаем деньги и цель в 15 000.",
+    "stars": 3,
+    "scale": 5,
+    "model": "GigaChat-3-Ultra",
+    "at": "2026-12-15T02:20:50Z"
+   },
+   "msg_id": 3576
+  },
+  {
+   "id": "1e5a983d6ba9",
+   "title": "Highest Paying GTA 6 Story Missions and Side Jobs Ranked by Payout",
+   "first_seen": "2026-12-15T02:20:45Z",
+   "updated": "2026-12-15T02:30:59Z",
+   "items": [
+    {
+     "id": "1e5a983d6ba9",
+     "src": "gtaboom",
+     "src_name": "GTA Boom",
+     "outlet": "",
+     "group": "fansite",
+     "weight": 45,
+     "alert": true,
+     "title": "Highest Paying GTA 6 Story Missions and Side Jobs Ranked by Payout",
+     "url": "https://www.gtaboom.com/gta-6-most-profitable-missions-and-jobs-ca3d",
+     "ts": "2026-12-15T02:16:31Z",
+     "summary": "Operation Savage Glory tops ranked story payouts at $50,000; Delivery Day pays $25,000 cash, while Saw Manhunt’s $30,000 includes $10,000 in BuckMe."
+    },
+    {
+     "id": "7f6a68636fb8",
+     "src": "gnews_en",
+     "src_name": "Google News EN",
+     "outlet": "GTA BOOM",
+     "group": "media",
+     "weight": 50,
+     "alert": true,
+     "title": "Highest Paying GTA 6 Story Missions and Side Jobs Ranked by Payout",
+     "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE8zM2ZoaExRYWZySnhzc1BwbmFtQ2lacGJoQ2lQMm1uVndUUm93Mlo0bUs0a013Slg1M0tXRk5GRGFQRXJ5Z1pzb1hLQ196cGd5Qm5SVU5tQVEwOFdlWGZGZlhhekdaaXBvWjNuWmhQVk5KSlhFal9z?oc=5",
+     "ts": "2026-12-15T02:27:49Z",
+     "summary": ""
+    }
+   ],
+   "tags": [
+    "цена/издания"
+   ],
+   "score": 73,
+   "level": "PROBABLE",
+   "alerted": "dup",
+   "status": "new"
+  },
+  {
+   "id": "38fac365f5af",
+   "title": "How to Keep Your Cash and Avoid Missing Rewards in GTA 6 Story Mode",
+   "first_seen": "2026-12-15T02:30:59Z",
+   "updated": "2026-12-15T02:30:59Z",
+   "items": [
+    {
+     "id": "38fac365f5af",
+     "src": "gnews_en",
+     "src_name": "Google News EN",
+     "outlet": "GTA BOOM",
+     "group": "media",
+     "weight": 50,
+     "alert": true,
+     "title": "How to Keep Your Cash and Avoid Missing Rewards in GTA 6 Story Mode",
+     "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5wQnZjSGdnbE4wN3V4UVFzdk1LZFZobDN2M3gzRnlTLUc0anFkc01ZTmtJaThGbXBYTlpUZ0lQNk9zZlFJaHBoLVdaTHZHZi1GNzZzcE9BWDhUM3c1MEhRa2FWNF9nbTRuX1NwUm9lNG9KT0tCVk1Nc3ppWXM3UQ?oc=5",
+     "ts": "2026-12-15T02:27:48Z",
+     "summary": ""
+    }
+   ],
+   "tags": [],
+   "score": 50,
    "level": "PROBABLE",
    "alerted": "",
-   "status": "new",
-   "ai_fail": 1,
-   "ai_error": "ValueError: нет полей: title_ru"
+   "status": "new"
   },
   {
    "id": "6f0df312a248",
@@ -54,73 +187,6 @@
    "score": 45,
    "level": "PROBABLE",
    "alerted": "",
-   "status": "new"
-  },
-  {
-   "id": "f2ee28df4dce",
-   "title": "GTA 6 Story Mode Mission Payouts and Costs in Story Order",
-   "first_seen": "2026-12-15T02:20:45Z",
-   "updated": "2026-12-15T02:20:45Z",
-   "items": [
-    {
-     "id": "f2ee28df4dce",
-     "src": "gtaboom",
-     "src_name": "GTA Boom",
-     "outlet": "",
-     "group": "fansite",
-     "weight": 45,
-     "alert": true,
-     "title": "GTA 6 Story Mode Mission Payouts and Costs in Story Order",
-     "url": "https://www.gtaboom.com/gta-6-story-mission-payouts-in-order-f4d4",
-     "ts": "2026-12-15T02:15:51Z",
-     "summary": "What each GTA 6 Story mission pays, bills or offers, chapter by chapter, so you can budget for the $15,000 Vice City savings target and Abe’s..."
-    }
-   ],
-   "tags": [
-    "цена/издания"
-   ],
-   "score": 60,
-   "level": "PROBABLE",
-   "alerted": "yellow",
-   "status": "new",
-   "ai": {
-    "title_ru": "Сколько платят за миссии в GTA 6: цифры и цели",
-    "summary": "По данным GTA Boom, опубликован список выплат за сюжетные миссии GTA 6 и расходов. Цель накопить 15 000 долларов на Vice City достижима по ходу сюжета.",
-    "idea": "Короткий разбор: сколько платят за миссии и на что реально хватает. Зрителю важно понять, быстро ли копятся деньги и есть ли дефицит.",
-    "hook": "Сколько платят за миссии в GTA 6? Считаем деньги и цель в 15 000.",
-    "stars": 3,
-    "scale": 5,
-    "model": "GigaChat-3-Ultra",
-    "at": "2026-12-15T02:20:50Z"
-   },
-   "msg_id": 3576
-  },
-  {
-   "id": "1e5a983d6ba9",
-   "title": "Highest Paying GTA 6 Story Missions and Side Jobs Ranked by Payout",
-   "first_seen": "2026-12-15T02:20:45Z",
-   "updated": "2026-12-15T02:20:45Z",
-   "items": [
-    {
-     "id": "1e5a983d6ba9",
-     "src": "gtaboom",
-     "src_name": "GTA Boom",
-     "outlet": "",
-     "group": "fansite",
-     "weight": 45,
-     "alert": true,
-     "title": "Highest Paying GTA 6 Story Missions and Side Jobs Ranked by Payout",
-     "url": "https://www.gtaboom.com/gta-6-most-profitable-missions-and-jobs-ca3d",
-     "ts": "2026-12-15T02:16:31Z",
-     "summary": "Operation Savage Glory tops ranked story payouts at $50,000; Delivery Day pays $25,000 cash, while Saw Manhunt’s $30,000 includes $10,000 in BuckMe."
-    }
-   ],
-   "tags": [
-    "цена/издания"
-   ],
-   "score": 60,
-   "level": "PROBABLE",
-   "alerted": "dup",
    "status": "new"
   },
   {
@@ -84077,11 +84143,11 @@
  ],
  "meta": {
   "started": "2026-10-14T06:27:48Z",
-  "last_run": "2026-12-15T02:20:50Z",
+  "last_run": "2026-12-15T02:31:03Z",
   "last_log": [
-   "rockstar_site: 0/6",
-   "gnews_en: 94/100",
-   "gnews_ru: 94/100",
+   "rockstar_site: 0/7",
+   "gnews_en: 95/100",
+   "gnews_ru: 93/100",
    "gamesbeat: 0/10",
    "vgc: 5/10",
    "insider_gaming: 2/10",
