@@ -1,6 +1,58 @@
 {
  "stories": [
   {
+   "id": "4095ba343d66",
+   "title": "AI Can Make GTA 6, According to Epic Games COO - IGN Daily Fix",
+   "first_seen": "2026-12-15T22:01:12Z",
+   "updated": "2026-12-15T22:20:43Z",
+   "items": [
+    {
+     "id": "4095ba343d66",
+     "src": "gnews_en",
+     "src_name": "Google News EN",
+     "outlet": "IGN",
+     "group": "media",
+     "weight": 70,
+     "alert": true,
+     "title": "AI Can Make GTA 6, According to Epic Games COO - IGN Daily Fix",
+     "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOU2VaVDVxR2RfaksxYUxCaTVkdXRfVXBvYzZSLWJ3VUtxZWprVzhOSEZOakR2WWNHeHNPUWlweDBGQXhYU2VMNzRoYzhETE1LWTBJdVA5QWxCUDBXUm5TLXNnSkpXLV9YVGRwX2QxLVluRlpIRDJnZi1scXN5VmxTOFlidG9wTS1OcjZJemdfaw?oc=5",
+     "ts": "2026-12-15T21:54:00Z",
+     "summary": ""
+    },
+    {
+     "id": "8bc7e026391a",
+     "src": "gnews_en",
+     "src_name": "Google News EN",
+     "outlet": "IGN India",
+     "group": "media",
+     "weight": 50,
+     "alert": true,
+     "title": "AI Can Make GTA 6, According to Epic Games COO - IGN Daily Fix",
+     "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQVnFHX2NMcFhmc1pKMklOMEp0RzFtNU14aVBMNWtDSkRIRTFMcW9CTVZhZ0lzWWFhSVFmdXBKWmF5RnJpd05rRGhSd3F3c1FTalRxdTdueG1NMU5mWVlndkw4ZnRFTGtqTU9aSHpFaVU0RWpMSzZuQVMtT0xZanE3ZDN0NHFBVFQ1UndYWmFQOGVDMi1vSGFuQWlRcV8zeDVWWXBZVHVEWGM?oc=5",
+     "ts": "2026-12-15T21:54:01Z",
+     "summary": ""
+    }
+   ],
+   "tags": [],
+   "score": 78,
+   "level": "PROBABLE",
+   "alerted": "yellow",
+   "status": "new",
+   "ai_fail": 1,
+   "ai_error": "JSONDecodeError: Expecting ':' delimiter: line 2 column 46 (char 47)",
+   "ai": {
+    "title_ru": "AI может сделать GTA 6 — заявление Epic Games",
+    "summary": "По данным IGN, операционный директор Epic Games заявил, что искусственный интеллект может создать GTA 6. Он связал это с возможностями движка Unreal Engine.",
+    "idea": "Угол: «AI делает GTA 6?» — коротко разбираем цитату Epic Games и спрашиваем, заменит ли нейросеть Rockstar. Зрителю интересно, потому что это напрямую касается графики, масштаба и сроков.",
+    "hook": "Epic Games заявила: AI может сделать GTA 6. Серьёзно?",
+    "stars": 3,
+    "scale": 5,
+    "model": "GigaChat-3-Ultra",
+    "at": "2026-12-15T22:20:46Z"
+   },
+   "msg_id": 3625
+  },
+  {
    "id": "ea1c4873d370",
    "title": "GTA 6 PC Release Date and GTA Online Update: What We Know",
    "first_seen": "2026-12-15T18:40:49Z",
@@ -201,34 +253,6 @@
    "level": "PROBABLE",
    "alerted": "",
    "status": "new"
-  },
-  {
-   "id": "4095ba343d66",
-   "title": "AI Can Make GTA 6, According to Epic Games COO - IGN Daily Fix",
-   "first_seen": "2026-12-15T22:01:12Z",
-   "updated": "2026-12-15T22:01:12Z",
-   "items": [
-    {
-     "id": "4095ba343d66",
-     "src": "gnews_en",
-     "src_name": "Google News EN",
-     "outlet": "IGN",
-     "group": "media",
-     "weight": 70,
-     "alert": true,
-     "title": "AI Can Make GTA 6, According to Epic Games COO - IGN Daily Fix",
-     "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOU2VaVDVxR2RfaksxYUxCaTVkdXRfVXBvYzZSLWJ3VUtxZWprVzhOSEZOakR2WWNHeHNPUWlweDBGQXhYU2VMNzRoYzhETE1LWTBJdVA5QWxCUDBXUm5TLXNnSkpXLV9YVGRwX2QxLVluRlpIRDJnZi1scXN5VmxTOFlidG9wTS1OcjZJemdfaw?oc=5",
-     "ts": "2026-12-15T21:54:00Z",
-     "summary": ""
-    }
-   ],
-   "tags": [],
-   "score": 70,
-   "level": "PROBABLE",
-   "alerted": "",
-   "status": "new",
-   "ai_fail": 1,
-   "ai_error": "JSONDecodeError: Expecting ':' delimiter: line 2 column 46 (char 47)"
   },
   {
    "id": "4ed1b4913fa7",
@@ -81835,209 +81859,14 @@
    "level": "PROBABLE",
    "alerted": "",
    "status": "new"
-  },
-  {
-   "id": "159c5dc06c84",
-   "title": "GTA VI официально заработала без консолей — Xbox Cloud Gaming принесла игру на телевизоры Samsung",
-   "first_seen": "2026-12-08T20:01:12Z",
-   "updated": "2026-12-08T22:10:54Z",
-   "items": [
-    {
-     "id": "159c5dc06c84",
-     "src": "gnews_ru",
-     "src_name": "Google News RU",
-     "outlet": "3DNews",
-     "group": "media_ru",
-     "weight": 40,
-     "alert": true,
-     "title": "GTA VI официально заработала без консолей — Xbox Cloud Gaming принесла игру на телевизоры Samsung",
-     "url": "https://news.google.com/rss/articles/CBMiPkFVX3lxTFBoLUtmZVotM3pGMFhfNlJJY1RWN3FCT2l1NTROS014Q3ZlNEYyQl9fQVBxUkE2TDg2NE1SVjdR0gHCAUFVX3lxTE1UdDBPTDR1dTM1SU1NR2hmcFZTc0xiQWxTdGlqaFlMalBtN0ZvVjl1OXJlcUdwY2xPaXh6QmIwM1J5Sk9ZQTA3VVBUbHM2dy1TQkd6eDEyZ2hnLWRyaGt3ZC1INnF0TWdIN3BTNlFyeW9HWVFuaklJck1PWUtjTVVEQ29Jd1R5ekJSb0dkMmlLcFdMNXpfdDMycUFyTGgyLXdxUU1sbnhBMGZNOW9hYy0wTHJqQVo5bGhRUVVQa0FWRTl3?oc=5",
-     "ts": "2026-12-08T19:30:00Z",
-     "summary": ""
-    },
-    {
-     "id": "3ee665dbc9d0",
-     "src": "gnews_ru",
-     "src_name": "Google News RU",
-     "outlet": "3DNews",
-     "group": "media_ru",
-     "weight": 40,
-     "alert": true,
-     "title": "GTA VI официально заработала без консолей — Xbox Cloud Gaming принесла игру на телевизоры Samsung",
-     "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPOHBEMm5HUHAzc2c1SDFmbWRodjhSc3pJMzRUU0VtN2dHS3ZFMVdfNUk4cUdiNi1TdjBuRkYyMXp4OVVGcVo0T2xLTTU3ZEpWeTk2U01OcldOU2NOcXM1MzJwUEp6RUotUkxiaU04RGJvaDV0UVZ0UEtTdjMwT3o3ZzRpbUNlclJiY0F6X2k2YkdXOG5SaW4wNUFWblN0WlZPN2ZkeXBDNFdfM3duakRteHRodDFPVkRjWlNjRNIBwgFBVV95cUxNVHQwT0w0dXUzNUlNTUdoZnBWU3NMYkFsU3RpamhZTGpQbTdGb1Y5dTlyZXFHcGNsT2l4ekJiMDNSeUpPWUEwN1VQVGxzNnctU0JHengxMmdoZy1kcmhrd2QtSDZxdE1nSDdwUzZRcnlvR1lRbmpJSXJNT1lLY01VRENvSXdUeXpCUm9HZDJpS3BXTDV6X3QzMnFBckxoMi13cVFNbG54QTBmTTlvYWMtMExyakFaOWxoUVFVUGtBVkU5dw?oc=5",
-     "ts": "2026-12-08T19:30:00Z",
-     "summary": ""
-    }
-   ],
-   "tags": [],
-   "score": 40,
-   "level": "PROBABLE",
-   "alerted": "",
-   "status": "new"
-  },
-  {
-   "id": "a2b8015252fe",
-   "title": "Samsung Now Lets You Play GTA 6 Without A Console",
-   "first_seen": "2026-12-08T19:01:09Z",
-   "updated": "2026-12-08T22:10:54Z",
-   "items": [
-    {
-     "id": "a2b8015252fe",
-     "src": "gnews_en",
-     "src_name": "Google News EN",
-     "outlet": "GameSpot",
-     "group": "media",
-     "weight": 65,
-     "alert": true,
-     "title": "Samsung Now Lets You Play GTA 6 Without A Console",
-     "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNUEZBVW82QXVQS2dDVmxXTGZET3poTDZUN25yc0w0Ujg5MHg4ZWFGcllhc2NfcVNRLXk3U3JadlNZMV9LcmQxVlBGaTZKZlVFQjFPd0o5M3VMdEdHVFdBMG1QcG9PY0NjUHVJZmlBNUtrRUREYXJBSGJXXzlLTThnd09wNl90aGhyMzFuRA?oc=5",
-     "ts": "2026-12-08T18:53:04Z",
-     "summary": ""
-    },
-    {
-     "id": "00a18132fe8e",
-     "src": "gnews_en",
-     "src_name": "Google News EN",
-     "outlet": "Kotaku",
-     "group": "media",
-     "weight": 65,
-     "alert": true,
-     "title": "There’s Now A Way To Play GTA 6 Without A Game Console",
-     "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOYnZ4SVhEOUdoS2lVbEp3QTdqZGxOYjNMTTBCU0RUQWNXdWFsTzhKVGdpM0xOU0ozbExrLUpqaTNhU1JybDFqSXI4aXM5UjZZamc2QnJoUXFjazJNVURuWWN1Vkw0X3EzWHFmWnZ3RDVPUWZ0aHVORjE3NHBIWGdkR1M5emU2S1N1bVpr?oc=5",
-     "ts": "2026-12-08T22:00:36Z",
-     "summary": ""
-    }
-   ],
-   "tags": [],
-   "score": 73,
-   "level": "PROBABLE",
-   "alerted": "yellow",
-   "status": "new",
-   "ai": {
-    "title_ru": "Samsung: GTA 6 на ТВ без консоли",
-    "summary": "По данным GameSpot, Samsung добавила GTA 6 в приложение Gaming Hub, позволяя запускать игру на телевизорах без консоли. Для этого используется облачный стриминг, а не нативная версия.",
-    "idea": "Показать запуск GTA 6 на телевизоре Samsung через Gaming Hub без PS5/Xbox. Зрителю важно: как это выглядит, есть ли задержка и нужен ли геймпад.",
-    "hook": "GTA 6 на телевизоре Samsung без PS5 и Xbox — реально?",
-    "stars": 3,
-    "scale": 5,
-    "model": "GigaChat-3-Ultra",
-    "at": "2026-12-08T19:01:12Z"
-   },
-   "msg_id": 3221
-  },
-  {
-   "id": "b1371a3f9d36",
-   "title": "GTA 6: Discharge Time | Gameplay Walkthrough (4K)",
-   "first_seen": "2026-12-08T22:10:54Z",
-   "updated": "2026-12-08T22:10:54Z",
-   "items": [
-    {
-     "id": "b1371a3f9d36",
-     "src": "gnews_en",
-     "src_name": "Google News EN",
-     "outlet": "IGN",
-     "group": "media",
-     "weight": 70,
-     "alert": true,
-     "title": "GTA 6: Discharge Time | Gameplay Walkthrough (4K)",
-     "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1JM1p5S3YySkZ2UW9zRWpGUk9VZHN4TnBqcVktYkRyOVRFa3V4VWp0dEtDOE02RUwtc3c0a29lcmdaeTUyLWZkdHdNMW1Jb081Sl9VVEVZaDdUb1JLZ3BCb0xBam1OUGUwX0Vqay1hX1R3VU80dV9QZExTTQ?oc=5",
-     "ts": "2026-12-08T18:50:14Z",
-     "summary": ""
-    }
-   ],
-   "tags": [
-    "геймплей"
-   ],
-   "score": 85,
-   "level": "PROBABLE",
-   "alerted": "late",
-   "status": "new"
-  },
-  {
-   "id": "6d28e02af513",
-   "title": "I spent two days in GTA 6 hunting The Gliding Man and this is what I found",
-   "first_seen": "2026-12-08T22:10:54Z",
-   "updated": "2026-12-08T22:10:54Z",
-   "items": [
-    {
-     "id": "6d28e02af513",
-     "src": "gnews_en",
-     "src_name": "Google News EN",
-     "outlet": "GAMINGbible",
-     "group": "media",
-     "weight": 50,
-     "alert": true,
-     "title": "I spent two days in GTA 6 hunting The Gliding Man and this is what I found",
-     "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9EMG5mUUxCVjRlMlpKSkdQbTRoWUFoLXdFYVV1bk40Qm9oYV9qdlRJUEZTWldXNEMydVhNSVlwOUFQUG9fcFlWU0p2UzJLVVI5emZicDlxUEZNaWZNYzBWUmhnRmVzZWl6cExENThLZ2tiOFFBSWE3emNB?oc=5",
-     "ts": "2026-12-08T22:00:03Z",
-     "summary": ""
-    }
-   ],
-   "tags": [],
-   "score": 50,
-   "level": "PROBABLE",
-   "alerted": "",
-   "status": "new"
-  },
-  {
-   "id": "de41f1cf3049",
-   "title": "4 Musicians You Probably Didn’t Realize Were Voice Characters in ‘GTA 6’",
-   "first_seen": "2026-12-08T22:10:54Z",
-   "updated": "2026-12-08T22:10:54Z",
-   "items": [
-    {
-     "id": "de41f1cf3049",
-     "src": "gnews_en",
-     "src_name": "Google News EN",
-     "outlet": "VICE",
-     "group": "media",
-     "weight": 50,
-     "alert": true,
-     "title": "4 Musicians You Probably Didn’t Realize Were Voice Characters in ‘GTA 6’",
-     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPVk80N3paOW9PMG0zRE95UGNReXZqMjhydGhOS1lpRTQ5OVpBSUZnYnhuM3RZemdOTDMxcHlzZGRyZk15dlZHLVJLb3VzQkU3dkVNbDRtUzdXbFBmWTRybElSdnFSUUNZaDZaVHM4TjlPSktIWkpjUFZEWEI1anRodFROcGVESER2TlpETjc4cUNoOWVyMzlqWVROeVBMd25IUUJ3Mw?oc=5",
-     "ts": "2026-12-08T22:04:55Z",
-     "summary": ""
-    }
-   ],
-   "tags": [],
-   "score": 50,
-   "level": "PROBABLE",
-   "alerted": "",
-   "status": "new"
-  },
-  {
-   "id": "37cb24456380",
-   "title": "Samsung Brings GTA VI to Gaming Hub, Giving Lapsed Gamers Like Me Another Reason to Love My TV",
-   "first_seen": "2026-12-08T22:10:54Z",
-   "updated": "2026-12-08T22:10:54Z",
-   "items": [
-    {
-     "id": "37cb24456380",
-     "src": "gnews_en",
-     "src_name": "Google News EN",
-     "outlet": "CE Pro",
-     "group": "media",
-     "weight": 50,
-     "alert": true,
-     "title": "Samsung Brings GTA VI to Gaming Hub, Giving Lapsed Gamers Like Me Another Reason to Love My TV",
-     "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNSEJLSGtEWnFFTDh2SjM3ZXczcVNuRnJUM0VHeTdKZnBVd1RHOW1heFk4b3ExM1U1bnNOLW91QWE2UzNqX0R5X3VqaDJHRUowcE43WXhvTmxuR3J0SHlGX1NNSnlzTFNiQ1c1LUZReVhOeDVRWk1tcDVUN2ZoUzMzRVppYWZyUHJKWHNibGVvcXVyRHRXVVFEZ2dVbDVjWS1MQXVLbXJETFpnbFMxVVFoN0R1MGZndGV1alFRWmdPT3lLQVlWVjFv?oc=5",
-     "ts": "2026-12-08T22:08:25Z",
-     "summary": ""
-    }
-   ],
-   "tags": [],
-   "score": 50,
-   "level": "PROBABLE",
-   "alerted": "",
-   "status": "new"
   }
  ],
  "meta": {
   "started": "2026-10-14T06:27:48Z",
-  "last_run": "2026-12-15T22:10:48Z",
+  "last_run": "2026-12-15T22:20:46Z",
   "last_log": [
-   "rockstar_site: 0/13",
-   "gnews_en: 93/100",
+   "rockstar_site: 0/14",
+   "gnews_en: 94/100",
    "gnews_ru: 97/100",
    "gamesbeat: 0/10",
    "vgc: 4/10",
