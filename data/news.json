@@ -81692,11 +81692,11 @@
  ],
  "meta": {
   "started": "2026-10-14T06:27:48Z",
-  "last_run": "2026-12-15T22:51:21Z",
+  "last_run": "2026-12-15T23:01:14Z",
   "last_log": [
-   "⚠️ rockstar_site: HTTP Error 503: Service Unavailable",
-   "⚠️ gnews_en: HTTP Error 503: Service Unavailable",
-   "⚠️ gnews_ru: HTTP Error 503: Service Unavailable",
+   "rockstar_site: 0/14",
+   "⚠️ gnews_en: HTTP Error 429: Too Many Requests",
+   "⚠️ gnews_ru: HTTP Error 429: Too Many Requests",
    "gamesbeat: 0/10",
    "vgc: 4/10",
    "insider_gaming: 2/10",
