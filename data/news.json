@@ -81688,95 +81688,15 @@
     "at": "2026-12-08T23:01:21Z"
    },
    "msg_id": 3238
-  },
-  {
-   "id": "a05f81ac7a4f",
-   "title": "Сразу после GIMZZY LARP создатель CNF LARP переписал порт GTA 6 с Rust на C++ с нуля ради 60 FPS без генерации",
-   "first_seen": "2026-12-08T22:50:57Z",
-   "updated": "2026-12-08T22:50:57Z",
-   "items": [
-    {
-     "id": "a05f81ac7a4f",
-     "src": "gnews_ru",
-     "src_name": "Google News RU",
-     "outlet": "GoHa.Ru",
-     "group": "media_ru",
-     "weight": 40,
-     "alert": true,
-     "title": "Сразу после GIMZZY LARP создатель CNF LARP переписал порт GTA 6 с Rust на C++ с нуля ради 60 FPS без генерации",
-     "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQTG1YQUFYdnpFQ3FhRU1hVEtQRTFUTm5hYVZEZUlCR0twdnJINzdwWDE4ZlFzVy01SkJrVnBBbllzS1Z2RGpSTHFpcWViTF9vRDctOWdEYV9Na2thdlpaZVJfdmZLdUdaYkdiMXZKNzBKejg3bk0tRVNoWVJRcnRXc0E5YWU3V1ZXaTdVaS1IZFpYbkZvTEJWRDcxNkllbjBsM0dPLUJ5U0VNSDRjeG9IaDlLNzNUZmdiakc4LVZHUlFjR0d6OVBpcDlwSFJqQWVU?oc=5",
-     "ts": "2026-12-08T22:39:24Z",
-     "summary": ""
-    }
-   ],
-   "tags": [],
-   "score": 40,
-   "level": "PROBABLE",
-   "alerted": "",
-   "status": "new"
-  },
-  {
-   "id": "d333d5e51e9f",
-   "title": "Michael McDonald, Justice Find Common Ground In ‘GTA VI’",
-   "first_seen": "2026-12-08T22:40:51Z",
-   "updated": "2026-12-08T22:40:51Z",
-   "items": [
-    {
-     "id": "d333d5e51e9f",
-     "src": "gnews_en",
-     "src_name": "Google News EN",
-     "outlet": "SPIN Magazine",
-     "group": "media",
-     "weight": 50,
-     "alert": true,
-     "title": "Michael McDonald, Justice Find Common Ground In ‘GTA VI’",
-     "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPejR0QURBYmlPRzl3eEdET0dNQURVVmdkTXpCZGFnbU82R3ZyYzNjNFotNUFtbnNnbi04clpQMTNYY2lKWG1lSm0yN196a2JUM1plYVJrT1M2VXpCMzc4bmJueDRWaVllTWl0M0xUZ0l6dFRSZGo0Y1UxOExYWWpHTkRCYW52Zw?oc=5",
-     "ts": "2026-12-08T17:30:00Z",
-     "summary": ""
-    }
-   ],
-   "tags": [],
-   "score": 50,
-   "level": "PROBABLE",
-   "alerted": "",
-   "status": "new"
-  },
-  {
-   "id": "30af04d30051",
-   "title": "Энтузиасты выпустили сборку GIMZZY LARP v2.0.0 для запуска Grand Theft Auto 6 на ПК: прирост частоты кадров достигает 60%",
-   "first_seen": "2026-12-08T22:40:51Z",
-   "updated": "2026-12-08T22:40:51Z",
-   "items": [
-    {
-     "id": "30af04d30051",
-     "src": "gnews_ru",
-     "src_name": "Google News RU",
-     "outlet": "GoHa.Ru",
-     "group": "media_ru",
-     "weight": 40,
-     "alert": true,
-     "title": "Энтузиасты выпустили сборку GIMZZY LARP v2.0.0 для запуска Grand Theft Auto 6 на ПК: прирост частоты кадров достигает 60%",
-     "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQQnFtd3pYdW40Q0lDaktiWFNWNklaRVJqeXdfTlF2ajduenhDZ2E2Tkp6cE5VdGdyamN3U0xLa1ZwSXRaTnJWOFp0YldPVTlVTEhTbkU0MklMRF92TWRJaTBIRXN0ZEVza29XNWdxckRkZXFEb3M4TEdRNldqUU1XZWo1MnozZUFKd0NabTNjM0QwUzdHcGE5MGp6TnRlak1na0p4TkhkZXM3TVVGek0telU0M2JYUkNSN3gzanphM1h1RUFnbEJPYlFKVzF1dzBmLUptMnJ6RFJCSkIyVjk0?oc=5",
-     "ts": "2026-12-08T22:35:17Z",
-     "summary": ""
-    }
-   ],
-   "tags": [
-    "ПК"
-   ],
-   "score": 55,
-   "level": "PROBABLE",
-   "alerted": "dup",
-   "status": "new"
   }
  ],
  "meta": {
   "started": "2026-10-14T06:27:48Z",
-  "last_run": "2026-12-15T22:40:47Z",
+  "last_run": "2026-12-15T22:51:21Z",
   "last_log": [
-   "rockstar_site: 0/14",
-   "gnews_en: 93/100",
-   "gnews_ru: 94/100",
+   "⚠️ rockstar_site: HTTP Error 503: Service Unavailable",
+   "⚠️ gnews_en: HTTP Error 503: Service Unavailable",
+   "⚠️ gnews_ru: HTTP Error 503: Service Unavailable",
    "gamesbeat: 0/10",
    "vgc: 4/10",
    "insider_gaming: 2/10",
