@@ -1,6 +1,32 @@
 {
  "stories": [
   {
+   "id": "d1c4cdf89583",
+   "title": "GPT-6.3 Astra способна создать карту масштабом с Леониду из GTA VI за несколько месяцев — Epic Games",
+   "first_seen": "2026-12-15T07:40:44Z",
+   "updated": "2026-12-15T07:40:44Z",
+   "items": [
+    {
+     "id": "d1c4cdf89583",
+     "src": "gnews_ru",
+     "src_name": "Google News RU",
+     "outlet": "Клуб DNS",
+     "group": "media_ru",
+     "weight": 40,
+     "alert": true,
+     "title": "GPT-6.3 Astra способна создать карту масштабом с Леониду из GTA VI за несколько месяцев — Epic Games",
+     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPNXFqcTdMcDZSclBWNEUyS0RXRG4weUV4bjRxSjJvUkVoZFZDRVhpX1VsY2VNSDc1RExzOVo1emdFTlhYWnQ3cXBYSXJ0dW1oelc2SnZIRW9mdmE4VmF6TEZEM2xqZlp0ZVV2b2c3N1BLZ29lSl9UN3BjMVVJcVZzWkFtWVJkVk5BbWc2RlB1dVRmLTlfczRQXzN3NHlCZ2R6dnNiYzFn0gGrAUFVX3lxTE82OC1uSHRMLTNJb3Y5SWQ2R1NEMV9MQTdMRXVUOVMxWFpkOGFQR3JDbm8ybUxHWjZkTnk5b2dKV1ZJLThNV2tTd1QzanYtX1lLU0Z2VGJJYlJwX3FnbWxVWW02eUNweGExeEwta3NZcFJYWTh4YXo2RWdrekNOdG5Kb0Fxdk95ejJTeHJmXy0ybzlCS182cWJObm1HSTNaeHBIcEF3ZkI0LXdLRQ?oc=5",
+     "ts": "2026-12-15T07:33:28Z",
+     "summary": ""
+    }
+   ],
+   "tags": [],
+   "score": 40,
+   "level": "PROBABLE",
+   "alerted": "",
+   "status": "new"
+  },
+  {
    "id": "8d59cc099ba3",
    "title": "Тайна Парящего человека в GTA 6 - Все пожарные вышки, улики и код от сарая",
    "first_seen": "2026-12-15T07:31:06Z",
@@ -83202,11 +83228,11 @@
  ],
  "meta": {
   "started": "2026-10-14T06:27:48Z",
-  "last_run": "2026-12-15T07:31:06Z",
+  "last_run": "2026-12-15T07:40:44Z",
   "last_log": [
-   "⚠️ rockstar_site: HTTP Error 429: Too Many Requests",
-   "gnews_en: 96/100",
-   "gnews_ru: 93/100",
+   "rockstar_site: 0/7",
+   "gnews_en: 97/100",
+   "gnews_ru: 94/100",
    "gamesbeat: 0/10",
    "vgc: 5/10",
    "insider_gaming: 2/10",
