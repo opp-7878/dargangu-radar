@@ -1,6 +1,32 @@
 {
  "stories": [
   {
+   "id": "b1d953287971",
+   "title": "GTA 6 Ocean Floor: 13 Secrets to Find",
+   "first_seen": "2026-12-15T13:50:43Z",
+   "updated": "2026-12-15T13:50:43Z",
+   "items": [
+    {
+     "id": "b1d953287971",
+     "src": "gnews_en",
+     "src_name": "Google News EN",
+     "outlet": "GameByte",
+     "group": "media",
+     "weight": 50,
+     "alert": true,
+     "title": "GTA 6 Ocean Floor: 13 Secrets to Find",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBrVkZ0Mkc1U1YycndwRVdLajVWWFVQUXhiSGxocVJpOGRkNFBXeDlpZGxRREFXaHhld3VneXBjMEE3U1pBcTNuSm5pc0sta1ZCYmdaZERn?oc=5",
+     "ts": "2026-12-15T13:46:35Z",
+     "summary": ""
+    }
+   ],
+   "tags": [],
+   "score": 50,
+   "level": "PROBABLE",
+   "alerted": "",
+   "status": "new"
+  },
+  {
    "id": "7c2ca50cee3b",
    "title": "Vice City Stories runs on GTA 6's in-game console with custom PS2 emulator",
    "first_seen": "2026-12-14T15:50:49Z",
@@ -83005,39 +83031,13 @@
    "level": "PROBABLE",
    "alerted": "",
    "status": "new"
-  },
-  {
-   "id": "10163552891a",
-   "title": "Один запоздалый обзор лишил GTA VI исторического рекорда",
-   "first_seen": "2026-12-08T13:40:49Z",
-   "updated": "2026-12-08T13:40:49Z",
-   "items": [
-    {
-     "id": "10163552891a",
-     "src": "gnews_ru",
-     "src_name": "Google News RU",
-     "outlet": "Caliber.Az",
-     "group": "media_ru",
-     "weight": 40,
-     "alert": true,
-     "title": "Один запоздалый обзор лишил GTA VI исторического рекорда",
-     "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQOUNOM2Fvbmt3cmFKVG9rMlBpVFF2aDlacWhMcGFXbHV0a3ZGb2I2Zk1mUEtwdFRucjhTQUtGdzVwMXZZUlRFSVF1MF9rdjN1ajJfR09PQjVOZldBMDNwN3h1bWhONDVCMWpvSEdCVlFqRVhsTl9oNElYbWN1TWY3NXU3ZUZEbnhXNEE?oc=5",
-     "ts": "2026-12-08T02:59:57Z",
-     "summary": ""
-    }
-   ],
-   "tags": [],
-   "score": 40,
-   "level": "PROBABLE",
-   "alerted": "",
-   "status": "new"
   }
  ],
  "meta": {
   "started": "2026-10-14T06:27:48Z",
-  "last_run": "2026-12-15T13:40:47Z",
+  "last_run": "2026-12-15T13:50:43Z",
   "last_log": [
-   "rockstar_site: 0/6",
+   "rockstar_site: 0/4",
    "gnews_en: 96/100",
    "gnews_ru: 93/100",
    "gamesbeat: 0/10",
