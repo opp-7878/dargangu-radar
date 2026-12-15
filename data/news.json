@@ -1,6 +1,58 @@
 {
  "stories": [
   {
+   "id": "8d59cc099ba3",
+   "title": "Тайна Парящего человека в GTA 6 - Все пожарные вышки, улики и код от сарая",
+   "first_seen": "2026-12-15T07:31:06Z",
+   "updated": "2026-12-15T07:31:06Z",
+   "items": [
+    {
+     "id": "8d59cc099ba3",
+     "src": "gnews_ru",
+     "src_name": "Google News RU",
+     "outlet": "PlayGround.ru",
+     "group": "media_ru",
+     "weight": 40,
+     "alert": true,
+     "title": "Тайна Парящего человека в GTA 6 - Все пожарные вышки, улики и код от сарая",
+     "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPbGd1X0dfMGZoSVZ1eU5OWVBlX210MFJCLWJKYVlUTnBRWjNRLTdyTG9JaTJkNHNnc2x0SzJkSnozSXlNX25OTms2b0lDZzZ3eXZNLW1QcmVRRldJamFKVV9IVmk4dmFhRTN6QjJfRG9xX05MRE5oN051S0dBbWhqZ3BHZEtyY2NxWHhYR3VxWDBPSGNjdm55WnZ0MGowQVJqaTczTzRTdTJTZ3FJc1pZcGxpZC16MWVweWM3ZVlaMUZSdw?oc=5",
+     "ts": "2026-12-15T07:09:46Z",
+     "summary": ""
+    }
+   ],
+   "tags": [],
+   "score": 40,
+   "level": "PROBABLE",
+   "alerted": "",
+   "status": "new"
+  },
+  {
+   "id": "ac09801e7437",
+   "title": "GTA 6's Mandy: Lexie Shoaibi on Her Viral Moment",
+   "first_seen": "2026-12-15T07:31:06Z",
+   "updated": "2026-12-15T07:31:06Z",
+   "items": [
+    {
+     "id": "ac09801e7437",
+     "src": "gnews_en",
+     "src_name": "Google News EN",
+     "outlet": "destroy all fanboys!",
+     "group": "media",
+     "weight": 50,
+     "alert": true,
+     "title": "GTA 6's Mandy: Lexie Shoaibi on Her Viral Moment",
+     "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPTFk3VkwyRllHY3JmRy1pYUQ3N3JPN3VpY2FmWkFWZ2V2RTRKZFc0SkxvR1hjaGR3U20zN3RRVGN2V0hrNHdHQjdpdjBTQXJ3dThiWGxNdko4aWltd2ZkVWNyMnpnRGpfaWdqYWhZZlpsN2taTzQ1bl81bEl4Q0xJaQ?oc=5",
+     "ts": "2026-12-15T07:16:31Z",
+     "summary": ""
+    }
+   ],
+   "tags": [],
+   "score": 50,
+   "level": "PROBABLE",
+   "alerted": "",
+   "status": "new"
+  },
+  {
    "id": "f13b87c2861f",
    "title": "At 250GB, Final Fantasy 7 Revelation Is Bigger Than GTA 6, PC Specs Confirmed",
    "first_seen": "2026-12-14T13:50:48Z",
@@ -83146,40 +83198,14 @@
    "level": "PROBABLE",
    "alerted": "",
    "status": "new"
-  },
-  {
-   "id": "19b66171a26b",
-   "title": "Rockstar Rewrote GTA VI Vehicle Physics With a Gran Turismo Driver",
-   "first_seen": "2026-12-08T07:31:00Z",
-   "updated": "2026-12-08T07:31:00Z",
-   "items": [
-    {
-     "id": "19b66171a26b",
-     "src": "gnews_en",
-     "src_name": "Google News EN",
-     "outlet": "BoxThisLap",
-     "group": "media",
-     "weight": 50,
-     "alert": true,
-     "title": "Rockstar Rewrote GTA VI Vehicle Physics With a Gran Turismo Driver",
-     "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNRDBLSmQ5aVI3M1B1ZG5UTnplbWQxMzVMdWZLN1A0U0tQN2ItS3lVV0dvejQ2Z1JzT3dLeDFvQV90VVE3dWVrcWkzcTk2RzVocUdOVnY4Q09ZeHZKelQxNXhNbHNTeUNycjM3MUFlSGpTTm1Xb1FDSUtfSUlNV1kwNzJTclljcWFDOWZXVFBtaw?oc=5",
-     "ts": "2026-12-08T06:57:47Z",
-     "summary": ""
-    }
-   ],
-   "tags": [],
-   "score": 50,
-   "level": "PROBABLE",
-   "alerted": "",
-   "status": "new"
   }
  ],
  "meta": {
   "started": "2026-10-14T06:27:48Z",
-  "last_run": "2026-12-15T07:20:49Z",
+  "last_run": "2026-12-15T07:31:06Z",
   "last_log": [
-   "rockstar_site: 0/6",
-   "gnews_en: 95/100",
+   "⚠️ rockstar_site: HTTP Error 429: Too Many Requests",
+   "gnews_en: 96/100",
    "gnews_ru: 93/100",
    "gamesbeat: 0/10",
    "vgc: 5/10",
