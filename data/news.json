@@ -78355,41 +78355,15 @@
    "level": "PROBABLE",
    "alerted": "",
    "status": "new"
-  },
-  {
-   "id": "acee1c3ea8a0",
-   "title": "GTA VI leads The Game Awards in downtown L.A. with eight nominations — and the GOTY fight is wilder than it looks",
-   "first_seen": "2026-12-09T19:01:10Z",
-   "updated": "2026-12-09T19:01:10Z",
-   "items": [
-    {
-     "id": "acee1c3ea8a0",
-     "src": "gnews_en",
-     "src_name": "Google News EN",
-     "outlet": "Secret Los Angeles",
-     "group": "media",
-     "weight": 50,
-     "alert": true,
-     "title": "GTA VI leads The Game Awards in downtown L.A. with eight nominations — and the GOTY fight is wilder than it looks",
-     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBjVGE2UURrcE1ac1dWZ0ltWVl1RXpMWWxRbEl1UTY5ZlZsd3FwQTdEeEdWRUlXYXNPVTZiZGRoclpFLVNiRmtjLWVhQzRqLUhUMFFraUJZS0ZOS3NIakg0?oc=5",
-     "ts": "2026-12-09T18:41:51Z",
-     "summary": ""
-    }
-   ],
-   "tags": [],
-   "score": 50,
-   "level": "PROBABLE",
-   "alerted": "",
-   "status": "new"
   }
  ],
  "meta": {
   "started": "2026-10-14T06:27:48Z",
-  "last_run": "2026-12-16T18:50:54Z",
+  "last_run": "2026-12-16T19:01:28Z",
   "last_log": [
-   "rockstar_site: 0/22",
+   "⚠️ rockstar_site: HTTP Error 429: Too Many Requests",
    "gnews_en: 98/100",
-   "gnews_ru: 81/100",
+   "gnews_ru: 80/100",
    "gamesbeat: 0/10",
    "vgc: 7/10",
    "insider_gaming: 0/10",
