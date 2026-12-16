@@ -1,6 +1,93 @@
 {
  "stories": [
   {
+   "id": "ce7b2eb2e33d",
+   "title": "Tom Hardy 'holding up' filming of MobLand because of his Grand Theft Auto VI habit",
+   "first_seen": "2026-12-16T10:01:14Z",
+   "updated": "2026-12-16T11:20:45Z",
+   "items": [
+    {
+     "id": "ce7b2eb2e33d",
+     "src": "gnews_en",
+     "src_name": "Google News EN",
+     "outlet": "Female First",
+     "group": "media",
+     "weight": 50,
+     "alert": true,
+     "title": "Tom Hardy 'holding up' filming of MobLand because of his Grand Theft Auto VI habit",
+     "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNNENQbVE0T1JaRkFKQ0ZBUWdURHpMVDdTS2FwTEV1MHhvTFRRWXFldUtBT0kzRS1Lcks4R2ZEV3EtTl93UnNKLW13OVVYLXlqWTJEZDFmNmxWMGV0MnJwT0FiN242SDlMM2gtSlNaU2hrRi1PejhTZXZMRDJzY3JadWF6bVUtUW8tRWhHN0tkei0zeUZwU0l2WGZrLW9zakxlT2p1LURpYllyY0JMSVE?oc=5",
+     "ts": "2026-12-16T09:21:35Z",
+     "summary": ""
+    },
+    {
+     "id": "6b7760c974ab",
+     "src": "gnews_en",
+     "src_name": "Google News EN",
+     "outlet": "Yahoo News UK",
+     "group": "media",
+     "weight": 50,
+     "alert": true,
+     "title": "Tom Hardy 'holding up' filming of MobLand because of his Grand Theft Auto VI habit",
+     "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFAzZWVfMmNVUkg2cUZRRkVVcEJ0OFVtQkw0WDJXTkxycEF2RjhHU2FNUmItWjlRT0ZrX3JWelRhWEhpVlFZUTl4VEpMaWpzbnpQbFFlcGJmbnVLczVnMjZXY1hXVmZQbWFKWXBPZWZWR3dJdnR4ZHQxQWlCUTR5bG8?oc=5",
+     "ts": "2026-12-16T09:00:00Z",
+     "summary": ""
+    }
+   ],
+   "tags": [],
+   "score": 58,
+   "level": "PROBABLE",
+   "alerted": "yellow",
+   "status": "new",
+   "ai": {
+    "title_ru": "Том Харди срывает съёмки MobLand из-за GTA 6",
+    "summary": "По данным Female First и Yahoo News UK, Том Харди задерживает съёмки сериала MobLand из-за увлечения GTA 6. Издания ссылаются на съёмочную группу, отмечая, что актёр много времени проводит в игре.",
+    "idea": "Короткий ролик: «звезда сорвала график из-за GTA 6» — контраст статуса актёра и игры. В кадре — заголовки, кадры MobLand и GTA 6, быстрый монтаж и вопрос зрителю.",
+    "hook": "Том Харди срывает съёмки MobLand — виновата GTA 6.",
+    "stars": 3,
+    "scale": 5,
+    "model": "GigaChat-3-Ultra",
+    "at": "2026-12-16T11:20:51Z"
+   },
+   "msg_id": 3643
+  },
+  {
+   "id": "692f6f9fa3c4",
+   "title": "GTA 6 Chapter 5 Mission List: Every Mission in Order & Point Of No Return",
+   "first_seen": "2026-12-16T11:20:45Z",
+   "updated": "2026-12-16T11:20:45Z",
+   "items": [
+    {
+     "id": "692f6f9fa3c4",
+     "src": "vgc",
+     "src_name": "VGC",
+     "outlet": "",
+     "group": "media",
+     "weight": 70,
+     "alert": true,
+     "title": "GTA 6 Chapter 5 Mission List: Every Mission in Order & Point Of No Return",
+     "url": "https://www.videogameschronicle.com/guide/gta-6-chapter-5-mission-list-every-mission-in-order-point-of-no-return/",
+     "ts": "2026-12-16T10:00:38Z",
+     "summary": "How many missions are in GTA 6 Chapter 5? All missions listed"
+    }
+   ],
+   "tags": [],
+   "score": 70,
+   "level": "PROBABLE",
+   "alerted": "yellow",
+   "status": "new",
+   "ai": {
+    "title_ru": "Все миссии 5-й главы GTA 6: порядок и точка невозврата",
+    "summary": "По данным VGC, опубликован полный список миссий пятой главы GTA 6 в хронологическом порядке с указанием точки невозврата. Материал ориентирован на тех, кто планирует пройти финал без пропусков контента.",
+    "idea": "Короткий гайд: хронология миссий 5-й главы и где точка невозврата — чтобы зритель не запорол финал.",
+    "hook": "Не слей финал GTA 6: вот порядок миссий 5-й главы и точка невозврата.",
+    "stars": 3,
+    "scale": 5,
+    "model": "GigaChat-3-Ultra",
+    "at": "2026-12-16T11:20:48Z"
+   },
+   "msg_id": 3642
+  },
+  {
    "id": "8c420b35fb73",
    "title": "Epic Games, Daniel Vogel says a game like GTA 6 could be built with AI in a few months",
    "first_seen": "2026-12-16T11:10:51Z",
@@ -1388,32 +1475,6 @@
      "title": "Grand Theft Auto VI runs on an Intel Xeon E5 2696 v3 with DDR3 and a GeForce RTX 5060.",
      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOaDlrLW1VVUJOZlV4YzdjcWRMS0FQeE5qTEYyTjVadzhadGpIRDNRb2dBTmFRQlpSaEVBVXd5TWxvTmxDbUp6Ny1aeEhNNmV0V2d0X1psVjkyVnBsVHNUcXhEZmhza3JkeHhEMmRkRk9zWVFRbjNMRE5uQ0ZERjhfNFlCRVdoUEhxNTRKNDVseUd5dUJ1YmFXUExZUXV5UjRLTWVMT3ZrNmJzdUZIXzlvRU94Yw?oc=5",
      "ts": "2026-12-16T09:02:08Z",
-     "summary": ""
-    }
-   ],
-   "tags": [],
-   "score": 50,
-   "level": "PROBABLE",
-   "alerted": "",
-   "status": "new"
-  },
-  {
-   "id": "ce7b2eb2e33d",
-   "title": "Tom Hardy 'holding up' filming of MobLand because of his Grand Theft Auto VI habit",
-   "first_seen": "2026-12-16T10:01:14Z",
-   "updated": "2026-12-16T10:01:14Z",
-   "items": [
-    {
-     "id": "ce7b2eb2e33d",
-     "src": "gnews_en",
-     "src_name": "Google News EN",
-     "outlet": "Female First",
-     "group": "media",
-     "weight": 50,
-     "alert": true,
-     "title": "Tom Hardy 'holding up' filming of MobLand because of his Grand Theft Auto VI habit",
-     "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNNENQbVE0T1JaRkFKQ0ZBUWdURHpMVDdTS2FwTEV1MHhvTFRRWXFldUtBT0kzRS1Lcks4R2ZEV3EtTl93UnNKLW13OVVYLXlqWTJEZDFmNmxWMGV0MnJwT0FiN242SDlMM2gtSlNaU2hrRi1PejhTZXZMRDJzY3JadWF6bVUtUW8tRWhHN0tkei0zeUZwU0l2WGZrLW9zakxlT2p1LURpYllyY0JMSVE?oc=5",
-     "ts": "2026-12-16T09:21:35Z",
      "summary": ""
     }
    ],
@@ -80313,91 +80374,15 @@
    "level": "PROBABLE",
    "alerted": "",
    "status": "new"
-  },
-  {
-   "id": "4ca3a2fe09eb",
-   "title": "Obsession Star Inde Navarrette Played GTA 6 to Calm Down Before Her Golden Globe Nomination",
-   "first_seen": "2026-12-09T11:20:48Z",
-   "updated": "2026-12-09T11:20:48Z",
-   "items": [
-    {
-     "id": "4ca3a2fe09eb",
-     "src": "gtaboom",
-     "src_name": "GTA Boom",
-     "outlet": "",
-     "group": "fansite",
-     "weight": 45,
-     "alert": true,
-     "title": "Obsession Star Inde Navarrette Played GTA 6 to Calm Down Before Her Golden Globe Nomination",
-     "url": "https://www.gtaboom.com/obsession-star-inde-navarrette-played-gta-6-to-calm-down-before-her-golden-globe-nomination-cb0c",
-     "ts": "2026-12-09T11:09:05Z",
-     "summary": "One wish wins Nikki’s devotion in Obsession, but in Grand Theft Auto VI, Jason and Lucia reach the top tier by spending time together."
-    }
-   ],
-   "tags": [],
-   "score": 45,
-   "level": "PROBABLE",
-   "alerted": "",
-   "status": "new"
-  },
-  {
-   "id": "2de25a4a1396",
-   "title": "How to Find and Trigger the Scarface Easter Egg in GTA 6—Little Friend W-10 SMG, Free Shirt, Vehicle",
-   "first_seen": "2026-12-09T11:20:48Z",
-   "updated": "2026-12-09T11:20:48Z",
-   "items": [
-    {
-     "id": "2de25a4a1396",
-     "src": "gnews_en",
-     "src_name": "Google News EN",
-     "outlet": "Insider Gaming",
-     "group": "media",
-     "weight": 65,
-     "alert": true,
-     "title": "How to Find and Trigger the Scarface Easter Egg in GTA 6—Little Friend W-10 SMG, Free Shirt, Vehicle",
-     "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOVlRPeFkwZGdraE9aQmpIQUtybHlEb2RSUk5kY1U5cGlUNnNpUE1kUEs0QWg1ejN1RnV5TU41NzNXbkp1UWw4dlZCbTNGMHNRV1hxZVFoRVMwY1ROallMaWJwVHpDcWtLWFFqc0lvQ0RBLW02QkdyS3RxZ0tsSERWRURDcUctelVTSUItellKY3NZLWxQcFdNUHNaRGFMcWtWbU5pWU94QjNZYTNCYmhyR3E4R1ZHVWh1U1FjVklPdmt6SGhK?oc=5",
-     "ts": "2026-12-09T11:09:36Z",
-     "summary": ""
-    },
-    {
-     "id": "a5dd8b5b0f08",
-     "src": "insider_gaming",
-     "src_name": "Insider Gaming (Tom Henderson)",
-     "outlet": "",
-     "group": "insider",
-     "weight": 65,
-     "alert": true,
-     "title": "How to Find and Trigger the Scarface Easter Egg in GTA 6—Little Friend W-10 SMG, Free Shirt, Vehicle",
-     "url": "https://insider-gaming.com/how-to-find-and-trigger-the-scarface-easter-egg-in-gta-6-little-friend-w-10-smg-free-shirt-vehicle/",
-     "ts": "2026-12-09T11:09:36Z",
-     "summary": "This guide explains how to find and trigger the Scarface Easter eggs in GTA 6. Check it out for a detailed walkthrough. The post How to Find and Trigger the Scarface Easter Egg in GTA 6—Little Friend W-10 SMG, Free Shirt, Vehicle appeared first on Insider Gaming ."
-    }
-   ],
-   "tags": [],
-   "score": 73,
-   "level": "PROBABLE",
-   "alerted": "yellow",
-   "status": "new",
-   "ai": {
-    "title_ru": "🔫 Пасхалка «Лицо со шрамом» в GTA 6: пушка, футболка и тачка",
-    "summary": "Insider Gaming опубликовал руководство по поиску и активации пасхалок «Лицо со шрамом» в GTA 6. В гайде описаны шаги для получения пистолета-пулемёта Little Friend W-10 SMG, бесплатной футболки и автомобиля.",
-    "idea": "Короткий гайд: где искать и как активировать пасхалку, чтобы зритель за минуту повторил и получил пушку, футболку и машину.",
-    "hook": "Хочешь пушку Little Friend W-10 SMG, футболку и тачку в GTA 6? Смотри.",
-    "stars": 3,
-    "scale": 5,
-    "model": "GigaChat-3-Ultra",
-    "at": "2026-12-09T11:20:53Z"
-   },
-   "msg_id": 3255
   }
  ],
  "meta": {
   "started": "2026-10-14T06:27:48Z",
-  "last_run": "2026-12-16T11:10:58Z",
+  "last_run": "2026-12-16T11:20:52Z",
   "last_log": [
    "rockstar_site: 0/17",
-   "gnews_en: 95/100",
-   "gnews_ru: 94/100",
+   "gnews_en: 94/100",
+   "gnews_ru: 83/100",
    "gamesbeat: 0/10",
    "vgc: 6/10",
    "insider_gaming: 2/10",
