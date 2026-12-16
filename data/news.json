@@ -1,6 +1,32 @@
 {
  "stories": [
   {
+   "id": "b34e257cc360",
+   "title": "В GTA 6 нашли новый экстравагантный способ скрыться от пяти звёзд полиции (видео)",
+   "first_seen": "2026-12-16T05:31:00Z",
+   "updated": "2026-12-16T05:31:00Z",
+   "items": [
+    {
+     "id": "b34e257cc360",
+     "src": "gnews_ru",
+     "src_name": "Google News RU",
+     "outlet": "VGTimes",
+     "group": "media_ru",
+     "weight": 40,
+     "alert": true,
+     "title": "В GTA 6 нашли новый экстравагантный способ скрыться от пяти звёзд полиции (видео)",
+     "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPRFRvVzBXaFdKSmpnOVp0a1hHczYtV0NsdEpINlVFMGh1WkUzZFdxUDZsWDVNeWFzbXJsVFc5MWFtdHROSG9ONFNqakRfZWhKM0RyWXo0S3o2VFBScFV1RGxDNUQyMFBwNFFIaWlzeHlOVGtPUlo5WUNjX05KdVlkcG1VeWV6Y2ZpZTJKQzJEQkZSSjF1NUJDZF9vNHd4NjZyYnJRdzgwSUlYbmhNc0RYUmFR?oc=5",
+     "ts": "2026-12-16T05:29:20Z",
+     "summary": ""
+    }
+   ],
+   "tags": [],
+   "score": 40,
+   "level": "PROBABLE",
+   "alerted": "",
+   "status": "new"
+  },
+  {
    "id": "0d7bacd9c71b",
    "title": "Avenged Sevenfold Frontman Responds After Slayer's Kerry King Reveals He Vetoed Bands He Didn't Like for GTA 6 Radio Station",
    "first_seen": "2026-12-15T20:40:47Z",
@@ -80764,10 +80790,10 @@
  ],
  "meta": {
   "started": "2026-10-14T06:27:48Z",
-  "last_run": "2026-12-16T05:20:46Z",
+  "last_run": "2026-12-16T05:31:00Z",
   "last_log": [
-   "rockstar_site: 0/18",
-   "gnews_en: 96/100",
+   "rockstar_site: 0/14",
+   "⚠️ gnews_en: HTTP Error 429: Too Many Requests",
    "gnews_ru: 96/100",
    "gamesbeat: 0/10",
    "vgc: 4/10",
