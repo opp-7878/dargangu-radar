@@ -1,6 +1,32 @@
 {
  "stories": [
   {
+   "id": "1ba326b41758",
+   "title": "Donald Trump Easter Egg in GTA 6",
+   "first_seen": "2026-12-16T04:40:44Z",
+   "updated": "2026-12-16T04:40:44Z",
+   "items": [
+    {
+     "id": "1ba326b41758",
+     "src": "gnews_en",
+     "src_name": "Google News EN",
+     "outlet": "IMDb",
+     "group": "media",
+     "weight": 50,
+     "alert": true,
+     "title": "Donald Trump Easter Egg in GTA 6",
+     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE45VndvRWs5SDV0YW9WcC1OeXFzLWlaNGU1dzdKenZuaUJvWHc1UzByd3pxQ2owdE54dVpQbEl0V0pNM3dlcUdUVXJwUFJLTnFIbzZNMUFoQlpmU3ZnQUZ3c0VicGRXSUk?oc=5",
+     "ts": "2026-12-16T02:38:13Z",
+     "summary": ""
+    }
+   ],
+   "tags": [],
+   "score": 50,
+   "level": "PROBABLE",
+   "alerted": "",
+   "status": "new"
+  },
+  {
    "id": "2505fa81410f",
    "title": "GTA 6 papa audacity missions",
    "first_seen": "2026-12-16T04:20:50Z",
@@ -80842,11 +80868,11 @@
  ],
  "meta": {
   "started": "2026-10-14T06:27:48Z",
-  "last_run": "2026-12-16T04:31:05Z",
+  "last_run": "2026-12-16T04:40:44Z",
   "last_log": [
-   "rockstar_site: 0/14",
-   "gnews_en: 92/100",
-   "gnews_ru: 96/100",
+   "rockstar_site: 0/16",
+   "gnews_en: 95/100",
+   "gnews_ru: 87/100",
    "gamesbeat: 0/10",
    "vgc: 4/10",
    "insider_gaming: 2/10",
