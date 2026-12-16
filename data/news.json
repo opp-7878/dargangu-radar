@@ -1,6 +1,60 @@
 {
  "stories": [
   {
+   "id": "99f39f057794",
+   "title": "Аналитика GTA VI: Динамика Цен, Квартальная Доходность и Годовые Тенденции в USD",
+   "first_seen": "2026-12-16T01:30:58Z",
+   "updated": "2026-12-16T01:30:58Z",
+   "items": [
+    {
+     "id": "99f39f057794",
+     "src": "gnews_ru",
+     "src_name": "Google News RU",
+     "outlet": "CryptoRank",
+     "group": "media_ru",
+     "weight": 40,
+     "alert": true,
+     "title": "Аналитика GTA VI: Динамика Цен, Квартальная Доходность и Годовые Тенденции в USD",
+     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBtR25rdlhiMXFJbXAycjBKX0ltUmx1dnVwU0RUZFpLcXNJUGNWVUtVWkFFdUFtdWZBQTBRaU1FOERxR3dJVkJNRFRtaE5YcFZqaEFrNm5MVlhkMlM0aTk4WTNzSEhqNmM?oc=5",
+     "ts": "2026-12-15T14:39:28Z",
+     "summary": ""
+    }
+   ],
+   "tags": [],
+   "score": 40,
+   "level": "PROBABLE",
+   "alerted": "",
+   "status": "new"
+  },
+  {
+   "id": "4ad1145b6fab",
+   "title": "Издатель GTA 6 потребовал удалить с GitHub ещё 12 неофициальных ПК-портов — у одного из них больше 1600 форков",
+   "first_seen": "2026-12-16T01:30:58Z",
+   "updated": "2026-12-16T01:30:58Z",
+   "items": [
+    {
+     "id": "4ad1145b6fab",
+     "src": "gnews_ru",
+     "src_name": "Google News RU",
+     "outlet": "VGTimes",
+     "group": "media_ru",
+     "weight": 40,
+     "alert": true,
+     "title": "Издатель GTA 6 потребовал удалить с GitHub ещё 12 неофициальных ПК-портов — у одного из них больше 1600 форков",
+     "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQTXRJaHQ4ZjA3d1VPQkpmV0VIWUp1dnBfRG93b1VWcURLbmlobk9teU5iVllOTXRMLVctX3ludjhfbng1NDNXNG53eFJzVWwtc2c0OG5RRHZ3ejcybGRjejh2Zm91eTBudGVqTzRDemcweGxFSUw0V0c3djNnazk5SVNGb2JwYklUdjA4NTR0Ri15V1VFR3JjejBmcUtjdmZTaVhPSDBLOEV1c3hKbHBRWF9ZYVJjOHFXQ1hsQlMxYl8yelJQQXNz?oc=5",
+     "ts": "2026-12-16T01:15:44Z",
+     "summary": ""
+    }
+   ],
+   "tags": [
+    "ПК"
+   ],
+   "score": 55,
+   "level": "PROBABLE",
+   "alerted": "dup",
+   "status": "new"
+  },
+  {
    "id": "42f32db058e3",
    "title": "Why was GTA 5's story DLC canceled? Rockstar's reasons, and the GTA 4 expansions that came before",
    "first_seen": "2026-12-15T21:10:48Z",
@@ -81306,41 +81360,15 @@
    "level": "PROBABLE",
    "alerted": "",
    "status": "new"
-  },
-  {
-   "id": "e25656d1e2f9",
-   "title": "Rockford’s Cheap Trick featured in GTA 6 with No. 1 hit ‘The Flame’",
-   "first_seen": "2026-12-09T01:20:48Z",
-   "updated": "2026-12-09T01:20:48Z",
-   "items": [
-    {
-     "id": "e25656d1e2f9",
-     "src": "gnews_en",
-     "src_name": "Google News EN",
-     "outlet": "MyStateline",
-     "group": "media",
-     "weight": 50,
-     "alert": true,
-     "title": "Rockford’s Cheap Trick featured in GTA 6 with No. 1 hit ‘The Flame’",
-     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPcUFuc1BDQ21sOHBxNEwwZGd2ZGNvSWpkcEtxVjBTaXB0OEVTVUh0T2ZZY2hlSHBwV2p4bUJhQi1Wc29OOXpnblQxZnktUC1jLURCSmY5SjI0ZWh3VEEzbHdoV0djdklPLWEtUm1qeUlrWXIweVhZUnI4UHJBbDlnT2xBcmVaNHR3YUZZMU9ZbGpjRUJBano5X0psUjFiQdIBowFBVV95cUxQTW9jOE5RQ3VacE5BWlBfSDE4ODQ4ZVotYlY5ODFCZTJiREhsdGZyUVM1RW1BUG9ZOXQ4eE1ST280TjJCNE9GamhvUlA4Y0JXeDB0eEFPb05qWWN4aGV1Nmg4NzBoQlJJc3hvM0o5SUlUSGtkTXFPc2ZHOXozQXpnWDEtWmV3NnlnZFlqV1RsbU9NalNOVGg4R1hSR3hXQmtCdXVF?oc=5",
-     "ts": "2026-12-09T00:12:39Z",
-     "summary": ""
-    }
-   ],
-   "tags": [],
-   "score": 50,
-   "level": "PROBABLE",
-   "alerted": "",
-   "status": "new"
   }
  ],
  "meta": {
   "started": "2026-10-14T06:27:48Z",
-  "last_run": "2026-12-16T01:20:46Z",
+  "last_run": "2026-12-16T01:30:58Z",
   "last_log": [
-   "rockstar_site: 0/13",
+   "rockstar_site: 0/16",
    "gnews_en: 95/100",
-   "gnews_ru: 89/100",
+   "gnews_ru: 90/100",
    "gamesbeat: 0/10",
    "vgc: 4/10",
    "insider_gaming: 2/10",
