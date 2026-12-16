@@ -80888,67 +80888,15 @@
    "level": "PROBABLE",
    "alerted": "",
    "status": "new"
-  },
-  {
-   "id": "72070ac442c0",
-   "title": "LarpCity 1.3.0 fixes Grand Theft Auto VI crashes on NVIDIA graphics cards",
-   "first_seen": "2026-12-09T07:01:08Z",
-   "updated": "2026-12-09T07:01:08Z",
-   "items": [
-    {
-     "id": "72070ac442c0",
-     "src": "gnews_en",
-     "src_name": "Google News EN",
-     "outlet": "GameGPU",
-     "group": "media",
-     "weight": 50,
-     "alert": true,
-     "title": "LarpCity 1.3.0 fixes Grand Theft Auto VI crashes on NVIDIA graphics cards",
-     "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNdDI5Tmo5SnI5OWNXUVI1V2RyWDJMQ3R5U2Z5dVBJMnoxNDVRdDlVOFhTdjlpVlZrejFSRFpPbks2a2ZRWkJkYVZlLUNYajZBcGYzcENqd3l6U0ZMVjRCcktmdTZCV0hLVFhaR2tReW1sU2xNbS15ZE1US0F1Z3NudURRbXpGMTMyLVdjTmJSQ19EMU5RLUl1ZXl1Y1NlN1RpWmc3cEg4SVkwemNQQ3ViNXdwNEw?oc=5",
-     "ts": "2026-12-09T06:49:46Z",
-     "summary": ""
-    }
-   ],
-   "tags": [],
-   "score": 50,
-   "level": "PROBABLE",
-   "alerted": "",
-   "status": "new"
-  },
-  {
-   "id": "0c116a1fca9b",
-   "title": "Rockstar выпустила третий крупный патч для GTA VI",
-   "first_seen": "2026-12-09T06:50:54Z",
-   "updated": "2026-12-09T06:50:54Z",
-   "items": [
-    {
-     "id": "0c116a1fca9b",
-     "src": "gnews_ru",
-     "src_name": "Google News RU",
-     "outlet": "Lenta News",
-     "group": "media_ru",
-     "weight": 40,
-     "alert": true,
-     "title": "Rockstar выпустила третий крупный патч для GTA VI",
-     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1kSnVOVjE5dmZwNm5QVEE0YkFhYlZRaHYxYkVRbFBLZGxURVZuTDdaZkZUY1VLWVYxQnB0TkNfamZDS2hXcGFYOEU5T2ZDOWJHQlBkbi1WQjN5d9IBX0FVX3lxTE9NWnVSM1hvZ2FZVS1ERzQyYUNRbXA3YXNwT3RXNjZ1eUtXWVU4Undkbk83akZ1Qmh3UG5sYVlSbEFFdEZ4TnJpb3dwVG5EZ1ozMWZ0MjB0ZHJNX2ZKbm5n?oc=5",
-     "ts": "2026-12-09T06:42:53Z",
-     "summary": ""
-    }
-   ],
-   "tags": [],
-   "score": 40,
-   "level": "PROBABLE",
-   "alerted": "",
-   "status": "new"
   }
  ],
  "meta": {
   "started": "2026-10-14T06:27:48Z",
-  "last_run": "2026-12-16T06:50:50Z",
+  "last_run": "2026-12-16T07:01:12Z",
   "last_log": [
-   "rockstar_site: 0/14",
-   "gnews_en: 94/100",
-   "gnews_ru: 95/100",
+   "⚠️ rockstar_site: HTTP Error 429: Too Many Requests",
+   "⚠️ gnews_en: HTTP Error 429: Too Many Requests",
+   "⚠️ gnews_ru: HTTP Error 429: Too Many Requests",
    "gamesbeat: 0/10",
    "vgc: 4/10",
    "insider_gaming: 2/10",
@@ -80958,7 +80906,7 @@
    "rockstarintel: 7/10",
    "gtaboom: 17/30",
    "⚠️ reddit: HTTP Error 404: Not Found",
-   "tg_gtavistar: 6/16",
+   "tg_gtavistar: 5/16",
    "tg_gta6deluxe: 9/12",
    "tg_gta6_m: 1/2",
    "tg_gta6newsdaily: 0/17"
