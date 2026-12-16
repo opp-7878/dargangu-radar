@@ -1,6 +1,84 @@
 {
  "stories": [
   {
+   "id": "0f65b63cebe5",
+   "title": "TTWO Stock Has a GTA VI Problem Investors Can’t Ignore",
+   "first_seen": "2026-12-16T20:10:49Z",
+   "updated": "2026-12-16T20:10:49Z",
+   "items": [
+    {
+     "id": "0f65b63cebe5",
+     "src": "gnews_en",
+     "src_name": "Google News EN",
+     "outlet": "Barchart.com",
+     "group": "media",
+     "weight": 50,
+     "alert": true,
+     "title": "TTWO Stock Has a GTA VI Problem Investors Can’t Ignore",
+     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPdVY5cV9yQVN1WTBvUkQtaTk2Ty1qUEJMN2tlMTRUeF84LVRDcnRfTHpEbUtrNUZWMkRKTzZwbGVseHo3NTJNQnVuemdJb2FnWmhBZVhDMnVjVnFFZ20tejNLdkhYZ09GU1dVeFFEMjY4UmNJTXZNRkxjY3dodHlMQ1JKdTc1M0lmRkd0UENEd3J1YnUySVpyWGIwcktEUQ?oc=5",
+     "ts": "2026-12-16T19:47:58Z",
+     "summary": ""
+    }
+   ],
+   "tags": [],
+   "score": 50,
+   "level": "PROBABLE",
+   "alerted": "",
+   "status": "new"
+  },
+  {
+   "id": "c2dc5dc854ff",
+   "title": "GTA 6 March 2027 Search Surge Centers on Vice City Dreamin’ Album",
+   "first_seen": "2026-12-16T20:10:49Z",
+   "updated": "2026-12-16T20:10:49Z",
+   "items": [
+    {
+     "id": "c2dc5dc854ff",
+     "src": "gnews_en",
+     "src_name": "Google News EN",
+     "outlet": "finchannel",
+     "group": "media",
+     "weight": 50,
+     "alert": true,
+     "title": "GTA 6 March 2027 Search Surge Centers on Vice City Dreamin’ Album",
+     "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPNk1Xb053Rkp2V3A5Sk9iU1VEUGRLcWQ4LUJvSEZvWERSc0liWFFvZi1Mc1I5SGJsMnlCY0k4LXNKYkFlLTNrV0d4Nk1TR0RRT20wODdUZ2EtcVhZN1JUNTU2VnR5MHF2RVBwOFlQT1o5amlfell3TFdydXZzU3pBVVpMNVFPUFNIdEJ0VEdyX3VCUWdqenJxTXJpdktWVEY0RFFNOFQ5NGY1Rng5LUliT0N1Wmd4MGJwcUExakZwejFWOWxnQy04?oc=5",
+     "ts": "2026-12-16T20:04:41Z",
+     "summary": ""
+    }
+   ],
+   "tags": [],
+   "score": 50,
+   "level": "PROBABLE",
+   "alerted": "",
+   "status": "new"
+  },
+  {
+   "id": "7363b62c8be6",
+   "title": "'Grand Theft Auto VI' Original Score by Justice Out Now",
+   "first_seen": "2026-12-16T20:10:49Z",
+   "updated": "2026-12-16T20:10:49Z",
+   "items": [
+    {
+     "id": "7363b62c8be6",
+     "src": "gnews_en",
+     "src_name": "Google News EN",
+     "outlet": "The Arts Shelf",
+     "group": "media",
+     "weight": 50,
+     "alert": true,
+     "title": "'Grand Theft Auto VI' Original Score by Justice Out Now",
+     "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQOTlHNUZpRlRmdXg3aFJpWDFnekdPd0RtdV83bUx4MzhLSkFfb0hlQkV4UDZRMDFjLVp3bkg3TGZxbnA2YWFULTM5NnM3dzJiSld3MU9XWmhMMUlRRUVValJjd3VYdXY4UTE1dHZ0cmJxYTNhWnlQWWdSSHVKd2xiN1dhTXBMQQ?oc=5",
+     "ts": "2026-12-16T20:04:41Z",
+     "summary": ""
+    }
+   ],
+   "tags": [],
+   "score": 50,
+   "level": "PROBABLE",
+   "alerted": "",
+   "status": "new"
+  },
+  {
    "id": "9f5a4ef82a0f",
    "title": "Неофициальную GTA 6 запустили на iPhone 18 Pro: памяти уже меньше 8 ГБ, но кадров в секунду — единицы",
    "first_seen": "2026-12-15T23:50:45Z",
@@ -77713,11 +77791,11 @@
  ],
  "meta": {
   "started": "2026-10-14T06:27:48Z",
-  "last_run": "2026-12-16T20:01:11Z",
+  "last_run": "2026-12-16T20:10:49Z",
   "last_log": [
-   "rockstar_site: 0/19",
-   "⚠️ gnews_en: HTTP Error 429: Too Many Requests",
-   "⚠️ gnews_ru: HTTP Error 429: Too Many Requests",
+   "rockstar_site: 0/22",
+   "gnews_en: 97/100",
+   "gnews_ru: 95/100",
    "gamesbeat: 0/10",
    "vgc: 7/10",
    "insider_gaming: 0/10",
