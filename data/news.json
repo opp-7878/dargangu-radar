@@ -1,6 +1,134 @@
 {
  "stories": [
   {
+   "id": "a6b8038bc557",
+   "title": "The First GTA 6 Speedrun Under 24 Hours Has Just Been Submitted",
+   "first_seen": "2026-12-16T18:20:55Z",
+   "updated": "2026-12-16T18:50:54Z",
+   "items": [
+    {
+     "id": "a6b8038bc557",
+     "src": "gnews_en",
+     "src_name": "Google News EN",
+     "outlet": "IGN",
+     "group": "media",
+     "weight": 70,
+     "alert": true,
+     "title": "The First GTA 6 Speedrun Under 24 Hours Has Just Been Submitted",
+     "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5pM21wN1preElGUVZkaFJfNDlJWlFIUGpPMUJRdV9BcTFxSks2aDhlMDdBSFNSa0RuYkpneHY0ZC1JY2FYeTU4aDVkTmpUM2RNMmdvMEU3Z3pnLTdqWERpTkFMYzBMbU5ZcFNyTDBjSURISWVuS2Zr?oc=5",
+     "ts": "2026-12-16T18:10:56Z",
+     "summary": ""
+    },
+    {
+     "id": "112e54bf89dd",
+     "src": "ign",
+     "src_name": "IGN",
+     "outlet": "",
+     "group": "media",
+     "weight": 70,
+     "alert": true,
+     "title": "GTA 6 Has Already Been Beaten in Under 24 Hours",
+     "url": "https://www.ign.com/articles/gta-6-speedrun-world-record-any-percent",
+     "ts": "2026-12-16T18:10:55Z",
+     "summary": "Twitch streamer English_Ben just beat GTA 6 in about 21 hours and 38 minutes, making it the current world record."
+    },
+    {
+     "id": "85bf374f74d4",
+     "src": "gnews_en",
+     "src_name": "Google News EN",
+     "outlet": "IGN Nordic",
+     "group": "media",
+     "weight": 50,
+     "alert": true,
+     "title": "GTA 6 Has Already Been Beaten in Under 24 Hours",
+     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQaXgwNk00QnVQM2NWX2I1eVYxMFhTLXRFb3h0TUNsVHVBeFZ3M0NEMDFtaWVTbXBxTlIxTFVEZ0ROWVNiY1NPd19QdHlDNGUzanVGc0o5YlZobzVEWDFfYTR6amtoWnNwVGhFM2o4dUZodkpHUFBUcG9mZEtMdWxaQ2QzaDZOcGxkUTYzMHhLNHZZeGk1UjZlSE5FSi12dw?oc=5",
+     "ts": "2026-12-16T18:22:58Z",
+     "summary": ""
+    },
+    {
+     "id": "33573c0efa69",
+     "src": "gnews_en",
+     "src_name": "Google News EN",
+     "outlet": "IGN India",
+     "group": "media",
+     "weight": 50,
+     "alert": true,
+     "title": "GTA 6 Has Already Been Beaten in Under 24 Hours",
+     "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNdTZFU1ZiMDFHS1NlNjYtZWpLYlFOaWZDM2E0NXUyWnVlRERBdlN1WHNobnFCWTZ1czExTXc5SFR3U1NVYWJPb0xqTFNuM1NBMHlhWlZFeHJrS0hFTVNlWVF6TEdoMEdBUE5ENEt0MDF6c0FJOHFjUDlUOENHZ3RqbFhHbDBGNkU5VFZVazZNclc1RHlNWHZyMA?oc=5",
+     "ts": "2026-12-16T18:22:59Z",
+     "summary": ""
+    }
+   ],
+   "tags": [],
+   "score": 94,
+   "level": "PROBABLE",
+   "alerted": "yellow",
+   "status": "new",
+   "ai": {
+    "title_ru": "Первый спидран GTA 6: уложились меньше чем за 24 часа",
+    "summary": "IGN сообщает, что подан первый спидран GTA 6, пройденный менее чем за 24 часа. Детали маршрута и времени пока не раскрываются. Это первая заявка такого рода после релиза игры.",
+    "idea": "Короткий ролик с таймером, картой и нарезкой ключевых срезов — почему это важно и как повторить. Зрителю интересно увидеть, где сэкономили время и что можно применить в своём прохождении.",
+    "hook": "Первый спидран GTA 6 уложили меньше чем за 24 часа — вот как.",
+    "stars": 3,
+    "scale": 5,
+    "model": "GigaChat-3-Ultra",
+    "at": "2026-12-16T18:20:59Z"
+   },
+   "msg_id": 3671
+  },
+  {
+   "id": "ce5542554729",
+   "title": "“Grand Theft Auto VI” Becomes the Biggest Launch Across the Entire Entertainment Medium",
+   "first_seen": "2026-12-16T18:50:54Z",
+   "updated": "2026-12-16T18:50:54Z",
+   "items": [
+    {
+     "id": "ce5542554729",
+     "src": "gnews_en",
+     "src_name": "Google News EN",
+     "outlet": "MARIST CIRCLE",
+     "group": "media",
+     "weight": 50,
+     "alert": true,
+     "title": "“Grand Theft Auto VI” Becomes the Biggest Launch Across the Entire Entertainment Medium",
+     "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOMF9ON0hUUE1kemFwd24yS2Q3MXdHb29tVDduTU5tQzV4QUs1eTZ3RzdnVFpZVVo1U3FvNFdiVXpMcjc5X0ZRenJVb3dZcU41c19jS2dhNmZpSnhQM0NaN3QtOWRTVDFOT1hWZVdxb2szQk1Kc25IaXMxMEdYcUVqdkFab1hlTzlRdVRNT1JudGFRY1RYRWhYY0xfbk5KYVNoV2RvWFR5OG1SVWE4eXJuS1NfaHl3YWZ0aFdkRElCb2FZcFQ1R2FiMHRVOEY5MFFNczA4N0hOSzA5akE4?oc=5",
+     "ts": "2026-12-16T18:39:39Z",
+     "summary": ""
+    }
+   ],
+   "tags": [],
+   "score": 50,
+   "level": "PROBABLE",
+   "alerted": "",
+   "status": "new"
+  },
+  {
+   "id": "b3ce4f89cfe0",
+   "title": "Game Transfer Phenomena: how Grand Theft Auto VI can make reality feel like a video game",
+   "first_seen": "2026-12-16T18:50:54Z",
+   "updated": "2026-12-16T18:50:54Z",
+   "items": [
+    {
+     "id": "b3ce4f89cfe0",
+     "src": "gnews_en",
+     "src_name": "Google News EN",
+     "outlet": "The Week",
+     "group": "media",
+     "weight": 50,
+     "alert": true,
+     "title": "Game Transfer Phenomena: how Grand Theft Auto VI can make reality feel like a video game",
+     "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQUndzcE5yaTR0d2ItN1h2UHhrekJkTFlPczluemcxbExTd1ZWZGYyNTlmclc4YTY2d05heGlwUDNvbnRDcnp3VXMweFFpcm5kNXRMUFZFVGJVcEZsSmxQRG9ZTVdBaUpyVEZ1OVBfSEpVdFhWbENsSk1zRHhDZ0c3ZWpPdGc5Y0s5TzB4bW53cUpxNThNS2NEa0d6ODdlbkhUbWxnRGR6QVlLUkZyV2V6RzdhNVIxcTJLdHgzOGo4WXRiVXBV?oc=5",
+     "ts": "2026-12-16T18:45:51Z",
+     "summary": ""
+    }
+   ],
+   "tags": [],
+   "score": 50,
+   "level": "PROBABLE",
+   "alerted": "",
+   "status": "new"
+  },
+  {
    "id": "31298bfed67c",
    "title": "Florida Man Arrested After Reenacting ‘GTA 6’ by Attempting to Steal Parked Car: ‘Tired of Being Poor’",
    "first_seen": "2026-12-16T15:50:52Z",
@@ -127,69 +255,6 @@
     "at": "2026-12-16T16:31:10Z"
    },
    "msg_id": 3660
-  },
-  {
-   "id": "a6b8038bc557",
-   "title": "The First GTA 6 Speedrun Under 24 Hours Has Just Been Submitted",
-   "first_seen": "2026-12-16T18:20:55Z",
-   "updated": "2026-12-16T18:40:51Z",
-   "items": [
-    {
-     "id": "a6b8038bc557",
-     "src": "gnews_en",
-     "src_name": "Google News EN",
-     "outlet": "IGN",
-     "group": "media",
-     "weight": 70,
-     "alert": true,
-     "title": "The First GTA 6 Speedrun Under 24 Hours Has Just Been Submitted",
-     "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5pM21wN1preElGUVZkaFJfNDlJWlFIUGpPMUJRdV9BcTFxSks2aDhlMDdBSFNSa0RuYkpneHY0ZC1JY2FYeTU4aDVkTmpUM2RNMmdvMEU3Z3pnLTdqWERpTkFMYzBMbU5ZcFNyTDBjSURISWVuS2Zr?oc=5",
-     "ts": "2026-12-16T18:10:56Z",
-     "summary": ""
-    },
-    {
-     "id": "112e54bf89dd",
-     "src": "ign",
-     "src_name": "IGN",
-     "outlet": "",
-     "group": "media",
-     "weight": 70,
-     "alert": true,
-     "title": "GTA 6 Has Already Been Beaten in Under 24 Hours",
-     "url": "https://www.ign.com/articles/gta-6-speedrun-world-record-any-percent",
-     "ts": "2026-12-16T18:10:55Z",
-     "summary": "Twitch streamer English_Ben just beat GTA 6 in about 21 hours and 38 minutes, making it the current world record."
-    },
-    {
-     "id": "85bf374f74d4",
-     "src": "gnews_en",
-     "src_name": "Google News EN",
-     "outlet": "IGN Nordic",
-     "group": "media",
-     "weight": 50,
-     "alert": true,
-     "title": "GTA 6 Has Already Been Beaten in Under 24 Hours",
-     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQaXgwNk00QnVQM2NWX2I1eVYxMFhTLXRFb3h0TUNsVHVBeFZ3M0NEMDFtaWVTbXBxTlIxTFVEZ0ROWVNiY1NPd19QdHlDNGUzanVGc0o5YlZobzVEWDFfYTR6amtoWnNwVGhFM2o4dUZodkpHUFBUcG9mZEtMdWxaQ2QzaDZOcGxkUTYzMHhLNHZZeGk1UjZlSE5FSi12dw?oc=5",
-     "ts": "2026-12-16T18:22:58Z",
-     "summary": ""
-    }
-   ],
-   "tags": [],
-   "score": 86,
-   "level": "PROBABLE",
-   "alerted": "yellow",
-   "status": "new",
-   "ai": {
-    "title_ru": "Первый спидран GTA 6: уложились меньше чем за 24 часа",
-    "summary": "IGN сообщает, что подан первый спидран GTA 6, пройденный менее чем за 24 часа. Детали маршрута и времени пока не раскрываются. Это первая заявка такого рода после релиза игры.",
-    "idea": "Короткий ролик с таймером, картой и нарезкой ключевых срезов — почему это важно и как повторить. Зрителю интересно увидеть, где сэкономили время и что можно применить в своём прохождении.",
-    "hook": "Первый спидран GTA 6 уложили меньше чем за 24 часа — вот как.",
-    "stars": 3,
-    "scale": 5,
-    "model": "GigaChat-3-Ultra",
-    "at": "2026-12-16T18:20:59Z"
-   },
-   "msg_id": 3671
   },
   {
    "id": "de3c3bb5343b",
@@ -78320,11 +78385,11 @@
  ],
  "meta": {
   "started": "2026-10-14T06:27:48Z",
-  "last_run": "2026-12-16T18:40:58Z",
+  "last_run": "2026-12-16T18:50:54Z",
   "last_log": [
-   "rockstar_site: 0/21",
+   "rockstar_site: 0/22",
    "gnews_en: 98/100",
-   "gnews_ru: 96/100",
+   "gnews_ru: 81/100",
    "gamesbeat: 0/10",
    "vgc: 7/10",
    "insider_gaming: 0/10",
