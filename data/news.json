@@ -1,6 +1,225 @@
 {
  "stories": [
   {
+   "id": "2c41d58f3616",
+   "title": "Florida cold front, FPL rate hikes, GTA 6",
+   "first_seen": "2026-12-16T10:10:44Z",
+   "updated": "2026-12-16T15:20:51Z",
+   "items": [
+    {
+     "id": "2c41d58f3616",
+     "src": "gnews_en",
+     "src_name": "Google News EN",
+     "outlet": "Florida Today",
+     "group": "media",
+     "weight": 50,
+     "alert": true,
+     "title": "Florida cold front, FPL rate hikes, GTA 6",
+     "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPU3I1bjdpVXYxZGxZMjJqN000Z1A3QmxCbnZyVWp0cTJUTjB6RkNjUWRRWkkyR2xRRFpiTlllaGN1Ti11Mm5ULUFnUkxwY1ZXempHNmFxYXJFdEtjRDlqNlFnQzQ2d2JJR25MWjFDZWhXdE9Id09xbWs0QXpGN2JadU5DWjZFUWRDRVFFcFVUWXFRZWRXVHZWR01xcktTN0pLOFBnM2NBTlNROXpZcW5ENXVZalNITFlQOWxVV29OSUk?oc=5",
+     "ts": "2026-12-16T10:05:00Z",
+     "summary": ""
+    },
+    {
+     "id": "87f860cb6517",
+     "src": "gnews_en",
+     "src_name": "Google News EN",
+     "outlet": "Yahoo",
+     "group": "media",
+     "weight": 50,
+     "alert": true,
+     "title": "Florida TODAY: Florida cold front, FPL rate hikes, GTA 6",
+     "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOMFhQbGcycDBYbVcyRnB2ZEpTRUM1U21JR25lUFJYX3c3LVYxWFZSMDUzc1FfNmxuOXpzZUNIWXdubnUyekxMTmg4Y0xTbW9CNlVGeDZzT3FLQU1PejRYZ2hHY0lQZWFVRE1sTUZSaGpoVFpkeXJXWmRSSVZDR3VkVVl1QUMtVFhhaFF2bWo1M0Zhb2tLSWd4cVVvR3Q?oc=5",
+     "ts": "2026-12-16T10:05:06Z",
+     "summary": ""
+    },
+    {
+     "id": "c4982def7700",
+     "src": "gnews_en",
+     "src_name": "Google News EN",
+     "outlet": "Palm Beach Daily News",
+     "group": "media",
+     "weight": 50,
+     "alert": true,
+     "title": "Florida TODAY: Florida cold front, FPL rate hikes, GTA 6",
+     "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNUmtMRmhQb0hzRFgxd2N0TWRoWVRPZS12bllPMm90S2pqZjJlWXlIS0Vwc3p4dE9iZUFKRTE2a3M3dzFibk5IaHNGc1FhSnlOcXU1TFlyY3JnYXYtN2xQSm9DTndISHNLVTRScTlQaGZlNUNSSGM3anEwNVhkTDM3a0l6LTY4SnBfUVI1Q3VrTXpVTVA0d1dhakE4dXdiVFhZOFd2aTNkRDFCTnFIN082NnBYN3N2emdlYmpZWk5fX0dTZTZtNy11dw?oc=5",
+     "ts": "2026-12-16T10:05:00Z",
+     "summary": ""
+    },
+    {
+     "id": "4830e45eb873",
+     "src": "gnews_en",
+     "src_name": "Google News EN",
+     "outlet": "Sarasota Herald-Tribune",
+     "group": "media",
+     "weight": 50,
+     "alert": true,
+     "title": "Florida TODAY: Florida cold front, FPL rate hikes, GTA 6",
+     "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPZ0dueU1oNnBBUU9UaHJIRDI1MWhCNGxfQld4SlpaRUtDOGQ4NlFpSTByT2duMHFxOGV0NHJfQVVPYVBRTlJ4eXV4U1EyZHpka25ZSWVVeHg5c2VZZDQ4LVd3RzB2bk5MeXN6eFlBWndYeDFKczlqcXVYSmdfUUlBSlNfbTZjTGIwQVI1eWZmN2NGbm9qZEJhVVhQUVdxYndTNE1YX2ZUTTFIcndkczVkamc0SndPUFM4U2xIbDA2TVREQQ?oc=5",
+     "ts": "2026-12-16T10:05:00Z",
+     "summary": ""
+    }
+   ],
+   "tags": [],
+   "score": 74,
+   "level": "PROBABLE",
+   "alerted": "yellow",
+   "status": "new",
+   "ai": {
+    "title_ru": "❗️GTA 6 попала в новости о погоде во Флориде",
+    "summary": "Издание Florida Today в одном материале рассказало о холодном фронте во Флориде, повышении тарифов FPL и GTA 6. Yahoo переопубликовал этот материал. Официальных новостей об игре в тексте нет.",
+    "idea": "Короткая нарезка: прогноз погоды — карта Флориды — Вайс-Сити на экране. Зрителю будет смешно увидеть GTA 6 в сводке погоды — повод улыбнуться и обсудить совпадение.",
+    "hook": "GTA 6 попала в сводку погоды — смотри, как это выглядит.",
+    "stars": 3,
+    "scale": 5,
+    "model": "GigaChat-3-Ultra",
+    "at": "2026-12-16T12:31:05Z"
+   },
+   "msg_id": 3650
+  },
+  {
+   "id": "5604b2e8ab73",
+   "title": "Longview native lends voice, likeness to ‘Grand Theft Auto VI’ character",
+   "first_seen": "2026-12-16T11:50:44Z",
+   "updated": "2026-12-16T15:20:51Z",
+   "items": [
+    {
+     "id": "5604b2e8ab73",
+     "src": "gnews_en",
+     "src_name": "Google News EN",
+     "outlet": "Longview News-Journal",
+     "group": "media",
+     "weight": 50,
+     "alert": true,
+     "title": "Longview native lends voice, likeness to ‘Grand Theft Auto VI’ character",
+     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOV1VZVDVWZGhIcFAzN01PMVVFd256My1qYUNrNXg5dmhuZ0MzSFRUalRaaTJ3OVB2bmNLanpIN1hMY2k2X1RtS1BXRjBibk14MUpldGVZLXJGVVhhZ3Rla2ZSRC0wUTdzZTlDS1AxQXFOTXN6RjVsem5hTGhxVk52VXdiUXZPNU9NLUtzMVBNZnFrU2xQYlpjVHBtNGJoSWl2Q21taWk1b3phZw?oc=5",
+     "ts": "2026-12-16T11:42:20Z",
+     "summary": ""
+    },
+    {
+     "id": "4d7bd8de302b",
+     "src": "gnews_en",
+     "src_name": "Google News EN",
+     "outlet": "cbs19.tv",
+     "group": "media",
+     "weight": 50,
+     "alert": true,
+     "title": "Longview native lends voice, likeness to ‘Grand Theft Auto VI’ character",
+     "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPVURzeDctMV9OSldwdGVmaFQ2TXEza1k3NGdXb2dvTEdpUVhIWHZKWlB0YUJqMnBPZ3A3aWduRXRFRDIyak1XY1ZPTzU0dVNfZDVMM0ZLSGZidFI1d0d6aGZkcW01c3R0d3lVNFpjRzN2RjhtZ1dpZU9SSGY3Ym9GdVZrXzFMdEV2ZUhuQ3Vkc0VuRHVqS0o3VHJnVjhpUU9IYjlOckE4bjcxVHdrM2FtZkRhVGhYRW9TWTdtNXllbDhTQ0ZZcWo4WmRZTk0talNNV3RVY09yM3hhczNYZGZSUXdR?oc=5",
+     "ts": "2026-12-16T15:10:38Z",
+     "summary": ""
+    }
+   ],
+   "tags": [],
+   "score": 58,
+   "level": "PROBABLE",
+   "alerted": "late",
+   "status": "new"
+  },
+  {
+   "id": "fab5dc524bed",
+   "title": "Штрафстоянка в GTA 6: как забрать машину с полицейской парковки",
+   "first_seen": "2026-12-16T15:20:51Z",
+   "updated": "2026-12-16T15:20:51Z",
+   "items": [
+    {
+     "id": "fab5dc524bed",
+     "src": "gnews_ru",
+     "src_name": "Google News RU",
+     "outlet": "Land of Games",
+     "group": "media_ru",
+     "weight": 40,
+     "alert": true,
+     "title": "Штрафстоянка в GTA 6: как забрать машину с полицейской парковки",
+     "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxOYlI3UTZibWVCNk5Gb0xoSmJfSzBTRTJ6NXd1U1V6T0k1OG9fQVJLdTg2QWJyX19qWERNZVNPdnlYc2loRjRndUt3NmZDd0JhNUhHb2lINzVxc3drbFRPWFo2a181QldvNUhsWGhGOG42Qk16MFkwOXVIbjV2OWk0ZUNVRlZ6UHRaUTFxdVE4M0t0OTJ5UTV6Skkzdzk5Z3I5d0hqMHlkekhiRElraFRNTHRpUHo3UUEwMzYtenZpb0tnMVFSTmJIMERzMDJzc3BaY05qMXFRUE9JbkYyZEpHckxQLWdJZkNRZzRrQTFBd1ZiWjU2Mnh3?oc=5",
+     "ts": "2026-12-16T06:23:31Z",
+     "summary": ""
+    }
+   ],
+   "tags": [],
+   "score": 40,
+   "level": "PROBABLE",
+   "alerted": "",
+   "status": "new"
+  },
+  {
+   "id": "728f25e49aed",
+   "title": "Police Say a Drunk Florida Man Thought He Was Still Playing GTA 6 as Officers Chased Him",
+   "first_seen": "2026-12-16T15:20:51Z",
+   "updated": "2026-12-16T15:20:51Z",
+   "items": [
+    {
+     "id": "728f25e49aed",
+     "src": "gnews_en",
+     "src_name": "Google News EN",
+     "outlet": "MotorBiscuit",
+     "group": "media",
+     "weight": 50,
+     "alert": true,
+     "title": "Police Say a Drunk Florida Man Thought He Was Still Playing GTA 6 as Officers Chased Him",
+     "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQbU1fMUljc0t1bnU1bHhpazRPbU5aaHBSUGFQbVpxWFczb005a0FFaXJKa05XRUhKQWdxZzZXdmx2bUtwbl9JX0FOUEpWaUpXeGZLV185WGhtWEFFTHJqNWZyaFRVZmhSWS1sVW53ZUFJOGppZ2F3OHdkTExyOWFYYzc0Yjg2MXlhNkthZG9EdG5nLW4zekZlYXVsRzZ5VWVwTEhrX0liYkMwZmNIdHdrWXVkX3NwNW5ua3c?oc=5",
+     "ts": "2026-12-16T15:11:43Z",
+     "summary": ""
+    }
+   ],
+   "tags": [],
+   "score": 50,
+   "level": "PROBABLE",
+   "alerted": "",
+   "status": "new"
+  },
+  {
+   "id": "5e8da43f300c",
+   "title": "Гарик Харламов сильно заболел после игры в GTA VI",
+   "first_seen": "2026-12-16T15:20:51Z",
+   "updated": "2026-12-16T15:20:51Z",
+   "items": [
+    {
+     "id": "5e8da43f300c",
+     "src": "gnews_ru",
+     "src_name": "Google News RU",
+     "outlet": "Общественная служба новостей",
+     "group": "media_ru",
+     "weight": 40,
+     "alert": true,
+     "title": "Гарик Харламов сильно заболел после игры в GTA VI",
+     "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPeDdNT2d4Yy1tNWpKckMwQlBfSXhGek9WYlNNS1hHbUdNRm9qV2hkTk91dE0wOU1LaDZmSmZicHhoSmVYclhwbktSbEp0XzlEZEljejhiYWJzSTB6REJJUnlDb3VFWlZrdnUxcjBub0lBdkowMjM3d2hjVlE3YVQ4U0ZfbWJ4bjZPN3c1enVR?oc=5",
+     "ts": "2026-12-16T15:14:33Z",
+     "summary": ""
+    }
+   ],
+   "tags": [],
+   "score": 40,
+   "level": "PROBABLE",
+   "alerted": "",
+   "status": "new"
+  },
+  {
+   "id": "6ab4c8183e34",
+   "title": "Could Grand Theft Auto VI lead to more jewelry crime?",
+   "first_seen": "2026-12-16T15:20:51Z",
+   "updated": "2026-12-16T15:20:51Z",
+   "items": [
+    {
+     "id": "6ab4c8183e34",
+     "src": "gnews_en",
+     "src_name": "Google News EN",
+     "outlet": "The Jewelry Wire",
+     "group": "media",
+     "weight": 50,
+     "alert": true,
+     "title": "Could Grand Theft Auto VI lead to more jewelry crime?",
+     "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPZTl5Y1B2M21tSEY3TlhlREE2bThLRTg3TmZiZFVRVWlTLVlFTnRVM3pyME1BeWJCMWJVU29raWIzc253elBDcjB4bDVubS12a0pXMk5mZjQzZk1SbFhManU5NjVndV8xZWdNaThaSFo5YlpMdlZYV3REVlM1TjNhTWlDVWU3QXhIc1lQMUMwYkd0cnpxWGtuMDFNVWZrdzlKWloyQVRsSEtlSlI0UmJtanA0aEtid2gwQW14ZkM4bXZnVXJjdFhXVWgyQ2xSdlZSNkJadXJR?oc=5",
+     "ts": "2026-12-16T15:16:16Z",
+     "summary": ""
+    }
+   ],
+   "tags": [],
+   "score": 50,
+   "level": "PROBABLE",
+   "alerted": "",
+   "status": "new"
+  },
+  {
    "id": "0e59ace7e272",
    "title": "Could AI Make a Game Like GTA VI? An Epic Games Executive Thinks So",
    "first_seen": "2026-12-16T02:40:45Z",
@@ -586,69 +805,6 @@
    "level": "PROBABLE",
    "alerted": "",
    "status": "new"
-  },
-  {
-   "id": "2c41d58f3616",
-   "title": "Florida cold front, FPL rate hikes, GTA 6",
-   "first_seen": "2026-12-16T10:10:44Z",
-   "updated": "2026-12-16T14:31:03Z",
-   "items": [
-    {
-     "id": "2c41d58f3616",
-     "src": "gnews_en",
-     "src_name": "Google News EN",
-     "outlet": "Florida Today",
-     "group": "media",
-     "weight": 50,
-     "alert": true,
-     "title": "Florida cold front, FPL rate hikes, GTA 6",
-     "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPU3I1bjdpVXYxZGxZMjJqN000Z1A3QmxCbnZyVWp0cTJUTjB6RkNjUWRRWkkyR2xRRFpiTlllaGN1Ti11Mm5ULUFnUkxwY1ZXempHNmFxYXJFdEtjRDlqNlFnQzQ2d2JJR25MWjFDZWhXdE9Id09xbWs0QXpGN2JadU5DWjZFUWRDRVFFcFVUWXFRZWRXVHZWR01xcktTN0pLOFBnM2NBTlNROXpZcW5ENXVZalNITFlQOWxVV29OSUk?oc=5",
-     "ts": "2026-12-16T10:05:00Z",
-     "summary": ""
-    },
-    {
-     "id": "87f860cb6517",
-     "src": "gnews_en",
-     "src_name": "Google News EN",
-     "outlet": "Yahoo",
-     "group": "media",
-     "weight": 50,
-     "alert": true,
-     "title": "Florida TODAY: Florida cold front, FPL rate hikes, GTA 6",
-     "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOMFhQbGcycDBYbVcyRnB2ZEpTRUM1U21JR25lUFJYX3c3LVYxWFZSMDUzc1FfNmxuOXpzZUNIWXdubnUyekxMTmg4Y0xTbW9CNlVGeDZzT3FLQU1PejRYZ2hHY0lQZWFVRE1sTUZSaGpoVFpkeXJXWmRSSVZDR3VkVVl1QUMtVFhhaFF2bWo1M0Zhb2tLSWd4cVVvR3Q?oc=5",
-     "ts": "2026-12-16T10:05:06Z",
-     "summary": ""
-    },
-    {
-     "id": "c4982def7700",
-     "src": "gnews_en",
-     "src_name": "Google News EN",
-     "outlet": "Palm Beach Daily News",
-     "group": "media",
-     "weight": 50,
-     "alert": true,
-     "title": "Florida TODAY: Florida cold front, FPL rate hikes, GTA 6",
-     "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNUmtMRmhQb0hzRFgxd2N0TWRoWVRPZS12bllPMm90S2pqZjJlWXlIS0Vwc3p4dE9iZUFKRTE2a3M3dzFibk5IaHNGc1FhSnlOcXU1TFlyY3JnYXYtN2xQSm9DTndISHNLVTRScTlQaGZlNUNSSGM3anEwNVhkTDM3a0l6LTY4SnBfUVI1Q3VrTXpVTVA0d1dhakE4dXdiVFhZOFd2aTNkRDFCTnFIN082NnBYN3N2emdlYmpZWk5fX0dTZTZtNy11dw?oc=5",
-     "ts": "2026-12-16T10:05:00Z",
-     "summary": ""
-    }
-   ],
-   "tags": [],
-   "score": 66,
-   "level": "PROBABLE",
-   "alerted": "yellow",
-   "status": "new",
-   "ai": {
-    "title_ru": "❗️GTA 6 попала в новости о погоде во Флориде",
-    "summary": "Издание Florida Today в одном материале рассказало о холодном фронте во Флориде, повышении тарифов FPL и GTA 6. Yahoo переопубликовал этот материал. Официальных новостей об игре в тексте нет.",
-    "idea": "Короткая нарезка: прогноз погоды — карта Флориды — Вайс-Сити на экране. Зрителю будет смешно увидеть GTA 6 в сводке погоды — повод улыбнуться и обсудить совпадение.",
-    "hook": "GTA 6 попала в сводку погоды — смотри, как это выглядит.",
-    "stars": 3,
-    "scale": 5,
-    "model": "GigaChat-3-Ultra",
-    "at": "2026-12-16T12:31:05Z"
-   },
-   "msg_id": 3650
   },
   {
    "id": "6869033a444a",
@@ -2559,32 +2715,6 @@
    ],
    "tags": [],
    "score": 40,
-   "level": "PROBABLE",
-   "alerted": "",
-   "status": "new"
-  },
-  {
-   "id": "5604b2e8ab73",
-   "title": "Longview native lends voice, likeness to ‘Grand Theft Auto VI’ character",
-   "first_seen": "2026-12-16T11:50:44Z",
-   "updated": "2026-12-16T11:50:44Z",
-   "items": [
-    {
-     "id": "5604b2e8ab73",
-     "src": "gnews_en",
-     "src_name": "Google News EN",
-     "outlet": "Longview News-Journal",
-     "group": "media",
-     "weight": 50,
-     "alert": true,
-     "title": "Longview native lends voice, likeness to ‘Grand Theft Auto VI’ character",
-     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOV1VZVDVWZGhIcFAzN01PMVVFd256My1qYUNrNXg5dmhuZ0MzSFRUalRaaTJ3OVB2bmNLanpIN1hMY2k2X1RtS1BXRjBibk14MUpldGVZLXJGVVhhZ3Rla2ZSRC0wUTdzZTlDS1AxQXFOTXN6RjVsem5hTGhxVk52VXdiUXZPNU9NLUtzMVBNZnFrU2xQYlpjVHBtNGJoSWl2Q21taWk1b3phZw?oc=5",
-     "ts": "2026-12-16T11:42:20Z",
-     "summary": ""
-    }
-   ],
-   "tags": [],
-   "score": 50,
    "level": "PROBABLE",
    "alerted": "",
    "status": "new"
@@ -79469,11 +79599,11 @@
  ],
  "meta": {
   "started": "2026-10-14T06:27:48Z",
-  "last_run": "2026-12-16T15:11:13Z",
+  "last_run": "2026-12-16T15:20:51Z",
   "last_log": [
-   "rockstar_site: 0/20",
+   "rockstar_site: 0/21",
    "gnews_en: 96/100",
-   "gnews_ru: 79/100",
+   "gnews_ru: 80/100",
    "gamesbeat: 0/10",
    "vgc: 7/10",
    "insider_gaming: 0/10",
