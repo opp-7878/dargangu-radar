@@ -80899,53 +80899,14 @@
    "level": "PROBABLE",
    "alerted": "",
    "status": "new"
-  },
-  {
-   "id": "962696a4a07e",
-   "title": "‘GTA 6’ Is Adam Silver’s New Obsession; NBA Commissioner Also Talks Betting, L.A. Lakers Deal & Expansion",
-   "first_seen": "2026-12-08T21:01:09Z",
-   "updated": "2026-12-09T02:31:02Z",
-   "items": [
-    {
-     "id": "962696a4a07e",
-     "src": "gnews_en",
-     "src_name": "Google News EN",
-     "outlet": "Deadline",
-     "group": "media",
-     "weight": 50,
-     "alert": true,
-     "title": "‘GTA 6’ Is Adam Silver’s New Obsession; NBA Commissioner Also Talks Betting, L.A. Lakers Deal & Expansion",
-     "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQdFBMU3JlRkxMX0h4bDVVdVM0RGhIZWZVUmJYVkFTM3VXRXBDV3JQc2c1dUIzOEwyUUszcGxjaVhlSUV2NjRwNThWdnBCeW1RLXMzeFpnVnB0bFN3OEcyLUY1bmtYZXh2N1FJT0x2Vm4wN3duVnM1dzlsZHFUanlHS0hBQVA?oc=5",
-     "ts": "2026-12-08T20:53:00Z",
-     "summary": ""
-    },
-    {
-     "id": "7f0b772b7183",
-     "src": "gnews_en",
-     "src_name": "Google News EN",
-     "outlet": "IMDb",
-     "group": "media",
-     "weight": 50,
-     "alert": true,
-     "title": "‘GTA 6’ Is Adam Silver’s New Obsession; NBA Commissioner Also Talks Betting, L.A. Lakers Deal & Expansion",
-     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9KOGk5V1ZrWDJvd1BiQVUybUJpR1hMY3ZqdVBWMDZXVThIUG92T2ZVRF9iNDBPb3VCbXA4VmwzdHJHZjR5aHQxRWtoajQwc0I1V2N1RndnQk1QZW1GUFNKTjVwTkpNc2M?oc=5",
-     "ts": "2026-12-09T01:47:08Z",
-     "summary": ""
-    }
-   ],
-   "tags": [],
-   "score": 58,
-   "level": "PROBABLE",
-   "alerted": "late",
-   "status": "new"
   }
  ],
  "meta": {
   "started": "2026-10-14T06:27:48Z",
-  "last_run": "2026-12-16T02:20:43Z",
+  "last_run": "2026-12-16T02:31:09Z",
   "last_log": [
-   "rockstar_site: 0/13",
-   "gnews_en: 95/100",
+   "rockstar_site: 0/14",
+   "⚠️ gnews_en: HTTP Error 429: Too Many Requests",
    "gnews_ru: 96/100",
    "gamesbeat: 0/10",
    "vgc: 4/10",
