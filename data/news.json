@@ -1,6 +1,217 @@
 {
  "stories": [
   {
+   "id": "6d4e33806b5b",
+   "title": "The DEA’s Pink Cocaine Warning Sounds Like a GTA 6 Storyline",
+   "first_seen": "2026-12-17T15:21:06Z",
+   "updated": "2026-12-17T15:31:12Z",
+   "items": [
+    {
+     "id": "6d4e33806b5b",
+     "src": "gtaboom",
+     "src_name": "GTA Boom",
+     "outlet": "",
+     "group": "fansite",
+     "weight": 45,
+     "alert": true,
+     "title": "The DEA's \"Pink Cocaine\" Warning Sounds a Lot Like GTA 6's Kitty Litter",
+     "url": "https://www.gtaboom.com/the-deas-pink-cocaine-warning-sounds-a-lot-like-gta-6s-kitty-litter-afaf",
+     "ts": "2026-12-17T15:18:52Z",
+     "summary": "The DEA says pink \"tusi\" sold in nightclubs is likely to contain no cocaine, a warning drawing comparisons to GTA 6's synthetic Kitty Litter drug."
+    },
+    {
+     "id": "12a1f0748496",
+     "src": "gnews_en",
+     "src_name": "Google News EN",
+     "outlet": "GTA BOOM",
+     "group": "media",
+     "weight": 50,
+     "alert": true,
+     "title": "The DEA’s Pink Cocaine Warning Sounds Like a GTA 6 Storyline",
+     "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPTXlvZGVMUXVVQThSR01LVnpRNUpwaUpFVXJNTGkwdjVqZlFJM2p2YjcyTGFyRXBQeGxkc3NKeE1aX3VBWFVld2pHUjhxMS1ZTkw3TzU3LUhybnFjS3NoQ29fNVZ2c25YdFhCakZMekJUZUtiZWtvSXJGanEwRVpFdDIwZ1NWMEV2Z3F3VWJjWEU2TTZINllpVEhya1g?oc=5",
+     "ts": "2026-12-17T15:18:53Z",
+     "summary": ""
+    }
+   ],
+   "tags": [],
+   "score": 58,
+   "level": "PROBABLE",
+   "alerted": "yellow",
+   "status": "new",
+   "ai": {
+    "title_ru": "Розовый кокаин DEA — как наркотик из GTA 6",
+    "summary": "DEA предупредила о розовом «тузи» в клубах — синтетике без кокаина. Игроки сравнивают это с наркотиком Kitty Litter из GTA 6. Об этом пишут GTA Boom и DEA.",
+    "idea": "Сравнение реального предупреждения DEA о «розовом кокаине» с Kitty Litter из GTA 6 — зрителям зайдёт контраст реальности и игры.",
+    "hook": "DEA пугает клубным «розовым кокаином» — в GTA 6 уже есть такой наркотик.",
+    "stars": 3,
+    "scale": 5,
+    "model": "GigaChat-3-Ultra",
+    "at": "2026-12-17T15:31:16Z"
+   },
+   "msg_id": 3718
+  },
+  {
+   "id": "220881eea71f",
+   "title": "GTA VI on PC has received the VODKA v0.7.7 patch with video memory optimization for 8 GB. GPU",
+   "first_seen": "2026-12-17T09:40:52Z",
+   "updated": "2026-12-17T15:31:12Z",
+   "items": [
+    {
+     "id": "220881eea71f",
+     "src": "gnews_en",
+     "src_name": "Google News EN",
+     "outlet": "GameGPU",
+     "group": "media",
+     "weight": 50,
+     "alert": true,
+     "title": "GTA VI on PC has received the VODKA v0.7.7 patch with video memory optimization for 8 GB. GPU",
+     "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPMGh5VHJ1d1ZtV2J6emNzQVRSMlFOR3hjdFplZms3OWpwVFhuVTBldjAyeVZtd3B6cTQ1Z2ktTVEtaFRWd2ZpT3VWRnJ1QmlxckY4WVVJWmNfZ0cxRmFNVXR2cG01MWpFZ0szRnRKLVByLUVDY19hLWJta2dpbjJTdE9KdHhScGl1R3g1TW80cjI5MmhkN2N6V0xWNWNYT0NHcnpTOG85NXp6bWdFemxZdXVrS3BPS1E?oc=5",
+     "ts": "2026-12-17T09:31:07Z",
+     "summary": ""
+    },
+    {
+     "id": "d63013e0f9cb",
+     "src": "gnews_ru",
+     "src_name": "Google News RU",
+     "outlet": "GameGPU",
+     "group": "media_ru",
+     "weight": 40,
+     "alert": true,
+     "title": "GTA VI на ПК получил патч VODKA v0.7.7 с оптимизацией видеопамяти для 8 ГБ GPU",
+     "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNV1luRjlNNWtUUnp3eVFxa1NaVUZUSlVFRTlmN0FvU3FQWkRab204QXMxb2Y2dTRZSXBsbG5vczlaam9oWl9fQ0doUFZoS2JDLXNWRkFoQUpxR0hKeWhLZ3ladXA4VW1xQTVLM3J4RmdDSWd4cm1iWUR2RzdKSnZYWC1tbTlUNmh5VVhZbHhhZ09TMnU3RGZfUlMtVWNqVVVJSXBOQ0Fob2VQenU4dkwzaXJSQQ?oc=5",
+     "ts": "2026-12-17T09:31:07Z",
+     "summary": ""
+    }
+   ],
+   "tags": [
+    "ПК",
+    "размер/preload"
+   ],
+   "score": 65,
+   "level": "PROBABLE",
+   "alerted": "dup",
+   "status": "new"
+  },
+  {
+   "id": "cd7dbdce1edd",
+   "title": "GTA 6: How to Get Lombank Ocean Beach Safe Code",
+   "first_seen": "2026-12-17T02:20:51Z",
+   "updated": "2026-12-17T15:31:12Z",
+   "items": [
+    {
+     "id": "cd7dbdce1edd",
+     "src": "gtaboom",
+     "src_name": "GTA Boom",
+     "outlet": "",
+     "group": "fansite",
+     "weight": 45,
+     "alert": true,
+     "title": "GTA 6 Lombank Ocean Beach Vault: Safe Code and Yasmani's $184,000 Offer",
+     "url": "https://www.gtaboom.com/gta-6-lombank-ocean-beach-security-van-87f2",
+     "ts": "2026-12-17T02:16:10Z",
+     "summary": "The garage at Lombank holds the combination. Take the second door past the van to reach the safe across from the vault."
+    },
+    {
+     "id": "3ae32be58844",
+     "src": "gnews_en",
+     "src_name": "Google News EN",
+     "outlet": "FandomWire",
+     "group": "media",
+     "weight": 50,
+     "alert": true,
+     "title": "GTA 6: How to Get Lombank Ocean Beach Safe Code",
+     "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE52TlAxeEVVb1JyZ3IwQUN2T3J6WDZ6dkJBcm1fN3RBWXo1X0NTQ0Y4N29uLTk4SjRBSmNRaWZxdUZZY3dmUHdNWUx2M1JhbmRSeXVqclNrREhja3FjRVlvTDljNEFxcVlXc29wdEFGRWhHZkQ2QVV3empB?oc=5",
+     "ts": "2026-12-17T15:21:24Z",
+     "summary": ""
+    }
+   ],
+   "tags": [
+    "цена/издания"
+   ],
+   "score": 73,
+   "level": "PROBABLE",
+   "alerted": "dup",
+   "status": "new"
+  },
+  {
+   "id": "fcc7cd064e0c",
+   "title": "GTA 6: Sultan Location and How to Get Moses’ Sultan",
+   "first_seen": "2026-12-17T15:31:12Z",
+   "updated": "2026-12-17T15:31:12Z",
+   "items": [
+    {
+     "id": "fcc7cd064e0c",
+     "src": "gnews_en",
+     "src_name": "Google News EN",
+     "outlet": "KeenGamer",
+     "group": "media",
+     "weight": 50,
+     "alert": true,
+     "title": "GTA 6: Sultan Location and How to Get Moses’ Sultan",
+     "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQNGdHWHFpWVloU1lmOWd4SnJKS0hVNDJxcGpNSTJ1ZDdLczhPQ2tUTEJuVzZWdkFTdEVjRjBmOEY3OFE5Vi1WTjBrQzNjNWNIZ3RnWWZiM2tmTm1jNEhyX0FaX042cVJjek1VU25jekV3eHRvYTNIRVFyakFzWjl1NVUyaWtoaVBiLW1Kc1RlSi1ZejVPNzdr?oc=5",
+     "ts": "2026-12-17T15:22:02Z",
+     "summary": ""
+    }
+   ],
+   "tags": [],
+   "score": 50,
+   "level": "PROBABLE",
+   "alerted": "",
+   "status": "new"
+  },
+  {
+   "id": "e55c3752a0c5",
+   "title": "Electronic duo Overmono on scoring GTA VI and producing Pure Devotion",
+   "first_seen": "2026-12-17T15:31:12Z",
+   "updated": "2026-12-17T15:31:12Z",
+   "items": [
+    {
+     "id": "e55c3752a0c5",
+     "src": "gnews_en",
+     "src_name": "Google News EN",
+     "outlet": "Dazed",
+     "group": "media",
+     "weight": 50,
+     "alert": true,
+     "title": "Electronic duo Overmono on scoring GTA VI and producing Pure Devotion",
+     "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOT1I3ZDBuRHk3dlk3NGdOSUlibnVnRUltZVpMbldpUE5GNmRLSTZwWEhLdWdfMVVDTVpQWGI1cS1PcEozeDRrZGctelBWNURTa2JzaXhVZWo5U21lV2JtLXQyMTc5ZDM1THZDUVlJMHpJbXAwT1RhZ2Rtb3J1Q1RmTDl0ampqeXgtX2ZGRVdlU2V5VHVuZ0lmUUgzMnlVblVjckI2RmxtUGZmc2lKWkE5LS03SDVqT1lLTlBhV0V4TnR6VWVVYktpNzd3?oc=5",
+     "ts": "2026-12-17T15:23:00Z",
+     "summary": ""
+    }
+   ],
+   "tags": [],
+   "score": 50,
+   "level": "PROBABLE",
+   "alerted": "",
+   "status": "new"
+  },
+  {
+   "id": "791d50296846",
+   "title": "Релиз GTA 6 привёл к рекордным расходам на видеоигры в США",
+   "first_seen": "2026-12-17T15:31:12Z",
+   "updated": "2026-12-17T15:31:12Z",
+   "items": [
+    {
+     "id": "791d50296846",
+     "src": "gnews_ru",
+     "src_name": "Google News RU",
+     "outlet": "Igromania.ru",
+     "group": "media_ru",
+     "weight": 40,
+     "alert": true,
+     "title": "Релиз GTA 6 привёл к рекордным расходам на видеоигры в США",
+     "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPcFgyM1M3RXBYd3VwWlItNVpvMzB4S3RlSUFOWHhteWo2bVZCcjVpbjBMQnJhMWd0YW5OMDdXWWJtZGpMNEpvUmVjbzlhU2VBanRDZDZ3UHdqMXlHbVFkNE03Q2ZHUXdyUVE1SUR1TzZaVUMybi1lQ3JPaHFoM0F5czdYd3BzeWxVR3JUc0d3SHRUUW10NW5ObFBGV0VIc2F3d1lTZHRiRi1XU3pNVUR6SWNKc1NFVTFtT19idjZPdDlLWXRvanc?oc=5",
+     "ts": "2026-12-17T15:25:15Z",
+     "summary": ""
+    }
+   ],
+   "tags": [],
+   "score": 40,
+   "level": "PROBABLE",
+   "alerted": "",
+   "status": "new"
+  },
+  {
    "id": "b112c427e798",
    "title": "GTA 6 smashes US sales records, fuelling the games industry’s biggest November on record",
    "first_seen": "2026-12-17T15:11:00Z",
@@ -161,32 +372,6 @@
    ],
    "tags": [],
    "score": 50,
-   "level": "PROBABLE",
-   "alerted": "",
-   "status": "new"
-  },
-  {
-   "id": "6d4e33806b5b",
-   "title": "The DEA's \"Pink Cocaine\" Warning Sounds a Lot Like GTA 6's Kitty Litter",
-   "first_seen": "2026-12-17T15:21:06Z",
-   "updated": "2026-12-17T15:21:06Z",
-   "items": [
-    {
-     "id": "6d4e33806b5b",
-     "src": "gtaboom",
-     "src_name": "GTA Boom",
-     "outlet": "",
-     "group": "fansite",
-     "weight": 45,
-     "alert": true,
-     "title": "The DEA's \"Pink Cocaine\" Warning Sounds a Lot Like GTA 6's Kitty Litter",
-     "url": "https://www.gtaboom.com/the-deas-pink-cocaine-warning-sounds-a-lot-like-gta-6s-kitty-litter-afaf",
-     "ts": "2026-12-17T15:18:52Z",
-     "summary": "The DEA says pink \"tusi\" sold in nightclubs is likely to contain no cocaine, a warning drawing comparisons to GTA 6's synthetic Kitty Litter drug."
-    }
-   ],
-   "tags": [],
-   "score": 45,
    "level": "PROBABLE",
    "alerted": "",
    "status": "new"
@@ -3793,35 +3978,6 @@
    "status": "new"
   },
   {
-   "id": "220881eea71f",
-   "title": "GTA VI on PC has received the VODKA v0.7.7 patch with video memory optimization for 8 GB. GPU",
-   "first_seen": "2026-12-17T09:40:52Z",
-   "updated": "2026-12-17T09:40:52Z",
-   "items": [
-    {
-     "id": "220881eea71f",
-     "src": "gnews_en",
-     "src_name": "Google News EN",
-     "outlet": "GameGPU",
-     "group": "media",
-     "weight": 50,
-     "alert": true,
-     "title": "GTA VI on PC has received the VODKA v0.7.7 patch with video memory optimization for 8 GB. GPU",
-     "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPMGh5VHJ1d1ZtV2J6emNzQVRSMlFOR3hjdFplZms3OWpwVFhuVTBldjAyeVZtd3B6cTQ1Z2ktTVEtaFRWd2ZpT3VWRnJ1QmlxckY4WVVJWmNfZ0cxRmFNVXR2cG01MWpFZ0szRnRKLVByLUVDY19hLWJta2dpbjJTdE9KdHhScGl1R3g1TW80cjI5MmhkN2N6V0xWNWNYT0NHcnpTOG85NXp6bWdFemxZdXVrS3BPS1E?oc=5",
-     "ts": "2026-12-17T09:31:07Z",
-     "summary": ""
-    }
-   ],
-   "tags": [
-    "ПК",
-    "размер/preload"
-   ],
-   "score": 65,
-   "level": "PROBABLE",
-   "alerted": "dup",
-   "status": "new"
-  },
-  {
    "id": "b430bdb634ae",
    "title": "GTA VI To 007: Top 5 'AAA' Games That Gamers Couldn't Ignore In 2026",
    "first_seen": "2026-12-17T09:31:04Z",
@@ -6006,34 +6162,6 @@
     "at": "2026-12-17T02:10:57Z"
    },
    "msg_id": 3686
-  },
-  {
-   "id": "cd7dbdce1edd",
-   "title": "GTA 6 Lombank Ocean Beach Vault: Safe Code and Yasmani's $184,000 Offer",
-   "first_seen": "2026-12-17T02:20:51Z",
-   "updated": "2026-12-17T02:20:51Z",
-   "items": [
-    {
-     "id": "cd7dbdce1edd",
-     "src": "gtaboom",
-     "src_name": "GTA Boom",
-     "outlet": "",
-     "group": "fansite",
-     "weight": 45,
-     "alert": true,
-     "title": "GTA 6 Lombank Ocean Beach Vault: Safe Code and Yasmani's $184,000 Offer",
-     "url": "https://www.gtaboom.com/gta-6-lombank-ocean-beach-security-van-87f2",
-     "ts": "2026-12-17T02:16:10Z",
-     "summary": "The garage at Lombank holds the combination. Take the second door past the van to reach the safe across from the vault."
-    }
-   ],
-   "tags": [
-    "цена/издания"
-   ],
-   "score": 60,
-   "level": "PROBABLE",
-   "alerted": "dup",
-   "status": "new"
   },
   {
    "id": "0f65b63cebe5",
@@ -75669,121 +75797,17 @@
    "level": "PROBABLE",
    "alerted": "dup",
    "status": "new"
-  },
-  {
-   "id": "1cbc04e1f7e6",
-   "title": "GTA 6 Cooties walkthrough",
-   "first_seen": "2026-12-10T15:31:11Z",
-   "updated": "2026-12-10T15:31:11Z",
-   "items": [
-    {
-     "id": "1cbc04e1f7e6",
-     "src": "gnews_en",
-     "src_name": "Google News EN",
-     "outlet": "Eurogamer.net",
-     "group": "media",
-     "weight": 50,
-     "alert": true,
-     "title": "GTA 6 Cooties walkthrough",
-     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE8yYW1qWFpETVlmc0JzeERsMERMM3JMQTNub1lId2xhMEw3b2ZTY0ZIYU1kWHV1anN6VlJBa3N1LWU5b1NfOUNUdnphbC14RjBobUExdUpBNnZtbzdDLVRjbA?oc=5",
-     "ts": "2026-12-10T15:17:50Z",
-     "summary": ""
-    }
-   ],
-   "tags": [],
-   "score": 50,
-   "level": "PROBABLE",
-   "alerted": "",
-   "status": "new"
-  },
-  {
-   "id": "3afaa725bab8",
-   "title": "GTA 6 The Missing Link walkthrough",
-   "first_seen": "2026-12-10T15:31:11Z",
-   "updated": "2026-12-10T15:31:11Z",
-   "items": [
-    {
-     "id": "3afaa725bab8",
-     "src": "gnews_en",
-     "src_name": "Google News EN",
-     "outlet": "Eurogamer.net",
-     "group": "media",
-     "weight": 50,
-     "alert": true,
-     "title": "GTA 6 The Missing Link walkthrough",
-     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE10UGhFaGJIdkdzcGwtOXVZUmhOX21hTkFfX2dtakdrZnFUdTNldkpWV0RPZnhOdnZNUXhoVXhZWDZoVzRfcFVEdTVsQ3VORThqTzQxVVVXTE1pRzdkMkFKTFRlRjVUUFU?oc=5",
-     "ts": "2026-12-10T15:18:00Z",
-     "summary": ""
-    }
-   ],
-   "tags": [],
-   "score": 50,
-   "level": "PROBABLE",
-   "alerted": "",
-   "status": "new"
-  },
-  {
-   "id": "b4749d94f56f",
-   "title": "GTA 6 South Leonida Real Estate walkthrough",
-   "first_seen": "2026-12-10T15:31:11Z",
-   "updated": "2026-12-10T15:31:11Z",
-   "items": [
-    {
-     "id": "b4749d94f56f",
-     "src": "gnews_en",
-     "src_name": "Google News EN",
-     "outlet": "Eurogamer.net",
-     "group": "media",
-     "weight": 50,
-     "alert": true,
-     "title": "GTA 6 South Leonida Real Estate walkthrough",
-     "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9CLTRRQjRRSUlaaWdJX2huS0JDUFU2b2xtWjRvT1U4N0FZYy1kYkREWUNrVFF1U1FMV2plY0xZMU9qUnE5R05UTTBvN2lXeVBLek92YUNfWDJYc0dydTAyS0J1eVFGSUxnQU5ZX3VmTnRvWmtCZHU5dg?oc=5",
-     "ts": "2026-12-10T15:18:10Z",
-     "summary": ""
-    }
-   ],
-   "tags": [],
-   "score": 50,
-   "level": "PROBABLE",
-   "alerted": "",
-   "status": "new"
-  },
-  {
-   "id": "9225568ab31f",
-   "title": "Британский фонд сердца учит реанимации под песню из GTA 6",
-   "first_seen": "2026-12-10T15:31:11Z",
-   "updated": "2026-12-10T15:31:11Z",
-   "items": [
-    {
-     "id": "9225568ab31f",
-     "src": "gnews_ru",
-     "src_name": "Google News RU",
-     "outlet": "Shazoo",
-     "group": "media_ru",
-     "weight": 50,
-     "alert": true,
-     "title": "Британский фонд сердца учит реанимации под песню из GTA 6",
-     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQVVg5TlRjeFlFTnoweUoyYlNGYnVFZGV0c0NhbUEwRHJWaDZSSXhuSm5lc2R0VzFzcGYwbTVhU2tCclR2UnhKSzJablV0UjhEemRtbFFScXVLbmJXUWR4TzNvaUdmQjdfVzNuTlo1amRrUUVDZnFCa1NfSHg5RXJPVWx5NmI4cEN3S1NJQlZ5QzlUdW5KdlkwRFV3?oc=5",
-     "ts": "2026-12-10T15:20:00Z",
-     "summary": ""
-    }
-   ],
-   "tags": [],
-   "score": 50,
-   "level": "PROBABLE",
-   "alerted": "",
-   "status": "new"
   }
  ],
  "meta": {
   "started": "2026-10-14T06:27:48Z",
-  "last_run": "2026-12-17T15:21:12Z",
+  "last_run": "2026-12-17T15:31:16Z",
   "last_log": [
-   "rockstar_site: 0/23",
+   "rockstar_site: 0/21",
    "gnews_en: 97/100",
    "gnews_ru: 78/100",
    "gamesbeat: 0/10",
-   "vgc: 5/10",
+   "vgc: 4/10",
    "insider_gaming: 2/10",
    "ign: 3/20",
    "eurogamer: 5/100",
