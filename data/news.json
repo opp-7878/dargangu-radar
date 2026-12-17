@@ -77516,41 +77516,15 @@
    "level": "PROBABLE",
    "alerted": "",
    "status": "new"
-  },
-  {
-   "id": "0d0f20bd7f5d",
-   "title": "The RTX 5060 will be able to handle Grand Theft Auto VI at the level of the Xbox Series X.",
-   "first_seen": "2026-12-10T03:50:52Z",
-   "updated": "2026-12-10T03:50:52Z",
-   "items": [
-    {
-     "id": "0d0f20bd7f5d",
-     "src": "gnews_en",
-     "src_name": "Google News EN",
-     "outlet": "GameGPU",
-     "group": "media",
-     "weight": 50,
-     "alert": true,
-     "title": "The RTX 5060 will be able to handle Grand Theft Auto VI at the level of the Xbox Series X.",
-     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOeE5kRVdUQ3BoOHl4N2dUWDdIelU3LTB4ZnR6MHRLR0lfSmVPcllnNm90ZzVyQUJBU0ZRUkZFT3FOUFVkMTYwaUZlZ3RVN3M4cVNGZkpycVpDckhWNlhPRkFyUjNpY0xGb291MDIyMXlPSnFmQ1poQnRyX0wtQnFaYWtZS1IxeXg2V28tYW9SZzFVV1hVckxQTUZxVy1IUi1GcGhBbA?oc=5",
-     "ts": "2026-12-10T03:45:37Z",
-     "summary": ""
-    }
-   ],
-   "tags": [],
-   "score": 50,
-   "level": "PROBABLE",
-   "alerted": "",
-   "status": "new"
   }
  ],
  "meta": {
   "started": "2026-10-14T06:27:48Z",
-  "last_run": "2026-12-17T03:40:46Z",
+  "last_run": "2026-12-17T03:51:07Z",
   "last_log": [
-   "rockstar_site: 0/22",
+   "rockstar_site: 0/21",
    "gnews_en: 99/100",
-   "gnews_ru: 74/100",
+   "⚠️ gnews_ru: HTTP Error 429: Too Many Requests",
    "gamesbeat: 0/10",
    "vgc: 7/10",
    "insider_gaming: 1/10",
