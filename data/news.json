@@ -1,6 +1,58 @@
 {
  "stories": [
   {
+   "id": "0bd93ac815e3",
+   "title": "How to Find and Keep DWNPLY’s Pink Schutzen in GTA 6",
+   "first_seen": "2026-12-17T03:01:19Z",
+   "updated": "2026-12-17T04:20:46Z",
+   "items": [
+    {
+     "id": "0bd93ac815e3",
+     "src": "gtaboom",
+     "src_name": "GTA Boom",
+     "outlet": "",
+     "group": "fansite",
+     "weight": 45,
+     "alert": true,
+     "title": "Where to Find DWNPLY’s Schutzen in GTA 6 After Headliners",
+     "url": "https://www.gtaboom.com/gta-6-dwnply-schutzen-location-3eaa",
+     "ts": "2026-12-17T02:57:46Z",
+     "summary": "After Headliners, pick up DWNPLY’s Schutzen outside Stockyard’s Pay ’n’ Spray with its graffiti intact and register it for $9,500 to keep it."
+    },
+    {
+     "id": "de8ba20b05a6",
+     "src": "gnews_en",
+     "src_name": "Google News EN",
+     "outlet": "GTA BOOM",
+     "group": "media",
+     "weight": 50,
+     "alert": true,
+     "title": "How to Find and Keep DWNPLY’s Pink Schutzen in GTA 6",
+     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBDczVnb2VrVGpMekd2bTF1UUlDUmZQQWltLXRZWHdhTjZhdk5yTzFFUEpleVlObG9uTVNpbEdLektubGgxdWg4V01EeTR3b2JGZlpOMjNPNUhLbzF0QVA4Z0ZQYzJhNy1aSmhV?oc=5",
+     "ts": "2026-12-17T03:00:26Z",
+     "summary": ""
+    }
+   ],
+   "tags": [
+    "цена/издания"
+   ],
+   "score": 73,
+   "level": "PROBABLE",
+   "alerted": "yellow",
+   "status": "new",
+   "ai": {
+    "title_ru": "🔧 Где взять DWNPLY Schutzen после Headliners в GTA 6",
+    "summary": "По данным GTA Boom, после Headliners можно забрать DWNPLY Schutzen у Pay ’n’ Spray Stockyard с граффити и зарегистрировать. Источник — GTA Boom.",
+    "idea": "Короткий гайд: где стоит байк после Headliners, как его забрать и зачем он нужен. Зрителю — конкретная точка и быстрый лут.",
+    "hook": "Нужен DWNPLY Schutzen после Headliners? Вот где он стоит.",
+    "stars": 3,
+    "scale": 5,
+    "model": "GigaChat-3-Ultra",
+    "at": "2026-12-17T03:01:24Z"
+   },
+   "msg_id": 3688
+  },
+  {
    "id": "c4cb6e841c56",
    "title": "Runaway hit 'GTA VI' eyes huge take at Game Awards",
    "first_seen": "2026-12-17T04:10:54Z",
@@ -499,45 +551,6 @@
     "at": "2026-12-17T03:10:51Z"
    },
    "msg_id": 3689
-  },
-  {
-   "id": "0bd93ac815e3",
-   "title": "Where to Find DWNPLY’s Schutzen in GTA 6 After Headliners",
-   "first_seen": "2026-12-17T03:01:19Z",
-   "updated": "2026-12-17T03:01:19Z",
-   "items": [
-    {
-     "id": "0bd93ac815e3",
-     "src": "gtaboom",
-     "src_name": "GTA Boom",
-     "outlet": "",
-     "group": "fansite",
-     "weight": 45,
-     "alert": true,
-     "title": "Where to Find DWNPLY’s Schutzen in GTA 6 After Headliners",
-     "url": "https://www.gtaboom.com/gta-6-dwnply-schutzen-location-3eaa",
-     "ts": "2026-12-17T02:57:46Z",
-     "summary": "After Headliners, pick up DWNPLY’s Schutzen outside Stockyard’s Pay ’n’ Spray with its graffiti intact and register it for $9,500 to keep it."
-    }
-   ],
-   "tags": [
-    "цена/издания"
-   ],
-   "score": 60,
-   "level": "PROBABLE",
-   "alerted": "yellow",
-   "status": "new",
-   "ai": {
-    "title_ru": "🔧 Где взять DWNPLY Schutzen после Headliners в GTA 6",
-    "summary": "По данным GTA Boom, после Headliners можно забрать DWNPLY Schutzen у Pay ’n’ Spray Stockyard с граффити и зарегистрировать. Источник — GTA Boom.",
-    "idea": "Короткий гайд: где стоит байк после Headliners, как его забрать и зачем он нужен. Зрителю — конкретная точка и быстрый лут.",
-    "hook": "Нужен DWNPLY Schutzen после Headliners? Вот где он стоит.",
-    "stars": 3,
-    "scale": 5,
-    "model": "GigaChat-3-Ultra",
-    "at": "2026-12-17T03:01:24Z"
-   },
-   "msg_id": 3688
   },
   {
    "id": "0c66772e58cb",
@@ -77544,11 +77557,11 @@
  ],
  "meta": {
   "started": "2026-10-14T06:27:48Z",
-  "last_run": "2026-12-17T04:10:54Z",
+  "last_run": "2026-12-17T04:20:46Z",
   "last_log": [
    "rockstar_site: 0/21",
    "gnews_en: 99/100",
-   "gnews_ru: 94/100",
+   "gnews_ru: 74/100",
    "gamesbeat: 0/10",
    "vgc: 7/10",
    "insider_gaming: 1/10",
