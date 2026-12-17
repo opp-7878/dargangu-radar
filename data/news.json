@@ -1,6 +1,32 @@
 {
  "stories": [
   {
+   "id": "bdf8a2ab2477",
+   "title": "How do you stop 'GTA psychosis'? What helps after long GTA 6 sessions, and when to worry",
+   "first_seen": "2026-12-17T01:10:51Z",
+   "updated": "2026-12-17T01:10:51Z",
+   "items": [
+    {
+     "id": "bdf8a2ab2477",
+     "src": "gnews_en",
+     "src_name": "Google News EN",
+     "outlet": "Nacionale",
+     "group": "media",
+     "weight": 50,
+     "alert": true,
+     "title": "How do you stop 'GTA psychosis'? What helps after long GTA 6 sessions, and when to worry",
+     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPNWF3NDZQak9mZjk3Q0dPdDhQa3g4dFJXQVBxSWN4YWwtTEVQRzc5cjdJY2tGVFFqSjc2Q1pKVnE1WDFraU1ad1RNdUFuNkkweG80dE1keUU2NHBFVEFyM3NNcERkTEZhSnhwOGpGQkoxaDRzMjh2NVo1d29kbHd3Y3ZLZ0QyY3hZRFVnWXFGSVhHVVUxT0N3UDVUVHgxd1J1d1pN?oc=5",
+     "ts": "2026-12-17T01:00:04Z",
+     "summary": ""
+    }
+   ],
+   "tags": [],
+   "score": 50,
+   "level": "PROBABLE",
+   "alerted": "",
+   "status": "new"
+  },
+  {
    "id": "3ef20fdd4ff9",
    "title": "GTA 6 Speedrun Has Beat the Game in Under 22 Hours",
    "first_seen": "2026-12-17T00:50:50Z",
@@ -77375,52 +77401,15 @@
    "level": "PROBABLE",
    "alerted": "",
    "status": "new"
-  },
-  {
-   "id": "532d8c1640be",
-   "title": "Nobody Tell Jensen Huang This Chinese Spy Unlocks The GTA 6 Jurassic Park Car",
-   "first_seen": "2026-12-10T01:10:47Z",
-   "updated": "2026-12-10T01:10:47Z",
-   "items": [
-    {
-     "id": "532d8c1640be",
-     "src": "gnews_en",
-     "src_name": "Google News EN",
-     "outlet": "GameSpot",
-     "group": "media",
-     "weight": 65,
-     "alert": true,
-     "title": "Nobody Tell Jensen Huang This Chinese Spy Unlocks The GTA 6 Jurassic Park Car",
-     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9Gcnl0R1ppS1dqbzJSdllPcUx2SkF0bHVNRWFzb2xMRkZZek9Tbk9vYnRBQ0hneE5XU21EdXFLdk9uc2YzZy0zWU9ycGs5N19uMlRROHMwNHZSeTU1MDJ5OWQweE9Ja1pYYl92NEFzYmI?oc=5",
-     "ts": "2026-12-10T01:04:31Z",
-     "summary": ""
-    }
-   ],
-   "tags": [],
-   "score": 65,
-   "level": "PROBABLE",
-   "alerted": "yellow",
-   "status": "new",
-   "ai": {
-    "title_ru": "В GTA 6 нашли отсылку к «Парку Юрского периода»",
-    "summary": "В GTA 6 обнаружили пасхалку — автомобиль, напоминающий машину из «Парка Юрского периода». Об этом написал GameSpot.",
-    "idea": "Короткий показ машины-«динозавра» с подписью, где её найти — зрителям нравится находить пасхалки и проверять их в игре.",
-    "hook": "В GTA 6 спрятали машину из «Парка Юрского периода».",
-    "stars": 3,
-    "scale": 5,
-    "model": "GigaChat-3-Ultra",
-    "at": "2026-12-10T01:10:52Z"
-   },
-   "msg_id": 3315
   }
  ],
  "meta": {
   "started": "2026-10-14T06:27:48Z",
-  "last_run": "2026-12-17T01:01:14Z",
+  "last_run": "2026-12-17T01:10:51Z",
   "last_log": [
    "rockstar_site: 0/21",
    "gnews_en: 99/100",
-   "gnews_ru: 75/100",
+   "gnews_ru: 94/100",
    "gamesbeat: 0/10",
    "vgc: 7/10",
    "insider_gaming: 1/10",
