@@ -1,6 +1,440 @@
 {
  "stories": [
   {
+   "id": "785734ec18b2",
+   "title": "GTA VI leads record month for U.S. video game spending, Circana reports (TTWO)",
+   "first_seen": "2026-12-17T16:50:56Z",
+   "updated": "2026-12-17T17:11:02Z",
+   "items": [
+    {
+     "id": "785734ec18b2",
+     "src": "gnews_en",
+     "src_name": "Google News EN",
+     "outlet": "Seeking Alpha",
+     "group": "media",
+     "weight": 50,
+     "alert": true,
+     "title": "GTA VI leads record month for U.S. video game spending, Circana reports (TTWO)",
+     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPOWJscDhEVlVueUk4ODFWcXBvNHRiakpuMV9NZThEcnJrYjlKaVBaMjNuZGdZODFYRENyRjhNLWU5a0Vsa1dyaDNCV2NleE1fb3lJZnAyVWtLVWJiUmYtdExsX1I1QzdLS3EzQzZ3MEItUUlySFh2VTZpQzVQeXhYYWVqaGtBYXFjLVJiTTZsRU9OQkhOcUNJSllkYmhYb1I3cS1QR1BRWERsQQ?oc=5",
+     "ts": "2026-12-17T16:36:28Z",
+     "summary": ""
+    },
+    {
+     "id": "30dd2e1a008a",
+     "src": "gnews_en",
+     "src_name": "Google News EN",
+     "outlet": "TradingView",
+     "group": "media",
+     "weight": 50,
+     "alert": true,
+     "title": "GTA VI leads record month for U.S. video game spending, Circana reports",
+     "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOYlY1V1BwNmhuNm03bGp4dHdyR2s5NXZDbGZtUmhsNXFtU2tXLXE0SHZfcTF3YW1HSkdWYU1SbUxHa1FYMXVvWF9RVnVMRGlaaW96Q25aVmk1VlBDQXU3c2pMR0tIanpyTHN5blZiTVVXODRwTlVBZl9sQ3E0clQ2UENENTl0YVc5Yk95WjB0OGloTmdpUVVDZ0tJZHE2TXE2T2hwU3MxUXNkVGdnV3Z3d3ZXc2x2eEp0eUgxSU5zclFuRTNDc2pfUTJ5NVQ?oc=5",
+     "ts": "2026-12-17T16:36:28Z",
+     "summary": ""
+    }
+   ],
+   "tags": [],
+   "score": 58,
+   "level": "PROBABLE",
+   "alerted": "yellow",
+   "status": "new",
+   "ai": {
+    "title_ru": "GTA 6 возглавила рекордные продажи игр в США в ноябре",
+    "summary": "По данным Circana, которые приводят Seeking Alpha и TradingView, GTA 6 возглавила продажи игр в США в ноябре. Месяц стал рекордным по тратам на видеоигры в стране.",
+    "idea": "Короткий ролик с графиком рекордных продаж и надписью «GTA 6 — №1». Зрителю важно увидеть, что игра не просто вышла, а взорвала рынок.",
+    "hook": "Рекорд ноября в США — и на первом месте GTA 6.",
+    "stars": 4,
+    "scale": 5,
+    "model": "GigaChat-3-Ultra",
+    "at": "2026-12-17T17:11:05Z"
+   },
+   "msg_id": 3725
+  },
+  {
+   "id": "220881eea71f",
+   "title": "GTA VI on PC has received the VODKA v0.7.7 patch with video memory optimization for 8 GB. GPU",
+   "first_seen": "2026-12-17T09:40:52Z",
+   "updated": "2026-12-17T17:11:02Z",
+   "items": [
+    {
+     "id": "220881eea71f",
+     "src": "gnews_en",
+     "src_name": "Google News EN",
+     "outlet": "GameGPU",
+     "group": "media",
+     "weight": 50,
+     "alert": true,
+     "title": "GTA VI on PC has received the VODKA v0.7.7 patch with video memory optimization for 8 GB. GPU",
+     "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPMGh5VHJ1d1ZtV2J6emNzQVRSMlFOR3hjdFplZms3OWpwVFhuVTBldjAyeVZtd3B6cTQ1Z2ktTVEtaFRWd2ZpT3VWRnJ1QmlxckY4WVVJWmNfZ0cxRmFNVXR2cG01MWpFZ0szRnRKLVByLUVDY19hLWJta2dpbjJTdE9KdHhScGl1R3g1TW80cjI5MmhkN2N6V0xWNWNYT0NHcnpTOG85NXp6bWdFemxZdXVrS3BPS1E?oc=5",
+     "ts": "2026-12-17T09:31:07Z",
+     "summary": ""
+    },
+    {
+     "id": "d63013e0f9cb",
+     "src": "gnews_ru",
+     "src_name": "Google News RU",
+     "outlet": "GameGPU",
+     "group": "media_ru",
+     "weight": 40,
+     "alert": true,
+     "title": "GTA VI на ПК получил патч VODKA v0.7.7 с оптимизацией видеопамяти для 8 ГБ GPU",
+     "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNV1luRjlNNWtUUnp3eVFxa1NaVUZUSlVFRTlmN0FvU3FQWkRab204QXMxb2Y2dTRZSXBsbG5vczlaam9oWl9fQ0doUFZoS2JDLXNWRkFoQUpxR0hKeWhLZ3ladXA4VW1xQTVLM3J4RmdDSWd4cm1iWUR2RzdKSnZYWC1tbTlUNmh5VVhZbHhhZ09TMnU3RGZfUlMtVWNqVVVJSXBOQ0Fob2VQenU4dkwzaXJSQQ?oc=5",
+     "ts": "2026-12-17T09:31:07Z",
+     "summary": ""
+    },
+    {
+     "id": "a79363d577f8",
+     "src": "gnews_ru",
+     "src_name": "Google News RU",
+     "outlet": "Клуб DNS",
+     "group": "media_ru",
+     "weight": 40,
+     "alert": true,
+     "title": "MxBenchmarkPC протестировал неофициальную ПК-версию GTA 6 VODKA на GeForce RTX 4080",
+     "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1SRUpzZXpTTVdrdXdReGlZV1ltZXZxR2RZUGMwSzNHaGxoaU5NU2ljYzlIS0k5WnJoQXBYeHkzYVJLLVowNVo0VFMwQXhSd9IBqwFBVV95cUxPd25lVFdzS0dIdm1OQlhSWV9oWER5SlJBSmJNQnFiNlpxY0d3NTQyd3hqdHR5NThXWlFGOV96MmlEMkxkWXZHR242bDZEbmVURzlvRTQ5S0ItQU95bzNMM3pRWWRTVUFETC1JRk5hODN4MlRlSDZPNnlsWHFBS1ZMb052a0xBYTY3VnltT01VcDd0N0ZHQl8tSlJES1hhV1NpMzJiTUktM0pRVmc?oc=5",
+     "ts": "2026-12-17T14:17:57Z",
+     "summary": ""
+    },
+    {
+     "id": "1eb7d309248f",
+     "src": "gnews_ru",
+     "src_name": "Google News RU",
+     "outlet": "The GEEK",
+     "group": "media_ru",
+     "weight": 40,
+     "alert": true,
+     "title": "Неофициальную ПК-версию GTA VI оптимизировали для видеокарт с 8 ГБ памяти",
+     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9WeXlsZDR3T0FUVUV3d0pJM1FSSERINGJmMU12bWRTUnJPYjVzZVdHdmNsSlNUeFY2UVhsUEJXd0h1QjBzM1QyOGs2emZoR0Rzd1RjbFBiZDVYS200dnE4ZDVMS1BINW13LTRJ?oc=5",
+     "ts": "2026-12-17T15:37:49Z",
+     "summary": ""
+    }
+   ],
+   "tags": [
+    "ПК",
+    "размер/preload"
+   ],
+   "score": 81,
+   "level": "PROBABLE",
+   "alerted": "dup",
+   "status": "new"
+  },
+  {
+   "id": "609fde836a47",
+   "title": "Для неофициального ПК-порта GTA 6 выпустили масштабный мод с покупкой и обустройством недвижимости",
+   "first_seen": "2026-12-17T11:10:50Z",
+   "updated": "2026-12-17T17:11:02Z",
+   "items": [
+    {
+     "id": "609fde836a47",
+     "src": "gnews_ru",
+     "src_name": "Google News RU",
+     "outlet": "VGTimes",
+     "group": "media_ru",
+     "weight": 40,
+     "alert": true,
+     "title": "Для неофициального ПК-порта GTA 6 выпустили масштабный мод с покупкой и обустройством недвижимости",
+     "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPUDNHaFMwWVRvM05mcTQ5YmwwTkVnM3ZqZkdocVZkN2ZuV002b253bDJSWGNoaHRzVkxRU29XUlIxNEc5OE02LVNqUmc5MEJBMk9hekdYLXJPVXQzRlZhdVNzWnFTbnRCTm1kZHF0ZUdjbGU1bmxXMGViTGVkOFVKbURPdG5icnh6alhVaWowcFZDdnlRLTJDcDhOVVR1YVRfeWVlTm1nWUVIUFdqS3lPdnlxTFdQb3BZNUJYY21fUHNmUWhKRHdoTk5NTDd6NmtTWVFXRW91NlpJb2c?oc=5",
+     "ts": "2026-12-17T10:53:10Z",
+     "summary": ""
+    },
+    {
+     "id": "3081df614f84",
+     "src": "gnews_ru",
+     "src_name": "Google News RU",
+     "outlet": "VGTimes",
+     "group": "media_ru",
+     "weight": 40,
+     "alert": true,
+     "title": "GTA 6 превращают в игру про Человека-паука — показан необычный мод для неофициального ПК-порта",
+     "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOSUZpZTVFd1lwVTJscWVVUk5EWVVxQ3lUUGl5c01RblJobGl0X2JBY0tVZENTRXlXSFBocnhuTHNhY2VJUG40azJfUVhkUE9hcnBjdzdjY0JJU2F4WkNiS2lXNU42M1NvdDJtc3JjQ0pHd29mUnNMU3dsUXFTT092bTdudmlNS0xPWXBPYURxcFpteHU4NmJ5Z3ZYNkw5cUIxMElweXRyMVUtaWpITXlKOVhuM3U0Z1p0SkRvb0kyVTUxTjNqV3hvSENSV2NrbjViUWotOUJVNA?oc=5",
+     "ts": "2026-12-17T12:41:06Z",
+     "summary": ""
+    },
+    {
+     "id": "7fd6dc7156de",
+     "src": "gnews_ru",
+     "src_name": "Google News RU",
+     "outlet": "ichip.ru",
+     "group": "media_ru",
+     "weight": 40,
+     "alert": true,
+     "title": "Неожиданный выбор: редакция PC Gamer назвала лучшую игру 2026 года — это не GTA 6",
+     "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQVl9TTzdycFVIb2hrQndOWXY2Z1VFOVItYUxFcHJSUFIwVWVNMm1NQm5vQ2RmbGRZaVh2WWtjZTNKMzBKSHIyOEJORVlCb29SWG1naFRfeE90cTBqajFXSEpUXy1yeVh0UzNUcWhMeTNteGhLZE45Q1l4NG44NGxMVHZRMUNlWVZRazFNT0hOTUx2d01QSnF6X1R3eXdXZWs1emRRclhUVmZtOFFyQVJsU0k5QV9Mdw?oc=5",
+     "ts": "2026-12-17T14:21:12Z",
+     "summary": ""
+    },
+    {
+     "id": "33b4ea5fb90c",
+     "src": "gnews_ru",
+     "src_name": "Google News RU",
+     "outlet": "VGTimes",
+     "group": "media_ru",
+     "weight": 40,
+     "alert": true,
+     "title": "Для неофициального ПК-порта GTA 6 вышли моды с пластикой для Лусии и танцами из Fortnite",
+     "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQNWdPNkNGRkJ2Y2t6bXU2WmRGNHIzLVY4VWFrZEtSdHhwNlRwU0JmOGlSX1Y4SW0xU0gtMVpoT1p1OWZvWXpiU2xIeUJBSkpiYi03Qy1fTGo2UzQydkhaaGhCODI0Z0xhSzhfYnpQbHFvTndJZG1YTW1IdWx3SGtYeGhKVnZvOWk1V2VjQkdsRHRrdHpqX3owLXlDcmZXVkM3RFBSZURxUFNNd0NuSHBURnhmd1ZWV1VoYzh6X0ZuREF5czBTS1ZlS0VBYUZ5Zw?oc=5",
+     "ts": "2026-12-17T16:59:24Z",
+     "summary": ""
+    }
+   ],
+   "tags": [
+    "ПК"
+   ],
+   "score": 63,
+   "level": "PROBABLE",
+   "alerted": "dup",
+   "status": "new"
+  },
+  {
+   "id": "ad1fdec7fc1d",
+   "title": "How to find a Golden Fox in GTA 6",
+   "first_seen": "2026-12-17T12:20:53Z",
+   "updated": "2026-12-17T17:11:02Z",
+   "items": [
+    {
+     "id": "ad1fdec7fc1d",
+     "src": "gnews_en",
+     "src_name": "Google News EN",
+     "outlet": "GamesRadar+",
+     "group": "media",
+     "weight": 50,
+     "alert": true,
+     "title": "How to find a Golden Fox in GTA 6",
+     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE14VldiQk5ITlgxa3NPZEtkUFA0dWZEQzNoUkpTcHc1STZOdEtZTm45azltMUVDYkFOcGZPX3NpQTh2MEVoX1poOUFaVDBEVEc5WmM1WThWenhGT1NJWHVXbmxyZkU5ckhRRXJLV1R2MF9uYVd6SWc?oc=5",
+     "ts": "2026-12-17T12:13:06Z",
+     "summary": ""
+    },
+    {
+     "id": "4807a25517bb",
+     "src": "gnews_en",
+     "src_name": "Google News EN",
+     "outlet": "GamesRadar+",
+     "group": "media",
+     "weight": 50,
+     "alert": true,
+     "title": "How to find a Black Fox in GTA 6",
+     "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9CMjRVaXlEU3BOUDhZSmx1aU5idC1vcGRETElDcy1MdFA2SEdWaFViYzZkM0hGVlg1SkQ5X3ZRQVNUTDBpLWhSaUtraVIzSURGaFFMTHhIQWpPMHp0S2Z0QWFZOVNGVjhpTlhzZFB5T2p6QmdF?oc=5",
+     "ts": "2026-12-17T17:07:24Z",
+     "summary": ""
+    },
+    {
+     "id": "6aa7d7ac5709",
+     "src": "gnews_en",
+     "src_name": "Google News EN",
+     "outlet": "GamesRadar+",
+     "group": "media",
+     "weight": 50,
+     "alert": true,
+     "title": "How to find a Leonida Black Panther in GTA 6",
+     "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQWGM4WEh0a0QzajUydjV5eFFCbjN0TWhnQzlzX21HOGt0cm8wT3BoZ1hmLUNabnlkTldnZ09zdXlWb1gzeVdCQkRPX2tSOF9hYktBcFdmOGFMSjdqVExIaVcxVTB5N3dmMDdidjR6YkdTSGZ4SFI5TUVNNEtJcnJ0U2x6WlU?oc=5",
+     "ts": "2026-12-17T17:07:39Z",
+     "summary": ""
+    }
+   ],
+   "tags": [],
+   "score": 50,
+   "level": "PROBABLE",
+   "alerted": "",
+   "status": "new"
+  },
+  {
+   "id": "ef829a877877",
+   "title": "Grand Theft Auto VI - A Vulgar Display Of Power (Review)",
+   "first_seen": "2026-12-17T17:11:02Z",
+   "updated": "2026-12-17T17:11:02Z",
+   "items": [
+    {
+     "id": "ef829a877877",
+     "src": "gnews_en",
+     "src_name": "Google News EN",
+     "outlet": "The Jimquisition",
+     "group": "media",
+     "weight": 50,
+     "alert": true,
+     "title": "Grand Theft Auto VI - A Vulgar Display Of Power (Review)",
+     "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNR3o5dXFWWWNLNDhfaGUxR2U3VmFXWVAyUW5tVThVYU9NR2RZNW1tSTdIeWhSaXVub2pTQzl2Zi1MNFQ2TXNGMHp5cW5WZWNEaDNVTW1RaXN6SnhfamNpNERyY0xLdlo4Tks1THNRd2Q3ODB0V0NlYjBOWHdRRUdBcE81UGg3ZjRuMXlnY0lTZlpJeFU?oc=5",
+     "ts": "2026-12-17T14:05:26Z",
+     "summary": ""
+    }
+   ],
+   "tags": [],
+   "score": 50,
+   "level": "PROBABLE",
+   "alerted": "",
+   "status": "new"
+  },
+  {
+   "id": "24450a0a2ca3",
+   "title": "GTA expert: Новости GTA 6",
+   "first_seen": "2026-12-17T17:11:02Z",
+   "updated": "2026-12-17T17:11:02Z",
+   "items": [
+    {
+     "id": "24450a0a2ca3",
+     "src": "gnews_ru",
+     "src_name": "Google News RU",
+     "outlet": "ВКонтакте",
+     "group": "media_ru",
+     "weight": 40,
+     "alert": true,
+     "title": "GTA expert: Новости GTA 6",
+     "url": "https://news.google.com/rss/articles/CBMiPEFVX3lxTE05VEM1NERzb3JTWDdBX2ZMTDhOU1lHZTJtcHZkZHZiVXNVQVhSRzBrdWs3WmlnNTlaT3V6Qg?oc=5",
+     "ts": "2026-12-17T14:45:55Z",
+     "summary": ""
+    }
+   ],
+   "tags": [],
+   "score": 40,
+   "level": "PROBABLE",
+   "alerted": "",
+   "status": "new"
+  },
+  {
+   "id": "6345620e8c00",
+   "title": "\"Your head is up your ass\" if you think GTA 5's story is better than GTA 6, Michael actor Ned Luke says",
+   "first_seen": "2026-12-17T17:11:02Z",
+   "updated": "2026-12-17T17:11:02Z",
+   "items": [
+    {
+     "id": "6345620e8c00",
+     "src": "gnews_en",
+     "src_name": "Google News EN",
+     "outlet": "GamesRadar+",
+     "group": "media",
+     "weight": 50,
+     "alert": true,
+     "title": "\"Your head is up your ass\" if you think GTA 5's story is better than GTA 6, Michael actor Ned Luke says",
+     "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPS0laNlFST0ZNcWVhcEtqdmQ1TW5ZQ2doZENtUTExcl9MOHh6Z0poNjc1MWVaYmk5THRra05UT1M3RnpDYjl2aTJfQmxUcHVtRWhaWGs4NEtyRXZOdUE4QWVmRGhKdUZuT1BXRmdnazBtVFBGRG5aLXNYeXFUa25jcGwwdGdmaFIxeG45M1hqZUYtZHJNV2hTQ0ZBQW40T29CZV9QZUNsMFdNMXRCZEdPa2xnNk5uSXY0bXgtMmZ6ZVY4ZUtvZUlFdXFPMWRjNE9vUHZyQ09PamFRWU1vd0Z4YWFLaWE?oc=5",
+     "ts": "2026-12-17T16:34:05Z",
+     "summary": ""
+    }
+   ],
+   "tags": [],
+   "score": 50,
+   "level": "PROBABLE",
+   "alerted": "",
+   "status": "new"
+  },
+  {
+   "id": "186468aa8fdd",
+   "title": "How to get all 10 Hot Rod Standout Vehicles in GTA 6",
+   "first_seen": "2026-12-17T17:11:02Z",
+   "updated": "2026-12-17T17:11:02Z",
+   "items": [
+    {
+     "id": "186468aa8fdd",
+     "src": "gnews_en",
+     "src_name": "Google News EN",
+     "outlet": "Rock Paper Shotgun",
+     "group": "media",
+     "weight": 50,
+     "alert": true,
+     "title": "How to get all 10 Hot Rod Standout Vehicles in GTA 6",
+     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE42YzdVMF96dFBIUlRqU1YzNmZ3T2hPeXFNbWRkazVEZHlnYk45ajYwY05fekx2RE9PazFsVno1Q3NGeTh1bnNWZ0FLa09ESzlNOU9DQnpTajN3ZlU4MDlYd1R1cjZkMTA2ckZrWW5qUXJjZw?oc=5",
+     "ts": "2026-12-17T16:59:30Z",
+     "summary": ""
+    }
+   ],
+   "tags": [],
+   "score": 50,
+   "level": "PROBABLE",
+   "alerted": "",
+   "status": "new"
+  },
+  {
+   "id": "4ec64586acae",
+   "title": "GTA 6 hidden garage could bag you over $51,000 without firing a single shot",
+   "first_seen": "2026-12-17T17:11:02Z",
+   "updated": "2026-12-17T17:11:02Z",
+   "items": [
+    {
+     "id": "4ec64586acae",
+     "src": "gnews_en",
+     "src_name": "Google News EN",
+     "outlet": "GAMINGbible",
+     "group": "media",
+     "weight": 50,
+     "alert": true,
+     "title": "GTA 6 hidden garage could bag you over $51,000 without firing a single shot",
+     "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQUTM4SkRqTUpHRWlzLWJ0OHB5SFh0cTljOGVuQnMzdkc5aGtPZEpSWDF6c1NpVVJrNFlfUXUtYm80UHZ4Y0lZd00xcmFXcE9TWl9GdU5oZ1V2Vm1OTU1UT1hRc0dDOE9tSUFaNGk3emlMeENmUjFDYnB2cVdjN3JaVV9vdEZUbExDWFU3eExVYWNzMndQdU9LS3VIN3I2bjA?oc=5",
+     "ts": "2026-12-17T17:00:00Z",
+     "summary": ""
+    }
+   ],
+   "tags": [
+    "цена/издания"
+   ],
+   "score": 65,
+   "level": "PROBABLE",
+   "alerted": "dup",
+   "status": "new"
+  },
+  {
+   "id": "78a979e8371e",
+   "title": "\"Limited Stock Available\" Rockstar and Panini’s Official GTA 6 Sports Trading Cards Preorders Will Start Soon — Here's How to Beat the Scalpers",
+   "first_seen": "2026-12-17T17:11:02Z",
+   "updated": "2026-12-17T17:11:02Z",
+   "items": [
+    {
+     "id": "78a979e8371e",
+     "src": "gnews_en",
+     "src_name": "Google News EN",
+     "outlet": "IGN",
+     "group": "media",
+     "weight": 70,
+     "alert": true,
+     "title": "\"Limited Stock Available\" Rockstar and Panini’s Official GTA 6 Sports Trading Cards Preorders Will Start Soon — Here's How to Beat the Scalpers",
+     "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQZ1ZFcmxyVS1ZbGstLVpXZElZMExtUzZFRkF3UFdDTGZ2el80RlJkdGd1UFFJdWdONko3WTBCVFdzTFFDT0xKVm1CMnc0ZEtjOUpxbmhrZEFUX2QwaWx6SGJfU0pua0tUbWZCbUE0VkIwbzdVUEl3TXA2M1VER3M4TVBoODNyMnVK?oc=5",
+     "ts": "2026-12-17T17:00:00Z",
+     "summary": ""
+    }
+   ],
+   "tags": [
+    "цена/издания"
+   ],
+   "score": 85,
+   "level": "PROBABLE",
+   "alerted": "dup",
+   "status": "new"
+  },
+  {
+   "id": "ffb95310744a",
+   "title": "😳 Ну что за женщина: челу пришлось срочно уехать на несколько часов во время ограбления юверлирки в GTA VI Вернувшись он понял, что забыл поставить паузу и увид",
+   "first_seen": "2026-12-17T17:11:02Z",
+   "updated": "2026-12-17T17:11:02Z",
+   "items": [
+    {
+     "id": "ffb95310744a",
+     "src": "tg_gta6deluxe",
+     "src_name": "TG @gta6deluxe",
+     "outlet": "",
+     "group": "telegram_ru",
+     "weight": 55,
+     "alert": true,
+     "title": "😳 Ну что за женщина: челу пришлось срочно уехать на несколько часов во время ограбления юверлирки в GTA VI Вернувшись он понял, что забыл поставить паузу и увид",
+     "url": "https://t.me/gta6deluxe/2805",
+     "ts": "2026-12-17T17:06:12Z",
+     "summary": "😳 Ну что за женщина: челу пришлось срочно уехать на несколько часов во время ограбления юверлирки в GTA VI Вернувшись он понял, что забыл поставить паузу и увидел вот такую картину... Джейсон за ней, как за каменной стеной 😎 😀 Подписаться | Наш чат 😀"
+    }
+   ],
+   "tags": [],
+   "score": 55,
+   "level": "PROBABLE",
+   "alerted": "yellow",
+   "status": "new",
+   "ai": {
+    "title_ru": "Забыл поставить паузу в ограблении GTA 6 — и вот что вышло",
+    "summary": "Игрок оставил ограбление ювелирки в GTA 6 на паузе, но забыл её нажать и уехал на несколько часов. По возвращении он увидел, что Джейсон остался за Лусией, как за каменной стеной. Об этом написал Telegram-канал @gta6deluxe.",
+    "idea": "Покажем скриншот с «живым щитом» из Лусии и реакцию игрока, чтобы зрители посмеялись и узнали себя в подобных ситуациях.",
+    "hook": "Забыл паузу в ограблении GTA 6 — вернулся и увидел это с Лусией.",
+    "stars": 3,
+    "scale": 5,
+    "model": "GigaChat-3-Ultra",
+    "at": "2026-12-17T17:11:08Z"
+   },
+   "msg_id": 3726
+  },
+  {
    "id": "ae76fb147518",
    "title": "‘Grand Theft Auto VI’ and Zelda Fuel 31% Jump in Game Spending",
    "first_seen": "2026-12-17T14:10:53Z",
@@ -419,32 +853,6 @@
    "status": "new"
   },
   {
-   "id": "785734ec18b2",
-   "title": "GTA VI leads record month for U.S. video game spending, Circana reports (TTWO)",
-   "first_seen": "2026-12-17T16:50:56Z",
-   "updated": "2026-12-17T16:50:56Z",
-   "items": [
-    {
-     "id": "785734ec18b2",
-     "src": "gnews_en",
-     "src_name": "Google News EN",
-     "outlet": "Seeking Alpha",
-     "group": "media",
-     "weight": 50,
-     "alert": true,
-     "title": "GTA VI leads record month for U.S. video game spending, Circana reports (TTWO)",
-     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPOWJscDhEVlVueUk4ODFWcXBvNHRiakpuMV9NZThEcnJrYjlKaVBaMjNuZGdZODFYRENyRjhNLWU5a0Vsa1dyaDNCV2NleE1fb3lJZnAyVWtLVWJiUmYtdExsX1I1QzdLS3EzQzZ3MEItUUlySFh2VTZpQzVQeXhYYWVqaGtBYXFjLVJiTTZsRU9OQkhOcUNJSllkYmhYb1I3cS1QR1BRWERsQQ?oc=5",
-     "ts": "2026-12-17T16:36:28Z",
-     "summary": ""
-    }
-   ],
-   "tags": [],
-   "score": 50,
-   "level": "PROBABLE",
-   "alerted": "",
-   "status": "new"
-  },
-  {
    "id": "67f3dea82b40",
    "title": "Pet Cemetery GTA 6 Location – How to Start the Secret Black Cat Easter Egg",
    "first_seen": "2026-12-17T16:50:56Z",
@@ -725,61 +1133,6 @@
     "at": "2026-12-17T16:21:02Z"
    },
    "msg_id": 3722
-  },
-  {
-   "id": "220881eea71f",
-   "title": "GTA VI on PC has received the VODKA v0.7.7 patch with video memory optimization for 8 GB. GPU",
-   "first_seen": "2026-12-17T09:40:52Z",
-   "updated": "2026-12-17T16:31:10Z",
-   "items": [
-    {
-     "id": "220881eea71f",
-     "src": "gnews_en",
-     "src_name": "Google News EN",
-     "outlet": "GameGPU",
-     "group": "media",
-     "weight": 50,
-     "alert": true,
-     "title": "GTA VI on PC has received the VODKA v0.7.7 patch with video memory optimization for 8 GB. GPU",
-     "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPMGh5VHJ1d1ZtV2J6emNzQVRSMlFOR3hjdFplZms3OWpwVFhuVTBldjAyeVZtd3B6cTQ1Z2ktTVEtaFRWd2ZpT3VWRnJ1QmlxckY4WVVJWmNfZ0cxRmFNVXR2cG01MWpFZ0szRnRKLVByLUVDY19hLWJta2dpbjJTdE9KdHhScGl1R3g1TW80cjI5MmhkN2N6V0xWNWNYT0NHcnpTOG85NXp6bWdFemxZdXVrS3BPS1E?oc=5",
-     "ts": "2026-12-17T09:31:07Z",
-     "summary": ""
-    },
-    {
-     "id": "d63013e0f9cb",
-     "src": "gnews_ru",
-     "src_name": "Google News RU",
-     "outlet": "GameGPU",
-     "group": "media_ru",
-     "weight": 40,
-     "alert": true,
-     "title": "GTA VI на ПК получил патч VODKA v0.7.7 с оптимизацией видеопамяти для 8 ГБ GPU",
-     "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNV1luRjlNNWtUUnp3eVFxa1NaVUZUSlVFRTlmN0FvU3FQWkRab204QXMxb2Y2dTRZSXBsbG5vczlaam9oWl9fQ0doUFZoS2JDLXNWRkFoQUpxR0hKeWhLZ3ladXA4VW1xQTVLM3J4RmdDSWd4cm1iWUR2RzdKSnZYWC1tbTlUNmh5VVhZbHhhZ09TMnU3RGZfUlMtVWNqVVVJSXBOQ0Fob2VQenU4dkwzaXJSQQ?oc=5",
-     "ts": "2026-12-17T09:31:07Z",
-     "summary": ""
-    },
-    {
-     "id": "a79363d577f8",
-     "src": "gnews_ru",
-     "src_name": "Google News RU",
-     "outlet": "Клуб DNS",
-     "group": "media_ru",
-     "weight": 40,
-     "alert": true,
-     "title": "MxBenchmarkPC протестировал неофициальную ПК-версию GTA 6 VODKA на GeForce RTX 4080",
-     "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1SRUpzZXpTTVdrdXdReGlZV1ltZXZxR2RZUGMwSzNHaGxoaU5NU2ljYzlIS0k5WnJoQXBYeHkzYVJLLVowNVo0VFMwQXhSd9IBqwFBVV95cUxPd25lVFdzS0dIdm1OQlhSWV9oWER5SlJBSmJNQnFiNlpxY0d3NTQyd3hqdHR5NThXWlFGOV96MmlEMkxkWXZHR242bDZEbmVURzlvRTQ5S0ItQU95bzNMM3pRWWRTVUFETC1JRk5hODN4MlRlSDZPNnlsWHFBS1ZMb052a0xBYTY3VnltT01VcDd0N0ZHQl8tSlJES1hhV1NpMzJiTUktM0pRVmc?oc=5",
-     "ts": "2026-12-17T14:17:57Z",
-     "summary": ""
-    }
-   ],
-   "tags": [
-    "ПК",
-    "размер/preload"
-   ],
-   "score": 73,
-   "level": "PROBABLE",
-   "alerted": "dup",
-   "status": "new"
   },
   {
    "id": "33b4cefb4901",
@@ -2911,60 +3264,6 @@
    "status": "new"
   },
   {
-   "id": "609fde836a47",
-   "title": "Для неофициального ПК-порта GTA 6 выпустили масштабный мод с покупкой и обустройством недвижимости",
-   "first_seen": "2026-12-17T11:10:50Z",
-   "updated": "2026-12-17T14:31:13Z",
-   "items": [
-    {
-     "id": "609fde836a47",
-     "src": "gnews_ru",
-     "src_name": "Google News RU",
-     "outlet": "VGTimes",
-     "group": "media_ru",
-     "weight": 40,
-     "alert": true,
-     "title": "Для неофициального ПК-порта GTA 6 выпустили масштабный мод с покупкой и обустройством недвижимости",
-     "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPUDNHaFMwWVRvM05mcTQ5YmwwTkVnM3ZqZkdocVZkN2ZuV002b253bDJSWGNoaHRzVkxRU29XUlIxNEc5OE02LVNqUmc5MEJBMk9hekdYLXJPVXQzRlZhdVNzWnFTbnRCTm1kZHF0ZUdjbGU1bmxXMGViTGVkOFVKbURPdG5icnh6alhVaWowcFZDdnlRLTJDcDhOVVR1YVRfeWVlTm1nWUVIUFdqS3lPdnlxTFdQb3BZNUJYY21fUHNmUWhKRHdoTk5NTDd6NmtTWVFXRW91NlpJb2c?oc=5",
-     "ts": "2026-12-17T10:53:10Z",
-     "summary": ""
-    },
-    {
-     "id": "3081df614f84",
-     "src": "gnews_ru",
-     "src_name": "Google News RU",
-     "outlet": "VGTimes",
-     "group": "media_ru",
-     "weight": 40,
-     "alert": true,
-     "title": "GTA 6 превращают в игру про Человека-паука — показан необычный мод для неофициального ПК-порта",
-     "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOSUZpZTVFd1lwVTJscWVVUk5EWVVxQ3lUUGl5c01RblJobGl0X2JBY0tVZENTRXlXSFBocnhuTHNhY2VJUG40azJfUVhkUE9hcnBjdzdjY0JJU2F4WkNiS2lXNU42M1NvdDJtc3JjQ0pHd29mUnNMU3dsUXFTT092bTdudmlNS0xPWXBPYURxcFpteHU4NmJ5Z3ZYNkw5cUIxMElweXRyMVUtaWpITXlKOVhuM3U0Z1p0SkRvb0kyVTUxTjNqV3hvSENSV2NrbjViUWotOUJVNA?oc=5",
-     "ts": "2026-12-17T12:41:06Z",
-     "summary": ""
-    },
-    {
-     "id": "7fd6dc7156de",
-     "src": "gnews_ru",
-     "src_name": "Google News RU",
-     "outlet": "ichip.ru",
-     "group": "media_ru",
-     "weight": 40,
-     "alert": true,
-     "title": "Неожиданный выбор: редакция PC Gamer назвала лучшую игру 2026 года — это не GTA 6",
-     "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQVl9TTzdycFVIb2hrQndOWXY2Z1VFOVItYUxFcHJSUFIwVWVNMm1NQm5vQ2RmbGRZaVh2WWtjZTNKMzBKSHIyOEJORVlCb29SWG1naFRfeE90cTBqajFXSEpUXy1yeVh0UzNUcWhMeTNteGhLZE45Q1l4NG44NGxMVHZRMUNlWVZRazFNT0hOTUx2d01QSnF6X1R3eXdXZWs1emRRclhUVmZtOFFyQVJsU0k5QV9Mdw?oc=5",
-     "ts": "2026-12-17T14:21:12Z",
-     "summary": ""
-    }
-   ],
-   "tags": [
-    "ПК"
-   ],
-   "score": 63,
-   "level": "PROBABLE",
-   "alerted": "dup",
-   "status": "new"
-  },
-  {
    "id": "7eca4ae92e76",
    "title": "Where to Find the Ocelot Jugular for Randy’s Wish List in GTA 6",
    "first_seen": "2026-12-17T03:01:19Z",
@@ -4263,32 +4562,6 @@
      "title": "GameRant: GTA 6’s Any% record takes nearly 22 hours—pack snacks",
      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE1RNWo2VzJtYjJNSGpzNWxSQS1rVGl4UmZOVXJTMkwwOG83VmMzTDMtN1JwV2F4aHYycnFHbVdpY3NNTDBkeGVr?oc=5",
      "ts": "2026-12-17T12:02:58Z",
-     "summary": ""
-    }
-   ],
-   "tags": [],
-   "score": 50,
-   "level": "PROBABLE",
-   "alerted": "",
-   "status": "new"
-  },
-  {
-   "id": "ad1fdec7fc1d",
-   "title": "How to find a Golden Fox in GTA 6",
-   "first_seen": "2026-12-17T12:20:53Z",
-   "updated": "2026-12-17T12:20:53Z",
-   "items": [
-    {
-     "id": "ad1fdec7fc1d",
-     "src": "gnews_en",
-     "src_name": "Google News EN",
-     "outlet": "GamesRadar+",
-     "group": "media",
-     "weight": 50,
-     "alert": true,
-     "title": "How to find a Golden Fox in GTA 6",
-     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE14VldiQk5ITlgxa3NPZEtkUFA0dWZEQzNoUkpTcHc1STZOdEtZTm45azltMUVDYkFOcGZPX3NpQTh2MEVoX1poOUFaVDBEVEc5WmM1WThWenhGT1NJWHVXbmxyZkU5ckhRRXJLV1R2MF9uYVd6SWc?oc=5",
-     "ts": "2026-12-17T12:13:06Z",
      "summary": ""
     }
    ],
@@ -76079,182 +76352,11 @@
    "level": "PROBABLE",
    "alerted": "",
    "status": "new"
-  },
-  {
-   "id": "5df2208771cc",
-   "title": "GTA 6 Has a New Money Glitch Following the December 8 Patch",
-   "first_seen": "2026-12-09T17:40:53Z",
-   "updated": "2026-12-10T17:10:49Z",
-   "items": [
-    {
-     "id": "5df2208771cc",
-     "src": "gnews_en",
-     "src_name": "Google News EN",
-     "outlet": "OpenCritic",
-     "group": "media",
-     "weight": 50,
-     "alert": true,
-     "title": "GTA 6 Has a New Money Glitch Following the December 8 Patch",
-     "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPeHFsbURqTHJhUFNsMFRHQ0pkOVhHX3Z1c04wRGVFbjRTTUdDVFlzUUVXcjMtQnVvaWw4b0lWVkkwZDVVSDlyelUta3BXYnpoSTFFT19BbWRJelkxOWhtMlV6aTlhWkhUR05SY014czV0NDdleXJpSzBZelFtNDZkdjkzWG9GTllRaWtOUkVUZFZGTVNNRVlHUA?oc=5",
-     "ts": "2026-12-09T16:42:32Z",
-     "summary": ""
-    },
-    {
-     "id": "99e5baf5c772",
-     "src": "gnews_en",
-     "src_name": "Google News EN",
-     "outlet": "VICE",
-     "group": "media",
-     "weight": 50,
-     "alert": true,
-     "title": "GTA 6 Money Glitch After Patch – How to Duplicate Money",
-     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBCaFdaV1pSejllbTM0SlVtQ3FtMFdEU1NIU2dXQ0NTc2lFTmo4RGxKR3lSQ0VvUW1IaEQ3MElZTTVXM2dLanlsWTM2TUdIWEdjQk41OGc3VGh0YVVCME9aVUdPV0lxZ1d5Q0tTeHZ2M2Q?oc=5",
-     "ts": "2026-12-09T20:25:46Z",
-     "summary": ""
-    },
-    {
-     "id": "031f396cf8e3",
-     "src": "gnews_en",
-     "src_name": "Google News EN",
-     "outlet": "DualShockers",
-     "group": "media",
-     "weight": 50,
-     "alert": true,
-     "title": "New GTA 6 Money Glitch Found After Recent Patch",
-     "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNV1dFcktJcDhJXzExMlZSVEFHSmdCZ1VlRmoyXzFVNlpNSFFNR0I4V0dZTVBwZUJZUnV6elZubjI0SWN2cVktWlp3WXd0RGl3QUU0ZGhreHRhWFVZcTdCQ1RqWTJ4T1I2VFdmUGkxRFRKTURoZ2NCRWdfbWNSTVNWT2hMcw?oc=5",
-     "ts": "2026-12-09T22:26:24Z",
-     "summary": ""
-    },
-    {
-     "id": "7b0b1ac50123",
-     "src": "gnews_en",
-     "src_name": "Google News EN",
-     "outlet": "Mashable",
-     "group": "media",
-     "weight": 50,
-     "alert": true,
-     "title": "'GTA 6' patch removes popular infinite money glitch",
-     "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPWktqaS0tOUh0T3pHRDN0TjI1WWcteWhOUm41UERMZ3pUcklGVk5acGZKdUQ5cVFRVjZoaU1lX1Jmbk1PdExWNmZSLUFrS3k1V01WTXVNUDVzVHk1VEZWNTNBOVB6Y2RTblVacG5vVFlia2g2NzN1UEtKTjY1UHRRT1hUaThkenhkLXBhbzB3Y3NDcW1Oai1rcw?oc=5",
-     "ts": "2026-12-10T15:56:02Z",
-     "summary": ""
-    }
-   ],
-   "tags": [],
-   "score": 74,
-   "level": "PROBABLE",
-   "alerted": "late",
-   "status": "new"
-  },
-  {
-   "id": "578c0d852fb5",
-   "title": "82-летняя бабушка подсадила весь дом престарелых на GTA 6",
-   "first_seen": "2026-12-10T17:10:49Z",
-   "updated": "2026-12-10T17:10:49Z",
-   "items": [
-    {
-     "id": "578c0d852fb5",
-     "src": "gnews_ru",
-     "src_name": "Google News RU",
-     "outlet": "VK Play",
-     "group": "media_ru",
-     "weight": 40,
-     "alert": true,
-     "title": "82-летняя бабушка подсадила весь дом престарелых на GTA 6",
-     "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOWTdYTHVSWWN3ZmhIeTlrbHQ5OVlwMm9tdTFHSE1oR0tlUDhWMXl3NUY2RTVCeTdkWTdPb1B3anlzcTU5eWJOby1DWkhjODdabUxOYlJEMTUyWTVpczZ5U014Nkg2VWJqUmw1S2hUX1dNZVZheEtOa2stUWRJeXFOdXc2TGVlZHdaVVJ2cG5TRm5vVEtI?oc=5",
-     "ts": "2026-12-10T12:28:28Z",
-     "summary": ""
-    }
-   ],
-   "tags": [],
-   "score": 40,
-   "level": "PROBABLE",
-   "alerted": "",
-   "status": "new"
-  },
-  {
-   "id": "86a152349ec2",
-   "title": "Прямой эфир с The Game Awards 2026 стартует в 03:30 по Москве – GTA 6 лидирует по числу номинаций",
-   "first_seen": "2026-12-10T17:10:49Z",
-   "updated": "2026-12-10T17:10:49Z",
-   "items": [
-    {
-     "id": "86a152349ec2",
-     "src": "gnews_ru",
-     "src_name": "Google News RU",
-     "outlet": "Shazoo",
-     "group": "media_ru",
-     "weight": 50,
-     "alert": true,
-     "title": "Прямой эфир с The Game Awards 2026 стартует в 03:30 по Москве – GTA 6 лидирует по числу номинаций",
-     "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOX1hTQmR6WDg4ZHUtMncycUR2QkNHeE9yUEx0clpQM182aWJPVGFXVUFTOEhmMHNGdXBaaDRJbERJMmUwdEFoMEUyZjh5TDJzWlBXRzRFd05RWGlJTGVoM0tyMHpYRXhwZkZFR19jc0hoWk10T1lmU0l1NDFuM0FZeEhTWmlhUWZqdUlwbUJKT3ZqamdrTi1YVTctS2lKbGJZQkRMQ204OXl1eEpsOXNSWmRKTnI4OTl0bDZTOHFiamNJdzFmc010ZzZKYw?oc=5",
-     "ts": "2026-12-10T17:00:00Z",
-     "summary": ""
-    }
-   ],
-   "tags": [],
-   "score": 50,
-   "level": "PROBABLE",
-   "alerted": "",
-   "status": "new"
-  },
-  {
-   "id": "68dfe0a28b61",
-   "title": "I Re-Created the Edmunds EV Range Test in Grand Theft Auto VI",
-   "first_seen": "2026-12-10T17:10:49Z",
-   "updated": "2026-12-10T17:10:49Z",
-   "items": [
-    {
-     "id": "68dfe0a28b61",
-     "src": "gnews_en",
-     "src_name": "Google News EN",
-     "outlet": "Edmunds",
-     "group": "media",
-     "weight": 50,
-     "alert": true,
-     "title": "I Re-Created the Edmunds EV Range Test in Grand Theft Auto VI",
-     "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5tMUVKbTdBTVJqTU1adXN2aEJOQmUyU3h5d2EtZDZlSzNrQWppbFdEU2I3eVFfblBwSklNVzJRLXN4MmRMMTNkS3VLU1hhb0h4NV9KMkk3S3ktcHJ3OXh6NE1WaFZpNEQ0WHFTYzk2SDNzV2hSaEVRQlhyUQ?oc=5",
-     "ts": "2026-12-10T17:03:46Z",
-     "summary": ""
-    }
-   ],
-   "tags": [],
-   "score": 50,
-   "level": "PROBABLE",
-   "alerted": "",
-   "status": "new"
-  },
-  {
-   "id": "633866dd9e13",
-   "title": "Чел наглядно показал, как меняются сцены при разном уровне отношений между Люсией и Джейсоном Скорее всего, подобных моментов в игре немало, однако пока это пер",
-   "first_seen": "2026-12-10T17:10:49Z",
-   "updated": "2026-12-10T17:10:49Z",
-   "items": [
-    {
-     "id": "633866dd9e13",
-     "src": "tg_gta6deluxe",
-     "src_name": "TG @gta6deluxe",
-     "outlet": "",
-     "group": "telegram_ru",
-     "weight": 55,
-     "alert": true,
-     "title": "Чел наглядно показал, как меняются сцены при разном уровне отношений между Люсией и Джейсоном Скорее всего, подобных моментов в игре немало, однако пока это пер",
-     "url": "https://t.me/gta6deluxe/2735",
-     "ts": "2026-12-10T17:10:05Z",
-     "summary": "❗️ Чел наглядно показал, как меняются сцены при разном уровне отношений между Люсией и Джейсоном Скорее всего, подобных моментов в игре немало, однако пока это первое настолько наглядное сравнение 😀 Подписаться | Наш чат 😀"
-    }
-   ],
-   "tags": [],
-   "score": 55,
-   "level": "PROBABLE",
-   "alerted": "",
-   "status": "new",
-   "ai_fail": 1,
-   "ai_error": "ValueError: нет полей: title_ru"
   }
  ],
  "meta": {
   "started": "2026-10-14T06:27:48Z",
-  "last_run": "2026-12-17T17:01:28Z",
+  "last_run": "2026-12-17T17:11:09Z",
   "last_log": [
    "rockstar_site: 0/20",
    "gnews_en: 97/100",
@@ -76269,7 +76371,7 @@
    "gtaboom: 19/30",
    "⚠️ reddit: HTTP Error 404: Not Found",
    "tg_gtavistar: 5/18",
-   "tg_gta6deluxe: 7/11",
+   "tg_gta6deluxe: 8/12",
    "tg_gta6_m: 1/3",
    "tg_gta6newsdaily: 0/17"
   ],
