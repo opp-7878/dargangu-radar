@@ -1,6 +1,58 @@
 {
  "stories": [
   {
+   "id": "8b634726d838",
+   "title": "Игрок GTA 6 обвесил тушу оленя сотнями липких бомб и устроил бойню в ночном клубе",
+   "first_seen": "2026-12-17T07:40:46Z",
+   "updated": "2026-12-17T07:40:46Z",
+   "items": [
+    {
+     "id": "8b634726d838",
+     "src": "gnews_ru",
+     "src_name": "Google News RU",
+     "outlet": "Shazoo",
+     "group": "media_ru",
+     "weight": 50,
+     "alert": true,
+     "title": "Игрок GTA 6 обвесил тушу оленя сотнями липких бомб и устроил бойню в ночном клубе",
+     "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOMzFUOHRvRnR2enRLdVVwaHJlQTdaaGd6MmlfQ2pyZXhaWHRpakpSbjZORURDc0w2RDEzWnd5UFM1MkF0WmVSTDVnV3RxS0Mta3VuNkthSDIzT0FadERnb2pGV2V0azlVdVdoU09KemxVd2Vidkh1dmxOX1luWndxWGtkMmFJTVpkWTdHN25iZWFGczh1R1hERUJLNzNOUWRadU5TUjlnSktxUDhWOHpiWkdRLWhBcF9STG1KMw?oc=5",
+     "ts": "2026-12-17T07:30:00Z",
+     "summary": ""
+    }
+   ],
+   "tags": [],
+   "score": 50,
+   "level": "PROBABLE",
+   "alerted": "",
+   "status": "new"
+  },
+  {
+   "id": "1613491d7c58",
+   "title": "Iran threatens legal action against game retailers selling GTA 6",
+   "first_seen": "2026-12-17T07:40:46Z",
+   "updated": "2026-12-17T07:40:46Z",
+   "items": [
+    {
+     "id": "1613491d7c58",
+     "src": "gnews_en",
+     "src_name": "Google News EN",
+     "outlet": "Latest news from Azerbaijan",
+     "group": "media",
+     "weight": 50,
+     "alert": true,
+     "title": "Iran threatens legal action against game retailers selling GTA 6",
+     "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxORnItbHM5SnBHdHJTVV8yUmQ3MWF3eEpTWktYZF9SZjk5cnRINFdjcWt2cEdVTndHWVc2cGdvRm82UnhraXgwZGtreXNibUYtMEdHdFBOSEJxQUhJNXZ3N256MmpkVnVIMFV5UW9TdFNsWnZFOFVDcWgzb3lMcDBtMGdSdy13ZXpMcnlfUkxn?oc=5",
+     "ts": "2026-12-17T07:35:28Z",
+     "summary": ""
+    }
+   ],
+   "tags": [],
+   "score": 50,
+   "level": "PROBABLE",
+   "alerted": "",
+   "status": "new"
+  },
+  {
    "id": "31298bfed67c",
    "title": "Florida Man Arrested After Reenacting ‘GTA 6’ by Attempting to Steal Parked Car: ‘Tired of Being Poor’",
    "first_seen": "2026-12-16T15:50:52Z",
@@ -76689,10 +76741,10 @@
  ],
  "meta": {
   "started": "2026-10-14T06:27:48Z",
-  "last_run": "2026-12-17T07:31:10Z",
+  "last_run": "2026-12-17T07:40:46Z",
   "last_log": [
    "rockstar_site: 0/23",
-   "⚠️ gnews_en: HTTP Error 429: Too Many Requests",
+   "gnews_en: 99/100",
    "gnews_ru: 74/100",
    "gamesbeat: 0/10",
    "vgc: 7/10",
