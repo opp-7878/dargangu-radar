@@ -76876,41 +76876,15 @@
    "level": "PROBABLE",
    "alerted": "",
    "status": "new"
-  },
-  {
-   "id": "9a8ed183f5a6",
-   "title": "The moment Mandy went viral... - GTA 6",
-   "first_seen": "2026-12-10T05:01:06Z",
-   "updated": "2026-12-10T05:01:06Z",
-   "items": [
-    {
-     "id": "9a8ed183f5a6",
-     "src": "gnews_en",
-     "src_name": "Google News EN",
-     "outlet": "Polygon.com",
-     "group": "media",
-     "weight": 50,
-     "alert": true,
-     "title": "The moment Mandy went viral... - GTA 6",
-     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE8wVEM5VHpTVW44akpJUDNlV1NpdmphNlJrYlkxUl9MT01Udkp1dHU0aGktN3phRTI5Y05oNmQtOHJDcGdHOHBIU1BnZWoyRXFsSDhqUWF1Sk5yQmE1bUFIVDdvcDF2TGs4QVdmQlU2U3FYZw?oc=5",
-     "ts": "2026-12-10T00:22:55Z",
-     "summary": ""
-    }
-   ],
-   "tags": [],
-   "score": 50,
-   "level": "PROBABLE",
-   "alerted": "",
-   "status": "new"
   }
  ],
  "meta": {
   "started": "2026-10-14T06:27:48Z",
-  "last_run": "2026-12-17T04:51:12Z",
+  "last_run": "2026-12-17T05:01:13Z",
   "last_log": [
-   "⚠️ rockstar_site: HTTP Error 503: Service Unavailable",
-   "⚠️ gnews_en: HTTP Error 503: Service Unavailable",
-   "⚠️ gnews_ru: HTTP Error 503: Service Unavailable",
+   "rockstar_site: 0/21",
+   "⚠️ gnews_en: HTTP Error 429: Too Many Requests",
+   "gnews_ru: 93/100",
    "gamesbeat: 0/10",
    "vgc: 7/10",
    "insider_gaming: 1/10",
