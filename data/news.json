@@ -1,6 +1,173 @@
 {
  "stories": [
   {
+   "id": "68068a7ede50",
+   "title": "Iranian prosecutor warns video game retailers over GTA VI sales",
+   "first_seen": "2026-12-17T08:40:44Z",
+   "updated": "2026-12-17T11:20:53Z",
+   "items": [
+    {
+     "id": "68068a7ede50",
+     "src": "gnews_en",
+     "src_name": "Google News EN",
+     "outlet": "Iran International",
+     "group": "media",
+     "weight": 50,
+     "alert": true,
+     "title": "Iranian prosecutor warns video game retailers over GTA VI sales",
+     "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9HSXlrQ0JNeXQ1T1BMY2Nka2lYWXJVRERNYVAzTXdTMjZCWE1maFVfQVoyMFRuMzJnUTZENDg0aGsyM3hCVUd3elNnYk4?oc=5",
+     "ts": "2026-12-17T06:58:20Z",
+     "summary": ""
+    },
+    {
+     "id": "8713e49ee1c5",
+     "src": "gnews_en",
+     "src_name": "Google News EN",
+     "outlet": "Iran International",
+     "group": "media",
+     "weight": 50,
+     "alert": true,
+     "title": "Iranian prosecutor warns video game retailers over GTA VI sales",
+     "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9zb0Z2TDR2SVRkYUYwazVoak0tWFY4V2I3WGpBeXV0M0JBSUZVQmhhaGozZnZiUUljUUYtT1VfZVNNRUk1STRaR3NlMWRNb3ltS2c?oc=5",
+     "ts": "2026-12-17T06:58:20Z",
+     "summary": ""
+    }
+   ],
+   "tags": [],
+   "score": 50,
+   "level": "PROBABLE",
+   "alerted": "",
+   "status": "new"
+  },
+  {
+   "id": "cba1a7b81e1d",
+   "title": "GTA 6's First Official Paid DLC Is A Promising Sign For The Game's Future",
+   "first_seen": "2026-12-17T11:20:53Z",
+   "updated": "2026-12-17T11:20:53Z",
+   "items": [
+    {
+     "id": "cba1a7b81e1d",
+     "src": "gnews_en",
+     "src_name": "Google News EN",
+     "outlet": "ScreenRant",
+     "group": "media",
+     "weight": 50,
+     "alert": true,
+     "title": "GTA 6's First Official Paid DLC Is A Promising Sign For The Game's Future",
+     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE55Qllnc1ZMSloyQU9MbU5Nc1pKU2RFUUo3X1Q5U0p4d082RUR1NkJRdGE0cm92YVNnSXFjRkJSYWN6eGVaR3V5RGpVSGJKZEVIdE9UVE93dnpUMU1NdU1Ld2pXckozMXhXUTdYcg?oc=5",
+     "ts": "2026-12-17T11:06:32Z",
+     "summary": ""
+    }
+   ],
+   "tags": [],
+   "score": 50,
+   "level": "PROBABLE",
+   "alerted": "",
+   "status": "new"
+  },
+  {
+   "id": "349149f5dd12",
+   "title": "Someone Has Completed GTA 6 in a 22-Hour Speedrun",
+   "first_seen": "2026-12-17T11:20:53Z",
+   "updated": "2026-12-17T11:20:53Z",
+   "items": [
+    {
+     "id": "349149f5dd12",
+     "src": "gnews_en",
+     "src_name": "Google News EN",
+     "outlet": "Insider Gaming",
+     "group": "media",
+     "weight": 65,
+     "alert": true,
+     "title": "Someone Has Completed GTA 6 in a 22-Hour Speedrun",
+     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE84U20zZnR5WF96WlhtaTVyM1hva1lsVnhOTlVJRFV3ZUFYenBqd2RIMnZ5dk4zV0pYZnRUNXd1NzhSZzljSlF1cENwNTduUjB4RnRDVTAxWmRHZmlxWV93TXhOc0YyaEhp?oc=5",
+     "ts": "2026-12-17T11:10:53Z",
+     "summary": ""
+    },
+    {
+     "id": "5ef52f8da12a",
+     "src": "insider_gaming",
+     "src_name": "Insider Gaming (Tom Henderson)",
+     "outlet": "",
+     "group": "insider",
+     "weight": 65,
+     "alert": true,
+     "title": "Someone Has Completed GTA 6 in a 22-Hour Speedrun",
+     "url": "https://insider-gaming.com/gta-6-speedrun-under-24-hours/",
+     "ts": "2026-12-17T11:10:53Z",
+     "summary": "A PlayStation 5 user has completed GTA 6 in under 24 hours, securing a world record for a speedrun of the open-world epic. The post Someone Has Completed GTA 6 in a 22-Hour Speedrun appeared first on Insider Gaming ."
+    }
+   ],
+   "tags": [],
+   "score": 73,
+   "level": "PROBABLE",
+   "alerted": "yellow",
+   "status": "new",
+   "ai": {
+    "title_ru": "GTA 6 пробежали за 22 часа: новый рекорд",
+    "summary": "Игрок на PlayStation 5 прошёл GTA 6 за 22 часа и установил мировой рекорд по спидрану, сообщает Insider Gaming. По данным Insider Gaming и Тома Хендерсона, это первый подтверждённый спидран открытого мира GTA 6.",
+    "idea": "Короткая нарезка таймера, карт мира и ярких сцен с подписью «22 часа на весь GTA 6». Зрителю интересно, как вообще успеть пройти игру так быстро.",
+    "hook": "GTA 6 прошли за 22 часа. Смотри, как это сделали на PS5.",
+    "stars": 4,
+    "scale": 5,
+    "model": "GigaChat-3-Ultra",
+    "at": "2026-12-17T11:20:59Z"
+   },
+   "msg_id": 3696
+  },
+  {
+   "id": "6d2cffd2c5fd",
+   "title": "GTA 6 Christmas House location",
+   "first_seen": "2026-12-17T11:20:53Z",
+   "updated": "2026-12-17T11:20:53Z",
+   "items": [
+    {
+     "id": "6d2cffd2c5fd",
+     "src": "gnews_en",
+     "src_name": "Google News EN",
+     "outlet": "Eurogamer.net",
+     "group": "media",
+     "weight": 50,
+     "alert": true,
+     "title": "GTA 6 Christmas House location",
+     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFAtZzV0Q25DVUV4UjFCdnNvX1kweUk3amJsZ2o2cFo0a0VpRUZnMGtWRjNSOVA4YVJFUUFtYnhPTmR4c050ODFfRnBGS05hdWJidmVQQ3RXSmsyZUM1ajRFSklKc2tBUHc?oc=5",
+     "ts": "2026-12-17T11:13:30Z",
+     "summary": ""
+    }
+   ],
+   "tags": [],
+   "score": 50,
+   "level": "PROBABLE",
+   "alerted": "",
+   "status": "new"
+  },
+  {
+   "id": "4c3f62430c06",
+   "title": "Where to find the Lickable Frog in GTA 6",
+   "first_seen": "2026-12-17T11:20:53Z",
+   "updated": "2026-12-17T11:20:53Z",
+   "items": [
+    {
+     "id": "4c3f62430c06",
+     "src": "gnews_en",
+     "src_name": "Google News EN",
+     "outlet": "Eurogamer.net",
+     "group": "media",
+     "weight": 50,
+     "alert": true,
+     "title": "Where to find the Lickable Frog in GTA 6",
+     "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBvVlhRQXRocHNSckdmMWJCb3FjZzZ2ZkZxRjNZQk5pZzNwREI4WU9oWlNCWmRMckQ4NlgwRXRlYjdBYTRRbW5JNVZrdVNfQVY2NWxnd0dVa2xQVlN1Z3pxRGZTZS0?oc=5",
+     "ts": "2026-12-17T11:14:40Z",
+     "summary": ""
+    }
+   ],
+   "tags": [],
+   "score": 50,
+   "level": "PROBABLE",
+   "alerted": "",
+   "status": "new"
+  },
+  {
    "id": "92f6846fa8fa",
    "title": "Ограбление «Убежища в Уотсон-Бэй» в GTA 6 — важные ценности, коды, секреты",
    "first_seen": "2026-12-17T10:01:16Z",
@@ -1154,32 +1321,6 @@
    ],
    "tags": [],
    "score": 45,
-   "level": "PROBABLE",
-   "alerted": "",
-   "status": "new"
-  },
-  {
-   "id": "68068a7ede50",
-   "title": "Iranian prosecutor warns video game retailers over GTA VI sales",
-   "first_seen": "2026-12-17T08:40:44Z",
-   "updated": "2026-12-17T08:40:44Z",
-   "items": [
-    {
-     "id": "68068a7ede50",
-     "src": "gnews_en",
-     "src_name": "Google News EN",
-     "outlet": "Iran International",
-     "group": "media",
-     "weight": 50,
-     "alert": true,
-     "title": "Iranian prosecutor warns video game retailers over GTA VI sales",
-     "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9HSXlrQ0JNeXQ1T1BMY2Nka2lYWXJVRERNYVAzTXdTMjZCWE1maFVfQVoyMFRuMzJnUTZENDg0aGsyM3hCVUd3elNnYk4?oc=5",
-     "ts": "2026-12-17T06:58:20Z",
-     "summary": ""
-    }
-   ],
-   "tags": [],
-   "score": 50,
    "level": "PROBABLE",
    "alerted": "",
    "status": "new"
@@ -76483,110 +76624,21 @@
    "level": "PROBABLE",
    "alerted": "",
    "status": "new"
-  },
-  {
-   "id": "f28f6e901205",
-   "title": "GTA 6 — где найти и как угнать Pfister Growler",
-   "first_seen": "2026-12-10T11:20:53Z",
-   "updated": "2026-12-10T11:20:53Z",
-   "items": [
-    {
-     "id": "f28f6e901205",
-     "src": "gnews_ru",
-     "src_name": "Google News RU",
-     "outlet": "Игромания",
-     "group": "media_ru",
-     "weight": 50,
-     "alert": true,
-     "title": "GTA 6 — где найти и как угнать Pfister Growler",
-     "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNcEJXalh4aTFiaU5HQy0wMlhvSDQ1UjhCS0Z3Y005MnYxSTdFdUlXLWxrU2hPQXV4OVRrZTZDSVdvSVZIV1VjTFFKeXU2WXVORWphbzUxMUZaRUhlN1ZlRTU4THFNWDJtdEE0Sk93WlhHdDQwNG1FQjJnTTI1RTFYRm10dFVKMzNQTi1IQg?oc=5",
-     "ts": "2026-12-10T11:12:20Z",
-     "summary": ""
-    }
-   ],
-   "tags": [],
-   "score": 50,
-   "level": "PROBABLE",
-   "alerted": "",
-   "status": "new"
-  },
-  {
-   "id": "9a5db276f1e3",
-   "title": "GTA 6 — как добиться идеальной фигуры Лусии",
-   "first_seen": "2026-12-10T11:20:53Z",
-   "updated": "2026-12-10T11:20:53Z",
-   "items": [
-    {
-     "id": "9a5db276f1e3",
-     "src": "gnews_ru",
-     "src_name": "Google News RU",
-     "outlet": "Игромания",
-     "group": "media_ru",
-     "weight": 50,
-     "alert": true,
-     "title": "GTA 6 — как добиться идеальной фигуры Лусии",
-     "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOMVhNaURtOXU0RVlfUnBCMjhBVUJZenB6VWdqM3ZnNGFoZUlkLWZXb3JtM3dFRXdLeGl0RlhlUW9EUFpzUHpKM0xScGNSQXdselBvQ3ZzbFJNRldhSGZVYWpMaFc2UmpORVlqck16U3F1SVZSX05Ualk4NU8tRHJmczh6ZFI0VENo?oc=5",
-     "ts": "2026-12-10T11:16:53Z",
-     "summary": ""
-    }
-   ],
-   "tags": [],
-   "score": 50,
-   "level": "PROBABLE",
-   "alerted": "",
-   "status": "new"
-  },
-  {
-   "id": "368e0cd9469a",
-   "title": "В GTA 6 можно запустить тачку с кирпичом на педали газа без водителя внутри Нужно зажать тормоз (L2) и газ (R2), затем дважды нажать треугольник, чтобы выйти из",
-   "first_seen": "2026-12-10T11:20:53Z",
-   "updated": "2026-12-10T11:20:53Z",
-   "items": [
-    {
-     "id": "368e0cd9469a",
-     "src": "tg_gta6deluxe",
-     "src_name": "TG @gta6deluxe",
-     "outlet": "",
-     "group": "telegram_ru",
-     "weight": 55,
-     "alert": true,
-     "title": "В GTA 6 можно запустить тачку с кирпичом на педали газа без водителя внутри Нужно зажать тормоз (L2) и газ (R2), затем дважды нажать треугольник, чтобы выйти из",
-     "url": "https://t.me/gta6deluxe/2727",
-     "ts": "2026-12-10T11:18:59Z",
-     "summary": "🔥 В GTA 6 можно запустить тачку с кирпичом на педали газа без водителя внутри Нужно зажать тормоз (L2) и газ (R2), затем дважды нажать треугольник, чтобы выйти из машины. Машина полетит в том направлении, в которое вы её направите. 😀 Подписаться | Наш чат 😀"
-    }
-   ],
-   "tags": [],
-   "score": 55,
-   "level": "PROBABLE",
-   "alerted": "yellow",
-   "status": "new",
-   "ai": {
-    "title_ru": "🔥 GTA 6: запуск машины кирпичом на газ без водителя",
-    "summary": "По сообщению TG @gta6deluxe, в GTA 6 можно запустить машину кирпичом на педали газа без водителя. Для этого нужно зажать тормоз (L2) и газ (R2), дважды нажать треугольник, чтобы выйти, и авто поедет в выбранном направлении.",
-    "idea": "Покажем трюк с кирпичом на газе и траекторию машины без водителя — зрителям зайдёт быстрый лайфхак для клипов и хаоса.",
-    "hook": "Кирпич на газ, без водителя — и машина сама летит. Смотри, как в GTA 6.",
-    "stars": 3,
-    "scale": 5,
-    "model": "GigaChat-3-Ultra",
-    "at": "2026-12-10T11:20:56Z"
-   },
-   "msg_id": 3324
   }
  ],
  "meta": {
   "started": "2026-10-14T06:27:48Z",
-  "last_run": "2026-12-17T11:10:50Z",
+  "last_run": "2026-12-17T11:20:59Z",
   "last_log": [
-   "rockstar_site: 0/26",
+   "rockstar_site: 0/25",
    "gnews_en: 99/100",
-   "gnews_ru: 78/100",
+   "gnews_ru: 77/100",
    "gamesbeat: 0/10",
    "vgc: 6/10",
-   "insider_gaming: 2/10",
+   "insider_gaming: 3/10",
    "ign: 0/20",
    "eurogamer: 4/100",
-   "dexerto_gta: 8/50",
+   "dexerto_gta: 7/50",
    "rockstarintel: 4/10",
    "gtaboom: 14/30",
    "⚠️ reddit: HTTP Error 404: Not Found",
