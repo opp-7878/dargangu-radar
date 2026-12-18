@@ -4,7 +4,7 @@
    "id": "c2cd2c18d727",
    "title": "Glite ranks GTA 6 among toughest games for vocabulary",
    "first_seen": "2026-12-18T14:31:10Z",
-   "updated": "2026-12-18T14:31:10Z",
+   "updated": "2026-12-18T14:40:50Z",
    "items": [
     {
      "id": "c2cd2c18d727",
@@ -17,6 +17,277 @@
      "title": "Glite ranks GTA 6 among toughest games for vocabulary",
      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNdGRXVWVxb2RPcnM0NzJ5Q0lWUjItdGpoSURnMnFDeWdxR19GYWY4ekF6YVdVS1A5R1ZGSG52bXJBSXR2VWgyZTRCWjJUblBmN1gyNkJrLVBvOFhmV0U1SnBoOVZ0eFBma2FUQWo4QXRHc2p1Qzl3VFQzOFFsZGlOZkdyNW9fQ3BCcFF4OW1B?oc=5",
      "ts": "2026-12-18T13:30:06Z",
+     "summary": ""
+    },
+    {
+     "id": "3224b80267bb",
+     "src": "gnews_en",
+     "src_name": "Google News EN",
+     "outlet": "futurefive.co.nz",
+     "group": "media",
+     "weight": 50,
+     "alert": true,
+     "title": "Glite ranks GTA 6 among toughest games for vocabulary",
+     "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPRlVudTAwODV5WWUxajgtazZ4bmhmNGZZZ09Idkhhd1I5M3h5YXgzbUVxTUh5VDRJb0VUM0FOUFFJdG51U1lPelJUb2VZZlF3ai1FcFRvbGxlUkRTcXMxQ2pPWnBHeHBkTk1wRG5ybGk2YjJQZ3RZeFp5WE1uQXJzZDhHR1NYSEljc1RtTA?oc=5",
+     "ts": "2026-12-18T13:30:06Z",
+     "summary": ""
+    }
+   ],
+   "tags": [],
+   "score": 58,
+   "level": "PROBABLE",
+   "alerted": "yellow",
+   "status": "new",
+   "ai": {
+    "title_ru": "GTA 6 — одна из самых сложных игр по словарю",
+    "summary": "По данным ChannelLife UK и futurefive.co.nz, сервис Glite включил GTA 6 в число игр с самым сложным словарём. Оценка основана на анализе лексики и реплик персонажей.",
+    "idea": "Короткий тест: 5 реплик из GTA 6 — угадай значение слов. Зрителю интересно проверить себя и сравнить с друзьями.",
+    "hook": "Сможешь понять диалоги в GTA 6 без субтитров? Проверим за 30 секунд.",
+    "stars": 3,
+    "scale": 5,
+    "model": "GigaChat-3-Ultra",
+    "at": "2026-12-18T14:40:57Z"
+   },
+   "msg_id": 3772
+  },
+  {
+   "id": "1459f368c259",
+   "title": "GTA 6: All 1010 Mural locations, secret mission walkthrough",
+   "first_seen": "2026-12-18T14:31:10Z",
+   "updated": "2026-12-18T14:40:50Z",
+   "items": [
+    {
+     "id": "1459f368c259",
+     "src": "vgc",
+     "src_name": "VGC",
+     "outlet": "",
+     "group": "media",
+     "weight": 70,
+     "alert": true,
+     "title": "GTA 6: All 1010 Mural locations, secret mission walkthrough",
+     "url": "https://www.videogameschronicle.com/guide/gta-6-all-1010-mural-locations-secret-mission-walkthrough/",
+     "ts": "2026-12-18T14:29:45Z",
+     "summary": "How to start the 1010 Murals secret mission and find all murals in Grand Theft Auto 6"
+    },
+    {
+     "id": "849af614d05e",
+     "src": "gnews_en",
+     "src_name": "Google News EN",
+     "outlet": "Video Games Chronicle",
+     "group": "media",
+     "weight": 70,
+     "alert": true,
+     "title": "GTA 6: All 1010 Mural locations, secret mission walkthrough",
+     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQT0RRYUpwS3Vvbld3U1BsME9DMzM3LUM4N0NxcE1USjU4SUlZS1l1eXFLbnpXQkZzWmVPNmRQUTZWXzJZYldDWGFLMXptUUZBUDRQeTdTY3hHYkdldFFpWmExeWlPZm5UeEp0d21QaDJUdFpaTm9BWTRkbEtxYzRFUkVSb3E3QmwxYnN2OU9ncjdwVFpSLTZpaGlROUJEYWFRaVE?oc=5",
+     "ts": "2026-12-18T14:29:45Z",
+     "summary": ""
+    }
+   ],
+   "tags": [],
+   "score": 78,
+   "level": "PROBABLE",
+   "alerted": "yellow",
+   "status": "new",
+   "ai_fail": 1,
+   "ai_error": "ValueError: нет полей: title_ru",
+   "ai": {
+    "title_ru": "🔎 1010 граффити в GTA 6: где искать и как начать секретку",
+    "summary": "По данным Video Games Chronicle, в GTA 6 есть секретная миссия «1010 Murals»: 1010 граффити по всему миру игры. VGC опубликовал расположение всех рисунков и пошаговый запуск задания.",
+    "idea": "Карта с 1010 метками и быстрый маршрут: за 40 секунд показываем, где начать секретку и как собрать сет без блужданий.",
+    "hook": "1010 граффити, одна секретная миссия — вот быстрый маршрут.",
+    "stars": 4,
+    "scale": 5,
+    "model": "GigaChat-3-Ultra",
+    "at": "2026-12-18T14:40:54Z"
+   },
+   "msg_id": 3771
+  },
+  {
+   "id": "47ec5ea9374c",
+   "title": "'Competition Keeps You Sharp' — IO Interactive CEO Reacts to GTA 6's Game Awards Sweep",
+   "first_seen": "2026-12-18T14:03:28Z",
+   "updated": "2026-12-18T14:40:50Z",
+   "items": [
+    {
+     "id": "47ec5ea9374c",
+     "src": "gnews_en",
+     "src_name": "Google News EN",
+     "outlet": "IGN",
+     "group": "media",
+     "weight": 70,
+     "alert": true,
+     "title": "'Competition Keeps You Sharp' — IO Interactive CEO Reacts to GTA 6's Game Awards Sweep",
+     "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPOWtYY2JDXzBqeUFjM2Z1enRpSlREcHg3Z0Z1ZGUxaFpjS3RENm1rendFWlU5RlRhR3lTRnQwazc5NnBQa1pWd0FuYnd6LUtuYTZkYXdaMDk2STh5RHFOQ1FkUTUyaE4wdmgwV2FOejI3bTZta3Vwb0U2ZTNoNkg4UnFjXzFvSk5wWnlHN1dVTE9IcTZqX2VGU25VR1Rwd3lva0FGeFhfX1ZpNGV4VjRr?oc=5",
+     "ts": "2026-12-18T14:00:00Z",
+     "summary": ""
+    },
+    {
+     "id": "b660470b264f",
+     "src": "gnews_en",
+     "src_name": "Google News EN",
+     "outlet": "IGN Nordic",
+     "group": "media",
+     "weight": 50,
+     "alert": true,
+     "title": "'Competition Keeps You Sharp' — IO Interactive CEO Reacts to GTA 6's Game Awards Sweep",
+     "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOR184Yk54UzZBZHFwalVEMmViRm9PU1R1TF9STEE2ZUE2SUtYdFBldXd3aWxhQ0liZFd4VzdJWjBiNUhDZzkxMm1sN2dXRnU1VGp0Q0ZNVXROVWhpZWZuQktoMGNmWjhBeTJkazdOY2Z2aFBkU1htRTBTM0xBTnBpZzNaQ0lGUVRjdlVKLXNjQTd0Qi1Db3RLTXlORTFTejh0ZkFkVWgydVVwaHRfd2dvMlpDSTZvYzBPUU5hREtFMXA?oc=5",
+     "ts": "2026-12-18T14:13:50Z",
+     "summary": ""
+    },
+    {
+     "id": "e7b9954c54ed",
+     "src": "ign",
+     "src_name": "IGN",
+     "outlet": "",
+     "group": "media",
+     "weight": 70,
+     "alert": true,
+     "title": "'Competition Keeps You Sharp' — IO Interactive CEO Reacts to GTA 6's Game Awards Sweep",
+     "url": "https://www.ign.com/articles/competition-keeps-you-sharp-io-interactive-ceo-reacts-to-gta-6s-game-awards-sweep",
+     "ts": "2026-12-18T14:00:00Z",
+     "summary": "The CEO of IO Interactive shared his thoughts on GTA 6's sweep at The Game Awards and how high the bar for gaming has gotten after the reveal of 007: First Light's sequel."
+    }
+   ],
+   "tags": [
+    "анонс"
+   ],
+   "score": 100,
+   "level": "PROBABLE",
+   "alerted": "yellow",
+   "status": "new",
+   "ai": {
+    "title_ru": "Глава IO Interactive похвалил GTA 6 после The Game Awards",
+    "summary": "CEO IO Interactive отреагировал на триумф GTA 6 на The Game Awards фразой «Конкуренция держит в тонусе». Об этом сообщил IGN.",
+    "idea": "Короткая нарезка триумфа GTA 6 на The Game Awards и цитата CEO IO Interactive — показать уважение конкурента и задать вопрос зрителям.",
+    "hook": "GTA 6 забрала всё на The Game Awards — и вот что ответил конкурент.",
+    "stars": 3,
+    "scale": 5,
+    "model": "GigaChat-3-Ultra",
+    "at": "2026-12-18T14:03:31Z"
+   },
+   "msg_id": 3768
+  },
+  {
+   "id": "dccea86fe4a2",
+   "title": "GTA 6 still accounts for 55% of players' gaming time three weeks after launch, according to new data",
+   "first_seen": "2026-12-18T13:50:53Z",
+   "updated": "2026-12-18T14:40:50Z",
+   "items": [
+    {
+     "id": "dccea86fe4a2",
+     "src": "gnews_en",
+     "src_name": "Google News EN",
+     "outlet": "GamesIndustry.biz",
+     "group": "media",
+     "weight": 50,
+     "alert": true,
+     "title": "GTA 6 still accounts for 55% of players' gaming time three weeks after launch, according to new data",
+     "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQc0tYcEtOTVBJTUVJb0p6enlQcFg3My1vWjVSVnZUU1l6MFFZWTkzRVBhLWsxSFdBWE9sc1lFeTlpeUcyZ3V2WXByWlVFZ1l2aG1VdWdlb1V3RG1sNXZBU1c4QV82RjJEbkx0VXJTcm9vTmZsNzNfZkhObUx5RmxYYTI5M2w5TloxTldMNV8tSnpJUnpSQU5vOFhuMThEV2ZiSkRHSmtDUFlIdnZsWVNWRmFTSHQyOUZFMEFKckROMkhjQ1REZVE?oc=5",
+     "ts": "2026-12-18T13:34:20Z",
+     "summary": ""
+    },
+    {
+     "id": "ddea72a8409b",
+     "src": "gnews_en",
+     "src_name": "Google News EN",
+     "outlet": "GameDev.net",
+     "group": "media",
+     "weight": 50,
+     "alert": true,
+     "title": "GTA 6 still accounts for 55% of players' gaming time three weeks after launch, according to new data",
+     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNWFhnMHV1NmRCWWxQeW9SSTJRRWVpeDZFd2FoclVBVGFkWTN1MEJuOUlBbGNXMjdjU2pGQmxPY0diQkRJQkk5TzBYNGM4UTlSMkNZZkhKdE9kREF0N1RLLWtONVI1SVdyTmUyc3NPVGhmTUxRRFJDUkxFSWVIY1NTWUZMNW04S0JGeEw5RE1jSnZscmVEeTQ4YVM3QzRRWjk3eXIyQmFhSWlvQQ?oc=5",
+     "ts": "2026-12-18T14:00:00Z",
+     "summary": ""
+    }
+   ],
+   "tags": [],
+   "score": 58,
+   "level": "PROBABLE",
+   "alerted": "yellow",
+   "status": "new",
+   "ai": {
+    "title_ru": "GTA 6 занимает 55% игрового времени спустя три недели после релиза",
+    "summary": "По данным GamesIndustry.biz и GameDev.net, спустя три недели после выхода GTA 6 занимает 55% игрового времени игроков. Это показывает, что аудитория массово остаётся в игре.",
+    "idea": "Короткий ролик с цифрой 55% и кадрами GTA 6: почему игроки не выходят из игры. Зрителю важно понять, что игра «держит» внимание.",
+    "hook": "55% игрового времени — спустя три недели после выхода GTA 6.",
+    "stars": 4,
+    "scale": 5,
+    "model": "GigaChat-3-Ultra",
+    "at": "2026-12-18T14:40:59Z"
+   },
+   "msg_id": 3773
+  },
+  {
+   "id": "7c318a252453",
+   "title": "GTA 6 разгромила конкурентов в голосовании PlayStation Blog",
+   "first_seen": "2026-12-18T14:40:50Z",
+   "updated": "2026-12-18T14:40:50Z",
+   "items": [
+    {
+     "id": "7c318a252453",
+     "src": "gnews_ru",
+     "src_name": "Google News RU",
+     "outlet": "CyberMeta",
+     "group": "media_ru",
+     "weight": 40,
+     "alert": true,
+     "title": "GTA 6 разгромила конкурентов в голосовании PlayStation Blog",
+     "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxORXJZSDZZM292enBEX0NZU3pwV293V2c5MmJlbGZZUHZjTVdiWG00UmVkdDZkdC1wR0VwQ0MzcExkN1NKNjJWd1YzTTVNeGNHQmp2NkIxQm9GTlJtNWdWTWJ0UzV5bmxESlU1OUdjRTYyZ21yVXRmeU1ta1RzYzdUdHItcEN4REFHYXFUNG1RdmY4dWJ5R1FNQmprbVg?oc=5",
+     "ts": "2026-12-18T14:15:08Z",
+     "summary": ""
+    }
+   ],
+   "tags": [],
+   "score": 40,
+   "level": "PROBABLE",
+   "alerted": "",
+   "status": "new"
+  },
+  {
+   "id": "452f46b08cc1",
+   "title": "GTA 6 on PC: Heading for an Early 2027 Release Despite the War Over Hacked Ports",
+   "first_seen": "2026-12-18T14:40:50Z",
+   "updated": "2026-12-18T14:40:50Z",
+   "items": [
+    {
+     "id": "452f46b08cc1",
+     "src": "gnews_en",
+     "src_name": "Google News EN",
+     "outlet": "overclocking.com",
+     "group": "media",
+     "weight": 50,
+     "alert": true,
+     "title": "GTA 6 on PC: Heading for an Early 2027 Release Despite the War Over Hacked Ports",
+     "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNdElQQVFQYldBVHQzNEVidmZsTG5UMU9kZHM3cHFmLWFBVGFRUjNaOThVWmhyMWZDcWtheWFuV3JmZk1OR2NvM2hmX2UzY21zZDFweEdDVXdjUTlMbnRZaWliOUs5c054c2k3eXVTWE5sendBWWtfaFppWXlxdzA1TENQNWt5Rk5LLVZGYjFqa0EtUGVwR3E1b0lGYXVNVUVxcTUzSEY4eEt2blNw?oc=5",
+     "ts": "2026-12-18T14:27:54Z",
+     "summary": ""
+    }
+   ],
+   "tags": [
+    "ПК"
+   ],
+   "score": 65,
+   "level": "PROBABLE",
+   "alerted": "dup",
+   "status": "new"
+  },
+  {
+   "id": "a8880e2ec6fa",
+   "title": "An enthusiast compared four versions of the GTA VI port on a Ryzen 7 7800X3D and GeForce RTX 5070.",
+   "first_seen": "2026-12-18T14:40:50Z",
+   "updated": "2026-12-18T14:40:50Z",
+   "items": [
+    {
+     "id": "a8880e2ec6fa",
+     "src": "gnews_en",
+     "src_name": "Google News EN",
+     "outlet": "GameGPU",
+     "group": "media",
+     "weight": 50,
+     "alert": true,
+     "title": "An enthusiast compared four versions of the GTA VI port on a Ryzen 7 7800X3D and GeForce RTX 5070.",
+     "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPMlBVanUtS2wySFVaOWk5aFBhZFJNNjJzTElWYW0tUF9yaW5wb1JxREE0M1ljbDZnTFFHU3pHXzlIMFlVVG9XOENwTEQzenF2MDBnMGVKa3BlczNqU19YVUx2Vkk1QUlfeEJUcnhsUnF4OFdyRkxnSnVGZ01jdGtwQldFa3pGS09qdGNOdEZuajVfdGlIUkUxcXJNWThIM2hpdFUwUWJSek80NjZDRC13WkgwV2JTQURtR3NiZDN0MUtCZw?oc=5",
+     "ts": "2026-12-18T14:36:44Z",
      "summary": ""
     }
    ],
@@ -51,34 +322,6 @@
    "level": "PROBABLE",
    "alerted": "",
    "status": "new"
-  },
-  {
-   "id": "1459f368c259",
-   "title": "GTA 6: All 1010 Mural locations, secret mission walkthrough",
-   "first_seen": "2026-12-18T14:31:10Z",
-   "updated": "2026-12-18T14:31:10Z",
-   "items": [
-    {
-     "id": "1459f368c259",
-     "src": "vgc",
-     "src_name": "VGC",
-     "outlet": "",
-     "group": "media",
-     "weight": 70,
-     "alert": true,
-     "title": "GTA 6: All 1010 Mural locations, secret mission walkthrough",
-     "url": "https://www.videogameschronicle.com/guide/gta-6-all-1010-mural-locations-secret-mission-walkthrough/",
-     "ts": "2026-12-18T14:29:45Z",
-     "summary": "How to start the 1010 Murals secret mission and find all murals in Grand Theft Auto 6"
-    }
-   ],
-   "tags": [],
-   "score": 70,
-   "level": "PROBABLE",
-   "alerted": "",
-   "status": "new",
-   "ai_fail": 1,
-   "ai_error": "ValueError: нет полей: title_ru"
   },
   {
    "id": "b08bde15ee14",
@@ -118,56 +361,6 @@
     "at": "2026-12-18T14:31:16Z"
    },
    "msg_id": 3770
-  },
-  {
-   "id": "47ec5ea9374c",
-   "title": "'Competition Keeps You Sharp' — IO Interactive CEO Reacts to GTA 6's Game Awards Sweep",
-   "first_seen": "2026-12-18T14:03:28Z",
-   "updated": "2026-12-18T14:20:56Z",
-   "items": [
-    {
-     "id": "47ec5ea9374c",
-     "src": "gnews_en",
-     "src_name": "Google News EN",
-     "outlet": "IGN",
-     "group": "media",
-     "weight": 70,
-     "alert": true,
-     "title": "'Competition Keeps You Sharp' — IO Interactive CEO Reacts to GTA 6's Game Awards Sweep",
-     "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPOWtYY2JDXzBqeUFjM2Z1enRpSlREcHg3Z0Z1ZGUxaFpjS3RENm1rendFWlU5RlRhR3lTRnQwazc5NnBQa1pWd0FuYnd6LUtuYTZkYXdaMDk2STh5RHFOQ1FkUTUyaE4wdmgwV2FOejI3bTZta3Vwb0U2ZTNoNkg4UnFjXzFvSk5wWnlHN1dVTE9IcTZqX2VGU25VR1Rwd3lva0FGeFhfX1ZpNGV4VjRr?oc=5",
-     "ts": "2026-12-18T14:00:00Z",
-     "summary": ""
-    },
-    {
-     "id": "b660470b264f",
-     "src": "gnews_en",
-     "src_name": "Google News EN",
-     "outlet": "IGN Nordic",
-     "group": "media",
-     "weight": 50,
-     "alert": true,
-     "title": "'Competition Keeps You Sharp' — IO Interactive CEO Reacts to GTA 6's Game Awards Sweep",
-     "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOR184Yk54UzZBZHFwalVEMmViRm9PU1R1TF9STEE2ZUE2SUtYdFBldXd3aWxhQ0liZFd4VzdJWjBiNUhDZzkxMm1sN2dXRnU1VGp0Q0ZNVXROVWhpZWZuQktoMGNmWjhBeTJkazdOY2Z2aFBkU1htRTBTM0xBTnBpZzNaQ0lGUVRjdlVKLXNjQTd0Qi1Db3RLTXlORTFTejh0ZkFkVWgydVVwaHRfd2dvMlpDSTZvYzBPUU5hREtFMXA?oc=5",
-     "ts": "2026-12-18T14:13:50Z",
-     "summary": ""
-    }
-   ],
-   "tags": [],
-   "score": 78,
-   "level": "PROBABLE",
-   "alerted": "yellow",
-   "status": "new",
-   "ai": {
-    "title_ru": "Глава IO Interactive похвалил GTA 6 после The Game Awards",
-    "summary": "CEO IO Interactive отреагировал на триумф GTA 6 на The Game Awards фразой «Конкуренция держит в тонусе». Об этом сообщил IGN.",
-    "idea": "Короткая нарезка триумфа GTA 6 на The Game Awards и цитата CEO IO Interactive — показать уважение конкурента и задать вопрос зрителям.",
-    "hook": "GTA 6 забрала всё на The Game Awards — и вот что ответил конкурент.",
-    "stars": 3,
-    "scale": 5,
-    "model": "GigaChat-3-Ultra",
-    "at": "2026-12-18T14:03:31Z"
-   },
-   "msg_id": 3768
   },
   {
    "id": "83b0b2261a24",
@@ -748,32 +941,6 @@
      "title": "Satan in GTA 6: How to trigger the demonic ritual and defeat the boss in Hell",
      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNNTdVYVp2SWNwSkFzTmliV3kxNGF2d256bVVjRTh3akxZVFlhUm1ZVFJhdVRYRExSTy1Xd1dzdzRnTTRrMG9YbFVEMFpBNEZXLUo0UHEycGtTR05sZ1RSZ2Z3SWlyUmRmM2NmS293NWkxQ2xQZnZPT3VnUzB4YlBfUUtURE5xVWZYOHljZE9NZU8xaHhUZ1NGOFpYRzVjTlliMS15Z05pZ3ROcUhteWM2Sk4xYUUzeC1tWlJjajhTSFEyVHZfN1Bna0RZWTdZQzlvd1NJWE1kY1MxRVZkN0RsQWRn?oc=5",
      "ts": "2026-12-18T13:18:14Z",
-     "summary": ""
-    }
-   ],
-   "tags": [],
-   "score": 50,
-   "level": "PROBABLE",
-   "alerted": "",
-   "status": "new"
-  },
-  {
-   "id": "dccea86fe4a2",
-   "title": "GTA 6 still accounts for 55% of players' gaming time three weeks after launch, according to new data",
-   "first_seen": "2026-12-18T13:50:53Z",
-   "updated": "2026-12-18T13:50:53Z",
-   "items": [
-    {
-     "id": "dccea86fe4a2",
-     "src": "gnews_en",
-     "src_name": "Google News EN",
-     "outlet": "GamesIndustry.biz",
-     "group": "media",
-     "weight": 50,
-     "alert": true,
-     "title": "GTA 6 still accounts for 55% of players' gaming time three weeks after launch, according to new data",
-     "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQc0tYcEtOTVBJTUVJb0p6enlQcFg3My1vWjVSVnZUU1l6MFFZWTkzRVBhLWsxSFdBWE9sc1lFeTlpeUcyZ3V2WXByWlVFZ1l2aG1VdWdlb1V3RG1sNXZBU1c4QV82RjJEbkx0VXJTcm9vTmZsNzNfZkhObUx5RmxYYTI5M2w5TloxTldMNV8tSnpJUnpSQU5vOFhuMThEV2ZiSkRHSmtDUFlIdnZsWVNWRmFTSHQyOUZFMEFKckROMkhjQ1REZVE?oc=5",
-     "ts": "2026-12-18T13:34:20Z",
      "summary": ""
     }
    ],
@@ -72609,387 +72776,19 @@
    "level": "PROBABLE",
    "alerted": "",
    "status": "new"
-  },
-  {
-   "id": "603e687776a1",
-   "title": "When Should You Sell Your DaCity Coin in GTA 6? AudaCity Missions, Explained",
-   "first_seen": "2026-12-11T00:01:15Z",
-   "updated": "2026-12-11T14:40:46Z",
-   "items": [
-    {
-     "id": "603e687776a1",
-     "src": "gnews_en",
-     "src_name": "Google News EN",
-     "outlet": "Insider Gaming",
-     "group": "media",
-     "weight": 65,
-     "alert": true,
-     "title": "When Should You Sell Your DaCity Coin in GTA 6? AudaCity Missions, Explained",
-     "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOM1JKTEZXUU1faXZSOHhNTmdtdi13Tk00djF0UUhGQjEwcHlybW5XTGc4czdxRmxRd0lQMlotdkt2eDlrVlFYQ1ZfMThBalgwWHJDX2RGYTdsc1lIejd1VVhVUWxrcjlLM1ZUZ1Q2aVM5ckdfdVRhY241UG1faF9xSWNB?oc=5",
-     "ts": "2026-12-10T23:53:54Z",
-     "summary": ""
-    },
-    {
-     "id": "1acbb6656589",
-     "src": "insider_gaming",
-     "src_name": "Insider Gaming (Tom Henderson)",
-     "outlet": "",
-     "group": "insider",
-     "weight": 65,
-     "alert": true,
-     "title": "When Should You Sell Your DaCity Coin in GTA 6? AudaCity Missions, Explained",
-     "url": "https://insider-gaming.com/when-to-sell-dacity-coin-audacity-missions-gta-6/",
-     "ts": "2026-12-10T23:53:54Z",
-     "summary": "Are you holding on to your DaCity Coin in GTA 6 for Papa Audacity and wondering when to sell? We've got the information you need here. The post When Should You Sell Your DaCity Coin in GTA 6? AudaCity Missions, Explained appeared first on Insider Gaming ."
-    },
-    {
-     "id": "fc2385434e03",
-     "src": "gnews_en",
-     "src_name": "Google News EN",
-     "outlet": "The Tab",
-     "group": "media",
-     "weight": 50,
-     "alert": true,
-     "title": "The Papa Audacity missions in GTA 6 explained and when is best to sell your DacityCoin",
-     "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNa1RXTEo4VS1xLXRqQnM2clJmdWxmcHB6T2pLZHdpbi1VNnZodllvWHh1WWlKWlU4bVg5ODJlZk13NHFpSURhc2lrY3ltd3pIM1Nyb0VNUE9IVmJjUS1GcnVWTHZRX21JQkE1Q0ZLeUdsZTRJelVRelVjaFExY2o0ZmUtMUJSeG4zVjJId0RUbVNQZlBaT1hkWEk5dXhyazM0OUpxTlAyNEVibzVQRGZTVC1CQTNWMXc?oc=5",
-     "ts": "2026-12-11T11:01:52Z",
-     "summary": ""
-    }
-   ],
-   "tags": [],
-   "score": 81,
-   "level": "PROBABLE",
-   "alerted": "yellow",
-   "status": "new",
-   "ai": {
-    "title_ru": "Когда продавать DaCity Coin в GTA 6: миссии AudaCity",
-    "summary": "Insider Gaming и Том Хендерсон объяснили, когда продавать DaCity Coin в GTA 6 и как работают миссии AudaCity. По их данным, оптимальное время продажи связано с заданиями Папы Одасати.",
-    "idea": "Короткий гайд: когда скидывать DaCity Coin и как фармить на миссиях AudaCity. Зрителю — понятный тайминг и быстрый заработок.",
-    "hook": "Держишь DaCity Coin и ждёшь пик? Вот когда продавать и почему.",
-    "stars": 3,
-    "scale": 5,
-    "model": "GigaChat-3-Ultra",
-    "at": "2026-12-11T00:01:18Z"
-   },
-   "msg_id": 3351
-  },
-  {
-   "id": "1c89b5412e9f",
-   "title": "All eight awards GTA 6 won at the Game Awards as it gets huge backlash for winning",
-   "first_seen": "2026-12-11T14:40:46Z",
-   "updated": "2026-12-11T14:40:46Z",
-   "items": [
-    {
-     "id": "1c89b5412e9f",
-     "src": "gnews_en",
-     "src_name": "Google News EN",
-     "outlet": "The Tab",
-     "group": "media",
-     "weight": 50,
-     "alert": true,
-     "title": "All eight awards GTA 6 won at the Game Awards as it gets huge backlash for winning",
-     "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNRE5RMlRGVUVQTlFIalo3bmVqbXlqT2VGS05nT0dObkhtTi1qSExOTDVyaU5ZVDVsMGZ2d0ZPLUJTemNPZW1zTnRrbV9oU0g1U283VldDQWM1MmtNU0t2cFFtUmJnOHBRVzRaQ2V2ekZIU3R4c2VFdWhuSm1lVVVEYWpZNzlGZ2dLM3ZUS01QZHp2OG9VMG5lWXBSRVpmVkZQNHd6QlN0cmFIRl9JVDFqdUJR?oc=5",
-     "ts": "2026-12-11T10:37:51Z",
-     "summary": ""
-    }
-   ],
-   "tags": [],
-   "score": 50,
-   "level": "PROBABLE",
-   "alerted": "",
-   "status": "new"
-  },
-  {
-   "id": "2d934f0bccd4",
-   "title": "$22k to $2k: The most expensive clothing items you can buy in GTA 6",
-   "first_seen": "2026-12-11T14:40:46Z",
-   "updated": "2026-12-11T14:40:46Z",
-   "items": [
-    {
-     "id": "2d934f0bccd4",
-     "src": "gnews_en",
-     "src_name": "Google News EN",
-     "outlet": "The Tab",
-     "group": "media",
-     "weight": 50,
-     "alert": true,
-     "title": "$22k to $2k: The most expensive clothing items you can buy in GTA 6",
-     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQTmNvUEIwQ3JzOXQ3SE5hVHRseTNWYjQzOF9JXzlXTEk1UVhpMkdvN0tTOHFyekhTSFVqYzBtUFpIeWxzZkUzaUhmc3hjQ1pPNW1TTEVFZVhUaExfRXJxNkpPTzkyMXVLT2hwa3Y0QWtvd01jTFJBdXRTUmZBRmZzSGlPS3g1VEZhOWJrME9uWk9wRUdWTkI0eU93?oc=5",
-     "ts": "2026-12-11T11:37:50Z",
-     "summary": ""
-    }
-   ],
-   "tags": [
-    "цена/издания"
-   ],
-   "score": 65,
-   "level": "PROBABLE",
-   "alerted": "late",
-   "status": "new"
-  },
-  {
-   "id": "a0b709d7c849",
-   "title": "Grand Theft Auto VI launched on an old PC with a GeForce GTX 1660 6GB and a Xeon E5 2640 v3 with 28 FPS",
-   "first_seen": "2026-12-11T14:40:46Z",
-   "updated": "2026-12-11T14:40:46Z",
-   "items": [
-    {
-     "id": "a0b709d7c849",
-     "src": "gnews_en",
-     "src_name": "Google News EN",
-     "outlet": "GameGPU",
-     "group": "media",
-     "weight": 50,
-     "alert": true,
-     "title": "Grand Theft Auto VI launched on an old PC with a GeForce GTX 1660 6GB and a Xeon E5 2640 v3 with 28 FPS",
-     "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOTkZPY1c5VVVKZ1BLekcyQlFPWnVIeWwxRTF1WUdWN1d2bVpUaHN4Y3Jzajl6THdtNzQ3MDdwWjAtOEhBRmZETWVfN3EtUjFlbUc5VldCT1hBQTBYUmNsYUhEaDRBV3lDSGt5WHdZdGw3NERVemdoYzNFejZZVWpkN09OUUR5Z0d0V0ttb3Q4LW9KbHJnQUpOdW1GRWNpc1hwWFNZX1Z0T2xtZ09jdHN6ZVpPX1YtMWJjenBtZ3ZjYURxcGM?oc=5",
-     "ts": "2026-12-11T11:49:44Z",
-     "summary": ""
-    }
-   ],
-   "tags": [
-    "ПК"
-   ],
-   "score": 65,
-   "level": "PROBABLE",
-   "alerted": "dup",
-   "status": "new"
-  },
-  {
-   "id": "7d072177e705",
-   "title": "I’m worried GTA 6 has turned me straight, and now it’s affecting my real life and relationship",
-   "first_seen": "2026-12-11T14:40:46Z",
-   "updated": "2026-12-11T14:40:46Z",
-   "items": [
-    {
-     "id": "7d072177e705",
-     "src": "gnews_en",
-     "src_name": "Google News EN",
-     "outlet": "The Tab",
-     "group": "media",
-     "weight": 50,
-     "alert": true,
-     "title": "I’m worried GTA 6 has turned me straight, and now it’s affecting my real life and relationship",
-     "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPTlhLdEJiQW1NRm9GOFI2dU5xWmw0T3cxaFdoR210S0tUMzFsVEtLckJKSWRVZmFFZ1hXZk4zN0FnUWt5SVRTZE5reEFHVjNOUmtCXzRaQjdtT3Y2R3F3ejFJRzlCbnJlb0YyQ2NPLTI2bEFvelg0clk4MlB4dGxZYUVwclYzS2tZUDgyUGNZMHRPY1RBUTdtS3BzSTRMdmVkeDJ2SWFzMHFpWVNhWkZQcmpCbFFfMm1GUE56WDVB?oc=5",
-     "ts": "2026-12-11T11:52:38Z",
-     "summary": ""
-    }
-   ],
-   "tags": [],
-   "score": 50,
-   "level": "PROBABLE",
-   "alerted": "",
-   "status": "new"
-  },
-  {
-   "id": "517be5480998",
-   "title": "Six free garages you missed in GTA 6 and how to get them, for more vehicle slots",
-   "first_seen": "2026-12-11T14:40:46Z",
-   "updated": "2026-12-11T14:40:46Z",
-   "items": [
-    {
-     "id": "517be5480998",
-     "src": "gnews_en",
-     "src_name": "Google News EN",
-     "outlet": "The Tab",
-     "group": "media",
-     "weight": 50,
-     "alert": true,
-     "title": "Six free garages you missed in GTA 6 and how to get them, for more vehicle slots",
-     "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNWnJkT2ZyRXRiaF9vWGM0YnM2NDA0OVBhWmw0VmNiVVphVHVyeG1odFFtaDV0ZDdMZDJxMmRpS2o4YjVvYWNNanVyUDByVlgxcmNNUkdaQllXMmw4ZU1tZXNDRmFUeENpUWFJbG40QTl2Vlg1MnUzOEhJUkxFenRnRTFzYTJodXpOb2tHR2tsamdteGdmMEVoeGYtMm1xWmhraHNkTVgtRzVKSkhjMGc?oc=5",
-     "ts": "2026-12-11T12:32:39Z",
-     "summary": ""
-    }
-   ],
-   "tags": [],
-   "score": 50,
-   "level": "PROBABLE",
-   "alerted": "",
-   "status": "new"
-  },
-  {
-   "id": "0e8847cace2e",
-   "title": "A single overlooked island in GTA 6 has 22 supercars, a legendary weapon and multiple safes",
-   "first_seen": "2026-12-11T14:40:46Z",
-   "updated": "2026-12-11T14:40:46Z",
-   "items": [
-    {
-     "id": "0e8847cace2e",
-     "src": "gnews_en",
-     "src_name": "Google News EN",
-     "outlet": "The Tab",
-     "group": "media",
-     "weight": 50,
-     "alert": true,
-     "title": "A single overlooked island in GTA 6 has 22 supercars, a legendary weapon and multiple safes",
-     "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOdzZidDFNV3N0d3lXV0lrNXg2OXE0dERFVUlEYm1pdUotMTgxUkhFNzZNUjRRRjdWMmpWSFhGTmc5cS1UTEpVY2hnclpzdG91Z0N2QmN6a281ZmgzOGFzaDU3RUU4OVdXLThqUkNoZE9UVHJ1M1JRSFBHMjlfTGNHWXFEOEtydFh1UEd1S2hlSC12b3VRZFJ2ay1JekJsaDJ4NUxkbFhQSGk2bzFqd2RrekIxeXc4Q20yMGRhVg?oc=5",
-     "ts": "2026-12-11T12:51:30Z",
-     "summary": ""
-    }
-   ],
-   "tags": [],
-   "score": 50,
-   "level": "PROBABLE",
-   "alerted": "",
-   "status": "new"
-  },
-  {
-   "id": "f95b710107e3",
-   "title": "There are some amazing rare gold vehicles in GTA 6, here is where to find them all",
-   "first_seen": "2026-12-11T14:40:46Z",
-   "updated": "2026-12-11T14:40:46Z",
-   "items": [
-    {
-     "id": "f95b710107e3",
-     "src": "gnews_en",
-     "src_name": "Google News EN",
-     "outlet": "The Tab",
-     "group": "media",
-     "weight": 50,
-     "alert": true,
-     "title": "There are some amazing rare gold vehicles in GTA 6, here is where to find them all",
-     "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPbi02bWU0bVZnb2JlMHBiNzdBRVFsbDQ0NkdsTEhQdldBMkZ1b3c1bDBkczFyaTByQmZuT3JNWU53dTJUV3lCd1pwZXlOcVNVamxIQllJYUFyclV5eDJHT3E2RzZsd1NQWnhFQmJRaFlBeXo5eWpSa3FwVF82WXQ3WVpZelBwVlN2a3RrRzZEM3hsZHY2TEFfVVoyN3RDLXdoNEE4OEJxWndDYjVzbmIxOQ?oc=5",
-     "ts": "2026-12-11T14:06:17Z",
-     "summary": ""
-    }
-   ],
-   "tags": [],
-   "score": 50,
-   "level": "PROBABLE",
-   "alerted": "",
-   "status": "new"
-  },
-  {
-   "id": "0cc0f707fa18",
-   "title": "Launch Your Car in GTA 6: Simple Combo",
-   "first_seen": "2026-12-11T14:40:46Z",
-   "updated": "2026-12-11T14:40:46Z",
-   "items": [
-    {
-     "id": "0cc0f707fa18",
-     "src": "gnews_en",
-     "src_name": "Google News EN",
-     "outlet": "GameByte",
-     "group": "media",
-     "weight": 50,
-     "alert": true,
-     "title": "Launch Your Car in GTA 6: Simple Combo",
-     "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE51YXMtLUtPZ0VJM2x4NjA5Vzd1THlTQjhUWmRTNEFiNkZ5ei1uZFFYWFhJOE16SEVzVnUyN2h5M1JqaWxaQUg2a09SaHZtRUozSEpJcw?oc=5",
-     "ts": "2026-12-11T14:27:24Z",
-     "summary": ""
-    }
-   ],
-   "tags": [],
-   "score": 50,
-   "level": "PROBABLE",
-   "alerted": "",
-   "status": "new"
-  },
-  {
-   "id": "5773fe4c45ba",
-   "title": "All GTA 6 endings and how to get them",
-   "first_seen": "2026-12-11T14:40:46Z",
-   "updated": "2026-12-11T14:40:46Z",
-   "items": [
-    {
-     "id": "5773fe4c45ba",
-     "src": "gnews_en",
-     "src_name": "Google News EN",
-     "outlet": "GamesRadar+",
-     "group": "media",
-     "weight": 50,
-     "alert": true,
-     "title": "All GTA 6 endings and how to get them",
-     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5GTEItZVV3NGRoemJOckR4bzRUYWpjd1lGVVlrUkZ0b3ltcDY2Mm1qS0JkWDl5UnQ0TUdadTd6eUV0N1BieHM4ZGZfMGNVVDZkZXlMOFpqNk83MGsyVHR1N1dsWU53TUE5WHRlUWlKVlVpZw?oc=5",
-     "ts": "2026-12-11T14:28:36Z",
-     "summary": ""
-    }
-   ],
-   "tags": [],
-   "score": 50,
-   "level": "PROBABLE",
-   "alerted": "",
-   "status": "new"
-  },
-  {
-   "id": "df9e7879898b",
-   "title": "The Witcher 4’s Game Director on a GTA 5 to GTA 6-Style Generation Leap: ‘For Sure the Scale, the Fidelity’",
-   "first_seen": "2026-12-11T14:40:46Z",
-   "updated": "2026-12-11T14:40:46Z",
-   "items": [
-    {
-     "id": "df9e7879898b",
-     "src": "gnews_en",
-     "src_name": "Google News EN",
-     "outlet": "IGN",
-     "group": "media",
-     "weight": 70,
-     "alert": true,
-     "title": "The Witcher 4’s Game Director on a GTA 5 to GTA 6-Style Generation Leap: ‘For Sure the Scale, the Fidelity’",
-     "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPd1JnN0NsRnBFUHlSSmc1eWRUdkJvWVZKTWpIZVhkcUdwUEJGdVQ3aWJFU0J6T2I3MGREOThJMXZsYzM1dm5RQkFpc3NNWXlmeXJrUWVZbFRTNF9mU2FEWlNtY0V4c1FaX3pPTHBXTFhZeEMtSFlJNkxOdEVCM3JKX1h2QV9QWE5PZzI2NEh5OWNSOWg4aFd2bi1QaWFDZFJIZm5ucXJ5MkZYbXBRZ0Etem9adndDdDBZRVFMTFktN1E2NGZLcUpNUnBraw?oc=5",
-     "ts": "2026-12-11T14:30:00Z",
-     "summary": ""
-    },
-    {
-     "id": "d57f8f140770",
-     "src": "ign",
-     "src_name": "IGN",
-     "outlet": "",
-     "group": "media",
-     "weight": 70,
-     "alert": true,
-     "title": "The Witcher 4’s Game Director on a GTA 5 to GTA 6-Style Generation Leap: ‘For Sure the Scale, the Fidelity’",
-     "url": "https://www.ign.com/articles/the-witcher-4s-game-director-on-a-gta-5-to-gta-6-style-generation-leap-for-sure-the-scale-the-fidelity",
-     "ts": "2026-12-11T14:30:00Z",
-     "summary": "The Witcher 4's game director discusses the GTA 5 to GTA 6-like generational leap between Wild Hunt and Ciri's upcoming adventure."
-    }
-   ],
-   "tags": [],
-   "score": 78,
-   "level": "PROBABLE",
-   "alerted": "",
-   "status": "new",
-   "ai_fail": 1,
-   "ai_error": "ValueError: нет полей: title_ru"
-  },
-  {
-   "id": "41e905c3f3d9",
-   "title": "This Rusty Grocery Truck Is A Better GTA 6 Find Than Christine",
-   "first_seen": "2026-12-11T14:40:46Z",
-   "updated": "2026-12-11T14:40:46Z",
-   "items": [
-    {
-     "id": "41e905c3f3d9",
-     "src": "gnews_en",
-     "src_name": "Google News EN",
-     "outlet": "HotCars",
-     "group": "media",
-     "weight": 50,
-     "alert": true,
-     "title": "This Rusty Grocery Truck Is A Better GTA 6 Find Than Christine",
-     "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNUGpEa1dhZUVTSHl1eXlWMjhCeWNPNDhIejhBSEo5czNfdDV2UkdWWXdkUk1QZW1PbHFCd0xZcVUwbVh3QVI4ODNfRERWQWF0T01heW12U0NfODQ1SVdNMC1UYUZZU19GcWNjb21EakNuemFaNUdsMXdxRjZuQTlLNHJmYVY4QklCd1E?oc=5",
-     "ts": "2026-12-11T14:30:14Z",
-     "summary": ""
-    }
-   ],
-   "tags": [],
-   "score": 50,
-   "level": "PROBABLE",
-   "alerted": "",
-   "status": "new"
   }
  ],
  "meta": {
   "started": "2026-10-14T06:27:48Z",
-  "last_run": "2026-12-18T14:31:16Z",
+  "last_run": "2026-12-18T14:41:00Z",
   "last_log": [
    "rockstar_site: 0/10",
    "gnews_en: 98/100",
-   "gnews_ru: 89/100",
+   "gnews_ru: 91/100",
    "gamesbeat: 3/10",
    "vgc: 5/10",
    "insider_gaming: 1/10",
-   "ign: 2/20",
+   "ign: 3/20",
    "eurogamer: 2/100",
    "dexerto_gta: 6/50",
    "rockstarintel: 6/10",
