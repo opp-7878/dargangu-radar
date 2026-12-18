@@ -1,6 +1,45 @@
 {
  "stories": [
   {
+   "id": "7b97bcc51e04",
+   "title": "GTA VI Breaks All-Time Sales Records and Surges Console Sales",
+   "first_seen": "2026-12-18T10:50:55Z",
+   "updated": "2026-12-18T10:50:55Z",
+   "items": [
+    {
+     "id": "7b97bcc51e04",
+     "src": "rockstarintel",
+     "src_name": "Rockstar INTEL",
+     "outlet": "",
+     "group": "fansite",
+     "weight": 55,
+     "alert": true,
+     "title": "GTA VI Breaks All-Time Sales Records and Surges Console Sales",
+     "url": "https://rockstarintel.com/gta-vi-breaks-all-time-sales-records-and-surges-console-sales/",
+     "ts": "2026-12-18T10:43:44Z",
+     "summary": "GTA VI is the best selling game of the year so far but new data has revealed the seismic impact it has had on the rest of the market and Rockstar’s own games. Rockstar Games’ latest title has officially become the biggest video game launch in United States history by dollar sales. It is also [...] The post GTA VI Breaks All-Time Sales Records and Surges Console Sales appeared first on RockstarINTEL ."
+    }
+   ],
+   "tags": [
+    "анонс"
+   ],
+   "score": 70,
+   "level": "PROBABLE",
+   "alerted": "yellow",
+   "status": "new",
+   "ai": {
+    "title_ru": "GTA 6 — рекорд продаж в истории США по выручке",
+    "summary": "По данным Rockstar INTEL, GTA 6 стала самой продаваемой игрой года и крупнейшим запуском в истории США по долларовым продажам. Также релиз резко увеличил продажи консолей. Официально подтверждено Rockstar INTEL.",
+    "idea": "Короткий ролик с цифрами продаж GTA 6 и всплеском продаж консолей, чтобы показать масштаб релиза. Зрителю интересно увидеть, насколько игра «взорвала» рынок.",
+    "hook": "GTA 6 — крупнейший запуск в истории США по выручке.",
+    "stars": 5,
+    "scale": 5,
+    "model": "GigaChat-3-Ultra",
+    "at": "2026-12-18T10:51:00Z"
+   },
+   "msg_id": 3751
+  },
+  {
    "id": "dcd8700c0815",
    "title": "Том Харди так увлёкся GTA 6, что задерживает съёмки сериала",
    "first_seen": "2026-12-17T12:40:58Z",
@@ -73042,50 +73081,11 @@
    "level": "PROBABLE",
    "alerted": "",
    "status": "new"
-  },
-  {
-   "id": "8439d82278b7",
-   "title": "GTA 6’s easy $5 trick makes gunfights and high-speed chases much easier",
-   "first_seen": "2026-12-11T10:50:47Z",
-   "updated": "2026-12-11T10:50:47Z",
-   "items": [
-    {
-     "id": "8439d82278b7",
-     "src": "gnews_en",
-     "src_name": "Google News EN",
-     "outlet": "GAMINGbible",
-     "group": "media",
-     "weight": 50,
-     "alert": true,
-     "title": "GTA 6’s easy $5 trick makes gunfights and high-speed chases much easier",
-     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNcmdoR0dzVTNpYWxQTWNFcG5GSXl4MllKZGs1b1ZvVFFfQmQyQmNQM2ZDblRLWlVaLVFvZlNfOXBubEZWajRmdHFBOWZQTElRVEhxdjZJa21FNS0tV3NoVmNDTTdQRXp1YmludHRFOXZqYUg3dFUyWHVUb3BUa3M2TFNKU3R1Y1FQWU1SRERrUk5nR3VBQ1JHUkJLM3VmZw?oc=5",
-     "ts": "2026-12-11T10:44:51Z",
-     "summary": ""
-    }
-   ],
-   "tags": [
-    "цена/издания"
-   ],
-   "score": 65,
-   "level": "PROBABLE",
-   "alerted": "yellow",
-   "status": "new",
-   "ai": {
-    "title_ru": "Простой трюк за 5 долларов упростит перестрелки в GTA 6",
-    "summary": "По данным GAMINGbible, в GTA 6 есть простой трюк за 5 долларов, который делает перестрелки и погони заметно проще. Издание описывает, как эта механика помогает в бою и на высокой скорости. Официально Rockstar это не комментировала.",
-    "idea": "Покажем, как за 5 долларов упростить перестрелки и погони в GTA 6 — быстрый тест и реакция. Зрителю важно: реально ли это даёт преимущество и стоит ли тратить деньги.",
-    "hook": "Трюк за 5 долларов, который ломает перестрелки в GTA 6 — смотри.",
-    "stars": 3,
-    "scale": 5,
-    "model": "GigaChat-3-Ultra",
-    "at": "2026-12-11T10:50:51Z"
-   },
-   "msg_id": 3388
   }
  ],
  "meta": {
   "started": "2026-10-14T06:27:48Z",
-  "last_run": "2026-12-18T10:40:53Z",
+  "last_run": "2026-12-18T10:51:00Z",
   "last_log": [
    "rockstar_site: 0/12",
    "gnews_en: 96/100",
@@ -73096,8 +73096,8 @@
    "ign: 2/20",
    "eurogamer: 4/100",
    "dexerto_gta: 7/50",
-   "rockstarintel: 5/10",
-   "gtaboom: 30/30",
+   "rockstarintel: 6/10",
+   "gtaboom: 29/30",
    "⚠️ reddit: HTTP Error 404: Not Found",
    "tg_gtavistar: 4/19",
    "tg_gta6deluxe: 7/13",
