@@ -1,47 +1,10 @@
 {
  "stories": [
   {
-   "id": "244be9722ca1",
-   "title": "Grand Theft Auto VI sets records for November (and every other month) | Circana",
-   "first_seen": "2026-12-18T02:10:47Z",
-   "updated": "2026-12-18T02:10:47Z",
-   "items": [
-    {
-     "id": "244be9722ca1",
-     "src": "gnews_en",
-     "src_name": "Google News EN",
-     "outlet": "GamesBeat",
-     "group": "media",
-     "weight": 75,
-     "alert": true,
-     "title": "Grand Theft Auto VI sets records for November (and every other month) | Circana",
-     "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQMWVWR1lxYjBWRlhuUzNRNzV0UXZnM2k5cmhfZkl5dzlLR1pmbkRQMm96a3k0bzlEY21FOHhjekt3Nm9yWF8ydFN3TW1vcmxVS2hiaGVIZ2VMVEZ0OEZQT2poc0VxOFUwcW53bFd5NkpwV1NrSUNzdzdRRUQ4X29KeTBtUE5XYWhJbENteDJuRzFtMlBTRmVxZGp0LXhBX3c?oc=5",
-     "ts": "2026-12-18T02:01:14Z",
-     "summary": ""
-    }
-   ],
-   "tags": [],
-   "score": 75,
-   "level": "PROBABLE",
-   "alerted": "yellow",
-   "status": "new",
-   "ai": {
-    "title_ru": "GTA 6 бьёт рекорды продаж каждый месяц — данные Circana",
-    "summary": "По данным Circana, Grand Theft Auto VI устанавливает рекорды продаж в ноябре и в каждом месяце после релиза. Об этом сообщает GamesBeat со ссылкой на Circana.",
-    "idea": "Короткая нарезка рекордов по месяцам с динамичной графикой: почему GTA 6 держит топ и что это значит для игроков.",
-    "hook": "GTA 6 бьёт рекорды каждый месяц — вот что показала Circana.",
-    "stars": 4,
-    "scale": 5,
-    "model": "GigaChat-3-Ultra",
-    "at": "2026-12-18T02:10:51Z"
-   },
-   "msg_id": 3739
-  },
-  {
    "id": "33b4cefb4901",
    "title": "'Sit Tight for the Official PC Version' — Nexus Mods Encourages Patience as GTA 6 Mod Clips Flood Social Media",
    "first_seen": "2026-12-17T08:50:54Z",
-   "updated": "2026-12-18T01:41:44Z",
+   "updated": "2026-12-18T02:20:51Z",
    "items": [
     {
      "id": "33b4cefb4901",
@@ -211,6 +174,19 @@
      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQdkxSNjluSndZa0hLZE5udDlUcFp6ejN2SDR3ZE5DSnNYOVZtbHBhT3NfcDJZWHY5aEozX243QkEwb2IxbUQwQVhueXV5NG5IYlF1alM0dzRqLURJRnVlZmctQzE1WGJITTR5WnJtNHZRNUhNT2NwUEJJTWs2VUVBSFdnUnd0ZEFfZ0ZiZzdiRUtzOVRqa0RUUU5XZzJVUzZySFhFMXhVT3VIXzdrZXdFZEJR?oc=5",
      "ts": "2026-12-17T20:31:39Z",
      "summary": ""
+    },
+    {
+     "id": "72bb52bc4fea",
+     "src": "gnews_en",
+     "src_name": "Google News EN",
+     "outlet": "Notebookcheck",
+     "group": "media",
+     "weight": 50,
+     "alert": true,
+     "title": "DualSense PC marketing rumored to launch with GTA 6 port release in Q1 2027",
+     "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPVEMyaEtlQXI3QUNIc01pZW1tU2JpTVEyZWZGWEFnZUIzRjBYTUtTdVdVTEtnM0dfS3E3Wl9HaGxHd3l1dFhzV3lPZWRla2xfdWtCRHZDQXV3MnRVMlY5dnVWZWNMZGdmUXIwMlpZaGlvWUFHeGpDVFhrNFpQWU02eFRVZGszZU11Y183bEdDX244blNwYlpkbW5FTE5ZNlJSRTA2OWRJSElNdWhEZDRwQVljUEZxajRWemJ4dw?oc=5",
+     "ts": "2026-12-18T02:16:00Z",
+     "summary": ""
     }
    ],
    "tags": [
@@ -223,6 +199,43 @@
    "level": "PROBABLE",
    "alerted": "late",
    "status": "new"
+  },
+  {
+   "id": "244be9722ca1",
+   "title": "Grand Theft Auto VI sets records for November (and every other month) | Circana",
+   "first_seen": "2026-12-18T02:10:47Z",
+   "updated": "2026-12-18T02:10:47Z",
+   "items": [
+    {
+     "id": "244be9722ca1",
+     "src": "gnews_en",
+     "src_name": "Google News EN",
+     "outlet": "GamesBeat",
+     "group": "media",
+     "weight": 75,
+     "alert": true,
+     "title": "Grand Theft Auto VI sets records for November (and every other month) | Circana",
+     "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQMWVWR1lxYjBWRlhuUzNRNzV0UXZnM2k5cmhfZkl5dzlLR1pmbkRQMm96a3k0bzlEY21FOHhjekt3Nm9yWF8ydFN3TW1vcmxVS2hiaGVIZ2VMVEZ0OEZQT2poc0VxOFUwcW53bFd5NkpwV1NrSUNzdzdRRUQ4X29KeTBtUE5XYWhJbENteDJuRzFtMlBTRmVxZGp0LXhBX3c?oc=5",
+     "ts": "2026-12-18T02:01:14Z",
+     "summary": ""
+    }
+   ],
+   "tags": [],
+   "score": 75,
+   "level": "PROBABLE",
+   "alerted": "yellow",
+   "status": "new",
+   "ai": {
+    "title_ru": "GTA 6 бьёт рекорды продаж каждый месяц — данные Circana",
+    "summary": "По данным Circana, Grand Theft Auto VI устанавливает рекорды продаж в ноябре и в каждом месяце после релиза. Об этом сообщает GamesBeat со ссылкой на Circana.",
+    "idea": "Короткая нарезка рекордов по месяцам с динамичной графикой: почему GTA 6 держит топ и что это значит для игроков.",
+    "hook": "GTA 6 бьёт рекорды каждый месяц — вот что показала Circana.",
+    "stars": 4,
+    "scale": 5,
+    "model": "GigaChat-3-Ultra",
+    "at": "2026-12-18T02:10:51Z"
+   },
+   "msg_id": 3739
   },
   {
    "id": "220881eea71f",
@@ -74523,41 +74536,15 @@
    "level": "PROBABLE",
    "alerted": "",
    "status": "new"
-  },
-  {
-   "id": "5740a9b73c3b",
-   "title": "Gamer Gift Guide 2026: GTA VI, the Album, Games and Gear",
-   "first_seen": "2026-12-11T02:20:50Z",
-   "updated": "2026-12-11T02:20:50Z",
-   "items": [
-    {
-     "id": "5740a9b73c3b",
-     "src": "gnews_en",
-     "src_name": "Google News EN",
-     "outlet": "Respect My Region",
-     "group": "media",
-     "weight": 50,
-     "alert": true,
-     "title": "Gamer Gift Guide 2026: GTA VI, the Album, Games and Gear",
-     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFA0bjF2WTdhWmtLWkI0YUJrZjh6RTlfUS10Q281OG9Welk5WF95dzZBcDdLQ2ltSE5xcDc0cUluQzFsU2Q1QkRfcGJfVGpUYjVkcm00NDY1ZDFHQQ?oc=5",
-     "ts": "2026-12-10T22:53:37Z",
-     "summary": ""
-    }
-   ],
-   "tags": [],
-   "score": 50,
-   "level": "PROBABLE",
-   "alerted": "",
-   "status": "new"
   }
  ],
  "meta": {
   "started": "2026-10-14T06:27:48Z",
-  "last_run": "2026-12-18T02:10:51Z",
+  "last_run": "2026-12-18T02:20:51Z",
   "last_log": [
-   "rockstar_site: 0/16",
+   "rockstar_site: 0/14",
    "gnews_en: 97/100",
-   "gnews_ru: 95/100",
+   "gnews_ru: 96/100",
    "gamesbeat: 2/10",
    "vgc: 4/10",
    "insider_gaming: 2/10",
