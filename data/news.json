@@ -1,6 +1,32 @@
 {
  "stories": [
   {
+   "id": "d8654bd901de",
+   "title": "Ella Ivy on Her Journey, the Art of Roleplay, and 'GTA VI'",
+   "first_seen": "2026-12-18T23:40:53Z",
+   "updated": "2026-12-18T23:40:53Z",
+   "items": [
+    {
+     "id": "d8654bd901de",
+     "src": "gnews_en",
+     "src_name": "Google News EN",
+     "outlet": "Complex",
+     "group": "media",
+     "weight": 50,
+     "alert": true,
+     "title": "Ella Ivy on Her Journey, the Art of Roleplay, and 'GTA VI'",
+     "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1NU1ZRZ0ltRmxzTGdrNkZrd3FDNFRKSmVSa2NPRzJoS2FRdEpWS2FaOTVDVUNCamNzbG9CWU1wOGRycXhYT3U1ZnoyaGM4dEJPY2NBZTRwOFYxLXFScURHcGZyelVabmpUaTI5WjA0WnFyNlRNNUs4?oc=5",
+     "ts": "2026-12-18T23:04:11Z",
+     "summary": ""
+    }
+   ],
+   "tags": [],
+   "score": 50,
+   "level": "PROBABLE",
+   "alerted": "",
+   "status": "new"
+  },
+  {
    "id": "c35c8b6af722",
    "title": "Alien in GTA 6: Where to find the secret base and how to free the alien?",
    "first_seen": "2026-12-18T23:31:04Z",
@@ -70860,11 +70886,11 @@
  ],
  "meta": {
   "started": "2026-10-14T06:27:48Z",
-  "last_run": "2026-12-18T23:31:08Z",
+  "last_run": "2026-12-18T23:40:53Z",
   "last_log": [
-   "rockstar_site: 0/8",
+   "rockstar_site: 0/9",
    "gnews_en: 97/100",
-   "⚠️ gnews_ru: HTTP Error 429: Too Many Requests",
+   "gnews_ru: 89/100",
    "gamesbeat: 0/10",
    "vgc: 5/10",
    "insider_gaming: 0/10",
