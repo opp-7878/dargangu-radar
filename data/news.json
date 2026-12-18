@@ -1,6 +1,43 @@
 {
  "stories": [
   {
+   "id": "63e0948d33af",
+   "title": "McKittrick Farm Walkthrough - GTA 6 Guide",
+   "first_seen": "2026-12-18T03:10:50Z",
+   "updated": "2026-12-18T03:10:50Z",
+   "items": [
+    {
+     "id": "63e0948d33af",
+     "src": "gnews_en",
+     "src_name": "Google News EN",
+     "outlet": "IGN",
+     "group": "media",
+     "weight": 70,
+     "alert": true,
+     "title": "McKittrick Farm Walkthrough - GTA 6 Guide",
+     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5jblZ4TFd2ZVVqZk85cnNaeXpaTHhXdk1XR3FrTGFkdXpwV1VRbzdPNFdMMVlnMHM1UTExcXZfWjR1eHRSLURKUTZ6SW9mRDByQVpoX3JHVTN1d2RSanRmSEctWDU5RUNVTVFB?oc=5",
+     "ts": "2026-12-18T00:59:00Z",
+     "summary": ""
+    }
+   ],
+   "tags": [],
+   "score": 70,
+   "level": "PROBABLE",
+   "alerted": "yellow",
+   "status": "new",
+   "ai": {
+    "title_ru": "Ферма МакКиттрик в GTA 6: полный гайд от IGN",
+    "summary": "IGN опубликовал подробный гайд по ферме МакКиттрик в GTA 6. В материале разбирают локацию, активности и ориентиры на месте.",
+    "idea": "Короткая экскурсия по ферме МакКиттрик с отметками на карте и быстрыми советами. Зрителю важно понять, что там делать и куда идти.",
+    "hook": "Ферма МакКиттрик в GTA 6: что там делать и где всё найти.",
+    "stars": 3,
+    "scale": 5,
+    "model": "GigaChat-3-Ultra",
+    "at": "2026-12-18T03:10:53Z"
+   },
+   "msg_id": 3740
+  },
+  {
    "id": "718323d4d5bf",
    "title": "When did GTA VI come out?",
    "first_seen": "2026-12-18T02:40:50Z",
@@ -74293,11 +74330,11 @@
  ],
  "meta": {
   "started": "2026-10-14T06:27:48Z",
-  "last_run": "2026-12-18T03:01:28Z",
+  "last_run": "2026-12-18T03:10:53Z",
   "last_log": [
-   "⚠️ rockstar_site: HTTP Error 429: Too Many Requests",
+   "rockstar_site: 0/15",
    "gnews_en: 97/100",
-   "⚠️ gnews_ru: HTTP Error 429: Too Many Requests",
+   "gnews_ru: 94/100",
    "gamesbeat: 2/10",
    "vgc: 4/10",
    "insider_gaming: 2/10",
@@ -74306,7 +74343,7 @@
    "dexerto_gta: 7/50",
    "rockstarintel: 4/10",
    "gtaboom: 27/30",
-   "⚠️ reddit: HTTP Error 429: Too Many Requests",
+   "⚠️ reddit: HTTP Error 404: Not Found",
    "tg_gtavistar: 4/18",
    "tg_gta6deluxe: 8/13",
    "tg_gta6_m: 1/2",
