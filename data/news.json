@@ -1,6 +1,34 @@
 {
  "stories": [
   {
+   "id": "04e9aa485b50",
+   "title": "Rockstar Announces GTA 6 Collectible Figures",
+   "first_seen": "2026-12-18T04:31:04Z",
+   "updated": "2026-12-18T04:31:04Z",
+   "items": [
+    {
+     "id": "04e9aa485b50",
+     "src": "gnews_en",
+     "src_name": "Google News EN",
+     "outlet": "Comic Book Resources",
+     "group": "media",
+     "weight": 50,
+     "alert": true,
+     "title": "Rockstar Announces GTA 6 Collectible Figures",
+     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1IX09aXzJZUW83VG5ORW9zTHh2bzZ2ZVJDMm5Jc1RBUlUxdy1NTG5kZnMzd01SbVBNM0lFdERUdjA3Q29nZEdPLWhBMlNEdWQzZE5PeDg2OXQ4RGZhM1dBbDNiTjBrOENWalJvUw?oc=5",
+     "ts": "2026-12-18T04:23:00Z",
+     "summary": ""
+    }
+   ],
+   "tags": [
+    "анонс"
+   ],
+   "score": 65,
+   "level": "PROBABLE",
+   "alerted": "dup",
+   "status": "new"
+  },
+  {
    "id": "66da27c9e96b",
    "title": "Tom Hardy’s GTA 6 obsession is reportedly delaying tv show’s filming",
    "first_seen": "2026-12-17T10:20:52Z",
@@ -73771,11 +73799,11 @@
  ],
  "meta": {
   "started": "2026-10-14T06:27:48Z",
-  "last_run": "2026-12-18T04:20:48Z",
+  "last_run": "2026-12-18T04:31:04Z",
   "last_log": [
-   "rockstar_site: 0/13",
-   "gnews_en: 98/100",
-   "gnews_ru: 96/100",
+   "rockstar_site: 0/15",
+   "gnews_en: 97/100",
+   "gnews_ru: 95/100",
    "gamesbeat: 3/10",
    "vgc: 4/10",
    "insider_gaming: 2/10",
