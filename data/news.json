@@ -73394,69 +73394,15 @@
     "at": "2026-12-11T01:20:54Z"
    },
    "msg_id": 3357
-  },
-  {
-   "id": "06b4c1f97029",
-   "title": "The Game Awards making Doja Cat announce a GTA 6 award was kinda cruel",
-   "first_seen": "2026-12-11T05:50:49Z",
-   "updated": "2026-12-11T05:50:49Z",
-   "items": [
-    {
-     "id": "06b4c1f97029",
-     "src": "gnews_en",
-     "src_name": "Google News EN",
-     "outlet": "Polygon.com",
-     "group": "media",
-     "weight": 50,
-     "alert": true,
-     "title": "The Game Awards making Doja Cat announce a GTA 6 award was kinda cruel",
-     "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE4zQ3ViZE1HYlF0VFI0VjZhNEd0MGtvUjFVakhqanA3TzF2M0syYjZfbGw2cWU0amtaQXRINWtmbndFN3FhQVdnV2dKQ0JDRWZ2MFRZQmczM3BHUDVwMVZuSklSRy03QQ?oc=5",
-     "ts": "2026-12-11T05:31:17Z",
-     "summary": ""
-    }
-   ],
-   "tags": [
-    "анонс"
-   ],
-   "score": 65,
-   "level": "PROBABLE",
-   "alerted": "dup",
-   "status": "new"
-  },
-  {
-   "id": "680001b03aef",
-   "title": "GTA 6 получила восемь наград и стала игрой года: 11 декабря 10:38 - новости на Tengri Life",
-   "first_seen": "2026-12-11T05:50:49Z",
-   "updated": "2026-12-11T05:50:49Z",
-   "items": [
-    {
-     "id": "680001b03aef",
-     "src": "gnews_ru",
-     "src_name": "Google News RU",
-     "outlet": "TengriNews",
-     "group": "media_ru",
-     "weight": 40,
-     "alert": true,
-     "title": "GTA 6 получила восемь наград и стала игрой года: 11 декабря 10:38 - новости на Tengri Life",
-     "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPUXJkMG1uTlpVNlNKTUZPaWlmT3VneEh3SlNXT0kweEtKVlRBWU5ZOVpWTGdBVVV4eUdHdnVmRGowQU9oVXpJSWk1REJhaHRkb3VwN2lJNzFXTzMwS1NvYjgwLWg4UWFocUdONHFiSEhwNVF6OGU5R3d0ZUd5anNOam51TTJmQUZwbFlBb29R?oc=5",
-     "ts": "2026-12-11T05:38:45Z",
-     "summary": ""
-    }
-   ],
-   "tags": [],
-   "score": 40,
-   "level": "PROBABLE",
-   "alerted": "",
-   "status": "new"
   }
  ],
  "meta": {
   "started": "2026-10-14T06:27:48Z",
-  "last_run": "2026-12-18T05:50:45Z",
+  "last_run": "2026-12-18T06:01:14Z",
   "last_log": [
-   "rockstar_site: 0/12",
+   "⚠️ rockstar_site: HTTP Error 429: Too Many Requests",
    "gnews_en: 96/100",
-   "gnews_ru: 94/100",
+   "⚠️ gnews_ru: HTTP Error 429: Too Many Requests",
    "gamesbeat: 3/10",
    "vgc: 4/10",
    "insider_gaming: 2/10",
