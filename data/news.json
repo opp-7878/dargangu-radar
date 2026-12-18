@@ -1,6 +1,45 @@
 {
  "stories": [
   {
+   "id": "7c8c589b55fe",
+   "title": "GTA 6: What To Expect in 2027",
+   "first_seen": "2026-12-17T19:41:03Z",
+   "updated": "2026-12-18T08:31:19Z",
+   "items": [
+    {
+     "id": "7c8c589b55fe",
+     "src": "gnews_en",
+     "src_name": "Google News EN",
+     "outlet": "IGN",
+     "group": "media",
+     "weight": 70,
+     "alert": true,
+     "title": "GTA 6: What To Expect in 2027",
+     "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNci12RzFBWHkyeVZYNklXUFh1aXBLWDBKTGVzbm9IbjVDY3VyNGxJbi1ZVXF4QkpZLW1TLUtxeHZKZ08wRFF1aFYyM2wtUUxqTU5aUXhpeVRtcVpablpON2RNcDktc0VKR3duV0VlS2xOazYzTkFZekpTMGFNeG92RnYwQQ?oc=5",
+     "ts": "2026-12-17T12:00:00Z",
+     "summary": ""
+    },
+    {
+     "id": "22559be3a434",
+     "src": "gnews_en",
+     "src_name": "Google News EN",
+     "outlet": "IGN Adria",
+     "group": "media",
+     "weight": 50,
+     "alert": true,
+     "title": "GTA 6: What To Expect in 2027",
+     "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOYkljQWt1X2F2VVdkS01RVGhsOU5TczZTYnVsQnI0THB1a1BkcHE2QWlSVDdJVk9vX1V4WFNLYzlBMjdRcHV5M1k0aVdaV3Zfak5YVlo1ZV9vS295Nms0RURCNmQxdGxZb1NyenNqTmhUay1TUEt1bEE4V3hOdWdoWHRn?oc=5",
+     "ts": "2026-12-18T08:02:41Z",
+     "summary": ""
+    }
+   ],
+   "tags": [],
+   "score": 78,
+   "level": "PROBABLE",
+   "alerted": "late",
+   "status": "new"
+  },
+  {
    "id": "fed8d33d4af3",
    "title": "iPhone 18 Pro Max, GTA VI и «могнуть»: «Яндекс Поиск» назвал главные хиты 2026 года",
    "first_seen": "2026-12-18T08:20:56Z",
@@ -4005,32 +4044,6 @@
    "score": 50,
    "level": "PROBABLE",
    "alerted": "",
-   "status": "new"
-  },
-  {
-   "id": "7c8c589b55fe",
-   "title": "GTA 6: What To Expect in 2027",
-   "first_seen": "2026-12-17T19:41:03Z",
-   "updated": "2026-12-17T19:41:03Z",
-   "items": [
-    {
-     "id": "7c8c589b55fe",
-     "src": "gnews_en",
-     "src_name": "Google News EN",
-     "outlet": "IGN",
-     "group": "media",
-     "weight": 70,
-     "alert": true,
-     "title": "GTA 6: What To Expect in 2027",
-     "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNci12RzFBWHkyeVZYNklXUFh1aXBLWDBKTGVzbm9IbjVDY3VyNGxJbi1ZVXF4QkpZLW1TLUtxeHZKZ08wRFF1aFYyM2wtUUxqTU5aUXhpeVRtcVpablpON2RNcDktc0VKR3duV0VlS2xOazYzTkFZekpTMGFNeG92RnYwQQ?oc=5",
-     "ts": "2026-12-17T12:00:00Z",
-     "summary": ""
-    }
-   ],
-   "tags": [],
-   "score": 70,
-   "level": "PROBABLE",
-   "alerted": "late",
    "status": "new"
   },
   {
@@ -73149,11 +73162,11 @@
  ],
  "meta": {
   "started": "2026-10-14T06:27:48Z",
-  "last_run": "2026-12-18T08:20:56Z",
+  "last_run": "2026-12-18T08:31:19Z",
   "last_log": [
-   "rockstar_site: 0/13",
-   "gnews_en: 96/100",
-   "gnews_ru: 83/100",
+   "rockstar_site: 0/11",
+   "gnews_en: 95/100",
+   "⚠️ gnews_ru: HTTP Error 429: Too Many Requests",
    "gamesbeat: 3/10",
    "vgc: 4/10",
    "insider_gaming: 2/10",
