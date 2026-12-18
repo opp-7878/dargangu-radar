@@ -1,6 +1,101 @@
 {
  "stories": [
   {
+   "id": "32c98f2f434d",
+   "title": "Your Spoiler-Free Guide to Uncovering All of GTA 6's Weirdest Mysteries",
+   "first_seen": "2026-12-18T18:40:53Z",
+   "updated": "2026-12-18T20:20:52Z",
+   "items": [
+    {
+     "id": "32c98f2f434d",
+     "src": "gnews_en",
+     "src_name": "Google News EN",
+     "outlet": "Lifehacker",
+     "group": "media",
+     "weight": 50,
+     "alert": true,
+     "title": "Your Spoiler-Free Guide to Uncovering All of GTA 6's Weirdest Mysteries",
+     "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPVmUxUXF0X0JTVlFrWS1LM2FSNW1KeElzeU4wb0VlWmlvWVUtbXBUckkwVV9PSjd3VVo1c0NlN1ppYldSOEtFZC1rSXVlSVltTHVDWUlmZEo4eTdaWk5BUWFONjNrcFdyMTgzRXowSi16S05CcThxc2cwcVNObEVMbTZpLUhuSGd3alh4bEk1ZVJmQQ?oc=5",
+     "ts": "2026-12-18T18:00:28Z",
+     "summary": ""
+    },
+    {
+     "id": "0301feab4d2e",
+     "src": "gnews_en",
+     "src_name": "Google News EN",
+     "outlet": "Lifehacker",
+     "group": "media",
+     "weight": 50,
+     "alert": true,
+     "title": "Your Spoiler-Free Guide to Uncovering All of GTA 6's Weirdest Mysteries",
+     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPbWU0eE9aa3dFSjhpdTE5NDE1QTJGM0dUeTJ4clZLeXZkQjk0Q1R1Y3o1Y1QyQUxPdjBOcGwtTEM0SUdDMjZBbHliRkFwZDhVc1ZqXzdIRzBMSUxzVVUzZDRiOXh6NW5CYkhPd3I0VUdmNWQ3NEtpd0FYeF90RFNOU2RmY3Vwa28zODNfYVRxNXp0VTdFa3NUMnMyNVByLUV1VjIyWkpn?oc=5",
+     "ts": "2026-12-18T18:00:28Z",
+     "summary": ""
+    }
+   ],
+   "tags": [],
+   "score": 50,
+   "level": "PROBABLE",
+   "alerted": "",
+   "status": "new"
+  },
+  {
+   "id": "eea73c4c65b6",
+   "title": "What's the GTA 6 bowling alley safe code?",
+   "first_seen": "2026-12-18T20:20:52Z",
+   "updated": "2026-12-18T20:20:52Z",
+   "items": [
+    {
+     "id": "eea73c4c65b6",
+     "src": "gnews_en",
+     "src_name": "Google News EN",
+     "outlet": "GamesRadar+",
+     "group": "media",
+     "weight": 50,
+     "alert": true,
+     "title": "What's the GTA 6 bowling alley safe code?",
+     "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPbTg2M3BqSDRaR3dPY1RZX1ZKakw5MFc5cTA0OFVzVkllNWE3TGh5dzNUM1hxTmVoaVhUb1FYNUdiZ2lsU3l5VXlLRGhXZmE4QUp1VkhtWDQ3SGhRTWwxTFRmS1pxRXViSnZtWXJLS2lPb1BDNWt3ak11YUNXdG16N1A2Qi1UTk0?oc=5",
+     "ts": "2026-12-18T15:45:59Z",
+     "summary": ""
+    }
+   ],
+   "tags": [],
+   "score": 50,
+   "level": "PROBABLE",
+   "alerted": "",
+   "status": "new"
+  },
+  {
+   "id": "a1fb48d276e6",
+   "title": "How to Farm Respawning Cocaine From the Swamp Car Near Cottonmouth in GTA 6",
+   "first_seen": "2026-12-18T20:20:52Z",
+   "updated": "2026-12-18T20:20:52Z",
+   "items": [
+    {
+     "id": "a1fb48d276e6",
+     "src": "gtaboom",
+     "src_name": "GTA Boom",
+     "outlet": "",
+     "group": "fansite",
+     "weight": 45,
+     "alert": true,
+     "title": "How to Farm Respawning Cocaine From the Swamp Car Near Cottonmouth in GTA 6",
+     "url": "https://www.gtaboom.com/how-to-farm-respawning-cocaine-from-the-swamp-car-near-cottonmouth-in-gta-6-4c22",
+     "ts": "2026-12-18T20:13:03Z",
+     "summary": "Grab three bags of cocaine from a rusty swamp car near Cottonmouth, run east into the trees and back. The bags respawn for $1,200 a run."
+    }
+   ],
+   "tags": [
+    "цена/издания"
+   ],
+   "score": 60,
+   "level": "PROBABLE",
+   "alerted": "",
+   "status": "new",
+   "ai_fail": 1,
+   "ai_error": "ValueError: нет полей: title_ru,summary,idea,hook,stars"
+  },
+  {
    "id": "0f412187c825",
    "title": "GTA VI: игра снова отложена... Смотрите новый трейлер!",
    "first_seen": "2026-12-18T20:01:20Z",
@@ -884,32 +979,6 @@
    "score": 65,
    "level": "PROBABLE",
    "alerted": "dup",
-   "status": "new"
-  },
-  {
-   "id": "32c98f2f434d",
-   "title": "Your Spoiler-Free Guide to Uncovering All of GTA 6's Weirdest Mysteries",
-   "first_seen": "2026-12-18T18:40:53Z",
-   "updated": "2026-12-18T18:40:53Z",
-   "items": [
-    {
-     "id": "32c98f2f434d",
-     "src": "gnews_en",
-     "src_name": "Google News EN",
-     "outlet": "Lifehacker",
-     "group": "media",
-     "weight": 50,
-     "alert": true,
-     "title": "Your Spoiler-Free Guide to Uncovering All of GTA 6's Weirdest Mysteries",
-     "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPVmUxUXF0X0JTVlFrWS1LM2FSNW1KeElzeU4wb0VlWmlvWVUtbXBUckkwVV9PSjd3VVo1c0NlN1ppYldSOEtFZC1rSXVlSVltTHVDWUlmZEo4eTdaWk5BUWFONjNrcFdyMTgzRXowSi16S05CcThxc2cwcVNObEVMbTZpLUhuSGd3alh4bEk1ZVJmQQ?oc=5",
-     "ts": "2026-12-18T18:00:28Z",
-     "summary": ""
-    }
-   ],
-   "tags": [],
-   "score": 50,
-   "level": "PROBABLE",
-   "alerted": "",
    "status": "new"
   },
   {
@@ -72017,160 +72086,15 @@
    "level": "PROBABLE",
    "alerted": "",
    "status": "new"
-  },
-  {
-   "id": "70ba9e1c9ab8",
-   "title": "Justice Talks Producing Their Award-Winning 'GTA VI' Score",
-   "first_seen": "2026-12-11T17:31:03Z",
-   "updated": "2026-12-11T20:20:49Z",
-   "items": [
-    {
-     "id": "70ba9e1c9ab8",
-     "src": "gnews_en",
-     "src_name": "Google News EN",
-     "outlet": "Complex",
-     "group": "media",
-     "weight": 50,
-     "alert": true,
-     "title": "Justice Talks Producing Their Award-Winning 'GTA VI' Score",
-     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBod2Z1Uy12aUpZMHZqNUR3RG1KZjFJQ3R6dkV3b2RzbGRZajk4OXJ6eE5yRG1NVnVxRmo3aWpXcmoycFRjbHZOaG1MMDNzQnU2X3ZXRmhRQTZzWEw5a0prWnJEcTVUamw3MXZWdmNHX2R4YS0yN0E?oc=5",
-     "ts": "2026-12-11T17:10:33Z",
-     "summary": ""
-    },
-    {
-     "id": "b09c572b684d",
-     "src": "gnews_en",
-     "src_name": "Google News EN",
-     "outlet": "NewsBreak: Local News & Alerts",
-     "group": "media",
-     "weight": 50,
-     "alert": true,
-     "title": "Justice Talks Producing Their Award-Winning 'GTA VI' Score",
-     "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQbVJXYWRmTzJXQUtKX1pUMW5EaWQ1bV9yU0ZKX2NySnhKTVNjbExGY256WEllQ2c5ZktHbTBSdkplMk5BS2laZGQ1X1lVNHNYYnVxUWNXb3Rva3JSOF9odXgwTXFmQ2hkSkg1NjFsajhodjM5djRUcVFqQ2JpZ1BLYk1DMGF3dVVWVWhudF9BZHFaXzdDek9Fcno5RHlDaFd2THVtd3g4bktJeGpZaWE3bnBybm0?oc=5",
-     "ts": "2026-12-11T17:48:29Z",
-     "summary": ""
-    }
-   ],
-   "tags": [],
-   "score": 58,
-   "level": "PROBABLE",
-   "alerted": "late",
-   "status": "new"
-  },
-  {
-   "id": "92141778f18c",
-   "title": "Критик обрушила топовый рейтинг GTA 6: игра потеряла звание лучшей в истории",
-   "first_seen": "2026-12-11T20:20:49Z",
-   "updated": "2026-12-11T20:20:49Z",
-   "items": [
-    {
-     "id": "92141778f18c",
-     "src": "gnews_ru",
-     "src_name": "Google News RU",
-     "outlet": "VK Play",
-     "group": "media_ru",
-     "weight": 40,
-     "alert": true,
-     "title": "Критик обрушила топовый рейтинг GTA 6: игра потеряла звание лучшей в истории",
-     "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPRDhKTzRrSjA2SFBLREJnaFZqczdUaWtiWHFzOWZfa3c2VDF0SEMyemc2ZjFUcGQwalRpSWk5QURrM0VETHYtbGllRENZNV9mQmoxeXQzQm5rRXBCMmc3R05rR1JYcVo5X1RCMU9YR2Zsa0hvejFJTHhRc3BReGNnXy1ueGtrSC1SY1g0?oc=5",
-     "ts": "2026-12-11T14:29:37Z",
-     "summary": ""
-    }
-   ],
-   "tags": [],
-   "score": 40,
-   "level": "PROBABLE",
-   "alerted": "",
-   "status": "new"
-  },
-  {
-   "id": "4ce4afd74c11",
-   "title": "Real-Life Lucia From GTA VI Unleashed “Insane” Laugh At Awards Show That Left Everyone In Shock [VIDEO]",
-   "first_seen": "2026-12-11T20:20:49Z",
-   "updated": "2026-12-11T20:20:49Z",
-   "items": [
-    {
-     "id": "4ce4afd74c11",
-     "src": "gnews_en",
-     "src_name": "Google News EN",
-     "outlet": "NewsBreak: Local News & Alerts",
-     "group": "media",
-     "weight": 50,
-     "alert": true,
-     "title": "Real-Life Lucia From GTA VI Unleashed “Insane” Laugh At Awards Show That Left Everyone In Shock [VIDEO]",
-     "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxNeDRNWEVLVWNKR2JPek1xbklublNlR185bE9wR2YxT0FTLWRNcFpWRGRQV2kxekpBSVJMVFZZS3Fhd0wzUlJuVzd1d1lSV0RQbV9mNUVHbHdxQUtIUHlyTVhCLXBqTmE1c3ZYLXlhZFRyMnBQUlNvUXBhX2stTTRLVUFPdjBzcklsU3J0TnZxVEZCdEJ0dnpnbmlyeFFPQ2VpM2ZrbWdST3hRTFBKNWQxZ29Vb0Z6MldPeHNnUTZDbDBIOFlFVlk2MUl1SlYwZmhZMkJkQWdlSmlicmxFVVlOMmZQUEdhSGZaeUlrNlJLQzd3QlBNMmVkVTlR?oc=5",
-     "ts": "2026-12-11T18:04:11Z",
-     "summary": ""
-    }
-   ],
-   "tags": [],
-   "score": 50,
-   "level": "PROBABLE",
-   "alerted": "",
-   "status": "new"
-  },
-  {
-   "id": "386b7f1e2b34",
-   "title": "Despite Steep Price Hikes, GTA 6 Sparks Massive PS4-to-PS5 Upgrade Wave",
-   "first_seen": "2026-12-11T20:20:49Z",
-   "updated": "2026-12-11T20:20:49Z",
-   "items": [
-    {
-     "id": "386b7f1e2b34",
-     "src": "gnews_en",
-     "src_name": "Google News EN",
-     "outlet": "www.levelup.com",
-     "group": "media",
-     "weight": 50,
-     "alert": true,
-     "title": "Despite Steep Price Hikes, GTA 6 Sparks Massive PS4-to-PS5 Upgrade Wave",
-     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQZFZ5UWZScl9SVkpqOE5BcUgyd2VyOGdSbWZpZ0ZJOTZRbnhvaXpEOTFUU2UtRm4tb0p2VTVwWlQzdk9uVEtqeTdBZDZRM25sRmNVVDI2OU9TcDAxRUtXYzRsTXN6cXBjVVF4TWZ2bk5Zc1NKdW1zb0wtb3hQUHpYcTVfc0NmbWYyM3d1TGE5YldHWmQwclJKbTRLeVdQcDBhX0RwX2dR?oc=5",
-     "ts": "2026-12-11T18:36:13Z",
-     "summary": ""
-    }
-   ],
-   "tags": [
-    "цена/издания"
-   ],
-   "score": 65,
-   "level": "PROBABLE",
-   "alerted": "dup",
-   "status": "new"
-  },
-  {
-   "id": "6d92327cf515",
-   "title": "GTA 6 Players Can Officially Get a DSLR Camera In-Game, Here's How",
-   "first_seen": "2026-12-11T20:20:49Z",
-   "updated": "2026-12-11T20:20:49Z",
-   "items": [
-    {
-     "id": "6d92327cf515",
-     "src": "gnews_en",
-     "src_name": "Google News EN",
-     "outlet": "Polygon.com",
-     "group": "media",
-     "weight": 50,
-     "alert": true,
-     "title": "GTA 6 Players Can Officially Get a DSLR Camera In-Game, Here's How",
-     "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1TYnBwcjlSOFZ1NlIwaHdKUHJaV0lIak1LX1F3TUsyZ2VNMWZJcDhzeW9HQXpKSVVwdTcycklFM0tYWWFNdmhrM2w3RUxEODlJeWN4SURWMURYTVFUVlZNSEl5OV9MNE5KdmFyMDhFMlpQZWxlVnRCaXJB?oc=5",
-     "ts": "2026-12-11T20:00:18Z",
-     "summary": ""
-    }
-   ],
-   "tags": [],
-   "score": 50,
-   "level": "PROBABLE",
-   "alerted": "",
-   "status": "new"
   }
  ],
  "meta": {
   "started": "2026-10-14T06:27:48Z",
-  "last_run": "2026-12-18T20:11:42Z",
+  "last_run": "2026-12-18T20:20:55Z",
   "last_log": [
-   "rockstar_site: 0/8",
+   "rockstar_site: 0/10",
    "gnews_en: 96/100",
-   "gnews_ru: 88/100",
+   "gnews_ru: 87/100",
    "gamesbeat: 0/10",
    "vgc: 5/10",
    "insider_gaming: 0/10",
