@@ -1,6 +1,62 @@
 {
  "stories": [
   {
+   "id": "c35c8b6af722",
+   "title": "Alien in GTA 6: Where to find the secret base and how to free the alien?",
+   "first_seen": "2026-12-18T23:31:04Z",
+   "updated": "2026-12-18T23:31:04Z",
+   "items": [
+    {
+     "id": "c35c8b6af722",
+     "src": "gnews_en",
+     "src_name": "Google News EN",
+     "outlet": "Sortir à Paris",
+     "group": "media",
+     "weight": 50,
+     "alert": true,
+     "title": "Alien in GTA 6: Where to find the secret base and how to free the alien?",
+     "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPSWhlZE9JNXhkMXhkODRiT3BXcmJhU0VEaFJzcm9DelY1Zl9DYVJhUjVNdGZMZGliYXRBSTJuOXA2Q21PRjIzVDZEeVJoVnlkcWp5TXpFaHlwT0k2d1pVeFVCdVZTODI0QXhuUEtKQnl2VlQwcFMwbDNfdGFxLVVjd2t2M0EyQ0hGMVJCeXBKZHJqSTBfa2xpczZIZ0otal9tRmp6eGxUTkFoZ01jWjVaaEowalY2aGxpY0xINXBzczQ5Q19TcDVBQ3YyZUlBeF9jZkVKNG1jSUhJdw?oc=5",
+     "ts": "2026-12-18T22:32:16Z",
+     "summary": ""
+    }
+   ],
+   "tags": [],
+   "score": 50,
+   "level": "PROBABLE",
+   "alerted": "",
+   "status": "new"
+  },
+  {
+   "id": "801307a57db1",
+   "title": "GTA 6 Sales Hit 61.8 Million, Generating $5.4 Billion",
+   "first_seen": "2026-12-18T23:31:04Z",
+   "updated": "2026-12-18T23:31:04Z",
+   "items": [
+    {
+     "id": "801307a57db1",
+     "src": "gnews_en",
+     "src_name": "Google News EN",
+     "outlet": "wolfsgamingblog.com",
+     "group": "media",
+     "weight": 50,
+     "alert": true,
+     "title": "GTA 6 Sales Hit 61.8 Million, Generating $5.4 Billion",
+     "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPa0w3blg1UUJ0Q1BjeE1kVnBaSVYyN0ZBOUVZR1VMZndzcWlhUmVMQkx5c29WN2JZMkJieE9TQ3NIR2t5RF8tbnFDRlhOM2Z6Z19fSzBaR2lDVjVzUVFNQm52S0hzZTRSZnRZMzYybDl1dmhsaEt6bURCamVyNFpWRm83Y2o4bDg?oc=5",
+     "ts": "2026-12-18T23:20:26Z",
+     "summary": ""
+    }
+   ],
+   "tags": [
+    "цена/издания"
+   ],
+   "score": 65,
+   "level": "PROBABLE",
+   "alerted": "",
+   "status": "new",
+   "ai_fail": 1,
+   "ai_error": "ValueError: нет полей: title_ru"
+  },
+  {
    "id": "ef304c7db611",
    "title": "GTA 6′ s Rubber-Banding Problem Has Ruined Racing For Me",
    "first_seen": "2026-12-18T23:10:49Z",
@@ -70804,11 +70860,11 @@
  ],
  "meta": {
   "started": "2026-10-14T06:27:48Z",
-  "last_run": "2026-12-18T23:20:56Z",
+  "last_run": "2026-12-18T23:31:08Z",
   "last_log": [
-   "rockstar_site: 0/7",
+   "rockstar_site: 0/8",
    "gnews_en: 97/100",
-   "gnews_ru: 89/100",
+   "⚠️ gnews_ru: HTTP Error 429: Too Many Requests",
    "gamesbeat: 0/10",
    "vgc: 5/10",
    "insider_gaming: 0/10",
