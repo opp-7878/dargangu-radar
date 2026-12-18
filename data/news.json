@@ -73240,65 +73240,13 @@
    "level": "PROBABLE",
    "alerted": "late",
    "status": "new"
-  },
-  {
-   "id": "032fc8d54b82",
-   "title": "Doja Cat Presents GTA 6 Best Score and Music Award",
-   "first_seen": "2026-12-11T06:20:46Z",
-   "updated": "2026-12-11T06:20:46Z",
-   "items": [
-    {
-     "id": "032fc8d54b82",
-     "src": "gnews_en",
-     "src_name": "Google News EN",
-     "outlet": "destroy all fanboys!",
-     "group": "media",
-     "weight": 50,
-     "alert": true,
-     "title": "Doja Cat Presents GTA 6 Best Score and Music Award",
-     "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNOTY0eFg0NmFUVFhCOUM3Vm13cDg4QVVwenlIbEFSaHBvcXFXdnJLMWQ2cERWX1cwWi1vYlhkOTRMcHN3eXg2WG4xVElaYVQ4cUZISk9sMWVXN04xRG5jVmZWdGEtb3VzTERWQmNWbk14N2NSRkhnNkMzZzg1RDZpMVNBZlV3c1l1eHpsOTZTNmk4XzA?oc=5",
-     "ts": "2026-12-11T06:05:06Z",
-     "summary": ""
-    }
-   ],
-   "tags": [],
-   "score": 50,
-   "level": "PROBABLE",
-   "alerted": "",
-   "status": "new"
-  },
-  {
-   "id": "6d45113341c1",
-   "title": "Моддер вывел iOS 27, запущенную в виртуальной среде, на экран смартфона в GTA 6",
-   "first_seen": "2026-12-11T06:20:46Z",
-   "updated": "2026-12-11T06:20:46Z",
-   "items": [
-    {
-     "id": "6d45113341c1",
-     "src": "gnews_ru",
-     "src_name": "Google News RU",
-     "outlet": "Хабр",
-     "group": "media_ru",
-     "weight": 40,
-     "alert": true,
-     "title": "Моддер вывел iOS 27, запущенную в виртуальной среде, на экран смартфона в GTA 6",
-     "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9ralR1Y2MycTdob1dycXF4em81ZDNGcGlENklEWTIzRnk2aldUcUE1ZEcxWlYzV3NCN3hhR2s4M1B3NUktQmtBRGlMTzBod9IBWEFVX3lxTE13T2lhLW1xdDlBQlB4ZWNodGc2eEtNTFB3V3F0OWZBbUgxUFpKVmpvdF9uQ2NPNE43SWhDV3ppdVpUOHZJeWYzbzB2S25NX25YSzBGWndVYUs?oc=5",
-     "ts": "2026-12-11T06:13:10Z",
-     "summary": ""
-    }
-   ],
-   "tags": [],
-   "score": 40,
-   "level": "PROBABLE",
-   "alerted": "",
-   "status": "new"
   }
  ],
  "meta": {
   "started": "2026-10-14T06:27:48Z",
-  "last_run": "2026-12-18T06:10:49Z",
+  "last_run": "2026-12-18T06:20:53Z",
   "last_log": [
-   "rockstar_site: 0/13",
+   "rockstar_site: 0/15",
    "gnews_en: 96/100",
    "gnews_ru: 92/100",
    "gamesbeat: 3/10",
