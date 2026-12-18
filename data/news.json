@@ -1,6 +1,60 @@
 {
  "stories": [
   {
+   "id": "cc9b69e9058c",
+   "title": "GTA VI (GTA6) Цена, Графики, Рыночная капитализация",
+   "first_seen": "2026-12-18T05:40:49Z",
+   "updated": "2026-12-18T05:40:49Z",
+   "items": [
+    {
+     "id": "cc9b69e9058c",
+     "src": "gnews_ru",
+     "src_name": "Google News RU",
+     "outlet": "CoinMarketCap",
+     "group": "media_ru",
+     "weight": 40,
+     "alert": true,
+     "title": "GTA VI (GTA6) Цена, Графики, Рыночная капитализация",
+     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1Fa1RQamlYNkZpQWp2M2d2NlNnWGVXWlRMYzFfTW10b24tT3RXNUdSOTdDeWljUmxuRWtkXzBSSUNqZTJTM1NOWFJVVnJ6cmZMbDEyekI1QWxNXzBaNGlGYg?oc=5",
+     "ts": "2026-12-17T14:00:00Z",
+     "summary": ""
+    }
+   ],
+   "tags": [
+    "цена/издания"
+   ],
+   "score": 55,
+   "level": "PROBABLE",
+   "alerted": "late",
+   "status": "new"
+  },
+  {
+   "id": "d47bc6f85d4d",
+   "title": "Город, пляж с гоночной трассой и космодром: в GTA 6 нашли следы вырезанных локаций",
+   "first_seen": "2026-12-18T05:40:49Z",
+   "updated": "2026-12-18T05:40:49Z",
+   "items": [
+    {
+     "id": "d47bc6f85d4d",
+     "src": "gnews_ru",
+     "src_name": "Google News RU",
+     "outlet": "VGTimes",
+     "group": "media_ru",
+     "weight": 40,
+     "alert": true,
+     "title": "Город, пляж с гоночной трассой и космодром: в GTA 6 нашли следы вырезанных локаций",
+     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxObF9LeDI5c2I4akF1SEctYTdmQ0NrbXVCNGNTRFRwTzNuNHhGeVkxTTl5aFQ3X0hvLUxycFJ3MVgwUXlXd2p0LVBaQmI4VFRJaldoSkFjTWF3ekhRV2tpTThTNmZUYURld1VyVTJSRXZNcEJLNkJRRHBTNG81REk1TGNmaW1neDVKaG9wSjY5Yzk5SV9fVVdQYkxhWmc5eWx0aDJzNkxYOFdYUQ?oc=5",
+     "ts": "2026-12-18T05:32:13Z",
+     "summary": ""
+    }
+   ],
+   "tags": [],
+   "score": 40,
+   "level": "PROBABLE",
+   "alerted": "",
+   "status": "new"
+  },
+  {
    "id": "33b4cefb4901",
    "title": "'Sit Tight for the Official PC Version' — Nexus Mods Encourages Patience as GTA 6 Mod Clips Flood Social Media",
    "first_seen": "2026-12-17T08:50:54Z",
@@ -73450,11 +73504,11 @@
  ],
  "meta": {
   "started": "2026-10-14T06:27:48Z",
-  "last_run": "2026-12-18T05:31:02Z",
+  "last_run": "2026-12-18T05:40:49Z",
   "last_log": [
-   "rockstar_site: 0/13",
+   "rockstar_site: 0/14",
    "gnews_en: 96/100",
-   "gnews_ru: 93/100",
+   "gnews_ru: 95/100",
    "gamesbeat: 3/10",
    "vgc: 4/10",
    "insider_gaming: 2/10",
