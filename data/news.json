@@ -73082,77 +73082,14 @@
    "level": "PROBABLE",
    "alerted": "late",
    "status": "new"
-  },
-  {
-   "id": "e0f441e4ecdd",
-   "title": "«GTA VI» sets a new record at the Game Awards",
-   "first_seen": "2026-12-11T09:01:13Z",
-   "updated": "2026-12-11T09:01:13Z",
-   "items": [
-    {
-     "id": "e0f441e4ecdd",
-     "src": "gnews_en",
-     "src_name": "Google News EN",
-     "outlet": "OutNow",
-     "group": "media",
-     "weight": 50,
-     "alert": true,
-     "title": "«GTA VI» sets a new record at the Game Awards",
-     "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPakpQRHNZdEhvTjZMNGdMaUtCV2poMmJOZ3RXNFplWU9mV28yOF80VmRJSlVzWDBtRHowaUZYUmVCNkt4bHRkYmx0TXQzMm5NQU5jZzNFbURCOExyUHJVdHpwUXM3WE5XQ1lDV3Rya2Y4NTAzejFYSDl0ZjV2ckRSNS1Ha2dqNGc?oc=5",
-     "ts": "2026-12-11T08:35:00Z",
-     "summary": ""
-    }
-   ],
-   "tags": [],
-   "score": 50,
-   "level": "PROBABLE",
-   "alerted": "",
-   "status": "new"
-  },
-  {
-   "id": "0b530029a446",
-   "title": "Vote now to have your say in Eurogamer readers' top 50 games of 2026",
-   "first_seen": "2026-12-11T09:01:13Z",
-   "updated": "2026-12-11T09:01:13Z",
-   "items": [
-    {
-     "id": "0b530029a446",
-     "src": "eurogamer",
-     "src_name": "Eurogamer",
-     "outlet": "",
-     "group": "media",
-     "weight": 70,
-     "alert": true,
-     "title": "Vote now to have your say in Eurogamer readers' top 50 games of 2026",
-     "url": "https://www.eurogamer.net/vote-now-eurogamer-readers-top-50-games-of-2026",
-     "ts": "2026-12-11T09:00:00Z",
-     "summary": "Somehow another year has passed, and what a year in gaming it's been! A year mostly defined by GTA 6 , perhaps, whose juggernaut impact was felt well before its eventual arrival this November. But as all-consuming as GTA 6 was, there's been plenty of other good stuff too. Read more"
-    }
-   ],
-   "tags": [],
-   "score": 70,
-   "level": "PROBABLE",
-   "alerted": "yellow",
-   "status": "new",
-   "ai": {
-    "title_ru": "GTA 6 — игра года по версии читателей Eurogamer",
-    "summary": "По данным Eurogamer, читатели выбрали GTA 6 игрой 2026 года в их топ-50. Издание отмечает, что влияние игры ощущалось ещё до релиза в ноябре.",
-    "idea": "Короткий ролик-реакция на победу GTA 6 в топе Eurogamer: почему игра стала игрой года ещё до выхода. Зрителю важно увидеть признание сообщества и итог года.",
-    "hook": "GTA 6 признали игрой года читатели Eurogamer — ещё до релиза.",
-    "stars": 3,
-    "scale": 5,
-    "model": "GigaChat-3-Ultra",
-    "at": "2026-12-11T09:01:17Z"
-   },
-   "msg_id": 3385
   }
  ],
  "meta": {
   "started": "2026-10-14T06:27:48Z",
-  "last_run": "2026-12-18T08:51:12Z",
+  "last_run": "2026-12-18T09:01:21Z",
   "last_log": [
-   "rockstar_site: 0/13",
-   "gnews_en: 96/100",
+   "rockstar_site: 0/11",
+   "⚠️ gnews_en: HTTP Error 429: Too Many Requests",
    "⚠️ gnews_ru: HTTP Error 429: Too Many Requests",
    "gamesbeat: 3/10",
    "vgc: 4/10",
