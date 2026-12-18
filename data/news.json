@@ -73029,67 +73029,15 @@
    "level": "PROBABLE",
    "alerted": "",
    "status": "new"
-  },
-  {
-   "id": "de4432c9f53f",
-   "title": "GTA VI Wins Game of the Year After Record Launch, Days After Iraq Ban",
-   "first_seen": "2026-12-11T11:01:17Z",
-   "updated": "2026-12-11T11:01:17Z",
-   "items": [
-    {
-     "id": "de4432c9f53f",
-     "src": "gnews_en",
-     "src_name": "Google News EN",
-     "outlet": "Kurdistan24",
-     "group": "media",
-     "weight": 50,
-     "alert": true,
-     "title": "GTA VI Wins Game of the Year After Record Launch, Days After Iraq Ban",
-     "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPWHNlX1dUUk1kWmc0c3JjTkFPdFJleEJjQ2F5dkNvTklPZjdkTnZiZkZNX0ttNmVvX25lZ01wYUN2U2NIMk50X0hCUWY2R1ZQeXZuenpYS2YzaU5HdHQxYXBvVXpoeHdDYWQ2clBrclpxMzVEdXVXWjRpMnIxLUVUa2wteDBuOU5xbU9CSDNKb2Fub2JJQkxhTktRMUFHUEZPUXJaVTI2V0g4NDdtMzN4WXZn?oc=5",
-     "ts": "2026-12-11T10:55:00Z",
-     "summary": ""
-    }
-   ],
-   "tags": [],
-   "score": 50,
-   "level": "PROBABLE",
-   "alerted": "",
-   "status": "new"
-  },
-  {
-   "id": "63123acf8f30",
-   "title": "Listen to Justice’s Star-Studded ‘Grand Theft Auto VI’ Score",
-   "first_seen": "2026-12-11T11:01:17Z",
-   "updated": "2026-12-11T11:01:17Z",
-   "items": [
-    {
-     "id": "63123acf8f30",
-     "src": "gnews_en",
-     "src_name": "Google News EN",
-     "outlet": "EDM.com",
-     "group": "media",
-     "weight": 50,
-     "alert": true,
-     "title": "Listen to Justice’s Star-Studded ‘Grand Theft Auto VI’ Score",
-     "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9SazFMS3NYVVU3UHdUc2ZURmxxYUJka1laSzFYZGE5cjh0NEJRSl9sN2JLTmwwT0dpU1RuX1cwX0lrbEhKRjNNMXBpVzNPVkl4YkZleGtQSTZvS2ZIdHpfcmh5ZWJqZjJacE5CN0dZOWN2YS1ra1A3VG9fLURacGs?oc=5",
-     "ts": "2026-12-11T10:59:18Z",
-     "summary": ""
-    }
-   ],
-   "tags": [],
-   "score": 50,
-   "level": "PROBABLE",
-   "alerted": "",
-   "status": "new"
   }
  ],
  "meta": {
   "started": "2026-10-14T06:27:48Z",
-  "last_run": "2026-12-18T10:51:00Z",
+  "last_run": "2026-12-18T11:01:20Z",
   "last_log": [
-   "rockstar_site: 0/12",
-   "gnews_en: 96/100",
-   "gnews_ru: 86/100",
+   "⚠️ rockstar_site: HTTP Error 429: Too Many Requests",
+   "⚠️ gnews_en: HTTP Error 429: Too Many Requests",
+   "gnews_ru: 85/100",
    "gamesbeat: 3/10",
    "vgc: 3/10",
    "insider_gaming: 1/10",
@@ -73100,7 +73048,7 @@
    "gtaboom: 29/30",
    "⚠️ reddit: HTTP Error 404: Not Found",
    "tg_gtavistar: 4/19",
-   "tg_gta6deluxe: 7/13",
+   "tg_gta6deluxe: 6/13",
    "tg_gta6_m: 1/2",
    "tg_gta6newsdaily: 0/17"
   ],
