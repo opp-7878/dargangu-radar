@@ -1,6 +1,32 @@
 {
  "stories": [
   {
+   "id": "c50d09b36e07",
+   "title": "Тест из сети показал 60 FPS на Ryzen 7 5800X3D и 12 FPS на Ryzen 5 5500 в GTA 6",
+   "first_seen": "2026-12-19T05:31:04Z",
+   "updated": "2026-12-19T05:31:04Z",
+   "items": [
+    {
+     "id": "c50d09b36e07",
+     "src": "gnews_ru",
+     "src_name": "Google News RU",
+     "outlet": "GameGPU",
+     "group": "media_ru",
+     "weight": 40,
+     "alert": true,
+     "title": "Тест из сети показал 60 FPS на Ryzen 7 5800X3D и 12 FPS на Ryzen 5 5500 в GTA 6",
+     "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOcU91cExpYWNRLVQ3T0trOFhoVEFQM2FpdV9yYWZWcG1vYmprMHVaQU41d3Nlb2RtS2oxQUxxaFR2d3MxVGxEcTNrdXlhMkNpUWg2cjlqcnQ2WmwyYl82X0l4NTJnc0hKenc4MzZ4U2ZuQUFaV0ktcWF2UXdaNjAwRHItWHpWRmhQNVBuRVpLQ2NNNkx4Z1hzUW0ybl82VkRoanBOZDQzaC1jY1BTZ3c?oc=5",
+     "ts": "2026-12-19T05:27:58Z",
+     "summary": ""
+    }
+   ],
+   "tags": [],
+   "score": 40,
+   "level": "PROBABLE",
+   "alerted": "",
+   "status": "new"
+  },
+  {
    "id": "1b571906f9b9",
    "title": "Black Friday and GTA VI boost retail sales ahead of Christmas",
    "first_seen": "2026-12-18T08:11:13Z",
@@ -69867,11 +69893,11 @@
  ],
  "meta": {
   "started": "2026-10-14T06:27:48Z",
-  "last_run": "2026-12-19T05:20:57Z",
+  "last_run": "2026-12-19T05:31:04Z",
   "last_log": [
    "rockstar_site: 0/7",
    "gnews_en: 97/100",
-   "gnews_ru: 91/100",
+   "gnews_ru: 92/100",
    "gamesbeat: 0/10",
    "vgc: 5/10",
    "insider_gaming: 0/10",
