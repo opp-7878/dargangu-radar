@@ -1,6 +1,43 @@
 {
  "stories": [
   {
+   "id": "4615a1ecd3b2",
+   "title": "Nova Auto Junkyard Walkthrough - GTA 6 Guide",
+   "first_seen": "2026-12-19T06:41:02Z",
+   "updated": "2026-12-19T06:41:02Z",
+   "items": [
+    {
+     "id": "4615a1ecd3b2",
+     "src": "gnews_en",
+     "src_name": "Google News EN",
+     "outlet": "IGN",
+     "group": "media",
+     "weight": 70,
+     "alert": true,
+     "title": "Nova Auto Junkyard Walkthrough - GTA 6 Guide",
+     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5ITGR5aUxZMVNveU9fRWljdEZZUHRTWHZ2ZmpKWWQyd3FYQ1BHalVkRHhMQWw0bXdFS0tCX0ViUHh0REs3Umw1Mmd5OTVnVDF0ZWxET19YWVFMOGEtZFpz?oc=5",
+     "ts": "2026-12-19T05:41:00Z",
+     "summary": ""
+    }
+   ],
+   "tags": [],
+   "score": 70,
+   "level": "PROBABLE",
+   "alerted": "yellow",
+   "status": "new",
+   "ai": {
+    "title_ru": "🗑️ Свалка Nova Auto: что нашли в GTA 6",
+    "summary": "IGN опубликовали видео с проходом по свалке Nova Auto в GTA 6. В ролике показали локацию, детали окружения и возможные активности.",
+    "idea": "Короткая экскурсия по свалке Nova Auto с акцентом на детали и интерактив — зрителям интересно, что можно сделать на локации.",
+    "hook": "Свалка Nova Auto в GTA 6 — что тут можно найти и сделать?",
+    "stars": 3,
+    "scale": 5,
+    "model": "GigaChat-3-Ultra",
+    "at": "2026-12-19T06:41:05Z"
+   },
+   "msg_id": 3810
+  },
+  {
    "id": "56595d9cb94c",
    "title": "Целый мультсериал, наркотики и интимные сцены: датамайнер перечислил, что вырезали из японской и австралийской версии GTA 6",
    "first_seen": "2026-12-19T06:31:04Z",
@@ -69758,52 +69795,13 @@
    "level": "PROBABLE",
    "alerted": "late",
    "status": "new"
-  },
-  {
-   "id": "5fcfcfdf3c52",
-   "title": "GTA VI players have a new way to skip an expensive Xbox purchase",
-   "first_seen": "2026-12-11T20:01:11Z",
-   "updated": "2026-12-12T06:40:48Z",
-   "items": [
-    {
-     "id": "5fcfcfdf3c52",
-     "src": "gnews_en",
-     "src_name": "Google News EN",
-     "outlet": "TheStreet",
-     "group": "media",
-     "weight": 50,
-     "alert": true,
-     "title": "GTA VI players have a new way to skip an expensive Xbox purchase",
-     "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1pcXNINks4SjdYR0FiQ3VyR3NqWUFlQ3BEWVJLbnIzNHdLZ2xFLTVPVW56UDN0NzRWMHRTcEFRVjZpQkVRYmJIdE1NSlN1QU01aWtzQnVzR29zQV9WNjZBSExsMDZPOExJWjNNNXBtazkzR3d2czFqeA?oc=5",
-     "ts": "2026-12-11T14:47:00Z",
-     "summary": ""
-    },
-    {
-     "id": "db83bf1b6be1",
-     "src": "gnews_en",
-     "src_name": "Google News EN",
-     "outlet": "Yahoo Finance Australia",
-     "group": "media",
-     "weight": 50,
-     "alert": true,
-     "title": "GTA VI players have a new way to skip an expensive Xbox purchase",
-     "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE11eVlvT2FTR1NvVVllYzhFRGNKeF8xTWZ4VGxqZ3ItRU9JcmczZHI0Q2p3cGVTX0lzRlZkV1JHY3lLaEdNSjFVdTZYTzloNmFrUF9nRXFYTjN5a0FzOGFOUnFXRzRIdFRnVXgydGtxTl9GNDVhTGZ2QUlHUmI?oc=5",
-     "ts": "2026-12-11T17:47:00Z",
-     "summary": ""
-    }
-   ],
-   "tags": [],
-   "score": 58,
-   "level": "PROBABLE",
-   "alerted": "late",
-   "status": "new"
   }
  ],
  "meta": {
   "started": "2026-10-14T06:27:48Z",
-  "last_run": "2026-12-19T06:31:04Z",
+  "last_run": "2026-12-19T06:41:05Z",
   "last_log": [
-   "rockstar_site: 0/11",
+   "rockstar_site: 0/7",
    "gnews_en: 97/100",
    "gnews_ru: 93/100",
    "gamesbeat: 0/10",
