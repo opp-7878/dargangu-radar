@@ -1,6 +1,32 @@
 {
  "stories": [
   {
+   "id": "e979539ef67f",
+   "title": "Стали известны возможные локации будущих DLC для GTA 6",
+   "first_seen": "2026-12-19T07:20:53Z",
+   "updated": "2026-12-19T07:20:53Z",
+   "items": [
+    {
+     "id": "e979539ef67f",
+     "src": "gnews_ru",
+     "src_name": "Google News RU",
+     "outlet": "EGW.News",
+     "group": "media_ru",
+     "weight": 40,
+     "alert": true,
+     "title": "Стали известны возможные локации будущих DLC для GTA 6",
+     "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQdVdJSmxYNUJxc2VNdjdScHdTLUNtVjdaUWFwTFd3T21jT1B4ZUNGMUs0c01MVkhlN2pBQkpTVkZoOUNCMUhLT2pwSFhsNF96SnU2RGkwbGxwRm9GalNlNmJwT3dfY0dLSGRqLW1sWkpfa2YwZk9RYlM0aDk1c2c1QnZSOFhaOERqcUxCQkNwUFRNNUhDQUI1aFBLWEl5NzZf?oc=5",
+     "ts": "2026-12-19T07:07:51Z",
+     "summary": ""
+    }
+   ],
+   "tags": [],
+   "score": 40,
+   "level": "PROBABLE",
+   "alerted": "",
+   "status": "new"
+  },
+  {
    "id": "e7f750265ba2",
    "title": "Игра уровня GTA VI за четыре месяца? В Epic Games рассказали, как ИИ изменит разработку игр",
    "first_seen": "2026-12-19T07:10:55Z",
@@ -69700,37 +69726,11 @@
    "level": "PROBABLE",
    "alerted": "",
    "status": "new"
-  },
-  {
-   "id": "05c7e87902b6",
-   "title": "GTA VI теперь запускается на смарт-телевизорах Samsung",
-   "first_seen": "2026-12-12T07:20:47Z",
-   "updated": "2026-12-12T07:20:47Z",
-   "items": [
-    {
-     "id": "05c7e87902b6",
-     "src": "gnews_ru",
-     "src_name": "Google News RU",
-     "outlet": "KV.by",
-     "group": "media_ru",
-     "weight": 40,
-     "alert": true,
-     "title": "GTA VI теперь запускается на смарт-телевизорах Samsung",
-     "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPQ3ZpdWF2b1A2bk9fbXdFVUNpVXBCZTgybS1IS1BpUFJWTVJKQjlVanVoUF9DNUZvSy1xeFhoYzJ5d3BiMmFSUzB5YlprV1lvRTlta3FselhhUUlIZlNqNDVnWDVCNkU4Slh4VjRpaWJmVEdHQnQ5d1pudVhLMGhVNjJxVF9TVUVSbERZeldn?oc=5",
-     "ts": "2026-12-11T08:35:01Z",
-     "summary": ""
-    }
-   ],
-   "tags": [],
-   "score": 40,
-   "level": "PROBABLE",
-   "alerted": "",
-   "status": "new"
   }
  ],
  "meta": {
   "started": "2026-10-14T06:27:48Z",
-  "last_run": "2026-12-19T07:10:55Z",
+  "last_run": "2026-12-19T07:20:53Z",
   "last_log": [
    "rockstar_site: 0/7",
    "gnews_en: 97/100",
@@ -69743,7 +69743,7 @@
    "dexerto_gta: 3/50",
    "rockstarintel: 4/10",
    "gtaboom: 27/30",
-   "⚠️ reddit: HTTP Error 429: Too Many Requests",
+   "⚠️ reddit: HTTP Error 404: Not Found",
    "tg_gtavistar: 3/19",
    "tg_gta6deluxe: 8/14",
    "tg_gta6_m: 1/3",
