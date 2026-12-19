@@ -68802,53 +68802,14 @@
    "level": "PROBABLE",
    "alerted": "",
    "status": "new"
-  },
-  {
-   "id": "efbf9749b328",
-   "title": "Гайд по миссии «Ликвидация “кошачьей мяты”» в Салтоне в ГТА 6. Где найти нарколаборатории в Салтоне в GTA 6",
-   "first_seen": "2026-12-11T21:30:58Z",
-   "updated": "2026-12-12T11:31:00Z",
-   "items": [
-    {
-     "id": "efbf9749b328",
-     "src": "gnews_ru",
-     "src_name": "Google News RU",
-     "outlet": "Escorenews.com",
-     "group": "media_ru",
-     "weight": 40,
-     "alert": true,
-     "title": "Гайд по миссии «Ликвидация “кошачьей мяты”» в Салтоне в ГТА 6. Где найти нарколаборатории в Салтоне в GTA 6",
-     "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNSE9oelV3N1gwZzR0dHQwSVdmazktc3ZZMVhkbHQ2S3F2enR5SUt5TVQ0NWVRYWU4cUpYUzFFU0dDQUxGcmtiVXAzQ1k5U1o2RmR3bXBMMnR5R0JhSnRnZ1ZIb0NnYWNpRWN6LTdwVy12elczcTFkc095SnZnLW9iTDBPN0FQQi0zSUpMcXRBbXlzQVI5NWlCeC02eXFxSHAycm90YXJxYzY2Z204bkdoOTlKUVJfNTVUMHZWOTZ1WXYxWUFwRGt0TkpxTWpqSi04b29BOG04bEhTaURiMEpB?oc=5",
-     "ts": "2026-12-11T21:18:00Z",
-     "summary": ""
-    },
-    {
-     "id": "97c09b995b7f",
-     "src": "gnews_ru",
-     "src_name": "Google News RU",
-     "outlet": "Escorenews.com",
-     "group": "media_ru",
-     "weight": 40,
-     "alert": true,
-     "title": "Гайд по миссии «Ликвидация “кошачьей мяты”» в Салтоне в ГТА 6. Где найти нарколаборатории в Салтоне в GTA 6",
-     "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxONlhzdlk5SW9Fb1o5bHhXUGJHbGJSSkE4SURLTG5qTUpkVHpaM3FJY096R2JDSXBiWWtyR29GVjBxR2RZVnhDajdBNHQ4Sm1sb1hZU3BLc0g5WUxvR2lYc2MzVE44TlNXNm5lUnpVbUplWXI0ZjAwR0ZpNlFqblJEMkw4Um9OOG1aWHROUDhTekZ5S3dULUw2RHc4UEZ3TEJjVFJPUGg4YXlKdXNFT2JIaDJ3c1dMUFVNZVJNYW5vbU5nV09LR3d5dy1yS0VlUFJfajQwMEpyRGF5c28?oc=5",
-     "ts": "2026-12-11T21:18:00Z",
-     "summary": ""
-    }
-   ],
-   "tags": [],
-   "score": 40,
-   "level": "PROBABLE",
-   "alerted": "",
-   "status": "new"
   }
  ],
  "meta": {
   "started": "2026-10-14T06:27:48Z",
-  "last_run": "2026-12-19T11:20:55Z",
+  "last_run": "2026-12-19T11:31:05Z",
   "last_log": [
-   "rockstar_site: 0/9",
-   "gnews_en: 97/100",
+   "rockstar_site: 0/8",
+   "⚠️ gnews_en: HTTP Error 429: Too Many Requests",
    "gnews_ru: 81/100",
    "gamesbeat: 0/10",
    "vgc: 5/10",
