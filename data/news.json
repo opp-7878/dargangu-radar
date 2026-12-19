@@ -1,6 +1,32 @@
 {
  "stories": [
   {
+   "id": "bc9af3b1c8ee",
+   "title": "GTA 6: The Leviathan — All 6 Sea Monster Carcasses & The Secret Roar",
+   "first_seen": "2026-12-19T22:40:53Z",
+   "updated": "2026-12-19T22:40:53Z",
+   "items": [
+    {
+     "id": "bc9af3b1c8ee",
+     "src": "gnews_en",
+     "src_name": "Google News EN",
+     "outlet": "YouTube",
+     "group": "media",
+     "weight": 50,
+     "alert": true,
+     "title": "GTA 6: The Leviathan — All 6 Sea Monster Carcasses & The Secret Roar",
+     "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE9FOWc0RDd6Q3NEWW9ReHFOMTRZQm5tanFCRDB2WHlLbXVOY3VXVlVwTVlyYktYVTZhTmlnV0NEZU5mUQ?oc=5",
+     "ts": "2026-12-19T20:30:38Z",
+     "summary": ""
+    }
+   ],
+   "tags": [],
+   "score": 50,
+   "level": "PROBABLE",
+   "alerted": "",
+   "status": "new"
+  },
+  {
    "id": "0c12e69d7a3b",
    "title": "Justice Scores Career-Best Australian Chart Position With Grand Theft Auto VI",
    "first_seen": "2026-12-19T15:31:08Z",
@@ -67901,41 +67927,15 @@
    "level": "PROBABLE",
    "alerted": "",
    "status": "new"
-  },
-  {
-   "id": "ae3f91e3ff39",
-   "title": "‘Eliza???? Wouldn’t It Be Mary Linton??’: Is GTA 6 Set in Red Dead’s Afterlife?",
-   "first_seen": "2026-12-12T22:40:44Z",
-   "updated": "2026-12-12T22:40:44Z",
-   "items": [
-    {
-     "id": "ae3f91e3ff39",
-     "src": "gnews_en",
-     "src_name": "Google News EN",
-     "outlet": "www.mcgoo.com.au",
-     "group": "media",
-     "weight": 50,
-     "alert": true,
-     "title": "‘Eliza???? Wouldn’t It Be Mary Linton??’: Is GTA 6 Set in Red Dead’s Afterlife?",
-     "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOOEFfMDFMT2YxelhFSVVVSFhtWHdiQ0dQRmd2UURPRFFRSHZYRFh3Y0czQTJQa0U5aEM4eUk2MU8tcGtwZHlLNGhiRm1uLVFnVmxCTWhBQ3lKVzJlcVNtMnJvZFFXcHdDNXBSRW5JcnZ5emdscEgzTHpRMVByZHhkX0tkWDdUQjhrWF9FQ1dpYlo3Z243Wk1ESw?oc=5",
-     "ts": "2026-12-12T22:35:11Z",
-     "summary": ""
-    }
-   ],
-   "tags": [],
-   "score": 50,
-   "level": "PROBABLE",
-   "alerted": "",
-   "status": "new"
   }
  ],
  "meta": {
   "started": "2026-10-14T06:27:48Z",
-  "last_run": "2026-12-19T22:31:05Z",
+  "last_run": "2026-12-19T22:40:53Z",
   "last_log": [
    "rockstar_site: 0/8",
    "gnews_en: 97/100",
-   "⚠️ gnews_ru: HTTP Error 429: Too Many Requests",
+   "gnews_ru: 67/100",
    "gamesbeat: 0/10",
    "vgc: 5/10",
    "insider_gaming: 0/10",
