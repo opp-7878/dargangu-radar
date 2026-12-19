@@ -70908,67 +70908,15 @@
    "level": "PROBABLE",
    "alerted": "",
    "status": "new"
-  },
-  {
-   "id": "05730dc34969",
-   "title": "Michael McDonald talks ‘Grand Theft Auto VI,’ yacht rock and the future of music | AP interview",
-   "first_seen": "2026-12-12T00:01:09Z",
-   "updated": "2026-12-12T00:01:09Z",
-   "items": [
-    {
-     "id": "05730dc34969",
-     "src": "gnews_en",
-     "src_name": "Google News EN",
-     "outlet": "AP News",
-     "group": "media",
-     "weight": 50,
-     "alert": true,
-     "title": "Michael McDonald talks ‘Grand Theft Auto VI,’ yacht rock and the future of music | AP interview",
-     "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOTU1XZFhNVTRLdjRPN0c3bUZCbzBMTDA4SW9HSEJTQ1pMaGpOV2N5ZjMwYzRuZ2w4UUM1ZmI4NmJkV3hpYXEyZ1pzQjdhSHl2NDVvMU9DaVRTNnNvZTFqM25RZGhseXpnamF1QkxFUHA1blEwU05fdHQ0U00yRkJmcFhsLS0xZGhhQlk2bU1taHMtX3JVLXZjNFZIZmZWejlNM240U2NCRDM4djBaNTVJV1VSVk5hdFVmM1FRc2NGc3ZsXy01UGVCNHVyRU5feTFLVTRTTGFnSzBhaWlQOEw1ek93?oc=5",
-     "ts": "2026-12-11T23:41:00Z",
-     "summary": ""
-    }
-   ],
-   "tags": [],
-   "score": 50,
-   "level": "PROBABLE",
-   "alerted": "",
-   "status": "new"
-  },
-  {
-   "id": "406803ee3472",
-   "title": "Michael McDonald on how his son inspired his ‘Grand Theft Auto VI’ song",
-   "first_seen": "2026-12-12T00:01:09Z",
-   "updated": "2026-12-12T00:01:09Z",
-   "items": [
-    {
-     "id": "406803ee3472",
-     "src": "gnews_en",
-     "src_name": "Google News EN",
-     "outlet": "AP News",
-     "group": "media",
-     "weight": 50,
-     "alert": true,
-     "title": "Michael McDonald on how his son inspired his ‘Grand Theft Auto VI’ song",
-     "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOWVViWkxmSVRERFRzcjFHVzFvSW16cmR4Ny1oYXZsQi14RVhvWEJ1RUVPTVUzZ2J6Y0RPVHM2WW5yN1FOcUY2SG1Db1poNmtkODJUeEhXckxTaG1UT0VYQjBscG40Qm05UUh4T0llRjZtcTM2d1NjcmdSOEIzQTJ1SlNlTUZFZllzUGFGRTBKRFprOTEwenhhYW5WTTFiR1ZOdFRRejd1SDBOOEYwOGdZTHVza1dGc1dZTzlJazk3YlpCUV8tY3c?oc=5",
-     "ts": "2026-12-11T23:53:00Z",
-     "summary": ""
-    }
-   ],
-   "tags": [],
-   "score": 50,
-   "level": "PROBABLE",
-   "alerted": "",
-   "status": "new"
   }
  ],
  "meta": {
   "started": "2026-10-14T06:27:48Z",
-  "last_run": "2026-12-18T23:50:50Z",
+  "last_run": "2026-12-19T00:01:28Z",
   "last_log": [
-   "rockstar_site: 0/7",
-   "gnews_en: 96/100",
-   "gnews_ru: 89/100",
+   "⚠️ rockstar_site: HTTP Error 429: Too Many Requests",
+   "⚠️ gnews_en: HTTP Error 429: Too Many Requests",
+   "gnews_ru: 90/100",
    "gamesbeat: 0/10",
    "vgc: 5/10",
    "insider_gaming: 0/10",
