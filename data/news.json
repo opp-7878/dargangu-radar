@@ -69533,41 +69533,15 @@
    "level": "PROBABLE",
    "alerted": "",
    "status": "new"
-  },
-  {
-   "id": "bbcdad177e1b",
-   "title": "GTA 6 Sets Record as Most Decorated Title in The Game Awards History With 10 Total Wins",
-   "first_seen": "2026-12-12T08:20:49Z",
-   "updated": "2026-12-12T08:20:49Z",
-   "items": [
-    {
-     "id": "bbcdad177e1b",
-     "src": "gnews_en",
-     "src_name": "Google News EN",
-     "outlet": "Yahoo Tech",
-     "group": "media",
-     "weight": 50,
-     "alert": true,
-     "title": "GTA 6 Sets Record as Most Decorated Title in The Game Awards History With 10 Total Wins",
-     "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNRnFTMlFDSlpIcGpublBONjVWYlJrR3lMRmFtOGtIZVRIb29aR01GYWpLZ1o1YmdvTEpIVUVhaWVqYjVOVHRGSTZmS1BvV3RwTzY5UGVkdGQ3d19pamEzSGhjSk5JM1dYaF8xYldwa3dfUWVnbXdWWXR2ZkFGQWQ2dUFn?oc=5",
-     "ts": "2026-12-12T05:03:00Z",
-     "summary": ""
-    }
-   ],
-   "tags": [],
-   "score": 50,
-   "level": "PROBABLE",
-   "alerted": "",
-   "status": "new"
   }
  ],
  "meta": {
   "started": "2026-10-14T06:27:48Z",
-  "last_run": "2026-12-19T08:10:55Z",
+  "last_run": "2026-12-19T08:21:26Z",
   "last_log": [
-   "rockstar_site: 0/11",
-   "gnews_en: 96/100",
-   "gnews_ru: 89/100",
+   "⚠️ rockstar_site: HTTP Error 503: Service Unavailable",
+   "⚠️ gnews_en: HTTP Error 503: Service Unavailable",
+   "⚠️ gnews_ru: HTTP Error 503: Service Unavailable",
    "gamesbeat: 0/10",
    "vgc: 5/10",
    "insider_gaming: 0/10",
