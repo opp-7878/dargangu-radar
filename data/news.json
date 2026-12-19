@@ -1,6 +1,85 @@
 {
  "stories": [
   {
+   "id": "8b0f67f7bf43",
+   "title": "Take-Two’s Forecast Implies “Something Like 34 Million Copies” of GTA 6, Nicole Lapin Says. Is the Guide Too Conservative?",
+   "first_seen": "2026-12-18T20:40:52Z",
+   "updated": "2026-12-19T06:10:52Z",
+   "items": [
+    {
+     "id": "8b0f67f7bf43",
+     "src": "gnews_en",
+     "src_name": "Google News EN",
+     "outlet": "Yahoo Finance",
+     "group": "media",
+     "weight": 50,
+     "alert": true,
+     "title": "Take-Two’s Forecast Implies “Something Like 34 Million Copies” of GTA 6, Nicole Lapin Says. Is the Guide Too Conservative?",
+     "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPTUw5b0o0SGJUcV9rRnVPZTdLajVGdXJYN0Vkc1gwcTQ0M29GcWRsUXJuVkphaVZGT0dyd0N5aWV3OWZ5dG4wNDMwNWtCdS1xczlLYmZNTlRmSnpwdUhhTTZFc1hGM0pSazBXTWNQa202OFp4UzlVWlFVOFE3U3NfYmVtZFBtdmhJWmREUV9WQy1XejNaZVZPTzhNMU96THc?oc=5",
+     "ts": "2026-12-18T19:08:45Z",
+     "summary": ""
+    },
+    {
+     "id": "410fef19919c",
+     "src": "gnews_en",
+     "src_name": "Google News EN",
+     "outlet": "Notebookcheck",
+     "group": "media",
+     "weight": 50,
+     "alert": true,
+     "title": "GTA 6 PC port devs receive cease-and-desist, as Take-Two escalates legal demands",
+     "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOcjNZMFFLRVJmTjN3NmhkMlNzNEpuSmViRHRZbG11RnY3NGJGbVJ1LWlpS2Z6YmhyRHc4RFZWdEc3MmVTMmZhSFBzWHBITWp4YzdIWDFFTFV5NEVoUFVBTHRQcDlJZmNlVnAxY2RNVWdaZUhkOENud1RyUnV1VEhEaGQ5MVVraHhUc3dfVExhYjdvZ0VHSEE2WjFfSEZuMmZ4UVJfbzFJTjI2T19SZk1TSGRSX01ORE5rN25OaVN0SnFMQQ?oc=5",
+     "ts": "2026-12-19T06:03:00Z",
+     "summary": ""
+    }
+   ],
+   "tags": [
+    "Take-Two",
+    "ПК"
+   ],
+   "score": 73,
+   "level": "PROBABLE",
+   "alerted": "yellow",
+   "status": "new",
+   "ai": {
+    "title_ru": "34 млн копий GTA 6: Take-Two заложила это в прогноз",
+    "summary": "По данным Yahoo Finance, прогноз Take-Two подразумевает продажи GTA 6 на уровне около 34 млн копий. Журналистка Николь Лапин отмечает, что это может говорить о консервативном гайде компании.",
+    "idea": "Короткий разбор цифр: что значит 34 млн копий для GTA 6 и почему Take-Two может занижать ожидания. Зрителю интересно, сколько заработает игра и «потолок» продаж.",
+    "hook": "34 миллиона копий GTA 6 — заложено в прогноз Take-Two. Что это значит?",
+    "stars": 4,
+    "scale": 5,
+    "model": "GigaChat-3-Ultra",
+    "at": "2026-12-18T20:40:56Z"
+   },
+   "msg_id": 3794
+  },
+  {
+   "id": "b2efd9a37338",
+   "title": "Jason SMOKES FROM A CANNON'S BARREL in GTA 6",
+   "first_seen": "2026-12-19T06:10:52Z",
+   "updated": "2026-12-19T06:10:52Z",
+   "items": [
+    {
+     "id": "b2efd9a37338",
+     "src": "gnews_en",
+     "src_name": "Google News EN",
+     "outlet": "YouTube",
+     "group": "media",
+     "weight": 50,
+     "alert": true,
+     "title": "Jason SMOKES FROM A CANNON'S BARREL in GTA 6",
+     "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTFBpc2ZPXzZHRmpVUGQ5clBjR0xyN05QZjJZNDNER2s4WmZIeVBXWlhjYTFtM0Fjd25udFl6Skt4TTZKQQ?oc=5",
+     "ts": "2026-12-18T21:55:41Z",
+     "summary": ""
+    }
+   ],
+   "tags": [],
+   "score": 50,
+   "level": "PROBABLE",
+   "alerted": "",
+   "status": "new"
+  },
+  {
    "id": "efadc080499b",
    "title": "Неофициальную сборку GTA 6 протестировали на ПК с объёмом ОЗУ от 8 до 32 ГБ",
    "first_seen": "2026-12-18T13:40:55Z",
@@ -2559,45 +2638,6 @@
    "level": "PROBABLE",
    "alerted": "",
    "status": "new"
-  },
-  {
-   "id": "8b0f67f7bf43",
-   "title": "Take-Two’s Forecast Implies “Something Like 34 Million Copies” of GTA 6, Nicole Lapin Says. Is the Guide Too Conservative?",
-   "first_seen": "2026-12-18T20:40:52Z",
-   "updated": "2026-12-18T20:40:52Z",
-   "items": [
-    {
-     "id": "8b0f67f7bf43",
-     "src": "gnews_en",
-     "src_name": "Google News EN",
-     "outlet": "Yahoo Finance",
-     "group": "media",
-     "weight": 50,
-     "alert": true,
-     "title": "Take-Two’s Forecast Implies “Something Like 34 Million Copies” of GTA 6, Nicole Lapin Says. Is the Guide Too Conservative?",
-     "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPTUw5b0o0SGJUcV9rRnVPZTdLajVGdXJYN0Vkc1gwcTQ0M29GcWRsUXJuVkphaVZGT0dyd0N5aWV3OWZ5dG4wNDMwNWtCdS1xczlLYmZNTlRmSnpwdUhhTTZFc1hGM0pSazBXTWNQa202OFp4UzlVWlFVOFE3U3NfYmVtZFBtdmhJWmREUV9WQy1XejNaZVZPTzhNMU96THc?oc=5",
-     "ts": "2026-12-18T19:08:45Z",
-     "summary": ""
-    }
-   ],
-   "tags": [
-    "Take-Two"
-   ],
-   "score": 65,
-   "level": "PROBABLE",
-   "alerted": "yellow",
-   "status": "new",
-   "ai": {
-    "title_ru": "34 млн копий GTA 6: Take-Two заложила это в прогноз",
-    "summary": "По данным Yahoo Finance, прогноз Take-Two подразумевает продажи GTA 6 на уровне около 34 млн копий. Журналистка Николь Лапин отмечает, что это может говорить о консервативном гайде компании.",
-    "idea": "Короткий разбор цифр: что значит 34 млн копий для GTA 6 и почему Take-Two может занижать ожидания. Зрителю интересно, сколько заработает игра и «потолок» продаж.",
-    "hook": "34 миллиона копий GTA 6 — заложено в прогноз Take-Two. Что это значит?",
-    "stars": 4,
-    "scale": 5,
-    "model": "GigaChat-3-Ultra",
-    "at": "2026-12-18T20:40:56Z"
-   },
-   "msg_id": 3794
   },
   {
    "id": "b0f9f5a0ac8e",
@@ -69798,79 +69838,14 @@
    "level": "PROBABLE",
    "alerted": "",
    "status": "new"
-  },
-  {
-   "id": "d8b2efa4f717",
-   "title": "GTA 6 установила исторический рекорд премии Game Awards: сколько наград завоевала игра",
-   "first_seen": "2026-12-11T12:31:01Z",
-   "updated": "2026-12-12T06:10:45Z",
-   "items": [
-    {
-     "id": "d8b2efa4f717",
-     "src": "gnews_ru",
-     "src_name": "Google News RU",
-     "outlet": "УНИАН",
-     "group": "media_ru",
-     "weight": 40,
-     "alert": true,
-     "title": "GTA 6 установила исторический рекорд премии Game Awards: сколько наград завоевала игра",
-     "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOYTJpWENSWi1tR2JjWlhxXzRldzVDQzVSN3VEdklGOHY2N0E5Um1mX1l2M1VMS0ZRZldjRE1Uc3hUU1I1VGVLb0c1UlBQM1hhYzdmYUszbU1yTE5VVW5JOVdKZkZQUjFGUzJrd0RrLXR5alF4R291YzdWMXN1TVJXVkpmdS1jQkF5ek8wa2JhWEVIUE5hbUdqM2s3S0tCRExhTzlHbGdFdW55RDl5NDJtb2d30gG3AUFVX3lxTE8zbkZ4V2xQSmdJUmVmbjB2cUdqX1NuMW56dnhWb19YQm5CZjYwVFNDRFkwQl9uMFhBZXZlYUNyTFVyejlyRjR5UWR0ZzUySVd0bWcxWnVJOFh5WndMRWIyVHpzMWtvaVAxZ19PS2Q2NUxYc29mSnpEOGgwN2hPNzUxbW5GYUkzMjlvYkJpUDhPZnlOdEVGZmZXaWVXM0s2SFF0Z3ZMN2xXYW5wekJIQklFSFJkMGF6SQ?oc=5",
-     "ts": "2026-12-11T12:18:00Z",
-     "summary": ""
-    },
-    {
-     "id": "3b6847752c47",
-     "src": "gnews_ru",
-     "src_name": "Google News RU",
-     "outlet": "Журнал Ситилинк",
-     "group": "media_ru",
-     "weight": 40,
-     "alert": true,
-     "title": "GTA 6 стала игрой года и установила исторический рекорд The Game Awards",
-     "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNcWxXMzRsRDE1a1doMWp6VERucnlEOFNnUzZOTDJpRnd6SG5sMG5CVHZza0JPYXBsUkdQQ1prRmtMcXgybFF4SDRPS3V0akc3emwxNEc1azNkZnRnMUFkWG52bTFzSEE5ZEtnZWtTQnR1Z1I4Rm1qaEotRHpidUhhNS1XMGpQeWlhbXhZaEkxRUFZVFhOSm5DQi1Pa0lUaHJDN0c4QnBFMGdzTlFManpR?oc=5",
-     "ts": "2026-12-11T07:55:22Z",
-     "summary": ""
-    },
-    {
-     "id": "f9916e963ea4",
-     "src": "gnews_ru",
-     "src_name": "Google News RU",
-     "outlet": "УНИАН",
-     "group": "media_ru",
-     "weight": 40,
-     "alert": true,
-     "title": "GTA 6 установила исторический рекорд премии Game Awards: сколько наград завоевала игра",
-     "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPM25GeFdsUEpnSVJlZm4wdnFHal9TbjFuenZ4Vm9fWEJuQmY2MFRTQ0RZMEJfbjBYQWV2ZWFDckxVcno5ckY0eVFkdGc1MklXdG1nMVp1SThYeVp3TEViMlR6czFrb2lQMWdfT0tkNjVMWHNvZkp6RDhoMDdoTzc1MW1uRmFJMzI5b2JCaVA4T2Z5TnRFRmZmV2llVzNLNkhRdGd2TDdsV2FucHpCSEJJRUhSZDBheknSAbcBQVVfeXFMTzNuRnhXbFBKZ0lSZWZuMHZxR2pfU24xbnp2eFZvX1hCbkJmNjBUU0NEWTBCX24wWEFldmVhQ3JMVXJ6OXJGNHlRZHRnNTJJV3RtZzFadUk4WHlad0xFYjJUenMxa29pUDFnX09LZDY1TFhzb2ZKekQ4aDA3aE83NTFtbkZhSTMyOW9iQmlQOE9meU50RUZmZldpZVczSzZIUXRndkw3bFdhbnB6QkhCSUVIUmQwYXpJ?oc=5",
-     "ts": "2026-12-11T12:18:00Z",
-     "summary": ""
-    },
-    {
-     "id": "579de39bfbd2",
-     "src": "gnews_ru",
-     "src_name": "Google News RU",
-     "outlet": "nokta.md",
-     "group": "media_ru",
-     "weight": 40,
-     "alert": true,
-     "title": "GTA 6 признали игрой года — она установила рекорд по числу наград The Game Awards",
-     "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNSnpaaXFmSkJNTUJuVW9ja0w0WVJDYXkwdFhVeFJsMjh4Q0tNUVNycW92ZEFsUE85WVRGcEJqX0t6SFFENUp5Qjc5UGQtQkJZSDZ4dGdyLUx3Zk1UMV94UkdCNzFrWEZKNEgwMVdvTU5NZ21BOThPOVNqRm1obHVSejdqYmg1TENpYnlXTlhHRnlRNUU3TlVpODFPVlRtSUk?oc=5",
-     "ts": "2026-12-12T06:03:18Z",
-     "summary": ""
-    }
-   ],
-   "tags": [],
-   "score": 56,
-   "level": "PROBABLE",
-   "alerted": "late",
-   "status": "new"
   }
  ],
  "meta": {
   "started": "2026-10-14T06:27:48Z",
-  "last_run": "2026-12-19T06:01:22Z",
+  "last_run": "2026-12-19T06:10:52Z",
   "last_log": [
    "rockstar_site: 0/7",
-   "⚠️ gnews_en: HTTP Error 429: Too Many Requests",
+   "gnews_en: 97/100",
    "gnews_ru: 92/100",
    "gamesbeat: 0/10",
    "vgc: 5/10",
