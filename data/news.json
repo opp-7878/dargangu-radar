@@ -1,6 +1,32 @@
 {
  "stories": [
   {
+   "id": "8d1fa20a3c69",
+   "title": "Миссия с пушистиками в GTA 6: как найти Чейза и пройти No Paws Clause?",
+   "first_seen": "2026-12-19T00:31:08Z",
+   "updated": "2026-12-19T00:31:08Z",
+   "items": [
+    {
+     "id": "8d1fa20a3c69",
+     "src": "gnews_ru",
+     "src_name": "Google News RU",
+     "outlet": "Sortir à Paris",
+     "group": "media_ru",
+     "weight": 40,
+     "alert": true,
+     "title": "Миссия с пушистиками в GTA 6: как найти Чейза и пройти No Paws Clause?",
+     "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNNEdPdm4xTUR1dktnTWN2NHVuQUhfVjRRcWEzbUh0eWx1MVVqLTBRbGtua0F2YW44UWNBc2ZqVFBMdU5OTnRIdU1LekZ4TDlfRDd1S29RNV9ad2JhZmVRQjFkZXcxUndPVzZSYjlMSmVaSklYVXhsQnN3VG9MZXMxVFlfRXFCRHVSVUlOQ2toNnRxN2ZNcXJIdGJKQzk5VkZycC1yMHQ0ZHo2TDduS3Vyel9uSUFMdHVCVFdnV0dadlBBczZHaVlUMUFGSlBxTWs?oc=5",
+     "ts": "2026-12-18T16:09:23Z",
+     "summary": ""
+    }
+   ],
+   "tags": [],
+   "score": 40,
+   "level": "PROBABLE",
+   "alerted": "",
+   "status": "new"
+  },
+  {
    "id": "d8f576038f87",
    "title": "GTA 6: Welcome To Vice City | Gameplay Walkthrough (4K)",
    "first_seen": "2026-12-18T22:20:49Z",
@@ -70812,10 +70838,10 @@
  ],
  "meta": {
   "started": "2026-10-14T06:27:48Z",
-  "last_run": "2026-12-19T00:21:07Z",
+  "last_run": "2026-12-19T00:31:08Z",
   "last_log": [
-   "⚠️ rockstar_site: HTTP Error 429: Too Many Requests",
-   "gnews_en: 96/100",
+   "rockstar_site: 0/8",
+   "⚠️ gnews_en: HTTP Error 429: Too Many Requests",
    "gnews_ru: 90/100",
    "gamesbeat: 0/10",
    "vgc: 5/10",
