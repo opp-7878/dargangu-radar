@@ -1,6 +1,32 @@
 {
  "stories": [
   {
+   "id": "c4bffccf5e74",
+   "title": "Нико Беллик вернулся в GTA 6. Теперь он по другую сторону стола",
+   "first_seen": "2026-12-19T04:10:51Z",
+   "updated": "2026-12-19T04:10:51Z",
+   "items": [
+    {
+     "id": "c4bffccf5e74",
+     "src": "gnews_ru",
+     "src_name": "Google News RU",
+     "outlet": "sport-express.net",
+     "group": "media_ru",
+     "weight": 40,
+     "alert": true,
+     "title": "Нико Беллик вернулся в GTA 6. Теперь он по другую сторону стола",
+     "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxQSTVIcWc5UzZSQVhMQ0ZobmE2T2hiUjlFQlJsdTE4NUNjbG4yYXhkLW1xWlpCNDh0MzFydkQzMl9TUlU1NTlSLW15UFl6Z0loZ2VTZkJZRGJPV0xDLUZBdWZGb3pyYms5cDhNWHdzS3B0UTQtZDZGbXdjQnJnTVRHUFRpUHhFNHUtTkxPZkhxSm5hQkNkZVFGUnRjX01USVZod245UVV2SFQ5ZDR2Y05PWmFOWmZOVHNpNVh6UWYycjVSd0VZMTNyXy1YMzBsUGNGTnNuWmZGdmJOTF94THlVVkZZczRoN3dCWFUxZldxa0JrOXVPUmI0?oc=5",
+     "ts": "2026-12-19T04:00:01Z",
+     "summary": ""
+    }
+   ],
+   "tags": [],
+   "score": 40,
+   "level": "PROBABLE",
+   "alerted": "",
+   "status": "new"
+  },
+  {
    "id": "f0cbf3453230",
    "title": "GTA 6 Updates Slow Down After Three Patches",
    "first_seen": "2026-12-19T03:31:02Z",
@@ -69986,41 +70012,15 @@
    "level": "PROBABLE",
    "alerted": "",
    "status": "new"
-  },
-  {
-   "id": "0c0a15875138",
-   "title": "First mixed GTA 6 review sends Metacritic score further behind Ocarina of Time",
-   "first_seen": "2026-12-12T04:10:47Z",
-   "updated": "2026-12-12T04:10:47Z",
-   "items": [
-    {
-     "id": "0c0a15875138",
-     "src": "gnews_en",
-     "src_name": "Google News EN",
-     "outlet": "Notebookcheck",
-     "group": "media",
-     "weight": 50,
-     "alert": true,
-     "title": "First mixed GTA 6 review sends Metacritic score further behind Ocarina of Time",
-     "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQa3MyQ3RlcDhFdkRyY3lZYmZrN3B6VzU0a1o4STlNN3JORzNpcjNweWtEbmFmaG5adWVxT1JqS2swN01IWDUweVhXRVVGalFOX05aWmpXWGlJUW1qUDdfZGdKTXRqZ3ZwMVZPZ2dEZWd3UUNxYXVNS1hKTmlNLTJOczh5ZlpENUFwVnpaY1p5TzJ2eDhEcmNXeFVueHpYcnhrcEEwUkpDenZJS1VJR1BtLWZ0ZVM3el9Xc0tmNmVOZkM?oc=5",
-     "ts": "2026-12-12T03:58:00Z",
-     "summary": ""
-    }
-   ],
-   "tags": [],
-   "score": 50,
-   "level": "PROBABLE",
-   "alerted": "",
-   "status": "new"
   }
  ],
  "meta": {
   "started": "2026-10-14T06:27:48Z",
-  "last_run": "2026-12-19T04:01:15Z",
+  "last_run": "2026-12-19T04:10:51Z",
   "last_log": [
-   "⚠️ rockstar_site: HTTP Error 429: Too Many Requests",
+   "rockstar_site: 0/11",
    "gnews_en: 97/100",
-   "gnews_ru: 90/100",
+   "gnews_ru: 92/100",
    "gamesbeat: 0/10",
    "vgc: 5/10",
    "insider_gaming: 0/10",
