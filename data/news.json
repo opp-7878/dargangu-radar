@@ -69891,54 +69891,15 @@
    "level": "PROBABLE",
    "alerted": "",
    "status": "new"
-  },
-  {
-   "id": "81a036854b89",
-   "title": "The Game Awards 2026: GTA 6 dominates, Lady Gaga joins The Witcher 4, more",
-   "first_seen": "2026-12-11T07:10:45Z",
-   "updated": "2026-12-12T05:01:12Z",
-   "items": [
-    {
-     "id": "81a036854b89",
-     "src": "gnews_en",
-     "src_name": "Google News EN",
-     "outlet": "Business Standard",
-     "group": "media",
-     "weight": 50,
-     "alert": true,
-     "title": "The Game Awards 2026: GTA 6 dominates, Lady Gaga joins The Witcher 4, more",
-     "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxOb3h1LV9SSXJqV00xVmt5SlFwS2I0ZVk1RnRpTlRicnZXbWU1Zmg3U3JFcC1ULWRTRU0zWFhyWkNpRmJrbzN2b3owSmZhTW9zY0lqQklCc0w3SC1yY3F0WkdtbFZxcngyeC1jY01UbURwRGhwQjBCaWZZbVN0UGVBTHJ6clIyOWR1QVdYN2hzY0R5cHdhenVZaTQ2d1FGcEVkdzlpdlVUb2RaeDFIclNNSFBzcTNvY1JTaHZfSGE3QVRHMnFaWWpJai1xcmR4VWt0TVpxb3NXQmc1dFdtdWJNcjVEbGFCMDRLbmRoelZHM1BqZ9IB9wFBVV95cUxQdU9yUjVOdHZQQ01DUm5hWUYtSWdRWHhmTUZmMW1rc1NyU1ZJc19oVUNsYmIwZ3ZVdjBMa2RNRUxaVmJPdTNRU0Voc2oxVHVtbl85b1U3TTZVQlkxWXBDUXAwUFYtZVY1b29lOURWUlhNM2JqYzZyNWR3djRmdjl5bDZOU1RSLWdpdG1rTmlYTk1oTVVmOWE4U1ZlYzFZZjVSZUJ4ak9TTEpXTjUydlYyOUoyU0lnSjl3Wi00NHU3dU02RURFcThVRmRPRkk4ajA3U0ZHNTVzaG9ub0J6R2J2WUxuYjhCUnk1cUtjanhIU0ZtQTJFWHZj?oc=5",
-     "ts": "2026-12-11T06:51:59Z",
-     "summary": ""
-    },
-    {
-     "id": "03fe1e2d0597",
-     "src": "gnews_en",
-     "src_name": "Google News EN",
-     "outlet": "Peoples Gazette Nigeria",
-     "group": "media",
-     "weight": 50,
-     "alert": true,
-     "title": "GTA 6 dominates 2026 Game Awards as Lady Gaga steals spotlight",
-     "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQZ3VVb2dGakFYQ0JIZF9RNjRyRUtSMno2TlJub3k1bWdDQWY2OXFvV1MwbzZ6WERfb0FXT3lHWVVGMFZUNy1SSnFHSFNrLXRKYUllRFVpZWd1MG10SHhUdlFIU1RCdFhJVjJoclh3cU1fV3ItYXJZMF9QSmFzOXl3YzRic1BOQVRjMTY1ZElacw?oc=5",
-     "ts": "2026-12-11T22:56:08Z",
-     "summary": ""
-    }
-   ],
-   "tags": [],
-   "score": 58,
-   "level": "PROBABLE",
-   "alerted": "late",
-   "status": "new"
   }
  ],
  "meta": {
   "started": "2026-10-14T06:27:48Z",
-  "last_run": "2026-12-19T04:51:05Z",
+  "last_run": "2026-12-19T05:01:13Z",
   "last_log": [
-   "rockstar_site: 0/7",
-   "gnews_en: 97/100",
-   "gnews_ru: 90/100",
+   "rockstar_site: 0/10",
+   "⚠️ gnews_en: HTTP Error 429: Too Many Requests",
+   "⚠️ gnews_ru: HTTP Error 429: Too Many Requests",
    "gamesbeat: 0/10",
    "vgc: 5/10",
    "insider_gaming: 0/10",
@@ -69947,7 +69908,7 @@
    "dexerto_gta: 3/50",
    "rockstarintel: 4/10",
    "gtaboom: 27/30",
-   "⚠️ reddit: HTTP Error 429: Too Many Requests",
+   "⚠️ reddit: HTTP Error 404: Not Found",
    "tg_gtavistar: 3/19",
    "tg_gta6deluxe: 8/14",
    "tg_gta6_m: 1/3",
