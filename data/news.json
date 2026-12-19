@@ -1,6 +1,49 @@
 {
  "stories": [
   {
+   "id": "801307a57db1",
+   "title": "GTA 6 Sales Hit 61.8 Million, Generating $5.4 Billion",
+   "first_seen": "2026-12-18T23:31:04Z",
+   "updated": "2026-12-19T07:31:09Z",
+   "items": [
+    {
+     "id": "801307a57db1",
+     "src": "gnews_en",
+     "src_name": "Google News EN",
+     "outlet": "wolfsgamingblog.com",
+     "group": "media",
+     "weight": 50,
+     "alert": true,
+     "title": "GTA 6 Sales Hit 61.8 Million, Generating $5.4 Billion",
+     "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPa0w3blg1UUJ0Q1BjeE1kVnBaSVYyN0ZBOUVZR1VMZndzcWlhUmVMQkx5c29WN2JZMkJieE9TQ3NIR2t5RF8tbnFDRlhOM2Z6Z19fSzBaR2lDVjVzUVFNQm52S0hzZTRSZnRZMzYybDl1dmhsaEt6bURCamVyNFpWRm83Y2o4bDg?oc=5",
+     "ts": "2026-12-18T23:20:26Z",
+     "summary": ""
+    },
+    {
+     "id": "a4cce0843c20",
+     "src": "gnews_ru",
+     "src_name": "Google News RU",
+     "outlet": "Techora.ru",
+     "group": "media_ru",
+     "weight": 40,
+     "alert": true,
+     "title": "Аналитики: продажи GTA 6 превысили 61 млн копий, выручка $5,4 млрд",
+     "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE80dmdBNV9xR1Q4alM1cXFaRFdnakZqSG5OYzBnYzdZR1JhN2xVYk14TmlSU3g4VFF0b2RCeV9RNjI0T2VpbGFzX1FQdkdMcW91ZDBHNmRGcTVmZndwbkVfZjBES3hURUc4SmdpNnNzdGx5Z0dTdmNQejI0aEo?oc=5",
+     "ts": "2026-12-19T07:19:28Z",
+     "summary": ""
+    }
+   ],
+   "tags": [
+    "цена/издания"
+   ],
+   "score": 73,
+   "level": "PROBABLE",
+   "alerted": "late",
+   "status": "new",
+   "ai_fail": 1,
+   "ai_error": "ValueError: нет полей: title_ru"
+  },
+  {
    "id": "e979539ef67f",
    "title": "Стали известны возможные локации будущих DLC для GTA 6",
    "first_seen": "2026-12-19T07:20:53Z",
@@ -2316,36 +2359,6 @@
    "level": "PROBABLE",
    "alerted": "",
    "status": "new"
-  },
-  {
-   "id": "801307a57db1",
-   "title": "GTA 6 Sales Hit 61.8 Million, Generating $5.4 Billion",
-   "first_seen": "2026-12-18T23:31:04Z",
-   "updated": "2026-12-18T23:31:04Z",
-   "items": [
-    {
-     "id": "801307a57db1",
-     "src": "gnews_en",
-     "src_name": "Google News EN",
-     "outlet": "wolfsgamingblog.com",
-     "group": "media",
-     "weight": 50,
-     "alert": true,
-     "title": "GTA 6 Sales Hit 61.8 Million, Generating $5.4 Billion",
-     "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPa0w3blg1UUJ0Q1BjeE1kVnBaSVYyN0ZBOUVZR1VMZndzcWlhUmVMQkx5c29WN2JZMkJieE9TQ3NIR2t5RF8tbnFDRlhOM2Z6Z19fSzBaR2lDVjVzUVFNQm52S0hzZTRSZnRZMzYybDl1dmhsaEt6bURCamVyNFpWRm83Y2o4bDg?oc=5",
-     "ts": "2026-12-18T23:20:26Z",
-     "summary": ""
-    }
-   ],
-   "tags": [
-    "цена/издания"
-   ],
-   "score": 65,
-   "level": "PROBABLE",
-   "alerted": "",
-   "status": "new",
-   "ai_fail": 1,
-   "ai_error": "ValueError: нет полей: title_ru"
   },
   {
    "id": "ef304c7db611",
@@ -69661,79 +69674,14 @@
    "level": "PROBABLE",
    "alerted": "",
    "status": "new"
-  },
-  {
-   "id": "61cf1601d0ea",
-   "title": "Lucia from GTA VI won over The Game Awards 2026. Her speech is being called the best moment of the evening",
-   "first_seen": "2026-12-12T05:30:59Z",
-   "updated": "2026-12-12T07:30:54Z",
-   "items": [
-    {
-     "id": "61cf1601d0ea",
-     "src": "gnews_ru",
-     "src_name": "Google News RU",
-     "outlet": "iXBT.games",
-     "group": "media_ru",
-     "weight": 45,
-     "alert": true,
-     "title": "Lucia from GTA VI won over The Game Awards 2026. Her speech is being called the best moment of the evening",
-     "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPQmlBLTZ3NnZuaGppQmdWSV9LMlBVUzBhYVB3SnBIbXNtMnBkZ1pnOTdpSUotbWpmLXBBXzhxYi13SmdoMWN2Q1hTWGVzSFdpQWU5ZFVaVDFZY0xxVUs5a2tmdDE2M2I4czdQaTRVR0pjZnJTY3ZKYXBFMVhxMTBLUXRRWUhrekVwQlRPaEEtNWdteHZ4M1hQSWhzUGRPX2tidXhuV0pFdlRpQTcydFdjcmFzVndiakRtblozU1dZaHY4VTA5bHZKZjAwMXl0djVwSWphclZlTVpRMTBuaVJWRDJ30gHnAUFVX3lxTE1XRHpxNVNJaGdOUWZGeXdDQ2Y3QmZJeTZ3ZkQ1WUpncnBselJOZEJ6ckNSUGRZVVp2UV9kT0JLY3hmUjNXV1VHOEI3bjJFeWExUjQ2ek82NW5wMWRFaERYZGd2ZHBHeXltRm8wTm5ZVGdYaThPOGJGRzBibmhVRm9sLTduWDNWeE1ZOUVWZ2d1bHRDX194U05SQUhqU0t3MGF4WVQ5Y1NaVlM4YUZvemliaFJpUURnV2pRY3VXbkFYN1FEVzlNYnd1ZTVYbHgteXFoNHUxY1NKS2c3MWNLX3VOM3NhMTBSTQ?oc=5",
-     "ts": "2026-12-12T04:53:00Z",
-     "summary": ""
-    },
-    {
-     "id": "106bccdff7ed",
-     "src": "gnews_en",
-     "src_name": "Google News EN",
-     "outlet": "iXBT.games",
-     "group": "media",
-     "weight": 45,
-     "alert": true,
-     "title": "Lucia from GTA VI won over The Game Awards 2026. Her speech is being called the best moment of the evening",
-     "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPQmlBLTZ3NnZuaGppQmdWSV9LMlBVUzBhYVB3SnBIbXNtMnBkZ1pnOTdpSUotbWpmLXBBXzhxYi13SmdoMWN2Q1hTWGVzSFdpQWU5ZFVaVDFZY0xxVUs5a2tmdDE2M2I4czdQaTRVR0pjZnJTY3ZKYXBFMVhxMTBLUXRRWUhrekVwQlRPaEEtNWdteHZ4M1hQSWhzUGRPX2tidXhuV0pFdlRpQTcydFdjcmFzVndiakRtblozU1dZaHY4VTA5bHZKZjAwMXl0djVwSWphclZlTVpRMTBuaVJWRDJ30gHnAUFVX3lxTE1XRHpxNVNJaGdOUWZGeXdDQ2Y3QmZJeTZ3ZkQ1WUpncnBselJOZEJ6ckNSUGRZVVp2UV9kT0JLY3hmUjNXV1VHOEI3bjJFeWExUjQ2ek82NW5wMWRFaERYZGd2ZHBHeXltRm8wTm5ZVGdYaThPOGJGRzBibmhVRm9sLTduWDNWeE1ZOUVWZ2d1bHRDX194U05SQUhqU0t3MGF4WVQ5Y1NaVlM4YUZvemliaFJpUURnV2pRY3VXbkFYN1FEVzlNYnd1ZTVYbHgteXFoNHUxY1NKS2c3MWNLX3VOM3NhMTBSTQ?oc=5",
-     "ts": "2026-12-12T04:53:00Z",
-     "summary": ""
-    }
-   ],
-   "tags": [],
-   "score": 45,
-   "level": "PROBABLE",
-   "alerted": "",
-   "status": "new"
-  },
-  {
-   "id": "79cbe15d7d9a",
-   "title": "GTA VI триумфально завоевала все награды «Оскара» в игровой индустрии.",
-   "first_seen": "2026-12-12T07:30:54Z",
-   "updated": "2026-12-12T07:30:54Z",
-   "items": [
-    {
-     "id": "79cbe15d7d9a",
-     "src": "gnews_ru",
-     "src_name": "Google News RU",
-     "outlet": "Vietnam.vn",
-     "group": "media_ru",
-     "weight": 40,
-     "alert": true,
-     "title": "GTA VI триумфально завоевала все награды «Оскара» в игровой индустрии.",
-     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5KaFctUUp6WFZGSUhwZS1WeDlXeGhoY0lvRzJyM3JINUlyVTdEUjRzd1BhQUdCamJfTkIwMDVCZ0k3dXZ4aWtLUkZoWjVxV0hVU0tUb1Z5NXNyb3dNZHEzMTdWVC1QZ2sxeWc?oc=5",
-     "ts": "2026-12-12T04:37:00Z",
-     "summary": ""
-    }
-   ],
-   "tags": [],
-   "score": 40,
-   "level": "PROBABLE",
-   "alerted": "",
-   "status": "new"
   }
  ],
  "meta": {
   "started": "2026-10-14T06:27:48Z",
-  "last_run": "2026-12-19T07:20:53Z",
+  "last_run": "2026-12-19T07:31:09Z",
   "last_log": [
    "rockstar_site: 0/7",
-   "gnews_en: 97/100",
+   "⚠️ gnews_en: HTTP Error 429: Too Many Requests",
    "gnews_ru: 93/100",
    "gamesbeat: 0/10",
    "vgc: 5/10",
