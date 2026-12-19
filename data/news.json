@@ -69930,69 +69930,13 @@
    "level": "PROBABLE",
    "alerted": "late",
    "status": "new"
-  },
-  {
-   "id": "4b483411dcf6",
-   "title": "BAFTA Announces 2027 Games Awards Longlist, GTA 6 Gets 12 Nominations",
-   "first_seen": "2026-12-12T04:50:45Z",
-   "updated": "2026-12-12T04:50:45Z",
-   "items": [
-    {
-     "id": "4b483411dcf6",
-     "src": "gnews_en",
-     "src_name": "Google News EN",
-     "outlet": "IMDb",
-     "group": "media",
-     "weight": 50,
-     "alert": true,
-     "title": "BAFTA Announces 2027 Games Awards Longlist, GTA 6 Gets 12 Nominations",
-     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5Sb21FTHBFaFlHMi1uSlVudXd0RlQ0Ml9RM3BCWUxsczhhbjdORWpVekpHR0l2X2p1X1VKd2doMnN2OThuMzFUM1kyZ21oU0xkRlNkRnBVTV9TTjVOQ1h6bXdGTThMUXc?oc=5",
-     "ts": "2026-12-12T04:00:42Z",
-     "summary": ""
-    }
-   ],
-   "tags": [
-    "анонс"
-   ],
-   "score": 65,
-   "level": "PROBABLE",
-   "alerted": "dup",
-   "status": "new"
-  },
-  {
-   "id": "2d3a89bf2768",
-   "title": "The Game Awards 2026 - All winners revealed and GTA 6 is crowned Game of the Year",
-   "first_seen": "2026-12-12T04:40:50Z",
-   "updated": "2026-12-12T04:40:50Z",
-   "items": [
-    {
-     "id": "2d3a89bf2768",
-     "src": "gnews_en",
-     "src_name": "Google News EN",
-     "outlet": "OpenCritic",
-     "group": "media",
-     "weight": 50,
-     "alert": true,
-     "title": "The Game Awards 2026 - All winners revealed and GTA 6 is crowned Game of the Year",
-     "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxObHJHWXVaaWFQNkJzemxUaHhuMUY3R0Z3WnRSSlVCbU9GNHd5Q016OHFQOFNWdklRUDhWQjlXVzd0c0M3ZnBlX2NFMGstcjEyRm1sQkw2TTNHM2VKRW9waVN3VlV1MjdpclJCa0x5UGV0em9CTUZqNnN2anRFaVNPRUJScGlhbnFoQ1JfUVlvUnRvamd1czktRUdsSFY3ckRBSG5meEhqNHZVLUJEUThkdnVUaw?oc=5",
-     "ts": "2026-12-12T02:38:55Z",
-     "summary": ""
-    }
-   ],
-   "tags": [
-    "анонс"
-   ],
-   "score": 65,
-   "level": "PROBABLE",
-   "alerted": "dup",
-   "status": "new"
   }
  ],
  "meta": {
   "started": "2026-10-14T06:27:48Z",
-  "last_run": "2026-12-19T04:40:48Z",
+  "last_run": "2026-12-19T04:51:05Z",
   "last_log": [
-   "rockstar_site: 0/6",
+   "rockstar_site: 0/7",
    "gnews_en: 97/100",
    "gnews_ru: 90/100",
    "gamesbeat: 0/10",
@@ -70003,7 +69947,7 @@
    "dexerto_gta: 3/50",
    "rockstarintel: 4/10",
    "gtaboom: 27/30",
-   "⚠️ reddit: HTTP Error 404: Not Found",
+   "⚠️ reddit: HTTP Error 429: Too Many Requests",
    "tg_gtavistar: 3/19",
    "tg_gta6deluxe: 8/14",
    "tg_gta6_m: 1/3",
