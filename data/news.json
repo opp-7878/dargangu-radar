@@ -1,6 +1,69 @@
 {
  "stories": [
   {
+   "id": "818790df08a0",
+   "title": "All GTA 6 Machine Guns - GTA 6 Guide",
+   "first_seen": "2026-12-20T03:50:49Z",
+   "updated": "2026-12-20T03:50:49Z",
+   "items": [
+    {
+     "id": "818790df08a0",
+     "src": "gnews_en",
+     "src_name": "Google News EN",
+     "outlet": "IGN",
+     "group": "media",
+     "weight": 70,
+     "alert": true,
+     "title": "All GTA 6 Machine Guns - GTA 6 Guide",
+     "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5lSGVERk1QeVotSnQzTEVNT2MtLUNxWmt4Q01VczF0ZmpYS094Z2lmXzV4ajF3WmcyeHQ2MHVsSDFlRXFQNDV5QVg1dEtSSDBBWGNJWE9yNA?oc=5",
+     "ts": "2026-12-20T01:01:00Z",
+     "summary": ""
+    }
+   ],
+   "tags": [],
+   "score": 70,
+   "level": "PROBABLE",
+   "alerted": "yellow",
+   "status": "new",
+   "ai": {
+    "title_ru": "🔫 Все пулемёты GTA 6: что известно на сегодня",
+    "summary": "IGN выпустил гайд по всем пулемётам GTA 6. В материале собрали известные на сегодня модели и особенности оружия.",
+    "idea": "Короткий топ-5 пулемётов GTA 6 с кадрами из гайда IGN: что мощнее и где пригодится. Зрителю — быстрый выбор оружия под стиль.",
+    "hook": "Пять пулемётов GTA 6 — какой выбрать для хаоса? Смотрим по гайду IGN.",
+    "stars": 3,
+    "scale": 5,
+    "model": "GigaChat-3-Ultra",
+    "at": "2026-12-20T03:50:52Z"
+   },
+   "msg_id": 3836
+  },
+  {
+   "id": "09b3100e12eb",
+   "title": "'It's cinematic': Gamers get first taste of 'Grand Theft Auto VI'",
+   "first_seen": "2026-12-20T03:50:49Z",
+   "updated": "2026-12-20T03:50:49Z",
+   "items": [
+    {
+     "id": "09b3100e12eb",
+     "src": "gnews_en",
+     "src_name": "Google News EN",
+     "outlet": "AFP.com",
+     "group": "media",
+     "weight": 50,
+     "alert": true,
+     "title": "'It's cinematic': Gamers get first taste of 'Grand Theft Auto VI'",
+     "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE03aGRPMkZqTE5pR1EyMkd5MG54MC1aYVcxMnB3LUstLWs2c2FrbWxtZTJXN2JWYUR4RC1CMm9yVjlBRkRZV05ZQUo4UQ?oc=5",
+     "ts": "2026-12-20T02:25:13Z",
+     "summary": ""
+    }
+   ],
+   "tags": [],
+   "score": 50,
+   "level": "PROBABLE",
+   "alerted": "",
+   "status": "new"
+  },
+  {
    "id": "f41f60a7cf8c",
    "title": "Ровно месяц назад состоялся релиз GTA VI, а ПК-игроки уже успели пройти сюжет и взяться за модификации",
    "first_seen": "2026-12-20T01:31:06Z",
@@ -67797,11 +67860,11 @@
  ],
  "meta": {
   "started": "2026-10-14T06:27:48Z",
-  "last_run": "2026-12-20T03:40:57Z",
+  "last_run": "2026-12-20T03:50:52Z",
   "last_log": [
    "rockstar_site: 0/6",
-   "gnews_en: 97/100",
-   "gnews_ru: 73/100",
+   "gnews_en: 95/100",
+   "gnews_ru: 71/100",
    "gamesbeat: 0/10",
    "vgc: 5/10",
    "insider_gaming: 0/10",
