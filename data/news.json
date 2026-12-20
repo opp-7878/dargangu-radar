@@ -1,6 +1,32 @@
 {
  "stories": [
   {
+   "id": "22c97ceac81f",
+   "title": "GTA 6 DLC Map Expansion Narrowed Down to 3 Locations, Fans Think",
+   "first_seen": "2026-12-20T21:31:08Z",
+   "updated": "2026-12-20T21:31:08Z",
+   "items": [
+    {
+     "id": "22c97ceac81f",
+     "src": "gnews_en",
+     "src_name": "Google News EN",
+     "outlet": "OpenCritic",
+     "group": "media",
+     "weight": 50,
+     "alert": true,
+     "title": "GTA 6 DLC Map Expansion Narrowed Down to 3 Locations, Fans Think",
+     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPdWM4UnZqYjlaT1JxQ1lHTUN4bmJLMl9QUW9iSm9oMVlQQklwWVV0d2tIc1NEUTF6WmYtOEhTUHp5OU1EVTJaNzBmZEhNNmRvdlUwR2FPR21RZ3E1TzVsc2ZYekd0QUdkMmh4b2h5WHkxOWRBbEVLOXZ1VzhFNHgzakFZcVBpbGRSdUNwalFsVGoyaFVVd0V0Ty1WWjI0dw?oc=5",
+     "ts": "2026-12-20T21:09:48Z",
+     "summary": ""
+    }
+   ],
+   "tags": [],
+   "score": 50,
+   "level": "PROBABLE",
+   "alerted": "",
+   "status": "new"
+  },
+  {
    "id": "1380d58cdac7",
    "title": "Players compared the stability of the Grand Theft Auto VI PengVIn port on Linux and the larp-amd versions on Windows",
    "first_seen": "2026-12-20T21:20:54Z",
@@ -67589,11 +67615,11 @@
  ],
  "meta": {
   "started": "2026-10-14T06:27:48Z",
-  "last_run": "2026-12-20T21:20:54Z",
+  "last_run": "2026-12-20T21:31:08Z",
   "last_log": [
    "rockstar_site: 0/1",
    "gnews_en: 96/99",
-   "gnews_ru: 84/100",
+   "⚠️ gnews_ru: HTTP Error 429: Too Many Requests",
    "gamesbeat: 1/10",
    "vgc: 0/10",
    "insider_gaming: 0/10",
