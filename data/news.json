@@ -67482,41 +67482,15 @@
     "at": "2026-12-13T18:10:51Z"
    },
    "msg_id": 3491
-  },
-  {
-   "id": "f393bf69ae85",
-   "title": "Чит-моды и трейнеры для GTA 6: какие доступны, что они умеют и где их скачать",
-   "first_seen": "2026-12-13T18:01:10Z",
-   "updated": "2026-12-13T18:01:10Z",
-   "items": [
-    {
-     "id": "f393bf69ae85",
-     "src": "gnews_ru",
-     "src_name": "Google News RU",
-     "outlet": "CyberMeta",
-     "group": "media_ru",
-     "weight": 40,
-     "alert": true,
-     "title": "Чит-моды и трейнеры для GTA 6: какие доступны, что они умеют и где их скачать",
-     "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE96cnNkWkk2M0hxcWFIUk8xdUZucUU4SDMtcXRQdUtIYUtWX1Fib3JQV0JESjh1WHZrZ29qbm5BV2lyckpYVUlyQmFKbWRoV1VpQS1yM1paSTFBX2EtbExIM2M3MlBTS3N4MHNoREthc2o5UGVCNnYwX0REUQ?oc=5",
-     "ts": "2026-12-13T13:14:34Z",
-     "summary": ""
-    }
-   ],
-   "tags": [],
-   "score": 40,
-   "level": "PROBABLE",
-   "alerted": "",
-   "status": "new"
   }
  ],
  "meta": {
   "started": "2026-10-14T06:27:48Z",
-  "last_run": "2026-12-20T17:50:51Z",
+  "last_run": "2026-12-20T18:01:31Z",
   "last_log": [
    "rockstar_site: 0/2",
-   "gnews_en: 97/99",
-   "gnews_ru: 74/100",
+   "⚠️ gnews_en: HTTP Error 429: Too Many Requests",
+   "⚠️ gnews_ru: HTTP Error 429: Too Many Requests",
    "gamesbeat: 1/10",
    "vgc: 0/10",
    "insider_gaming: 0/10",
@@ -67531,7 +67505,7 @@
    "tg_gta6_m: 2/4",
    "tg_gta6newsdaily: 0/17"
   ],
-  "digest": "2026-12-20@9",
+  "digest": "2026-12-20@21",
   "tg_offset": 854319078
  }
 }
