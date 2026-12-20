@@ -67793,39 +67793,13 @@
    "level": "PROBABLE",
    "alerted": "",
    "status": "new"
-  },
-  {
-   "id": "efd913992498",
-   "title": "Звезда GTA VI хочет вернуть своего персонажа в DLC — многие игроки с ним согласны",
-   "first_seen": "2026-12-13T03:31:07Z",
-   "updated": "2026-12-13T03:31:07Z",
-   "items": [
-    {
-     "id": "efd913992498",
-     "src": "gnews_ru",
-     "src_name": "Google News RU",
-     "outlet": "iXBT.games",
-     "group": "media_ru",
-     "weight": 45,
-     "alert": true,
-     "title": "Звезда GTA VI хочет вернуть своего персонажа в DLC — многие игроки с ним согласны",
-     "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPQ3hWY2FfTERxeHpiQk4tSFhuT1hORV9sSXY2QjdFRzBPNENvc29ubGI5QlN2ZVFFd29KbDJDLWFKSGVPcXJRdU5YWk1aZVVqeEdoc0p6dmNQeHV6WkVKcUF3QzlXbUxtUnFMcXJUYmxwQXJ0WFVGV0ZZRk1MSFhjUlpZMlhKdURtNGZpV2NybDAxTWZOVnVUVlFxR3V3RFpieWRnUExBZHZLY08ydkhkSlVZTDUzZ1RCTUHSAb8BQVVfeXFMTk5Qb0hGZFZuUDU1LVRuVlFZeUJRMnZUVEQwV01aQUI3VFJEemJyUEdJUnU1R3NFV1owS2J4Yk9JSFlTR3BzcUQ3Rlg4RG4yeHBrQ25KeUttRmt6QTRNTFNGV2RLdWZZY1dOenRxdmNRZ01UcVk1YzVkV0FMOWowd0ZNTHBIUTNKMlNLNkpvVVhRbm15eGZtM1FIdlo1dk5TemliMFUzMndVVDlQQ0Q5ejBXdC1NVDQyTWhXcGhabjQ?oc=5",
-     "ts": "2026-12-13T02:52:00Z",
-     "summary": ""
-    }
-   ],
-   "tags": [],
-   "score": 45,
-   "level": "PROBABLE",
-   "alerted": "",
-   "status": "new"
   }
  ],
  "meta": {
   "started": "2026-10-14T06:27:48Z",
-  "last_run": "2026-12-20T03:21:02Z",
+  "last_run": "2026-12-20T03:31:07Z",
   "last_log": [
-   "rockstar_site: 0/7",
+   "⚠️ rockstar_site: HTTP Error 429: Too Many Requests",
    "gnews_en: 97/100",
    "gnews_ru: 73/100",
    "gamesbeat: 0/10",
