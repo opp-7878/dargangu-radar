@@ -1,6 +1,32 @@
 {
  "stories": [
   {
+   "id": "2afc29127467",
+   "title": "GTA 6 — где найти лут в церковных пикапах Порт-Геллхорна",
+   "first_seen": "2026-12-20T00:21:07Z",
+   "updated": "2026-12-20T00:21:07Z",
+   "items": [
+    {
+     "id": "2afc29127467",
+     "src": "gnews_ru",
+     "src_name": "Google News RU",
+     "outlet": "games.gg",
+     "group": "media_ru",
+     "weight": 40,
+     "alert": true,
+     "title": "GTA 6 — где найти лут в церковных пикапах Порт-Геллхорна",
+     "url": "https://news.google.com/rss/articles/CBMitgNBVV95cUxQbkhuOWV0UzBwVGo0TXB3eUN4TG9pYWFOdnlqTXlWdDlKUzVFUW9nY0VhNHF4UXJfcUxxcmxVcGw1TVV2d0tFNG9ZZUd2SzF1R3JUM2xvQlRxZHp1TXpIeTVzcjZOLWdzRjZUSV9BTmRka2hyT21kOEd4anNXSFhyRzI4aS16MXo1OEZOOWs3WGtXMF9KZ21KWFZ0UklGUUJCcHRELVVkSGxRa1FrOWxITmRqdzFsS1BzaUdydENpR2JKRTd2UGRYT002VEt3UlR1cE55REwtYzR6b0tsa0JnbFpXNC1tRlU1UmxGZHJ6Tm9TY2xoZjJUVWxxQ0swYXBUdVZoQXFRMnNZeG1tcGFsMHp6X1RsU0hjTXFiT2dkRDMzWjdtM19SWWI1bHJnazY2T1hPQ2hBdGtnTlU1MzBfZjNBS0piUUJmVDEyUnFJU2VWcldJWXBvMmVJUVZrSWdRdEctVDJnbkFDSElySUtyWVJzd1FRNC1oYmUzUTl4VFVYdDU1YkZtaVpNZl9VVXB1eFlMbzZYR2hxU3U2bnpDV1E2eDF3VUw5RmZuYVhtMzRhWVZ3dFE?oc=5",
+     "ts": "2026-12-19T23:19:16Z",
+     "summary": ""
+    }
+   ],
+   "tags": [],
+   "score": 40,
+   "level": "PROBABLE",
+   "alerted": "",
+   "status": "new"
+  },
+  {
    "id": "0c12e69d7a3b",
    "title": "Justice Scores Career-Best Australian Chart Position With Grand Theft Auto VI",
    "first_seen": "2026-12-19T15:31:08Z",
@@ -67954,41 +67980,15 @@
    "level": "PROBABLE",
    "alerted": "",
    "status": "new"
-  },
-  {
-   "id": "9d2f5dab5b20",
-   "title": "GTA 6: All Bret's Hunting Target Deck Locations",
-   "first_seen": "2026-12-13T00:20:46Z",
-   "updated": "2026-12-13T00:20:46Z",
-   "items": [
-    {
-     "id": "9d2f5dab5b20",
-     "src": "gnews_en",
-     "src_name": "Google News EN",
-     "outlet": "Push Square",
-     "group": "media",
-     "weight": 50,
-     "alert": true,
-     "title": "GTA 6: All Bret's Hunting Target Deck Locations",
-     "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOZ0FtSFpSNjRIV2xucUlVTUJfS3hxQ3BxQk82UUlETWY3Q3VFMkxTUHIyYW5qU1Y0cl8xTzJkZGFpLWwxWlRtaG12Qks1d3FuaUtvZEM1S19JbHhMdkUyZ3lxckhoNHFFNjF1VC1pVUZvLWFJRmhBdnU4QkFqdWtxZA?oc=5",
-     "ts": "2026-12-12T21:06:20Z",
-     "summary": ""
-    }
-   ],
-   "tags": [],
-   "score": 50,
-   "level": "PROBABLE",
-   "alerted": "",
-   "status": "new"
   }
  ],
  "meta": {
   "started": "2026-10-14T06:27:48Z",
-  "last_run": "2026-12-20T00:11:02Z",
+  "last_run": "2026-12-20T00:21:07Z",
   "last_log": [
-   "rockstar_site: 0/8",
-   "gnews_en: 98/100",
-   "gnews_ru: 69/100",
+   "⚠️ rockstar_site: HTTP Error 429: Too Many Requests",
+   "⚠️ gnews_en: HTTP Error 429: Too Many Requests",
+   "gnews_ru: 71/100",
    "gamesbeat: 0/10",
    "vgc: 5/10",
    "insider_gaming: 0/10",
