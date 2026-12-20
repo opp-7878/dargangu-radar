@@ -1,6 +1,32 @@
 {
  "stories": [
   {
+   "id": "f1cc70ca1797",
+   "title": "Rockstar Games перенесла запуск мультиплеера GTA 6 на лето 2027 года",
+   "first_seen": "2026-12-20T08:31:20Z",
+   "updated": "2026-12-20T08:31:20Z",
+   "items": [
+    {
+     "id": "f1cc70ca1797",
+     "src": "gnews_ru",
+     "src_name": "Google News RU",
+     "outlet": "GameGPU",
+     "group": "media_ru",
+     "weight": 40,
+     "alert": true,
+     "title": "Rockstar Games перенесла запуск мультиплеера GTA 6 на лето 2027 года",
+     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPeEN0OHZtVDFESzY2bmd0Rk81dHZUX1ltZi1wMnpSLWctX1M5RXpBMWlOYzEzdTNjVzhfc1U0aWZsS1U5UlcxZVJwempWYnBTcnZCN3R5c0F6Yk9YME5PVFZPSnUxczJyUjBOZ2hhRHFnOEhDWVdQTHR6RzFtZU9PQk9obmlDMHBXa3BySnVpR3FqeDR1S1ZMWXZHSVJGUQ?oc=5",
+     "ts": "2026-12-20T08:23:33Z",
+     "summary": ""
+    }
+   ],
+   "tags": [],
+   "score": 40,
+   "level": "PROBABLE",
+   "alerted": "",
+   "status": "new"
+  },
+  {
    "id": "1e1a3467fbfb",
    "title": "GTA 6 PC Port Crackdown Escalates As Take-Two Sends Cease-And-Desist Letters And Experts Warn Of Malware",
    "first_seen": "2026-12-20T01:20:53Z",
@@ -68227,11 +68253,11 @@
  ],
  "meta": {
   "started": "2026-10-14T06:27:48Z",
-  "last_run": "2026-12-20T08:20:58Z",
+  "last_run": "2026-12-20T08:31:20Z",
   "last_log": [
    "rockstar_site: 0/5",
-   "gnews_en: 96/100",
-   "gnews_ru: 70/97",
+   "⚠️ gnews_en: HTTP Error 429: Too Many Requests",
+   "gnews_ru: 69/96",
    "gamesbeat: 0/10",
    "vgc: 5/10",
    "insider_gaming: 0/10",
