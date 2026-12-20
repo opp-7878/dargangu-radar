@@ -68301,80 +68301,15 @@
    "level": "PROBABLE",
    "alerted": "",
    "status": "new"
-  },
-  {
-   "id": "249dfb5ad766",
-   "title": "GTA 6 Players Discover Hidden Piece of Equipment, But There’s a Catch",
-   "first_seen": "2026-12-12T15:31:00Z",
-   "updated": "2026-12-13T08:01:11Z",
-   "items": [
-    {
-     "id": "249dfb5ad766",
-     "src": "gnews_en",
-     "src_name": "Google News EN",
-     "outlet": "OpenCritic",
-     "group": "media",
-     "weight": 50,
-     "alert": true,
-     "title": "GTA 6 Players Discover Hidden Piece of Equipment, But There’s a Catch",
-     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNVEVTMzJrQVFxOG03amtpb1N5VnMwV1lCSkJZUFZ3TzZONUJOdUlDcjVBZXJhM3hGQlNXYmE3XzVqeHhYVTYya1VRbkVLcDBaOG5WMDczQ1dyWUxKbWdkbHg2QVNya0RTVldtbHZNUy1SY3V3SjRkdW9Wd0p6ME5LS3RJVlhZek50T2d4MG5Vc1V6VUMweC1mbGFBakR6LVZqMlRCOQ?oc=5",
-     "ts": "2026-12-12T15:29:52Z",
-     "summary": ""
-    },
-    {
-     "id": "b48e93eef010",
-     "src": "gnews_en",
-     "src_name": "Google News EN",
-     "outlet": "Yahoo Tech",
-     "group": "media",
-     "weight": 50,
-     "alert": true,
-     "title": "GTA 6 Players Discover Hidden Piece of Equipment, But There’s a Catch",
-     "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOT3FlYnBRZC1taXpxMWktYnd1ZUFPUl85allYZDBTY1o0ZzZuV2lJRm51ZjkyVG8xeklPUU9FRlBsXzZPLVhaNlE1ZkhBZUFKVGNGcUFmZjliRnFwZkNUb2RXOGptMFFNbmxIZk84cWtFNGEyTmdKZ3NnY1NGbWZla1ZrMWh2RGstMVpn?oc=5",
-     "ts": "2026-12-12T15:00:13Z",
-     "summary": ""
-    }
-   ],
-   "tags": [],
-   "score": 58,
-   "level": "PROBABLE",
-   "alerted": "late",
-   "status": "new"
-  },
-  {
-   "id": "1ef629e801b2",
-   "title": "В GTA VI рекламу заменили пародиями — их уже можно купить в Майами",
-   "first_seen": "2026-12-13T08:01:11Z",
-   "updated": "2026-12-13T08:01:11Z",
-   "items": [
-    {
-     "id": "1ef629e801b2",
-     "src": "gnews_ru",
-     "src_name": "Google News RU",
-     "outlet": "Techora.ru",
-     "group": "media_ru",
-     "weight": 40,
-     "alert": true,
-     "title": "В GTA VI рекламу заменили пародиями — их уже можно купить в Майами",
-     "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBfaUxKMXBQUGxmT3ZlR2U0NGtLWlo1WmlSN1NWQ3dFdmN1bi1mOTZfQkwyd3VuaGhfX25JVDFJbXJxbW5SdFJGVGtmNEJLNFJoZzYxekp5Q0tLa3J1T2VmczE5clU0ak1XT0hVVFR2V1pvaHgzazFSLXNIaw?oc=5",
-     "ts": "2026-12-13T07:45:32Z",
-     "summary": ""
-    }
-   ],
-   "tags": [],
-   "score": 40,
-   "level": "PROBABLE",
-   "alerted": "",
-   "status": "new"
   }
  ],
  "meta": {
   "started": "2026-10-14T06:27:48Z",
-  "last_run": "2026-12-20T07:59:52Z",
+  "last_run": "2026-12-20T08:01:16Z",
   "last_log": [
    "rockstar_site: 0/5",
    "gnews_en: 96/100",
-   "gnews_ru: 72/100",
+   "⚠️ gnews_ru: HTTP Error 429: Too Many Requests",
    "gamesbeat: 0/10",
    "vgc: 5/10",
    "insider_gaming: 0/10",
