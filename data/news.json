@@ -1,6 +1,32 @@
 {
  "stories": [
   {
+   "id": "51bf21cee17b",
+   "title": "Iran Becomes Latest Country To Ban GTA 6 Sales",
+   "first_seen": "2026-12-20T12:31:07Z",
+   "updated": "2026-12-20T12:31:07Z",
+   "items": [
+    {
+     "id": "51bf21cee17b",
+     "src": "gnews_en",
+     "src_name": "Google News EN",
+     "outlet": "Newsweek",
+     "group": "media",
+     "weight": 50,
+     "alert": true,
+     "title": "Iran Becomes Latest Country To Ban GTA 6 Sales",
+     "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5TR09wWDFMTlluX1JGc3V0bWRnXzl2dnNJS2pWenl5azAtVmhxb29iemFvWXY4cW5lQ0duc2JfaG9nZDdzX2NMMHlaS3dHX1FjX2tJNFJkeVN6QTFzRlZ3MGQtX1A?oc=5",
+     "ts": "2026-12-20T12:20:00Z",
+     "summary": ""
+    }
+   ],
+   "tags": [],
+   "score": 50,
+   "level": "PROBABLE",
+   "alerted": "",
+   "status": "new"
+  },
+  {
    "id": "e9008d1d7d8b",
    "title": "Iran bans sales of Grand Theft Auto VI over violence, sexual content",
    "first_seen": "2026-12-19T20:01:13Z",
@@ -67479,68 +67505,16 @@
    "level": "PROBABLE",
    "alerted": "",
    "status": "new"
-  },
-  {
-   "id": "da21bfdcf05a",
-   "title": "Угроза пиратства перед релизом GTA 6: хакер взломал свежую прошивку PS5 версии 14.10",
-   "first_seen": "2026-12-13T12:31:05Z",
-   "updated": "2026-12-13T12:31:05Z",
-   "items": [
-    {
-     "id": "da21bfdcf05a",
-     "src": "gnews_ru",
-     "src_name": "Google News RU",
-     "outlet": "GoHa.Ru",
-     "group": "media_ru",
-     "weight": 40,
-     "alert": true,
-     "title": "Угроза пиратства перед релизом GTA 6: хакер взломал свежую прошивку PS5 версии 14.10",
-     "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQY2Vhemt4N1BqOUdhTFAycDZzUExtc19IN0dBQUczS2FETmdSTnE0UzNxOXlEMnhIR2ZROWxuTjc3UDc0aHUxSkY2WmF4TDl0SHQ2VklaVU9CSlBqRV8ydmxzbWNsN2M0X1U1dUVkNk12b0hKVHlHeGlaQXRieTFtbHVmd0R2QmxZR3ZySGROYW5UaWwxM3lTNktGSDVpOFdxRDJnZ0NwR2VHbkk3dWN1Uzd3?oc=5",
-     "ts": "2026-12-13T10:49:24Z",
-     "summary": ""
-    }
-   ],
-   "tags": [],
-   "score": 40,
-   "level": "PROBABLE",
-   "alerted": "",
-   "status": "new"
-  },
-  {
-   "id": "3b4750491c19",
-   "title": "The Weeknd Drops ‘GTA VI’ Song ‘My Only Vice,’ Performs It at Game Awards",
-   "first_seen": "2026-12-13T12:31:05Z",
-   "updated": "2026-12-13T12:31:05Z",
-   "items": [
-    {
-     "id": "3b4750491c19",
-     "src": "gnews_en",
-     "src_name": "Google News EN",
-     "outlet": "That Grape Juice",
-     "group": "media",
-     "weight": 50,
-     "alert": true,
-     "title": "The Weeknd Drops ‘GTA VI’ Song ‘My Only Vice,’ Performs It at Game Awards",
-     "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQRllyR28wTkFuYXZWS1o3ZThDcVhRS09CZHpfaWU4b0xIdW9IZUNDYnVaRHNXeHZRZXBTbXFaVE4xMm93d01xaTVudmZVVGxMVTNodV9PUW95SDdpWHFEU1RFTURodTZKZGdKX1dyVmFzZHJNU0tPRDlVV280SzhCeGRDMHNwTUg2d05VMDN3V0xCVG9UMDFj?oc=5",
-     "ts": "2026-12-13T12:09:43Z",
-     "summary": ""
-    }
-   ],
-   "tags": [],
-   "score": 50,
-   "level": "PROBABLE",
-   "alerted": "",
-   "status": "new"
   }
  ],
  "meta": {
   "started": "2026-10-14T06:27:48Z",
-  "last_run": "2026-12-20T12:20:56Z",
+  "last_run": "2026-12-20T12:31:07Z",
   "last_log": [
    "rockstar_site: 0/5",
    "gnews_en: 96/100",
-   "gnews_ru: 76/100",
-   "gamesbeat: 0/10",
+   "⚠️ gnews_ru: HTTP Error 429: Too Many Requests",
+   "gamesbeat: 1/10",
    "vgc: 2/10",
    "insider_gaming: 0/10",
    "ign: 0/20",
