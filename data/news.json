@@ -1,6 +1,32 @@
 {
  "stories": [
   {
+   "id": "503e1b327d6c",
+   "title": "GTA 6 прокат элитных авто — адрес, код сейфа и машины",
+   "first_seen": "2026-12-20T00:01:20Z",
+   "updated": "2026-12-20T00:01:20Z",
+   "items": [
+    {
+     "id": "503e1b327d6c",
+     "src": "gnews_ru",
+     "src_name": "Google News RU",
+     "outlet": "games.gg",
+     "group": "media_ru",
+     "weight": 40,
+     "alert": true,
+     "title": "GTA 6 прокат элитных авто — адрес, код сейфа и машины",
+     "url": "https://news.google.com/rss/articles/CBMiwwJBVV95cUxPQldvV0YtcG9qRWJLUXBpbUFLeXBIb090cHMxZF96QmJoNE9PdGtOcVhQRlJaYmM3cktXMmZxUExSMEpjVUlpSnZINkstVXVuM3M0LVgxTGlFUFhHTnBoMU1WYko5M2RObjNDWHZTcHEzc29jRHYyOWxteVNtM0ZYdkdvbVA3YnlIZXgybzlfdTkxN1FWb2JPXzNGU2RUb2NSNFliRlN3ZVNfQ3VoZVdjbDl1TWNza01vUkU1RlZxNWhzTEtlS0FpWmZFVmNVa2phZWhmbWVmMU1nRE5IUUlpNzJtYXptbjQyRkRPSTEwdGhDMWF1QnB0eENqWGp2eWFvQTJuRUJMd1YzRXh4YVB6bHhqemhCeWNvekRBejVIM2xmMzdhMEJWMGU4c0lCY0pVcHppak02MEhUZmZGQVA4SnUyQQ?oc=5",
+     "ts": "2026-12-19T23:08:20Z",
+     "summary": ""
+    }
+   ],
+   "tags": [],
+   "score": 40,
+   "level": "PROBABLE",
+   "alerted": "",
+   "status": "new"
+  },
+  {
    "id": "bcdbeb706328",
    "title": "GTA 6 Staggering Sales Numbers Confirmed As Game Smashes Major Record",
    "first_seen": "2026-12-19T16:31:08Z",
@@ -67971,11 +67997,11 @@
  ],
  "meta": {
   "started": "2026-10-14T06:27:48Z",
-  "last_run": "2026-12-19T23:50:48Z",
+  "last_run": "2026-12-20T00:01:20Z",
   "last_log": [
-   "rockstar_site: 0/8",
+   "⚠️ rockstar_site: HTTP Error 429: Too Many Requests",
    "gnews_en: 98/100",
-   "gnews_ru: 66/100",
+   "gnews_ru: 64/100",
    "gamesbeat: 0/10",
    "vgc: 5/10",
    "insider_gaming: 0/10",
