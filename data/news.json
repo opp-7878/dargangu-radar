@@ -1,6 +1,43 @@
 {
  "stories": [
   {
+   "id": "51032ad647fd",
+   "title": "All Unique Submachine Gun Variants and Locations - GTA 6 Guide",
+   "first_seen": "2026-12-20T04:20:53Z",
+   "updated": "2026-12-20T04:20:53Z",
+   "items": [
+    {
+     "id": "51032ad647fd",
+     "src": "gnews_en",
+     "src_name": "Google News EN",
+     "outlet": "IGN",
+     "group": "media",
+     "weight": 70,
+     "alert": true,
+     "title": "All Unique Submachine Gun Variants and Locations - GTA 6 Guide",
+     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5SeVFSQzIzVG5XNldyWEhJZ2h0X2RjOGM3LXpTY1hCUTkwTHdjMTlaNUliNmljQjFoaHpoUmJFaFpHVWtPTDVzMTktSHlDVE1yUVNiSkc5LVlVSUx3YmI5Y1FNdXM4Y2RaNldHOXdISQ?oc=5",
+     "ts": "2026-12-20T01:47:00Z",
+     "summary": ""
+    }
+   ],
+   "tags": [],
+   "score": 70,
+   "level": "PROBABLE",
+   "alerted": "yellow",
+   "status": "new",
+   "ai": {
+    "title_ru": "🔫 Все варианты ПП и где их найти в GTA 6",
+    "summary": "IGN опубликовал руководство по всем уникальным вариантам пистолетов-пулемётов и их локациям в GTA 6. В материале перечислены виды оружия и места, где их можно найти.",
+    "idea": "Карта-экран: за 30–40 секунд показываем 3–4 точки с редкими ПП и берём один в игре — быстрый фулл-гайд.",
+    "hook": "Нужен топовый ПП в GTA 6? Вот все варианты и где их взять.",
+    "stars": 3,
+    "scale": 5,
+    "model": "GigaChat-3-Ultra",
+    "at": "2026-12-20T04:20:56Z"
+   },
+   "msg_id": 3837
+  },
+  {
    "id": "9dcafe26d569",
    "title": "GTA 6 Random Encounters Explained: How They Work",
    "first_seen": "2026-12-20T01:10:52Z",
@@ -67938,11 +67975,11 @@
  ],
  "meta": {
   "started": "2026-10-14T06:27:48Z",
-  "last_run": "2026-12-20T04:10:48Z",
+  "last_run": "2026-12-20T04:20:57Z",
   "last_log": [
    "rockstar_site: 0/6",
    "gnews_en: 96/100",
-   "gnews_ru: 71/100",
+   "gnews_ru: 72/100",
    "gamesbeat: 0/10",
    "vgc: 5/10",
    "insider_gaming: 0/10",
