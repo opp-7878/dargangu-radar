@@ -4,7 +4,7 @@
    "id": "e9008d1d7d8b",
    "title": "Iran bans sales of Grand Theft Auto VI over violence, sexual content",
    "first_seen": "2026-12-19T20:01:13Z",
-   "updated": "2026-12-20T07:20:50Z",
+   "updated": "2026-12-20T07:31:05Z",
    "items": [
     {
      "id": "e9008d1d7d8b",
@@ -161,12 +161,51 @@
      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNamEyNHhuMk9NUXV0UnBPX09IcjVZbjd0bzF3WEw4MDVWZDFYMlRSZnpvSDN5dV9yR0hlbTdKWW54STVrbUl0U0VWWFRqcnZRYXFCb3kyUUxFVFlBZG5pVnVXZG8xVDl0TjFWbmVUa1RGNWhZQzlYRTdPY2I1MllOYVBNT0FQVXpmbFBmX2t4bFpsYmNid1dkV01LNE91ZVNmLUxlWEtoamhfN0xvcEJ2V293Q2VQTVBrOTlxV2lrNjlQdw?oc=5",
      "ts": "2026-12-20T07:13:00Z",
      "summary": ""
+    },
+    {
+     "id": "7ab45a799c4e",
+     "src": "gnews_en",
+     "src_name": "Google News EN",
+     "outlet": "L'Unione Sarda",
+     "group": "media",
+     "weight": 50,
+     "alert": true,
+     "title": "Iran bans GTA 6 video game for \"violence and nudity.\"",
+     "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPXy1hTlhfVVhycFdSQWp6d0d2Zk8wQ1l0Ti1jWHB1QldIS1ZDVTlHNm9zdkJLcWxaLXgtYmt6amRJYlZ2T2xYSXByblhmYlZoNGFOSlVMQVk2bV9sdWxrb1IwQ0tkU2p3ekxQX2tUY3E0ajhONU9zZ0FKZEVscERjU1FyU0paVjdJaXdINW8xVlE1d0xkYzRBemljZW5sZ09RVFQ3T2FhRdIBrwFBVV95cUxPQUVlSXJJRFRiS1N0TWZTaGdFX2ROUlNpWm9tM0ZwMGVwd3lEYzNmRXNmUUVZdkZZLXhjTTNjOWItWlVpTVY4S0I5QnYyS1ZOcGQyNE5naFNKTHhSbWhDS0hZY0k1bFo2dWc3dWxwNV9jbU9TYWFHYTNneXN3WXBaM1d4WnpTdE16S2ZQTFU0NGFuQmdDS2ZmUmtWZGY4S1dvOTJwV01CNDB5eERTYXF3?oc=5",
+     "ts": "2026-12-20T06:47:37Z",
+     "summary": ""
     }
    ],
    "tags": [],
    "score": 75,
    "level": "PROBABLE",
    "alerted": "late",
+   "status": "new"
+  },
+  {
+   "id": "0543ecf68187",
+   "title": "Game of the Year Predictions Got Their Answer: GTA VI Won The Game Awards 2026 — but One Trophy Still Escaped Rockstar on the Night",
+   "first_seen": "2026-12-20T07:31:05Z",
+   "updated": "2026-12-20T07:31:05Z",
+   "items": [
+    {
+     "id": "0543ecf68187",
+     "src": "gnews_en",
+     "src_name": "Google News EN",
+     "outlet": "www.mcgoo.com.au",
+     "group": "media",
+     "weight": 50,
+     "alert": true,
+     "title": "Game of the Year Predictions Got Their Answer: GTA VI Won The Game Awards 2026 — but One Trophy Still Escaped Rockstar on the Night",
+     "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNTjlPVWp3UFR3OUpkaXhrQ1ZZTEtBMXdCbmJpbkdqVkJqQWNsN2tyYjZ0aUtpR19hTko1ZVpFV3VkXzZ3VmN1RjJpZUV2UDRhbmQ5NmZPLU1CWm1WS09QVGpiRVhHWE1XajY4cTNtSVVBNE5fNEdfSEV2MU9zY2x1Q1Rtd3ZVTTFmR1dZWk5GTDgtM1haY0xac2hHTHZhazVOYy1LbktTM1BDdHhTdE9BU1R6TmZBQUhVM2ZTZWtiZ0xESnlMNzFyMVVoY0dqSVZkMzNJaHg2bVEwaWM3Nl9SVjJuVU5tNlBmMnc?oc=5",
+     "ts": "2026-12-20T07:16:45Z",
+     "summary": ""
+    }
+   ],
+   "tags": [],
+   "score": 50,
+   "level": "PROBABLE",
+   "alerted": "",
    "status": "new"
   },
   {
@@ -68240,11 +68279,11 @@
  ],
  "meta": {
   "started": "2026-10-14T06:27:48Z",
-  "last_run": "2026-12-20T07:20:50Z",
+  "last_run": "2026-12-20T07:31:05Z",
   "last_log": [
    "rockstar_site: 0/5",
    "gnews_en: 96/100",
-   "gnews_ru: 69/97",
+   "⚠️ gnews_ru: HTTP Error 429: Too Many Requests",
    "gamesbeat: 0/10",
    "vgc: 5/10",
    "insider_gaming: 0/10",
