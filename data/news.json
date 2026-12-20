@@ -1,6 +1,56 @@
 {
  "stories": [
   {
+   "id": "12ef1059b261",
+   "title": "GTA 6 Fans Convinced Rockstar Just Teased Story DLC",
+   "first_seen": "2026-12-20T03:10:53Z",
+   "updated": "2026-12-20T04:40:50Z",
+   "items": [
+    {
+     "id": "12ef1059b261",
+     "src": "gnews_en",
+     "src_name": "Google News EN",
+     "outlet": "ScreenRant",
+     "group": "media",
+     "weight": 50,
+     "alert": true,
+     "title": "GTA 6 Fans Convinced Rockstar Just Teased Story DLC",
+     "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE0zRFBnbGl1cm5Xc2dkQk5zQVZHb1pudjkxd1dWeE02T1ZfWm91dGdGZmpVU2N2WXBUbkRVSFJjVThCa1c5UVJxWGhvekw0WVpjeDg1ZDlVeWs?oc=5",
+     "ts": "2026-12-20T03:00:00Z",
+     "summary": ""
+    },
+    {
+     "id": "118affff2933",
+     "src": "gnews_en",
+     "src_name": "Google News EN",
+     "outlet": "IMDb",
+     "group": "media",
+     "weight": 50,
+     "alert": true,
+     "title": "GTA 6 Fans Convinced Rockstar Just Teased Story Dlc",
+     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9CMHVSLWFUTm1GLUhZdUZiaGlLSGpHVHlyZTM3QkdtclRhU0JOQVJ5NlJFVnI3REpVeW9zaFZkLV9lZ1pwTUk2X2wtb0tCS2t2aVZ3TGFHVXF0d0FSQ0dselJIZzAwWTA?oc=5",
+     "ts": "2026-12-20T04:35:06Z",
+     "summary": ""
+    }
+   ],
+   "tags": [],
+   "score": 58,
+   "level": "PROBABLE",
+   "alerted": "yellow",
+   "status": "new",
+   "ai": {
+    "title_ru": "Фанаты уверены: Rockstar тизерит сюжетное DLC для GTA 6",
+    "summary": "По данным ScreenRant и IMDb, фанаты считают, что Rockstar намекнула на сюжетное DLC для GTA 6. Официального подтверждения от студии нет, обсуждение идёт в сообществе.",
+    "idea": "Разбираем «улики» фанатов: что именно приняли за тизер DLC и насколько это похоже на почерк Rockstar. Зрителю интересно проверить теорию и поспорить в комментариях.",
+    "hook": "Фанаты уверены: Rockstar уже тизерит сюжетное DLC для GTA 6.",
+    "stars": 3,
+    "scale": 5,
+    "model": "GigaChat-3-Ultra",
+    "at": "2026-12-20T04:40:53Z"
+   },
+   "msg_id": 3838
+  },
+  {
    "id": "51032ad647fd",
    "title": "All Unique Submachine Gun Variants and Locations - GTA 6 Guide",
    "first_seen": "2026-12-20T04:20:53Z",
@@ -537,32 +587,6 @@
      "title": "Tom Hardy Reportedly Kept ‘MobLand’ Crew Waiting While Playing ‘GTA VI’",
      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1rNGtTRzR1bmlxRU1hQUc1ZXFUV01KT0JxU0d5SVlQUTdITHgxb2hmZ2lySjBOdzlyQXlJMEJZeW03ckFXVmt6cHE1a2xRdURIMXUzUmViU2RIWXRqbzR1UnUzTzJCeWVNOGc?oc=5",
      "ts": "2026-12-19T20:49:19Z",
-     "summary": ""
-    }
-   ],
-   "tags": [],
-   "score": 50,
-   "level": "PROBABLE",
-   "alerted": "",
-   "status": "new"
-  },
-  {
-   "id": "12ef1059b261",
-   "title": "GTA 6 Fans Convinced Rockstar Just Teased Story DLC",
-   "first_seen": "2026-12-20T03:10:53Z",
-   "updated": "2026-12-20T03:10:53Z",
-   "items": [
-    {
-     "id": "12ef1059b261",
-     "src": "gnews_en",
-     "src_name": "Google News EN",
-     "outlet": "ScreenRant",
-     "group": "media",
-     "weight": 50,
-     "alert": true,
-     "title": "GTA 6 Fans Convinced Rockstar Just Teased Story DLC",
-     "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE0zRFBnbGl1cm5Xc2dkQk5zQVZHb1pudjkxd1dWeE02T1ZfWm91dGdGZmpVU2N2WXBUbkRVSFJjVThCa1c5UVJxWGhvekw0WVpjeDg1ZDlVeWs?oc=5",
-     "ts": "2026-12-20T03:00:00Z",
      "summary": ""
     }
    ],
@@ -68001,10 +68025,10 @@
  ],
  "meta": {
   "started": "2026-10-14T06:27:48Z",
-  "last_run": "2026-12-20T04:31:15Z",
+  "last_run": "2026-12-20T04:40:53Z",
   "last_log": [
    "rockstar_site: 0/6",
-   "gnews_en: 96/100",
+   "gnews_en: 97/100",
    "gnews_ru: 71/100",
    "gamesbeat: 0/10",
    "vgc: 5/10",
