@@ -4,7 +4,7 @@
    "id": "e9008d1d7d8b",
    "title": "Iran bans sales of Grand Theft Auto VI over violence, sexual content",
    "first_seen": "2026-12-19T20:01:13Z",
-   "updated": "2026-12-20T08:41:01Z",
+   "updated": "2026-12-20T08:50:50Z",
    "items": [
     {
      "id": "e9008d1d7d8b",
@@ -291,12 +291,51 @@
      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQa1JzbENpS29ERXpnWWhBRUJ1NmtWWDFyaWNqUXpqWVBYZHk0VjFIYm5jaFNIWUpnemN1bUE2YURaTlZaV0N1RXp2Vm1velNrcGNOZnVoRnB3cDdBNlpqcm1vVVVxV2Nwd3dLa0g1RmoybGljTDRpS2FaTVJfS0J4dQ?oc=5",
      "ts": "2026-12-20T08:26:15Z",
      "summary": ""
+    },
+    {
+     "id": "621f86b76e74",
+     "src": "gnews_en",
+     "src_name": "Google News EN",
+     "outlet": "The Straits Times",
+     "group": "media",
+     "weight": 50,
+     "alert": true,
+     "title": "Iran bans GTA VI over violence, nudity: Gaming regulator",
+     "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOWnZLaVdTdE90dlRXOW41Zkh0Q2FVOEdZaXlsNlR5ZGFLX2R3TFotdjFVRE9Obmw2TmFmWFNrT2F6MGt6MmZkWUkyckNJWTlydTM0bUZNZ1Fva1hjWU1DRGZLSkljb0p4a01jWWNTZUpqYWFKODJLWDJId2VLX3k0TE94eDAyLUxLTnpnS3ZrRjhjalVhQnF3WGpFT01heEhKcjdvQ0Z2NzctSUhTZlczWDhRME5xMnhVckxGNUp6Yw?oc=5",
+     "ts": "2026-12-20T08:05:00Z",
+     "summary": ""
     }
    ],
    "tags": [],
    "score": 75,
    "level": "PROBABLE",
    "alerted": "late",
+   "status": "new"
+  },
+  {
+   "id": "85d341b3cd0d",
+   "title": "Naked man yelled about Grand Theft Auto VI after deadly shooting in North Carolina: report",
+   "first_seen": "2026-12-20T08:50:50Z",
+   "updated": "2026-12-20T08:50:50Z",
+   "items": [
+    {
+     "id": "85d341b3cd0d",
+     "src": "gnews_en",
+     "src_name": "Google News EN",
+     "outlet": "The National News Desk",
+     "group": "media",
+     "weight": 50,
+     "alert": true,
+     "title": "Naked man yelled about Grand Theft Auto VI after deadly shooting in North Carolina: report",
+     "url": "https://news.google.com/rss/articles/CBMiogNBVV95cUxQZWVIYWx3VUphS2ktdVoxb1o3RmtGbHlXY1Y3NE1hZ2VhUEhpcVVTRE1ZcGJwdzk5c3NBcVIwQ0FTQjhwZ0l0ZGltYkh1MHkxUHdyR0V3Wjl2M3BJdGpBYkt3ZGZsdU1jZV93NmFZMnEyZUh6T1JZMksyX2RyN2xkN1lXT095OVdTNkRSOWZ3ald0Rkd5ZnduQjFsTGZYNjlWY0lvdVFDNGlVdF9mbXYtN0t5ZmJ2dWxLMVBzLXlTdkZFQjMzUzhjSkZ3cFNHWmxSOC1WWnAtdlYzcGhEbVJwcnlETnJVNVVYc0pPdm5nckFacVdhcTIxUGo4LTRBajJFT1c1RkpfX2dVVDVPYThzYlctM3lLM3B0WjlHZXNMU19za1VOaEVibWVKZUo1WEVRUExlMmNwaXY1a2pMWlM4aEhYSnlvMXA2azEtMXhTb2o1ak8teUNOZTRUUTkzR2RFekFaNTRKTUhvcXB4emdsdDVSa1lnU0xVS1FUVjlyRlZ1XzN4Qm43WHNCdUhmU01feWozWnNJc2hkeEtDOG5JNGdn?oc=5",
+     "ts": "2026-12-20T03:03:17Z",
+     "summary": ""
+    }
+   ],
+   "tags": [],
+   "score": 50,
+   "level": "PROBABLE",
+   "alerted": "",
    "status": "new"
   },
   {
@@ -68125,11 +68164,11 @@
  ],
  "meta": {
   "started": "2026-10-14T06:27:48Z",
-  "last_run": "2026-12-20T08:41:01Z",
+  "last_run": "2026-12-20T08:50:50Z",
   "last_log": [
    "rockstar_site: 0/5",
    "gnews_en: 96/100",
-   "gnews_ru: 70/97",
+   "gnews_ru: 69/96",
    "gamesbeat: 0/10",
    "vgc: 5/10",
    "insider_gaming: 0/10",
@@ -68137,7 +68176,7 @@
    "eurogamer: 0/100",
    "dexerto_gta: 1/50",
    "rockstarintel: 3/10",
-   "gtaboom: 19/30",
+   "gtaboom: 18/30",
    "⚠️ reddit: HTTP Error 404: Not Found",
    "tg_gtavistar: 4/19",
    "tg_gta6deluxe: 8/15",
