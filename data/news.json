@@ -1,6 +1,43 @@
 {
  "stories": [
   {
+   "id": "0e3e565c15b2",
+   "title": "Hottest GTA 6 Characters—Which GTA 6 Characters Are The Sexiest?",
+   "first_seen": "2026-12-21T21:31:15Z",
+   "updated": "2026-12-21T21:31:15Z",
+   "items": [
+    {
+     "id": "0e3e565c15b2",
+     "src": "insider_gaming",
+     "src_name": "Insider Gaming (Tom Henderson)",
+     "outlet": "",
+     "group": "insider",
+     "weight": 65,
+     "alert": true,
+     "title": "Hottest GTA 6 Characters—Which GTA 6 Characters Are The Sexiest?",
+     "url": "https://insider-gaming.com/hottest-gta-6-characters-sexiest-characters/",
+     "ts": "2026-12-21T21:23:28Z",
+     "summary": "As you might know, there are stacks of attractive folks in GTA 6. In this ranking, we'll break down the hottest GTA 6 characters. The post Hottest GTA 6 Characters—Which GTA 6 Characters Are The Sexiest? appeared first on Insider Gaming ."
+    }
+   ],
+   "tags": [],
+   "score": 65,
+   "level": "PROBABLE",
+   "alerted": "yellow",
+   "status": "new",
+   "ai": {
+    "title_ru": "Кто самый горячий персонаж GTA 6? Рейтинг Insider Gaming",
+    "summary": "Insider Gaming (Tom Henderson) опубликовал рейтинг самых привлекательных персонажей GTA 6. В материале разбирают, кто из героев оказался самым «горячим» по версии редакции.",
+    "idea": "Короткий топ-3 самых привлекательных персонажей GTA 6 с кадрами из трейлеров и реакцией Даргана. Зрителю интересно узнать, кто попал в рейтинг и совпало ли это с ожиданиями.",
+    "hook": "Кто в GTA 6 самый горячий? Топ-3 от Insider Gaming — смотри за 30 секунд.",
+    "stars": 3,
+    "scale": 5,
+    "model": "GigaChat-3-Ultra",
+    "at": "2026-12-21T21:31:20Z"
+   },
+   "msg_id": 3914
+  },
+  {
    "id": "4a92e9a56260",
    "title": "Iran bans GTA VI over drug use, sexual content and 'unconventional relationships'",
    "first_seen": "2026-12-21T13:31:09Z",
@@ -67919,44 +67956,18 @@
    "level": "PROBABLE",
    "alerted": "",
    "status": "new"
-  },
-  {
-   "id": "a19ed2f7458a",
-   "title": "Как создавали одного из самых ярких героев GTA 6? Обсудили с Сергеем Диденко, который исполнил роль Рэнди в экшене Rockstar. 2026",
-   "first_seen": "2026-12-14T21:30:56Z",
-   "updated": "2026-12-14T21:30:56Z",
-   "items": [
-    {
-     "id": "a19ed2f7458a",
-     "src": "gnews_ru",
-     "src_name": "Google News RU",
-     "outlet": "ВКонтакте",
-     "group": "media_ru",
-     "weight": 40,
-     "alert": true,
-     "title": "Как создавали одного из самых ярких героев GTA 6? Обсудили с Сергеем Диденко, который исполнил роль Рэнди в экшене Rockstar. 2026",
-     "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE52VXk1X3hqel9ZeF9BSDQtOWFSVzMyS3dWZEN1TWcwdnlXSld3UklGbTJld1JUSGc2dzduVG5XbWVteGZDT1AxZEFERQ?oc=5",
-     "ts": "2026-12-14T14:00:01Z",
-     "summary": ""
-    }
-   ],
-   "tags": [],
-   "score": 40,
-   "level": "PROBABLE",
-   "alerted": "",
-   "status": "new"
   }
  ],
  "meta": {
   "started": "2026-10-14T06:27:48Z",
-  "last_run": "2026-12-21T21:20:56Z",
+  "last_run": "2026-12-21T21:31:21Z",
   "last_log": [
-   "rockstar_site: 0/0",
-   "gnews_en: 97/100",
+   "⚠️ rockstar_site: HTTP Error 429: Too Many Requests",
+   "⚠️ gnews_en: HTTP Error 429: Too Many Requests",
    "gnews_ru: 96/100",
    "gamesbeat: 1/10",
    "vgc: 1/10",
-   "insider_gaming: 2/10",
+   "insider_gaming: 3/10",
    "ign: 0/20",
    "eurogamer: 0/100",
    "dexerto_gta: 2/50",
