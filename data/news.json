@@ -68139,67 +68139,15 @@
    "level": "PROBABLE",
    "alerted": "",
    "status": "new"
-  },
-  {
-   "id": "9e71d4562980",
-   "title": "Актриса Манни Перес, исполнительница роли Лусии из GTA 6, сыграла в киновселенной Marvel",
-   "first_seen": "2026-12-14T22:31:01Z",
-   "updated": "2026-12-14T22:31:01Z",
-   "items": [
-    {
-     "id": "9e71d4562980",
-     "src": "gnews_ru",
-     "src_name": "Google News RU",
-     "outlet": "https://www.championat.ru/",
-     "group": "media_ru",
-     "weight": 40,
-     "alert": true,
-     "title": "Актриса Манни Перес, исполнительница роли Лусии из GTA 6, сыграла в киновселенной Marvel",
-     "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOTThkc0I0MlhXbE93ZDNudXR4M1hkV2JEcjR6U0Q3LXdpQTIyOWN0bTM2THV1WF9VOUpIMnh4S1RqSzBoWjBaQnN1OThMZE1TaG5nR2N6emQ5eE83dG4zS1o5WjNrTzJPWlM3N3RhRlc0WG5GZWREY0xabEdTdExTci1EX0ZpU3hSbE44WGVnX0xiUWtUMDlnRXdwWVUzeHU2dG5HNVBJTVF6X2NLRU13eFlIOGVLY2JpSmJoOFdiZw?oc=5",
-     "ts": "2026-12-14T12:23:30Z",
-     "summary": ""
-    }
-   ],
-   "tags": [],
-   "score": 40,
-   "level": "PROBABLE",
-   "alerted": "",
-   "status": "new"
-  },
-  {
-   "id": "f938a7c27711",
-   "title": "«Отличный способ не дать мне поиграть в GTA 6»: в PS5 британца пробралось комнатное растение и начало жить в консоли",
-   "first_seen": "2026-12-14T22:31:01Z",
-   "updated": "2026-12-14T22:31:01Z",
-   "items": [
-    {
-     "id": "f938a7c27711",
-     "src": "gnews_ru",
-     "src_name": "Google News RU",
-     "outlet": "VGTimes",
-     "group": "media_ru",
-     "weight": 40,
-     "alert": true,
-     "title": "«Отличный способ не дать мне поиграть в GTA 6»: в PS5 британца пробралось комнатное растение и начало жить в консоли",
-     "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNZl80cDBiTnp4dDJGLVhJaFZGQzJ3TTdPTXZURTNXdG9BeV93N0xaU0VhaU11VVI5cGt5eGpOdk53NjhaYjg1U2tLZjhoOWpDZWlmaW9UdmFGRnBRWEgtQzRDVlBLWGpzcnJMcHNfeXd5bFZrYVpJR1BqTVlVLUxVZTBYMUNWOF9CVl8xZ211S0VCOXQ4MkNOUVFpTHVGMEYtTTNHYmFaQzJuRUlzWUk2UmdGZ2ZlUQ?oc=5",
-     "ts": "2026-12-14T22:02:21Z",
-     "summary": ""
-    }
-   ],
-   "tags": [],
-   "score": 40,
-   "level": "PROBABLE",
-   "alerted": "",
-   "status": "new"
   }
  ],
  "meta": {
   "started": "2026-10-14T06:27:48Z",
-  "last_run": "2026-12-21T22:20:58Z",
+  "last_run": "2026-12-21T22:31:10Z",
   "last_log": [
    "rockstar_site: 0/0",
-   "gnews_en: 97/100",
-   "gnews_ru: 96/100",
+   "⚠️ gnews_en: HTTP Error 429: Too Many Requests",
+   "⚠️ gnews_ru: HTTP Error 429: Too Many Requests",
    "gamesbeat: 1/10",
    "vgc: 1/10",
    "insider_gaming: 2/10",
