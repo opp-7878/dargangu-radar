@@ -1,6 +1,46 @@
 {
  "stories": [
   {
+   "id": "9673e7b99cfc",
+   "title": "В одном из онлайн-магазинов появилась страница с объявлением о предзаказе GTA VI",
+   "first_seen": "2026-12-21T01:31:08Z",
+   "updated": "2026-12-21T01:31:08Z",
+   "items": [
+    {
+     "id": "9673e7b99cfc",
+     "src": "gnews_ru",
+     "src_name": "Google News RU",
+     "outlet": "Клуб DNS",
+     "group": "media_ru",
+     "weight": 40,
+     "alert": true,
+     "title": "В одном из онлайн-магазинов появилась страница с объявлением о предзаказе GTA VI",
+     "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBxX1k1Sjhla1RrQjUxTm8ycFZSamVEaFoyQVFrdzBSS0NSZDZYUmJfdGZ0QXpsbWFWMFZVUzJCTV9TZDl3bVRMRk83aHExQdIBwwFBVV95cUxQSkRfWm11bVZRNWpzc181Zl9Oc2kzN2lFQnFrNEQyUUVab3h6ZERSZUZjU1haU1ZDRkdWenZOWGhWQ2tYLU1Ddlp5SXpXbmg0SkFQWEpDU2h0dU1TcTBXbDlSYTU4UUw2NVl4UDA4VVd3UTFOeDFMR1M1ZVpVZGY3X3E3cTRnSUU1U1FZWHdseWE4MUdVM0x1bGJBejB1SHZpWWZNSS11SVBSUk1zaHQtSGpNR09oNE1QT1JaR0NDRnFaVDg?oc=5",
+     "ts": "2026-12-21T00:34:02Z",
+     "summary": ""
+    }
+   ],
+   "tags": [
+    "анонс",
+    "цена/издания"
+   ],
+   "score": 55,
+   "level": "PROBABLE",
+   "alerted": "yellow",
+   "status": "new",
+   "ai": {
+    "title_ru": "❗️ GTA 6: предзаказы всплыли в онлайн-магазине",
+    "summary": "В одном из онлайн-магазинов появилась страница с предзаказом GTA VI, сообщает Клуб DNS. Цены и издания пока не указаны, официального подтверждения от Rockstar нет.",
+    "idea": "Сравнение слитой страницы предзаказа с реальными релизами Rockstar: что обычно указывают и чего не хватает. Зрителю важно понять, фейк это или нет.",
+    "hook": "Страница предзаказа GTA 6 всплыла в магазине — показываю, что на ней не так.",
+    "stars": 3,
+    "scale": 5,
+    "model": "GigaChat-3-Ultra",
+    "at": "2026-12-21T01:31:11Z"
+   },
+   "msg_id": 3861
+  },
+  {
    "id": "22b1f9f25709",
    "title": "Who Plays Kordell Grant In GTA 6?",
    "first_seen": "2026-12-21T01:20:52Z",
@@ -67034,11 +67074,11 @@
  ],
  "meta": {
   "started": "2026-10-14T06:27:48Z",
-  "last_run": "2026-12-21T01:20:52Z",
+  "last_run": "2026-12-21T01:31:11Z",
   "last_log": [
    "rockstar_site: 0/1",
-   "gnews_en: 96/99",
-   "gnews_ru: 82/100",
+   "⚠️ gnews_en: HTTP Error 429: Too Many Requests",
+   "gnews_ru: 84/100",
    "gamesbeat: 1/10",
    "vgc: 0/10",
    "insider_gaming: 0/10",
