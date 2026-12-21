@@ -1,6 +1,58 @@
 {
  "stories": [
   {
+   "id": "7e361675c877",
+   "title": "GTA 6: How to Find the Jet Ski Dog and Dog Island",
+   "first_seen": "2026-12-21T08:01:41Z",
+   "updated": "2026-12-21T08:01:41Z",
+   "items": [
+    {
+     "id": "7e361675c877",
+     "src": "gnews_en",
+     "src_name": "Google News EN",
+     "outlet": "KeenGamer",
+     "group": "media",
+     "weight": 50,
+     "alert": true,
+     "title": "GTA 6: How to Find the Jet Ski Dog and Dog Island",
+     "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQZTlFMVYzckhBTXYzajFvMzdmeC1DWWJOeXMxREt1dHNhVjlWTWRzOFlYYzFHWENYbUdvMjJCckZjQ1ZFTFFOX2Y5TzRQaFlFUWxGR3RTVk81eHZuOWlRNVQ3cjBUOXFGYkZJQk1QcXl6bjhydkg2eklqNkxYaFJ5ZHU3Y2ZBUmJhX3dBa0YwZkxrbkhndUE?oc=5",
+     "ts": "2026-12-21T07:47:48Z",
+     "summary": ""
+    }
+   ],
+   "tags": [],
+   "score": 50,
+   "level": "PROBABLE",
+   "alerted": "",
+   "status": "new"
+  },
+  {
+   "id": "9c9c061a06b7",
+   "title": "A player benchmarked the VODKA 0.9.0 build of the Grand Theft Auto VI port on a GeForce RTX 4070 graphics card at native 1080p resolution.",
+   "first_seen": "2026-12-21T08:01:41Z",
+   "updated": "2026-12-21T08:01:41Z",
+   "items": [
+    {
+     "id": "9c9c061a06b7",
+     "src": "gnews_en",
+     "src_name": "Google News EN",
+     "outlet": "GameGPU",
+     "group": "media",
+     "weight": 50,
+     "alert": true,
+     "title": "A player benchmarked the VODKA 0.9.0 build of the Grand Theft Auto VI port on a GeForce RTX 4070 graphics card at native 1080p resolution.",
+     "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOMHNRS01KTkcxUnVxdGhZUUNQUUZfc0ZvUXQyMTRPTVRnN2VCSHB4OUw4YkpXSjJ2SkNlaUFvZU9VRGwybXhxN0tTLW9SNlp6N0JxT2o4OEVlcXZOenNEaU1mc1dzUzkzLUZ1UzNyV042a1JrQ0tiaGdOWTF5X1VMS2ViTVNCM2lKVjlCU1ZWM0drMElNbElUcDNqNVN4dmoxanpEaUI4dm0yRG4zMUFvcmNJdGRCbDREUEttdmxJT0Q3MktXbTFJMl9fRmdpcnhwajFoWE9iX0NqNjR4b1k0ckVpNG9yZ0Y2T2p3?oc=5",
+     "ts": "2026-12-21T07:52:08Z",
+     "summary": ""
+    }
+   ],
+   "tags": [],
+   "score": 50,
+   "level": "PROBABLE",
+   "alerted": "",
+   "status": "new"
+  },
+  {
    "id": "e1971a1bb347",
    "title": "Take-Two Sends Cease-and-Desist Notices Over GTA 6 PC Port",
    "first_seen": "2026-12-21T01:40:52Z",
@@ -67990,10 +68042,10 @@
  ],
  "meta": {
   "started": "2026-10-14T06:27:48Z",
-  "last_run": "2026-12-21T07:51:01Z",
+  "last_run": "2026-12-21T08:01:41Z",
   "last_log": [
-   "rockstar_site: 0/1",
-   "gnews_en: 95/99",
+   "⚠️ rockstar_site: HTTP Error 429: Too Many Requests",
+   "gnews_en: 93/99",
    "gnews_ru: 91/100",
    "gamesbeat: 1/10",
    "vgc: 0/10",
@@ -68003,7 +68055,7 @@
    "dexerto_gta: 0/50",
    "rockstarintel: 0/10",
    "gtaboom: 5/30",
-   "⚠️ reddit: HTTP Error 429: Too Many Requests",
+   "⚠️ reddit: HTTP Error 404: Not Found",
    "tg_gtavistar: 3/19",
    "tg_gta6deluxe: 8/16",
    "tg_gta6_m: 2/3",
