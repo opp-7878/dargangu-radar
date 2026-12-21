@@ -1,6 +1,32 @@
 {
  "stories": [
   {
+   "id": "83bd56fe3f2e",
+   "title": "GTA VI побила исторический рекорд Twitch с 3,3 млн одновременных зрителей — Twitch Tracker",
+   "first_seen": "2026-12-21T03:01:17Z",
+   "updated": "2026-12-21T03:01:17Z",
+   "items": [
+    {
+     "id": "83bd56fe3f2e",
+     "src": "gnews_ru",
+     "src_name": "Google News RU",
+     "outlet": "Клуб DNS",
+     "group": "media_ru",
+     "weight": 40,
+     "alert": true,
+     "title": "GTA VI побила исторический рекорд Twitch с 3,3 млн одновременных зрителей — Twitch Tracker",
+     "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPQ2VnYWhiX3hMWVdTNU15cVlmRjRHMlM2aERCRW1ZbDJRTGRmRGI3a2RPWDJDclpONTB5dVoySUJQMnV3YTNlVGc3M1ZqUTFKOE5sX3FDeHFPWTBDXzl2NUF5OWtiaTNMMFNUQ05pVjVEWFpKYXY2RDI1YTNFTmxlb05rM2dpVUxsOThaUzJEVVFmX1gzUFJPVFNPSFJZcUtyQ2dzUGp6UFNlMmExT0xoaXU2Rmo4WUJtbkRmSDYwQdIBxAFBVV95cUxQU3dyTk0ydl8wYVd1TU04WTkwV3gxSmg0SUFFZGVrZjVIVmwya0liWGR2S0JvVEQwdlhfVHhuYlJtcmlWaERveFotM29xX0dPRHk5dU82a0dnTGd1U0thSlRHRHRmeEd2enBfS1VvQXQ0eWwwb3EwbkQ4TTBZUkpDWjBscFJWMzdLcVRqU2paVnJTZDVMRzJCWHh2bUtaWlVWLUVFN0VOSmdYRGNJazlCYkhTRzY4NU4xYUFiS3AzYW1BNkxM?oc=5",
+     "ts": "2026-12-21T01:30:26Z",
+     "summary": ""
+    }
+   ],
+   "tags": [],
+   "score": 40,
+   "level": "PROBABLE",
+   "alerted": "",
+   "status": "new"
+  },
+  {
    "id": "e1971a1bb347",
    "title": "Take-Two Sends Cease-and-Desist Notices Over GTA 6 PC Port",
    "first_seen": "2026-12-21T01:40:52Z",
@@ -67215,43 +67241,15 @@
    "level": "PROBABLE",
    "alerted": "",
    "status": "new"
-  },
-  {
-   "id": "e7a6f7e9eb24",
-   "title": "GTA 6 Randy's Wish List Payouts and Condition Bonuses",
-   "first_seen": "2026-12-14T03:01:15Z",
-   "updated": "2026-12-14T03:01:15Z",
-   "items": [
-    {
-     "id": "e7a6f7e9eb24",
-     "src": "gtaboom",
-     "src_name": "GTA Boom",
-     "outlet": "",
-     "group": "fansite",
-     "weight": 45,
-     "alert": true,
-     "title": "GTA 6 Randy's Wish List Payouts and Condition Bonuses",
-     "url": "https://www.gtaboom.com/gta-6-randys-wish-list-payouts-6813",
-     "ts": "2026-12-14T02:55:12Z",
-     "summary": "Randy’s Wish List runs paid $6,390 to $20,615 before clean bonuses of up to $7,500, while scrapes cost $950 on the police garage Infernus run."
-    }
-   ],
-   "tags": [
-    "цена/издания"
-   ],
-   "score": 60,
-   "level": "PROBABLE",
-   "alerted": "dup",
-   "status": "new"
   }
  ],
  "meta": {
   "started": "2026-10-14T06:27:48Z",
-  "last_run": "2026-12-21T02:51:07Z",
+  "last_run": "2026-12-21T03:01:18Z",
   "last_log": [
    "rockstar_site: 0/1",
-   "gnews_en: 96/99",
-   "gnews_ru: 86/100",
+   "⚠️ gnews_en: HTTP Error 429: Too Many Requests",
+   "gnews_ru: 83/100",
    "gamesbeat: 1/10",
    "vgc: 0/10",
    "insider_gaming: 0/10",
