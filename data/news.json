@@ -1,6 +1,32 @@
 {
  "stories": [
   {
+   "id": "c463acd62644",
+   "title": "Пользователи нашли намек на GTA VI на карте Google Maps",
+   "first_seen": "2026-12-21T19:21:05Z",
+   "updated": "2026-12-21T19:21:05Z",
+   "items": [
+    {
+     "id": "c463acd62644",
+     "src": "gnews_ru",
+     "src_name": "Google News RU",
+     "outlet": "Клуб DNS",
+     "group": "media_ru",
+     "weight": 40,
+     "alert": true,
+     "title": "Пользователи нашли намек на GTA VI на карте Google Maps",
+     "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNN2VlMXd1bXQ1Y0tDSnZUcUJGOTNqNkRST2o5anFJaUZTOGFPMC0wVmUzaEk3R1BfWkp3YmtCVDFSdjBkalFDX0xhUUQ4bHFtQ2hyeXBLNjhLXzFpQkRBb1o0WjV2RXBxSzNNbmJ2Uk9NNk1EOHQtQW9ucmY3X2NVM3FBT1lFMy14b0ZHdDB3ZHRNbFlYeU9uQk9GUDNqdno5cGxlSUY5WjhmRVVhUVBz0gG0AUFVX3lxTFA2TG9HRlF6bWp2a2pzLXY5U0FTSGRXQ2dzRnVBUjc3N01rLTJyeEt4cUMwVG81WHk5ODk2WlYwTUE5SzZCNXJEUVhLZ3p4VkxybzhQUXg4ZGR3Wl9QNkkyYXJ0RzNuc0hyS0YweGFnZVh3eVN1ZmJHM0c3SmJNdFl6elFraTYxOEJYdk1abC1HRVppdWdNRUNLM2k2VHByRmZad2lNSlNTTG5CRUlMT0tvcFVEMw?oc=5",
+     "ts": "2026-12-21T17:43:25Z",
+     "summary": ""
+    }
+   ],
+   "tags": [],
+   "score": 40,
+   "level": "PROBABLE",
+   "alerted": "",
+   "status": "new"
+  },
+  {
    "id": "e3381557bfcd",
    "title": "GTA 6 Online leak debunked as insider reveals Rockstar has “hidden” everything",
    "first_seen": "2026-12-20T21:01:13Z",
@@ -67309,12 +67335,12 @@
  ],
  "meta": {
   "started": "2026-10-14T06:27:48Z",
-  "last_run": "2026-12-21T19:11:19Z",
+  "last_run": "2026-12-21T19:21:05Z",
   "last_log": [
    "rockstar_site: 0/1",
    "gnews_en: 97/100",
-   "gnews_ru: 97/100",
-   "gamesbeat: 1/10",
+   "gnews_ru: 96/100",
+   "gamesbeat: 2/10",
    "vgc: 1/10",
    "insider_gaming: 1/10",
    "ign: 5/20",
