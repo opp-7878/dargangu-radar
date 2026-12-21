@@ -67928,78 +67928,15 @@
    "level": "PROBABLE",
    "alerted": "",
    "status": "new"
-  },
-  {
-   "id": "df6c4f0f0075",
-   "title": "Xbox responds as GTA 6 players get banned for completing missions",
-   "first_seen": "2026-12-14T11:01:16Z",
-   "updated": "2026-12-14T11:01:16Z",
-   "items": [
-    {
-     "id": "df6c4f0f0075",
-     "src": "dexerto_gta",
-     "src_name": "Dexerto GTA",
-     "outlet": "",
-     "group": "media",
-     "weight": 60,
-     "alert": true,
-     "title": "Xbox responds as GTA 6 players get banned for completing missions",
-     "url": "https://www.dexerto.com/gta/xbox-responds-as-gta-6-players-get-banned-for-completing-missions-3436383/",
-     "ts": "2026-12-14T10:07:46Z",
-     "summary": "Xbox has responded after a number of Grand Theft Auto 6 players have been banned for simply unlocking an achievement that comes with completing Chapter 2."
-    }
-   ],
-   "tags": [],
-   "score": 60,
-   "level": "PROBABLE",
-   "alerted": "yellow",
-   "status": "new",
-   "ai": {
-    "title_ru": "Игроков GTA 6 банят за прохождение 2 главы — ответ Xbox",
-    "summary": "Xbox прокомментировала баны в GTA 6: игроков блокировали за разблокировку достижения при завершении 2 главы. По данным Dexerto, проблема связана с автоматическими санкциями за получение ачивки.",
-    "idea": "Короткий разбор: за что прилетели баны, как отреагировал Xbox и что делать игрокам. Зрителю важно понять, как не словить бан и когда починят.",
-    "hook": "Банят за прохождение GTA 6? Разбираем, что ответил Xbox.",
-    "stars": 4,
-    "scale": 5,
-    "model": "GigaChat-3-Ultra",
-    "at": "2026-12-14T11:01:20Z"
-   },
-   "msg_id": 3525
-  },
-  {
-   "id": "6478482366cb",
-   "title": "Обычный день в Вайс-Сити Куда улетел этот человек до сих пор тайна 6️⃣ GTA VI News 💝 💬 Наш чатик",
-   "first_seen": "2026-12-14T11:01:16Z",
-   "updated": "2026-12-14T11:01:16Z",
-   "items": [
-    {
-     "id": "6478482366cb",
-     "src": "tg_gtavistar",
-     "src_name": "TG @GTAVIStar",
-     "outlet": "",
-     "group": "telegram_ru",
-     "weight": 45,
-     "alert": true,
-     "title": "Обычный день в Вайс-Сити Куда улетел этот человек до сих пор тайна 6️⃣ GTA VI News 💝 💬 Наш чатик",
-     "url": "https://t.me/GTAVIStar/1200",
-     "ts": "2026-12-14T10:58:15Z",
-     "summary": "Обычный день в Вайс-Сити Куда улетел этот человек до сих пор тайна 6️⃣ GTA VI News 💝 💬 Наш чатик"
-    }
-   ],
-   "tags": [],
-   "score": 45,
-   "level": "PROBABLE",
-   "alerted": "",
-   "status": "new"
   }
  ],
  "meta": {
   "started": "2026-10-14T06:27:48Z",
-  "last_run": "2026-12-21T10:50:55Z",
+  "last_run": "2026-12-21T11:01:36Z",
   "last_log": [
-   "rockstar_site: 0/1",
-   "gnews_en: 94/100",
-   "gnews_ru: 90/100",
+   "⚠️ rockstar_site: HTTP Error 429: Too Many Requests",
+   "⚠️ gnews_en: HTTP Error 503: Service Unavailable",
+   "⚠️ gnews_ru: HTTP Error 503: Service Unavailable",
    "gamesbeat: 1/10",
    "vgc: 0/10",
    "insider_gaming: 0/10",
