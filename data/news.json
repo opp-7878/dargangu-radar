@@ -67565,65 +67565,15 @@
    "level": "PROBABLE",
    "alerted": "",
    "status": "new"
-  },
-  {
-   "id": "59f0561fc7dc",
-   "title": "GTA VI Soundtrack: Listen to the 51-Track Justice Score",
-   "first_seen": "2026-12-14T03:40:46Z",
-   "updated": "2026-12-14T05:01:10Z",
-   "items": [
-    {
-     "id": "59f0561fc7dc",
-     "src": "gnews_en",
-     "src_name": "Google News EN",
-     "outlet": "Brave New Coin",
-     "group": "media",
-     "weight": 50,
-     "alert": true,
-     "title": "GTA VI Soundtrack: Listen to the 51-Track Justice Score",
-     "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5ib1NqU3lfUERZZGp1YjFwcDBlQ055alliWU52SXpxb25CSWhJQ2VELUVqVHBoeGVZb0JHVFBNaFNfYlNRM1lKcDBoVmNzLUltSHI5UnhZdzlRWlpoV2pqaGtucTZNcjRIWkpfWndzUHJxbkpmRTZPa0h0N3E0aWM?oc=5",
-     "ts": "2026-12-14T03:36:37Z",
-     "summary": ""
-    },
-    {
-     "id": "f5f2979f694f",
-     "src": "gnews_en",
-     "src_name": "Google News EN",
-     "outlet": "재경일보",
-     "group": "media",
-     "weight": 50,
-     "alert": true,
-     "title": "Justice-composed soundtrack for GTA 6 released as a 51-track album",
-     "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1obFVfb252UGNMRFY5T01IekFyNlhOLWtRTm1KcHpua0NWVnRxNmxuWG5wSTlJenlNdUVWNHhPcFpTYkxNZ0t0OHctZGxpcW5Yam9XRFdUbUJiTHBxWTBRTmV3?oc=5",
-     "ts": "2026-12-14T02:40:05Z",
-     "summary": ""
-    }
-   ],
-   "tags": [],
-   "score": 58,
-   "level": "PROBABLE",
-   "alerted": "yellow",
-   "status": "new",
-   "ai": {
-    "title_ru": "Саундтрек GTA 6 от Justice: 51 трек уже можно слушать",
-    "summary": "По данным Brave New Coin и 재경일보, вышел официальный саундтрек GTA 6 от Justice — альбом на 51 трек. Сообщается, что музыку уже можно слушать.",
-    "idea": "Короткий обзор 51-трекового альбома Justice с нарезкой узнаваемых моментов — зрителю хочется услышать, как звучит GTA 6.",
-    "hook": "51 трек Justice для GTA 6 уже можно слушать — вот как звучит игра.",
-    "stars": 4,
-    "scale": 5,
-    "model": "GigaChat-3-Ultra",
-    "at": "2026-12-14T05:01:14Z"
-   },
-   "msg_id": 3511
   }
  ],
  "meta": {
   "started": "2026-10-14T06:27:48Z",
-  "last_run": "2026-12-21T04:50:53Z",
+  "last_run": "2026-12-21T05:01:18Z",
   "last_log": [
    "rockstar_site: 0/2",
    "gnews_en: 94/99",
-   "gnews_ru: 90/100",
+   "⚠️ gnews_ru: HTTP Error 429: Too Many Requests",
    "gamesbeat: 1/10",
    "vgc: 0/10",
    "insider_gaming: 0/10",
