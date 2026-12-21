@@ -1,6 +1,58 @@
 {
  "stories": [
   {
+   "id": "4a0d28ae9bfb",
+   "title": "Код активации GTA 6 в некоторых странах можно увидеть сквозь коробку",
+   "first_seen": "2026-12-21T05:10:53Z",
+   "updated": "2026-12-21T05:10:53Z",
+   "items": [
+    {
+     "id": "4a0d28ae9bfb",
+     "src": "gnews_ru",
+     "src_name": "Google News RU",
+     "outlet": "Клуб DNS",
+     "group": "media_ru",
+     "weight": 40,
+     "alert": true,
+     "title": "Код активации GTA 6 в некоторых странах можно увидеть сквозь коробку",
+     "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNRGxFR2M2QUpqU1VPS0ZoVGxveVd1RnRMcm5DeENNQ0RUNkpxMEdfX2xoQTJidEtrN09waXAtODUycDFPYThSc0JMRjFncE4xYXhUWFNEYWJqLVpnWkJCSnJRSUgwc0pxUDFXY2RZYmo1TmxXdXlteWt2Y2o3ZjJoUWppMzByaDNsYThvS0pGQUdzV3owcVU2VTZZVmM0VEUwbHVWQjdDVXVlazFtQ0NLUnQ3bjQ2X1E0QVUxRtIBzwFBVV95cUxPXzBiMmVIanNFOXozTmZWNFRGSFRRZEhBUkRIcy1WZmc2UE9PRUFJUDRGZmtiU0Y1WWxpaURIYVc5UkVMaEhCTzNoWkVYS1JsWHk3c1dweXUwZU81VmkwZktWcGpKby1HcE5Md2ExYlM1S1dvWnBlUW4xZVBvalRaQ0FYcFh1bUZGcEUtWE1ia2d1OWctS29DRXpYci1qdEE4VXhsbEZVQlcyOVREM3dPdnBRTG53WXFQbDZZam9EdGNFT0ljUENHWUtpczlxWG8?oc=5",
+     "ts": "2026-12-21T03:45:13Z",
+     "summary": ""
+    }
+   ],
+   "tags": [],
+   "score": 40,
+   "level": "PROBABLE",
+   "alerted": "",
+   "status": "new"
+  },
+  {
+   "id": "cf70478e9a47",
+   "title": "GTA 6 Vapid Ganado review: half muscle car, half pickup, all rust bucket",
+   "first_seen": "2026-12-21T05:10:53Z",
+   "updated": "2026-12-21T05:10:53Z",
+   "items": [
+    {
+     "id": "cf70478e9a47",
+     "src": "gnews_en",
+     "src_name": "Google News EN",
+     "outlet": "Top Gear",
+     "group": "media",
+     "weight": 50,
+     "alert": true,
+     "title": "GTA 6 Vapid Ganado review: half muscle car, half pickup, all rust bucket",
+     "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNam9kNFJiQ1I2azBoNk1jNlJBc0kwNG5IejdDWFU5MGRQb0lwYTVxNWpjNGlMQVZhM01JOGM1THhTWDhUSTRSRWt1MW1tdjNtVGdpVmhXanFpODJJTGo2NWhrT2xFNjZIZThDaWlCVGw3ZXZYa2N6Y291bEVsN2o3OVh5WXRNTzV6QmsxVVloc3ZJYlNrZzRscWdZQS1lNVl4QnNTNFprV0hOV3NVekE?oc=5",
+     "ts": "2026-12-21T05:04:41Z",
+     "summary": ""
+    }
+   ],
+   "tags": [],
+   "score": 50,
+   "level": "PROBABLE",
+   "alerted": "",
+   "status": "new"
+  },
+  {
    "id": "6d5d1ab1a0ca",
    "title": "Раскрыты чит-коды Grand Theft Auto VI — деньги, оружие, транспорт и фильтры",
    "first_seen": "2026-12-21T04:50:53Z",
@@ -67569,11 +67621,11 @@
  ],
  "meta": {
   "started": "2026-10-14T06:27:48Z",
-  "last_run": "2026-12-21T05:01:18Z",
+  "last_run": "2026-12-21T05:10:53Z",
   "last_log": [
    "rockstar_site: 0/2",
    "gnews_en: 94/99",
-   "⚠️ gnews_ru: HTTP Error 429: Too Many Requests",
+   "gnews_ru: 88/100",
    "gamesbeat: 1/10",
    "vgc: 0/10",
    "insider_gaming: 0/10",
