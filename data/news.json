@@ -1,6 +1,84 @@
 {
  "stories": [
   {
+   "id": "64c3ad3e8548",
+   "title": "GTA 6 Alternative Officially Coming Out in January 2027",
+   "first_seen": "2026-12-21T04:01:15Z",
+   "updated": "2026-12-21T04:01:15Z",
+   "items": [
+    {
+     "id": "64c3ad3e8548",
+     "src": "gnews_en",
+     "src_name": "Google News EN",
+     "outlet": "Polygon.com",
+     "group": "media",
+     "weight": 50,
+     "alert": true,
+     "title": "GTA 6 Alternative Officially Coming Out in January 2027",
+     "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9pMmpuT21rT3hwU1ZmajVYQ2toRy1pakZLelg0UE80R25zNUUzUlRXbXhnYUMtYUxKZ0h6ZEZ0dDFXNjY2SnhMcEdob1FhVHNoUVlxSk0zUXNsOXpmb19iVVVSUk02YXJJVmlxbzF3NTg0YVJ1Mk5ya3VZTQ?oc=5",
+     "ts": "2026-12-21T03:30:00Z",
+     "summary": ""
+    }
+   ],
+   "tags": [],
+   "score": 50,
+   "level": "PROBABLE",
+   "alerted": "",
+   "status": "new"
+  },
+  {
+   "id": "bf2f90a80bdf",
+   "title": "Cheryl Stern Steals Peggy's Scooter in GTA 6, Then Feels Guilty",
+   "first_seen": "2026-12-21T04:01:15Z",
+   "updated": "2026-12-21T04:01:15Z",
+   "items": [
+    {
+     "id": "bf2f90a80bdf",
+     "src": "gnews_en",
+     "src_name": "Google News EN",
+     "outlet": "destroy all fanboys!",
+     "group": "media",
+     "weight": 50,
+     "alert": true,
+     "title": "Cheryl Stern Steals Peggy's Scooter in GTA 6, Then Feels Guilty",
+     "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9TeDdub1F1Y284UFN4Wjd3dzUwR2F1aVQ3ZWtRZ1Y0RFFSaE9YVUxPWTNXLTVQaHhqQnJxREdkOGpLclRiTEplMWgweXZ5MndtbmV1a0tEX2EyY0t6LUxsb0xpdVFJeDk0SU1SS0p6bWdFcTJCLWlhc1MyT18?oc=5",
+     "ts": "2026-12-21T03:51:31Z",
+     "summary": ""
+    }
+   ],
+   "tags": [],
+   "score": 50,
+   "level": "PROBABLE",
+   "alerted": "",
+   "status": "new"
+  },
+  {
+   "id": "fa247aee29df",
+   "title": "Now that GTA 6 is here, What’s Next for Red Dead Redemption 3?",
+   "first_seen": "2026-12-21T04:01:15Z",
+   "updated": "2026-12-21T04:01:15Z",
+   "items": [
+    {
+     "id": "fa247aee29df",
+     "src": "gnews_en",
+     "src_name": "Google News EN",
+     "outlet": "www.trillmag.com",
+     "group": "media",
+     "weight": 50,
+     "alert": true,
+     "title": "Now that GTA 6 is here, What’s Next for Red Dead Redemption 3?",
+     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOZmJwaTNqUlh4NzBNbk02cU4zdHhhQjRySmhqbk5sV0tBWmZNOVlPZW5RN1dqR0VjbmU3UG82ZjVTTm9HcjhQMkNqbWRUVGVXd21obHRDdTB6NnhsOWtJaG1IWnd6NkE0VUZQaS1OVzBFZEZCSDR0eDZrWFVkQnZsbWtoZWY0WlhoNElPeF8wWVNWczBzNS15LWROUVR4Zk5LQ2dIbXNzWGpmQQ?oc=5",
+     "ts": "2026-12-21T03:59:37Z",
+     "summary": ""
+    }
+   ],
+   "tags": [],
+   "score": 50,
+   "level": "PROBABLE",
+   "alerted": "",
+   "status": "new"
+  },
+  {
    "id": "c515c1660374",
    "title": "В PCGH потребовали единой лицензии для игр на всех платформах — зачем платить за GTA 6 трижды?",
    "first_seen": "2026-12-21T03:20:50Z",
@@ -67321,11 +67399,11 @@
  ],
  "meta": {
   "started": "2026-10-14T06:27:48Z",
-  "last_run": "2026-12-21T03:50:56Z",
+  "last_run": "2026-12-21T04:01:15Z",
   "last_log": [
    "rockstar_site: 0/2",
    "gnews_en: 94/99",
-   "gnews_ru: 87/100",
+   "⚠️ gnews_ru: HTTP Error 429: Too Many Requests",
    "gamesbeat: 1/10",
    "vgc: 0/10",
    "insider_gaming: 0/10",
