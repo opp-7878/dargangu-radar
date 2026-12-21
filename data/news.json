@@ -1,6 +1,32 @@
 {
  "stories": [
   {
+   "id": "22b1f9f25709",
+   "title": "Who Plays Kordell Grant In GTA 6?",
+   "first_seen": "2026-12-21T01:20:52Z",
+   "updated": "2026-12-21T01:20:52Z",
+   "items": [
+    {
+     "id": "22b1f9f25709",
+     "src": "gnews_en",
+     "src_name": "Google News EN",
+     "outlet": "SVG",
+     "group": "media",
+     "weight": 50,
+     "alert": true,
+     "title": "Who Plays Kordell Grant In GTA 6?",
+     "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFA5WTZwT29TMW1nTUdJMEJxdXBYdVl1MzM2NGxNVExIMFQyVFlNU0RQWGNXSXhBNlN5NzdFU0hyaVBSbTZvRlZseXl6Tk9ZWWRlR29lU0xLR2xQOFNpTmZJQjNrWkhfT1E5Zm9mdHY1cm5LSlhfck9HQWhFQ0M?oc=5",
+     "ts": "2026-12-21T01:00:00Z",
+     "summary": ""
+    }
+   ],
+   "tags": [],
+   "score": 50,
+   "level": "PROBABLE",
+   "alerted": "",
+   "status": "new"
+  },
+  {
    "id": "22c97ceac81f",
    "title": "GTA 6 DLC Map Expansion Narrowed Down to 3 Locations, Fans Think",
    "first_seen": "2026-12-20T21:31:08Z",
@@ -67004,52 +67030,15 @@
    "level": "PROBABLE",
    "alerted": "late",
    "status": "new"
-  },
-  {
-   "id": "483ff4d5c7fd",
-   "title": "Should you kill or spare Halifax in GTA 6?",
-   "first_seen": "2026-12-14T01:20:49Z",
-   "updated": "2026-12-14T01:20:49Z",
-   "items": [
-    {
-     "id": "483ff4d5c7fd",
-     "src": "vgc",
-     "src_name": "VGC",
-     "outlet": "",
-     "group": "media",
-     "weight": 70,
-     "alert": true,
-     "title": "Should you kill or spare Halifax in GTA 6?",
-     "url": "https://www.videogameschronicle.com/guide/should-you-shoot-halifax-in-gta-6-kill-or-spare-him-in-dubious-provenance/",
-     "ts": "2026-12-13T23:00:05Z",
-     "summary": "What happens if you shoot Benjamin Halifax?"
-    }
-   ],
-   "tags": [],
-   "score": 70,
-   "level": "PROBABLE",
-   "alerted": "yellow",
-   "status": "new",
-   "ai": {
-    "title_ru": "❗️Стрелять или пощадить? Что будет с Halifax в GTA 6",
-    "summary": "По данным VGC, в GTA 6 можно убить или пощадить персонажа Бенджамина Халифакса. Издание разбирает, что произойдёт при каждом выборе.",
-    "idea": "Короткий разбор двух исходов: убить или пощадить Халифакса. Зрителю интересно узнать, какой выбор выгоднее и к чему он приведёт.",
-    "hook": "Убить или пощадить Халифакса в GTA 6? Вот что будет.",
-    "stars": 3,
-    "scale": 5,
-    "model": "GigaChat-3-Ultra",
-    "at": "2026-12-14T01:20:52Z"
-   },
-   "msg_id": 3505
   }
  ],
  "meta": {
   "started": "2026-10-14T06:27:48Z",
-  "last_run": "2026-12-21T01:11:01Z",
+  "last_run": "2026-12-21T01:20:52Z",
   "last_log": [
    "rockstar_site: 0/1",
-   "⚠️ gnews_en: HTTP Error 429: Too Many Requests",
-   "gnews_ru: 84/100",
+   "gnews_en: 96/99",
+   "gnews_ru: 82/100",
    "gamesbeat: 1/10",
    "vgc: 0/10",
    "insider_gaming: 0/10",
@@ -67057,7 +67046,7 @@
    "eurogamer: 0/100",
    "dexerto_gta: 0/50",
    "rockstarintel: 0/10",
-   "gtaboom: 15/30",
+   "gtaboom: 1/30",
    "⚠️ reddit: HTTP Error 404: Not Found",
    "tg_gtavistar: 3/19",
    "tg_gta6deluxe: 7/16",
