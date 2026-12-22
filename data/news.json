@@ -68036,80 +68036,15 @@
    "level": "PROBABLE",
    "alerted": "",
    "status": "new"
-  },
-  {
-   "id": "417f2dc84077",
-   "title": "All Tactical Rifles in GTA 6 - GTA 6 Guide",
-   "first_seen": "2026-12-15T01:50:48Z",
-   "updated": "2026-12-15T01:50:48Z",
-   "items": [
-    {
-     "id": "417f2dc84077",
-     "src": "gnews_en",
-     "src_name": "Google News EN",
-     "outlet": "IGN",
-     "group": "media",
-     "weight": 70,
-     "alert": true,
-     "title": "All Tactical Rifles in GTA 6 - GTA 6 Guide",
-     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE14eTRBSGl2Wi1MOTNScjdIaUZaVTZkeWpDMTN2RldvYUZHbEhOSy05X3FYaXR5TU9ndkZReElCYno1Um9OZm9ZdHc0UDR0ZkM3ckk5dlQ0cjFBZmM?oc=5",
-     "ts": "2026-12-15T00:00:00Z",
-     "summary": ""
-    }
-   ],
-   "tags": [],
-   "score": 70,
-   "level": "PROBABLE",
-   "alerted": "yellow",
-   "status": "new",
-   "ai": {
-    "title_ru": "Все тактические винтовки в GTA 6 — полный разбор",
-    "summary": "IGN опубликовал разбор всех тактических винтовок в GTA 6. В материале перечислены модели, их особенности и где их искать.",
-    "idea": "Короткий топ-3 тактических винтовок с показом их в деле и ключевыми отличиями. Зрителю важно быстро понять, что брать в слот.",
-    "hook": "Топ тактических винтовок в GTA 6 — что реально стоит брать в слот.",
-    "stars": 3,
-    "scale": 5,
-    "model": "GigaChat-3-Ultra",
-    "at": "2026-12-15T01:50:51Z"
-   },
-   "msg_id": 3572
-  },
-  {
-   "id": "a93e93fb0bd4",
-   "title": "GTA VI review, major past console exclusives on PC — the most interesting articles of the week",
-   "first_seen": "2026-12-15T01:40:52Z",
-   "updated": "2026-12-15T01:40:52Z",
-   "items": [
-    {
-     "id": "a93e93fb0bd4",
-     "src": "gnews_ru",
-     "src_name": "Google News RU",
-     "outlet": "iXBT.games",
-     "group": "media_ru",
-     "weight": 45,
-     "alert": true,
-     "title": "GTA VI review, major past console exclusives on PC — the most interesting articles of the week",
-     "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNMHZ2LXZ6cFA1STZfYWcydmVocExBWVpla1Rwd1NqRFI5bEtJVHExbzFrb0tJc2J3YzVMZ3lVeUhLZ3FjUUY4RVhDWFpSUXNGMFR3aC13NVN0Ui16RjB4SlgtaXcwam9tMm9DVEg3VklEWnV1bmxiOFZXejJ6ellocWdqYVNoVjFQa1VPVm02b2h4RjJ0WG5qWE16MEdLMGo0ZzNiclJGRTVNajViZ2pCMktqYzl6NEdQQUFBbkRaSG4wMWhOd3V3VFg1UGtRcHZ3SXhybtIB1AFBVV95cUxOSXE4WGhnNlhYdGZxeGY4bTdORkp4MGZwN2pXNGlxYnZWSzYxZkdhR0t0M2xuWlBRaFZCNlFMcmdnc3BGNEx2UzNCc0Y5eGdTeVdrZVB4UFFON2xVRXRKV2h4M202TWRieWlTWXpnWFczd2l3R29yeFRBQnRLbmJOZ0x5RlpERXBOMzE5ZTBnQkx0ZGh1RnBtWm1wNkxINDhrdEkxMzRYSHhRU0NFUkI5OEhTLTdyaS12TmRFR3RGOFZVWDdXV2FzYXFTWVAzclM3VFo4UQ?oc=5",
-     "ts": "2026-12-14T12:51:00Z",
-     "summary": ""
-    }
-   ],
-   "tags": [
-    "ПК"
-   ],
-   "score": 60,
-   "level": "PROBABLE",
-   "alerted": "late",
-   "status": "new"
   }
  ],
  "meta": {
   "started": "2026-10-14T06:27:48Z",
-  "last_run": "2026-12-22T01:40:49Z",
+  "last_run": "2026-12-22T01:50:57Z",
   "last_log": [
    "rockstar_site: 0/1",
    "gnews_en: 97/100",
-   "gnews_ru: 97/100",
+   "gnews_ru: 95/100",
    "gamesbeat: 1/10",
    "vgc: 1/10",
    "insider_gaming: 2/10",
