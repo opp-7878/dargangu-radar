@@ -1,218 +1,10 @@
 {
  "stories": [
   {
-   "id": "05da3c80d0c7",
-   "title": "Day 0 Update #609 – Epic Couldn’t Make GTA VI",
-   "first_seen": "2026-12-22T05:21:10Z",
-   "updated": "2026-12-22T05:21:10Z",
-   "items": [
-    {
-     "id": "05da3c80d0c7",
-     "src": "gnews_en",
-     "src_name": "Google News EN",
-     "outlet": "SmashPad",
-     "group": "media",
-     "weight": 50,
-     "alert": true,
-     "title": "Day 0 Update #609 – Epic Couldn’t Make GTA VI",
-     "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1WeTJBZkxmRHFjT050Uk8zcFVIanF2bXdhc0pESUtEeXdLRENTNENuTVZYSHg1QXEtYlBYSl9ldE1DNTh2Mm5hSm1idEdJZi1nTXB4TFpjWlktNlZJcHdlWHl5VVYtVlRyV3JEZGw0ZXVZWExoWU5PeHE5SQ?oc=5",
-     "ts": "2026-12-22T05:11:10Z",
-     "summary": ""
-    }
-   ],
-   "tags": [],
-   "score": 50,
-   "level": "PROBABLE",
-   "alerted": "",
-   "status": "new"
-  },
-  {
-   "id": "fd39ad40d9af",
-   "title": "Почти 90% игроков не прошли сюжет GTA VI спустя месяц после релиза",
-   "first_seen": "2026-12-21T12:10:59Z",
-   "updated": "2026-12-22T05:11:05Z",
-   "items": [
-    {
-     "id": "fd39ad40d9af",
-     "src": "gnews_ru",
-     "src_name": "Google News RU",
-     "outlet": "https://dungen.ru/",
-     "group": "media_ru",
-     "weight": 40,
-     "alert": true,
-     "title": "GTA 6 прошли лишь 11% игроков спустя месяц после релиза",
-     "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNSnE3M2x0aUE3Nk1mdVA4YlNURXZVdS1DZnc0Y3NxVlRLYkRrSXhUaHdXSkhJY0t2cEhQMkZyU3FWZ0xIT0tRc25WNG9leHlYQXVmS3Bfdk1YVUliWHNyS2F1U05wa2IzT0hOTmdZY2FLQ2ZnRzRMSXUyWmdWNkxPVVB3?oc=5",
-     "ts": "2026-12-21T12:01:36Z",
-     "summary": ""
-    },
-    {
-     "id": "b0ffa8234bc3",
-     "src": "gnews_ru",
-     "src_name": "Google News RU",
-     "outlet": "Igromania.ru",
-     "group": "media_ru",
-     "weight": 40,
-     "alert": true,
-     "title": "Сюжет GTA 6 прошли лишь около 11% игроков на PS5 и Xbox Series за месяц с момента релиза",
-     "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPS21FWHNKSkF5eDJiUWN3bDFRM19Gb1J3cjN4dnZkNEFIRFd1THF5Y0JhbzNaZENfM0tkY2c0cERIQUo2bUV3SkdyWEtJQTczeTY1WHhPTTNfYTNSLTF3LXpwNzRLMG94WThwRld0MkY4aVZSQVlBWGt6OG1Ob1dSb3JiNG03X1lZVjg0OU0xTy1ZaFV4d290UVBTMy1EYnBWajZMbjVvMnRSRG9nYnJzZDZndUl1NTBKTXRFUVQ3bzZVbkVwQVVkSmtB?oc=5",
-     "ts": "2026-12-21T15:50:25Z",
-     "summary": ""
-    },
-    {
-     "id": "342cb4f24747",
-     "src": "gnews_ru",
-     "src_name": "Google News RU",
-     "outlet": "Techora.ru",
-     "group": "media_ru",
-     "weight": 40,
-     "alert": true,
-     "title": "Спустя месяц после релиза GTA 6 лишь 11,4% игроков на PS5 прошли сюжет",
-     "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE96MjdTLUpwTm5vUFlMcUxIYjRxZkh1Zy05R2IxZXVLdnNLY0pyVU0zWTF5V0dONTZzTk9jbG4tQWtBNHZJcl9SZ2toLW83VTJ4MHE0ZlBabklDWHEyTFh5UThxYjczcnpqRlQwWV9xLS0xeGJBR2QyUA?oc=5",
-     "ts": "2026-12-21T18:02:53Z",
-     "summary": ""
-    },
-    {
-     "id": "3ff8f2494f7c",
-     "src": "gnews_ru",
-     "src_name": "Google News RU",
-     "outlet": "iXBT.games",
-     "group": "media_ru",
-     "weight": 45,
-     "alert": true,
-     "title": "Почти 90% игроков не прошли сюжет GTA VI спустя месяц после релиза",
-     "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOQlFoVmYyNFB5Qnp4S3RKbEVocDJQWFJ5VUkxa1hFay1XdHgwZFhYOFJlMW8tTDF3NnBac2hmcjJfSGtlNmZ4amltbUxrai15UkhEWXFjeEw1SGNON2JVcWYzWnVzbDh6RzhSR2VyV0VBWUQ1eG9qem1aZjJ6bHJuWjhYVXBxbkxHcmxIQURVNTV5aVYyS3I2ZkNZNWUtLTlSMTBGcV9tbEllcnVL0gGyAUFVX3lxTE1PMU03RTJkMGNSeFRaMVlfZUFqay1scy1TNXJvdE5DRUQ1OVlGR3c5X045d3VRTnNCZkxQVHlmT2ptWnB2VlZoaWowellrZjl0bnp5dXdYZHg3UzlNbWhYaXZseE5ncUZnYWNQdU9RMW5la0JZTE02NjRxa1dVWUFzaTlYODZjTFdzQXVjcGpDLUJ5LTdjREQ3ZU9uQm5fcDhvSUFvbWFoUHVvTGJ0V1pTWGc?oc=5",
-     "ts": "2026-12-22T04:53:00Z",
-     "summary": ""
-    }
-   ],
-   "tags": [],
-   "score": 69,
-   "level": "PROBABLE",
-   "alerted": "late",
-   "status": "new"
-  },
-  {
-   "id": "30fdec2f2df0",
-   "title": "Создатель GTA обвинил Rockstar в удалении роликов с первыми частями игры",
-   "first_seen": "2026-12-22T05:11:05Z",
-   "updated": "2026-12-22T05:11:05Z",
-   "items": [
-    {
-     "id": "30fdec2f2df0",
-     "src": "gnews_ru",
-     "src_name": "Google News RU",
-     "outlet": "Клуб DNS",
-     "group": "media_ru",
-     "weight": 40,
-     "alert": true,
-     "title": "Создатель GTA обвинил Rockstar в удалении роликов с первыми частями игры",
-     "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNSGNCSzZiN1JOMFRHRFdHMVdMOHNhNVZNU1dCczhSejkxYWtkdU1vVEFtWDRvRGtXbVMwOWNKb2JmaEJNZkRfQjNDcmItR2hqRGlubGFCbWo2MjFTYmc1b295LWljVHhEMHlTQ2I1eXJwODF3bU15ZTdONUFrZVN0ZzgzYXNvbUVxYy1Bbmo0TndfbDQtQXNQUGROQVdyTzdJb3ZWSGEyek4xRlJDalczQng0TzZIU0FnZ1g5TtIBwgFBVV95cUxNWWJ3RjAtendVd0RwOHk0aGxQTTNHZmktQXFEVkF1R3dqcWJINWhQWDdCSU9BUlNmTHJzeGozWXYyNFQ3YjN0ZEM2YXdDU1JsamxtV2JiZ0hnU1p1NFZvcTAxQzB2aG9Maks4WmQ5ZVAyWUt2TVRvbUFmN1FNcGdGQ0sxQU95VDdqN1c5RExxaGFwT3NMXzI4UXM3Nlp4R1E1RUdVcVRjQzN0SmF2aEl5M3d0QXExd042NU1SNHZ4cElUZw?oc=5",
-     "ts": "2026-12-22T03:54:08Z",
-     "summary": ""
-    }
-   ],
-   "tags": [],
-   "score": 40,
-   "level": "PROBABLE",
-   "alerted": "",
-   "status": "new"
-  },
-  {
-   "id": "dcf197abb94e",
-   "title": "Where tyres fear to tread: the best drive in GTA 6 isn’t a drive at all",
-   "first_seen": "2026-12-22T05:11:05Z",
-   "updated": "2026-12-22T05:11:05Z",
-   "items": [
-    {
-     "id": "dcf197abb94e",
-     "src": "gnews_en",
-     "src_name": "Google News EN",
-     "outlet": "Top Gear",
-     "group": "media",
-     "weight": 50,
-     "alert": true,
-     "title": "Where tyres fear to tread: the best drive in GTA 6 isn’t a drive at all",
-     "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNTVVXaDRKNGpzckpTSTVyOUR4SWZ2ekhoX0JqZC1qQlloNHZzbEQ5cnhPUnVDYVpoeE9GNnVNSDN5VEYyX2R4anVNSTJ3ZVVSUHRSUDRWVWgwVmhOR0hLNGlzMTBmTGZXMllkNHVON3U3QkxheW01aFJ1VFdKbnlDUXNrQnNaTEQ3NjlPelJMZG53VWRoWHRiZ2oydXg?oc=5",
-     "ts": "2026-12-22T05:01:46Z",
-     "summary": ""
-    }
-   ],
-   "tags": [],
-   "score": 50,
-   "level": "PROBABLE",
-   "alerted": "",
-   "status": "new"
-  },
-  {
-   "id": "954989c571c2",
-   "title": "GTA VI появилась в гейминге Игромира — можно играть без консоли в браузере и на телевизоре",
-   "first_seen": "2026-12-21T12:01:22Z",
-   "updated": "2026-12-22T05:01:17Z",
-   "items": [
-    {
-     "id": "954989c571c2",
-     "src": "gnews_ru",
-     "src_name": "Google News RU",
-     "outlet": "GeekCity",
-     "group": "media_ru",
-     "weight": 40,
-     "alert": true,
-     "title": "GTA VI появилась в гейминге Игромира — можно играть без консоли в браузере и на телевизоре",
-     "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOZDFDaS1tRm50cnF2ZGwxUG9DbmdYaUEySlpyc2psMW1RNzdLRnY1ZkZock9VeXhhNEdaUEYyYlFrOFA4a2ZXdi1laGhXOU1kcDBDUHFYeUl2TUI0aVBDbG5tWTlSUzI4aTRWSDd6TDlZUjJubkF0d29KT21KTGZsckl3ZFBOZ1lFY2c2cEJUY01QMXpiSG00eEJfajhzUHBSR2JaRzVrU1RUU0g4TWc?oc=5",
-     "ts": "2026-12-21T10:03:11Z",
-     "summary": ""
-    },
-    {
-     "id": "666ce58a67e0",
-     "src": "gnews_ru",
-     "src_name": "Google News RU",
-     "outlet": "Будь Мобильным!",
-     "group": "media_ru",
-     "weight": 40,
-     "alert": true,
-     "title": "GTA VI — в облаке Игромира: без консоли, в браузере и на телевизоре",
-     "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNZTlLVnpSUE8yU2I0dTM5Z2l0enpJYklXbU02ZkVTQzQ5a0JYZVVZTnUybG1QQUk2eVBqRVNxd0p6UUVlR3lYWXVTQmtMWTdZQ3VHRWFhTXRNcWR0NV80cTFMWmFCakgtS05Hc1R3aG9sZWhhRDRuZWstOG9hOVNSQ21Wc3lGNF81TWt4aW1XbzFMMnVWb1R3TA?oc=5",
-     "ts": "2026-12-22T04:57:13Z",
-     "summary": ""
-    }
-   ],
-   "tags": [],
-   "score": 48,
-   "level": "PROBABLE",
-   "alerted": "",
-   "status": "new"
-  },
-  {
-   "id": "f1b0d247e32c",
-   "title": "Детали предстоящего релиза GTA 6 стали известны благодаря европейскому ритейлеру",
-   "first_seen": "2026-12-22T05:01:17Z",
-   "updated": "2026-12-22T05:01:17Z",
-   "items": [
-    {
-     "id": "f1b0d247e32c",
-     "src": "gnews_ru",
-     "src_name": "Google News RU",
-     "outlet": "Клуб DNS",
-     "group": "media_ru",
-     "weight": 40,
-     "alert": true,
-     "title": "Детали предстоящего релиза GTA 6 стали известны благодаря европейскому ритейлеру",
-     "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNbUJuNHVoeVBEVnRhOG1hY2kwMk5ONGR2MTAwUTZNUzEyVzJ5UG1pTWtTM1lIUnF4NkpxNTRFTlViMXN3MjltZFJBMVV1OUk4TmlsWkVXYUp2Y3J6TllxQ1RycUJWZnFJWC1KenZ1UkJ1eFVfMG9UU3gwTVZ1a1BLWHoyazNGalk4QV8yYkNDdjFOelpkSFp0SzIzVmdIY1AxeElkQWYzVERWM0s1TGVkLUh4MGQ2OEhLUGstWkVwY0lBZ9IBxwFBVV95cUxQcVhXZVRIV3RsQV9oVllxQmMxWDNnR1lUZDR3RWJGUGNZLWlkN3A2dHBwbldfTFVEMHgycHF1V3cySWFjRVl2MVo3VVB2LXpsSkp2cmxITTlKeEtNSGYzVzV6c2ZmWWxXNmJfUTE5MGMtOUVrLXNsRFFqVkNXOHBqXzIyd21wcVJiWkFLOWktd0dnYkR3aXVsb3B2eG1ZckQ0enVqeHZYN0xKclVOX0xVUmR6Y1B2VVZHOEs0aTQ1OURNeDY2ZkhB?oc=5",
-     "ts": "2026-12-21T23:37:22Z",
-     "summary": ""
-    }
-   ],
-   "tags": [],
-   "score": 40,
-   "level": "PROBABLE",
-   "alerted": "",
-   "status": "new"
-  },
-  {
    "id": "4a92e9a56260",
    "title": "Iran bans GTA VI over drug use, sexual content and 'unconventional relationships'",
    "first_seen": "2026-12-21T13:31:09Z",
-   "updated": "2026-12-22T04:50:54Z",
+   "updated": "2026-12-22T05:31:09Z",
    "items": [
     {
      "id": "4a92e9a56260",
@@ -590,12 +382,337 @@
      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQekgzWXZxTGdodF9DTnhBcWY2MFlXMFVGb24yT3l4OEUxOHZLTGlETlY3blZyNU9uRnZyLVJJeE1mbG4tOGNXZ1NHWkJxQkU1OGs4YldkOHZpcXdwUEw1c3dIRmpuam5hTmtUVVJsSXZxQklMYmRxNkc2N0lNWXBSck90Z2lraENSLVJWYUYzRWhKRHk4REtvNVlWVm80SGwxVmctVTFyTUk0S3puYUp3azhJeFBKWDZh?oc=5",
      "ts": "2026-12-21T19:55:23Z",
      "summary": ""
+    },
+    {
+     "id": "24803fe6b6fe",
+     "src": "gnews_en",
+     "src_name": "Google News EN",
+     "outlet": "TMJ4 News",
+     "group": "media",
+     "weight": 50,
+     "alert": true,
+     "title": "Iran bans GTA VI over drug use, sexual content and ‘unconventional relationships’",
+     "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQZUhJZGVSUmliRGRXTUxReTViYkdLQThpSzJBbG9KOVdob0pWZzY3UGdPeHduZHFoSGN6QWV5SlJqUFYtdGVkV1FxanduRDg1bFBMVm1aV3ZXbGRrR3JvWkUzMzNyYzNhOG5QWGlDdk5sWFE3OXRPQ0tIbnAxbzlNSDlNMTFJb2FXeDRlUnVadWhLaUpCem40dzBnenczWU5iMzdIQm5nck54bnpiWlZGN3RJMnBXdERz?oc=5",
+     "ts": "2026-12-22T04:11:26Z",
+     "summary": ""
     }
    ],
    "tags": [],
    "score": 75,
    "level": "PROBABLE",
    "alerted": "late",
+   "status": "new"
+  },
+  {
+   "id": "7449981c595e",
+   "title": "GTA 6 PSA: Do Not Grind Money for the Best Ending Before Reading This",
+   "first_seen": "2026-12-22T05:31:09Z",
+   "updated": "2026-12-22T05:31:09Z",
+   "items": [
+    {
+     "id": "7449981c595e",
+     "src": "gnews_en",
+     "src_name": "Google News EN",
+     "outlet": "IMDb",
+     "group": "media",
+     "weight": 50,
+     "alert": true,
+     "title": "GTA 6 PSA: Do Not Grind Money for the Best Ending Before Reading This",
+     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE12UHlsYTZiVkN4UnppLVVwbW9GUG1jRHluSG9HblBJbl9ESU1PYXpReHZLbEtpMkhpOWxnTHJBRkxtMEhBc2piWDIyaDR5MXRhWENuSkgtcTJzT2tYSS1Sa0ZEc25xXzQ?oc=5",
+     "ts": "2026-12-21T22:53:30Z",
+     "summary": ""
+    }
+   ],
+   "tags": [],
+   "score": 50,
+   "level": "PROBABLE",
+   "alerted": "",
+   "status": "new"
+  },
+  {
+   "id": "acb1c1d39139",
+   "title": "How To Deal With Guard Dogs In GTA 6",
+   "first_seen": "2026-12-22T05:31:09Z",
+   "updated": "2026-12-22T05:31:09Z",
+   "items": [
+    {
+     "id": "acb1c1d39139",
+     "src": "gnews_en",
+     "src_name": "Google News EN",
+     "outlet": "IMDb",
+     "group": "media",
+     "weight": 50,
+     "alert": true,
+     "title": "How To Deal With Guard Dogs In GTA 6",
+     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5XckY0NElhSzAxMFVTXzBfSWdFQ0hVaE92M3RKUEU5YlVham5fSWR2ZkRuSm5IanpNWVNmN1l6NlRTV3NGTG1BUUVXNlFGYjFvWlBpWEpRT1laXzFyaHVVeklRbmw4MDQ?oc=5",
+     "ts": "2026-12-22T03:41:21Z",
+     "summary": ""
+    }
+   ],
+   "tags": [],
+   "score": 50,
+   "level": "PROBABLE",
+   "alerted": "",
+   "status": "new"
+  },
+  {
+   "id": "b8bdbea307b8",
+   "title": "В PCGH потребовали единой лицензии для игр на всех платформах — зачем платить за GTA 6 трижды?",
+   "first_seen": "2026-12-22T05:31:09Z",
+   "updated": "2026-12-22T05:31:09Z",
+   "items": [
+    {
+     "id": "b8bdbea307b8",
+     "src": "gnews_ru",
+     "src_name": "Google News RU",
+     "outlet": "Клуб DNS",
+     "group": "media_ru",
+     "weight": 40,
+     "alert": true,
+     "title": "В PCGH потребовали единой лицензии для игр на всех платформах — зачем платить за GTA 6 трижды?",
+     "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPUnJRck9BaWJPUGJfellONE9acGNNQ3ZOREE1eHMyUjExaml6OXJZN25EQ3o4MHNNSm5hb0RQdTcwNFp2RFRnWDBxdy02aWg0bzJmTDI2Rm1WWFN2N2o3MjJrbDRYUnRRZk1kQnFvOW04NU80Y0NibnEwUDJuWDZZYXRDT1V2TWxJTERQM0E2b09nRkllbmdrWmZ6RnlDMW9QMTJHaUQ2ZkFDMW5GUU95UlhuSllTVFZzcDJ30gHOAUFVX3lxTFBQYnpCU0tLdG91Q1Bmb0w1VE4td3lvZlYyc205SXlBU0tFX2VITXZIT3hwdlhNR25HYTE2a0JfdndISHYyS2RNVTFMaDFyVjVsTWtJQnBrd3VGTHlSRnBiaWxiR05RSk9iSV9qeG8wUU16RWdDeHM0VnMyall3LXd2U3ZDNmR4QmE0dTVabGRTS2JpYWl5ZW9VNURoWXhhcEF5ZHdadDJFWm1meHFCVnNsMEU5UTFNZjBwa0otc1l1c1ZodFVEWVlRRVZiZ25R?oc=5",
+     "ts": "2026-12-22T04:04:54Z",
+     "summary": ""
+    }
+   ],
+   "tags": [],
+   "score": 40,
+   "level": "PROBABLE",
+   "alerted": "",
+   "status": "new"
+  },
+  {
+   "id": "9b778bc50d8e",
+   "title": "Хотели GTA 6? Может быть Bioshock 4? Нет, давайте лучше поговорим!",
+   "first_seen": "2026-12-22T05:31:09Z",
+   "updated": "2026-12-22T05:31:09Z",
+   "items": [
+    {
+     "id": "9b778bc50d8e",
+     "src": "gnews_ru",
+     "src_name": "Google News RU",
+     "outlet": "Клуб DNS",
+     "group": "media_ru",
+     "weight": 40,
+     "alert": true,
+     "title": "Хотели GTA 6? Может быть Bioshock 4? Нет, давайте лучше поговорим!",
+     "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE8yTTRsTTQxYnpjYjhwcUV5NWd5dkFOVHN0STcwdWstYVo2cWM4cWI5STE2emxFWVRjcFJnc0hxUkVlTHU3bkoyNFBqVnrSAb8BQVVfeXFMTTZFRXJYQkc3YlBweEE1aEJ3bHFNWDZhQkk2NkU3aHJGYkh1cHdfSVJRcFA1ZUNsNnd1TnZCelFobWF0bldCSDBDSDdBSlAzQ0hZMm01aFZkbWNIRnZqTjBCNERWTm5WVTdBLUl6WUtDYWljMEpHMXpvbm5OTkRKMGFMb25Rd2cyZ2ZqZTQyTHpKdVNkUG9QVXVhSFhDM1BCcHhjTXozejlOb0NYakNXWDd2QmUtbEtpNWZId0hOQzQ?oc=5",
+     "ts": "2026-12-22T04:49:59Z",
+     "summary": ""
+    }
+   ],
+   "tags": [],
+   "score": 40,
+   "level": "PROBABLE",
+   "alerted": "",
+   "status": "new"
+  },
+  {
+   "id": "05da3c80d0c7",
+   "title": "Day 0 Update #609 – Epic Couldn’t Make GTA VI",
+   "first_seen": "2026-12-22T05:21:10Z",
+   "updated": "2026-12-22T05:21:10Z",
+   "items": [
+    {
+     "id": "05da3c80d0c7",
+     "src": "gnews_en",
+     "src_name": "Google News EN",
+     "outlet": "SmashPad",
+     "group": "media",
+     "weight": 50,
+     "alert": true,
+     "title": "Day 0 Update #609 – Epic Couldn’t Make GTA VI",
+     "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1WeTJBZkxmRHFjT050Uk8zcFVIanF2bXdhc0pESUtEeXdLRENTNENuTVZYSHg1QXEtYlBYSl9ldE1DNTh2Mm5hSm1idEdJZi1nTXB4TFpjWlktNlZJcHdlWHl5VVYtVlRyV3JEZGw0ZXVZWExoWU5PeHE5SQ?oc=5",
+     "ts": "2026-12-22T05:11:10Z",
+     "summary": ""
+    }
+   ],
+   "tags": [],
+   "score": 50,
+   "level": "PROBABLE",
+   "alerted": "",
+   "status": "new"
+  },
+  {
+   "id": "fd39ad40d9af",
+   "title": "Почти 90% игроков не прошли сюжет GTA VI спустя месяц после релиза",
+   "first_seen": "2026-12-21T12:10:59Z",
+   "updated": "2026-12-22T05:11:05Z",
+   "items": [
+    {
+     "id": "fd39ad40d9af",
+     "src": "gnews_ru",
+     "src_name": "Google News RU",
+     "outlet": "https://dungen.ru/",
+     "group": "media_ru",
+     "weight": 40,
+     "alert": true,
+     "title": "GTA 6 прошли лишь 11% игроков спустя месяц после релиза",
+     "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNSnE3M2x0aUE3Nk1mdVA4YlNURXZVdS1DZnc0Y3NxVlRLYkRrSXhUaHdXSkhJY0t2cEhQMkZyU3FWZ0xIT0tRc25WNG9leHlYQXVmS3Bfdk1YVUliWHNyS2F1U05wa2IzT0hOTmdZY2FLQ2ZnRzRMSXUyWmdWNkxPVVB3?oc=5",
+     "ts": "2026-12-21T12:01:36Z",
+     "summary": ""
+    },
+    {
+     "id": "b0ffa8234bc3",
+     "src": "gnews_ru",
+     "src_name": "Google News RU",
+     "outlet": "Igromania.ru",
+     "group": "media_ru",
+     "weight": 40,
+     "alert": true,
+     "title": "Сюжет GTA 6 прошли лишь около 11% игроков на PS5 и Xbox Series за месяц с момента релиза",
+     "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPS21FWHNKSkF5eDJiUWN3bDFRM19Gb1J3cjN4dnZkNEFIRFd1THF5Y0JhbzNaZENfM0tkY2c0cERIQUo2bUV3SkdyWEtJQTczeTY1WHhPTTNfYTNSLTF3LXpwNzRLMG94WThwRld0MkY4aVZSQVlBWGt6OG1Ob1dSb3JiNG03X1lZVjg0OU0xTy1ZaFV4d290UVBTMy1EYnBWajZMbjVvMnRSRG9nYnJzZDZndUl1NTBKTXRFUVQ3bzZVbkVwQVVkSmtB?oc=5",
+     "ts": "2026-12-21T15:50:25Z",
+     "summary": ""
+    },
+    {
+     "id": "342cb4f24747",
+     "src": "gnews_ru",
+     "src_name": "Google News RU",
+     "outlet": "Techora.ru",
+     "group": "media_ru",
+     "weight": 40,
+     "alert": true,
+     "title": "Спустя месяц после релиза GTA 6 лишь 11,4% игроков на PS5 прошли сюжет",
+     "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE96MjdTLUpwTm5vUFlMcUxIYjRxZkh1Zy05R2IxZXVLdnNLY0pyVU0zWTF5V0dONTZzTk9jbG4tQWtBNHZJcl9SZ2toLW83VTJ4MHE0ZlBabklDWHEyTFh5UThxYjczcnpqRlQwWV9xLS0xeGJBR2QyUA?oc=5",
+     "ts": "2026-12-21T18:02:53Z",
+     "summary": ""
+    },
+    {
+     "id": "3ff8f2494f7c",
+     "src": "gnews_ru",
+     "src_name": "Google News RU",
+     "outlet": "iXBT.games",
+     "group": "media_ru",
+     "weight": 45,
+     "alert": true,
+     "title": "Почти 90% игроков не прошли сюжет GTA VI спустя месяц после релиза",
+     "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOQlFoVmYyNFB5Qnp4S3RKbEVocDJQWFJ5VUkxa1hFay1XdHgwZFhYOFJlMW8tTDF3NnBac2hmcjJfSGtlNmZ4amltbUxrai15UkhEWXFjeEw1SGNON2JVcWYzWnVzbDh6RzhSR2VyV0VBWUQ1eG9qem1aZjJ6bHJuWjhYVXBxbkxHcmxIQURVNTV5aVYyS3I2ZkNZNWUtLTlSMTBGcV9tbEllcnVL0gGyAUFVX3lxTE1PMU03RTJkMGNSeFRaMVlfZUFqay1scy1TNXJvdE5DRUQ1OVlGR3c5X045d3VRTnNCZkxQVHlmT2ptWnB2VlZoaWowellrZjl0bnp5dXdYZHg3UzlNbWhYaXZseE5ncUZnYWNQdU9RMW5la0JZTE02NjRxa1dVWUFzaTlYODZjTFdzQXVjcGpDLUJ5LTdjREQ3ZU9uQm5fcDhvSUFvbWFoUHVvTGJ0V1pTWGc?oc=5",
+     "ts": "2026-12-22T04:53:00Z",
+     "summary": ""
+    }
+   ],
+   "tags": [],
+   "score": 69,
+   "level": "PROBABLE",
+   "alerted": "late",
+   "status": "new"
+  },
+  {
+   "id": "30fdec2f2df0",
+   "title": "Создатель GTA обвинил Rockstar в удалении роликов с первыми частями игры",
+   "first_seen": "2026-12-22T05:11:05Z",
+   "updated": "2026-12-22T05:11:05Z",
+   "items": [
+    {
+     "id": "30fdec2f2df0",
+     "src": "gnews_ru",
+     "src_name": "Google News RU",
+     "outlet": "Клуб DNS",
+     "group": "media_ru",
+     "weight": 40,
+     "alert": true,
+     "title": "Создатель GTA обвинил Rockstar в удалении роликов с первыми частями игры",
+     "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNSGNCSzZiN1JOMFRHRFdHMVdMOHNhNVZNU1dCczhSejkxYWtkdU1vVEFtWDRvRGtXbVMwOWNKb2JmaEJNZkRfQjNDcmItR2hqRGlubGFCbWo2MjFTYmc1b295LWljVHhEMHlTQ2I1eXJwODF3bU15ZTdONUFrZVN0ZzgzYXNvbUVxYy1Bbmo0TndfbDQtQXNQUGROQVdyTzdJb3ZWSGEyek4xRlJDalczQng0TzZIU0FnZ1g5TtIBwgFBVV95cUxNWWJ3RjAtendVd0RwOHk0aGxQTTNHZmktQXFEVkF1R3dqcWJINWhQWDdCSU9BUlNmTHJzeGozWXYyNFQ3YjN0ZEM2YXdDU1JsamxtV2JiZ0hnU1p1NFZvcTAxQzB2aG9Maks4WmQ5ZVAyWUt2TVRvbUFmN1FNcGdGQ0sxQU95VDdqN1c5RExxaGFwT3NMXzI4UXM3Nlp4R1E1RUdVcVRjQzN0SmF2aEl5M3d0QXExd042NU1SNHZ4cElUZw?oc=5",
+     "ts": "2026-12-22T03:54:08Z",
+     "summary": ""
+    }
+   ],
+   "tags": [],
+   "score": 40,
+   "level": "PROBABLE",
+   "alerted": "",
+   "status": "new"
+  },
+  {
+   "id": "dcf197abb94e",
+   "title": "Where tyres fear to tread: the best drive in GTA 6 isn’t a drive at all",
+   "first_seen": "2026-12-22T05:11:05Z",
+   "updated": "2026-12-22T05:11:05Z",
+   "items": [
+    {
+     "id": "dcf197abb94e",
+     "src": "gnews_en",
+     "src_name": "Google News EN",
+     "outlet": "Top Gear",
+     "group": "media",
+     "weight": 50,
+     "alert": true,
+     "title": "Where tyres fear to tread: the best drive in GTA 6 isn’t a drive at all",
+     "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNTVVXaDRKNGpzckpTSTVyOUR4SWZ2ekhoX0JqZC1qQlloNHZzbEQ5cnhPUnVDYVpoeE9GNnVNSDN5VEYyX2R4anVNSTJ3ZVVSUHRSUDRWVWgwVmhOR0hLNGlzMTBmTGZXMllkNHVON3U3QkxheW01aFJ1VFdKbnlDUXNrQnNaTEQ3NjlPelJMZG53VWRoWHRiZ2oydXg?oc=5",
+     "ts": "2026-12-22T05:01:46Z",
+     "summary": ""
+    }
+   ],
+   "tags": [],
+   "score": 50,
+   "level": "PROBABLE",
+   "alerted": "",
+   "status": "new"
+  },
+  {
+   "id": "954989c571c2",
+   "title": "GTA VI появилась в гейминге Игромира — можно играть без консоли в браузере и на телевизоре",
+   "first_seen": "2026-12-21T12:01:22Z",
+   "updated": "2026-12-22T05:01:17Z",
+   "items": [
+    {
+     "id": "954989c571c2",
+     "src": "gnews_ru",
+     "src_name": "Google News RU",
+     "outlet": "GeekCity",
+     "group": "media_ru",
+     "weight": 40,
+     "alert": true,
+     "title": "GTA VI появилась в гейминге Игромира — можно играть без консоли в браузере и на телевизоре",
+     "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOZDFDaS1tRm50cnF2ZGwxUG9DbmdYaUEySlpyc2psMW1RNzdLRnY1ZkZock9VeXhhNEdaUEYyYlFrOFA4a2ZXdi1laGhXOU1kcDBDUHFYeUl2TUI0aVBDbG5tWTlSUzI4aTRWSDd6TDlZUjJubkF0d29KT21KTGZsckl3ZFBOZ1lFY2c2cEJUY01QMXpiSG00eEJfajhzUHBSR2JaRzVrU1RUU0g4TWc?oc=5",
+     "ts": "2026-12-21T10:03:11Z",
+     "summary": ""
+    },
+    {
+     "id": "666ce58a67e0",
+     "src": "gnews_ru",
+     "src_name": "Google News RU",
+     "outlet": "Будь Мобильным!",
+     "group": "media_ru",
+     "weight": 40,
+     "alert": true,
+     "title": "GTA VI — в облаке Игромира: без консоли, в браузере и на телевизоре",
+     "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNZTlLVnpSUE8yU2I0dTM5Z2l0enpJYklXbU02ZkVTQzQ5a0JYZVVZTnUybG1QQUk2eVBqRVNxd0p6UUVlR3lYWXVTQmtMWTdZQ3VHRWFhTXRNcWR0NV80cTFMWmFCakgtS05Hc1R3aG9sZWhhRDRuZWstOG9hOVNSQ21Wc3lGNF81TWt4aW1XbzFMMnVWb1R3TA?oc=5",
+     "ts": "2026-12-22T04:57:13Z",
+     "summary": ""
+    }
+   ],
+   "tags": [],
+   "score": 48,
+   "level": "PROBABLE",
+   "alerted": "",
+   "status": "new"
+  },
+  {
+   "id": "f1b0d247e32c",
+   "title": "Детали предстоящего релиза GTA 6 стали известны благодаря европейскому ритейлеру",
+   "first_seen": "2026-12-22T05:01:17Z",
+   "updated": "2026-12-22T05:01:17Z",
+   "items": [
+    {
+     "id": "f1b0d247e32c",
+     "src": "gnews_ru",
+     "src_name": "Google News RU",
+     "outlet": "Клуб DNS",
+     "group": "media_ru",
+     "weight": 40,
+     "alert": true,
+     "title": "Детали предстоящего релиза GTA 6 стали известны благодаря европейскому ритейлеру",
+     "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNbUJuNHVoeVBEVnRhOG1hY2kwMk5ONGR2MTAwUTZNUzEyVzJ5UG1pTWtTM1lIUnF4NkpxNTRFTlViMXN3MjltZFJBMVV1OUk4TmlsWkVXYUp2Y3J6TllxQ1RycUJWZnFJWC1KenZ1UkJ1eFVfMG9UU3gwTVZ1a1BLWHoyazNGalk4QV8yYkNDdjFOelpkSFp0SzIzVmdIY1AxeElkQWYzVERWM0s1TGVkLUh4MGQ2OEhLUGstWkVwY0lBZ9IBxwFBVV95cUxQcVhXZVRIV3RsQV9oVllxQmMxWDNnR1lUZDR3RWJGUGNZLWlkN3A2dHBwbldfTFVEMHgycHF1V3cySWFjRVl2MVo3VVB2LXpsSkp2cmxITTlKeEtNSGYzVzV6c2ZmWWxXNmJfUTE5MGMtOUVrLXNsRFFqVkNXOHBqXzIyd21wcVJiWkFLOWktd0dnYkR3aXVsb3B2eG1ZckQ0enVqeHZYN0xKclVOX0xVUmR6Y1B2VVZHOEs0aTQ1OURNeDY2ZkhB?oc=5",
+     "ts": "2026-12-21T23:37:22Z",
+     "summary": ""
+    }
+   ],
+   "tags": [],
+   "score": 40,
+   "level": "PROBABLE",
+   "alerted": "",
    "status": "new"
   },
   {
@@ -67472,158 +67589,15 @@
    "level": "PROBABLE",
    "alerted": "",
    "status": "new"
-  },
-  {
-   "id": "4413cb3ea4a1",
-   "title": "🎮 GTA VI players doing \"The Putin\" ☠️ Writer: Marie",
-   "first_seen": "2026-12-15T05:30:59Z",
-   "updated": "2026-12-15T05:30:59Z",
-   "items": [
-    {
-     "id": "4413cb3ea4a1",
-     "src": "gnews_en",
-     "src_name": "Google News EN",
-     "outlet": "X",
-     "group": "media",
-     "weight": 50,
-     "alert": true,
-     "title": "🎮 GTA VI players doing \"The Putin\" ☠️ Writer: Marie",
-     "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9XdnJncmNEcU9tZlFVT0hrb1FrTWtvRGU5b2h3dnNOX0NGa3RuVHdKN2plekVsYUlKdjNRMVAydXgwQk1BUGFjb25fZUJrYnpQR1pKWklRRlZqMUNyakxWS0RR?oc=5",
-     "ts": "2026-12-15T02:02:32Z",
-     "summary": ""
-    },
-    {
-     "id": "867dcaaa2755",
-     "src": "gnews_en",
-     "src_name": "Google News EN",
-     "outlet": "X",
-     "group": "media",
-     "weight": 50,
-     "alert": true,
-     "title": "🎮 GTA VI players doing \"The Putin\" ☠️ Writer: Marie",
-     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE0wTmJhbDJaWWVTRU1BNlp6SG90VmtsM3VJRjZScDBMSS1BQk13NXdpeWFsaUREWGpBTnVOOHQ4Y3BXUEhIbFRSZGs2czZXZHFIcUFGWkxja1liVU9JM2QxNE5lNUhNQnVOdm95aw?oc=5",
-     "ts": "2026-12-15T02:02:32Z",
-     "summary": ""
-    }
-   ],
-   "tags": [],
-   "score": 50,
-   "level": "PROBABLE",
-   "alerted": "",
-   "status": "new"
-  },
-  {
-   "id": "957a3ba90e85",
-   "title": "GTA 6 trading cards from Panini are reportedly due December 18",
-   "first_seen": "2026-12-15T05:30:59Z",
-   "updated": "2026-12-15T05:30:59Z",
-   "items": [
-    {
-     "id": "957a3ba90e85",
-     "src": "gnews_en",
-     "src_name": "Google News EN",
-     "outlet": "eGamers.io",
-     "group": "media",
-     "weight": 50,
-     "alert": true,
-     "title": "GTA 6 trading cards from Panini are reportedly due December 18",
-     "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQa3RpY3FZRXZlaGI5R3RvVzhDRVBRVEl0VjF6dGlTTnVIc1VXM25wV0xPOUFDQmlTNlU4VU82RnJDeGJ0MV9HOENiNFFnaU1sc09za1d6N1k0N0ZCZUxUQXJjQ005TjZFNGNvYVlPQk1SaTJtM2lxUXJlS3o4a25ib1IwdFIybVpfaXc?oc=5",
-     "ts": "2026-12-15T05:00:17Z",
-     "summary": ""
-    }
-   ],
-   "tags": [],
-   "score": 50,
-   "level": "PROBABLE",
-   "alerted": "",
-   "status": "new"
-  },
-  {
-   "id": "3c814d310cb0",
-   "title": "Grand Theft Auto VI: Justice’s original score serves up unimpeachable retro charms",
-   "first_seen": "2026-12-15T05:30:59Z",
-   "updated": "2026-12-15T05:30:59Z",
-   "items": [
-    {
-     "id": "3c814d310cb0",
-     "src": "gnews_en",
-     "src_name": "Google News EN",
-     "outlet": "The Irish Times",
-     "group": "media",
-     "weight": 50,
-     "alert": true,
-     "title": "Grand Theft Auto VI: Justice’s original score serves up unimpeachable retro charms",
-     "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPdXgxR1JtVWVYUm5pNzVfZEk2SXZPV3cxVVBmNUlhRFJtN3BXQ0x2RDZMZFFtX24xb3h3bEhGZng0OHdzQktqYm1kMUpvUUVXYkpCbExNbTQ3cWdIR3AwYlV2b3lYbU94dktqTDZ4LS1BZkljWjQwZUFWUkEtX3Q0b3FUQnNVMnREcUFlRVFwc2VMdUpBcTRpa0gwMkluWktlMUJLUkFUbXZlM2NZWVhRc2xUVDhyYUJwMjlFMWpqdUpLbDhXMTFHdG5rWHVpRF9CdGhGdEpUQQ?oc=5",
-     "ts": "2026-12-15T05:03:52Z",
-     "summary": ""
-    }
-   ],
-   "tags": [],
-   "score": 50,
-   "level": "PROBABLE",
-   "alerted": "",
-   "status": "new"
-  },
-  {
-   "id": "28e1d8ee69ed",
-   "title": "Как получать доллары с помощью бага в ГТА 6. Точка с бесконечными деньгами в GTA 6",
-   "first_seen": "2026-12-15T05:30:59Z",
-   "updated": "2026-12-15T05:30:59Z",
-   "items": [
-    {
-     "id": "28e1d8ee69ed",
-     "src": "gnews_ru",
-     "src_name": "Google News RU",
-     "outlet": "Escorenews.com",
-     "group": "media_ru",
-     "weight": 40,
-     "alert": true,
-     "title": "Как получать доллары с помощью бага в ГТА 6. Точка с бесконечными деньгами в GTA 6",
-     "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPVy1hcXFvTmJDek1GV291dDQwSGR6YWFkeW9QRlR1aVNjb0RWTkVLNUQ4Rm9lc21nZ3lLX3BCM2kteFhPdnJNZ0xtSHhUZmlQZXFXc1VMTDhHMDlQaGU5bFhNSTRLV25MVFNFUzg2dEpUamJmMko0TEtWQVNTNTNaWmZyLXhyTW1EdkdiYVVhcG44UzQxcFNBZTM2MEVLcGY4MHBuNXFuRUxJbGVuQ3lmOGo2MV9RWHdmcWktbXVOQURWaUk?oc=5",
-     "ts": "2026-12-15T05:10:00Z",
-     "summary": ""
-    }
-   ],
-   "tags": [],
-   "score": 40,
-   "level": "PROBABLE",
-   "alerted": "",
-   "status": "new"
-  },
-  {
-   "id": "1017e74c84aa",
-   "title": "The 10 Best Pop Songs on 'GTA 6's Soundtrack, Ranked",
-   "first_seen": "2026-12-15T05:30:59Z",
-   "updated": "2026-12-15T05:30:59Z",
-   "items": [
-    {
-     "id": "1017e74c84aa",
-     "src": "gnews_en",
-     "src_name": "Google News EN",
-     "outlet": "Collider",
-     "group": "media",
-     "weight": 50,
-     "alert": true,
-     "title": "The 10 Best Pop Songs on 'GTA 6's Soundtrack, Ranked",
-     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE91SU5PRjkwa2RfZTdSdHBrMElwNHpyZmQydFpDaUtVTlE0SGxhRDFyLXNSaWRvOGVDXzVLNGRiMkttcXpfVWpFZjVQU0xxWGtWblpMVVBULWJqRTZLTHB6Qi1ZenkxRll1N0FYMA?oc=5",
-     "ts": "2026-12-15T05:22:12Z",
-     "summary": ""
-    }
-   ],
-   "tags": [],
-   "score": 50,
-   "level": "PROBABLE",
-   "alerted": "",
-   "status": "new"
   }
  ],
  "meta": {
   "started": "2026-10-14T06:27:48Z",
-  "last_run": "2026-12-22T05:21:10Z",
+  "last_run": "2026-12-22T05:31:09Z",
   "last_log": [
-   "rockstar_site: 0/1",
-   "gnews_en: 97/100",
-   "gnews_ru: 83/100",
+   "⚠️ rockstar_site: HTTP Error 429: Too Many Requests",
+   "gnews_en: 98/100",
+   "gnews_ru: 82/100",
    "gamesbeat: 1/10",
    "vgc: 1/10",
    "insider_gaming: 2/10",
