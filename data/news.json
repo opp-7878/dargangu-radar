@@ -1,6 +1,32 @@
 {
  "stories": [
   {
+   "id": "05da3c80d0c7",
+   "title": "Day 0 Update #609 – Epic Couldn’t Make GTA VI",
+   "first_seen": "2026-12-22T05:21:10Z",
+   "updated": "2026-12-22T05:21:10Z",
+   "items": [
+    {
+     "id": "05da3c80d0c7",
+     "src": "gnews_en",
+     "src_name": "Google News EN",
+     "outlet": "SmashPad",
+     "group": "media",
+     "weight": 50,
+     "alert": true,
+     "title": "Day 0 Update #609 – Epic Couldn’t Make GTA VI",
+     "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1WeTJBZkxmRHFjT050Uk8zcFVIanF2bXdhc0pESUtEeXdLRENTNENuTVZYSHg1QXEtYlBYSl9ldE1DNTh2Mm5hSm1idEdJZi1nTXB4TFpjWlktNlZJcHdlWHl5VVYtVlRyV3JEZGw0ZXVZWExoWU5PeHE5SQ?oc=5",
+     "ts": "2026-12-22T05:11:10Z",
+     "summary": ""
+    }
+   ],
+   "tags": [],
+   "score": 50,
+   "level": "PROBABLE",
+   "alerted": "",
+   "status": "new"
+  },
+  {
    "id": "fd39ad40d9af",
    "title": "Почти 90% игроков не прошли сюжет GTA VI спустя месяц после релиза",
    "first_seen": "2026-12-21T12:10:59Z",
@@ -67593,11 +67619,11 @@
  ],
  "meta": {
   "started": "2026-10-14T06:27:48Z",
-  "last_run": "2026-12-22T05:11:05Z",
+  "last_run": "2026-12-22T05:21:10Z",
   "last_log": [
    "rockstar_site: 0/1",
    "gnews_en: 97/100",
-   "gnews_ru: 84/100",
+   "gnews_ru: 83/100",
    "gamesbeat: 1/10",
    "vgc: 1/10",
    "insider_gaming: 2/10",
