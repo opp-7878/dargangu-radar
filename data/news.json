@@ -1,6 +1,97 @@
 {
  "stories": [
   {
+   "id": "6c67fae4e9cd",
+   "title": "Rockstar Explains the Reason There Is No GTA 6 Postgame",
+   "first_seen": "2026-12-22T22:20:53Z",
+   "updated": "2026-12-22T22:20:53Z",
+   "items": [
+    {
+     "id": "6c67fae4e9cd",
+     "src": "gnews_en",
+     "src_name": "Google News EN",
+     "outlet": "Forbes",
+     "group": "media",
+     "weight": 60,
+     "alert": true,
+     "title": "Rockstar Explains the Reason There Is No GTA 6 Postgame",
+     "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOMmxfTlY1V0xCYlNaalBMUzRoOVctQlRkZVdRa1pBVFVXdUpieGd2MkFLVmxuM2Z5YmpHcmNJTVp0Ri1wMmVZZ0JPOWdSYnZJSF80MmI3VFVqbmR0VC1XcXJCN1MtMTNoMGg3azhSd1otWnQ4YnVDRlpwU1lvZENTc0pZS2lFeGthRC14TDNXd3FSSHh2YmxFbTZ5Z1Yzc3RHd09RX2dEMF95WUc2TS1VZHJ5a1FQaC1NUGk0MkVwSFREM3Rr?oc=5",
+     "ts": "2026-12-22T22:09:54Z",
+     "summary": ""
+    }
+   ],
+   "tags": [],
+   "score": 60,
+   "level": "PROBABLE",
+   "alerted": "yellow",
+   "status": "new",
+   "ai": {
+    "title_ru": "Rockstar объяснила, почему в GTA 6 не будет постгейма",
+    "summary": "По данным Forbes, Rockstar объяснила отсутствие постгейма в GTA 6. Разработчики хотят, чтобы финал истории ощущался окончательным и не размывал акцент на основном сюжете.",
+    "idea": "Коротко объясняем, почему Rockstar сознательно режет постгейм — ради сильного финала. Плюс — спор в комментариях: нужен ли открытый мир после титров.",
+    "hook": "Постгейма в GTA 6 не будет — и Rockstar сама это объяснила.",
+    "stars": 3,
+    "scale": 5,
+    "model": "GigaChat-3-Ultra",
+    "at": "2026-12-22T22:20:56Z"
+   },
+   "msg_id": 3966
+  },
+  {
+   "id": "0ed05a3da2c6",
+   "title": "GTA VI fans to advertisers: Stay out of our game",
+   "first_seen": "2026-12-22T22:20:53Z",
+   "updated": "2026-12-22T22:20:53Z",
+   "items": [
+    {
+     "id": "0ed05a3da2c6",
+     "src": "gnews_en",
+     "src_name": "Google News EN",
+     "outlet": "Reel 360 News",
+     "group": "media",
+     "weight": 50,
+     "alert": true,
+     "title": "GTA VI fans to advertisers: Stay out of our game",
+     "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOUFMzOXNDMVB4dk5GZENXMTJ2SEFMZEs4N3BTVEFvM3RHQjl6dlNyRE90bXhaeUZhc0NPUjJ3NXNIcHNwbmdocncya01PTFRlU2NrblFxRk9ac25mYk9ScW1sNFZtblVnblJld1AxTDZfTzRYOWkydE5sZW1kWUJQT2J3?oc=5",
+     "ts": "2026-12-22T22:10:01Z",
+     "summary": ""
+    }
+   ],
+   "tags": [],
+   "score": 50,
+   "level": "PROBABLE",
+   "alerted": "",
+   "status": "new"
+  },
+  {
+   "id": "fb5c54ed21c1",
+   "title": "The Travis Scott Video Reportedly Shot in Little Haiti Is Real and \"Lu\" Confirmed a December 23 Release",
+   "first_seen": "2026-12-22T22:20:53Z",
+   "updated": "2026-12-22T22:20:53Z",
+   "items": [
+    {
+     "id": "fb5c54ed21c1",
+     "src": "gtaboom",
+     "src_name": "GTA Boom",
+     "outlet": "",
+     "group": "fansite",
+     "weight": 45,
+     "alert": true,
+     "title": "The Travis Scott Video Reportedly Shot in Little Haiti Is Real and \"Lu\" Confirmed a December 23 Release",
+     "url": "https://www.gtaboom.com/the-travis-scott-video-reportedly-shot-in-little-haiti-is-real-and-lu-confirmed-a-december-23-release-f3fb",
+     "ts": "2026-12-22T22:12:59Z",
+     "summary": "The Lucia actress tagged Travis Scott in a December 22 Instagram post. The song plays as Lucia escapes a burning house in Home Sweet Home."
+    }
+   ],
+   "tags": [
+    "анонс"
+   ],
+   "score": 60,
+   "level": "PROBABLE",
+   "alerted": "dup",
+   "status": "new"
+  },
+  {
    "id": "c8609f41c733",
    "title": "Rockstar Reveals It Tried to Have GTA 6's Endgame Extend Past the Final Mission, But It Wasn't Working",
    "first_seen": "2026-12-22T21:10:57Z",
@@ -66214,67 +66305,15 @@
    "level": "PROBABLE",
    "alerted": "",
    "status": "new"
-  },
-  {
-   "id": "4095ba343d66",
-   "title": "AI Can Make GTA 6, According to Epic Games COO - IGN Daily Fix",
-   "first_seen": "2026-12-15T22:01:12Z",
-   "updated": "2026-12-15T22:20:43Z",
-   "items": [
-    {
-     "id": "4095ba343d66",
-     "src": "gnews_en",
-     "src_name": "Google News EN",
-     "outlet": "IGN",
-     "group": "media",
-     "weight": 70,
-     "alert": true,
-     "title": "AI Can Make GTA 6, According to Epic Games COO - IGN Daily Fix",
-     "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOU2VaVDVxR2RfaksxYUxCaTVkdXRfVXBvYzZSLWJ3VUtxZWprVzhOSEZOakR2WWNHeHNPUWlweDBGQXhYU2VMNzRoYzhETE1LWTBJdVA5QWxCUDBXUm5TLXNnSkpXLV9YVGRwX2QxLVluRlpIRDJnZi1scXN5VmxTOFlidG9wTS1OcjZJemdfaw?oc=5",
-     "ts": "2026-12-15T21:54:00Z",
-     "summary": ""
-    },
-    {
-     "id": "8bc7e026391a",
-     "src": "gnews_en",
-     "src_name": "Google News EN",
-     "outlet": "IGN India",
-     "group": "media",
-     "weight": 50,
-     "alert": true,
-     "title": "AI Can Make GTA 6, According to Epic Games COO - IGN Daily Fix",
-     "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQVnFHX2NMcFhmc1pKMklOMEp0RzFtNU14aVBMNWtDSkRIRTFMcW9CTVZhZ0lzWWFhSVFmdXBKWmF5RnJpd05rRGhSd3F3c1FTalRxdTdueG1NMU5mWVlndkw4ZnRFTGtqTU9aSHpFaVU0RWpMSzZuQVMtT0xZanE3ZDN0NHFBVFQ1UndYWmFQOGVDMi1vSGFuQWlRcV8zeDVWWXBZVHVEWGM?oc=5",
-     "ts": "2026-12-15T21:54:01Z",
-     "summary": ""
-    }
-   ],
-   "tags": [],
-   "score": 78,
-   "level": "PROBABLE",
-   "alerted": "yellow",
-   "status": "new",
-   "ai_fail": 1,
-   "ai_error": "JSONDecodeError: Expecting ':' delimiter: line 2 column 46 (char 47)",
-   "ai": {
-    "title_ru": "AI может сделать GTA 6 — заявление Epic Games",
-    "summary": "По данным IGN, операционный директор Epic Games заявил, что искусственный интеллект может создать GTA 6. Он связал это с возможностями движка Unreal Engine.",
-    "idea": "Угол: «AI делает GTA 6?» — коротко разбираем цитату Epic Games и спрашиваем, заменит ли нейросеть Rockstar. Зрителю интересно, потому что это напрямую касается графики, масштаба и сроков.",
-    "hook": "Epic Games заявила: AI может сделать GTA 6. Серьёзно?",
-    "stars": 3,
-    "scale": 5,
-    "model": "GigaChat-3-Ultra",
-    "at": "2026-12-15T22:20:46Z"
-   },
-   "msg_id": 3625
   }
  ],
  "meta": {
   "started": "2026-10-14T06:27:48Z",
-  "last_run": "2026-12-22T22:10:54Z",
+  "last_run": "2026-12-22T22:20:56Z",
   "last_log": [
-   "rockstar_site: 0/0",
+   "rockstar_site: 0/1",
    "gnews_en: 97/100",
-   "gnews_ru: 90/100",
+   "gnews_ru: 89/100",
    "gamesbeat: 1/10",
    "vgc: 2/10",
    "insider_gaming: 0/10",
