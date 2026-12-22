@@ -1,6 +1,108 @@
 {
  "stories": [
   {
+   "id": "a8748466cb50",
+   "title": "Is GTA 6 Down Right Now? Xbox Outage Leaves Players Unable to Play",
+   "first_seen": "2026-12-22T12:21:00Z",
+   "updated": "2026-12-22T14:31:20Z",
+   "items": [
+    {
+     "id": "a8748466cb50",
+     "src": "gnews_en",
+     "src_name": "Google News EN",
+     "outlet": "VICE",
+     "group": "media",
+     "weight": 50,
+     "alert": true,
+     "title": "Is GTA 6 Down Right Now? Xbox Outage Leaves Players Unable to Play",
+     "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE51VDJWbEN3S05iQjE5TGFDNTh5YlFOZXVmQ3ZFbUZsZ0kyVG1rNm9Rcy1NTjdGa1FyZmFrQzlIWFJfQVZsUWxsRTlKVzFROGVIRlpGcl9uMmotOF9LRnc2UEY0clJBeGNQM09MWU9TTjZEd0x5YVRZ?oc=5",
+     "ts": "2026-12-22T12:11:54Z",
+     "summary": ""
+    },
+    {
+     "id": "d5514a53643d",
+     "src": "gnews_en",
+     "src_name": "Google News EN",
+     "outlet": "OpenCritic",
+     "group": "media",
+     "weight": 50,
+     "alert": true,
+     "title": "Major Xbox Outage Leaves Gamers Unable To Play GTA 6",
+     "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNTGliVUtfb0FIM2U3SHdhQzhQV2FkYl9laEpKNEhHcjVRT3BQUWU0di1qc0hZNXN2RndFRl9QVjdxdXRCeFA1MUJJY3BTdm16OW1adDI1cC01WEtkbmZMVkh6MThHZ05KWlVqNGFYRmxWM0NlYW93OEFaMzhVQkE3bWlxdW41RUZYLUYyTjRZdw?oc=5",
+     "ts": "2026-12-22T12:59:24Z",
+     "summary": ""
+    }
+   ],
+   "tags": [],
+   "score": 58,
+   "level": "PROBABLE",
+   "alerted": "yellow",
+   "status": "new",
+   "ai": {
+    "title_ru": "❗️Масштабный сбой Xbox: GTA 6 недоступна",
+    "summary": "Крупный сбой Xbox оставил игроков без доступа к GTA 6, сообщает OpenCritic. VICE отмечает, что пользователи не могли зайти в игру из-за падения сервисов.",
+    "idea": "Короткий разбор: что легло, как это ударило по GTA 6 и когда всё починили. Зрителю важно понять, это проблема игры или платформы.",
+    "hook": "Xbox упал — GTA 6 не запускается. Что случилось и когда починили?",
+    "stars": 3,
+    "scale": 5,
+    "model": "GigaChat-3-Ultra",
+    "at": "2026-12-22T14:31:23Z"
+   },
+   "msg_id": 3937
+  },
+  {
+   "id": "14c726b7c897",
+   "title": "Iran bans GTA VI over drug use, sexual content and ‘unconventional relationships’",
+   "first_seen": "2026-12-22T14:31:20Z",
+   "updated": "2026-12-22T14:31:20Z",
+   "items": [
+    {
+     "id": "14c726b7c897",
+     "src": "gnews_en",
+     "src_name": "Google News EN",
+     "outlet": "Scripps News",
+     "group": "media",
+     "weight": 50,
+     "alert": true,
+     "title": "Iran bans GTA VI over drug use, sexual content and ‘unconventional relationships’",
+     "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNdmtsbm5MRElES1JVZXdvSmZKbUNNMkJRUFRpM2s4Zmd2QlBUbTg4WkdjXy1qNHRlQUF2Wmw5cU5zV1ZrbjNWLVRMd3ZqaVhlQTdUN0JOWkVudXBvb2tCV3ktWi11SElZOFlyWW5jT3pMSzdMWGkzWTl0cEJfUXVaWklBUFNMbHFVS05XRFdLRUUwbXNNZU9yTHN2RzV6Tk5INWtHNVlHTENSVkhhX3N4ZHpTa3FyalZBVGlB?oc=5",
+     "ts": "2026-12-22T12:56:21Z",
+     "summary": ""
+    }
+   ],
+   "tags": [],
+   "score": 50,
+   "level": "PROBABLE",
+   "alerted": "",
+   "status": "new"
+  },
+  {
+   "id": "bfed18d088f0",
+   "title": "13 000 часов в GTA 5: эксперт по GTA объясняет, в чём она лучше GTA 6",
+   "first_seen": "2026-12-22T14:31:20Z",
+   "updated": "2026-12-22T14:31:20Z",
+   "items": [
+    {
+     "id": "bfed18d088f0",
+     "src": "gnews_ru",
+     "src_name": "Google News RU",
+     "outlet": "Notebookcheck-ru.com",
+     "group": "media_ru",
+     "weight": 40,
+     "alert": true,
+     "title": "13 000 часов в GTA 5: эксперт по GTA объясняет, в чём она лучше GTA 6",
+     "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOa0I3SEZSYWY2dG8zQkpsdkpibWEzZG9EMGttN21ta281eG8zQzZQNE96a2N3VVJLZDhyRFRLcmhYRkRHWWw4VkZyOU45Y2RZdjE2SDVfb1c5ZVdaSUVYNHJyR2djRVcteXZScy1MWUgtSTMtVGcxbEt3djg2ZkprOVZzdjRtQWF5Q3pqNkhBMEFCeEQzcmVJZkJObEdOUm13bFg3QzdOeXRPYWZCemo5TjM5Qzh5WFQ3UGJUTXhQOA?oc=5",
+     "ts": "2026-12-22T14:16:07Z",
+     "summary": ""
+    }
+   ],
+   "tags": [],
+   "score": 40,
+   "level": "PROBABLE",
+   "alerted": "",
+   "status": "new"
+  },
+  {
    "id": "3020204783df",
    "title": "GTA VI draws millions from Fortnite, Minecraft and Battlefield 6 as player habits shift",
    "first_seen": "2026-12-22T13:41:00Z",
@@ -1211,32 +1313,6 @@
      "title": "GTA 6's secret Vice City throwback is hidden behind a shipping container you have to move",
      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPZFBFWEN1OGh2cVR4TFVSZzFRU25ZSWxwWEU4V3FGOGZ6bGxjVGRJbHRFcm1SUDhZdC1GbXM0SmtKWVVMWmdtTDRpUnJmaVZ6d1VNc1o5YUd1SlVISnFPWDIwWlhhTkhNSXlQNnUwZFQ5UTN5dV8tNV8xX21qa0x1T0p1VVBNRWJK?oc=5",
      "ts": "2026-12-22T12:10:40Z",
-     "summary": ""
-    }
-   ],
-   "tags": [],
-   "score": 50,
-   "level": "PROBABLE",
-   "alerted": "",
-   "status": "new"
-  },
-  {
-   "id": "a8748466cb50",
-   "title": "Is GTA 6 Down Right Now? Xbox Outage Leaves Players Unable to Play",
-   "first_seen": "2026-12-22T12:21:00Z",
-   "updated": "2026-12-22T12:21:00Z",
-   "items": [
-    {
-     "id": "a8748466cb50",
-     "src": "gnews_en",
-     "src_name": "Google News EN",
-     "outlet": "VICE",
-     "group": "media",
-     "weight": 50,
-     "alert": true,
-     "title": "Is GTA 6 Down Right Now? Xbox Outage Leaves Players Unable to Play",
-     "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE51VDJWbEN3S05iQjE5TGFDNTh5YlFOZXVmQ3ZFbUZsZ0kyVG1rNm9Rcy1NTjdGa1FyZmFrQzlIWFJfQVZsUWxsRTlKVzFROGVIRlpGcl9uMmotOF9LRnc2UEY0clJBeGNQM09MWU9TTjZEd0x5YVRZ?oc=5",
-     "ts": "2026-12-22T12:11:54Z",
      "summary": ""
     }
    ],
@@ -67232,66 +67308,14 @@
    "level": "PROBABLE",
    "alerted": "",
    "status": "new"
-  },
-  {
-   "id": "2f6214a89d04",
-   "title": "Travis Scott Seen Shooting Video in Miami With 'GTA VI' Lucia Actress",
-   "first_seen": "2026-12-15T14:31:01Z",
-   "updated": "2026-12-15T14:31:01Z",
-   "items": [
-    {
-     "id": "2f6214a89d04",
-     "src": "gnews_en",
-     "src_name": "Google News EN",
-     "outlet": "Yahoo",
-     "group": "media",
-     "weight": 50,
-     "alert": true,
-     "title": "Travis Scott Seen Shooting Video in Miami With 'GTA VI' Lucia Actress",
-     "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNd29rSUFDTTNHbnhyRW5mbDlXZE04VWk1cjYxRmlCaGpyNTByZGNCMXktUFZIbEpyVi1MTzlQMkhWRTBYczZPeWtsNmpWRFRmWVd4LW1KeVQyaDRiNjhFQXhVTjFvb2hkbVViU1JqeEptZjhqRFprQmFPdVdzWFlZaHRXc2c2NHF1Znd2b2lEb3pfRk9CWGwyalAwTmxJaDA?oc=5",
-     "ts": "2026-12-15T13:36:27Z",
-     "summary": ""
-    }
-   ],
-   "tags": [],
-   "score": 50,
-   "level": "PROBABLE",
-   "alerted": "",
-   "status": "new"
-  },
-  {
-   "id": "bfa39dcd89f1",
-   "title": "Is GTA 6 Getting More Chapters? What Rockstar Has Said About DLC",
-   "first_seen": "2026-12-15T14:31:01Z",
-   "updated": "2026-12-15T14:31:01Z",
-   "items": [
-    {
-     "id": "bfa39dcd89f1",
-     "src": "gnews_en",
-     "src_name": "Google News EN",
-     "outlet": "VICE",
-     "group": "media",
-     "weight": 50,
-     "alert": true,
-     "title": "Is GTA 6 Getting More Chapters? What Rockstar Has Said About DLC",
-     "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxObzZ5YTBRNmV5WXIzMmNyQWU4V3RPYURoRGVYc1pfajB2UnRjeEZHc3p5dWxzYWU0RzlYZ1ZISGt1MFVERzVyR2JPblNJV2lMZDU2QTZNQUxLUEtxUGJaVWNEOXVKTlJrZWh2MjhoaU1ZV1I0VTNLZE9Yd3NrMG10Vk9R?oc=5",
-     "ts": "2026-12-15T14:20:06Z",
-     "summary": ""
-    }
-   ],
-   "tags": [],
-   "score": 50,
-   "level": "PROBABLE",
-   "alerted": "",
-   "status": "new"
   }
  ],
  "meta": {
   "started": "2026-10-14T06:27:48Z",
-  "last_run": "2026-12-22T14:21:03Z",
+  "last_run": "2026-12-22T14:31:24Z",
   "last_log": [
-   "rockstar_site: 0/1",
-   "gnews_en: 96/100",
+   "rockstar_site: 0/0",
+   "gnews_en: 97/100",
    "gnews_ru: 89/100",
    "gamesbeat: 1/10",
    "vgc: 2/10",
