@@ -4,7 +4,7 @@
    "id": "9705753e3e52",
    "title": "GTA 6 players among those affected by Xbox network outage",
    "first_seen": "2026-12-22T16:40:59Z",
-   "updated": "2026-12-22T17:31:10Z",
+   "updated": "2026-12-22T17:40:59Z",
    "items": [
     {
      "id": "9705753e3e52",
@@ -83,6 +83,32 @@
      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOczVjTHZ6Z1p1RDdxd2ZQWjBDRUpTN0t1SmtXdmZNQXk1WThmamE3Y0twTUYtM0ZLZVpMcGYyT0czVm5JVFRtRHZZeEdzMVR5NE1EY0VZOXUwMUNoYmNnQjBGSmxXYWVRQktaSHRzazUxQjRoWEkwUFh2Z2swZi0wUG8zVkZiMUxlR2JaNnNlbmc3NDRZUllSWU9ETGMtQzROXzZaT3R6VQ?oc=5",
      "ts": "2026-12-22T16:34:14Z",
      "summary": ""
+    },
+    {
+     "id": "bcee7caaf448",
+     "src": "gnews_en",
+     "src_name": "Google News EN",
+     "outlet": "WPDE",
+     "group": "media",
+     "weight": 50,
+     "alert": true,
+     "title": "GTA 6 players among those affected by Xbox network outage",
+     "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNMjBUVF95bFBadlVPd2Zad0cwbl9xZFJELW1PczVObkZqSGJXRmZ1VUFCUGpVRVZFVTNxc3NTMGg2STdQQ2ZVMnlqS3FPS3hKVDlYWGFwSzZRSG1PZlFWMG04N2ZGTFV5VnFwbjJ3ZC1vZmR6d0gwSnc5bjlDcTBteU1iTUFXUTd6Tkxaak5MakpzNThVbFk0cw?oc=5",
+     "ts": "2026-12-22T16:42:45Z",
+     "summary": ""
+    },
+    {
+     "id": "2aefb6eb8de4",
+     "src": "gnews_en",
+     "src_name": "Google News EN",
+     "outlet": "abc23.com",
+     "group": "media",
+     "weight": 50,
+     "alert": true,
+     "title": "GTA 6 players among those affected by Xbox network outage",
+     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQN1p2YUtnZ3kwcTNEeXdxSHdnLTB4dHlWNS04RHJSYXptTkFOcU9saHl4eFdENlJObUpMTjJRcEVUT0h5T0RicWtxQWxvQU91WG9jODVvSVI4V1o5WEJXam1pS1B2TGlXNVpQLWlHaUYtdjZnMmlfT19LejZrN3NBZnd3bFRKTEJEakpubjk4Mk44UldfSl9mR0JB?oc=5",
+     "ts": "2026-12-22T16:48:24Z",
+     "summary": ""
     }
    ],
    "tags": [],
@@ -106,7 +132,7 @@
    "id": "5ac5df31d7f0",
    "title": "MORPH Streams GTA 6 From an Xbox Series X to a Pregnancy Test at Over 12 FPS",
    "first_seen": "2026-12-22T17:31:10Z",
-   "updated": "2026-12-22T17:31:10Z",
+   "updated": "2026-12-22T17:40:59Z",
    "items": [
     {
      "id": "5ac5df31d7f0",
@@ -120,13 +146,208 @@
      "url": "https://www.gtaboom.com/morph-streams-gta-6-from-an-xbox-series-x-to-a-pregnancy-test-at-over-12-fps-02f1",
      "ts": "2026-12-22T17:27:28Z",
      "summary": "MORPH spent two days building software that streams GTA 6 from an Xbox Series X to a tiny screen inside a Clearblue pregnancy test."
+    },
+    {
+     "id": "ecb8c692da5c",
+     "src": "gnews_en",
+     "src_name": "Google News EN",
+     "outlet": "GTA BOOM",
+     "group": "media",
+     "weight": 50,
+     "alert": true,
+     "title": "MORPH Streams GTA 6 From an Xbox Series X to a Pregnancy Test at Over 12 FPS",
+     "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxObmlaZlVuZmpLQV84Y1hTb1htZVV0bThLS3dnNTUxQVY1RXhaTjJHWTh3QmpQTFZ6cTVhSm9kd19DaWt3UXZPVTRPS2d5TExTeTZ4Sllab0dDT2UyZVgtZ2lVM3NLc3pURHJ1YXdicllGVjNZaEhGN0ppTHhuS3NPZVBNN0pTMjhZN0JQNUFIQWdLZE1iU25fRWdjYWpPdWZtemV1TUZIV3c?oc=5",
+     "ts": "2026-12-22T17:27:30Z",
+     "summary": ""
     }
    ],
    "tags": [],
-   "score": 45,
+   "score": 58,
+   "level": "PROBABLE",
+   "alerted": "yellow",
+   "status": "new",
+   "ai": {
+    "title_ru": "GTA 6 запустили на тесте на беременность: 12 FPS и это работает",
+    "summary": "Стример MORPH запустил GTA 6 с Xbox Series X на экран внутри теста на беременность Clearblue. Он два дня писал софт, а игра идёт на скорости более 12 FPS.",
+    "idea": "Снимем Short с макросъёмкой экрана теста и геймплеем на консоли рядом — контраст размеров и 12 FPS вызовут вау и смех.",
+    "hook": "GTA 6 на экране теста на беременность — смотри, как это выглядит.",
+    "stars": 3,
+    "scale": 5,
+    "model": "GigaChat-3-Ultra",
+    "at": "2026-12-22T17:41:05Z"
+   },
+   "msg_id": 3953
+  },
+  {
+   "id": "f10edd30ff83",
+   "title": "Rockstar покажет 3 новых трейлера GTA 5 завтра, в 19:00",
+   "first_seen": "2026-12-22T17:40:59Z",
+   "updated": "2026-12-22T17:40:59Z",
+   "items": [
+    {
+     "id": "f10edd30ff83",
+     "src": "gnews_ru",
+     "src_name": "Google News RU",
+     "outlet": "Клуб DNS",
+     "group": "media_ru",
+     "weight": 40,
+     "alert": true,
+     "title": "Rockstar покажет 3 новых трейлера GTA 5 завтра, в 19:00",
+     "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNSW9XcnN0UklZblVONXZ2T2tkNDJKaHJzbEtGSXRDTlNTYWlUeHVhTHpadFFaZWM5eVY1a2FnVGdOWWNCQ2FHa0tzOUtCMkVGeEZTVDRydVBTQ2dNaC1VSTZzTEpTSDNaYXlTaS1LaVlYLVE2N1J2blIwdDkzZktSS0dacnM1SXJFc09DcWtvU3hELXc3YUxsR1VJUkUtb2RoX0NlSE1PbXg0X3dPVEHSAbMBQVVfeXFMT3NXQ0QwU1RraEJGTVFMNGFLcjJKTUdCVENaQkJPWG9EcXNNX2dzY3VfazNBcVhWaDFINm9KVm1HaU5TMW1jbW5yaXpieHNJUlBfancydFE1UXhYUkpSeVBoYVlTdTlyQVBaTW9kdGY1MklsSjZfY1JEZEYxTWNCdlU5a2VWRmZaeDZialdwTjlmTG1KWXl0YVRIOU5fNURnWk1WeXd0aHVoRC1fV3QtaWpjRTA?oc=5",
+     "ts": "2026-12-22T09:33:47Z",
+     "summary": ""
+    }
+   ],
+   "tags": [
+    "трейлер"
+   ],
+   "score": 55,
+   "level": "PROBABLE",
+   "alerted": "late",
+   "status": "new"
+  },
+  {
+   "id": "d0779fdc82c1",
+   "title": "Rockstar прокомментировала утечку по GTA 6 — разработка проекта продолжится согласно первоначальному плану",
+   "first_seen": "2026-12-22T17:40:59Z",
+   "updated": "2026-12-22T17:40:59Z",
+   "items": [
+    {
+     "id": "d0779fdc82c1",
+     "src": "gnews_ru",
+     "src_name": "Google News RU",
+     "outlet": "Клуб DNS",
+     "group": "media_ru",
+     "weight": 40,
+     "alert": true,
+     "title": "Rockstar прокомментировала утечку по GTA 6 — разработка проекта продолжится согласно первоначальному плану",
+     "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPM3hqNnJoMGh4ckhYOWxQUEJRTXQ5R3VidlFLQ1JCLThpM0tVal9xVGozcU5wQUJia3JWeVh2MWJOWDg1a3R3MWNJNDVHajJKc2pCblZKcThxR3g1MDNjZGYzRnM2MW93YWJMcjJoSjVnaUw4R3hzbFhCdEVYUWJmQnlZd3FPQ3l6UlVJR25hV0htLWFvZnNkNU1YaXlRemlZX3dXQjRtR1M0aUVNZ3RncjRFOXA2dXpr0gG-AUFVX3lxTE1yUnR0SGpISm1ZRjJ6V1ZJVm5xamk1WnJTQ1BTZ0c1X3FHZ1NGRDJmRk1SMnBWZ29heG5vdnJ5blVIakdfa0ltM2d0N3A2VUxaYnpaS2s0ckI0QU5fNElsa1FFQU5ob094TE40QXUwZ1NpTGVRbnNzNVlCZFBMdUluRDVmdDQ5c3F2ZGtVLVdvN3NwdFpQcm1BSi1mekp6NER4a2RFQWllR0lDaUtvZmE1amd2OUZKZ2M1bmlRUUE?oc=5",
+     "ts": "2026-12-22T10:05:23Z",
+     "summary": ""
+    }
+   ],
+   "tags": [
+    "слив"
+   ],
+   "score": 55,
+   "level": "SPECULATION",
+   "alerted": "late",
+   "status": "new"
+  },
+  {
+   "id": "fdb566aa6c97",
+   "title": "GTA 6 вылетает с ошибкой CE-108255-1 на PS5 — возможно, виноват жидкий металл",
+   "first_seen": "2026-12-22T17:40:59Z",
+   "updated": "2026-12-22T17:40:59Z",
+   "items": [
+    {
+     "id": "fdb566aa6c97",
+     "src": "gnews_ru",
+     "src_name": "Google News RU",
+     "outlet": "Клуб DNS",
+     "group": "media_ru",
+     "weight": 40,
+     "alert": true,
+     "title": "GTA 6 вылетает с ошибкой CE-108255-1 на PS5 — возможно, виноват жидкий металл",
+     "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNY2gtdVFoa0dtQmhiUjl4cWc3eWZZbGdsT3RHODNiMi1kSXBYTkVBcDB1VURmdXpyYjNvR3pXd1ZqR1ZRSTlkSi1DWVluNDNOUlpTazhfUUEyeFJXT1ZzYVhudmxmMTUxOTI3VHNYQ0VzcjRpd3lIcXZoNnlfaGVaQ2RBMlBrSlllLTFrYlk0eENhTTNESnRaLUtzZFRnQmtRcHJvbUlDdUlVNXA4bGh4UkhUVDh1aEotSFHSAccBQVVfeXFMUFBJZUlBbENJRHY1V21ubmNtajRDaUtZTWRid2llUmtlVEoweHhXRnlkcENRZ1RabE9rUDlHSzhsNjIwbEZfZTRMREVmSWtKN2lRZXpVT3FsekRjdkp1a1JCSTdHVk52cFhZaFZQc0tXQnE2RGVCSzN4STBMMWQwM2xuNnVZY1dYai0yN29wTUQwMWVaU0lXWGtvM1YxNy1qNUVlS2ZoZDM3RDRjOHB0TjU2WG45Q3AxNC1wSkZpSHZEcjNQUFA3TQ?oc=5",
+     "ts": "2026-12-22T14:24:56Z",
+     "summary": ""
+    }
+   ],
+   "tags": [],
+   "score": 40,
    "level": "PROBABLE",
    "alerted": "",
    "status": "new"
+  },
+  {
+   "id": "e3482c621b63",
+   "title": "Японские разработчики предпочли «Ocarina of Time» вместо «GTA 6»",
+   "first_seen": "2026-12-22T17:40:59Z",
+   "updated": "2026-12-22T17:40:59Z",
+   "items": [
+    {
+     "id": "e3482c621b63",
+     "src": "gnews_ru",
+     "src_name": "Google News RU",
+     "outlet": "EGW.News",
+     "group": "media_ru",
+     "weight": 40,
+     "alert": true,
+     "title": "Японские разработчики предпочли «Ocarina of Time» вместо «GTA 6»",
+     "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQV0RPVGVuektBZ3NETlVwd1ExSEcyclB2TjJvSnU0S1pzWG1uRmItUG9wYVEwS1lMSnEyQndWdkZiQWI2cnJhZDlINDNNLXNZVnQ1VXZDQ0J0cVhsS2tSVmVCdnNhNktfSU1nWTFZa09IVkNvZ1U2QzV6VjduWnRidUNWck9XLWp4N0t2NHZ0cW0wbnFZR2g0OHlid0k0ZGJw?oc=5",
+     "ts": "2026-12-22T16:41:13Z",
+     "summary": ""
+    }
+   ],
+   "tags": [],
+   "score": 40,
+   "level": "PROBABLE",
+   "alerted": "",
+   "status": "new"
+  },
+  {
+   "id": "2a536739f43d",
+   "title": "Why GTA 6 lacks postgame? Full explanation",
+   "first_seen": "2026-12-22T17:40:59Z",
+   "updated": "2026-12-22T17:40:59Z",
+   "items": [
+    {
+     "id": "2a536739f43d",
+     "src": "gnews_en",
+     "src_name": "Google News EN",
+     "outlet": "Geo News",
+     "group": "media",
+     "weight": 50,
+     "alert": true,
+     "title": "Why GTA 6 lacks postgame? Full explanation",
+     "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9nQXI3aVFWXzR0TGtfY1pwQ1lScXdaU1ltLXBrZmNVbmdpdm56di01OWd6d3BiaUVGUm1HcTFsYUJaV0dlVHI4QXV1d2RGVXRKQnVpMm4xeTQza1ZYa3kzQXVzNUw5dFhJRGp0Q0NkQ1VSV0duVEZNOXhvazh1Mm8?oc=5",
+     "ts": "2026-12-22T17:31:00Z",
+     "summary": ""
+    }
+   ],
+   "tags": [],
+   "score": 50,
+   "level": "PROBABLE",
+   "alerted": "",
+   "status": "new"
+  },
+  {
+   "id": "63131c0b6942",
+   "title": "9 Open World Games To Play After Finishing GTA 6",
+   "first_seen": "2026-12-22T17:40:59Z",
+   "updated": "2026-12-22T17:40:59Z",
+   "items": [
+    {
+     "id": "63131c0b6942",
+     "src": "gnews_en",
+     "src_name": "Google News EN",
+     "outlet": "Kotaku",
+     "group": "media",
+     "weight": 65,
+     "alert": true,
+     "title": "9 Open World Games To Play After Finishing GTA 6",
+     "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBqdVJDVmFOdlZ1UF9FdUxHY2pxcWJ4SkVZLWRwbVZPdGdjWVB5LTN6aF9aVnhOX1hmMmk3bTY3VUp4bEsyc1pXTngwd253MXctWmZ5c3VhcE1BQkNjT3pELXdGdTluZjBMZnZjZHBhWDhvMExXNmJBUDQxN3JTXzg?oc=5",
+     "ts": "2026-12-22T17:37:00Z",
+     "summary": ""
+    }
+   ],
+   "tags": [],
+   "score": 65,
+   "level": "PROBABLE",
+   "alerted": "yellow",
+   "status": "new",
+   "ai": {
+    "title_ru": "❗️После GTA 6: Kotaku назвал 9 игр в открытом мире",
+    "summary": "По данным Kotaku, редакция выбрала 9 игр в открытом мире, которые стоит пройти после GTA 6. В подборку вошли разные проекты — от криминальных до фантастических, без ранжирования.",
+    "idea": "Быстрый топ-3 из списка Kotaku с кадрами игр: зритель сразу получает, что поставить после GTA 6.",
+    "hook": "GTA 6 пройдена? Вот 3 игры, во что зайти дальше.",
+    "stars": 3,
+    "scale": 5,
+    "model": "GigaChat-3-Ultra",
+    "at": "2026-12-22T17:41:02Z"
+   },
+   "msg_id": 3952
   },
   {
    "id": "b963cce4d628",
@@ -66078,91 +66299,15 @@
    "level": "PROBABLE",
    "alerted": "",
    "status": "new"
-  },
-  {
-   "id": "5bd715294bcd",
-   "title": "GTA 6: Biker Hideout safe code location",
-   "first_seen": "2026-12-15T17:31:03Z",
-   "updated": "2026-12-15T17:40:50Z",
-   "items": [
-    {
-     "id": "5bd715294bcd",
-     "src": "vgc",
-     "src_name": "VGC",
-     "outlet": "",
-     "group": "media",
-     "weight": 70,
-     "alert": true,
-     "title": "GTA 6: Biker Hideout safe code location",
-     "url": "https://www.videogameschronicle.com/guide/gta-6-biker-hideout-safe-code-location/",
-     "ts": "2026-12-15T17:27:33Z",
-     "summary": "How to find the Biker Hideout safe code in Grand Theft Auto 6"
-    },
-    {
-     "id": "e70125c6ea64",
-     "src": "gnews_en",
-     "src_name": "Google News EN",
-     "outlet": "Video Games Chronicle",
-     "group": "media",
-     "weight": 70,
-     "alert": true,
-     "title": "GTA 6: Biker Hideout safe code location",
-     "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQczIxbWduSkgzTGpRMElMa1A3VkRfUmd0dS1uZU00dnlHSElpaDhvRDZLMzZhWExmRWlBN0JtcC1vT29uNEhGblkzQkc4VEQwZko2eUtGNEFRZGhvcC0zR01GbzA4dWh5VklvNDI3U1hGX0RUWVdOYjV2bkNvOGEwMk1qRzZ3Mlkx?oc=5",
-     "ts": "2026-12-15T17:27:33Z",
-     "summary": ""
-    }
-   ],
-   "tags": [],
-   "score": 78,
-   "level": "PROBABLE",
-   "alerted": "yellow",
-   "status": "new",
-   "ai": {
-    "title_ru": "Код от сейфа в убежище байкеров GTA 6 — где найти",
-    "summary": "По данным VGC, опубликован гайд по поиску кода от сейфа в убежище байкеров в GTA 6. В материале объясняют, где именно искать комбинацию и как открыть сейф.",
-    "idea": "Короткий гайд: где лежит код от сейфа в убежище байкеров и быстрый способ его применить. Зрителю важно получить решение за 30 секунд без лишних поисков.",
-    "hook": "Нужен код от сейфа в убежище байкеров? Показываю, где он лежит.",
-    "stars": 3,
-    "scale": 5,
-    "model": "GigaChat-3-Ultra",
-    "at": "2026-12-15T17:31:06Z"
-   },
-   "msg_id": 3612
-  },
-  {
-   "id": "4d0ae1f102de",
-   "title": "«Такую игру может сделать ИИ». Директор Epic Games — о GTA 6",
-   "first_seen": "2026-12-15T17:40:50Z",
-   "updated": "2026-12-15T17:40:50Z",
-   "items": [
-    {
-     "id": "4d0ae1f102de",
-     "src": "gnews_ru",
-     "src_name": "Google News RU",
-     "outlet": "https://www.championat.ru/",
-     "group": "media_ru",
-     "weight": 40,
-     "alert": true,
-     "title": "«Такую игру может сделать ИИ». Директор Epic Games — о GTA 6",
-     "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQeFI5YW1VSkhRMkJFZEhyZTJ2S00zazZFZVBYV2hvaldQTlJPOXVvMjhBbHpySVhVWFE4Nkotbi1IYlBrN1NoUEI5bkdmcEQzcGJZdXV5MUtnTUtoc01GNEx1b3VCN1g3T0FUM0Z0UnpudEZhLVJMYThLMjVNSnN2aU5UZDhzOGRwanZXQ1ZKamhidmV0OENnancyaW4xNFBHSUUyTURGWXNDMHhyTU1rNg?oc=5",
-     "ts": "2026-12-15T10:47:04Z",
-     "summary": ""
-    }
-   ],
-   "tags": [],
-   "score": 40,
-   "level": "PROBABLE",
-   "alerted": "",
-   "status": "new"
   }
  ],
  "meta": {
   "started": "2026-10-14T06:27:48Z",
-  "last_run": "2026-12-22T17:31:10Z",
+  "last_run": "2026-12-22T17:41:06Z",
   "last_log": [
    "rockstar_site: 0/1",
    "gnews_en: 95/100",
-   "⚠️ gnews_ru: HTTP Error 429: Too Many Requests",
+   "gnews_ru: 88/100",
    "gamesbeat: 1/10",
    "vgc: 2/10",
    "insider_gaming: 0/10",
