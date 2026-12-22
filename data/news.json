@@ -1,6 +1,32 @@
 {
  "stories": [
   {
+   "id": "67b877f98bf5",
+   "title": "Epic exec uses AI to create virtual Maldives city with 11,000 buildings over the weekend following GTA 6 comments",
+   "first_seen": "2026-12-22T02:01:18Z",
+   "updated": "2026-12-22T02:01:18Z",
+   "items": [
+    {
+     "id": "67b877f98bf5",
+     "src": "gnews_en",
+     "src_name": "Google News EN",
+     "outlet": "TweakTown",
+     "group": "media",
+     "weight": 50,
+     "alert": true,
+     "title": "Epic exec uses AI to create virtual Maldives city with 11,000 buildings over the weekend following GTA 6 comments",
+     "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxPRXUxc2lHU0R6aXllRWVGT3JnME5PUGNLSjRzMk5fTFRQWUxmd1JGMHVna0Noak5iR2VPaFFkRFJWSjBYUlkxZy1VNlpNZ1dORHkxUmJEV2xLTVRVVi1TWVlkZHEtWHl5OEhNUWxxOXFZR3pvMGU1Y29aLThOU2EzLUhGRURWbGVwSTFoNWZ2N2NnR2JHN0FGRzJxYXRWSGhfNGNiaTU2SXpjczRFMFBDY2t0VHJKOWYxdjY2WkljNEZ1S1gwczBVeUdKdTVvUVQwR1hTb2NRRTBUVXJ6M0tyRURjbGE0TEs5OEFGa0hlNG9nNW8?oc=5",
+     "ts": "2026-12-22T01:50:06Z",
+     "summary": ""
+    }
+   ],
+   "tags": [],
+   "score": 50,
+   "level": "PROBABLE",
+   "alerted": "",
+   "status": "new"
+  },
+  {
    "id": "4a92e9a56260",
    "title": "Iran bans GTA VI over drug use, sexual content and 'unconventional relationships'",
    "first_seen": "2026-12-21T13:31:09Z",
@@ -68040,11 +68066,11 @@
  ],
  "meta": {
   "started": "2026-10-14T06:27:48Z",
-  "last_run": "2026-12-22T01:50:57Z",
+  "last_run": "2026-12-22T02:01:18Z",
   "last_log": [
-   "rockstar_site: 0/1",
+   "rockstar_site: 0/0",
    "gnews_en: 97/100",
-   "gnews_ru: 95/100",
+   "⚠️ gnews_ru: HTTP Error 429: Too Many Requests",
    "gamesbeat: 1/10",
    "vgc: 1/10",
    "insider_gaming: 2/10",
