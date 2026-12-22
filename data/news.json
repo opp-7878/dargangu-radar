@@ -1,6 +1,32 @@
 {
  "stories": [
   {
+   "id": "7d8724f1d6c6",
+   "title": "Linux and Radeon RX The 6600 runs Grand Theft Auto VI at an average of 30 FPS.",
+   "first_seen": "2026-12-22T04:40:53Z",
+   "updated": "2026-12-22T04:40:53Z",
+   "items": [
+    {
+     "id": "7d8724f1d6c6",
+     "src": "gnews_en",
+     "src_name": "Google News EN",
+     "outlet": "GameGPU",
+     "group": "media",
+     "weight": 50,
+     "alert": true,
+     "title": "Linux and Radeon RX The 6600 runs Grand Theft Auto VI at an average of 30 FPS.",
+     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxORzJ0Q212cWdBZi14ekh5VnctZ2R4U2U3YWV4RGRaNUVqNWs3Z05UQ1A4ek4wa1hGSnFmdzZWTjItZzVOYkdpSklIZHBQbTdrMmJ4d3ZyTldGc2wzYWdROTZJSDBSeEwzRG9UY1ZnWFFnSmV1TnBXdHB0bmFQcTVqVEtPRVhNZFN3ckdtSlk4bDR3Y3hfcnhNRnN0U2hsREpvNi1V?oc=5",
+     "ts": "2026-12-22T04:20:00Z",
+     "summary": ""
+    }
+   ],
+   "tags": [],
+   "score": 50,
+   "level": "PROBABLE",
+   "alerted": "",
+   "status": "new"
+  },
+  {
    "id": "378f319891e3",
    "title": "У GTA VI уже появился СОБСТВЕННЫЙ САЙТ С МОДАМИ — энтузиасты запустили аналог Nexus Mods для ПК-портов шестёрки, где уже насчитывается почти 300 модификаций Асс",
    "first_seen": "2026-12-21T06:01:32Z",
@@ -67450,9 +67476,9 @@
  ],
  "meta": {
   "started": "2026-10-14T06:27:48Z",
-  "last_run": "2026-12-22T04:31:12Z",
+  "last_run": "2026-12-22T04:40:53Z",
   "last_log": [
-   "rockstar_site: 0/1",
+   "rockstar_site: 0/0",
    "gnews_en: 97/100",
    "gnews_ru: 83/100",
    "gamesbeat: 1/10",
