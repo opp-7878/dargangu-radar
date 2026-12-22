@@ -66225,43 +66225,15 @@
    "level": "PROBABLE",
    "alerted": "",
    "status": "new"
-  },
-  {
-   "id": "76c45643ff14",
-   "title": "GTA 6: как получить образ Люсии из утечки 2022 года",
-   "first_seen": "2026-12-15T20:01:12Z",
-   "updated": "2026-12-15T20:01:12Z",
-   "items": [
-    {
-     "id": "76c45643ff14",
-     "src": "gnews_ru",
-     "src_name": "Google News RU",
-     "outlet": "games.gg",
-     "group": "media_ru",
-     "weight": 40,
-     "alert": true,
-     "title": "GTA 6: как получить образ Люсии из утечки 2022 года",
-     "url": "https://news.google.com/rss/articles/CBMi-wJBVV95cUxPX0w3NUoxcWlWcVR4MktvZlFYRnpmeTZ4cW1yV2xBa3NEai1SV2dSMGUxaXhHRkpWS0s0c3Q4eUItT3RmeTM1Z3NGY0NyVzc2ZDZXazFrcGp4ajdYamU3aVp4QW1DRUR6REM3M3JzTVBtbW50bE9hVWlRYk5PVHFKX0ZIVUFqZmJiUk9OMVAxVnd2MWJqeW5rRFVzU1dIblpMVmtHWWM0bmwwTVcxZGlKMGRYaHJWVHhEdHNJdVVzQS0xTEs0MWpKLUJwS1FIWUQzem1RaWVubFlfNDRSWGFLYWM1eGlrV0xBdTdlQzl1Q3JtTkhNMGJqdEtEc1N0VkZteks1ODM1TW1pN2ozLVRoaTBJTE9hR2tfcS14bE54aFhoNkx5YzJtM2VydVBucEtTcmc3VXliOUptNkF3VjVTNkxrQjdfc3B6dnV5SjRUY3UwaHF1SzlVa0tFLUZLbU9NbHU0TjdsdDdMeUNPMDd1SnhBc2hNZGJ0U2Zj?oc=5",
-     "ts": "2026-12-15T19:13:11Z",
-     "summary": ""
-    }
-   ],
-   "tags": [
-    "слив"
-   ],
-   "score": 55,
-   "level": "SPECULATION",
-   "alerted": "dup",
-   "status": "new"
   }
  ],
  "meta": {
   "started": "2026-10-14T06:27:48Z",
-  "last_run": "2026-12-22T19:50:58Z",
+  "last_run": "2026-12-22T20:01:23Z",
   "last_log": [
-   "rockstar_site: 0/0",
-   "gnews_en: 96/100",
-   "gnews_ru: 89/100",
+   "⚠️ rockstar_site: HTTP Error 429: Too Many Requests",
+   "⚠️ gnews_en: HTTP Error 429: Too Many Requests",
+   "⚠️ gnews_ru: HTTP Error 429: Too Many Requests",
    "gamesbeat: 1/10",
    "vgc: 2/10",
    "insider_gaming: 0/10",
