@@ -1,6 +1,32 @@
 {
  "stories": [
   {
+   "id": "a441ec4487e3",
+   "title": "Продавать GTA VI запретили в еще одной стране — Иране",
+   "first_seen": "2026-12-22T21:01:20Z",
+   "updated": "2026-12-22T21:01:20Z",
+   "items": [
+    {
+     "id": "a441ec4487e3",
+     "src": "gnews_ru",
+     "src_name": "Google News RU",
+     "outlet": "App2Top.ru",
+     "group": "media_ru",
+     "weight": 40,
+     "alert": true,
+     "title": "Продавать GTA VI запретили в еще одной стране — Иране",
+     "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQNzFla01zeUs4bWtrTFZGeE5QalBJN0xSaldmTTVUR1F1d2hmWE1UYlYwbzdsSU1CMkJWOW9VN3VkZkJMNFVaRFNEYmE5dlhRTUhocWtTQmRGay1oMjcwcGhpOTJJMUVPZWFNeGxiOXdfc0U4dlQ3WG44TE16NEpqR18tN3RUMGx1RWdhSUpVQTUyZw?oc=5",
+     "ts": "2026-12-22T08:52:45Z",
+     "summary": ""
+    }
+   ],
+   "tags": [],
+   "score": 40,
+   "level": "PROBABLE",
+   "alerted": "",
+   "status": "new"
+  },
+  {
    "id": "829180515964",
    "title": "GTA 6: Rob Nelson Officially Explains How Optional Choices Were Shaped by a Red Dead 2 Lesson",
    "first_seen": "2026-12-22T20:31:14Z",
@@ -66245,43 +66271,15 @@
    "level": "PROBABLE",
    "alerted": "",
    "status": "new"
-  },
-  {
-   "id": "df45831db7ab",
-   "title": "Fake GTA VI PC Downloads Hide Crypto-Draining Malware, Researchers Warn",
-   "first_seen": "2026-12-15T21:01:18Z",
-   "updated": "2026-12-15T21:01:18Z",
-   "items": [
-    {
-     "id": "df45831db7ab",
-     "src": "gnews_en",
-     "src_name": "Google News EN",
-     "outlet": "BigGo Finance",
-     "group": "media",
-     "weight": 50,
-     "alert": true,
-     "title": "Fake GTA VI PC Downloads Hide Crypto-Draining Malware, Researchers Warn",
-     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFAyTU1oU3M4U0E4NGVRbzFRaUlZRld6QVN5aVBiMDFpTDJQUnFlbURrNzd6c1pQTTZ0ZzhJb1lEUHZGdmlZMGJCNmQyT0NQRUZPdTFqRVFzYTFZS2tRakJ1VDhPQjBOOFdDMVlGX0FBY1l5b2t6MFE?oc=5",
-     "ts": "2026-12-15T14:35:00Z",
-     "summary": ""
-    }
-   ],
-   "tags": [
-    "ПК"
-   ],
-   "score": 65,
-   "level": "PROBABLE",
-   "alerted": "late",
-   "status": "new"
   }
  ],
  "meta": {
   "started": "2026-10-14T06:27:48Z",
-  "last_run": "2026-12-22T20:51:04Z",
+  "last_run": "2026-12-22T21:01:20Z",
   "last_log": [
-   "rockstar_site: 0/0",
-   "gnews_en: 96/100",
-   "gnews_ru: 89/100",
+   "rockstar_site: 0/1",
+   "⚠️ gnews_en: HTTP Error 429: Too Many Requests",
+   "gnews_ru: 90/100",
    "gamesbeat: 1/10",
    "vgc: 2/10",
    "insider_gaming: 0/10",
