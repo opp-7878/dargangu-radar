@@ -1,6 +1,32 @@
 {
  "stories": [
   {
+   "id": "0c49d8b95f7f",
+   "title": "Заброшенный мотель в GTA 6 оказался золотой жилой: внутри сейф и редкое оружие, а у входа ждёт маслкар",
+   "first_seen": "2026-12-22T06:10:54Z",
+   "updated": "2026-12-22T06:10:54Z",
+   "items": [
+    {
+     "id": "0c49d8b95f7f",
+     "src": "gnews_ru",
+     "src_name": "Google News RU",
+     "outlet": "VGTimes",
+     "group": "media_ru",
+     "weight": 40,
+     "alert": true,
+     "title": "Заброшенный мотель в GTA 6 оказался золотой жилой: внутри сейф и редкое оружие, а у входа ждёт маслкар",
+     "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQVkYyc3JMZnhUN2pNeXVzV0lObUJFU1ZIalJUcWtiZXdyd0VJSGZtd2J0TXZBUXUtc0VBSndKc1ZYRFRKYUZaX0lGVFptbzNETUMydnVSWC1RRmlLcTNxc3h3NEh2WDIwMFR3M2NfdUJVbExxcEljWjQ2cFhtMUQxLXRGVjhxRDExc0lfQ3VManYyaGJzZ18zZWZ5YjRJQlhiXzZwTjBRRGlHckdnTWJFNk9GTEZob0xtaTRmb0hQbmhwLUlZalBUeGlNZ2IzVG43V3c?oc=5",
+     "ts": "2026-12-22T05:48:43Z",
+     "summary": ""
+    }
+   ],
+   "tags": [],
+   "score": 40,
+   "level": "PROBABLE",
+   "alerted": "",
+   "status": "new"
+  },
+  {
    "id": "4a92e9a56260",
    "title": "Iran bans GTA VI over drug use, sexual content and 'unconventional relationships'",
    "first_seen": "2026-12-21T13:31:09Z",
@@ -67467,11 +67493,11 @@
  ],
  "meta": {
   "started": "2026-10-14T06:27:48Z",
-  "last_run": "2026-12-22T06:01:42Z",
+  "last_run": "2026-12-22T06:10:54Z",
   "last_log": [
    "rockstar_site: 0/1",
    "gnews_en: 98/100",
-   "⚠️ gnews_ru: HTTP Error 429: Too Many Requests",
+   "gnews_ru: 83/100",
    "gamesbeat: 1/10",
    "vgc: 1/10",
    "insider_gaming: 2/10",
