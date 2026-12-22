@@ -1,6 +1,69 @@
 {
  "stories": [
   {
+   "id": "6076db22fe93",
+   "title": "Baby Tomas is now playable in GTA 6 and it’s completely ridiculous",
+   "first_seen": "2026-12-22T11:40:54Z",
+   "updated": "2026-12-22T11:40:54Z",
+   "items": [
+    {
+     "id": "6076db22fe93",
+     "src": "dexerto_gta",
+     "src_name": "Dexerto GTA",
+     "outlet": "",
+     "group": "media",
+     "weight": 60,
+     "alert": true,
+     "title": "Baby Tomas is now playable in GTA 6 and it’s completely ridiculous",
+     "url": "https://www.dexerto.com/gta/baby-tomas-is-now-playable-in-gta-6-and-its-completely-ridiculous-3438531/",
+     "ts": "2026-12-21T14:49:05Z",
+     "summary": "A GTA 6 mod has turned Jason and Lucia’s son Tomas into a gun-wielding menace capable of stealing cars and robbing banks alongside his parents."
+    }
+   ],
+   "tags": [],
+   "score": 60,
+   "level": "PROBABLE",
+   "alerted": "late",
+   "status": "new"
+  },
+  {
+   "id": "ff4df0a9756b",
+   "title": "GTA 6 actor adresses potential story DLC amid fan theories",
+   "first_seen": "2026-12-22T11:40:54Z",
+   "updated": "2026-12-22T11:40:54Z",
+   "items": [
+    {
+     "id": "ff4df0a9756b",
+     "src": "dexerto_gta",
+     "src_name": "Dexerto GTA",
+     "outlet": "",
+     "group": "media",
+     "weight": 60,
+     "alert": true,
+     "title": "GTA 6 actor adresses potential story DLC amid fan theories",
+     "url": "https://www.dexerto.com/gta/gta-6-actor-adresses-potential-story-dlc-amid-fan-theories-3438743/",
+     "ts": "2026-12-22T11:36:59Z",
+     "summary": "Ed Trucco, the actor who plays Ernesto in Grand Theft Auto 6, has hopes that Rockstar Games could revisit his and Raymond’s story with a DLC."
+    }
+   ],
+   "tags": [],
+   "score": 60,
+   "level": "PROBABLE",
+   "alerted": "yellow",
+   "status": "new",
+   "ai": {
+    "title_ru": "Актёр GTA 6 надеется на DLC с Эрнесто и Раймондом",
+    "summary": "Актёр Эд Трукко, сыгравший Эрнесто в GTA 6, надеется, что Rockstar вернётся к истории его персонажа и Раймонда в DLC. Официальных анонсов дополнения нет.",
+    "idea": "Коротко разбираем слова актёра об Эрнесто и Раймонде и спрашиваем зрителей, хотят ли они DLC с этими героями.",
+    "hook": "Актёр Эрнесто из GTA 6 намекнул на DLC. Что это значит для нас?",
+    "stars": 3,
+    "scale": 5,
+    "model": "GigaChat-3-Ultra",
+    "at": "2026-12-22T11:40:58Z"
+   },
+   "msg_id": 3932
+  },
+  {
    "id": "9209f1127529",
    "title": "Is GTA VI on your child's holiday wish list? Here's some 2026 video game parental advice",
    "first_seen": "2026-12-22T11:31:09Z",
@@ -68152,17 +68215,17 @@
  ],
  "meta": {
   "started": "2026-10-14T06:27:48Z",
-  "last_run": "2026-12-22T11:31:13Z",
+  "last_run": "2026-12-22T11:40:58Z",
   "last_log": [
    "rockstar_site: 0/1",
-   "gnews_en: 97/100",
-   "gnews_ru: 89/100",
+   "gnews_en: 98/100",
+   "gnews_ru: 88/100",
    "gamesbeat: 1/10",
    "vgc: 2/10",
    "insider_gaming: 2/10",
    "ign: 0/20",
    "eurogamer: 1/100",
-   "dexerto_gta: 2/50",
+   "dexerto_gta: 4/50",
    "rockstarintel: 0/10",
    "gtaboom: 30/30",
    "⚠️ reddit: HTTP Error 404: Not Found",
