@@ -66416,67 +66416,15 @@
    "level": "PROBABLE",
    "alerted": "",
    "status": "new"
-  },
-  {
-   "id": "6f7869af5130",
-   "title": "GTA 6 All Burg Underwater Base locations",
-   "first_seen": "2026-12-15T16:31:07Z",
-   "updated": "2026-12-15T16:31:07Z",
-   "items": [
-    {
-     "id": "6f7869af5130",
-     "src": "gnews_en",
-     "src_name": "Google News EN",
-     "outlet": "Eurogamer.net",
-     "group": "media",
-     "weight": 50,
-     "alert": true,
-     "title": "GTA 6 All Burg Underwater Base locations",
-     "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5mSFNRbUNGZzlUTEloWVhFSzBMeTg3SFZKcWFRTldfNVgwTU5WeTFBaTN3TnQxbkpyQ1FaRUxTUFNzTDRlTTh5NVBwdVhSckdGeDhZdlVvMWUwdmpPdHQycGhUOWtzaXZfYzhvWThlZ19kdzh2?oc=5",
-     "ts": "2026-12-15T16:18:50Z",
-     "summary": ""
-    }
-   ],
-   "tags": [],
-   "score": 50,
-   "level": "PROBABLE",
-   "alerted": "",
-   "status": "new"
-  },
-  {
-   "id": "a881cb6a0415",
-   "title": "«Майами Хит» заработал около 5 миллионов долларов за вечер, посвящённый GTA 6",
-   "first_seen": "2026-12-15T16:31:06Z",
-   "updated": "2026-12-15T16:31:06Z",
-   "items": [
-    {
-     "id": "a881cb6a0415",
-     "src": "gnews_ru",
-     "src_name": "Google News RU",
-     "outlet": "VGTimes",
-     "group": "media_ru",
-     "weight": 40,
-     "alert": true,
-     "title": "«Майами Хит» заработал около 5 миллионов долларов за вечер, посвящённый GTA 6",
-     "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNendpUjlFYkd0N0lmai1ISk8zTEhsRGVCb2djSl9aeFV3bG5JSG1HbWFnYURUS0hXU2MyMERLdExkMVJaQjhfUmFMR1k3ckZOckJKWmR1cGhEM1J2MXVianFfRUQ1T1M2SllycUxLWW5UYi1xNkYxMFMxQzNuQVRYTVJlbnZTaVhTMlQxYlh0Nl9PRXo1VnBsM2d4LWtmMVJhRXVKWk11ejJXZTh6cFhsTzhrSzI5ZW1oX1NfUFFaaw?oc=5",
-     "ts": "2026-12-15T16:14:41Z",
-     "summary": ""
-    }
-   ],
-   "tags": [],
-   "score": 40,
-   "level": "PROBABLE",
-   "alerted": "",
-   "status": "new"
   }
  ],
  "meta": {
   "started": "2026-10-14T06:27:48Z",
-  "last_run": "2026-12-22T16:21:10Z",
+  "last_run": "2026-12-22T16:31:18Z",
   "last_log": [
-   "rockstar_site: 0/0",
-   "gnews_en: 95/100",
-   "gnews_ru: 88/100",
+   "⚠️ rockstar_site: HTTP Error 429: Too Many Requests",
+   "⚠️ gnews_en: HTTP Error 429: Too Many Requests",
+   "⚠️ gnews_ru: HTTP Error 429: Too Many Requests",
    "gamesbeat: 1/10",
    "vgc: 2/10",
    "insider_gaming: 0/10",
