@@ -1,6 +1,32 @@
 {
  "stories": [
   {
+   "id": "1d9e3b52a3e7",
+   "title": "GTA 6 Vice City Walkthrough: Lucia and Jason Arrive",
+   "first_seen": "2026-12-22T08:01:21Z",
+   "updated": "2026-12-22T08:01:21Z",
+   "items": [
+    {
+     "id": "1d9e3b52a3e7",
+     "src": "gnews_en",
+     "src_name": "Google News EN",
+     "outlet": "destroy all fanboys!",
+     "group": "media",
+     "weight": 50,
+     "alert": true,
+     "title": "GTA 6 Vice City Walkthrough: Lucia and Jason Arrive",
+     "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQQTdqUENSRHVTMGZNZkFydktYalJTUlVUajVKRU9DbjdZOEhNc2x0TjBvbm1Wb21EaHQxN3V4MW15YkVyZ2tKWFNDMDRaX05uaHFkbzdNYXZEaFR0MzRhWGZFaDBWeS0yVnZzUzY0V2JCMGhBdjdkLU50SGxyTWdfSmlyUQ?oc=5",
+     "ts": "2026-12-22T07:53:58Z",
+     "summary": ""
+    }
+   ],
+   "tags": [],
+   "score": 50,
+   "level": "PROBABLE",
+   "alerted": "",
+   "status": "new"
+  },
+  {
    "id": "ebfb9f0a43c7",
    "title": "Неофициальный ПК-порт GTA VI VODKA 0.9.0 оптимизировали под видеокарты с 8 ГБ памяти",
    "first_seen": "2026-12-22T07:31:23Z",
@@ -67749,11 +67775,11 @@
  ],
  "meta": {
   "started": "2026-10-14T06:27:48Z",
-  "last_run": "2026-12-22T07:50:53Z",
+  "last_run": "2026-12-22T08:01:21Z",
   "last_log": [
-   "rockstar_site: 0/1",
+   "rockstar_site: 0/0",
    "gnews_en: 98/100",
-   "gnews_ru: 86/100",
+   "⚠️ gnews_ru: HTTP Error 429: Too Many Requests",
    "gamesbeat: 1/10",
    "vgc: 1/10",
    "insider_gaming: 2/10",
