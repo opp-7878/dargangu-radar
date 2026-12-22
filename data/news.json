@@ -1,6 +1,35 @@
 {
  "stories": [
   {
+   "id": "5f248e85a6e7",
+   "title": "How Long Until Rockstar announces Grand Theft Auto VI Online?",
+   "first_seen": "2026-12-22T19:01:22Z",
+   "updated": "2026-12-22T19:01:22Z",
+   "items": [
+    {
+     "id": "5f248e85a6e7",
+     "src": "gnews_en",
+     "src_name": "Google News EN",
+     "outlet": "CGMagazine",
+     "group": "media",
+     "weight": 50,
+     "alert": true,
+     "title": "How Long Until Rockstar announces Grand Theft Auto VI Online?",
+     "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBxbndxS09aTnI0T3piT0JkLWlpTFFyTl9rTDRTVnNQZGNxbEVlQjhvZVdsbzdJNFdtX25PYkRIZmQwZkZHS2JMZDJwMGJtMjEwOU5zUElwMHhRMkdpWDZVeE5Kc2NRRkxSOXlYZHFtR3ZUSGZ0d3Jj?oc=5",
+     "ts": "2026-12-22T18:45:56Z",
+     "summary": ""
+    }
+   ],
+   "tags": [
+    "Online",
+    "анонс"
+   ],
+   "score": 65,
+   "level": "PROBABLE",
+   "alerted": "dup",
+   "status": "new"
+  },
+  {
    "id": "bceab1f44209",
    "title": "Now We’ve All Fallen in Love With Weird NPCs in GTA 6, It’s the Perfect Moment for Fable To Return",
    "first_seen": "2026-12-22T18:11:01Z",
@@ -66370,67 +66399,15 @@
    "level": "PROBABLE",
    "alerted": "",
    "status": "new"
-  },
-  {
-   "id": "a6f8a9c5a8d9",
-   "title": "GTA 6: где найти чёрного медведя в Snapmatic — гайд",
-   "first_seen": "2026-12-15T19:01:13Z",
-   "updated": "2026-12-15T19:01:13Z",
-   "items": [
-    {
-     "id": "a6f8a9c5a8d9",
-     "src": "gnews_ru",
-     "src_name": "Google News RU",
-     "outlet": "games.gg",
-     "group": "media_ru",
-     "weight": 40,
-     "alert": true,
-     "title": "GTA 6: где найти чёрного медведя в Snapmatic — гайд",
-     "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQdmMyZzF0cjRQLVZRUFhUTm9ucXo5Y09MOUg3cW03R1ZSVHZIQ3BMQVhZeHg0bWFMSEktMEVmQWZjcEVHLWRKSllNcnVWcXcyTWJWQW5MNDFrdTVycUhrNjZ1QTM2OVRRb2NvelNWT0swejZTQ0Y0eHMtc0wzVFNiRXpuZFJ4SWZSSWRUUkhRbldqbkhpbWxVN1lYblhfTjc3Mkx0U0o0eGZackZmWnptMWpNRTIyYVctVGlPM1RLb0g0ZzhVVXRtcjkxeWdCZFE4LW1EazRNMGhjS2NvYTRvQzUwbw?oc=5",
-     "ts": "2026-12-15T18:33:15Z",
-     "summary": ""
-    }
-   ],
-   "tags": [],
-   "score": 40,
-   "level": "PROBABLE",
-   "alerted": "",
-   "status": "new"
-  },
-  {
-   "id": "1cd5e90d5e3d",
-   "title": "King Gizzard Lands Biggest Hit In Unlikeliest Of Places: ‘GTA VI’",
-   "first_seen": "2026-12-15T19:01:13Z",
-   "updated": "2026-12-15T19:01:13Z",
-   "items": [
-    {
-     "id": "1cd5e90d5e3d",
-     "src": "gnews_en",
-     "src_name": "Google News EN",
-     "outlet": "SPIN Magazine",
-     "group": "media",
-     "weight": 50,
-     "alert": true,
-     "title": "King Gizzard Lands Biggest Hit In Unlikeliest Of Places: ‘GTA VI’",
-     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE44dkNnZ1BXOEI5YndGZWI3RG5IQjJMa182dlJ2ZEFBb1lFOFp5RmVZZHdiSHlTUGw0SFk4UWpmR0NYSmphUjJNck9JVVlmbVpNTzRsQUt5SV9EZkExSlpLMmItTUhrREZIeGMyRk43NFpmV2pFYnc?oc=5",
-     "ts": "2026-12-15T18:44:11Z",
-     "summary": ""
-    }
-   ],
-   "tags": [],
-   "score": 50,
-   "level": "PROBABLE",
-   "alerted": "",
-   "status": "new"
   }
  ],
  "meta": {
   "started": "2026-10-14T06:27:48Z",
-  "last_run": "2026-12-22T18:50:55Z",
+  "last_run": "2026-12-22T19:01:22Z",
   "last_log": [
-   "rockstar_site: 0/0",
+   "⚠️ rockstar_site: HTTP Error 429: Too Many Requests",
    "gnews_en: 96/100",
-   "gnews_ru: 89/100",
+   "⚠️ gnews_ru: HTTP Error 429: Too Many Requests",
    "gamesbeat: 1/10",
    "vgc: 2/10",
    "insider_gaming: 0/10",
