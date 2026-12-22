@@ -4,7 +4,7 @@
    "id": "ebfb9f0a43c7",
    "title": "Неофициальный ПК-порт GTA VI VODKA 0.9.0 оптимизировали под видеокарты с 8 ГБ памяти",
    "first_seen": "2026-12-22T07:31:23Z",
-   "updated": "2026-12-22T10:01:22Z",
+   "updated": "2026-12-22T10:10:58Z",
    "items": [
     {
      "id": "ebfb9f0a43c7",
@@ -44,14 +44,236 @@
      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQN3VhQ3k1ZGU1d2c2TzVkWmJ2QjZQRVNDRmFJV1FWZHVqS0N6YmQ4TXd2TUZHSGNWSXV2QzRZcXlCUU9GUDVXV1RhLXhWOFpmdTNJTGlFZUN1VTNSRERTN2NTdkVTQ25uVGRxaWl5T000SlJVb2ZyT3NzLVZlTm9OVkxiZWNrbHN6N2EtdS1UUEhRdW1aS2VlQmdsRm5Ydw?oc=5",
      "ts": "2026-12-22T09:53:01Z",
      "summary": ""
+    },
+    {
+     "id": "71578d778400",
+     "src": "gnews_ru",
+     "src_name": "Google News RU",
+     "outlet": "VGTimes",
+     "group": "media_ru",
+     "weight": 40,
+     "alert": true,
+     "title": "Инструмент для запуска неофициальной ПК-версии GTA 6 обновили до VODKA 0.9.0 — исправлены фризы и мерцание окон",
+     "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNdUJwVzBXaHJCdlo4RGFiZ1RJai1kVzd0S0ZEbTQ5ZWl4V1FtejY2YkgzTmszbm1ZbE5QRUVCYUhSd1daX01tUHpjbkpyWGJRWVhnRUNXSF9FSFcwRlBDUHZrYTJabmo0VW9OQXZoRHJ6cE5PUW9Cc0szVnlaMk91SHR6VzMxcHJ0VW8zVkJxNlBZdUxLNUlFcktoV2U4cGpSZ09vM3B2QkR2aG5qbkJlMTEwcjZ5VTRYLURzUFpMUFZDMklvRS1IVWtFM1hxSGhkSk1MNUZ6SEN6RDFBR3BVWU9LY2k?oc=5",
+     "ts": "2026-12-22T10:01:44Z",
+     "summary": ""
     }
    ],
    "tags": [
     "ПК"
    ],
-   "score": 63,
+   "score": 71,
    "level": "PROBABLE",
    "alerted": "dup",
+   "status": "new"
+  },
+  {
+   "id": "c69f2e6068cf",
+   "title": "Where are you in GTA 6? Only a fraction of players have managed to finish the game, and most are apparently in Chapter 3",
+   "first_seen": "2026-12-22T10:01:22Z",
+   "updated": "2026-12-22T10:10:58Z",
+   "items": [
+    {
+     "id": "c69f2e6068cf",
+     "src": "eurogamer",
+     "src_name": "Eurogamer",
+     "outlet": "",
+     "group": "media",
+     "weight": 70,
+     "alert": true,
+     "title": "Where are you in GTA 6? Only a fraction of players have managed to finish the game, and most are apparently in Chapter 3",
+     "url": "https://www.eurogamer.net/grand-theft-auto-6-gta-6-completion-rate-main-story-achievements-trophies",
+     "ts": "2026-12-22T09:55:40Z",
+     "summary": "Grand Theft Auto 6 has been out for a little over a month, and seeing as it dominated playtime across PlayStation and Xbox , not to mention its record-breaking sales , we wanted to look at how many of those millions of players actually finished the game. Read more"
+    },
+    {
+     "id": "f76202b376e6",
+     "src": "gnews_en",
+     "src_name": "Google News EN",
+     "outlet": "Eurogamer.net",
+     "group": "media",
+     "weight": 50,
+     "alert": true,
+     "title": "Where are you in GTA 6? Only a fraction of players have managed to finish the game, and most are apparently in Chapter 3",
+     "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPek1nQjdtRUstUEM4X25maVpvLW1wRDdMbHplMHdNQXc1bzdqb0dad3NObW9VMjRjNFhvdUlIa0hHZEN1Tk1Bdzhtd0VzVkhEY0U4VzEwZ2xCeTd6TUotN25uZmkyUHl6aDBQYS0zTExwbVl0Z1k4anBfZ2h2LXFqSVhDd3pTSXJBUW5faWVFYWVMajNwQmptNnUwOFB2bTVO?oc=5",
+     "ts": "2026-12-22T09:55:40Z",
+     "summary": ""
+    }
+   ],
+   "tags": [],
+   "score": 78,
+   "level": "PROBABLE",
+   "alerted": "yellow",
+   "status": "new",
+   "ai": {
+    "title_ru": "Где вы в GTA 6? Большинство застряло в 3-й главе",
+    "summary": "По данным Eurogamer, спустя чуть больше месяца после релиза GTA 6 большинство игроков дошло только до 3-й главы. Издание ссылается на статистику по PlayStation и Xbox, где игра доминирует по времени.",
+    "idea": "Короткий опрос с реакцией на цифры: почему многие застряли в 3-й главе — сложность, побочные активности или сюжет? Зрителю будет интересно сравнить себя с большинством.",
+    "hook": "Ты уже прошёл GTA 6? Статистика удивит — большинство застряло в 3-й главе.",
+    "stars": 3,
+    "scale": 5,
+    "model": "GigaChat-3-Ultra",
+    "at": "2026-12-22T10:01:25Z"
+   },
+   "msg_id": 3927
+  },
+  {
+   "id": "b694f393fe9d",
+   "title": "GTA 6 Sparks Gatekeeping Controversy After Heavy Metal Icon Speaks Out",
+   "first_seen": "2026-12-22T10:10:58Z",
+   "updated": "2026-12-22T10:10:58Z",
+   "items": [
+    {
+     "id": "b694f393fe9d",
+     "src": "gnews_en",
+     "src_name": "Google News EN",
+     "outlet": "IMDb",
+     "group": "media",
+     "weight": 50,
+     "alert": true,
+     "title": "GTA 6 Sparks Gatekeeping Controversy After Heavy Metal Icon Speaks Out",
+     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9jSlNJcDgwSGxpOENtMHNVY0syQ2hLdzRBOThJV3ZmdHJtTEF6dVBJa3luVWdkZlhGendwNW5iY2VrenU4YVBMTDlTVEU1SXpFNkRIb1hnN0tZb0VMY3Z0NmFNRkZhZHM?oc=5",
+     "ts": "2026-12-22T05:46:52Z",
+     "summary": ""
+    }
+   ],
+   "tags": [],
+   "score": 50,
+   "level": "PROBABLE",
+   "alerted": "",
+   "status": "new"
+  },
+  {
+   "id": "b319cf8077e5",
+   "title": "Brad Fleischer explains how he plays Dunk in Grand Theft Auto VI",
+   "first_seen": "2026-12-22T10:10:58Z",
+   "updated": "2026-12-22T10:10:58Z",
+   "items": [
+    {
+     "id": "b319cf8077e5",
+     "src": "gnews_en",
+     "src_name": "Google News EN",
+     "outlet": "Inven Global",
+     "group": "media",
+     "weight": 50,
+     "alert": true,
+     "title": "Brad Fleischer explains how he plays Dunk in Grand Theft Auto VI",
+     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNQ1ZFWElRVmxwSTBZeExhZEdzMG9mQ3JabmU4UWJLR2EtNnFJWHBjZEs4X3l1SUI3MVRXZ2ZWVlNMZEd5R0dUalpmOGoyM1hUWXA3M3pib3lENmdpTGl0QWFCTENlcXU2enZtUlhyTkd0WTNmRTN0T1ZzUFZuTFJ2S2tWRGpxT3hZMUFEaWt3MlhrNXVpQlFTNVdpdkptRUw5WEJET0NmRzRkazg?oc=5",
+     "ts": "2026-12-22T09:44:38Z",
+     "summary": ""
+    }
+   ],
+   "tags": [],
+   "score": 50,
+   "level": "PROBABLE",
+   "alerted": "",
+   "status": "new"
+  },
+  {
+   "id": "dccdeee8645b",
+   "title": "GTA 6 Online Leak: What We Know About the Crossplay and Gold Bars Claims",
+   "first_seen": "2026-12-22T10:10:58Z",
+   "updated": "2026-12-22T10:10:58Z",
+   "items": [
+    {
+     "id": "dccdeee8645b",
+     "src": "gnews_en",
+     "src_name": "Google News EN",
+     "outlet": "Around Prague",
+     "group": "media",
+     "weight": 50,
+     "alert": true,
+     "title": "GTA 6 Online Leak: What We Know About the Crossplay and Gold Bars Claims",
+     "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPR2Myc3A0bEJzZ0Yzam5yOG5CNzM4TXhleEZsTWpWc2p0bENPSHJYcURxRldEc05OZkJXQmRzTC1XaFNyRDd6dTFOUWE2UEc4YTBCSTlHSl9zUFhRUzhvWmpZZURjeTBqSkZrSjByUWh0YUNVQWVUUDlQeG54OGg0TTBLM1NGQXlVV0xDSnVaVFgxWElSWWljNW9waDI3a2pWdEZNMV9kY3ZMMEVKRGJWY0pIdnk?oc=5",
+     "ts": "2026-12-22T09:54:41Z",
+     "summary": ""
+    }
+   ],
+   "tags": [
+    "Online",
+    "слив"
+   ],
+   "score": 65,
+   "level": "SPECULATION",
+   "alerted": "dup",
+   "status": "new"
+  },
+  {
+   "id": "fffed14b2738",
+   "title": "100 Hours in GTA 6 Made Me See Crimson Desert Differently",
+   "first_seen": "2026-12-22T10:10:58Z",
+   "updated": "2026-12-22T10:10:58Z",
+   "items": [
+    {
+     "id": "fffed14b2738",
+     "src": "gnews_en",
+     "src_name": "Google News EN",
+     "outlet": "GamingBolt",
+     "group": "media",
+     "weight": 50,
+     "alert": true,
+     "title": "100 Hours in GTA 6 Made Me See Crimson Desert Differently",
+     "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOZEctN0E3aDk4cEhwM2lzbldDQ0hYYWI0VVJzdFZpT2tXMDI1VkphLWhTeVBWdTVHUUwzMFkyZkItUlQydWdONmtTZl9pLUprZnd3ZnowcjBkWklnX2N1SG9NaUwtNzdmUGFZRFRjNkhYTEJlWFZZNXlDbks3REFDTEJ6ZzhyRGc?oc=5",
+     "ts": "2026-12-22T09:54:49Z",
+     "summary": ""
+    }
+   ],
+   "tags": [],
+   "score": 50,
+   "level": "PROBABLE",
+   "alerted": "",
+   "status": "new"
+  },
+  {
+   "id": "02db5b4c371a",
+   "title": "What is the GTA 6 Apple Farm garage code to get the Declasse Applesauce Bobcat",
+   "first_seen": "2026-12-22T10:10:58Z",
+   "updated": "2026-12-22T10:10:58Z",
+   "items": [
+    {
+     "id": "02db5b4c371a",
+     "src": "gnews_en",
+     "src_name": "Google News EN",
+     "outlet": "GamesRadar+",
+     "group": "media",
+     "weight": 50,
+     "alert": true,
+     "title": "What is the GTA 6 Apple Farm garage code to get the Declasse Applesauce Bobcat",
+     "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQTmtaa1ZQOVo3cGxPV0ZCclBBSW11YXdGRUNvS25nQW9ud3lQQl9xSWpGTXp0ZEFpZEpHd3plSWlyQWdEY0p6dVdHTzlMbkQtZ09GeGFzRjFsdXdaVDN5ZDJocXNiZzZ0SXpOSWJrYjZzMXVxV2JUR1RuVklzMWNPWF9DNlRpZzhiUkZyQjRfTkk?oc=5",
+     "ts": "2026-12-22T09:57:04Z",
+     "summary": ""
+    }
+   ],
+   "tags": [],
+   "score": 50,
+   "level": "PROBABLE",
+   "alerted": "",
+   "status": "new"
+  },
+  {
+   "id": "c2b95047dcd7",
+   "title": "Every AMD CPU Ranked for GTA 6: Best Ryzen Processors",
+   "first_seen": "2026-12-22T10:10:58Z",
+   "updated": "2026-12-22T10:10:58Z",
+   "items": [
+    {
+     "id": "c2b95047dcd7",
+     "src": "gnews_en",
+     "src_name": "Google News EN",
+     "outlet": "NoobFeed",
+     "group": "media",
+     "weight": 50,
+     "alert": true,
+     "title": "Every AMD CPU Ranked for GTA 6: Best Ryzen Processors",
+     "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9mNzhWWkdKZTdYdG41dmxZTmhhSnVMMllUQmMyVGtTM1hrX0VNR2U0VDZacW5PYVVnXzhnNnM2eXo3YVEwS1hSNE5EdWJpS1lQb2czWVU4cHVRWmZOcjg1SU5ITWZxTDNJekRzdW95WnFSbGQ0N1hKRg?oc=5",
+     "ts": "2026-12-22T10:00:24Z",
+     "summary": ""
+    }
+   ],
+   "tags": [],
+   "score": 50,
+   "level": "PROBABLE",
+   "alerted": "",
    "status": "new"
   },
   {
@@ -170,43 +392,6 @@
    "level": "PROBABLE",
    "alerted": "",
    "status": "new"
-  },
-  {
-   "id": "c69f2e6068cf",
-   "title": "Where are you in GTA 6? Only a fraction of players have managed to finish the game, and most are apparently in Chapter 3",
-   "first_seen": "2026-12-22T10:01:22Z",
-   "updated": "2026-12-22T10:01:22Z",
-   "items": [
-    {
-     "id": "c69f2e6068cf",
-     "src": "eurogamer",
-     "src_name": "Eurogamer",
-     "outlet": "",
-     "group": "media",
-     "weight": 70,
-     "alert": true,
-     "title": "Where are you in GTA 6? Only a fraction of players have managed to finish the game, and most are apparently in Chapter 3",
-     "url": "https://www.eurogamer.net/grand-theft-auto-6-gta-6-completion-rate-main-story-achievements-trophies",
-     "ts": "2026-12-22T09:55:40Z",
-     "summary": "Grand Theft Auto 6 has been out for a little over a month, and seeing as it dominated playtime across PlayStation and Xbox , not to mention its record-breaking sales , we wanted to look at how many of those millions of players actually finished the game. Read more"
-    }
-   ],
-   "tags": [],
-   "score": 70,
-   "level": "PROBABLE",
-   "alerted": "yellow",
-   "status": "new",
-   "ai": {
-    "title_ru": "Где вы в GTA 6? Большинство застряло в 3-й главе",
-    "summary": "По данным Eurogamer, спустя чуть больше месяца после релиза GTA 6 большинство игроков дошло только до 3-й главы. Издание ссылается на статистику по PlayStation и Xbox, где игра доминирует по времени.",
-    "idea": "Короткий опрос с реакцией на цифры: почему многие застряли в 3-й главе — сложность, побочные активности или сюжет? Зрителю будет интересно сравнить себя с большинством.",
-    "hook": "Ты уже прошёл GTA 6? Статистика удивит — большинство застряло в 3-й главе.",
-    "stars": 3,
-    "scale": 5,
-    "model": "GigaChat-3-Ultra",
-    "at": "2026-12-22T10:01:25Z"
-   },
-   "msg_id": 3927
   },
   {
    "id": "7ac239be713a",
@@ -68032,54 +68217,15 @@
    "level": "PROBABLE",
    "alerted": "",
    "status": "new"
-  },
-  {
-   "id": "d1c4cdf89583",
-   "title": "GPT-6.3 Astra способна создать карту масштабом с Леониду из GTA VI за несколько месяцев — Epic Games",
-   "first_seen": "2026-12-15T07:40:44Z",
-   "updated": "2026-12-15T10:10:49Z",
-   "items": [
-    {
-     "id": "d1c4cdf89583",
-     "src": "gnews_ru",
-     "src_name": "Google News RU",
-     "outlet": "Клуб DNS",
-     "group": "media_ru",
-     "weight": 40,
-     "alert": true,
-     "title": "GPT-6.3 Astra способна создать карту масштабом с Леониду из GTA VI за несколько месяцев — Epic Games",
-     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPNXFqcTdMcDZSclBWNEUyS0RXRG4weUV4bjRxSjJvUkVoZFZDRVhpX1VsY2VNSDc1RExzOVo1emdFTlhYWnQ3cXBYSXJ0dW1oelc2SnZIRW9mdmE4VmF6TEZEM2xqZlp0ZVV2b2c3N1BLZ29lSl9UN3BjMVVJcVZzWkFtWVJkVk5BbWc2RlB1dVRmLTlfczRQXzN3NHlCZ2R6dnNiYzFn0gGrAUFVX3lxTE82OC1uSHRMLTNJb3Y5SWQ2R1NEMV9MQTdMRXVUOVMxWFpkOGFQR3JDbm8ybUxHWjZkTnk5b2dKV1ZJLThNV2tTd1QzanYtX1lLU0Z2VGJJYlJwX3FnbWxVWW02eUNweGExeEwta3NZcFJYWTh4YXo2RWdrekNOdG5Kb0Fxdk95ejJTeHJmXy0ybzlCS182cWJObm1HSTNaeHBIcEF3ZkI0LXdLRQ?oc=5",
-     "ts": "2026-12-15T07:33:28Z",
-     "summary": ""
-    },
-    {
-     "id": "ba4b551e0385",
-     "src": "gnews_ru",
-     "src_name": "Google News RU",
-     "outlet": "Клуб DNS",
-     "group": "media_ru",
-     "weight": 40,
-     "alert": true,
-     "title": "GPT-6.3 Astra способна создать карту масштабом с Леониду из GTA VI за несколько месяцев — Epic Games",
-     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPNXFqcTdMcDZSclBWNEUyS0RXRG4weUV4bjRxSjJvUkVoZFZDRVhpX1VsY2VNSDc1RExzOVo1emdFTlhYWnQ3cXBYSXJ0dW1oelc2SnZIRW9mdmE4VmF6TEZEM2xqZlp0ZVV2b2c3N1BLZ29lSl9UN3BjMVVJcVZzWkFtWVJkVk5BbWc2RlB1dVRmLTlfczRQXzN3NHlCZ2R6dnNiYzFn?oc=5",
-     "ts": "2026-12-14T20:31:22Z",
-     "summary": ""
-    }
-   ],
-   "tags": [],
-   "score": 40,
-   "level": "PROBABLE",
-   "alerted": "",
-   "status": "new"
   }
  ],
  "meta": {
   "started": "2026-10-14T06:27:48Z",
-  "last_run": "2026-12-22T10:01:27Z",
+  "last_run": "2026-12-22T10:10:59Z",
   "last_log": [
-   "⚠️ rockstar_site: HTTP Error 429: Too Many Requests",
-   "⚠️ gnews_en: HTTP Error 429: Too Many Requests",
-   "gnews_ru: 87/100",
+   "rockstar_site: 0/1",
+   "gnews_en: 97/100",
+   "gnews_ru: 90/100",
    "gamesbeat: 1/10",
    "vgc: 1/10",
    "insider_gaming: 2/10",
