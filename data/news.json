@@ -1,6 +1,97 @@
 {
  "stories": [
   {
+   "id": "41c0e4ccadcf",
+   "title": "GTA 6 runs at up to 45 FPS on Steam Deck – with compromises, but natively",
+   "first_seen": "2026-12-22T10:31:11Z",
+   "updated": "2026-12-22T10:31:11Z",
+   "items": [
+    {
+     "id": "41c0e4ccadcf",
+     "src": "gnews_en",
+     "src_name": "Google News EN",
+     "outlet": "Notebookcheck",
+     "group": "media",
+     "weight": 50,
+     "alert": true,
+     "title": "GTA 6 runs at up to 45 FPS on Steam Deck – with compromises, but natively",
+     "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQN3dXSm1xNDJnTzZaZUF6NGtCTTQ5NVE5Y2NJdS0tUkVkNnVzczFURm02eFlrTU44eHNycFNVQmxzaWthdm5ESlVVS3JPV29TMGlFSUFqMWlvUmtwOUNOSEJsRnROY2dnRlY2dm9abEdRbkFJOHZGXy1kX0owNnQ0WlA4MHg4SkxTMnJEUTR5Q29oVU1ET1FCUU5VTG1lZmJVUHVYS0VTeXM4ZjQ2WkhyTEJBVUp6dw?oc=5",
+     "ts": "2026-12-22T10:10:00Z",
+     "summary": ""
+    }
+   ],
+   "tags": [
+    "ПК"
+   ],
+   "score": 65,
+   "level": "PROBABLE",
+   "alerted": "yellow",
+   "status": "new",
+   "ai": {
+    "title_ru": "GTA 6 на Steam Deck: до 45 FPS — но с компромиссами",
+    "summary": "По данным Notebookcheck, GTA 6 запускается на Steam Deck до 45 FPS, но с компромиссами по настройкам. Тесты показывают нативный запуск на устройстве.",
+    "idea": "Короткий тест GTA 6 на Steam Deck: показываем 30–40 FPS в игре и что пришлось урезать. Зрителю важно понять, тянет ли портатив.",
+    "hook": "GTA 6 на Steam Deck: до 45 FPS — но готовься к компромиссам.",
+    "stars": 4,
+    "scale": 5,
+    "model": "GigaChat-3-Ultra",
+    "at": "2026-12-22T10:31:16Z"
+   },
+   "msg_id": 3928
+  },
+  {
+   "id": "d01a73f9ddb4",
+   "title": "Intel Core i5-10600K Gaming Performance: Can It Handle GTA 6?",
+   "first_seen": "2026-12-22T10:31:11Z",
+   "updated": "2026-12-22T10:31:11Z",
+   "items": [
+    {
+     "id": "d01a73f9ddb4",
+     "src": "gnews_en",
+     "src_name": "Google News EN",
+     "outlet": "NoobFeed",
+     "group": "media",
+     "weight": 50,
+     "alert": true,
+     "title": "Intel Core i5-10600K Gaming Performance: Can It Handle GTA 6?",
+     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5KNDhVNmRFWTY5dmpHckwxRHM4Z3dYUHBNYXM3R1hoRG9iRmxvM3p6ekpLbWFhQ0VlbjFfNTFhZlJkVHhkdWlENkFYcnFEaUVjS05wNVpmVFk4UjZXUVZBbEtCM1J5UjhtVTAtZnZXaE9iQl9HMHc?oc=5",
+     "ts": "2026-12-22T10:24:17Z",
+     "summary": ""
+    }
+   ],
+   "tags": [],
+   "score": 50,
+   "level": "PROBABLE",
+   "alerted": "",
+   "status": "new"
+  },
+  {
+   "id": "6826df7e5dd9",
+   "title": "12 GTA 6 Encounters Worth Dropping Everything For",
+   "first_seen": "2026-12-22T10:31:11Z",
+   "updated": "2026-12-22T10:31:11Z",
+   "items": [
+    {
+     "id": "6826df7e5dd9",
+     "src": "gnews_en",
+     "src_name": "Google News EN",
+     "outlet": "GamingBolt",
+     "group": "media",
+     "weight": 50,
+     "alert": true,
+     "title": "12 GTA 6 Encounters Worth Dropping Everything For",
+     "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFByeDF2UFlWalFjWE1nOHVJbDZtYklyRThfUF9FU2NmOHYwNFRMcnU3WFZMX1Q0VzlORS00NDVGcWNlRUdKZWdYbGt6M0VMZEV0S0toV2NwcWdvQk1taVhIU0Y5NkpwazhIdmNreHJIX1ZKdmtKc1A3OGJiU1U?oc=5",
+     "ts": "2026-12-22T10:25:33Z",
+     "summary": ""
+    }
+   ],
+   "tags": [],
+   "score": 50,
+   "level": "PROBABLE",
+   "alerted": "",
+   "status": "new"
+  },
+  {
    "id": "ebfb9f0a43c7",
    "title": "Неофициальный ПК-порт GTA VI VODKA 0.9.0 оптимизировали под видеокарты с 8 ГБ памяти",
    "first_seen": "2026-12-22T07:31:23Z",
@@ -68020,82 +68111,15 @@
    "level": "PROBABLE",
    "alerted": "",
    "status": "new"
-  },
-  {
-   "id": "aa94fb2aa6f4",
-   "title": "'GTA VI' finally reveals the actors, voices and familiar names behind Vice City | Associated Press | syndication news",
-   "first_seen": "2026-12-15T03:40:41Z",
-   "updated": "2026-12-15T10:31:02Z",
-   "items": [
-    {
-     "id": "aa94fb2aa6f4",
-     "src": "gnews_en",
-     "src_name": "Google News EN",
-     "outlet": "Enidnews.com",
-     "group": "media",
-     "weight": 50,
-     "alert": true,
-     "title": "'GTA VI' finally reveals the actors, voices and familiar names behind Vice City | Associated Press | syndication news",
-     "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNMUNRc1FKNWV3R0lrbkdSd2wtdVo2T3FPVmNFTHVBSmZXLVNjalEtOTFMdkVKa2xsTjdiR1VlUHNlWTVQaVpRMVNJYk1YSElYNFhKckJmVnhYM2NPZWM2cGs5LXBzLVBSY3dkbGcwZFJpYUVaM1kzblFNVktVTElzX0RrOW0zRzJCNWtYMjhncUQzX25Ub1dtdERQeXc0djJmLUMwN292TGZ6YWFKMGt4ZWlSaHduM0xGd0dWZUJHUE8xUUpKNEgzMHBCYno3b1IwcmFYUWY4cnR2VlNnTTlJT0syRHM5LWdINm1TVGg3Yw?oc=5",
-     "ts": "2026-12-14T23:12:42Z",
-     "summary": ""
-    },
-    {
-     "id": "ee8b705a9934",
-     "src": "gnews_en",
-     "src_name": "Google News EN",
-     "outlet": "The Economic Times",
-     "group": "media",
-     "weight": 50,
-     "alert": true,
-     "title": "GTA 6 fans get a major surprise as Rockstar announces 'Vice City Dreamin' album for March 2027 - All you n",
-     "url": "https://news.google.com/rss/articles/CBMimwJBVV95cUxOSWNKdzM5bWdoS2Z6bS1uU1JudWJQcTI0dU13SWNjQWp5ajBwb09hT3VYb241c2Nodm1mNjlyMFlPdE1zTFVzdU43cXRVUURHQ3ZxR0NlRzVJaWZzbUNfNkJfdnBfenZJNWtwRThpYkhFM0R5ZFZDMjhQSzZzVktfdTRRNW5La29LMG1oNFlOWWNnc05qbkRqZC1jN0hGRE9RX05EeGNLSFM3bWMyb0lORUNUWkRQNktoR3JLYXMzVFJEUWlrdDAyanBmUDhKbjR0WHpEM1l3Y3V2RkEwNThhSElpVWRBTGY2aVF0ZzExRU1JU3R0Y3c1MW04UlF2dWF5dXJfSGU5ZkNKSzlMVWtrUjVjTm5PenpQYjQ00gGgAkFVX3lxTE1jcGVMRnpmd09leHpYbXhQME9zQ3JzLV8zRDczTkM3eURMcHprLWtfb3ZsTzNHV0dXUk5tc08zRmg3M2dKRURQXzhLN0JYMl9lQVBPQVJ0cG1JYWEzMzdhaWVKVURDSkg3aDVhWVdITXhqRVd4Q0VmYzF4bmRkbzV6dVVsbDJEa2FHdTdvdzBkVzV4Wkg0cnpQTnV1SEJKd1pjU3FsUjd0MjNmSG5VRzkxaS1lTTlKRG9pQ1dScTl4eDA3WWE5bDBBQW1LYnhWLVROWVk2SGdmMEtwUEt5OEFRbHpLRGtnNXFDd1JUaEdjR2hRamNxTHRjQUxzYURDYXhxR2ZuY3hGanp6bTJzaDQ3NTZEZkdOb1BvaTllT1p2dg?oc=5",
-     "ts": "2026-12-15T10:21:20Z",
-     "summary": ""
-    }
-   ],
-   "tags": [
-    "анонс"
-   ],
-   "score": 73,
-   "level": "PROBABLE",
-   "alerted": "late",
-   "status": "new"
-  },
-  {
-   "id": "b6cf570d2007",
-   "title": "The Strangest Sidequests in ‘GTA VI’",
-   "first_seen": "2026-12-15T10:31:02Z",
-   "updated": "2026-12-15T10:31:02Z",
-   "items": [
-    {
-     "id": "b6cf570d2007",
-     "src": "gnews_en",
-     "src_name": "Google News EN",
-     "outlet": "Rolling Stone India",
-     "group": "media",
-     "weight": 50,
-     "alert": true,
-     "title": "The Strangest Sidequests in ‘GTA VI’",
-     "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5QbzRYZW5sYTljMXVXQm5OTnpINmlLTDgyTUR6SVFwb0N0MmhIdnV6NVUwVUdURmhBYWtWdnVFTE92NTkxWmRkdDBVXzkzZ1lLZmR1bE9aZjVSLVdNODFTaHMtU3BiNnAtWVVvRS1vZDVPSTVrSEhWamRFMmoyQdIBgwFBVV95cUxQdUpha0VzTkJkRFJOaFZFLTBlc1Fvb0szd1VhcFlLdG92cGhmb3FzREg2eHlreldoQm05YVpQQ0kxLWhLOENaSlBaWElLWURPRk03djZMMGJyNGxPUFJJdnF2Ulh1cmt1bEh5eGNRaVFGNHc0OFRiR25aM2tmUkltcUtiSQ?oc=5",
-     "ts": "2026-12-15T10:23:19Z",
-     "summary": ""
-    }
-   ],
-   "tags": [],
-   "score": 50,
-   "level": "PROBABLE",
-   "alerted": "",
-   "status": "new"
   }
  ],
  "meta": {
   "started": "2026-10-14T06:27:48Z",
-  "last_run": "2026-12-22T10:21:14Z",
+  "last_run": "2026-12-22T10:31:16Z",
   "last_log": [
    "rockstar_site: 0/1",
-   "⚠️ gnews_en: HTTP Error 429: Too Many Requests",
-   "gnews_ru: 86/100",
+   "gnews_en: 97/100",
+   "⚠️ gnews_ru: HTTP Error 429: Too Many Requests",
    "gamesbeat: 1/10",
    "vgc: 1/10",
    "insider_gaming: 2/10",
