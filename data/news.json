@@ -66522,41 +66522,15 @@
    "level": "PROBABLE",
    "alerted": "dup",
    "status": "new"
-  },
-  {
-   "id": "86118592e7d1",
-   "title": "В GTA 6 нашли хитрый способ угонять суперкары прямо из автосалонов — полиция бессильна",
-   "first_seen": "2026-12-16T13:31:04Z",
-   "updated": "2026-12-16T13:31:04Z",
-   "items": [
-    {
-     "id": "86118592e7d1",
-     "src": "gnews_ru",
-     "src_name": "Google News RU",
-     "outlet": "VGTimes",
-     "group": "media_ru",
-     "weight": 40,
-     "alert": true,
-     "title": "В GTA 6 нашли хитрый способ угонять суперкары прямо из автосалонов — полиция бессильна",
-     "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxObmNrVy04VXlFeVBubUZwdXljb3JhdEpSSG9XSWFoQi0wRmllcEV2TmRQSTJwYlpLU2tWVlA0eUYzWXBvSzY3dHRoNE9TSWFnSEZrT1F6bFhrdU1iMnRQTUR0ZHFlTVlsbnpkNHhZZU4xZGlBSjdNVHNnc3hCTUlZcWlHZnpfT2pnNTdCbkc2OE5tVXluUWZoYVZ6TTFZRFZMM2VuSW5hUVJKa0Q4b3dHem0wZGFjN2xybVdGRzFMVEVQZ29zUF9VNmpBSmVzb2RlOUp6R1d3?oc=5",
-     "ts": "2026-12-16T13:08:59Z",
-     "summary": ""
-    }
-   ],
-   "tags": [],
-   "score": 40,
-   "level": "PROBABLE",
-   "alerted": "",
-   "status": "new"
   }
  ],
  "meta": {
   "started": "2026-10-14T06:27:48Z",
-  "last_run": "2026-12-23T13:21:24Z",
+  "last_run": "2026-12-23T13:31:19Z",
   "last_log": [
    "rockstar_site: 0/1",
    "⚠️ gnews_en: HTTP Error 429: Too Many Requests",
-   "gnews_ru: 86/100",
+   "gnews_ru: 85/100",
    "gamesbeat: 1/10",
    "vgc: 1/10",
    "insider_gaming: 0/10",
@@ -66567,7 +66541,7 @@
    "gtaboom: 30/30",
    "⚠️ reddit: HTTP Error 404: Not Found",
    "tg_gtavistar: 5/19",
-   "tg_gta6deluxe: 10/15",
+   "tg_gta6deluxe: 9/15",
    "tg_gta6_m: 1/3",
    "tg_gta6newsdaily: 0/17"
   ],
