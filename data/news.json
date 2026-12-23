@@ -65214,80 +65214,15 @@
    "level": "PROBABLE",
    "alerted": "",
    "status": "new"
-  },
-  {
-   "id": "f67ccd91301b",
-   "title": "От развода Джигана до релиза GTA VI: что больше всего обсуждали пользователи ВКонтакте в 2026 году",
-   "first_seen": "2026-12-15T22:40:47Z",
-   "updated": "2026-12-16T19:31:07Z",
-   "items": [
-    {
-     "id": "f67ccd91301b",
-     "src": "gnews_ru",
-     "src_name": "Google News RU",
-     "outlet": "Peopletalk",
-     "group": "media_ru",
-     "weight": 40,
-     "alert": true,
-     "title": "От развода Джигана до релиза GTA VI: что больше всего обсуждали пользователи ВКонтакте в 2026 году",
-     "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQOVl5b2RYSjBIWVZEZ0JHTTFSdTdHZ05YOFRkU0FkMEN0b3pWZGdraGlERkxKNm5vYXd2MUdZajVpRGtBZnNhSTdXRW9wNjhrNnhkZ21Kd29Bdl96SURYX0xMWm5XNE9GR0JieFBJcTYtdEpyUENZVHh6dGluVWZMVG1KVlRlbUxfYnYxZUZDX1JXV2RIZkVYdVVCXzh2bXFOc1B3ZHJkN1EzbVZVVi1oYXNxOG5GSklYMEZ6cUZrNER0ZVNPVlVsOERR0gHPAUFVX3lxTFBGNUpSOUxpUE01WC1RWGhKdmpqQUc2YktHcFNvZkNGQ21wWHc4c19UR1BGSEpuX2Exc2xQVlp6emNKdXpNb294S2VjcVkzUTF1ME5DSkZVYTZ6MzM3ZVllNXF5cDBEYmVqQ05pLTRpazV6SHo1bEFiLWlsWEQxSmxZSkE5Y3VIUWR6VEVyVThCWXBSZG9RRk5xdDdaQUpwSDJOMEhpZGVHb2lSdmlJTzFONWhzaEItZ2kwWENpT0NiWndTT3FyanFSc0NfczBySQ?oc=5",
-     "ts": "2026-12-15T10:51:27Z",
-     "summary": ""
-    },
-    {
-     "id": "e01ecd248f76",
-     "src": "gnews_ru",
-     "src_name": "Google News RU",
-     "outlet": "Мир фантастики и фэнтези",
-     "group": "media_ru",
-     "weight": 40,
-     "alert": true,
-     "title": "«Чебурашка 2», GTA VI и «Магическая битва» — что ВКонтакте обсуждали больше всего в 2026 году",
-     "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNMXRCb2VFTjdrZUI5bkZYc0NhTFpqRm4wOWF5MWUzMjRZcURBWFZyRVdvVkRWMzhmakZyd3lkTTFNNndpanB2WjQzTTVsV0syYjkxWlA0UXVfLXZ0SHVWWjRaUWZKNzlaR3UyV3g3WUE2eXF0enpMcjE3aUhyOEs0U0hoeDhYaUVUNUZ0dTU0ODFudnRiX2hnc1hQZ3JJckl5dzAwX1pGam45dkRfN1RHV1Z1czNwSUU?oc=5",
-     "ts": "2026-12-16T13:25:11Z",
-     "summary": ""
-    }
-   ],
-   "tags": [],
-   "score": 48,
-   "level": "PROBABLE",
-   "alerted": "",
-   "status": "new"
-  },
-  {
-   "id": "fc5e7eb00a9f",
-   "title": "GTA 6 Has Had 3 Updates Since Launch, And Players Say Its Police Still Ignore NPCs Who Start Fights",
-   "first_seen": "2026-12-16T19:31:07Z",
-   "updated": "2026-12-16T19:31:07Z",
-   "items": [
-    {
-     "id": "fc5e7eb00a9f",
-     "src": "gnews_en",
-     "src_name": "Google News EN",
-     "outlet": "Yahoo Tech",
-     "group": "media",
-     "weight": 50,
-     "alert": true,
-     "title": "GTA 6 Has Had 3 Updates Since Launch, And Players Say Its Police Still Ignore NPCs Who Start Fights",
-     "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBFSW9oLVZ6U2haSnVSM1p4OE5Td0o5SXg4bXRDalhoVDlpcXRKYjVzQl9NSWMzcDNGakhnbWJRSnMzT3BPTktuLWVOdzNhclpOVWUtbTY3LW1ONzhMY0RSa3FjVVVVbUN6TndiN2JjUzl1MmtaSUZYeHJJbEtUZw?oc=5",
-     "ts": "2026-12-16T12:30:54Z",
-     "summary": ""
-    }
-   ],
-   "tags": [],
-   "score": 50,
-   "level": "PROBABLE",
-   "alerted": "",
-   "status": "new"
   }
  ],
  "meta": {
   "started": "2026-10-14T06:27:48Z",
-  "last_run": "2026-12-23T19:21:07Z",
+  "last_run": "2026-12-23T19:31:19Z",
   "last_log": [
    "rockstar_site: 0/3",
-   "gnews_en: 94/100",
-   "gnews_ru: 90/100",
+   "⚠️ gnews_en: HTTP Error 429: Too Many Requests",
+   "⚠️ gnews_ru: HTTP Error 429: Too Many Requests",
    "gamesbeat: 1/10",
    "vgc: 1/10",
    "insider_gaming: 0/10",
