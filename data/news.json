@@ -65258,67 +65258,15 @@
    "level": "PROBABLE",
    "alerted": "",
    "status": "new"
-  },
-  {
-   "id": "e5c2e8470242",
-   "title": "GTA 6: All Endings & Point of No Return (No Spoilers)",
-   "first_seen": "2026-12-16T21:31:03Z",
-   "updated": "2026-12-16T21:31:03Z",
-   "items": [
-    {
-     "id": "e5c2e8470242",
-     "src": "gnews_en",
-     "src_name": "Google News EN",
-     "outlet": "Push Square",
-     "group": "media",
-     "weight": 50,
-     "alert": true,
-     "title": "GTA 6: All Endings & Point of No Return (No Spoilers)",
-     "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBjeTBNM2VLNmgxcDh5UVlOMEEtREJfalZWSTM4dnIzTTVBbXJzaUZFUk1qd1RXWV9naElvZFZYcGVITzZVVklRYTJvNm1YQndFQ2p1bGlPZzVYUGV6UEJRS0hvdHdsYXBNVERlQ1Yxa0c5QzNQTW1NbTlB?oc=5",
-     "ts": "2026-12-16T21:15:52Z",
-     "summary": ""
-    }
-   ],
-   "tags": [],
-   "score": 50,
-   "level": "PROBABLE",
-   "alerted": "",
-   "status": "new"
-  },
-  {
-   "id": "67c7c5ea98fa",
-   "title": "«У нас есть план»: моддер перенёс в GTA 6 Артура Моргана с механиками из Red Dead Redemption 2",
-   "first_seen": "2026-12-16T21:31:03Z",
-   "updated": "2026-12-16T21:31:03Z",
-   "items": [
-    {
-     "id": "67c7c5ea98fa",
-     "src": "gnews_ru",
-     "src_name": "Google News RU",
-     "outlet": "VGTimes",
-     "group": "media_ru",
-     "weight": 40,
-     "alert": true,
-     "title": "«У нас есть план»: моддер перенёс в GTA 6 Артура Моргана с механиками из Red Dead Redemption 2",
-     "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQNmlsUnEwaTlwSW9oWE9qb1BzQ1Z1bV9pN0IyOWVaRGxLcmhEX2dmLTdvZ1FiOWFwRjdBZDJ2bHNSZkUtMUlyMTVtSHJ0QkE3ZGtRbFcwQmNFbG5VN0F5eUVrX3hBYXdRNjVJQWFEZi0ydk90WnNPcjVSMS15Wlo0TDhCNFJHa2lqMDE0c3BkMFlPa1BTT1kxQl9PejlJUUlFN2FDMDRhMjZ3eE9Z?oc=5",
-     "ts": "2026-12-16T21:24:40Z",
-     "summary": ""
-    }
-   ],
-   "tags": [],
-   "score": 40,
-   "level": "PROBABLE",
-   "alerted": "",
-   "status": "new"
   }
  ],
  "meta": {
   "started": "2026-10-14T06:27:48Z",
-  "last_run": "2026-12-23T21:20:58Z",
+  "last_run": "2026-12-23T21:31:12Z",
   "last_log": [
    "rockstar_site: 0/3",
-   "gnews_en: 95/100",
-   "gnews_ru: 88/100",
+   "⚠️ gnews_en: HTTP Error 429: Too Many Requests",
+   "gnews_ru: 87/100",
    "gamesbeat: 1/10",
    "vgc: 1/10",
    "insider_gaming: 0/10",
