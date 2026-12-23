@@ -1,6 +1,48 @@
 {
  "stories": [
   {
+   "id": "dd5a949994ab",
+   "title": "Игроки не могут запустить GTA 6 и другие игры из-за масштабного сбоя Xbox Live — жалобы растут также на Steam и Roblox",
+   "first_seen": "2026-12-22T13:20:56Z",
+   "updated": "2026-12-23T00:01:21Z",
+   "items": [
+    {
+     "id": "dd5a949994ab",
+     "src": "gnews_ru",
+     "src_name": "Google News RU",
+     "outlet": "VGTimes",
+     "group": "media_ru",
+     "weight": 40,
+     "alert": true,
+     "title": "Игроки не могут запустить GTA 6 и другие игры из-за масштабного сбоя Xbox Live — жалобы растут также на Steam и Roblox",
+     "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQbUI0MXZVcHNBTTNRVzRwalhTcjlkOE13V21MSkVxOS1VQnFsM2NDSlFaZF83TFJXRnY2Sk1LZUQyWXNhTFFEaDdWcUU2OGMwLVpfYlRzRktnYWJ1bl8wTjBjYXR2ZWZuVmxQLWRIdzhTeGtBeUNWNjZMeU5NZTJtd194RWhQX2RLVnJUbnA4MjJpNllveU5vNmRYSFlGbDJCRHowNGlwczZGRFBwUTJ3dDN6ZW1mUXdtVTk0MEtnZw?oc=5",
+     "ts": "2026-12-22T13:14:04Z",
+     "summary": ""
+    },
+    {
+     "id": "64d9789c40c5",
+     "src": "gnews_ru",
+     "src_name": "Google News RU",
+     "outlet": "CyberMeta",
+     "group": "media_ru",
+     "weight": 40,
+     "alert": true,
+     "title": "GTA 6 на ПК можно скачать, но не запустить: что внутри сборки CyberLeek для Xbox и чем она опасна?",
+     "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNenlHd1RDS2dNcXJlekZFbW8zNTA5V3lLYVdlT1dYUnM2QmkwZzRZSkRSdzVoUERsY0ZYa2FvbkdoWFA3R2VYNmNzNkNQSGxFZVViZlFmZUJ3WktibnJZVnVWaExKaG5zMXJzSDZYWHVkdTdDY1JkekhhN2pDWFphRENmaGwxdXFzV1lsYVhOTVFHdkxoel91RzdZbllSUmlxRDBvQV9lbks?oc=5",
+     "ts": "2026-12-22T20:24:45Z",
+     "summary": ""
+    }
+   ],
+   "tags": [
+    "ПК",
+    "слив"
+   ],
+   "score": 63,
+   "level": "SPECULATION",
+   "alerted": "dup",
+   "status": "new"
+  },
+  {
    "id": "ebfb9f0a43c7",
    "title": "VODKA v0.9.0 STABLE update for GTA 6 on PC reduced frame rate variance by 91% and set the VRAM threshold at 8GB.",
    "first_seen": "2026-12-22T07:31:23Z",
@@ -6327,34 +6369,6 @@
    "score": 50,
    "level": "PROBABLE",
    "alerted": "",
-   "status": "new"
-  },
-  {
-   "id": "dd5a949994ab",
-   "title": "Игроки не могут запустить GTA 6 и другие игры из-за масштабного сбоя Xbox Live — жалобы растут также на Steam и Roblox",
-   "first_seen": "2026-12-22T13:20:56Z",
-   "updated": "2026-12-22T13:20:56Z",
-   "items": [
-    {
-     "id": "dd5a949994ab",
-     "src": "gnews_ru",
-     "src_name": "Google News RU",
-     "outlet": "VGTimes",
-     "group": "media_ru",
-     "weight": 40,
-     "alert": true,
-     "title": "Игроки не могут запустить GTA 6 и другие игры из-за масштабного сбоя Xbox Live — жалобы растут также на Steam и Roblox",
-     "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQbUI0MXZVcHNBTTNRVzRwalhTcjlkOE13V21MSkVxOS1VQnFsM2NDSlFaZF83TFJXRnY2Sk1LZUQyWXNhTFFEaDdWcUU2OGMwLVpfYlRzRktnYWJ1bl8wTjBjYXR2ZWZuVmxQLWRIdzhTeGtBeUNWNjZMeU5NZTJtd194RWhQX2RLVnJUbnA4MjJpNllveU5vNmRYSFlGbDJCRHowNGlwczZGRFBwUTJ3dDN6ZW1mUXdtVTk0MEtnZw?oc=5",
-     "ts": "2026-12-22T13:14:04Z",
-     "summary": ""
-    }
-   ],
-   "tags": [
-    "ПК"
-   ],
-   "score": 55,
-   "level": "PROBABLE",
-   "alerted": "dup",
    "status": "new"
   },
   {
@@ -66794,9 +66808,9 @@
  ],
  "meta": {
   "started": "2026-10-14T06:27:48Z",
-  "last_run": "2026-12-22T23:50:58Z",
+  "last_run": "2026-12-23T00:01:21Z",
   "last_log": [
-   "rockstar_site: 0/1",
+   "⚠️ rockstar_site: HTTP Error 429: Too Many Requests",
    "gnews_en: 98/100",
    "gnews_ru: 87/100",
    "gamesbeat: 1/10",
