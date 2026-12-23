@@ -1,6 +1,32 @@
 {
  "stories": [
   {
+   "id": "050ff1eef039",
+   "title": "All GTA 6 strip club locations and where to find them",
+   "first_seen": "2026-12-23T23:40:57Z",
+   "updated": "2026-12-23T23:40:57Z",
+   "items": [
+    {
+     "id": "050ff1eef039",
+     "src": "gnews_en",
+     "src_name": "Google News EN",
+     "outlet": "GamesRadar+",
+     "group": "media",
+     "weight": 50,
+     "alert": true,
+     "title": "All GTA 6 strip club locations and where to find them",
+     "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPckRhS2NEMGRSaU14SmptaE04dDRUNEM3X21OZHVBRFNRcXFsRUhoOE13bjM4Y25zbnJPeG1DQ1Q2Nm9TTTZMSHljY0RfajBpeGdsdkp6YXBYMWVjQVdRbldXZ0lMUWFfejg3dWY1NHEwbXd4Z0hucmtId0pQTXVZWU9HOA?oc=5",
+     "ts": "2026-12-23T17:19:50Z",
+     "summary": ""
+    }
+   ],
+   "tags": [],
+   "score": 50,
+   "level": "PROBABLE",
+   "alerted": "",
+   "status": "new"
+  },
+  {
    "id": "368f727a3b23",
    "title": "When Will GTA 6 Online Come Out? GTA 6 Online Release Date (Polymarket Odds)",
    "first_seen": "2026-12-23T17:21:03Z",
@@ -64780,50 +64806,11 @@
    "level": "PROBABLE",
    "alerted": "",
    "status": "new"
-  },
-  {
-   "id": "82a2f624ddb7",
-   "title": "GTA 6 makers subpoena X, Google in hunt for Cyberleek",
-   "first_seen": "2026-12-16T23:40:52Z",
-   "updated": "2026-12-16T23:40:52Z",
-   "items": [
-    {
-     "id": "82a2f624ddb7",
-     "src": "gnews_en",
-     "src_name": "Google News EN",
-     "outlet": "Mashable",
-     "group": "media",
-     "weight": 50,
-     "alert": true,
-     "title": "GTA 6 makers subpoena X, Google in hunt for Cyberleek",
-     "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPSnk2TDdpRWdoUUpZRTZwLTRyZnN4SVB5Sk9NQmpCdFJ5cUM1NmJoUTM4R0MwVDh3WkZ6emNLazU2S1htR0FZak82UU1sN3c3cmRXWGJ2NWZoLXJtM180RHBzSFRhLWJOVDZ4TjVLRzNQNzBKVEJfU3FSV1ZueHpORFpkclY2aEdrTHRv?oc=5",
-     "ts": "2026-12-16T22:15:06Z",
-     "summary": ""
-    }
-   ],
-   "tags": [
-    "слив"
-   ],
-   "score": 65,
-   "level": "SPECULATION",
-   "alerted": "yellow",
-   "status": "new",
-   "ai": {
-    "title_ru": "Rockstar пошла в суд за Cyberleek: охота на сливщика",
-    "summary": "Rockstar подала в суд и добилась повесток к X и Google, чтобы вычислить Cyberleek. Об этом сообщает Mashable. Официально студия детали не раскрывает.",
-    "idea": "Короткая погоня за анонимом: как Rockstar через суд тянет данные у X и Google. Зрителю интересно, поймают ли сливщика и утихнут ли утечки.",
-    "hook": "Rockstar пошла в суд: вычисляем Cyberleek через X и Google.",
-    "stars": 4,
-    "scale": 5,
-    "model": "GigaChat-3-Ultra",
-    "at": "2026-12-16T23:40:56Z"
-   },
-   "msg_id": 3683
   }
  ],
  "meta": {
   "started": "2026-10-14T06:27:48Z",
-  "last_run": "2026-12-23T23:31:09Z",
+  "last_run": "2026-12-23T23:40:57Z",
   "last_log": [
    "rockstar_site: 0/3",
    "gnews_en: 95/100",
