@@ -1,6 +1,255 @@
 {
  "stories": [
   {
+   "id": "5987b5cdc5d8",
+   "title": "Akamai delivers nearly 2 exabytes of GTA VI downloads amid more than 1,000 cyberattacks on Rockstar",
+   "first_seen": "2026-12-23T13:10:56Z",
+   "updated": "2026-12-23T14:01:23Z",
+   "items": [
+    {
+     "id": "5987b5cdc5d8",
+     "src": "gnews_en",
+     "src_name": "Google News EN",
+     "outlet": "GamesBeat",
+     "group": "media",
+     "weight": 75,
+     "alert": true,
+     "title": "Akamai delivers nearly 2 exabytes of GTA VI downloads amid more than 1,000 cyberattacks on Rockstar",
+     "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQUlRSa2hsRVlEamd2TUxUT3FQQmM0bDdiekl0ekdESUdUQ085MFFBcmZMRDg4N2dYa0ZfUms5dFQzWWMtN0trdFBvUm0xSVBGQ3N0U2NIaFVGS0NRMVBjcDVuZ0lvdUhXZ20zNzAwbjhNZVNCOXBVanNWc2pMQjN5dEZDNWdQUFhPWkxHWExIX3JJeGI4cTVRM2NDTExaU3R6eWpOQjhMb2dwMkxYcGhZTzBfeU82QXlZNzRxU0N3?oc=5",
+     "ts": "2026-12-23T13:04:44Z",
+     "summary": ""
+    },
+    {
+     "id": "b8386f54a646",
+     "src": "gamesbeat",
+     "src_name": "GamesBeat",
+     "outlet": "",
+     "group": "media",
+     "weight": 75,
+     "alert": true,
+     "title": "Akamai delivers nearly 2 exabytes of GTA VI downloads amid more than 1,000 cyberattacks on Rockstar",
+     "url": "https://gamesbeat.com/akamai-delivers-nearly-2-exabytes-of-gta-vi-downloads-amid-more-than-1000-cyberattacks-on-rockstar/",
+     "ts": "2026-12-23T13:03:23Z",
+     "summary": "Akamai delivers nearly 2 exabytes of GTA VI downloads amid more than 1,000 cyberattacks on Rockstar Games in November 2026. The post Akamai delivers nearly 2 exabytes of GTA VI downloads amid more than 1,000 cyberattacks on Rockstar appeared first on GamesBeat ."
+    }
+   ],
+   "tags": [],
+   "score": 83,
+   "level": "PROBABLE",
+   "alerted": "yellow",
+   "status": "new",
+   "ai": {
+    "title_ru": "2 эксабайта загрузок GTA 6 и тысячи атак на Rockstar",
+    "summary": "По данным GamesBeat, Akamai доставила почти 2 эксабайта загрузок GTA 6 и отразила более тысячи кибератак на Rockstar. Речь о периоде запуска игры и сопутствующем трафике.",
+    "idea": "Масштаб релиза в цифрах: сколько данных скачали и как отбивали DDoS. Зрителю — вау-эффект от цифр и стабильности Rockstar.",
+    "hook": "2 эксабайта загрузок GTA 6 и больше тысячи атак на Rockstar — цифры запуска.",
+    "stars": 4,
+    "scale": 5,
+    "model": "GigaChat-3-Ultra",
+    "at": "2026-12-23T13:11:01Z"
+   },
+   "msg_id": 3987
+  },
+  {
+   "id": "511fe15494b0",
+   "title": "GTA 6 Boobie Ike Actor Says He's Received Death Threats for the Way His Character Treats Lucia",
+   "first_seen": "2026-12-22T22:40:57Z",
+   "updated": "2026-12-23T14:01:23Z",
+   "items": [
+    {
+     "id": "511fe15494b0",
+     "src": "gnews_en",
+     "src_name": "Google News EN",
+     "outlet": "GamesRadar+",
+     "group": "media",
+     "weight": 50,
+     "alert": true,
+     "title": "GTA 6 players sent Boobie Ike's actor \"hate messages\" and death threats because his character is \"very disrespectful\" to Lucia",
+     "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxQNnFuSjB6SWRxRlRfdk0zeU51anU5ZXpIcXU3ZzFJYXVlTDBWd1pvYzVPSFZybElCSVR0Y3VHWFZVajNjWFN4TTY2Z3gzaV9saGYzajVQUWVqN3dIMnNla0QwUkZfb3NabzA4elNwLXg4blYyajJRV0oxbExpMGZDMDlXdWNpMDVPUkswbUFEcUR2SXRMSlduYmg0VFdtTGZkcTdPVkRUVkRUUDNFX2VGcHRwbnhQNkVtLU5WdWtZY3BYYmJQck81bU9Qa2FPZ1FMRzFhdlpQNEtSblBUZ1BlM2FQaUpVMzRtS1VWRDdMNnFnYTU4Zl9tNlBvVXhaVzhteVE?oc=5",
+     "ts": "2026-12-22T22:08:14Z",
+     "summary": ""
+    },
+    {
+     "id": "9a9113668656",
+     "src": "gnews_en",
+     "src_name": "Google News EN",
+     "outlet": "IGN",
+     "group": "media",
+     "weight": 70,
+     "alert": true,
+     "title": "GTA 6 Boobie Ike Actor Says He's Received Death Threats for the Way His Character Treats Lucia",
+     "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5NR216RC1ibmV2WDlNeXUtbDFJcnliVS1pbWNTTWJsb2FYUDRUcEJaZXVlUHdMSVMyTWwzM0s1WEV5R200RjBrWDlLZnlPUkxIMERSaTlkb2Z3eGxHUVJsS3piZDJtcmFUWTBKQTNIS2FOMm41WE0yVUZlZVprZw?oc=5",
+     "ts": "2026-12-23T11:30:48Z",
+     "summary": ""
+    },
+    {
+     "id": "e61b310082f2",
+     "src": "gnews_en",
+     "src_name": "Google News EN",
+     "outlet": "The Times of India",
+     "group": "media",
+     "weight": 50,
+     "alert": true,
+     "title": "Why is GTA 6 actor Mike Forbs receiving death threats? Boobie Ike actor reveals backlash over Lucia's tre",
+     "url": "https://news.google.com/rss/articles/CBMimgJBVV95cUxNMWtJUkZIX2V1SW53aS1Oei00d0hlMldyUTlxbFNYNl9WNHpTYXBXX0xoWUh6ZTd5eUUtRFlqbm5peVNlT2I4dElqX096ckR2VmtJMzZDejFLVXE3SmhSVFJ1WjBFQjBEYXNzbVMzN2VBZS1BY2NQTVJFYXRFYkJkQ2h4RnpvbFViRVBmakVJX3ZnQ2tCdWRFbnFiTW9CV0xIanR6cEk0MzJNcVpCcDU4YVBsUGdXbWZzTURQcVNVRmZPa0QtOW5MMVUtb0QyaUN2am4tR3RtS3djMnJuNXU1TTMyODlTR3JHZURfQ212MlRtcUZPSmgwRUMyRDZPSm9KODl4SVdpMjhlWmFybEFmTWU3cThGcWcxdWfSAZ8CQVVfeXFMT2xranRZZzlReUlDQm1rM2VJWC16aHV6ZVpNV19UdnhLNWRzUGdnOU40X01LZ2FBT0pxMFBVcWtOTHF5VjFscDU4WVJjaWJmQzhkbExXSS1LbEVqNWdjZ3BtR1B6NXFka3A0dlRpTVdJZUZaSkZCWTlqWFdyMXZ1dkFhcFV4WHU4V3o3MUlaaVVnalg0cDJtTU94aDJNcXJSM2d2VlZsNFU2a1hUTk9ZVzlXeUVtak1ucFB4UDBDal9aWk9OWjM2SzFuTUtIczJsaGVSX0J2R0t6N2xMd3I2bzE1RXlyS1JNMGxrQ0ItZV9rZHRlTWhfazVOUkRYNHFPWVFjM0ZsZHllWHV1clRwWUJFMjhqWWh5aFY0UUIzTmc?oc=5",
+     "ts": "2026-12-23T10:27:00Z",
+     "summary": ""
+    },
+    {
+     "id": "3b77fe052f08",
+     "src": "ign",
+     "src_name": "IGN",
+     "outlet": "",
+     "group": "media",
+     "weight": 70,
+     "alert": true,
+     "title": "GTA 6 Boobie Ike Actor Says He's Received Death Threats for the Way His Character Treats Lucia",
+     "url": "https://www.ign.com/articles/gta-6-actor-harassment-bookie-ike-mike-forbs",
+     "ts": "2026-12-23T11:30:45Z",
+     "summary": "GTA 6's Mike Forbs is the latest actor to receive hate messages over the actions of the fictional character he portrays."
+    },
+    {
+     "id": "08cb1ad7a1b8",
+     "src": "gnews_en",
+     "src_name": "Google News EN",
+     "outlet": "IGN Nordic",
+     "group": "media",
+     "weight": 50,
+     "alert": true,
+     "title": "GTA 6 Boobie Ike Actor Says He's Received Death Threats for the Way His Character Treats Lucia",
+     "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNa0lXQUFBV1dmMEVfVmV5WUFyZHRjTnNjNWNQU2V1NEphRjlvUHMxV1k3T1FvbFFvUmhmX0VNMXRNa29mSFpCcy1RZVFfVEFxSzI4S3pkQmtQQl82Y0xMUk5jWGk2UUpCaklyVG9LTzctM2F4OU4xd1IyR29QeEhvRmNDbjZ5UTJTVWxESVJrdFRPNFVaV3pVYkR1UF9aNWxzdzM3QjhiSkZ5aXl6akZUdGFXZDdacUk3UFM2dkFDQktyd3J4U2VRcllYUThURUFGTTRaRlJZZVRpUnM?oc=5",
+     "ts": "2026-12-23T11:44:04Z",
+     "summary": ""
+    },
+    {
+     "id": "7442497a9640",
+     "src": "dexerto_gta",
+     "src_name": "Dexerto GTA",
+     "outlet": "",
+     "group": "media",
+     "weight": 60,
+     "alert": true,
+     "title": "Boobie Ike actor says Lucia fans sent death threats over how his character treats her in GTA 6",
+     "url": "https://www.dexerto.com/gta/boobie-ike-actor-says-lucia-fans-sent-death-threats-over-how-his-character-treats-her-in-gta-6-3438948/",
+     "ts": "2026-12-23T11:37:48Z",
+     "summary": "GTA 6 actor Mike Forbs has revealed he’s received hate messages and death threats from players over how his character, Boobie Ike, treats Lucia Caminos in the game."
+    }
+   ],
+   "tags": [
+    "анонс"
+   ],
+   "score": 100,
+   "level": "HIGH CONFIDENCE",
+   "alerted": "late",
+   "status": "new"
+  },
+  {
+   "id": "ccca75be0b70",
+   "title": "How to get the good ending in GTA 6",
+   "first_seen": "2026-12-23T14:01:23Z",
+   "updated": "2026-12-23T14:01:23Z",
+   "items": [
+    {
+     "id": "ccca75be0b70",
+     "src": "gnews_en",
+     "src_name": "Google News EN",
+     "outlet": "Eurogamer.net",
+     "group": "media",
+     "weight": 50,
+     "alert": true,
+     "title": "How to get the good ending in GTA 6",
+     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5QdmFWVFF4TVFMRDlnc2poeDdjbGhrNUZSNGk1cjVPTHpIZXdGOTFKSG5EUnNGM2lvaUVDWE80aFdxS1NwZ1EwY0NnRGZ0VEpmUy1Najl4N2Z0bWZ2MV91Y0tCaExmRWZxMGV6TzZ5VlE?oc=5",
+     "ts": "2026-12-23T10:08:40Z",
+     "summary": ""
+    }
+   ],
+   "tags": [],
+   "score": 50,
+   "level": "PROBABLE",
+   "alerted": "",
+   "status": "new"
+  },
+  {
+   "id": "e9a082dd84c7",
+   "title": "Quick review: GTA VI was everything we hoped it would be",
+   "first_seen": "2026-12-23T14:01:23Z",
+   "updated": "2026-12-23T14:01:23Z",
+   "items": [
+    {
+     "id": "e9a082dd84c7",
+     "src": "gnews_en",
+     "src_name": "Google News EN",
+     "outlet": "MakeUseOf",
+     "group": "media",
+     "weight": 50,
+     "alert": true,
+     "title": "Quick review: GTA VI was everything we hoped it would be",
+     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBIWmxoUXZsRWVGdFNFVzZQUl9FQzJqaXdxN205TjlPYV9fc2swamtZXzBzX0pISDRKT0ZNcUpESVV1MXFQcGlmWmN0aTZYMzZoMEt2dERHSGp2dw?oc=5",
+     "ts": "2026-12-23T13:57:11Z",
+     "summary": ""
+    }
+   ],
+   "tags": [],
+   "score": 50,
+   "level": "PROBABLE",
+   "alerted": "",
+   "status": "new"
+  },
+  {
+   "id": "901604897fbf",
+   "title": "GTA 6 Online Datamine: 4 Claims, 0 Rockstar Quotes",
+   "first_seen": "2026-12-23T14:01:23Z",
+   "updated": "2026-12-23T14:01:23Z",
+   "items": [
+    {
+     "id": "901604897fbf",
+     "src": "gnews_en",
+     "src_name": "Google News EN",
+     "outlet": "shattered.io",
+     "group": "media",
+     "weight": 50,
+     "alert": true,
+     "title": "GTA 6 Online Datamine: 4 Claims, 0 Rockstar Quotes",
+     "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQNXRlVFM0cFhFZmU0NFBwLXJfOGxVQUg4eWxHa3lIOEhLMzNvVDdjQVRmY01YQ2N4eTF1MXhieGpFMWs2NEQ5YWVOeld1T3I4OXNyM2NEOUhYdnJGYnpvMlFRb1Q5WXl1Sk1rU0p4eFdEU1RBU2F6LWdMS3RkNndBWDJ3WUhMazMzRXFocFIxdnlCdTI5VmVoa3JGTQ?oc=5",
+     "ts": "2026-12-23T13:58:26Z",
+     "summary": ""
+    }
+   ],
+   "tags": [
+    "Online"
+   ],
+   "score": 65,
+   "level": "PROBABLE",
+   "alerted": "dup",
+   "status": "new"
+  },
+  {
+   "id": "e922d3cb657a",
+   "title": "Gamers Send Actor Death Threats Over GTA VI Role",
+   "first_seen": "2026-12-23T14:01:23Z",
+   "updated": "2026-12-23T14:01:23Z",
+   "items": [
+    {
+     "id": "e922d3cb657a",
+     "src": "gnews_en",
+     "src_name": "Google News EN",
+     "outlet": "psxextreme.com",
+     "group": "media",
+     "weight": 50,
+     "alert": true,
+     "title": "Gamers Send Actor Death Threats Over GTA VI Role",
+     "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPZk9DNnQ3alIzajN3UDRMLVhieGFUbmNqSzNSazA0aldjek0yWjd1T2U5alBGeUN3TmhUam0ybklEd1hJcC12QU54TkZmdmc4M0ZsNWd5bGhJVzZFenJ3RDlzUEkta2RNajFHRnRBQkZmTThyNmVjeWZZanlldGc5R3VJdw?oc=5",
+     "ts": "2026-12-23T14:00:00Z",
+     "summary": ""
+    }
+   ],
+   "tags": [],
+   "score": 50,
+   "level": "PROBABLE",
+   "alerted": "",
+   "status": "new"
+  },
+  {
    "id": "d5e7f13ccda5",
    "title": "GTA 6 is out-earning and out-cinemaing Hollywood. Here's why that's a crisis.",
    "first_seen": "2026-12-23T13:51:00Z",
@@ -298,43 +547,6 @@
     "at": "2026-12-23T11:11:00Z"
    },
    "msg_id": 3985
-  },
-  {
-   "id": "5987b5cdc5d8",
-   "title": "Akamai delivers nearly 2 exabytes of GTA VI downloads amid more than 1,000 cyberattacks on Rockstar",
-   "first_seen": "2026-12-23T13:10:56Z",
-   "updated": "2026-12-23T13:10:56Z",
-   "items": [
-    {
-     "id": "5987b5cdc5d8",
-     "src": "gnews_en",
-     "src_name": "Google News EN",
-     "outlet": "GamesBeat",
-     "group": "media",
-     "weight": 75,
-     "alert": true,
-     "title": "Akamai delivers nearly 2 exabytes of GTA VI downloads amid more than 1,000 cyberattacks on Rockstar",
-     "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQUlRSa2hsRVlEamd2TUxUT3FQQmM0bDdiekl0ekdESUdUQ085MFFBcmZMRDg4N2dYa0ZfUms5dFQzWWMtN0trdFBvUm0xSVBGQ3N0U2NIaFVGS0NRMVBjcDVuZ0lvdUhXZ20zNzAwbjhNZVNCOXBVanNWc2pMQjN5dEZDNWdQUFhPWkxHWExIX3JJeGI4cTVRM2NDTExaU3R6eWpOQjhMb2dwMkxYcGhZTzBfeU82QXlZNzRxU0N3?oc=5",
-     "ts": "2026-12-23T13:04:44Z",
-     "summary": ""
-    }
-   ],
-   "tags": [],
-   "score": 75,
-   "level": "PROBABLE",
-   "alerted": "yellow",
-   "status": "new",
-   "ai": {
-    "title_ru": "2 эксабайта загрузок GTA 6 и тысячи атак на Rockstar",
-    "summary": "По данным GamesBeat, Akamai доставила почти 2 эксабайта загрузок GTA 6 и отразила более тысячи кибератак на Rockstar. Речь о периоде запуска игры и сопутствующем трафике.",
-    "idea": "Масштаб релиза в цифрах: сколько данных скачали и как отбивали DDoS. Зрителю — вау-эффект от цифр и стабильности Rockstar.",
-    "hook": "2 эксабайта загрузок GTA 6 и больше тысячи атак на Rockstar — цифры запуска.",
-    "stars": 4,
-    "scale": 5,
-    "model": "GigaChat-3-Ultra",
-    "at": "2026-12-23T13:11:01Z"
-   },
-   "msg_id": 3987
   },
   {
    "id": "e6cfc970c308",
@@ -1197,86 +1409,6 @@
    "score": 40,
    "level": "PROBABLE",
    "alerted": "",
-   "status": "new"
-  },
-  {
-   "id": "511fe15494b0",
-   "title": "GTA 6 Boobie Ike Actor Says He's Received Death Threats for the Way His Character Treats Lucia",
-   "first_seen": "2026-12-22T22:40:57Z",
-   "updated": "2026-12-23T11:51:02Z",
-   "items": [
-    {
-     "id": "511fe15494b0",
-     "src": "gnews_en",
-     "src_name": "Google News EN",
-     "outlet": "GamesRadar+",
-     "group": "media",
-     "weight": 50,
-     "alert": true,
-     "title": "GTA 6 players sent Boobie Ike's actor \"hate messages\" and death threats because his character is \"very disrespectful\" to Lucia",
-     "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxQNnFuSjB6SWRxRlRfdk0zeU51anU5ZXpIcXU3ZzFJYXVlTDBWd1pvYzVPSFZybElCSVR0Y3VHWFZVajNjWFN4TTY2Z3gzaV9saGYzajVQUWVqN3dIMnNla0QwUkZfb3NabzA4elNwLXg4blYyajJRV0oxbExpMGZDMDlXdWNpMDVPUkswbUFEcUR2SXRMSlduYmg0VFdtTGZkcTdPVkRUVkRUUDNFX2VGcHRwbnhQNkVtLU5WdWtZY3BYYmJQck81bU9Qa2FPZ1FMRzFhdlpQNEtSblBUZ1BlM2FQaUpVMzRtS1VWRDdMNnFnYTU4Zl9tNlBvVXhaVzhteVE?oc=5",
-     "ts": "2026-12-22T22:08:14Z",
-     "summary": ""
-    },
-    {
-     "id": "9a9113668656",
-     "src": "gnews_en",
-     "src_name": "Google News EN",
-     "outlet": "IGN",
-     "group": "media",
-     "weight": 70,
-     "alert": true,
-     "title": "GTA 6 Boobie Ike Actor Says He's Received Death Threats for the Way His Character Treats Lucia",
-     "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5NR216RC1ibmV2WDlNeXUtbDFJcnliVS1pbWNTTWJsb2FYUDRUcEJaZXVlUHdMSVMyTWwzM0s1WEV5R200RjBrWDlLZnlPUkxIMERSaTlkb2Z3eGxHUVJsS3piZDJtcmFUWTBKQTNIS2FOMm41WE0yVUZlZVprZw?oc=5",
-     "ts": "2026-12-23T11:30:48Z",
-     "summary": ""
-    },
-    {
-     "id": "e61b310082f2",
-     "src": "gnews_en",
-     "src_name": "Google News EN",
-     "outlet": "The Times of India",
-     "group": "media",
-     "weight": 50,
-     "alert": true,
-     "title": "Why is GTA 6 actor Mike Forbs receiving death threats? Boobie Ike actor reveals backlash over Lucia's tre",
-     "url": "https://news.google.com/rss/articles/CBMimgJBVV95cUxNMWtJUkZIX2V1SW53aS1Oei00d0hlMldyUTlxbFNYNl9WNHpTYXBXX0xoWUh6ZTd5eUUtRFlqbm5peVNlT2I4dElqX096ckR2VmtJMzZDejFLVXE3SmhSVFJ1WjBFQjBEYXNzbVMzN2VBZS1BY2NQTVJFYXRFYkJkQ2h4RnpvbFViRVBmakVJX3ZnQ2tCdWRFbnFiTW9CV0xIanR6cEk0MzJNcVpCcDU4YVBsUGdXbWZzTURQcVNVRmZPa0QtOW5MMVUtb0QyaUN2am4tR3RtS3djMnJuNXU1TTMyODlTR3JHZURfQ212MlRtcUZPSmgwRUMyRDZPSm9KODl4SVdpMjhlWmFybEFmTWU3cThGcWcxdWfSAZ8CQVVfeXFMT2xranRZZzlReUlDQm1rM2VJWC16aHV6ZVpNV19UdnhLNWRzUGdnOU40X01LZ2FBT0pxMFBVcWtOTHF5VjFscDU4WVJjaWJmQzhkbExXSS1LbEVqNWdjZ3BtR1B6NXFka3A0dlRpTVdJZUZaSkZCWTlqWFdyMXZ1dkFhcFV4WHU4V3o3MUlaaVVnalg0cDJtTU94aDJNcXJSM2d2VlZsNFU2a1hUTk9ZVzlXeUVtak1ucFB4UDBDal9aWk9OWjM2SzFuTUtIczJsaGVSX0J2R0t6N2xMd3I2bzE1RXlyS1JNMGxrQ0ItZV9rZHRlTWhfazVOUkRYNHFPWVFjM0ZsZHllWHV1clRwWUJFMjhqWWh5aFY0UUIzTmc?oc=5",
-     "ts": "2026-12-23T10:27:00Z",
-     "summary": ""
-    },
-    {
-     "id": "3b77fe052f08",
-     "src": "ign",
-     "src_name": "IGN",
-     "outlet": "",
-     "group": "media",
-     "weight": 70,
-     "alert": true,
-     "title": "GTA 6 Boobie Ike Actor Says He's Received Death Threats for the Way His Character Treats Lucia",
-     "url": "https://www.ign.com/articles/gta-6-actor-harassment-bookie-ike-mike-forbs",
-     "ts": "2026-12-23T11:30:45Z",
-     "summary": "GTA 6's Mike Forbs is the latest actor to receive hate messages over the actions of the fictional character he portrays."
-    },
-    {
-     "id": "08cb1ad7a1b8",
-     "src": "gnews_en",
-     "src_name": "Google News EN",
-     "outlet": "IGN Nordic",
-     "group": "media",
-     "weight": 50,
-     "alert": true,
-     "title": "GTA 6 Boobie Ike Actor Says He's Received Death Threats for the Way His Character Treats Lucia",
-     "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNa0lXQUFBV1dmMEVfVmV5WUFyZHRjTnNjNWNQU2V1NEphRjlvUHMxV1k3T1FvbFFvUmhmX0VNMXRNa29mSFpCcy1RZVFfVEFxSzI4S3pkQmtQQl82Y0xMUk5jWGk2UUpCaklyVG9LTzctM2F4OU4xd1IyR29QeEhvRmNDbjZ5UTJTVWxESVJrdFRPNFVaV3pVYkR1UF9aNWxzdzM3QjhiSkZ5aXl6akZUdGFXZDdacUk3UFM2dkFDQktyd3J4U2VRcllYUThURUFGTTRaRlJZZVRpUnM?oc=5",
-     "ts": "2026-12-23T11:44:04Z",
-     "summary": ""
-    }
-   ],
-   "tags": [
-    "анонс"
-   ],
-   "score": 100,
-   "level": "PROBABLE",
-   "alerted": "late",
    "status": "new"
   },
   {
@@ -66336,268 +66468,21 @@
     "at": "2026-12-16T14:10:53Z"
    },
    "msg_id": 3654
-  },
-  {
-   "id": "4a32985b4816",
-   "title": "'GTA 6' Ultimate Edition clothes keep getting removed by a popular Xbox feature",
-   "first_seen": "2026-12-15T17:40:50Z",
-   "updated": "2026-12-16T14:01:15Z",
-   "items": [
-    {
-     "id": "4a32985b4816",
-     "src": "gnews_en",
-     "src_name": "Google News EN",
-     "outlet": "Mashable SEA",
-     "group": "media",
-     "weight": 50,
-     "alert": true,
-     "title": "'GTA 6' Ultimate Edition clothes keep getting removed by a popular Xbox feature",
-     "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQbkZhRE1CQnpmNThBVXpMcGd2MVV6aHNQZE9uRDk5VjFQTkg4eHh5WXllZFJVcXZQVjlpNWdxY1hhR3V3VS1CTVNpVTVrVU1VM2J6RGd3VkVRWWFIdkNFbmxYWGJwQUpuSmlIbFNsdWtPb0NPbnFwMzdzaEFNZjk0M1ZKc2h1aWNDZ3hTREhGM1Jtc3l3TmIxUGpQTllyaVI4LVZLRkhZb1A3YnF4cEdVbmNRX1I?oc=5",
-     "ts": "2026-12-15T17:08:09Z",
-     "summary": ""
-    },
-    {
-     "id": "68ca1efb080a",
-     "src": "gnews_en",
-     "src_name": "Google News EN",
-     "outlet": "Mashable",
-     "group": "media",
-     "weight": 50,
-     "alert": true,
-     "title": "'GTA 6' Ultimate Edition clothes keep getting removed by a popular Xbox feature",
-     "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOdkU4MlZnT3pUOTJpVWkyTFpyMS0wcUVVVmVPclZVdzFhcWJNdVJhUDVEVzQ1UVRYaUNQaVhoOU82MWRYWUxCSTVWNG5LUFVUTW9CTmRVeEFweHEtOVNXeGFOTXFOenZFa3JMQS1nNnJXam04NTBKcXNjTlZpa3FyQ29hclhWeE9Sa0VuQ3JYbFV0ajRIUkJkZ0hSNTU?oc=5",
-     "ts": "2026-12-15T20:03:45Z",
-     "summary": ""
-    },
-    {
-     "id": "dbd2ff476785",
-     "src": "gnews_en",
-     "src_name": "Google News EN",
-     "outlet": "Notebookcheck",
-     "group": "media",
-     "weight": 50,
-     "alert": true,
-     "title": "GTA 6 Xbox Quick Resume bug removes Ultimate Edition items, players report",
-     "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQQmVCVjRCQ041T2pabnB6TW1RQnpoZERuUE5jNnB1SGhUS3I5a01mQUdCUzZYQ3gwOS1XbnQ5RlNZX3gwbXNDektLcnpVN2lrMnFFY1h1dGx6Ylk5UzdaNnY0UWQ1UVVZM1p6eHZQUEE4V2MzNHlaUVNfZlZZdlhnWjRWS2djNlM5SGlVUDNfSFg2RUJGcWI3VGx2NUpuRUVQQWFLNVNSUWM5LVpmUDRmbGRlXzJ1R2hQYVE?oc=5",
-     "ts": "2026-12-16T06:18:00Z",
-     "summary": ""
-    },
-    {
-     "id": "6fa2356278cc",
-     "src": "gnews_ru",
-     "src_name": "Google News RU",
-     "outlet": "Notebookcheck-ru.com",
-     "group": "media_ru",
-     "weight": 40,
-     "alert": true,
-     "title": "Игроки сообщают, что из-за ошибки Quick Resume на Xbox в GTA 6 пропадают предметы из Ultimate Edition",
-     "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPaGMzLWRZazlLM20zMV85c2xtOVNaMUNvWDZ3M3VMY1RaUWFudVQySnNvdUpfMXFHMUxuYWpjRm9uWkRqZmtCMC1ma2J4Y3pEM0hvdndjb1NlODFXUG9FeEtYM1MtSFFkbENPT3pkd2VZdnlfdU90NUlpNXRhbFBnR1YwYUE4RUFfM211dXRnRFVodm44MkI5Zkc4MU5pYWp4ZEtBVWhURGNwalI5eVp2d2c1a01EcWswbFlsZW52YVM5THRWcjV5T2NBWkgzdVFlMGFlY3A2LWxDcHNIX0RucmNsQ2V3ZlozYUlR?oc=5",
-     "ts": "2026-12-16T06:48:00Z",
-     "summary": ""
-    },
-    {
-     "id": "a203781e534c",
-     "src": "gnews_ru",
-     "src_name": "Google News RU",
-     "outlet": "Techora.ru",
-     "group": "media_ru",
-     "weight": 40,
-     "alert": true,
-     "title": "Владельцы GTA VI на Xbox теряют контент Ultimate Edition из-за Quick Resume",
-     "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE50MzZaTEkxampHRTM2RzdEVkgxcGlIUFdfX0tqNWVKd0ZWMEFINHlIR0tOaGlKR3hUVEFUcHV0Q2NyNlhMcmJUb3hKeGlYajVxSmdpWEJfbGRtY3RZV19XclR4OHhkVEctSmNXWWRmQVZLRERZXzEw?oc=5",
-     "ts": "2026-12-16T10:10:44Z",
-     "summary": ""
-    },
-    {
-     "id": "83022819710e",
-     "src": "gnews_ru",
-     "src_name": "Google News RU",
-     "outlet": "VGTimes",
-     "group": "media_ru",
-     "weight": 40,
-     "alert": true,
-     "title": "Игроки GTA 6 теряют купленные за $100 бонусы — пропадают машины, оружие и одежда",
-     "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPZ1BUNVV5WW9kcURhei01b0FfSjMxNUhURFFHMTg3cU4zRFlSMXZJLTVpRE1iRHVYV3FSam1VcnBfdXQ0WnZqbk54WEctbmMtVEZlQ0ZienBCeDRWb3Q5bUJ1YWNxU0lnX1ladnh4UnZIcVNDRlk2d2YtaDlGZVFtejJKZUhJWk1UZUs4d2FiaG52WlczLVcweFdkN2xjcG5zVmZFQUEwQk1YcFJ5TFh0NThHUmJnM0xWY2xCNGlNU0Y1QXVQdmNZd3hnS1FCaVhsSHkwckxtNjZmNmdsLTllYzRCbWtDWFZKaHpZRDNqUQ?oc=5",
-     "ts": "2026-12-16T10:26:24Z",
-     "summary": ""
-    },
-    {
-     "id": "6f3de3f58d24",
-     "src": "gnews_ru",
-     "src_name": "Google News RU",
-     "outlet": "ВКонтакте",
-     "group": "media_ru",
-     "weight": 40,
-     "alert": true,
-     "title": "Владельцы GTA VI на Xbox жалуются на исчезновение эксклюзивного контента Ultimate Edition Владельцы GTA VI на консолях Xbox Series X... 2026",
-     "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE8xdDFKWHBWN2xQdnM1WnpKenoxcERMUnpvOWpzT04tOVVPeWg0S3dVQVBhS1ZObFJ5NGpINmRmeVJKcXFMZWtMU1hwVQ?oc=5",
-     "ts": "2026-12-16T11:33:16Z",
-     "summary": ""
-    }
-   ],
-   "tags": [
-    "цена/издания"
-   ],
-   "score": 90,
-   "level": "PROBABLE",
-   "alerted": "yellow",
-   "status": "new",
-   "ai": {
-    "title_ru": "❗️ GTA 6 Ultimate Edition: одежда пропадает из-за Xbox",
-    "summary": "По данным Mashable SEA, у игроков на Xbox пропадает одежда из издания GTA 6 Ultimate Edition. Это связано с популярной функцией консоли, которая автоматически удаляет файлы.",
-    "idea": "Короткий разбор: какая функция Xbox удаляет контент и как это влияет на Ultimate Edition. Зрителю важно понять, коснётся ли это его и как избежать потери вещей.",
-    "hook": "Купил Ultimate Edition в GTA 6, а одежда пропала? Вот в чём дело.",
-    "stars": 3,
-    "scale": 5,
-    "model": "GigaChat-3-Ultra",
-    "at": "2026-12-15T17:40:53Z"
-   },
-   "msg_id": 3615
-  },
-  {
-   "id": "976934178227",
-   "title": "Если включить мод на танцы, полицейские будут очень заняты и не смогут вас арестовать. 2026 | GTA expert: Новости GTA 6",
-   "first_seen": "2026-12-16T14:01:15Z",
-   "updated": "2026-12-16T14:01:15Z",
-   "items": [
-    {
-     "id": "976934178227",
-     "src": "gnews_ru",
-     "src_name": "Google News RU",
-     "outlet": "ВКонтакте",
-     "group": "media_ru",
-     "weight": 40,
-     "alert": true,
-     "title": "Если включить мод на танцы, полицейские будут очень заняты и не смогут вас арестовать. 2026 | GTA expert: Новости GTA 6",
-     "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFByT0lPczRaRElUN21IeUJOTzVtZlFEc2RFaTBqU01sMUFxZHNXOWJ5bTJraEdhQmlod2N0RWRKVnI2VUVZSFlYaWl3?oc=5",
-     "ts": "2026-12-16T12:14:04Z",
-     "summary": ""
-    }
-   ],
-   "tags": [],
-   "score": 40,
-   "level": "PROBABLE",
-   "alerted": "",
-   "status": "new"
-  },
-  {
-   "id": "466ee1f17f23",
-   "title": "GTA 6 Power Play Mission Photo or Whiteboard Not Working? Update Fix",
-   "first_seen": "2026-12-16T14:01:15Z",
-   "updated": "2026-12-16T14:01:15Z",
-   "items": [
-    {
-     "id": "466ee1f17f23",
-     "src": "gnews_en",
-     "src_name": "Google News EN",
-     "outlet": "Gizmo Times",
-     "group": "media",
-     "weight": 50,
-     "alert": true,
-     "title": "GTA 6 Power Play Mission Photo or Whiteboard Not Working? Update Fix",
-     "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQb1FmRXk0NWlEWXk1bndDbGN1SzNMLW1YcDluZ1B0cF93SUFiVjZZdW4yMmxJRktoU3ktWElXMDJLZFRnOVhfaFR6MTk0MVdBR1VaSkNJcFg5ck5ncThVeTFjbFdoSWxneGlnNFZpWFhsWlpsSVlkUjViWFpobGFMRWE1TjVkTVEyQ0tORERn?oc=5",
-     "ts": "2026-12-16T12:30:02Z",
-     "summary": ""
-    }
-   ],
-   "tags": [],
-   "score": 50,
-   "level": "PROBABLE",
-   "alerted": "",
-   "status": "new"
-  },
-  {
-   "id": "19c68d3f9c4a",
-   "title": "Grand Theft Auto VI Brings Temporary Bans to Xbox Owners for Story Trophy",
-   "first_seen": "2026-12-16T14:01:15Z",
-   "updated": "2026-12-16T14:01:15Z",
-   "items": [
-    {
-     "id": "19c68d3f9c4a",
-     "src": "gnews_en",
-     "src_name": "Google News EN",
-     "outlet": "GameGPU",
-     "group": "media",
-     "weight": 50,
-     "alert": true,
-     "title": "Grand Theft Auto VI Brings Temporary Bans to Xbox Owners for Story Trophy",
-     "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOMHNIcUQ5ZE16NE5nX2lTUnpSQjlKUDZXR3RwZHpmM2hwQVhiTkc4dVEwUlcycHlucTlGc01vSVAtV3VOV0pSMXRTYjMxNlkyS0JxU2hYcEYwS0F4cjlGVkFOSWhDZFVMUUtWQUFENUJKTHRTc2NWLXBmWGx5ZFdKNERVejNRMXRISnNFdjQyUGhNcjB4dmlwQTNSakszZGlBdzIwbGlzUmdYdEtPeENOaXcxWQ?oc=5",
-     "ts": "2026-12-16T12:55:08Z",
-     "summary": ""
-    }
-   ],
-   "tags": [],
-   "score": 50,
-   "level": "PROBABLE",
-   "alerted": "",
-   "status": "new"
-  },
-  {
-   "id": "ea2e6997c40d",
-   "title": "GTA 6: Rockstar исправляет баг с деньгами – игроки тут же находят два новых",
-   "first_seen": "2026-12-16T14:01:15Z",
-   "updated": "2026-12-16T14:01:15Z",
-   "items": [
-    {
-     "id": "ea2e6997c40d",
-     "src": "gnews_ru",
-     "src_name": "Google News RU",
-     "outlet": "Notebookcheck-ru.com",
-     "group": "media_ru",
-     "weight": 40,
-     "alert": true,
-     "title": "GTA 6: Rockstar исправляет баг с деньгами – игроки тут же находят два новых",
-     "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOc0REV3hseUNJUHBDRjhHQThncFZZY0RqNHhVRTVvb3NLY2IzX3llX1FCem50bTNDMlFQcmxKaGRJbEpMMHozckJyRlJZb0JkX1FKeWhRMmVLR1VXZ2RyRGI3SzZlNy1VNTJfRUhrdHFuazlzVzFaNDRtTTJXWWdRY0RUektZQ2RKLTVLNWpoa2o3Rzc2TjJVMXNSeWdOVnpRMGVEbldRZGwzTXE0MTBOMHJicGRHal9HZjdvUnV6TWloUQ?oc=5",
-     "ts": "2026-12-16T13:10:00Z",
-     "summary": ""
-    }
-   ],
-   "tags": [],
-   "score": 40,
-   "level": "PROBABLE",
-   "alerted": "",
-   "status": "new"
-  },
-  {
-   "id": "ce83a2e60e56",
-   "title": "How to Tow an ATM in GTA 6 and Steal the Money Inside",
-   "first_seen": "2026-12-16T14:01:15Z",
-   "updated": "2026-12-16T14:01:15Z",
-   "items": [
-    {
-     "id": "ce83a2e60e56",
-     "src": "gnews_en",
-     "src_name": "Google News EN",
-     "outlet": "VICE",
-     "group": "media",
-     "weight": 50,
-     "alert": true,
-     "title": "How to Tow an ATM in GTA 6 and Steal the Money Inside",
-     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFB6Y093dDFYVXpyS0FseE5uRkZHajBqaUpRV20tUTRsc2pyNUxZTUpUcUdsTW05cGRtSTFWcEttUWg2eThacThqWDA4aGNjbUc2b0pDemVzbFhRc04zSU8zX3g2a296cnVUV0MyR3ZGVUE?oc=5",
-     "ts": "2026-12-16T13:53:06Z",
-     "summary": ""
-    }
-   ],
-   "tags": [],
-   "score": 50,
-   "level": "PROBABLE",
-   "alerted": "",
-   "status": "new"
   }
  ],
  "meta": {
   "started": "2026-10-14T06:27:48Z",
-  "last_run": "2026-12-23T13:51:00Z",
+  "last_run": "2026-12-23T14:01:23Z",
   "last_log": [
-   "rockstar_site: 0/1",
+   "⚠️ rockstar_site: HTTP Error 429: Too Many Requests",
    "gnews_en: 97/100",
-   "gnews_ru: 85/100",
+   "gnews_ru: 86/100",
    "gamesbeat: 1/10",
    "vgc: 1/10",
    "insider_gaming: 0/10",
    "ign: 1/20",
    "eurogamer: 1/100",
-   "dexerto_gta: 2/50",
+   "dexerto_gta: 3/50",
    "rockstarintel: 2/10",
    "gtaboom: 30/30",
    "⚠️ reddit: HTTP Error 404: Not Found",
