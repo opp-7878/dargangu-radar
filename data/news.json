@@ -4,7 +4,7 @@
    "id": "cf5851950d85",
    "title": "Lucia Actress Manni L. Perez Reprises GTA 6 Role in Newly-Released Travis Scott Music Video",
    "first_seen": "2026-12-22T23:20:54Z",
-   "updated": "2026-12-23T22:21:00Z",
+   "updated": "2026-12-23T22:40:58Z",
    "items": [
     {
      "id": "cf5851950d85",
@@ -252,12 +252,51 @@
      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNYmIxMmlzTV9KSXhtRzVHXzZHR3p0WF9qVm1fbzRmRldCVURuT1FzMFhVUWI4UlV1T1BJd3hQOENEbkIyaUxDa3dtaW9QaWYweTVrVWh6dS1hRHRaSzloZXZxanJ4eW14X2N1Yl83d2Z0Rml5OHo2RXZPejZvN0hrWg?oc=5",
      "ts": "2026-12-23T22:12:41Z",
      "summary": ""
+    },
+    {
+     "id": "50581a38db81",
+     "src": "gnews_en",
+     "src_name": "Google News EN",
+     "outlet": "MNEEMO",
+     "group": "media",
+     "weight": 50,
+     "alert": true,
+     "title": "GTA 6's Lucia Is in Travis Scott's New Video, and It Looks Like a Film",
+     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBFaFc4X3AxRHFSMWhZTERJb2NQYnVmT3ozTFdWMkRzMXZzLUhWOElKN3JOaFdoUkVNblRDSUdXVHlfNmRtZld5eWgtVDNZUUVYaVlYMzEyRi11R3hTTmVkYXJhVWhvaENlVkh3WklnVDhMbzA?oc=5",
+     "ts": "2026-12-23T22:32:19Z",
+     "summary": ""
     }
    ],
    "tags": [],
    "score": 95,
    "level": "PROBABLE",
    "alerted": "late",
+   "status": "new"
+  },
+  {
+   "id": "1c81e301ef65",
+   "title": "GTA 6 missions: Full list and how many chapters to expect",
+   "first_seen": "2026-12-23T22:40:58Z",
+   "updated": "2026-12-23T22:40:58Z",
+   "items": [
+    {
+     "id": "1c81e301ef65",
+     "src": "gnews_en",
+     "src_name": "Google News EN",
+     "outlet": "Radio Times",
+     "group": "media",
+     "weight": 50,
+     "alert": true,
+     "title": "GTA 6 missions: Full list and how many chapters to expect",
+     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBheWRuZ1V4QTM5a09nUGx4N2JqczhKN1BIb1dxeTBxUjRBcm5YR1NRcHlkeEFUX2ZPRGtaNndNaFdnLUVOMnJGa19QOTE1X3hMdF9RanRVS0pFSHd2T1VMYnMwczBJR1c3Mk51SExjMlE4azg?oc=5",
+     "ts": "2026-12-23T21:26:36Z",
+     "summary": ""
+    }
+   ],
+   "tags": [],
+   "score": 50,
+   "level": "PROBABLE",
+   "alerted": "",
    "status": "new"
   },
   {
@@ -65032,9 +65071,9 @@
  ],
  "meta": {
   "started": "2026-10-14T06:27:48Z",
-  "last_run": "2026-12-23T22:31:13Z",
+  "last_run": "2026-12-23T22:40:58Z",
   "last_log": [
-   "⚠️ rockstar_site: HTTP Error 429: Too Many Requests",
+   "rockstar_site: 0/3",
    "gnews_en: 95/100",
    "gnews_ru: 87/100",
    "gamesbeat: 1/10",
