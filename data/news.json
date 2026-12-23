@@ -1,6 +1,32 @@
 {
  "stories": [
   {
+   "id": "cd59a1107207",
+   "title": "ТОП-10 игр 2026 года по версии Game Informer: на вершине — GTA 6",
+   "first_seen": "2026-12-23T16:41:02Z",
+   "updated": "2026-12-23T16:41:02Z",
+   "items": [
+    {
+     "id": "cd59a1107207",
+     "src": "gnews_ru",
+     "src_name": "Google News RU",
+     "outlet": "ITC.ua",
+     "group": "media_ru",
+     "weight": 40,
+     "alert": true,
+     "title": "ТОП-10 игр 2026 года по версии Game Informer: на вершине — GTA 6",
+     "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPREctT2hUWXMxVWpTVG5lSmcyMm9fSlJpbGF0UExkckpvdk96Y3JjU2kzaUN4aWVxUnRodldINXBWcV84dTllcklrSzZCeTEtdGgtWVN2YmVDcE1fbW5iNERQcWJHTFNEaFVQbEZ4LW8zTldRd2pSM0RtaWVLbUdoQ2JHcDVYWUFtU1M40gGQAUFVX3lxTE1QT2ZKQVBzR0ZxM3E1ZmpfNHEwdk9ESnE0dU05QXp4MTE1YnYyOHFaMk11NjA0d3ZxblVjUW1QU29UWFNOQVhFdmNoWHdUX1Fpa3VEZHVUdzFUSnk0c21DNl9BdE1FSGtFVmlDVXBrLUdZWWtIOFJhbVQ5QkNsSlpfRjViYW1KajhvTDNMV3pxcw?oc=5",
+     "ts": "2026-12-23T16:13:25Z",
+     "summary": ""
+    }
+   ],
+   "tags": [],
+   "score": 40,
+   "level": "PROBABLE",
+   "alerted": "",
+   "status": "new"
+  },
+  {
    "id": "5ce234bd261d",
    "title": "GTA 6: 20 rare cars you can steal, including a hidden supercar with a fully upgraded engine",
    "first_seen": "2026-12-23T16:31:19Z",
@@ -65771,39 +65797,13 @@
    "level": "PROBABLE",
    "alerted": "",
    "status": "new"
-  },
-  {
-   "id": "121e26401027",
-   "title": "Gamer Finds a Plant Growing Inside His PS5, and His Girlfriend Is Happy He Won’t Be Able to Play GTA 6 for a While",
-   "first_seen": "2026-12-16T16:40:47Z",
-   "updated": "2026-12-16T16:40:47Z",
-   "items": [
-    {
-     "id": "121e26401027",
-     "src": "gnews_en",
-     "src_name": "Google News EN",
-     "outlet": "www.levelup.com",
-     "group": "media",
-     "weight": 50,
-     "alert": true,
-     "title": "Gamer Finds a Plant Growing Inside His PS5, and His Girlfriend Is Happy He Won’t Be Able to Play GTA 6 for a While",
-     "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQVy1DY2VqX251WVFPc3Q1a0RoUWNtQWpLbVdGRWt6UXNMd2F6ZEdPbmxKSi1GX2p0dzg1TXhIekJkby1yQnM4QWlmU2M5UzJxd2xtcXBPNVZEV1dKUmkyS0dqYlFJM1hiSlpnbjZDQnQxc1Z3NHhrME9DNl83V0M0bEowZkkxVFlEa1VmTU9EOTNHQXRqZkd6UzRmZjlLODJwenNGU2FhcUtfbzJ2NEh5WWdkblRuc3ZidUc3UVFoMlJlVTltSm5ydnJPTzNYU0J3aFlaVUliajhNc3dvb1E?oc=5",
-     "ts": "2026-12-16T16:14:42Z",
-     "summary": ""
-    }
-   ],
-   "tags": [],
-   "score": 50,
-   "level": "PROBABLE",
-   "alerted": "",
-   "status": "new"
   }
  ],
  "meta": {
   "started": "2026-10-14T06:27:48Z",
-  "last_run": "2026-12-23T16:31:19Z",
+  "last_run": "2026-12-23T16:41:02Z",
   "last_log": [
-   "⚠️ rockstar_site: HTTP Error 429: Too Many Requests",
+   "rockstar_site: 0/2",
    "gnews_en: 94/100",
    "gnews_ru: 91/100",
    "gamesbeat: 1/10",
