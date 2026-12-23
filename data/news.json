@@ -4,7 +4,7 @@
    "id": "ebfb9f0a43c7",
    "title": "VODKA v0.9.0 STABLE update for GTA 6 on PC reduced frame rate variance by 91% and set the VRAM threshold at 8GB.",
    "first_seen": "2026-12-22T07:31:23Z",
-   "updated": "2026-12-23T00:20:54Z",
+   "updated": "2026-12-23T00:31:30Z",
    "items": [
     {
      "id": "ebfb9f0a43c7",
@@ -161,6 +161,19 @@
      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNTTVCdF9FTFIyU0FfcXI0Z3ZCT3p4ejNGbDh0SlJHcXFoWXJaaGplZXNRbkxCOWl2c190eGhzc0JPbmxpcnFBMl8zYlg0Zzh5RXJ0TXVBcWU2cXBJMHhRb2IzNU1NVmtwckNxdVgwQnpSbkduUVJhMGZtRldWMk44S0lpRl93OGhkSmZ4V21DUEpPeEpWRVRiX3ByNWYwcm0yY3E0OXdNbEQxN0trWUZMMENtMTlGeGp1a0JhaHRodEt0VFE?oc=5",
      "ts": "2026-12-23T00:11:29Z",
      "summary": ""
+    },
+    {
+     "id": "602a9f5a4c05",
+     "src": "gnews_en",
+     "src_name": "Google News EN",
+     "outlet": "Notebookcheck",
+     "group": "media",
+     "weight": 50,
+     "alert": true,
+     "title": "Take-Two DMCAs popular Vodka GTA 6 PC port and 2,441 GitHub repos in new takedown",
+     "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNbklydDJXamJfUkpTbjliOVJvUUZQNzR5alpXQy0wbnVSQkNic1BmZTNEZWtILWY4cDRnQ29TbUhUSW1ZWTV3YmhlSzRSdF9JSmtNTkVRcXlMQmlOVWhxclFCNnZFQmhyRmlITVMydHdnX1NhZ3dyTFRycW5LVEdaQWpsVkt3Ul9SN2MtajJPTWFncnU5cDY2QUgwb1hXZUZFS1RNRFJ6c0UxUmRKSlFtaVNSRnNIblg1R1V3ZnE1UFM2VjZV?oc=5",
+     "ts": "2026-12-22T23:41:00Z",
+     "summary": ""
     }
    ],
    "tags": [
@@ -168,6 +181,87 @@
     "ПК"
    ],
    "score": 90,
+   "level": "PROBABLE",
+   "alerted": "dup",
+   "status": "new"
+  },
+  {
+   "id": "fd9114699cc7",
+   "title": "GTA 6 Leak Reveals Over 500 Cut Songs From Game",
+   "first_seen": "2026-12-22T19:11:00Z",
+   "updated": "2026-12-23T00:31:30Z",
+   "items": [
+    {
+     "id": "fd9114699cc7",
+     "src": "gnews_en",
+     "src_name": "Google News EN",
+     "outlet": "ComicBook.com",
+     "group": "media",
+     "weight": 50,
+     "alert": true,
+     "title": "GTA 6 Leak Reveals Over 500 Cut Songs From Game",
+     "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQWHNfMHUtODdldDBJYjlUR3FSRjZielJKQWZ5S3E5SGFnYWgzaVpEcDhEMmZOa3psaUpoOF9ybjViTkRFVzY5bkxDekc3UXJBeHBraWg1c29pXzlZVlFmeEZ3cmVqVktUUEJnRmVEYU5QczdvUUJEUWxGNjJpRXlSNkFCN2tLNk5JNUE?oc=5",
+     "ts": "2026-12-22T19:04:09Z",
+     "summary": ""
+    },
+    {
+     "id": "7462a38839bd",
+     "src": "gnews_en",
+     "src_name": "Google News EN",
+     "outlet": "OpenCritic",
+     "group": "media",
+     "weight": 50,
+     "alert": true,
+     "title": "GTA 6 Leak Points to Over 500 Missing Songs",
+     "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNTGh4d1ZNWUE1b2E3NzZiT0xQWXRvVXVrS1hnbDRRWVcxcHdWOTB4aVRVTnpqeVlhTlMwOF9zNzhnclI2WkdPaE9Oc0N5azhFY1l4QWd5UTk5R3liNl92UXZ5akdoeG83d09yMXMwTGlGNkZTSllqZzZoUTVJRGM2eFZWQQ?oc=5",
+     "ts": "2026-12-23T00:19:27Z",
+     "summary": ""
+    }
+   ],
+   "tags": [
+    "анонс",
+    "слив"
+   ],
+   "score": 73,
+   "level": "SPECULATION",
+   "alerted": "yellow",
+   "status": "new",
+   "ai": {
+    "title_ru": "СЛИВ: более 500 песен вырезали из GTA 6",
+    "summary": "По данным ComicBook.com, в сеть попал слив с более чем 500 вырезанными песнями из GTA 6. Официально Rockstar это не подтверждала — ждём комментариев.",
+    "idea": "Угол: «500+ треков не попали в игру — что вырезали и почему». Зрителю интересно: узнаёт, каких артистов и жанров не будет в радио Вайс-Сити.",
+    "hook": "Более 500 песен вырезали из GTA 6 — вот что не попадёт в радио.",
+    "stars": 4,
+    "scale": 5,
+    "model": "GigaChat-3-Ultra",
+    "at": "2026-12-22T19:11:03Z"
+   },
+   "msg_id": 3960
+  },
+  {
+   "id": "b275a5dad83f",
+   "title": "The 6 things we want most from GTA 6 Online",
+   "first_seen": "2026-12-23T00:31:30Z",
+   "updated": "2026-12-23T00:31:30Z",
+   "items": [
+    {
+     "id": "b275a5dad83f",
+     "src": "gnews_en",
+     "src_name": "Google News EN",
+     "outlet": "PC Gamer",
+     "group": "media",
+     "weight": 65,
+     "alert": true,
+     "title": "The 6 things we want most from GTA 6 Online",
+     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5Zal9CRjZjczZqSldtMXdaMkZnVVQ5c01qTnBXQlViS1RzcWtWWFZmUkVoUXNnaG5PaWdkYWhCcmlKdjRJbnNnOTVod0VTR1p0UFlrYVF2S0RZSEFWa2VoN3NkMXJnSXluS1Bsdg?oc=5",
+     "ts": "2026-12-23T00:23:10Z",
+     "summary": ""
+    }
+   ],
+   "tags": [
+    "Online"
+   ],
+   "score": 80,
    "level": "PROBABLE",
    "alerted": "dup",
    "status": "new"
@@ -3136,46 +3230,6 @@
    "level": "PROBABLE",
    "alerted": "",
    "status": "new"
-  },
-  {
-   "id": "fd9114699cc7",
-   "title": "GTA 6 Leak Reveals Over 500 Cut Songs From Game",
-   "first_seen": "2026-12-22T19:11:00Z",
-   "updated": "2026-12-22T19:11:00Z",
-   "items": [
-    {
-     "id": "fd9114699cc7",
-     "src": "gnews_en",
-     "src_name": "Google News EN",
-     "outlet": "ComicBook.com",
-     "group": "media",
-     "weight": 50,
-     "alert": true,
-     "title": "GTA 6 Leak Reveals Over 500 Cut Songs From Game",
-     "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQWHNfMHUtODdldDBJYjlUR3FSRjZielJKQWZ5S3E5SGFnYWgzaVpEcDhEMmZOa3psaUpoOF9ybjViTkRFVzY5bkxDekc3UXJBeHBraWg1c29pXzlZVlFmeEZ3cmVqVktUUEJnRmVEYU5QczdvUUJEUWxGNjJpRXlSNkFCN2tLNk5JNUE?oc=5",
-     "ts": "2026-12-22T19:04:09Z",
-     "summary": ""
-    }
-   ],
-   "tags": [
-    "анонс",
-    "слив"
-   ],
-   "score": 65,
-   "level": "SPECULATION",
-   "alerted": "yellow",
-   "status": "new",
-   "ai": {
-    "title_ru": "СЛИВ: более 500 песен вырезали из GTA 6",
-    "summary": "По данным ComicBook.com, в сеть попал слив с более чем 500 вырезанными песнями из GTA 6. Официально Rockstar это не подтверждала — ждём комментариев.",
-    "idea": "Угол: «500+ треков не попали в игру — что вырезали и почему». Зрителю интересно: узнаёт, каких артистов и жанров не будет в радио Вайс-Сити.",
-    "hook": "Более 500 песен вырезали из GTA 6 — вот что не попадёт в радио.",
-    "stars": 4,
-    "scale": 5,
-    "model": "GigaChat-3-Ultra",
-    "at": "2026-12-22T19:11:03Z"
-   },
-   "msg_id": 3960
   },
   {
    "id": "5f248e85a6e7",
@@ -66783,11 +66837,11 @@
  ],
  "meta": {
   "started": "2026-10-14T06:27:48Z",
-  "last_run": "2026-12-23T00:20:54Z",
+  "last_run": "2026-12-23T00:31:30Z",
   "last_log": [
    "rockstar_site: 0/1",
    "gnews_en: 99/100",
-   "gnews_ru: 87/100",
+   "gnews_ru: 85/100",
    "gamesbeat: 1/10",
    "vgc: 2/10",
    "insider_gaming: 0/10",
