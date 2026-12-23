@@ -1,6 +1,32 @@
 {
  "stories": [
   {
+   "id": "db0b3501e516",
+   "title": "Из GTA 6 могли вырезать более 500 песен",
+   "first_seen": "2026-12-23T08:10:58Z",
+   "updated": "2026-12-23T08:10:58Z",
+   "items": [
+    {
+     "id": "db0b3501e516",
+     "src": "gnews_ru",
+     "src_name": "Google News RU",
+     "outlet": "Plugged In Ru",
+     "group": "media_ru",
+     "weight": 40,
+     "alert": true,
+     "title": "Из GTA 6 могли вырезать более 500 песен",
+     "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE15SEhvWWxITm9yNzl4VUZuczhBWHYtTGVUc1NLQ2VxelJVbHh0enB0azlQMjY1eTBNQXdrVkUxS3h3VEV5elZqaW5qYXpoUTAtbVh1aXIzTVAzbTBha24zOFdCRU90OVB6TE5ENVdFa1p6S09Kcm1DR2I0bw?oc=5",
+     "ts": "2026-12-23T07:58:00Z",
+     "summary": ""
+    }
+   ],
+   "tags": [],
+   "score": 40,
+   "level": "PROBABLE",
+   "alerted": "",
+   "status": "new"
+  },
+  {
    "id": "b89a02dd085c",
    "title": "Издатель GTA 6 начал распускать команду ИИ — руководство меняет приоритеты",
    "first_seen": "2026-12-23T08:01:25Z",
@@ -66905,41 +66931,15 @@
    "level": "PROBABLE",
    "alerted": "",
    "status": "new"
-  },
-  {
-   "id": "73e82e0a7f6c",
-   "title": "Лусии придётся поправлять макияж: игроки GTA 6 нашли ещё одну деталь в духе RDR 2",
-   "first_seen": "2026-12-16T08:10:45Z",
-   "updated": "2026-12-16T08:10:45Z",
-   "items": [
-    {
-     "id": "73e82e0a7f6c",
-     "src": "gnews_ru",
-     "src_name": "Google News RU",
-     "outlet": "VGTimes",
-     "group": "media_ru",
-     "weight": 40,
-     "alert": true,
-     "title": "Лусии придётся поправлять макияж: игроки GTA 6 нашли ещё одну деталь в духе RDR 2",
-     "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQTEZYNm5vdGVsVmVPNlJLeWVQbE5tNDhDaTE0R2gyQXc3NE9HQXE2TWpCNEJpaW5IdWpCSjJJckktN1pqVjZNWFhZaGRPbUJKZkpzSWtndmxPVl9HdlQyMWlzQmVmajZuaVVpQ0lNOVpCVmIxZE45d3ZIVVF4Y3pPRG1yRWVmMFNXTXdJR0I5VnBNakt3Mm1uay1sMTBfdUE1NzVGNFFHTVVwbWNUZDBrRElHbUJ3eGJHRTdWbVA4T2lrYlFCcXhURlVhcmEtbU9KeGFWWEYtZXY5N2M?oc=5",
-     "ts": "2026-12-16T08:00:35Z",
-     "summary": ""
-    }
-   ],
-   "tags": [],
-   "score": 40,
-   "level": "PROBABLE",
-   "alerted": "",
-   "status": "new"
   }
  ],
  "meta": {
   "started": "2026-10-14T06:27:48Z",
-  "last_run": "2026-12-23T08:01:25Z",
+  "last_run": "2026-12-23T08:10:58Z",
   "last_log": [
-   "rockstar_site: 0/1",
-   "⚠️ gnews_en: HTTP Error 429: Too Many Requests",
-   "gnews_ru: 77/100",
+   "rockstar_site: 0/2",
+   "gnews_en: 96/100",
+   "gnews_ru: 78/100",
    "gamesbeat: 1/10",
    "vgc: 2/10",
    "insider_gaming: 0/10",
