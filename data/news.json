@@ -1,6 +1,32 @@
 {
  "stories": [
   {
+   "id": "301af978ffa9",
+   "title": "Batmobile Build in GTA 6",
+   "first_seen": "2026-12-23T21:54:18Z",
+   "updated": "2026-12-23T21:54:18Z",
+   "items": [
+    {
+     "id": "301af978ffa9",
+     "src": "gnews_en",
+     "src_name": "Google News EN",
+     "outlet": "IMDb",
+     "group": "media",
+     "weight": 50,
+     "alert": true,
+     "title": "Batmobile Build in GTA 6",
+     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9CdHZwV2M1eDY1cU90S2FoVUd3andtNF9feVRTVG1DT2RKSjZ6eVBJZ3A0UUphaFNLbndaNFJvMThRODVLUDhRMUJuSWRWVTdleE9FNGt6MVl4ZG8xbi1OTGNqNl84cDA?oc=5",
+     "ts": "2026-12-23T20:39:13Z",
+     "summary": ""
+    }
+   ],
+   "tags": [],
+   "score": 50,
+   "level": "PROBABLE",
+   "alerted": "",
+   "status": "new"
+  },
+  {
    "id": "a462be2eb808",
    "title": "GTA 6: Clonin' Keys Makin' G's | Gameplay Walkthrough (4K)",
    "first_seen": "2026-12-23T17:00:48Z",
@@ -65184,9 +65210,9 @@
  ],
  "meta": {
   "started": "2026-10-14T06:27:48Z",
-  "last_run": "2026-12-23T21:51:09Z",
+  "last_run": "2026-12-23T21:54:18Z",
   "last_log": [
-   "rockstar_site: 0/3",
+   "rockstar_site: 0/2",
    "gnews_en: 95/100",
    "gnews_ru: 87/100",
    "gamesbeat: 1/10",
