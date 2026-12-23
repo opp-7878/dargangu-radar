@@ -1,6 +1,69 @@
 {
  "stories": [
   {
+   "id": "6c7d8d6b61a3",
+   "title": "Rockstar Explains Why It Brought Back THAT Character in GTA 6's Story",
+   "first_seen": "2026-12-22T21:21:15Z",
+   "updated": "2026-12-23T03:10:55Z",
+   "items": [
+    {
+     "id": "6c7d8d6b61a3",
+     "src": "gnews_en",
+     "src_name": "Google News EN",
+     "outlet": "IGN Nordic",
+     "group": "media",
+     "weight": 50,
+     "alert": true,
+     "title": "Rockstar Explains Why It Brought Back THAT Character in GTA 6's Story",
+     "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPSWpVN2pJcm9wcGF1VVJROUtZYXZSRjZMQ3h3QmVnVHdobFoxM2lBMjVhZGRfTjZUR2I3OVdWSUNyWVA2cHRnZWV0bGI3aXRPUWF6MVg1UVZvUFA3Qk5GOHY5OXJfS2o4WE1leFotQkNLc3J6YktwYzVTWl9VRHZrSktCTWxaeGw3bjJ4UVhSZ1dicFplRTJBSFVuSWVDcDQtcHNMb1hOMUpoZmlPNFNjZGQ1N0RXOUQ5c3c?oc=5",
+     "ts": "2026-12-22T21:19:33Z",
+     "summary": ""
+    },
+    {
+     "id": "c80e5404e82b",
+     "src": "ign",
+     "src_name": "IGN",
+     "outlet": "",
+     "group": "media",
+     "weight": 70,
+     "alert": true,
+     "title": "Rockstar Explains Why It Brought Back THAT Character in GTA 6's Story",
+     "url": "https://www.ign.com/articles/rockstar-explains-why-it-brought-back-that-character-in-gta-6s-story",
+     "ts": "2026-12-22T21:04:15Z",
+     "summary": "Rockstar Games has shed some light on its decision to bring back a key legacy character in GTA 6."
+    },
+    {
+     "id": "f9a86e6f0f53",
+     "src": "gnews_en",
+     "src_name": "Google News EN",
+     "outlet": "IGN Nordic",
+     "group": "media",
+     "weight": 50,
+     "alert": true,
+     "title": "Rockstar Explains Why It Brought Back THAT Character in GTA 6's Story",
+     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQNzlwU1JsdElPVDEzTXRyRTV0d204dTVMVVFpRW9KeFFMS2wxT2VEb3I1NWl2Y19wNENuc1ZLZGtQNEdidU9rZ1RhLUh3VFhIMFBXYTFFZXdnWFF5T0NzbXR5b2Z3b2VoaU9hMWY2UUZ0Z3c4MHlWa0F1cTRzbkFSMl9oNG9OYXZrU3B6TERMMTlzRXBhZXBiZVRfREQycFN6SUN5YjVB?oc=5",
+     "ts": "2026-12-22T21:20:36Z",
+     "summary": ""
+    }
+   ],
+   "tags": [],
+   "score": 78,
+   "level": "PROBABLE",
+   "alerted": "yellow",
+   "status": "new",
+   "ai": {
+    "title_ru": "❗️Rockstar объяснила возвращение ТОГО САМОГО героя в GTA 6",
+    "summary": "Rockstar рассказала, почему вернула ключевого персонажа из прошлых игр в сюжет GTA 6. Об этом сообщает IGN со ссылкой на студию. Разработчики объяснили, как это связано с историей и атмосферой Вайс-Сити.",
+    "idea": "Короткий разбор: кто вернулся и зачем это истории. Плюс реакция фанатов — спор в комментариях обеспечен.",
+    "hook": "Старый герой снова в деле — Rockstar объяснила, зачем он нужен в GTA 6.",
+    "stars": 4,
+    "scale": 5,
+    "model": "GigaChat-3-Ultra",
+    "at": "2026-12-22T21:50:58Z"
+   },
+   "msg_id": 3965
+  },
+  {
    "id": "ebfb9f0a43c7",
    "title": "VODKA v0.9.0 STABLE update for GTA 6 on PC reduced frame rate variance by 91% and set the VRAM threshold at 8GB.",
    "first_seen": "2026-12-22T07:31:23Z",
@@ -2826,56 +2889,6 @@
    "level": "PROBABLE",
    "alerted": "",
    "status": "new"
-  },
-  {
-   "id": "6c7d8d6b61a3",
-   "title": "Rockstar Explains Why It Brought Back THAT Character in GTA 6's Story",
-   "first_seen": "2026-12-22T21:21:15Z",
-   "updated": "2026-12-22T21:50:55Z",
-   "items": [
-    {
-     "id": "6c7d8d6b61a3",
-     "src": "gnews_en",
-     "src_name": "Google News EN",
-     "outlet": "IGN Nordic",
-     "group": "media",
-     "weight": 50,
-     "alert": true,
-     "title": "Rockstar Explains Why It Brought Back THAT Character in GTA 6's Story",
-     "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPSWpVN2pJcm9wcGF1VVJROUtZYXZSRjZMQ3h3QmVnVHdobFoxM2lBMjVhZGRfTjZUR2I3OVdWSUNyWVA2cHRnZWV0bGI3aXRPUWF6MVg1UVZvUFA3Qk5GOHY5OXJfS2o4WE1leFotQkNLc3J6YktwYzVTWl9VRHZrSktCTWxaeGw3bjJ4UVhSZ1dicFplRTJBSFVuSWVDcDQtcHNMb1hOMUpoZmlPNFNjZGQ1N0RXOUQ5c3c?oc=5",
-     "ts": "2026-12-22T21:19:33Z",
-     "summary": ""
-    },
-    {
-     "id": "c80e5404e82b",
-     "src": "ign",
-     "src_name": "IGN",
-     "outlet": "",
-     "group": "media",
-     "weight": 70,
-     "alert": true,
-     "title": "Rockstar Explains Why It Brought Back THAT Character in GTA 6's Story",
-     "url": "https://www.ign.com/articles/rockstar-explains-why-it-brought-back-that-character-in-gta-6s-story",
-     "ts": "2026-12-22T21:04:15Z",
-     "summary": "Rockstar Games has shed some light on its decision to bring back a key legacy character in GTA 6."
-    }
-   ],
-   "tags": [],
-   "score": 78,
-   "level": "PROBABLE",
-   "alerted": "yellow",
-   "status": "new",
-   "ai": {
-    "title_ru": "❗️Rockstar объяснила возвращение ТОГО САМОГО героя в GTA 6",
-    "summary": "Rockstar рассказала, почему вернула ключевого персонажа из прошлых игр в сюжет GTA 6. Об этом сообщает IGN со ссылкой на студию. Разработчики объяснили, как это связано с историей и атмосферой Вайс-Сити.",
-    "idea": "Короткий разбор: кто вернулся и зачем это истории. Плюс реакция фанатов — спор в комментариях обеспечен.",
-    "hook": "Старый герой снова в деле — Rockstar объяснила, зачем он нужен в GTA 6.",
-    "stars": 4,
-    "scale": 5,
-    "model": "GigaChat-3-Ultra",
-    "at": "2026-12-22T21:50:58Z"
-   },
-   "msg_id": 3965
   },
   {
    "id": "6284df45f8e4",
@@ -67057,11 +67070,11 @@
  ],
  "meta": {
   "started": "2026-10-14T06:27:48Z",
-  "last_run": "2026-12-23T03:07:06Z",
+  "last_run": "2026-12-23T03:10:55Z",
   "last_log": [
    "rockstar_site: 0/1",
    "gnews_en: 99/100",
-   "gnews_ru: 83/100",
+   "gnews_ru: 84/100",
    "gamesbeat: 1/10",
    "vgc: 2/10",
    "insider_gaming: 0/10",
