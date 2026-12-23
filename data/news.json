@@ -1,6 +1,32 @@
 {
  "stories": [
   {
+   "id": "94a57251f3f1",
+   "title": "27 Songs Cut From Kerry King's GTA 6 Metal Radio Station",
+   "first_seen": "2026-12-23T20:01:41Z",
+   "updated": "2026-12-23T20:01:41Z",
+   "items": [
+    {
+     "id": "94a57251f3f1",
+     "src": "gnews_en",
+     "src_name": "Google News EN",
+     "outlet": "The Mosh Network",
+     "group": "media",
+     "weight": 50,
+     "alert": true,
+     "title": "27 Songs Cut From Kerry King's GTA 6 Metal Radio Station",
+     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1OLXJnQXZtaVFXaUVyVFBHY3BxQkVsbzRtd3ZCR1NnNXNMajl3QU1XajZjUzVPdEdQR1VvaHFOYlVrT3d5QjJxaldYcWpCUGdJakdwRENEQThfNnh0VWZDaldsV0lxWDdKLWxHZEF4Wnplc2JXZ3c?oc=5",
+     "ts": "2026-12-23T19:39:10Z",
+     "summary": ""
+    }
+   ],
+   "tags": [],
+   "score": 50,
+   "level": "PROBABLE",
+   "alerted": "",
+   "status": "new"
+  },
+  {
    "id": "8f40553603a9",
    "title": "Emergency physicians urge GTA 6 developers to remove hospital violence",
    "first_seen": "2026-12-23T16:01:25Z",
@@ -65322,11 +65348,11 @@
  ],
  "meta": {
   "started": "2026-10-14T06:27:48Z",
-  "last_run": "2026-12-23T19:51:04Z",
+  "last_run": "2026-12-23T20:01:41Z",
   "last_log": [
-   "rockstar_site: 0/1",
+   "rockstar_site: 0/3",
    "gnews_en: 94/100",
-   "gnews_ru: 89/100",
+   "⚠️ gnews_ru: HTTP Error 429: Too Many Requests",
    "gamesbeat: 1/10",
    "vgc: 1/10",
    "insider_gaming: 0/10",
@@ -65334,7 +65360,7 @@
    "eurogamer: 1/100",
    "dexerto_gta: 2/50",
    "rockstarintel: 2/10",
-   "gtaboom: 30/30",
+   "gtaboom: 23/30",
    "⚠️ reddit: HTTP Error 404: Not Found",
    "tg_gtavistar: 5/19",
    "tg_gta6deluxe: 8/15",
