@@ -65028,67 +65028,15 @@
    "level": "PROBABLE",
    "alerted": "",
    "status": "new"
-  },
-  {
-   "id": "41cb65e23af3",
-   "title": "Grand Theft Auto VI launched on GeForce RTX 4090 in ultra-wide format with DLSS 5",
-   "first_seen": "2026-12-16T22:31:06Z",
-   "updated": "2026-12-16T22:31:06Z",
-   "items": [
-    {
-     "id": "41cb65e23af3",
-     "src": "gnews_en",
-     "src_name": "Google News EN",
-     "outlet": "GameGPU",
-     "group": "media",
-     "weight": 50,
-     "alert": true,
-     "title": "Grand Theft Auto VI launched on GeForce RTX 4090 in ultra-wide format with DLSS 5",
-     "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxObDFJVHl4UlRWaE5pSXRjMGNpM1hwVmtWVDY0a1N1bk9nSFhPNGs0ZVB6Q0dfbTdyN2JDVVpYNFZ0VHBaYTgtMHRra0hvMExHZUxIQ0hPcnBHemtiQ09BS2lRLUxFWHJ4b2JJMkktVktUMUZOVVdmSDNYNmdHd3pXSFgyNFh3dGdWYmNVQVJNYTd0MVdpWF92Q1loZmZ0b2ZVZ2FPM1pPQlVMZVF0WFdSaktnOW9MQQ?oc=5",
-     "ts": "2026-12-16T21:54:05Z",
-     "summary": ""
-    }
-   ],
-   "tags": [],
-   "score": 50,
-   "level": "PROBABLE",
-   "alerted": "",
-   "status": "new"
-  },
-  {
-   "id": "38fc34e17179",
-   "title": "Grand Theft Auto 6: How To Lower Criminal Profile Fast",
-   "first_seen": "2026-12-16T22:31:06Z",
-   "updated": "2026-12-16T22:31:06Z",
-   "items": [
-    {
-     "id": "38fc34e17179",
-     "src": "gnews_en",
-     "src_name": "Google News EN",
-     "outlet": "TheGamer",
-     "group": "media",
-     "weight": 50,
-     "alert": true,
-     "title": "Grand Theft Auto 6: How To Lower Criminal Profile Fast",
-     "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOZ2t1Rmd3dnNjRzQ2Y0RVVE9OSGxMRVUzQzFyYjB3Sl9IQzBsc2ZmSW9wdUo3SGVvVDZJRktrV2xCQ3JzNnFCTGppcXh2RnVjS05KSGpQWFhjX1FHeHBydjE0RWZDeXlOYVJiakdzXzc4bW9qeUpUQmRobElVRTlkdkdnYTU?oc=5",
-     "ts": "2026-12-16T22:21:39Z",
-     "summary": ""
-    }
-   ],
-   "tags": [],
-   "score": 50,
-   "level": "PROBABLE",
-   "alerted": "",
-   "status": "new"
   }
  ],
  "meta": {
   "started": "2026-10-14T06:27:48Z",
-  "last_run": "2026-12-23T22:21:00Z",
+  "last_run": "2026-12-23T22:31:13Z",
   "last_log": [
-   "rockstar_site: 0/3",
+   "⚠️ rockstar_site: HTTP Error 429: Too Many Requests",
    "gnews_en: 95/100",
-   "gnews_ru: 88/100",
+   "gnews_ru: 87/100",
    "gamesbeat: 1/10",
    "vgc: 1/10",
    "insider_gaming: 0/10",
