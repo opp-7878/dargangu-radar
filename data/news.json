@@ -1,6 +1,45 @@
 {
  "stories": [
   {
+   "id": "db951f0676f5",
+   "title": "Microsoft опровергла слухи о провале Xbox в предзаказах GTA 6 относительно PS5",
+   "first_seen": "2026-12-23T07:50:58Z",
+   "updated": "2026-12-23T07:50:58Z",
+   "items": [
+    {
+     "id": "db951f0676f5",
+     "src": "gnews_ru",
+     "src_name": "Google News RU",
+     "outlet": "Клуб DNS",
+     "group": "media_ru",
+     "weight": 40,
+     "alert": true,
+     "title": "Microsoft опровергла слухи о провале Xbox в предзаказах GTA 6 относительно PS5",
+     "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQN2RSdmN5WkozeG0tZ2ZTQTZQZFl2ajZqUmtkWDNvVkhmeHlySnp6ODlfYmhzQ0ItSWV4YmxwLXllQnc4WDczUGpNcGlYUmxTQ1A4QjhsS1VjTmh1NWJLMko0STdZVE9mYVpWMC1iRk1ESkNTUHd0OE9vd2hQbXRlTEx3MlYzVHdXeW5Eb0JqTnUzYkFKS3JZeXgtbW1MRUcxcHJ1WnNXSFA4QnFGdU1md1l2MDNXeENxblp3R9IBwgFBVV95cUxNYnJWVnBHY2FLdXVfY083Y2JWa2thbFZhTDZBX055akU0QVQ3bWNtRXZ5d016aTJlazRXaTdPNWpwd2pYbUFTQVN5Vk9vdS1lc3hlZHVpamwwd2h4d0o5YmRYOU9mRnc1S0FMYkxTbmk5ak5Wdm5jeXppYjlBZ2RZeGdJdzZ6Yjh1Ym5uNllUX1FTcFFUcG5WSDFjQmotWGMzODQ3VjEwT0hCQUEtanhncWNaMXFoSmZvbUZ2cXVxanliQQ?oc=5",
+     "ts": "2026-12-23T06:16:45Z",
+     "summary": ""
+    }
+   ],
+   "tags": [
+    "цена/издания"
+   ],
+   "score": 55,
+   "level": "PROBABLE",
+   "alerted": "yellow",
+   "status": "new",
+   "ai": {
+    "title_ru": "Microsoft ответила на слухи о предзаказах GTA 6 на Xbox",
+    "summary": "Microsoft опровергла слухи о провале Xbox в предзаказах GTA 6 относительно PS5. Об этом сообщил Клуб DNS.",
+    "idea": "Сравним официальные слова Microsoft с паникой в сети: кто реально лидирует в предзаказах GTA 6 и почему это важно игрокам.",
+    "hook": "Слухи о провале Xbox в предзаказах GTA 6 — Microsoft ответила.",
+    "stars": 3,
+    "scale": 5,
+    "model": "GigaChat-3-Ultra",
+    "at": "2026-12-23T07:51:03Z"
+   },
+   "msg_id": 3980
+  },
+  {
    "id": "040064a2ac6f",
    "title": "'I Haven't Stopped Playing It' — Cara Delevingne Has Played 55 Hours of GTA 6 and Even Takes Her PS5 Abroad for Work",
    "first_seen": "2026-12-22T20:11:01Z",
@@ -66920,184 +66959,15 @@
    "level": "PROBABLE",
    "alerted": "dup",
    "status": "new"
-  },
-  {
-   "id": "88d6e2dcf733",
-   "title": "Прохождение побочных заданий GTA 6 — Угнать Coquette D10 для Рэнди",
-   "first_seen": "2026-12-16T07:40:46Z",
-   "updated": "2026-12-16T07:50:44Z",
-   "items": [
-    {
-     "id": "88d6e2dcf733",
-     "src": "gnews_ru",
-     "src_name": "Google News RU",
-     "outlet": "VK Play",
-     "group": "media_ru",
-     "weight": 40,
-     "alert": true,
-     "title": "Прохождение побочных заданий GTA 6 — Угнать Coquette D10 для Рэнди",
-     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOeHIzN3hHQmljRnFsU0J2RXlaYTR3SXQ3R0VuOVZYaTZPdVFFelh0TlBNZGRxWmJhNjlWTzNLNWpQSkEwblZtamlSYTFKUkdfMHdFb3ZEeksxOWVsQW0xZTNGUGJnM0pIMFRySzFqeDl1bjdPUk1fcjl4dnpkVXlEWVZyVFBvUmgxa3VQODhYSEw2cnBHNWhGTzVPR3h0WlVzOFE?oc=5",
-     "ts": "2026-12-15T19:40:42Z",
-     "summary": ""
-    },
-    {
-     "id": "d6c86dd0d7e9",
-     "src": "gnews_ru",
-     "src_name": "Google News RU",
-     "outlet": "VK Play",
-     "group": "media_ru",
-     "weight": 40,
-     "alert": true,
-     "title": "Прохождение побочных заданий GTA 6 — Угнать Declasse Mamba GT для Рэнди",
-     "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOX3BhajJKSk1EQXdYVWRLV0MtRlVRNU1mUWlyVXdaRWNYYV9HNFpyTlBldnJ2eXdjc1dza09zSUhlRXQtbGdhM2x5c1ZfQTRDMy1UckRHcWFqOW0wdy1tZC1PV2RrLVJyaHI5ODRkenlZZHBJTWtQczU0WGdESTlEc1RmMGoxSUpCd1Z3RE9HTUdVMmlpSFVmbDdELVBJamJLVG1FNjdxNTY?oc=5",
-     "ts": "2026-12-15T19:42:02Z",
-     "summary": ""
-    },
-    {
-     "id": "a87c9d7eb2d4",
-     "src": "gnews_ru",
-     "src_name": "Google News RU",
-     "outlet": "VK Play",
-     "group": "media_ru",
-     "weight": 40,
-     "alert": true,
-     "title": "Прохождение побочных заданий GTA 6 — Угнать Thrax из особняка для Рэнди",
-     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPLUJVV0FJT0lOcDViVGlOWGR0bGZzRlNKUXdKaGk0S1F1aW0tczZ1R0RBMU1jeVB0NFFwV19WYUNtMHFXUExLNDBiWGFJdFVYLXR4Vl9kWUVxUUlCemhSLW53NnJtSW9YOFFJeHl1V1hkQmVRYmtsR201LXBJT2pLN2Fwd3hSTkE4NlBwcm8xU293Q3c3SWNUTlk5N3pybV9KblY4RVJwb2JBQQ?oc=5",
-     "ts": "2026-12-15T19:42:59Z",
-     "summary": ""
-    }
-   ],
-   "tags": [],
-   "score": 40,
-   "level": "PROBABLE",
-   "alerted": "",
-   "status": "new"
-  },
-  {
-   "id": "44a71579f822",
-   "title": "Прохождение побочных заданий GTA 6 — Лаборатории кошачьей мяты (Тайрон)",
-   "first_seen": "2026-12-16T07:30:50Z",
-   "updated": "2026-12-16T07:50:44Z",
-   "items": [
-    {
-     "id": "44a71579f822",
-     "src": "gnews_ru",
-     "src_name": "Google News RU",
-     "outlet": "VK Play",
-     "group": "media_ru",
-     "weight": 40,
-     "alert": true,
-     "title": "Прохождение побочных заданий GTA 6 — Лаборатории кошачьей мяты (Тайрон)",
-     "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOc2FKd1FKT2UyVF95WTVQYlVfZW54Yzhxc1lEMTUteUpYTWdvcXkxNEhDZkRGOHIzNjROSGVNaGg0N3RZNWEyNEdGVldlREpLdEwwalNpMi1FWGdYa2pIQ0hQc0k3ZTFMN2Q4TGZkNHF4MVU4dExnS1FSRTVoOE01SXNoVWpIUGhjT21EV25QZFFXVFdRZ19Hc2FuX2JkVnptd01STVVDSkE?oc=5",
-     "ts": "2026-12-15T19:52:31Z",
-     "summary": ""
-    },
-    {
-     "id": "aadcbaa1051f",
-     "src": "gnews_ru",
-     "src_name": "Google News RU",
-     "outlet": "VK Play",
-     "group": "media_ru",
-     "weight": 40,
-     "alert": true,
-     "title": "Прохождение побочных заданий GTA 6 — «Кручу-верчу» (Тайрон)",
-     "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQUHUwQVpOS3gtZ2E1SFNIRWlWSV91LUVwMzNYS3FWMk9WX2k4TXhFdVl0bEYydUVtUm1XTWxaTjY3aWRzZkFVOTloNlZ0MVZabHFTd3RmQ0lwWXNuYlk5MVEzbTBPMFpZY2FDeThGTDZTZVRQWnRXcHBVUDJ2UWRXVDlaNXJYM2dSZU5JRFlRNUI0a2d3OHc?oc=5",
-     "ts": "2026-12-15T19:54:48Z",
-     "summary": ""
-    }
-   ],
-   "tags": [],
-   "score": 40,
-   "level": "PROBABLE",
-   "alerted": "",
-   "status": "new"
-  },
-  {
-   "id": "cc6da2e29ac9",
-   "title": "Событие с полицейской машиной в GTA 6 - стоит ли преследовать полицейских и какую награду можно получить",
-   "first_seen": "2026-12-16T07:50:44Z",
-   "updated": "2026-12-16T07:50:44Z",
-   "items": [
-    {
-     "id": "cc6da2e29ac9",
-     "src": "gnews_ru",
-     "src_name": "Google News RU",
-     "outlet": "PlayGround.ru",
-     "group": "media_ru",
-     "weight": 40,
-     "alert": true,
-     "title": "Событие с полицейской машиной в GTA 6 - стоит ли преследовать полицейских и какую награду можно получить",
-     "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPcklCSGZPSjlxNjlNR19tcjhxZTlmbnAycWhFandKbFVFdzh5LVVkclJ4MUZIc0JrSFU5ZEVuWWszQlM3QVRzNnFCeGV6Q1NERnJ6TUk2Zm8wVUhSRGRsdGJ4bklpUmlLMzhhbHloZEVaWm5jUDRjZTRiVUxGSDgwWVZpTmozR2wtdUhDZEYwb0MxdDNjeXpzeVU0ZTBFNXgzTlpPZXlkbjA0MGhFUTk0OHo5c3RvN1R5VVhDcEpkOFZDYzV3bDUydXlIeGJTNmtjRngyNGNhVWcwNHVXR2o5eGJJTXJDckU?oc=5",
-     "ts": "2026-12-16T07:38:28Z",
-     "summary": ""
-    }
-   ],
-   "tags": [],
-   "score": 40,
-   "level": "PROBABLE",
-   "alerted": "",
-   "status": "new"
-  },
-  {
-   "id": "458bc06838d0",
-   "title": "Быстрые деньги в GTA 6 - Лучшие места для легкого заработка на старте",
-   "first_seen": "2026-12-16T07:50:44Z",
-   "updated": "2026-12-16T07:50:44Z",
-   "items": [
-    {
-     "id": "458bc06838d0",
-     "src": "gnews_ru",
-     "src_name": "Google News RU",
-     "outlet": "PlayGround.ru",
-     "group": "media_ru",
-     "weight": 40,
-     "alert": true,
-     "title": "Быстрые деньги в GTA 6 - Лучшие места для легкого заработка на старте",
-     "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNS01ReWVrUEVYMUNWajQtYWNsS1p6YlRacHFrcURUcFVKZldLYlpNRDk0dmZSYkM5YXJVVjM4eUJtLU1ZYWVnQWRkUng3ZEVjeXBWZm81OEJBOWdoQ2g4NFpTeHpKZUZ1NU5uV1ZXUHN4WWlsVWRWMkkzeWRtOVNkUVdXSXJLUExfdmVzbmtZbE55VzAyeFJERndZa0FOYnJJMVk4YnVZM3hrSXc3M2I3SkRCZFptQQ?oc=5",
-     "ts": "2026-12-16T07:42:33Z",
-     "summary": ""
-    }
-   ],
-   "tags": [],
-   "score": 40,
-   "level": "PROBABLE",
-   "alerted": "",
-   "status": "new"
-  },
-  {
-   "id": "3432bf22c953",
-   "title": "Где найти и как убить легендарного оленя в GTA 6",
-   "first_seen": "2026-12-16T07:50:44Z",
-   "updated": "2026-12-16T07:50:44Z",
-   "items": [
-    {
-     "id": "3432bf22c953",
-     "src": "gnews_ru",
-     "src_name": "Google News RU",
-     "outlet": "PlayGround.ru",
-     "group": "media_ru",
-     "weight": 40,
-     "alert": true,
-     "title": "Где найти и как убить легендарного оленя в GTA 6",
-     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQSXdsMTdvZmREZHpWQjFxQTFTMlhKdkxhOGxMQjZkQ29aWVB5SUlFMjlKMEhzSVhzV3RzdVdIbGtNTzVwei1pNU5MQ2tQLUF5VV9JdklMeUF2aUt2Y3A5RlRXQW9nX0pQT3lyeWFxaFFWM1ctVzNPMjBKRUZQN20zLVBXR0t4dWFiOWtqX2taNjJxWTg2U2Y2ZWp3?oc=5",
-     "ts": "2026-12-16T07:46:16Z",
-     "summary": ""
-    }
-   ],
-   "tags": [],
-   "score": 40,
-   "level": "PROBABLE",
-   "alerted": "",
-   "status": "new"
   }
  ],
  "meta": {
   "started": "2026-10-14T06:27:48Z",
-  "last_run": "2026-12-23T07:40:58Z",
+  "last_run": "2026-12-23T07:51:04Z",
   "last_log": [
    "rockstar_site: 0/2",
    "gnews_en: 98/100",
-   "gnews_ru: 79/100",
+   "gnews_ru: 77/100",
    "gamesbeat: 1/10",
    "vgc: 2/10",
    "insider_gaming: 0/10",
