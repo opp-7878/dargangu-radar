@@ -1,6 +1,82 @@
 {
  "stories": [
   {
+   "id": "07c81cf6918c",
+   "title": "Мэнни Л. Перес снялась в клипе Трэвиса Скотта на песню из GTA 6",
+   "first_seen": "2026-12-23T07:20:55Z",
+   "updated": "2026-12-23T07:20:55Z",
+   "items": [
+    {
+     "id": "07c81cf6918c",
+     "src": "gnews_ru",
+     "src_name": "Google News RU",
+     "outlet": "CyberMeta",
+     "group": "media_ru",
+     "weight": 40,
+     "alert": true,
+     "title": "Мэнни Л. Перес снялась в клипе Трэвиса Скотта на песню из GTA 6",
+     "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOX1MtMnhBU3h1MWM4SEtSR3JnMkE2SWowZGlGdFF2UERPVURGVHVpOEtRQzR6S3Brazd5cFQ4bkdWY2lWWERkQ1M1UFVXNjdWS2hucHllWGY2dDNKcHVubHJkcWxLcl95QUdSUk5CQUZOZE9xYllYZTdONmdmamdUMmlDQUxJdG80M2dwcjRyYV9qTzRrZGtxVVZqVEtta3Q1ajI3WVVrVnJjakJo?oc=5",
+     "ts": "2026-12-23T06:53:45Z",
+     "summary": ""
+    }
+   ],
+   "tags": [],
+   "score": 40,
+   "level": "PROBABLE",
+   "alerted": "",
+   "status": "new"
+  },
+  {
+   "id": "38e8bb12231e",
+   "title": "What's on the Hard Drive in GTA 6 , and Should You Answer Giorgio?",
+   "first_seen": "2026-12-23T07:20:55Z",
+   "updated": "2026-12-23T07:20:55Z",
+   "items": [
+    {
+     "id": "38e8bb12231e",
+     "src": "gtaboom",
+     "src_name": "GTA Boom",
+     "outlet": "",
+     "group": "fansite",
+     "weight": 45,
+     "alert": true,
+     "title": "What's on the Hard Drive in GTA 6, and Should You Answer Giorgio?",
+     "url": "https://www.gtaboom.com/gta-6-hard-drive-explained-answer-giorgio-79a0",
+     "ts": "2026-12-23T07:12:12Z",
+     "summary": "Answer Giorgio with X on PlayStation or A on Xbox in GTA 6’s Starting From Zero, then take the elevator to the terrace as Jason."
+    },
+    {
+     "id": "17e2cc192412",
+     "src": "gnews_en",
+     "src_name": "Google News EN",
+     "outlet": "GTA BOOM",
+     "group": "media",
+     "weight": 50,
+     "alert": true,
+     "title": "What's on the Hard Drive in GTA 6 , and Should You Answer Giorgio?",
+     "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBuNmFPNnctUlY2WUIxdUN5OEJKY2pYNi1ldnJhUHZXclY5VW9MRF9oelZJVzZJR05QSFhlNFhKZmlQTnI1WTktbnRkWkJ6VGxjNmxwekRaZXUzampMUWpQaVdzVXVORVdUWm45Z2dKcU05VHdvS3FHUkpB?oc=5",
+     "ts": "2026-12-23T07:12:13Z",
+     "summary": ""
+    }
+   ],
+   "tags": [],
+   "score": 58,
+   "level": "PROBABLE",
+   "alerted": "yellow",
+   "status": "new",
+   "ai": {
+    "title_ru": "💾 Жёсткий диск в GTA 6: что на нём и отвечать ли Джорджио?",
+    "summary": "В GTA 6 в миссии Starting From Zero можно осмотреть жёсткий диск, а затем подняться на лифте на террасу за Джейсоном. Игрокам предлагают выбор: отвечать ли Джорджио кнопкой X на PlayStation или A на Xbox.",
+    "idea": "Короткий туториал: показать, как найти жёсткий диск и что будет при ответе Джорджио. Зрителю важно не пропустить интерактив и не застрять на старте.",
+    "hook": "Нашёл жёсткий диск в GTA 6? Вот что на нём и как ответить Джорджио.",
+    "stars": 3,
+    "scale": 5,
+    "model": "GigaChat-3-Ultra",
+    "at": "2026-12-23T07:20:59Z"
+   },
+   "msg_id": 3979
+  },
+  {
    "id": "a712554f9d04",
    "title": "Кара Делевинь в восторге от GTA 6",
    "first_seen": "2026-12-23T07:10:56Z",
@@ -67136,11 +67212,11 @@
  ],
  "meta": {
   "started": "2026-10-14T06:27:48Z",
-  "last_run": "2026-12-23T07:10:59Z",
+  "last_run": "2026-12-23T07:21:00Z",
   "last_log": [
-   "rockstar_site: 0/0",
+   "rockstar_site: 0/1",
    "gnews_en: 98/100",
-   "gnews_ru: 84/100",
+   "gnews_ru: 80/100",
    "gamesbeat: 1/10",
    "vgc: 2/10",
    "insider_gaming: 0/10",
