@@ -1,6 +1,34 @@
 {
  "stories": [
   {
+   "id": "71e51bf78501",
+   "title": "В утечке по GTA VI нашли намек на сетевой режим",
+   "first_seen": "2026-12-23T06:31:11Z",
+   "updated": "2026-12-23T06:31:11Z",
+   "items": [
+    {
+     "id": "71e51bf78501",
+     "src": "gnews_ru",
+     "src_name": "Google News RU",
+     "outlet": "Клуб DNS",
+     "group": "media_ru",
+     "weight": 40,
+     "alert": true,
+     "title": "В утечке по GTA VI нашли намек на сетевой режим",
+     "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOMkFQU0JQRl9Ua1EydlVrRzV1TmRiVVFwbElyYUhWajdOWndYUjZJbXBCSGljZUY4MlZGanFCN05tN3dFZFB6TXB4WmNxOG9UZGFDRW1hcTh0VmhTVzBsZTVaN1NqU19fOW5nODgtTml5N1NFWnE0Z1RlNXZjNzlFMURlYW9lVngyODJQWHR5QVl4b182QUxXUzVvMng0RzJoVVV6ekdIc9IBrAFBVV95cUxOdFBWVTFady1jUE5MR3dxS3pTaU96YWhpTTJOSW1vMmlqQzJDNHJNc0ZuanFIejlkRzBSbWMzUFpvN0Fkai13VllBWEhxcjRhSXUyemJwT0tGWFRaWkprZ2puUi1KNXIxWWxTdmZPSmp6MG95U013YVNQWktHQkpSSHNGZThqSWMwVUt6Qm5QYmZyUE5Zc2tkLVJJSU9VY0JfVWdDUVJVOVNUaEE3?oc=5",
+     "ts": "2026-12-22T22:19:07Z",
+     "summary": ""
+    }
+   ],
+   "tags": [
+    "слив"
+   ],
+   "score": 55,
+   "level": "SPECULATION",
+   "alerted": "late",
+   "status": "new"
+  },
+  {
    "id": "5cdc0889f584",
    "title": "Две вещи, которых не хватило в GTA 6: в IGN объяснили, почему Fable выходит в лучший момент",
    "first_seen": "2026-12-23T06:20:59Z",
@@ -67182,52 +67210,15 @@
    "level": "PROBABLE",
    "alerted": "",
    "status": "new"
-  },
-  {
-   "id": "3ceaeefa4756",
-   "title": "Will GTA 6 Get Story DLC? Here's What Rockstar Said",
-   "first_seen": "2026-12-16T06:31:03Z",
-   "updated": "2026-12-16T06:31:03Z",
-   "items": [
-    {
-     "id": "3ceaeefa4756",
-     "src": "gnews_en",
-     "src_name": "Google News EN",
-     "outlet": "Forbes",
-     "group": "media",
-     "weight": 60,
-     "alert": true,
-     "title": "Will GTA 6 Get Story DLC? Here's What Rockstar Said",
-     "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPWnBrd05IS3pGNTFTaVA4bVBoa3l6VW5UVGktZ2p0dG5mZU5OZEwxcE9IcDh0QjZoS2FOQWhMeXI3NS1QUmpmRUZrM1ZsRmFIQV9GNGZocjY2Y0lHV3IyRDNpblllWTRxSHVYeVJXZmpMTnQxQkNtRUpURDh4Yk1RSDJVNjhpQnlldWpmb0lObTBQV0VJTnIycHdTMDFNOHQ5SVFSM05oOFhwbGFXYmVfTUV5ZWJQeEVNT1lyUU9rTWJjUjQ3Tk9nYmdkYXBGcThpbHJSZFpsR2NuOU9sTEtvLXFnT0Q?oc=5",
-     "ts": "2026-12-16T06:20:23Z",
-     "summary": ""
-    }
-   ],
-   "tags": [],
-   "score": 60,
-   "level": "PROBABLE",
-   "alerted": "yellow",
-   "status": "new",
-   "ai": {
-    "title_ru": "Rockstar о сюжетном DLC для GTA 6: что известно",
-    "summary": "Forbes приводит слова Rockstar о возможном сюжетном дополнении для GTA 6. Официальных деталей о дате и формате DLC нет — студия пока ограничилась общими заявлениями.",
-    "idea": "Коротко разбираем, что именно сказала Rockstar о сюжетном DLC и почему это важно для игроков. Даём контекст без слухов и обещаний.",
-    "hook": "Rockstar впервые ответила про сюжетное DLC для GTA 6 — вот главное.",
-    "stars": 3,
-    "scale": 5,
-    "model": "GigaChat-3-Ultra",
-    "at": "2026-12-16T06:31:07Z"
-   },
-   "msg_id": 3633
   }
  ],
  "meta": {
   "started": "2026-10-14T06:27:48Z",
-  "last_run": "2026-12-23T06:20:59Z",
+  "last_run": "2026-12-23T06:31:11Z",
   "last_log": [
    "rockstar_site: 0/2",
-   "gnews_en: 99/100",
-   "gnews_ru: 85/100",
+   "⚠️ gnews_en: HTTP Error 429: Too Many Requests",
+   "gnews_ru: 83/100",
    "gamesbeat: 1/10",
    "vgc: 2/10",
    "insider_gaming: 0/10",
