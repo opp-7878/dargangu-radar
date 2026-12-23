@@ -66574,91 +66574,15 @@
    "level": "PROBABLE",
    "alerted": "",
    "status": "new"
-  },
-  {
-   "id": "17db3cc049dc",
-   "title": "Could AI make GTA 6 in months? What Epic's COO claimed, and why so many players are angry",
-   "first_seen": "2026-12-16T13:01:20Z",
-   "updated": "2026-12-16T13:01:20Z",
-   "items": [
-    {
-     "id": "17db3cc049dc",
-     "src": "gnews_en",
-     "src_name": "Google News EN",
-     "outlet": "Nacionale",
-     "group": "media",
-     "weight": 50,
-     "alert": true,
-     "title": "Could AI make GTA 6 in months? What Epic's COO claimed, and why so many players are angry",
-     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPdUdkNjdNSUVJZ3paUTU2N3ZSdzZPMkZxMEJxdy1tQkxUNVI0cnJEX0VNNUR3VVVWanRjS2t0cnIySE5ZRXJJLUhPLVoxb1VTbGJOdm1qTmR0QzlwVXFWSWxZNFlxLUJwU0VMQXMxRV9FdUFoTjVSVGJZWmxjZDNnUUlSbjZGQVZ2MGtRNHFFZnFKcUdaYmh4UXd4em5yRnYyTTdVWEJzMkJiQQ?oc=5",
-     "ts": "2026-12-16T12:48:40Z",
-     "summary": ""
-    }
-   ],
-   "tags": [],
-   "score": 50,
-   "level": "PROBABLE",
-   "alerted": "",
-   "status": "new"
-  },
-  {
-   "id": "b1d82873bc26",
-   "title": "Grand Theft Auto 6 is no mockery of \"weird Florida\" - it's a loving homage",
-   "first_seen": "2026-12-16T13:01:20Z",
-   "updated": "2026-12-16T13:01:20Z",
-   "items": [
-    {
-     "id": "b1d82873bc26",
-     "src": "gnews_en",
-     "src_name": "Google News EN",
-     "outlet": "Eurogamer.net",
-     "group": "media",
-     "weight": 50,
-     "alert": true,
-     "title": "Grand Theft Auto 6 is no mockery of \"weird Florida\" - it's a loving homage",
-     "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5uanpyazVrdGJUOUtKVVQxdFVQc0NFY0VDX2NvY1VtY0pFNzZLUFEzU2NOWXJBeDZiQ3VpRkFJWlVYN01lcVRNWFRFakd1Z004YVVhc1U3N2lULXFVN0JaZm16TXZfdlhQYjZ3VzZwMlBrTlJOZXdJd2h2aVM?oc=5",
-     "ts": "2026-12-16T12:55:30Z",
-     "summary": ""
-    },
-    {
-     "id": "692e0c8ab9f3",
-     "src": "eurogamer",
-     "src_name": "Eurogamer",
-     "outlet": "",
-     "group": "media",
-     "weight": 70,
-     "alert": true,
-     "title": "Grand Theft Auto 6 is no mockery of \"weird Florida\" - it's a loving homage",
-     "url": "https://www.eurogamer.net/grand-theft-auto-6-weird-florida-loving-homage",
-     "ts": "2026-12-16T12:55:30Z",
-     "summary": "Bud is a star-gazer, a space-dreamer, a UFO-spotter. You find him driving about Lummox and Kelly County, but only after the sun has gone down. I encountered him in a car park near Dawson Dam, perched on top of his pick-up truck, chugging beers and ripping a bong. He was enraptured by the twinklingly perfect night sky. So was I. \"You're plugged into the vibrations,\" he said to me. Bud was right. So I grabbed a beer, lit a joint and joined him for the evening. \"I'm hella open-minded and kinda lonely,\" Bud said a while later, catching me off guard, breaking my heart. \"So inter-spatial relationshi"
-    }
-   ],
-   "tags": [],
-   "score": 78,
-   "level": "PROBABLE",
-   "alerted": "yellow",
-   "status": "new",
-   "ai": {
-    "title_ru": "👀 Ночной чудак Буд: что пишут о GTA 6 в обзоре Eurogamer",
-    "summary": "Eurogamer опубликовал обзор GTA 6 и описал встречу с персонажем по имени Буд — звездочётом, который по ночам пьёт пиво и курит у пикапа. Автор называет игру не пародией на «странную Флориду», а любовным оммажем. Это первый подробный взгляд прессы на мир и случайных персонажей.",
-    "idea": "За 30 секунд показываем сцену с Будом под ночным небом и читаем его цитаты — почему GTA 6 ощущается живой. Зрителю интересно увидеть, как игра передаёт атмосферу Флориды через случайные встречи.",
-    "hook": "Ночной Буд, пикап, звёзды — Eurogamer показал, какой живой стала GTA 6.",
-    "stars": 3,
-    "scale": 5,
-    "model": "GigaChat-3-Ultra",
-    "at": "2026-12-16T13:01:24Z"
-   },
-   "msg_id": 3652
   }
  ],
  "meta": {
   "started": "2026-10-14T06:27:48Z",
-  "last_run": "2026-12-23T12:50:59Z",
+  "last_run": "2026-12-23T13:01:26Z",
   "last_log": [
-   "rockstar_site: 0/0",
+   "⚠️ rockstar_site: HTTP Error 429: Too Many Requests",
    "gnews_en: 96/100",
-   "gnews_ru: 85/100",
+   "⚠️ gnews_ru: HTTP Error 429: Too Many Requests",
    "gamesbeat: 1/10",
    "vgc: 2/10",
    "insider_gaming: 0/10",
