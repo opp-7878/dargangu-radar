@@ -65180,41 +65180,15 @@
     "at": "2026-12-16T22:10:51Z"
    },
    "msg_id": 3679
-  },
-  {
-   "id": "c2ce988690ed",
-   "title": "Энтони Маки, давно перенявший роль Капитана Америки, получил GTA 6 за несколько месяцев до релиза — коллега по площадке ему не поверил",
-   "first_seen": "2026-12-16T22:01:09Z",
-   "updated": "2026-12-16T22:01:09Z",
-   "items": [
-    {
-     "id": "c2ce988690ed",
-     "src": "gnews_ru",
-     "src_name": "Google News RU",
-     "outlet": "VGTimes",
-     "group": "media_ru",
-     "weight": 40,
-     "alert": true,
-     "title": "Энтони Маки, давно перенявший роль Капитана Америки, получил GTA 6 за несколько месяцев до релиза — коллега по площадке ему не поверил",
-     "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNWUNhTzY0Uk5Od0tyNVdXcU9qSXh6a2I2TFpqNVVuVVhWZzQwRnBIcjNPZzBackhQTHZvdnpla3RjZXEta245dDhkZDJBNVBUbTFfZVNvbGNHNVhpcllLTGhKTzdpdmZWRXdBeUVRZ1BlM1NkUFluVU9HWW9IeTk2dzhyT1VhdGlydURlM2lnUEc0MXJoMTBJU3RMeE02cXp1N3hJeHFLbjBpUzZpS1FGMHZ5eXU1SXdQb01B?oc=5",
-     "ts": "2026-12-16T21:55:38Z",
-     "summary": ""
-    }
-   ],
-   "tags": [],
-   "score": 40,
-   "level": "PROBABLE",
-   "alerted": "",
-   "status": "new"
   }
  ],
  "meta": {
   "started": "2026-10-14T06:27:48Z",
-  "last_run": "2026-12-23T21:54:18Z",
+  "last_run": "2026-12-23T22:01:20Z",
   "last_log": [
-   "rockstar_site: 0/2",
+   "⚠️ rockstar_site: HTTP Error 429: Too Many Requests",
    "gnews_en: 95/100",
-   "gnews_ru: 87/100",
+   "⚠️ gnews_ru: HTTP Error 429: Too Many Requests",
    "gamesbeat: 1/10",
    "vgc: 1/10",
    "insider_gaming: 0/10",
