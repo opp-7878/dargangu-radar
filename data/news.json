@@ -1,6 +1,32 @@
 {
  "stories": [
   {
+   "id": "81aac1923b4e",
+   "title": "В Rockstar рассказали, как Нико Беллик вернулся в GTA 6",
+   "first_seen": "2026-12-23T07:01:23Z",
+   "updated": "2026-12-23T07:01:23Z",
+   "items": [
+    {
+     "id": "81aac1923b4e",
+     "src": "gnews_ru",
+     "src_name": "Google News RU",
+     "outlet": "WTFTime.ru",
+     "group": "media_ru",
+     "weight": 40,
+     "alert": true,
+     "title": "В Rockstar рассказали, как Нико Беллик вернулся в GTA 6",
+     "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNdDFUbzlMbDduRk9jRVBVeExET2JQVnI0d1U2NkNtZ1VISzNmb3o2MURNWGFlZnEyY01NekQwNmwta0RRMHV0cmpGSmN0Vzl2eEo4cWRIbjc0Q1pSbkFWekVUZGdwOWZpYkwtS1ZvV1ltYlV1cE9CNE1tUDl3R3BjUmF6Z19EQkl0RDVaTW10c1JIczJsSHc?oc=5",
+     "ts": "2026-12-23T06:52:01Z",
+     "summary": ""
+    }
+   ],
+   "tags": [],
+   "score": 40,
+   "level": "PROBABLE",
+   "alerted": "",
+   "status": "new"
+  },
+  {
    "id": "cf5851950d85",
    "title": "GTA 6's Lucia actress drops first look at Travis Scott's \"Burn This Shit Down\" video, out December 23",
    "first_seen": "2026-12-22T23:20:54Z",
@@ -67149,11 +67175,11 @@
  ],
  "meta": {
   "started": "2026-10-14T06:27:48Z",
-  "last_run": "2026-12-23T06:50:55Z",
+  "last_run": "2026-12-23T07:01:23Z",
   "last_log": [
    "rockstar_site: 0/2",
-   "gnews_en: 98/100",
-   "gnews_ru: 82/100",
+   "⚠️ gnews_en: HTTP Error 429: Too Many Requests",
+   "gnews_ru: 83/100",
    "gamesbeat: 1/10",
    "vgc: 2/10",
    "insider_gaming: 0/10",
