@@ -1,86 +1,10 @@
 {
  "stories": [
   {
-   "id": "6f7a89a3ecd6",
-   "title": "⛅️ Travis Scott снимает клип с Манни Л.",
-   "first_seen": "2026-12-22T22:31:12Z",
-   "updated": "2026-12-23T20:31:14Z",
-   "items": [
-    {
-     "id": "6f7a89a3ecd6",
-     "src": "tg_gta6deluxe",
-     "src_name": "TG @gta6deluxe",
-     "outlet": "",
-     "group": "telegram_ru",
-     "weight": 55,
-     "alert": true,
-     "title": "⛅️ Travis Scott снимает клип с Манни Л.",
-     "url": "https://t.me/gta6deluxe/2833",
-     "ts": "2026-12-22T22:23:15Z",
-     "summary": "⛅️ Travis Scott снимает клип с Манни Л. Перес aka Люсией из GTA VI — их вместе и съёмочную команду заметили на улицах Флориды Очевидно, что съёмки идут для трека «Burn This Shit Down», который дико завирусился из-за эпика в финале первой главы 🔫 — отвал…"
-    },
-    {
-     "id": "9d543040ebac",
-     "src": "tg_gta6deluxe",
-     "src_name": "TG @gta6deluxe",
-     "outlet": "",
-     "group": "telegram_ru",
-     "weight": 55,
-     "alert": true,
-     "title": "Travis Scott дропнул тизер клипа с Манни Л.",
-     "url": "https://t.me/gta6deluxe/2839",
-     "ts": "2026-12-23T20:29:25Z",
-     "summary": "❗️ Travis Scott дропнул тизер клипа с Манни Л. Перес, которая сыграла Лусию в GTA 6 Это экранизация трека ‘Burn This Shit Down’. Тем временем GTA 6 стала первой игрой, чей саундтрек продержался на вершине Billboard 200 две недели подряд. Клип выйдет сегодня.…"
-    }
-   ],
-   "tags": [],
-   "score": 55,
-   "level": "PROBABLE",
-   "alerted": "yellow",
-   "status": "new",
-   "ai": {
-    "title_ru": "Трэвис Скотт снимает клип с Люсией? Сняли на улицах Флориды",
-    "summary": "По данным Telegram-канала @gta6deluxe, Трэвис Скотт снимает клип с Манни Л. (Люсией из GTA VI) во Флориде. Предполагается, что съёмки идут для трека «Burn This Shit Down», который завирусился из-за финала первой главы.",
-    "idea": "Сравним кадры с улиц Флориды и стиль GTA 6: где могли снимать и что это значит для музыки в игре. Зрителю интересно, попадёт ли трек в радио GTA 6.",
-    "hook": "Трэвис Скотт и Люсия из GTA 6 вместе на улицах Флориды — что снимают?",
-    "stars": 4,
-    "scale": 5,
-    "model": "GigaChat-3-Ultra",
-    "at": "2026-12-22T22:31:16Z"
-   },
-   "msg_id": 3967
-  },
-  {
-   "id": "1d193d516562",
-   "title": "В GTA 6 расшифровали тайное послание в мигающих вывесках — это отсылка к фильму Джона Карпентера",
-   "first_seen": "2026-12-23T20:31:14Z",
-   "updated": "2026-12-23T20:31:14Z",
-   "items": [
-    {
-     "id": "1d193d516562",
-     "src": "gnews_ru",
-     "src_name": "Google News RU",
-     "outlet": "VGTimes",
-     "group": "media_ru",
-     "weight": 40,
-     "alert": true,
-     "title": "В GTA 6 расшифровали тайное послание в мигающих вывесках — это отсылка к фильму Джона Карпентера",
-     "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxON3JQX0RUOWN6SUFxamFsMkFjNWs0dW8tQ2sxTS1UaEdRc1hSMTNJNFQ2cUVrZmR3bnFWUFNkMzZySnVCWU9CTndHb3lxN19neGhHbjl2dEE5OFAtNFhuMlVCMmtWVm12MkNTeS1DT1dGd3lYbjRxT3EyVGd0Yy14UFdub0lya3NOSDUyMmd2U29qVnNoRXVuZV82TlpaTkc4c2hTZjRWRFJVd1p1VFBJalZwM24tNkE?oc=5",
-     "ts": "2026-12-23T20:24:21Z",
-     "summary": ""
-    }
-   ],
-   "tags": [],
-   "score": 40,
-   "level": "PROBABLE",
-   "alerted": "",
-   "status": "new"
-  },
-  {
    "id": "cf5851950d85",
-   "title": "GTA 6's Lucia actress drops first look at Travis Scott's \"Burn This Shit Down\" video, out December 23",
+   "title": "Travis Scott Releases Live-Action GTA VI Music Video Starring Lucia Actress Manni L. Perez",
    "first_seen": "2026-12-22T23:20:54Z",
-   "updated": "2026-12-23T20:20:57Z",
+   "updated": "2026-12-23T20:41:11Z",
    "items": [
     {
      "id": "cf5851950d85",
@@ -224,12 +148,260 @@
      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNdjhNYm1weW8yYzNreUY3WTI4RjloU0pFNWZWTHFyVGxDLWpUZmw0dU8yYmFSSm9sUkhxNnMyb2luUHEycldDb05zSHVSLU5BT2t2RFpVcUp4WHFpcW8zUEV3X0ViN1dUX3ktNm5DdzFzSzkzQzV5NzQ0dzF0cXhNZjBoVEtFS2dJSmN3ZzFPX05SYkU?oc=5",
      "ts": "2026-12-23T20:16:23Z",
      "summary": ""
+    },
+    {
+     "id": "442287f4051c",
+     "src": "rockstarintel",
+     "src_name": "Rockstar INTEL",
+     "outlet": "",
+     "group": "fansite",
+     "weight": 55,
+     "alert": true,
+     "title": "Travis Scott Releases Live-Action GTA VI Music Video Starring Lucia Actress Manni L. Perez",
+     "url": "https://rockstarintel.com/travis-scott-releases-live-action-gta-vi-music-video-starring-lucia-actress-manni-l-perez/",
+     "ts": "2026-12-23T20:38:55Z",
+     "summary": "Travis Scott has released a new music video inspired by GTA VI and it features Manni. L Perez playing Lucia in live action. Grand Theft Auto fans are being treated one last time before Christmas with an explosive new take on GTA VI. The music video is for the song ‘Burn This Shit Down’. During [...] The post Travis Scott Releases Live-Action GTA VI Music Video Starring Lucia Actress Manni L. Perez appeared first on RockstarINTEL ."
     }
    ],
    "tags": [],
-   "score": 75,
+   "score": 80,
    "level": "PROBABLE",
    "alerted": "late",
+   "status": "new"
+  },
+  {
+   "id": "4ca3d4ae3581",
+   "title": "Трэвис Скотт выпустил клип на свою песню из GTA 6",
+   "first_seen": "2026-12-23T20:41:11Z",
+   "updated": "2026-12-23T20:41:11Z",
+   "items": [
+    {
+     "id": "4ca3d4ae3581",
+     "src": "gnews_ru",
+     "src_name": "Google News RU",
+     "outlet": "www.championat.ru",
+     "group": "media_ru",
+     "weight": 40,
+     "alert": true,
+     "title": "Трэвис Скотт выпустил клип на свою песню из GTA 6",
+     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNaU1GR25XeUNQZGZiRkJLbzM0aXZIblFlUVI3blNZd3VzaXhuaG5mQlhOU2xEeWJ4eEdyNVU3ekNacUtxaVFIN3hkT01lSXhEdE9OeFRweldKeVJ1d2EtZTRJNzRNZEFBZjV3bE9kQmcxTEg1cHVmMUozamZIaVJkcThlbWNnWjlteGU1b2lWYWNYMXF3ejdVMHZNRXhySmRNRm5nRk9YWmlRUQ?oc=5",
+     "ts": "2026-12-23T20:32:35Z",
+     "summary": ""
+    }
+   ],
+   "tags": [],
+   "score": 40,
+   "level": "PROBABLE",
+   "alerted": "",
+   "status": "new"
+  },
+  {
+   "id": "0106a4f02cb0",
+   "title": "Порт GTA VI на ПК VODKA удалили с GitHub по жалобе Take-Two",
+   "first_seen": "2026-12-23T14:20:59Z",
+   "updated": "2026-12-23T20:41:10Z",
+   "items": [
+    {
+     "id": "0106a4f02cb0",
+     "src": "gnews_ru",
+     "src_name": "Google News RU",
+     "outlet": "Код.ру",
+     "group": "media_ru",
+     "weight": 40,
+     "alert": true,
+     "title": "Порт GTA VI на ПК VODKA удалили с GitHub по жалобе Take-Two",
+     "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE1JQXR3WWNVWWN2d0tEbWFaNVVKZWpKcFVrcFR3NW1tdTQ2RzA2S0RhZDl2VUFsM0pFLVEzWS0ta2sxWkZScWZBNktn?oc=5",
+     "ts": "2026-12-23T13:17:26Z",
+     "summary": ""
+    },
+    {
+     "id": "0f23c81faca6",
+     "src": "gnews_ru",
+     "src_name": "Google News RU",
+     "outlet": "WTFTime.ru",
+     "group": "media_ru",
+     "weight": 40,
+     "alert": true,
+     "title": "Take-Two начала угрожать авторам рекомпиляторов GTA 6 на ПК и удалила еще больше репозиториев с GitHub",
+     "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQMF9pbktRLUhvdE9vY0NTUmFqS28yX3NsSWMwRFBMQUdCX0ZsWTBONzFpM2haTzRndnZZcHZXanBFVHBXZ0hVbDNKQm5OaUYzeGMzMEtPYlNCUGhhZkE3OFhJc28tYVc1RjVSaUxpcTJjTjI0Q3BlUHJ0MXpVM3djaGlsejA3a0hSQnRnUmgtLXYya3dPVE1xZW5pRjZOT19BZFpfRGpneGZidXRoRXhLMW5nVXF5a3ZhQWl2TkQxNFJodmF1ZWEzVlo0QTk4VWJsWEc5WEFlRHJtUQ?oc=5",
+     "ts": "2026-12-23T15:00:38Z",
+     "summary": ""
+    },
+    {
+     "id": "713776505278",
+     "src": "gnews_ru",
+     "src_name": "Google News RU",
+     "outlet": "Techora.ru",
+     "group": "media_ru",
+     "weight": 40,
+     "alert": true,
+     "title": "Take-Two теряет прибыль, несмотря на выход GTA VI",
+     "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBhTVZ5TmhMMUpzTFZfMzNhUGZ3NnRIMktySzczV0dsWkk0VFdENmJHbkRjLVFyV0JaQzlYVTJuLXZNdGdwS2xNYTJaN0NZUVJaQlh0dnFZR2I3dGNlNk1DU1VZYVVIZklsbHNob1paOERDMHgydUg2UG5XZw?oc=5",
+     "ts": "2026-12-23T20:14:21Z",
+     "summary": ""
+    }
+   ],
+   "tags": [
+    "Take-Two",
+    "ПК"
+   ],
+   "score": 71,
+   "level": "PROBABLE",
+   "alerted": "dup",
+   "status": "new"
+  },
+  {
+   "id": "13f70b301b36",
+   "title": "Fable’s Revolutionary Marriage System Makes It an Official GTA 6 Rival",
+   "first_seen": "2026-12-23T20:41:10Z",
+   "updated": "2026-12-23T20:41:10Z",
+   "items": [
+    {
+     "id": "13f70b301b36",
+     "src": "gnews_en",
+     "src_name": "Google News EN",
+     "outlet": "FandomWire",
+     "group": "media",
+     "weight": 50,
+     "alert": true,
+     "title": "Fable’s Revolutionary Marriage System Makes It an Official GTA 6 Rival",
+     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5mRUYwVVo1Z1Z4Um1xa3FtcHcyM1BoSGVEOHdUSjBTRmR1SmZmWUF1QnJmdEdHQXhmUEVDYkVlQzBXeDZ6YU9BalNTc1k0em84Tld3X2ZTRlZhVzVDbHVFeVVhRkpmb3dxUGppbFZUVQ?oc=5",
+     "ts": "2026-12-23T20:29:51Z",
+     "summary": ""
+    }
+   ],
+   "tags": [],
+   "score": 50,
+   "level": "PROBABLE",
+   "alerted": "",
+   "status": "new"
+  },
+  {
+   "id": "e942a1b96926",
+   "title": "GTA 6's Lucia Actress Has a Christmas Surprise for Fans",
+   "first_seen": "2026-12-23T20:41:10Z",
+   "updated": "2026-12-23T20:41:10Z",
+   "items": [
+    {
+     "id": "e942a1b96926",
+     "src": "gnews_en",
+     "src_name": "Google News EN",
+     "outlet": "OpenCritic",
+     "group": "media",
+     "weight": 50,
+     "alert": true,
+     "title": "GTA 6's Lucia Actress Has a Christmas Surprise for Fans",
+     "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxObS10V0EwamVsYlJFTENPWUJOX3IxLVJQbDZhX2lUanMzQlVPUWZuOGx4UFhTYXBYNUVJUTA0NnBxTDJjU19NYTFXUjVKSi02ZWFvZnZ1blZzd1ozSTQ3ZFdGbEI4OFJmTzRIaFZsUGxsMVhmN0F4MXdSb0FXZ09aWEdTcENaRmUwd0tRbWRtcDVFUQ?oc=5",
+     "ts": "2026-12-23T20:30:37Z",
+     "summary": ""
+    }
+   ],
+   "tags": [],
+   "score": 50,
+   "level": "PROBABLE",
+   "alerted": "",
+   "status": "new"
+  },
+  {
+   "id": "a57e5ef1f30c",
+   "title": "5 Worst Story Missions in GTA 6, Ranked",
+   "first_seen": "2026-12-23T20:41:10Z",
+   "updated": "2026-12-23T20:41:10Z",
+   "items": [
+    {
+     "id": "a57e5ef1f30c",
+     "src": "gnews_en",
+     "src_name": "Google News EN",
+     "outlet": "FandomWire",
+     "group": "media",
+     "weight": 50,
+     "alert": true,
+     "title": "5 Worst Story Missions in GTA 6, Ranked",
+     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE00R1Z1bmZPNExJdEZaNmVuV2czVmpEOHhyblhXT0p0em1TYXZhVktleVp3NnpTV190RUZpb2VXWFhqQmVTOFZtVTA5bHpLdEFjcDZyUVNUS2ZoVUd1d3J5TWdoTlZ3RzlyR1huWQ?oc=5",
+     "ts": "2026-12-23T20:31:06Z",
+     "summary": ""
+    }
+   ],
+   "tags": [],
+   "score": 50,
+   "level": "PROBABLE",
+   "alerted": "",
+   "status": "new"
+  },
+  {
+   "id": "6f7a89a3ecd6",
+   "title": "⛅️ Travis Scott снимает клип с Манни Л.",
+   "first_seen": "2026-12-22T22:31:12Z",
+   "updated": "2026-12-23T20:31:14Z",
+   "items": [
+    {
+     "id": "6f7a89a3ecd6",
+     "src": "tg_gta6deluxe",
+     "src_name": "TG @gta6deluxe",
+     "outlet": "",
+     "group": "telegram_ru",
+     "weight": 55,
+     "alert": true,
+     "title": "⛅️ Travis Scott снимает клип с Манни Л.",
+     "url": "https://t.me/gta6deluxe/2833",
+     "ts": "2026-12-22T22:23:15Z",
+     "summary": "⛅️ Travis Scott снимает клип с Манни Л. Перес aka Люсией из GTA VI — их вместе и съёмочную команду заметили на улицах Флориды Очевидно, что съёмки идут для трека «Burn This Shit Down», который дико завирусился из-за эпика в финале первой главы 🔫 — отвал…"
+    },
+    {
+     "id": "9d543040ebac",
+     "src": "tg_gta6deluxe",
+     "src_name": "TG @gta6deluxe",
+     "outlet": "",
+     "group": "telegram_ru",
+     "weight": 55,
+     "alert": true,
+     "title": "Travis Scott дропнул тизер клипа с Манни Л.",
+     "url": "https://t.me/gta6deluxe/2839",
+     "ts": "2026-12-23T20:29:25Z",
+     "summary": "❗️ Travis Scott дропнул тизер клипа с Манни Л. Перес, которая сыграла Лусию в GTA 6 Это экранизация трека ‘Burn This Shit Down’. Тем временем GTA 6 стала первой игрой, чей саундтрек продержался на вершине Billboard 200 две недели подряд. Клип выйдет сегодня.…"
+    }
+   ],
+   "tags": [],
+   "score": 55,
+   "level": "PROBABLE",
+   "alerted": "yellow",
+   "status": "new",
+   "ai": {
+    "title_ru": "Трэвис Скотт снимает клип с Люсией? Сняли на улицах Флориды",
+    "summary": "По данным Telegram-канала @gta6deluxe, Трэвис Скотт снимает клип с Манни Л. (Люсией из GTA VI) во Флориде. Предполагается, что съёмки идут для трека «Burn This Shit Down», который завирусился из-за финала первой главы.",
+    "idea": "Сравним кадры с улиц Флориды и стиль GTA 6: где могли снимать и что это значит для музыки в игре. Зрителю интересно, попадёт ли трек в радио GTA 6.",
+    "hook": "Трэвис Скотт и Люсия из GTA 6 вместе на улицах Флориды — что снимают?",
+    "stars": 4,
+    "scale": 5,
+    "model": "GigaChat-3-Ultra",
+    "at": "2026-12-22T22:31:16Z"
+   },
+   "msg_id": 3967
+  },
+  {
+   "id": "1d193d516562",
+   "title": "В GTA 6 расшифровали тайное послание в мигающих вывесках — это отсылка к фильму Джона Карпентера",
+   "first_seen": "2026-12-23T20:31:14Z",
+   "updated": "2026-12-23T20:31:14Z",
+   "items": [
+    {
+     "id": "1d193d516562",
+     "src": "gnews_ru",
+     "src_name": "Google News RU",
+     "outlet": "VGTimes",
+     "group": "media_ru",
+     "weight": 40,
+     "alert": true,
+     "title": "В GTA 6 расшифровали тайное послание в мигающих вывесках — это отсылка к фильму Джона Карпентера",
+     "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxON3JQX0RUOWN6SUFxamFsMkFjNWs0dW8tQ2sxTS1UaEdRc1hSMTNJNFQ2cUVrZmR3bnFWUFNkMzZySnVCWU9CTndHb3lxN19neGhHbjl2dEE5OFAtNFhuMlVCMmtWVm12MkNTeS1DT1dGd3lYbjRxT3EyVGd0Yy14UFdub0lya3NOSDUyMmd2U29qVnNoRXVuZV82TlpaTkc4c2hTZjRWRFJVd1p1VFBJalZwM24tNkE?oc=5",
+     "ts": "2026-12-23T20:24:21Z",
+     "summary": ""
+    }
+   ],
+   "tags": [],
+   "score": 40,
+   "level": "PROBABLE",
+   "alerted": "",
    "status": "new"
   },
   {
@@ -2887,48 +3059,6 @@
    "score": 50,
    "level": "PROBABLE",
    "alerted": "",
-   "status": "new"
-  },
-  {
-   "id": "0106a4f02cb0",
-   "title": "Порт GTA VI на ПК VODKA удалили с GitHub по жалобе Take-Two",
-   "first_seen": "2026-12-23T14:20:59Z",
-   "updated": "2026-12-23T15:10:58Z",
-   "items": [
-    {
-     "id": "0106a4f02cb0",
-     "src": "gnews_ru",
-     "src_name": "Google News RU",
-     "outlet": "Код.ру",
-     "group": "media_ru",
-     "weight": 40,
-     "alert": true,
-     "title": "Порт GTA VI на ПК VODKA удалили с GitHub по жалобе Take-Two",
-     "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE1JQXR3WWNVWWN2d0tEbWFaNVVKZWpKcFVrcFR3NW1tdTQ2RzA2S0RhZDl2VUFsM0pFLVEzWS0ta2sxWkZScWZBNktn?oc=5",
-     "ts": "2026-12-23T13:17:26Z",
-     "summary": ""
-    },
-    {
-     "id": "0f23c81faca6",
-     "src": "gnews_ru",
-     "src_name": "Google News RU",
-     "outlet": "WTFTime.ru",
-     "group": "media_ru",
-     "weight": 40,
-     "alert": true,
-     "title": "Take-Two начала угрожать авторам рекомпиляторов GTA 6 на ПК и удалила еще больше репозиториев с GitHub",
-     "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQMF9pbktRLUhvdE9vY0NTUmFqS28yX3NsSWMwRFBMQUdCX0ZsWTBONzFpM2haTzRndnZZcHZXanBFVHBXZ0hVbDNKQm5OaUYzeGMzMEtPYlNCUGhhZkE3OFhJc28tYVc1RjVSaUxpcTJjTjI0Q3BlUHJ0MXpVM3djaGlsejA3a0hSQnRnUmgtLXYya3dPVE1xZW5pRjZOT19BZFpfRGpneGZidXRoRXhLMW5nVXF5a3ZhQWl2TkQxNFJodmF1ZWEzVlo0QTk4VWJsWEc5WEFlRHJtUQ?oc=5",
-     "ts": "2026-12-23T15:00:38Z",
-     "summary": ""
-    }
-   ],
-   "tags": [
-    "Take-Two",
-    "ПК"
-   ],
-   "score": 63,
-   "level": "PROBABLE",
-   "alerted": "dup",
    "status": "new"
   },
   {
@@ -65232,92 +65362,14 @@
    "level": "PROBABLE",
    "alerted": "",
    "status": "new"
-  },
-  {
-   "id": "e3ea7ba2e36d",
-   "title": "Justice and iconic McDonald get in ‘GTA VI’ groove | Los Angeles Times - newspaper",
-   "first_seen": "2026-12-16T17:31:08Z",
-   "updated": "2026-12-16T20:40:45Z",
-   "items": [
-    {
-     "id": "e3ea7ba2e36d",
-     "src": "gnews_en",
-     "src_name": "Google News EN",
-     "outlet": "Magzter",
-     "group": "media",
-     "weight": 50,
-     "alert": true,
-     "title": "Justice and iconic McDonald get in ‘GTA VI’ groove | Los Angeles Times - newspaper",
-     "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNRHlpOEhTOWRUbmlkZ0g1MHRHMGdzTkI4NHJaS3YydVB0NFRkVmR6eGlTYWQ5Mks2aEo0QldWMko5ZlBvMHFpU0Z4eExaSkt2cUh3aHVJMFFBNnM3Z01vTl9hcmR0UHJzM3dqNzlnV3RSSTVRbkMwNGloclVaTmJhcGdwR0o0MzdBYTFFLUJpUjYxNWNIUkRfbkJqX2gxVU1ReGNSRVpxNGNOYlJV?oc=5",
-     "ts": "2026-12-16T16:12:50Z",
-     "summary": ""
-    },
-    {
-     "id": "545d2e707074",
-     "src": "gnews_en",
-     "src_name": "Google News EN",
-     "outlet": "Magzter",
-     "group": "media",
-     "weight": 50,
-     "alert": true,
-     "title": "Justice creates score for crimes in ‘GTA VI’ | Los Angeles Times - newspaper",
-     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxObjgtbFZnTGhEODVPUVlJOUJkMHgxS0hjWGlXcXJ4aVl2RHNMOEdqWExkMmZHUjRzVURLeG54MlBjbXFiN3p4VUF6eEVNQWFXdk4zdGFzVmNKR0pXOVVxUWFWVmdDSTJDemZZSGJmbHkyNFJuNTZzMm9tQkprUUpOY0pOaWRfZXZvWXBrNm9DNTFlMFY3SGV4NHJzNktLVUFKQmJtcg?oc=5",
-     "ts": "2026-12-16T16:12:41Z",
-     "summary": ""
-    }
-   ],
-   "tags": [],
-   "score": 50,
-   "level": "PROBABLE",
-   "alerted": "",
-   "status": "new"
-  },
-  {
-   "id": "1ba326b41758",
-   "title": "Donald Trump Easter Egg in GTA 6",
-   "first_seen": "2026-12-16T04:40:44Z",
-   "updated": "2026-12-16T20:40:45Z",
-   "items": [
-    {
-     "id": "1ba326b41758",
-     "src": "gnews_en",
-     "src_name": "Google News EN",
-     "outlet": "IMDb",
-     "group": "media",
-     "weight": 50,
-     "alert": true,
-     "title": "Donald Trump Easter Egg in GTA 6",
-     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE45VndvRWs5SDV0YW9WcC1OeXFzLWlaNGU1dzdKenZuaUJvWHc1UzByd3pxQ2owdE54dVpQbEl0V0pNM3dlcUdUVXJwUFJLTnFIbzZNMUFoQlpmU3ZnQUZ3c0VicGRXSUk?oc=5",
-     "ts": "2026-12-16T02:38:13Z",
-     "summary": ""
-    },
-    {
-     "id": "7cbeb9abdbb5",
-     "src": "gnews_en",
-     "src_name": "Google News EN",
-     "outlet": "Mobalytics",
-     "group": "media",
-     "weight": 50,
-     "alert": true,
-     "title": "Al Pacino Easter Egg in GTA 6",
-     "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNeUhIdXBzaGM5emZHZEJrX0xuLUtCYjJfUHlTZEhvYjUzNks4ZXR3VGltOWJKdjNTTThlcTFnVm93eVByc0RmLWl6MG5LOFZIS3c0NjVOWFNvaGRNaWdhRUJHYUVIVGt2cWRRTGF3M3Vza3hzRWFxSFRDZkw1UlpES1JB?oc=5",
-     "ts": "2026-12-16T18:20:33Z",
-     "summary": ""
-    }
-   ],
-   "tags": [],
-   "score": 58,
-   "level": "PROBABLE",
-   "alerted": "late",
-   "status": "new"
   }
  ],
  "meta": {
   "started": "2026-10-14T06:27:48Z",
-  "last_run": "2026-12-23T20:31:14Z",
+  "last_run": "2026-12-23T20:41:11Z",
   "last_log": [
-   "⚠️ rockstar_site: HTTP Error 429: Too Many Requests",
-   "⚠️ gnews_en: HTTP Error 429: Too Many Requests",
+   "rockstar_site: 0/3",
+   "gnews_en: 94/100",
    "gnews_ru: 88/100",
    "gamesbeat: 1/10",
    "vgc: 1/10",
@@ -65325,7 +65377,7 @@
    "ign: 0/20",
    "eurogamer: 1/100",
    "dexerto_gta: 2/50",
-   "rockstarintel: 2/10",
+   "rockstarintel: 3/10",
    "gtaboom: 21/30",
    "⚠️ reddit: HTTP Error 404: Not Found",
    "tg_gtavistar: 5/19",
