@@ -1,6 +1,45 @@
 {
  "stories": [
   {
+   "id": "98e983c07f33",
+   "title": "Monster Hunting, Unforgettable Quests, and an Open World That Would Make GTA 6 Jealous",
+   "first_seen": "2026-12-22T22:31:12Z",
+   "updated": "2026-12-23T05:50:54Z",
+   "items": [
+    {
+     "id": "98e983c07f33",
+     "src": "gnews_en",
+     "src_name": "Google News EN",
+     "outlet": "DualShockers",
+     "group": "media",
+     "weight": 50,
+     "alert": true,
+     "title": "Monster Hunting, Unforgettable Quests, and an Open World That Would Make GTA 6 Jealous",
+     "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNbk5WWW14R2ppaEstY3gwYi1SU1BJMEotbnN0YVRONTBKZFRfTFowWmRRUVFCemgwWlZuZndyNk5KMWhfTGFPcXJxYXB5eWNsOXJsWVcwMWx6eTVfWTZ0UGMyd0FES3JTa2o4RU9RaXJ0N0hybFRVbmVOcXgtVEZVVzg5Zm1LVFlHNmpkbnNlRFgzZExFUUhPU2I4S1pyYXJuOVVfRDZGZk5WOUZocUxjajdVQXY?oc=5",
+     "ts": "2026-12-22T21:00:00Z",
+     "summary": ""
+    },
+    {
+     "id": "44cfa2a94d52",
+     "src": "gnews_en",
+     "src_name": "Google News EN",
+     "outlet": "IMDb",
+     "group": "media",
+     "weight": 50,
+     "alert": true,
+     "title": "Monster Hunting, Unforgettable Quests, and an Open World That Would Make GTA 6 Jealous",
+     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9paTdFTEZDVHR1X1FwMjFtazEwSXFPOGtiRFo1ajNaS3VpSklpZUZDMHFLaFQ0MHBOYlJqVFhXQlpMQ2VZU2VKc1ZHLTdfWGswU3hJSkMtVTFSdDlLZTRIVFIyOEswYlk?oc=5",
+     "ts": "2026-12-23T04:46:00Z",
+     "summary": ""
+    }
+   ],
+   "tags": [],
+   "score": 58,
+   "level": "PROBABLE",
+   "alerted": "late",
+   "status": "new"
+  },
+  {
    "id": "839893c2bd52",
    "title": "Rockstar Dev Comments on GTA 6's Final Safehouse",
    "first_seen": "2026-12-23T05:31:10Z",
@@ -3000,32 +3039,6 @@
    ],
    "tags": [],
    "score": 40,
-   "level": "PROBABLE",
-   "alerted": "",
-   "status": "new"
-  },
-  {
-   "id": "98e983c07f33",
-   "title": "Monster Hunting, Unforgettable Quests, and an Open World That Would Make GTA 6 Jealous",
-   "first_seen": "2026-12-22T22:31:12Z",
-   "updated": "2026-12-22T22:31:12Z",
-   "items": [
-    {
-     "id": "98e983c07f33",
-     "src": "gnews_en",
-     "src_name": "Google News EN",
-     "outlet": "DualShockers",
-     "group": "media",
-     "weight": 50,
-     "alert": true,
-     "title": "Monster Hunting, Unforgettable Quests, and an Open World That Would Make GTA 6 Jealous",
-     "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNbk5WWW14R2ppaEstY3gwYi1SU1BJMEotbnN0YVRONTBKZFRfTFowWmRRUVFCemgwWlZuZndyNk5KMWhfTGFPcXJxYXB5eWNsOXJsWVcwMWx6eTVfWTZ0UGMyd0FES3JTa2o4RU9RaXJ0N0hybFRVbmVOcXgtVEZVVzg5Zm1LVFlHNmpkbnNlRFgzZExFUUhPU2I4S1pyYXJuOVVfRDZGZk5WOUZocUxjajdVQXY?oc=5",
-     "ts": "2026-12-22T21:00:00Z",
-     "summary": ""
-    }
-   ],
-   "tags": [],
-   "score": 50,
    "level": "PROBABLE",
    "alerted": "",
    "status": "new"
@@ -67171,9 +67184,9 @@
  ],
  "meta": {
   "started": "2026-10-14T06:27:48Z",
-  "last_run": "2026-12-23T05:40:54Z",
+  "last_run": "2026-12-23T05:50:54Z",
   "last_log": [
-   "rockstar_site: 0/0",
+   "rockstar_site: 0/2",
    "gnews_en: 99/100",
    "gnews_ru: 84/100",
    "gamesbeat: 1/10",
