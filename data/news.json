@@ -1,6 +1,32 @@
 {
  "stories": [
   {
+   "id": "4759c4f51fa4",
+   "title": "«Трэвис Скотт пытается быть Джейсоном?» — фанаты оценили клип на песню из GTA 6 с Лусией",
+   "first_seen": "2026-12-24T02:41:12Z",
+   "updated": "2026-12-24T02:41:12Z",
+   "items": [
+    {
+     "id": "4759c4f51fa4",
+     "src": "gnews_ru",
+     "src_name": "Google News RU",
+     "outlet": "Igromania.ru",
+     "group": "media_ru",
+     "weight": 40,
+     "alert": true,
+     "title": "«Трэвис Скотт пытается быть Джейсоном?» — фанаты оценили клип на песню из GTA 6 с Лусией",
+     "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOcmFvaEVBV1ZoTDh0QVNmU0pSZVVGVFhqR0dMUGxWamFJSlFfQVU1bWdFZDBzcnp3Nk5JZ3VDdlZ1T2VrLXJmSEt6eE9fUE1MZ3ktT3luM0hrRDRjUGNENTliMEw2RkJNYjhQZTN5ZHlGZElwX1FkS3NTSEFZc0ZOY3g2dVhLV1hXd3VMLV9icUxINGt4RjNiSmVDSnZVSk00RENWY0hmdkQzak8wZFdEb25Rdk81XzFoNnRtWUFkMHZhTHRnSWc?oc=5",
+     "ts": "2026-12-24T02:34:00Z",
+     "summary": ""
+    }
+   ],
+   "tags": [],
+   "score": 40,
+   "level": "PROBABLE",
+   "alerted": "",
+   "status": "new"
+  },
+  {
    "id": "5c305cf7339a",
    "title": "Аналитик заявил, что GTA VI разочарует фанатов слабым сюжетом",
    "first_seen": "2026-12-24T02:20:52Z",
@@ -64867,67 +64893,15 @@
    "level": "PROBABLE",
    "alerted": "",
    "status": "new"
-  },
-  {
-   "id": "fffa1fa188eb",
-   "title": "Where to Find the Scarface Car and Hawaiian Shirt in GTA 6",
-   "first_seen": "2026-12-17T02:20:51Z",
-   "updated": "2026-12-17T02:40:50Z",
-   "items": [
-    {
-     "id": "fffa1fa188eb",
-     "src": "gtaboom",
-     "src_name": "GTA Boom",
-     "outlet": "",
-     "group": "fansite",
-     "weight": 45,
-     "alert": true,
-     "title": "Where to Find the Scarface Car and Hawaiian Shirt in GTA 6",
-     "url": "https://www.gtaboom.com/gta-6-albany-cereza-manana-hawaiian-shirt-9a8e",
-     "ts": "2026-12-17T02:16:46Z",
-     "summary": "At The Savannah’s dock, scan the red convertible between the pickup and boat trailer for the crown on its Albany Cereza Manana card."
-    },
-    {
-     "id": "6d919d6e0a2a",
-     "src": "gnews_en",
-     "src_name": "Google News EN",
-     "outlet": "GTA BOOM",
-     "group": "media",
-     "weight": 50,
-     "alert": true,
-     "title": "Where to Find the Scarface Car and Hawaiian Shirt in GTA 6",
-     "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBKc2l0elo5UExBVUVMSGhVbVNRS2RkRGhhMV85TVpyY0lrZm04M0NKUTl6dWJ3OHRIb1VBRFY1bncyTVlRbUxCZzJfMFRwSXg3YW5QSzk5d3dENUZydnpsWERDWkt4dXNkU0c4YmZnMTlGS1NFT2JsUkt3?oc=5",
-     "ts": "2026-12-17T02:22:22Z",
-     "summary": ""
-    }
-   ],
-   "tags": [
-    "трейлер"
-   ],
-   "score": 73,
-   "level": "PROBABLE",
-   "alerted": "yellow",
-   "status": "new",
-   "ai": {
-    "title_ru": "👀 Машина из «Лица со шрамом» в GTA 6? Новый след",
-    "summary": "По данным GTA Boom, в GTA 6 можно найти машину и гавайскую рубашку из «Лица со шрамом». Автомобиль — красный кабриолет Albany Cereza Manana с короной — стоит у доков The Savannah между пикапом и лодочным прицепом.",
-    "idea": "Быстрый гайд: едем к докам The Savannah, показываем кабриолет с короной и гавайскую рубашку. Зрителю интересно найти пасхалку из «Лица со шрамом» за 30 секунд.",
-    "hook": "Ищешь машину из «Лица со шрамом» в GTA 6? Вот точные координаты.",
-    "stars": 3,
-    "scale": 5,
-    "model": "GigaChat-3-Ultra",
-    "at": "2026-12-17T02:20:54Z"
-   },
-   "msg_id": 3687
   }
  ],
  "meta": {
   "started": "2026-10-14T06:27:48Z",
-  "last_run": "2026-12-24T02:31:14Z",
+  "last_run": "2026-12-24T02:41:12Z",
   "last_log": [
-   "⚠️ rockstar_site: HTTP Error 429: Too Many Requests",
-   "gnews_en: 94/100",
-   "gnews_ru: 89/100",
+   "rockstar_site: 0/3",
+   "gnews_en: 95/100",
+   "gnews_ru: 87/100",
    "gamesbeat: 1/10",
    "vgc: 1/10",
    "insider_gaming: 0/10",
