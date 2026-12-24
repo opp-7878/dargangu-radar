@@ -1,6 +1,32 @@
 {
  "stories": [
   {
+   "id": "c9c863e40a8d",
+   "title": "Travis Scott’s GTA 6 Music Video Released, Packed with References Fans Will Recognize",
+   "first_seen": "2026-12-24T04:31:10Z",
+   "updated": "2026-12-24T04:31:10Z",
+   "items": [
+    {
+     "id": "c9c863e40a8d",
+     "src": "gnews_en",
+     "src_name": "Google News EN",
+     "outlet": "Beebom",
+     "group": "media",
+     "weight": 50,
+     "alert": true,
+     "title": "Travis Scott’s GTA 6 Music Video Released, Packed with References Fans Will Recognize",
+     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5MNVE2aVRveUxGUVpkWVdXWUx0NlhQMDNOVnRaN3JJMmNBUGIxZ1pWYkplempLZl94NDFNTk1weEQ1QWJ2MWdEN3ZKTG9rd05VMDhHNGxGM0FtUjN2WXZxdE1EUzhZMXZtWFVn0gFwQVVfeXFMTXVSdzAwUXh3TktvVGhDOHo1RnZIUXZIbHVUYTBKS1BtVzd0WllLNXZud3NwMy0tdWdyQ2I0R3FOdmszZG1zaDV2TWdzUmliX0tXOE5xbXN6dWdWSTFGSkhVSmVHYzgtdHNRTE9DSncyeQ?oc=5",
+     "ts": "2026-12-24T04:23:11Z",
+     "summary": ""
+    }
+   ],
+   "tags": [],
+   "score": 50,
+   "level": "PROBABLE",
+   "alerted": "",
+   "status": "new"
+  },
+  {
    "id": "49510d4a22c7",
    "title": "Emergency room doctors complain GTA 6 puts hospital workers, patients at risk",
    "first_seen": "2026-12-23T23:50:56Z",
@@ -64673,11 +64699,11 @@
  ],
  "meta": {
   "started": "2026-10-14T06:27:48Z",
-  "last_run": "2026-12-24T04:20:53Z",
+  "last_run": "2026-12-24T04:31:10Z",
   "last_log": [
-   "rockstar_site: 0/3",
-   "gnews_en: 95/100",
-   "gnews_ru: 88/100",
+   "⚠️ rockstar_site: HTTP Error 429: Too Many Requests",
+   "gnews_en: 96/100",
+   "gnews_ru: 89/100",
    "gamesbeat: 1/10",
    "vgc: 1/10",
    "insider_gaming: 0/10",
