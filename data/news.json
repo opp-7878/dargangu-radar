@@ -1,6 +1,58 @@
 {
  "stories": [
   {
+   "id": "91ce72d7ae5e",
+   "title": "How to use auto-drive in GTA 6",
+   "first_seen": "2026-12-24T23:21:06Z",
+   "updated": "2026-12-24T23:21:06Z",
+   "items": [
+    {
+     "id": "91ce72d7ae5e",
+     "src": "gnews_en",
+     "src_name": "Google News EN",
+     "outlet": "Eurogamer.net",
+     "group": "media",
+     "weight": 50,
+     "alert": true,
+     "title": "How to use auto-drive in GTA 6",
+     "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBFUjlFQ1BNd1pVczM1eW1BNTZvRGphLTdYZHBDYi0yVFRFNkhhMHZSQ29zeGdEVlJsVTNhVkVLaTF0UWd4ZXl0M29saWt5cW1VdWZGTXMwRzQyc1ZFdmc?oc=5",
+     "ts": "2026-12-24T15:11:20Z",
+     "summary": ""
+    }
+   ],
+   "tags": [],
+   "score": 50,
+   "level": "PROBABLE",
+   "alerted": "",
+   "status": "new"
+  },
+  {
+   "id": "8bc8a9b52a20",
+   "title": "Главное за день: мультиплеер GTA 6, RTX 5090 за миллион рублей",
+   "first_seen": "2026-12-24T23:21:06Z",
+   "updated": "2026-12-24T23:21:06Z",
+   "items": [
+    {
+     "id": "8bc8a9b52a20",
+     "src": "gnews_ru",
+     "src_name": "Google News RU",
+     "outlet": "VK Play",
+     "group": "media_ru",
+     "weight": 40,
+     "alert": true,
+     "title": "Главное за день: мультиплеер GTA 6, RTX 5090 за миллион рублей",
+     "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNa2tzT2xLblBDMEE5VzVSd205Y1N5RG1lNEpWRjBoVzdRU3pKbFdEOVd2aHZXX0VxSHcwWkJfVjRoME5Db1BjdHFWUW9EeEZEQUstcm1ZUmtQTnhqSWZ0X090YkgwcmZfdGxXS0d4RFRpQmd6S2FNX3hQWnBWRzJZYy10TVBUYkxXLWlPelNOcVZMQQ?oc=5",
+     "ts": "2026-12-24T21:59:01Z",
+     "summary": ""
+    }
+   ],
+   "tags": [],
+   "score": 40,
+   "level": "PROBABLE",
+   "alerted": "",
+   "status": "new"
+  },
+  {
    "id": "9a39b73ab852",
    "title": "All 4 Playable Video Games In GTA 6, Ranked",
    "first_seen": "2026-12-24T23:10:51Z",
@@ -63329,41 +63381,15 @@
    "level": "PROBABLE",
    "alerted": "",
    "status": "new"
-  },
-  {
-   "id": "ed197c97d13e",
-   "title": "«Голова в заднице»: голос Майкла из GTA 5 ответил тем, кто считает её сюжет лучше GTA 6",
-   "first_seen": "2026-12-17T23:21:04Z",
-   "updated": "2026-12-17T23:21:04Z",
-   "items": [
-    {
-     "id": "ed197c97d13e",
-     "src": "gnews_ru",
-     "src_name": "Google News RU",
-     "outlet": "VGTimes",
-     "group": "media_ru",
-     "weight": 40,
-     "alert": true,
-     "title": "«Голова в заднице»: голос Майкла из GTA 5 ответил тем, кто считает её сюжет лучше GTA 6",
-     "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNYUtZSFFyT2s4WXRrdEk5V2dhOENBdmdGLWQtWlZWQnRTU25CdF9oOGpWMmFMaXlmaE1NR3RNQTFqbEdhanNoWHBVaGUxNElXODdERFM3OTI0aWZvOVRiV0M4QU56ZlIwaGdtbzBLMl9odmwzLUprcjBTRWRhcGctaFAtRHJ2a3FsSlZrWTBab3Y5RkIxZDhSRU5FTmxpbW93VXZMbjAzaDNROFJFaEx6YndxYjByU0pjWWVCXzF3a2ZMbDczM2lvdVZiTWdvOE9FZlE?oc=5",
-     "ts": "2026-12-17T23:15:52Z",
-     "summary": ""
-    }
-   ],
-   "tags": [],
-   "score": 40,
-   "level": "PROBABLE",
-   "alerted": "",
-   "status": "new"
   }
  ],
  "meta": {
   "started": "2026-10-14T06:27:48Z",
-  "last_run": "2026-12-24T23:10:51Z",
+  "last_run": "2026-12-24T23:21:06Z",
   "last_log": [
    "rockstar_site: 0/5",
    "gnews_en: 99/100",
-   "gnews_ru: 97/100",
+   "gnews_ru: 98/100",
    "gamesbeat: 1/10",
    "vgc: 0/10",
    "insider_gaming: 2/10",
