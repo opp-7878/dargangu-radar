@@ -1,6 +1,45 @@
 {
  "stories": [
   {
+   "id": "0e4be183895c",
+   "title": "Which VIP guests should you pick during 'Headliners' in GTA 6?",
+   "first_seen": "2026-12-23T17:21:03Z",
+   "updated": "2026-12-24T02:50:54Z",
+   "items": [
+    {
+     "id": "0e4be183895c",
+     "src": "gnews_en",
+     "src_name": "Google News EN",
+     "outlet": "Polygon.com",
+     "group": "media",
+     "weight": 50,
+     "alert": true,
+     "title": "Which VIP guests should you pick during 'Headliners' in GTA 6?",
+     "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBpOUFUT05zWUJOdmZDaGhiWWl1aGxZblBkdFFjMzB4UmRqZ1Z3bEJ4ZGtzV3ZIa1FabnJNUllmSUZYOHZUOHAtZjA1Nl84SGZXV2p3dmkxUDlBelRFX2p1bHFianNsTlA4bjJhdUhhX1p4c0hfRnNuVA?oc=5",
+     "ts": "2026-12-23T17:05:16Z",
+     "summary": ""
+    },
+    {
+     "id": "6a00a1d466a8",
+     "src": "gnews_en",
+     "src_name": "Google News EN",
+     "outlet": "destroy all fanboys!",
+     "group": "media",
+     "weight": 50,
+     "alert": true,
+     "title": "GTA 6 Headliners: Best VIP Guests to Pick at Club VYB",
+     "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBINTExS0hqUWl1dXprVWp0MWpLQUJoRGRWOXIwaGlvUWlOX2k4dG43NnQ0UlFUUFdrVFp4WGdGUGJnQ18zNF9GbGJOVlVQLXQ3TklwOU5RT2ZnQkhUTEtmU3ViWVg1V0lERTZmT1M5Q1RBcjF5UkhyTUYyYjhzTHc?oc=5",
+     "ts": "2026-12-24T02:43:07Z",
+     "summary": ""
+    }
+   ],
+   "tags": [],
+   "score": 58,
+   "level": "PROBABLE",
+   "alerted": "late",
+   "status": "new"
+  },
+  {
    "id": "4759c4f51fa4",
    "title": "«Трэвис Скотт пытается быть Джейсоном?» — фанаты оценили клип на песню из GTA 6 с Лусией",
    "first_seen": "2026-12-24T02:41:12Z",
@@ -3434,32 +3473,6 @@
      "title": "All the GTA 6 features that Rockstar savagely axed, just to rub salt in the wound",
      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNTjhUODBsMTNKbDVqSEY1MUlVOFRoVUV4Sm9pQlNxOHp5X3dscmlIdVA5NElQTmI1bDVodkVBbUNSWTd3RHprWDZReG9NQmtmd2JTZFhsQXMxMWJqTWZCRGRVdHVqamtVT1cxU2toQlJ5R3QwdTNEV3BpZ2VUakJhQ0RoSmkxWTgyUEZSY1lid0M3a3FiN0xYRmpaM0lGRkdKdHFjSHNMbDNuZTlBUWVB?oc=5",
      "ts": "2026-12-23T17:02:40Z",
-     "summary": ""
-    }
-   ],
-   "tags": [],
-   "score": 50,
-   "level": "PROBABLE",
-   "alerted": "",
-   "status": "new"
-  },
-  {
-   "id": "0e4be183895c",
-   "title": "Which VIP guests should you pick during 'Headliners' in GTA 6?",
-   "first_seen": "2026-12-23T17:21:03Z",
-   "updated": "2026-12-23T17:21:03Z",
-   "items": [
-    {
-     "id": "0e4be183895c",
-     "src": "gnews_en",
-     "src_name": "Google News EN",
-     "outlet": "Polygon.com",
-     "group": "media",
-     "weight": 50,
-     "alert": true,
-     "title": "Which VIP guests should you pick during 'Headliners' in GTA 6?",
-     "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBpOUFUT05zWUJOdmZDaGhiWWl1aGxZblBkdFFjMzB4UmRqZ1Z3bEJ4ZGtzV3ZIa1FabnJNUllmSUZYOHZUOHAtZjA1Nl84SGZXV2p3dmkxUDlBelRFX2p1bHFianNsTlA4bjJhdUhhX1p4c0hfRnNuVA?oc=5",
-     "ts": "2026-12-23T17:05:16Z",
      "summary": ""
     }
    ],
@@ -64897,11 +64910,11 @@
  ],
  "meta": {
   "started": "2026-10-14T06:27:48Z",
-  "last_run": "2026-12-24T02:41:12Z",
+  "last_run": "2026-12-24T02:50:54Z",
   "last_log": [
-   "rockstar_site: 0/3",
+   "rockstar_site: 0/5",
    "gnews_en: 95/100",
-   "gnews_ru: 87/100",
+   "gnews_ru: 89/100",
    "gamesbeat: 1/10",
    "vgc: 1/10",
    "insider_gaming: 0/10",
