@@ -1,6 +1,110 @@
 {
  "stories": [
   {
+   "id": "f9fd5c38d13c",
+   "title": "16 разработчиков: NPC в GTA VI помнят игрока и реагируют на мелочи",
+   "first_seen": "2026-12-24T17:31:32Z",
+   "updated": "2026-12-24T17:31:32Z",
+   "items": [
+    {
+     "id": "f9fd5c38d13c",
+     "src": "gnews_ru",
+     "src_name": "Google News RU",
+     "outlet": "Techora.ru",
+     "group": "media_ru",
+     "weight": 40,
+     "alert": true,
+     "title": "16 разработчиков: NPC в GTA VI помнят игрока и реагируют на мелочи",
+     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9lcEstNG4xUkExdFNhZW9wV0NadmtuR3BiRlFrYVJJNXpBWTlqTEdmeWJRQ0U2WjNFT1UzaVhEaGRvUThjN1loSWp3MC1RdWtsdG1pR1prNUZNUlItTGlYbklDWXhvWUJHYmxaX01LTUtLVlU?oc=5",
+     "ts": "2026-12-24T12:24:37Z",
+     "summary": ""
+    }
+   ],
+   "tags": [],
+   "score": 40,
+   "level": "PROBABLE",
+   "alerted": "",
+   "status": "new"
+  },
+  {
+   "id": "31ddc35735d5",
+   "title": "Unofficial GTA VI Windows Project VODKA Shuts Down After Take-Two GitHub Takedown",
+   "first_seen": "2026-12-24T17:31:32Z",
+   "updated": "2026-12-24T17:31:32Z",
+   "items": [
+    {
+     "id": "31ddc35735d5",
+     "src": "gnews_en",
+     "src_name": "Google News EN",
+     "outlet": "Windows Forum",
+     "group": "media",
+     "weight": 50,
+     "alert": true,
+     "title": "Unofficial GTA VI Windows Project VODKA Shuts Down After Take-Two GitHub Takedown",
+     "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPMDdmTXJQS2VNeDJYT3NRTXdrWm52N1ZSZ3J2Nk1FcGZMd2dYbUtpZ0JYU0tIT3ZaVE5sUnJ0eWR6RTMyZHFDd1k0OGo2U3JEY0g2bWJlMlVwNFdoZ1JBaVJ2SkVVSXRiNzdkMk1SZm8tLS1PMzhXSXRRTm15UmI3Nkx5STBYbGxia0hPOXkxMkpRV3ZkaXRrZGpUdXhOT2Zxbmh4YjRNVDMwbU0tT1htbkJCX2NkWFNHMTFqei1jbEM2VlU?oc=5",
+     "ts": "2026-12-24T15:38:16Z",
+     "summary": ""
+    }
+   ],
+   "tags": [
+    "Take-Two"
+   ],
+   "score": 65,
+   "level": "PROBABLE",
+   "alerted": "yellow",
+   "status": "new",
+   "ai": {
+    "title_ru": "Take-Two закрыла неофициальный ПК-проект GTA 6 VODKA",
+    "summary": "Неофициальный проект VODKA по переносу GTA 6 на Windows прекратил работу после жалобы Take-Two на GitHub. Об этом сообщил Windows Forum — разработчики удалили репозитории.",
+    "idea": "Показываем хронологию: фанатский ПК-порт VODKA — жалоба Take-Two — удаление с GitHub. Зрителю важно, что ждать официальный ПК пока не стоит.",
+    "hook": "Фанатский ПК-порт GTA 6 VODKA закрыли по жалобе Take-Two — вот что случилось.",
+    "stars": 3,
+    "scale": 5,
+    "model": "GigaChat-3-Ultra",
+    "at": "2026-12-24T17:31:35Z"
+   },
+   "msg_id": 4034
+  },
+  {
+   "id": "c40d91f71cb3",
+   "title": "Two containers in Grand Theft Auto VI contain rare weapons and loot worth over $260000.",
+   "first_seen": "2026-12-24T17:31:32Z",
+   "updated": "2026-12-24T17:31:32Z",
+   "items": [
+    {
+     "id": "c40d91f71cb3",
+     "src": "gnews_en",
+     "src_name": "Google News EN",
+     "outlet": "GameGPU",
+     "group": "media",
+     "weight": 50,
+     "alert": true,
+     "title": "Two containers in Grand Theft Auto VI contain rare weapons and loot worth over $260000.",
+     "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPVHBaS3VZNjdsRGZpQXdGZ29rUzVKM092ZEg4UWlocXNIOXRjd3lqZ3RPdVRYY3d6REo2enpyVzVxQkt5ZHRCUVFmeDdyZTRGUy1COUo1dG5CaFZKRVRQNWFkN0Z1VFFvU192VTlxRG1yVHVVNjEwd2U2TXY4UTdLRE1lRE5mQ0dHY2x1MW1IRW9PYnZ4SnFJVWJ3RURQZHF0WG1NeFFPS3E3ZmdtYjlQdzBvd19vaVh5Y3p1LXpTX0phZVp3cVVmMw?oc=5",
+     "ts": "2026-12-24T17:20:44Z",
+     "summary": ""
+    }
+   ],
+   "tags": [
+    "цена/издания"
+   ],
+   "score": 65,
+   "level": "PROBABLE",
+   "alerted": "yellow",
+   "status": "new",
+   "ai": {
+    "title_ru": "🔫 В GTA 6 нашли контейнеры с лутом на сотни тысяч",
+    "summary": "По данным GameGPU, в Grand Theft Auto VI обнаружены два контейнера с редким оружием и добычей. Их внутриигровая стоимость оценивается более чем в двести шестьдесят тысяч.",
+    "idea": "Короткая нарезка поиска и вскрытия двух контейнеров с подсчётом редкого лута. Зрителю интересно, сколько это «стоит» и как повторить маршрут.",
+    "hook": "Два контейнера в GTA 6 — лут на сотни тысяч. Смотри, где они.",
+    "stars": 3,
+    "scale": 5,
+    "model": "GigaChat-3-Ultra",
+    "at": "2026-12-24T17:31:40Z"
+   },
+   "msg_id": 4035
+  },
+  {
    "id": "4ca3d4ae3581",
    "title": "Трэвис Скотт выпустил клип на песню из GTA 6 с актрисой, сыгравшей Лусию",
    "first_seen": "2026-12-23T20:41:11Z",
@@ -63445,223 +63549,13 @@
    "level": "PROBABLE",
    "alerted": "",
    "status": "new"
-  },
-  {
-   "id": "ee00d8b48ceb",
-   "title": "По данным Circana, продажи GTA 6 стали самым успешным запуском игры в США за всю историю",
-   "first_seen": "2026-12-17T17:31:18Z",
-   "updated": "2026-12-17T17:31:18Z",
-   "items": [
-    {
-     "id": "ee00d8b48ceb",
-     "src": "gnews_ru",
-     "src_name": "Google News RU",
-     "outlet": "EGW.News",
-     "group": "media_ru",
-     "weight": 40,
-     "alert": true,
-     "title": "По данным Circana, продажи GTA 6 стали самым успешным запуском игры в США за всю историю",
-     "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNM0hIMlQ1d3QxVkxHdGVKTFR0eGp1SjJnazE1YlFNN19Zb05jZHZvc0ctWDhKX3pvMlVIZHVqOTFyRkJaS1FDdGk3TF9uX1VRRkoxcnFBcHVveUdZS1Z4TzE3U3Z6WmZKanV2cUUzd2RBRlNhaC01WERUeVQwbWkzSnRpZnQ1SVMyZHdiX2dOX3p1bFR4b0VvT2hQT0hYRzRp?oc=5",
-     "ts": "2026-12-17T16:43:24Z",
-     "summary": ""
-    }
-   ],
-   "tags": [],
-   "score": 40,
-   "level": "PROBABLE",
-   "alerted": "",
-   "status": "new"
-  },
-  {
-   "id": "0d41bd956e08",
-   "title": "Стримы по GTA 6 пропали с Bilibili, Douyin, Huya, Douyu и Xiaohongshu — Китай в гневе из-за флага Тайваня",
-   "first_seen": "2026-12-17T17:31:18Z",
-   "updated": "2026-12-17T17:31:18Z",
-   "items": [
-    {
-     "id": "0d41bd956e08",
-     "src": "gnews_ru",
-     "src_name": "Google News RU",
-     "outlet": "GoHa.Ru",
-     "group": "media_ru",
-     "weight": 40,
-     "alert": true,
-     "title": "Стримы по GTA 6 пропали с Bilibili, Douyin, Huya, Douyu и Xiaohongshu — Китай в гневе из-за флага Тайваня",
-     "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQek9TUEM2TzYyS21FeEpER3pyWkRtMHAtQ0hDX2tLQ3V4X3dsMFY2Y0tvTVRGbUMxcmJ3UTVLOHAya0JBZEkyeG8xZ2lXdjZ3ZlBqMmJhbGNpT3JhZ3ptbWFRMGVlYTk3OGItb1JUWXpoelpKR0ZjeDFKbENmMnplWVo0bkRSbDZXV1FYWl9zTGlfdHpIQnZYc2I4V0hVT1dJazhZS2dnN041bWJWMXdZanNKMjNDc3dhb2w5aG9yWlpxSy1VdGVZ?oc=5",
-     "ts": "2026-12-17T17:23:42Z",
-     "summary": ""
-    }
-   ],
-   "tags": [],
-   "score": 40,
-   "level": "PROBABLE",
-   "alerted": "",
-   "status": "new"
-  },
-  {
-   "id": "97e7844b2f21",
-   "title": "ГТА 6 | ПК | ПРОХОЖДЕНИЕ",
-   "first_seen": "2026-12-17T17:20:59Z",
-   "updated": "2026-12-17T17:20:59Z",
-   "items": [
-    {
-     "id": "97e7844b2f21",
-     "src": "gnews_ru",
-     "src_name": "Google News RU",
-     "outlet": "MAX",
-     "group": "media_ru",
-     "weight": 40,
-     "alert": true,
-     "title": "ГТА 6 | ПК | ПРОХОЖДЕНИЕ",
-     "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE84RkVJZ0VLdzBuRU53Z1JoNFRQOFd2N09URHhZcjNLRmFLQVJxV0pnN09TVUVuZ3o1QUVjUGh3RjZsTnVadmhSR3J1YnZiTTFCenc?oc=5",
-     "ts": "2026-12-17T12:00:12Z",
-     "summary": ""
-    }
-   ],
-   "tags": [
-    "ПК"
-   ],
-   "score": 55,
-   "level": "PROBABLE",
-   "alerted": "late",
-   "status": "new"
-  },
-  {
-   "id": "e87017e2d809",
-   "title": "GTA 6 players have found a way to sneak a tank into Moses’ garage and customise it",
-   "first_seen": "2026-12-17T17:20:59Z",
-   "updated": "2026-12-17T17:20:59Z",
-   "items": [
-    {
-     "id": "e87017e2d809",
-     "src": "gnews_en",
-     "src_name": "Google News EN",
-     "outlet": "The Tab",
-     "group": "media",
-     "weight": 50,
-     "alert": true,
-     "title": "GTA 6 players have found a way to sneak a tank into Moses’ garage and customise it",
-     "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQT245RVlLeUFpZnM4Tzl3aFlna29icWNPaEdBdFNzVTlXU2YzMkZJbXhQWUsyTFR5OVY5WEJtT3N3VDJWeHVRU1RuQnp6TGVoWGNmVmY1QTlDWU1KNk5rS2xfMy1NVi1TZG1TZ2RwS0tTMENzM1o4Q0d0ZUQwMm5jREN3ZTlaeXRmSlJpQWZ5WktpZm9tRkpEVVZJZ1VIeG45T1ExVy1EVkFVVk9Rb3pnMg?oc=5",
-     "ts": "2026-12-17T16:54:31Z",
-     "summary": ""
-    }
-   ],
-   "tags": [],
-   "score": 50,
-   "level": "PROBABLE",
-   "alerted": "",
-   "status": "new"
-  },
-  {
-   "id": "7a16bb88568a",
-   "title": "Успех GTA 6 укрепил CD Projekt Red в верности одиночным играм",
-   "first_seen": "2026-12-17T17:20:59Z",
-   "updated": "2026-12-17T17:20:59Z",
-   "items": [
-    {
-     "id": "7a16bb88568a",
-     "src": "gnews_ru",
-     "src_name": "Google News RU",
-     "outlet": "Techora.ru",
-     "group": "media_ru",
-     "weight": 40,
-     "alert": true,
-     "title": "Успех GTA 6 укрепил CD Projekt Red в верности одиночным играм",
-     "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9WcGFRRThxdzM0UXRlQXJPTnpUSUgyb0JYcGJ0M2NSU3hheEhiU1ptQVZBUWxCUThOVXd6YjFzOU5sYUhTNWkyZnBlVXdvd2kwMU5hamZ0MjI4X2ZIak42Q3A5ZjFpVFFWTTJpUVBLZ3dTdWVW?oc=5",
-     "ts": "2026-12-17T17:01:23Z",
-     "summary": ""
-    }
-   ],
-   "tags": [],
-   "score": 40,
-   "level": "PROBABLE",
-   "alerted": "",
-   "status": "new"
-  },
-  {
-   "id": "bfcf19b0f913",
-   "title": "GTA 6 Boost Options: What to Check Before Choosing a Service",
-   "first_seen": "2026-12-17T17:20:59Z",
-   "updated": "2026-12-17T17:20:59Z",
-   "items": [
-    {
-     "id": "bfcf19b0f913",
-     "src": "gnews_en",
-     "src_name": "Google News EN",
-     "outlet": "Tech Critter",
-     "group": "media",
-     "weight": 50,
-     "alert": true,
-     "title": "GTA 6 Boost Options: What to Check Before Choosing a Service",
-     "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOR2x4eVdxNkc1Mzk5SU9Qb2xJNlJCeXFlc3VZVjdQcU92TjVfYjM5MEVwRmRScGljdjNldkttYVBZTXpDckE4dFhzSjU4X1BZNDV3dnZyY0NkZWV5ckE1LVRnWXJ3djNJWkRYM2FJVWpuVEY2dDhGWk1ISE1VdUxDWUNUM1otU29CclI5X0hmUkF6SnM?oc=5",
-     "ts": "2026-12-17T17:07:50Z",
-     "summary": ""
-    }
-   ],
-   "tags": [],
-   "score": 50,
-   "level": "PROBABLE",
-   "alerted": "",
-   "status": "new"
-  },
-  {
-   "id": "caaa23c7e856",
-   "title": "How to Set Up the Best GTA 6 Ending Before Protective Custody",
-   "first_seen": "2026-12-17T17:20:59Z",
-   "updated": "2026-12-17T17:20:59Z",
-   "items": [
-    {
-     "id": "caaa23c7e856",
-     "src": "gtaboom",
-     "src_name": "GTA Boom",
-     "outlet": "",
-     "group": "fansite",
-     "weight": 45,
-     "alert": true,
-     "title": "How to Set Up the Best GTA 6 Ending Before Protective Custody",
-     "url": "https://www.gtaboom.com/how-to-set-up-the-best-gta-6-ending-before-protective-custody-e3d8",
-     "ts": "2026-12-17T17:15:45Z",
-     "summary": "Before signing with Abe in GTA 6, hit Hot Together, keep both Professional, save $2M and pay his $150K fee, then Shoot and Swim For It."
-    },
-    {
-     "id": "dce593a8d5ca",
-     "src": "gnews_en",
-     "src_name": "Google News EN",
-     "outlet": "GTA BOOM",
-     "group": "media",
-     "weight": 50,
-     "alert": true,
-     "title": "How to Set Up the Best GTA 6 Ending Before Protective Custody",
-     "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQQWIwOGtINkxyeTJrb2tDT1RhN3oxSjhjRkdsazVpX1VnR3F0YUFBS0hlWFN1SmNfTlNnRERya3JNR05iTGtMcVZVeEZpdXc2YmNLTWQwQW10aDVaTXhfZGtJRFhzSXRzbXBIYkJXV1FETE1DQ3c5MEE2c1QwMXlQcHh1NW9SRTdoVlUxU2F5V0hsRVp4?oc=5",
-     "ts": "2026-12-17T17:19:27Z",
-     "summary": ""
-    }
-   ],
-   "tags": [
-    "цена/издания"
-   ],
-   "score": 73,
-   "level": "PROBABLE",
-   "alerted": "yellow",
-   "status": "new",
-   "ai": {
-    "title_ru": "Как получить лучшую концовку GTA 6 до Protective Custody",
-    "summary": "По данным GTA Boom, чтобы получить лучшую концовку до Protective Custody, перед подписанием с Эйбом нужно выполнить Hot Together, сохранить оба Professional, накопить 2 млн и заплатить 150 тыс. Эйбу. Затем выбирай Shoot and Swim For It.",
-    "idea": "Короткая инструкция: какие шаги сделать перед Protective Custody, чтобы открыть лучшую концовку. Зрителю важно не запороть финал.",
-    "hook": "Хочешь лучшую концовку GTA 6? Перед Protective Custody сделай это.",
-    "stars": 3,
-    "scale": 5,
-    "model": "GigaChat-3-Ultra",
-    "at": "2026-12-17T17:21:02Z"
-   },
-   "msg_id": 3727
   }
  ],
  "meta": {
   "started": "2026-10-14T06:27:48Z",
-  "last_run": "2026-12-24T17:20:56Z",
+  "last_run": "2026-12-24T17:31:41Z",
   "last_log": [
-   "rockstar_site: 0/1",
+   "rockstar_site: 0/5",
    "gnews_en: 98/100",
    "gnews_ru: 98/100",
    "gamesbeat: 1/10",
@@ -63671,7 +63565,7 @@
    "eurogamer: 0/100",
    "dexerto_gta: 5/50",
    "rockstarintel: 4/10",
-   "gtaboom: 15/30",
+   "gtaboom: 14/30",
    "⚠️ reddit: HTTP Error 404: Not Found",
    "tg_gtavistar: 3/18",
    "tg_gta6deluxe: 12/15",
