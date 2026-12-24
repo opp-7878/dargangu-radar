@@ -64326,40 +64326,14 @@
    "level": "PROBABLE",
    "alerted": "",
    "status": "new"
-  },
-  {
-   "id": "6426450269c3",
-   "title": "Can Grand Theft Auto VI Teach Men to Be Better Partners?",
-   "first_seen": "2026-12-17T07:51:06Z",
-   "updated": "2026-12-17T07:51:06Z",
-   "items": [
-    {
-     "id": "6426450269c3",
-     "src": "gnews_en",
-     "src_name": "Google News EN",
-     "outlet": "FOX 26 Houston",
-     "group": "media",
-     "weight": 50,
-     "alert": true,
-     "title": "Can Grand Theft Auto VI Teach Men to Be Better Partners?",
-     "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE82ZHBOb1BkVUhGWUZnZEhLTDZwUkEzYnBOZ2V1NE9ZTjB5em4yQjRfVC1pcnI0b2loVmF1eGh2M3A5TGpldnVuUkJRTFh0bGo5MDVzWmRYWnhaSGZyU040T1pPcWRMUdIBa0FVX3lxTE5NaEtwRjIyT2RJUUNaTURnRnZZd0xYRk1DMnNKRXhsd3JvZkNpZGdpWTl1aGFwNmdrZDVTMmJtMVQ5U1RuTDdKam9RUjFGT2w5SzJpNzI3cmJhYk5YZUZpQ2k2OXRSNXJsMkFF?oc=5",
-     "ts": "2026-12-17T05:30:18Z",
-     "summary": ""
-    }
-   ],
-   "tags": [],
-   "score": 50,
-   "level": "PROBABLE",
-   "alerted": "",
-   "status": "new"
   }
  ],
  "meta": {
   "started": "2026-10-14T06:27:48Z",
-  "last_run": "2026-12-24T07:41:12Z",
+  "last_run": "2026-12-24T07:51:13Z",
   "last_log": [
    "⚠️ rockstar_site: HTTP Error 429: Too Many Requests",
-   "⚠️ gnews_en: HTTP Error 429: Too Many Requests",
+   "gnews_en: 97/100",
    "⚠️ gnews_ru: HTTP Error 429: Too Many Requests",
    "gamesbeat: 1/10",
    "vgc: 1/10",
