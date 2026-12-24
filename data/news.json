@@ -1,6 +1,32 @@
 {
  "stories": [
   {
+   "id": "2dfb3bbfc620",
+   "title": "RGM Daily: Travis Scott’s GTA VI Video, Meek Mill’s Christmas Diss & “7 rings” at 3 Billion",
+   "first_seen": "2026-12-24T01:40:51Z",
+   "updated": "2026-12-24T01:40:51Z",
+   "items": [
+    {
+     "id": "2dfb3bbfc620",
+     "src": "gnews_en",
+     "src_name": "Google News EN",
+     "outlet": "Ratings Game Music",
+     "group": "media",
+     "weight": 50,
+     "alert": true,
+     "title": "RGM Daily: Travis Scott’s GTA VI Video, Meek Mill’s Christmas Diss & “7 rings” at 3 Billion",
+     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNampzSjlRa0czS2g5WWZGTml1aDFqLUdVZ3FEUWFsUWpEX0VyUlk2d0RyYngzRVQteVN5QXB4X0REQnB2WlNmc1dzQnh4UU54ZU5lUlpIRlJlLVRmVWdQOWlmOVpXV2NqQkxZUlgyWTdaeDd4cVJuWUpGZHRvdHRENDdTVEdicGlBUWFjQWFoNE9aelNtekZiN3o0bm9vbzIycS1EX2NR?oc=5",
+     "ts": "2026-12-24T01:30:38Z",
+     "summary": ""
+    }
+   ],
+   "tags": [],
+   "score": 50,
+   "level": "PROBABLE",
+   "alerted": "",
+   "status": "new"
+  },
+  {
    "id": "368f727a3b23",
    "title": "When Will GTA 6 Online Come Out? GTA 6 Online Release Date (Polymarket Odds)",
    "first_seen": "2026-12-23T17:21:03Z",
@@ -64884,10 +64910,10 @@
  ],
  "meta": {
   "started": "2026-10-14T06:27:48Z",
-  "last_run": "2026-12-24T01:31:06Z",
+  "last_run": "2026-12-24T01:40:51Z",
   "last_log": [
-   "rockstar_site: 0/2",
-   "⚠️ gnews_en: HTTP Error 429: Too Many Requests",
+   "rockstar_site: 0/4",
+   "gnews_en: 94/100",
    "gnews_ru: 89/100",
    "gamesbeat: 1/10",
    "vgc: 1/10",
