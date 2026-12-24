@@ -64904,41 +64904,15 @@
    "level": "PROBABLE",
    "alerted": "",
    "status": "new"
-  },
-  {
-   "id": "bdf8a2ab2477",
-   "title": "How do you stop 'GTA psychosis'? What helps after long GTA 6 sessions, and when to worry",
-   "first_seen": "2026-12-17T01:10:51Z",
-   "updated": "2026-12-17T01:10:51Z",
-   "items": [
-    {
-     "id": "bdf8a2ab2477",
-     "src": "gnews_en",
-     "src_name": "Google News EN",
-     "outlet": "Nacionale",
-     "group": "media",
-     "weight": 50,
-     "alert": true,
-     "title": "How do you stop 'GTA psychosis'? What helps after long GTA 6 sessions, and when to worry",
-     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPNWF3NDZQak9mZjk3Q0dPdDhQa3g4dFJXQVBxSWN4YWwtTEVQRzc5cjdJY2tGVFFqSjc2Q1pKVnE1WDFraU1ad1RNdUFuNkkweG80dE1keUU2NHBFVEFyM3NNcERkTEZhSnhwOGpGQkoxaDRzMjh2NVo1d29kbHd3Y3ZLZ0QyY3hZRFVnWXFGSVhHVVUxT0N3UDVUVHgxd1J1d1pN?oc=5",
-     "ts": "2026-12-17T01:00:04Z",
-     "summary": ""
-    }
-   ],
-   "tags": [],
-   "score": 50,
-   "level": "PROBABLE",
-   "alerted": "",
-   "status": "new"
   }
  ],
  "meta": {
   "started": "2026-10-14T06:27:48Z",
-  "last_run": "2026-12-24T01:01:18Z",
+  "last_run": "2026-12-24T01:11:13Z",
   "last_log": [
-   "rockstar_site: 0/2",
-   "gnews_en: 94/100",
-   "⚠️ gnews_ru: HTTP Error 429: Too Many Requests",
+   "rockstar_site: 0/3",
+   "⚠️ gnews_en: HTTP Error 429: Too Many Requests",
+   "gnews_ru: 88/100",
    "gamesbeat: 1/10",
    "vgc: 1/10",
    "insider_gaming: 0/10",
@@ -64946,7 +64920,7 @@
    "eurogamer: 1/100",
    "dexerto_gta: 2/50",
    "rockstarintel: 3/10",
-   "gtaboom: 21/30",
+   "gtaboom: 19/30",
    "⚠️ reddit: HTTP Error 404: Not Found",
    "tg_gtavistar: 5/19",
    "tg_gta6deluxe: 9/15",
