@@ -1,6 +1,58 @@
 {
  "stories": [
   {
+   "id": "fa02b9466c76",
+   "title": "GTA 6 story completion sits at just 11% a month after launch, tracking data shows",
+   "first_seen": "2026-12-24T02:01:18Z",
+   "updated": "2026-12-24T02:01:18Z",
+   "items": [
+    {
+     "id": "fa02b9466c76",
+     "src": "gnews_en",
+     "src_name": "Google News EN",
+     "outlet": "Yahoo Tech",
+     "group": "media",
+     "weight": 50,
+     "alert": true,
+     "title": "GTA 6 story completion sits at just 11% a month after launch, tracking data shows",
+     "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOOGZ6RFRIVXVSYlduSDhHMnktSF8zYkxJaFI5ejdvcjNoZUxVNmRpYTJJaGs5OVZScXJ0b2t0anYzaGJDdFZ1OXlWMlo3ZDA3c29OSkZLZGMwMTJOT2JBRWtENHE3clRKOUxZODlsczlGSURuY0gyNHVqejJWSXA5ZEwyQnhGSzk5?oc=5",
+     "ts": "2026-12-24T00:45:00Z",
+     "summary": ""
+    }
+   ],
+   "tags": [],
+   "score": 50,
+   "level": "PROBABLE",
+   "alerted": "",
+   "status": "new"
+  },
+  {
+   "id": "0eba9882dc3d",
+   "title": "How to Solve the Grayson Ghost Cat and Missing Pets Mystery in GTA 6",
+   "first_seen": "2026-12-24T02:01:18Z",
+   "updated": "2026-12-24T02:01:18Z",
+   "items": [
+    {
+     "id": "0eba9882dc3d",
+     "src": "gnews_en",
+     "src_name": "Google News EN",
+     "outlet": "VULKK",
+     "group": "media",
+     "weight": 50,
+     "alert": true,
+     "title": "How to Solve the Grayson Ghost Cat and Missing Pets Mystery in GTA 6",
+     "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPcnJ4WUFjNTM1d25LdFZiczJsTWVMX0FmaWZWYVNXc1NfN243TTdCRWtPVUVnbTFZb0R3aFl6MGkzcVJkSk5vYWJ5N3YycGwxN01DNVhHNUJQdzJiX1pncjduOUFzM21XSm1SVE5RaUJPWmRWYUlfaUg4UnFOeXY0b2xWQTgzR05VRV80TjFTdXl6aXJkYkFIX2xkVGFmczQ?oc=5",
+     "ts": "2026-12-24T01:33:52Z",
+     "summary": ""
+    }
+   ],
+   "tags": [],
+   "score": 50,
+   "level": "PROBABLE",
+   "alerted": "",
+   "status": "new"
+  },
+  {
    "id": "2dfb3bbfc620",
    "title": "RGM Daily: Travis Scott’s GTA VI Video, Meek Mill’s Christmas Diss & “7 rings” at 3 Billion",
    "first_seen": "2026-12-24T01:40:51Z",
@@ -64910,11 +64962,11 @@
  ],
  "meta": {
   "started": "2026-10-14T06:27:48Z",
-  "last_run": "2026-12-24T01:51:17Z",
+  "last_run": "2026-12-24T02:01:18Z",
   "last_log": [
-   "⚠️ rockstar_site: HTTP Error 503: Service Unavailable",
-   "⚠️ gnews_en: HTTP Error 429: Too Many Requests",
-   "⚠️ gnews_ru: HTTP Error 503: Service Unavailable",
+   "rockstar_site: 0/2",
+   "gnews_en: 94/100",
+   "⚠️ gnews_ru: HTTP Error 429: Too Many Requests",
    "gamesbeat: 1/10",
    "vgc: 1/10",
    "insider_gaming: 0/10",
