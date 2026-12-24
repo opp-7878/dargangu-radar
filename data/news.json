@@ -1,6 +1,58 @@
 {
  "stories": [
   {
+   "id": "3c14eda14522",
+   "title": "Миссия невыполнима? Пробуем тренировку из GTA VI в реальной жизни",
+   "first_seen": "2026-12-24T05:31:30Z",
+   "updated": "2026-12-24T05:31:30Z",
+   "items": [
+    {
+     "id": "3c14eda14522",
+     "src": "gnews_ru",
+     "src_name": "Google News RU",
+     "outlet": "Onlíner",
+     "group": "media_ru",
+     "weight": 40,
+     "alert": true,
+     "title": "Миссия невыполнима? Пробуем тренировку из GTA VI в реальной жизни",
+     "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5WcXl2b2xzOHgyelJWNDNBQ3Bld2pFODFJY3psdjkxc3k3Q1NUcVphSXdvT1ZMejlPSm5TcXJxejRpdkZUU1NCYUs0UnM4ZEpyWGw4Z2tYYUhaZW00YzFLN2gxbw?oc=5",
+     "ts": "2026-12-24T05:00:03Z",
+     "summary": ""
+    }
+   ],
+   "tags": [],
+   "score": 40,
+   "level": "PROBABLE",
+   "alerted": "",
+   "status": "new"
+  },
+  {
+   "id": "52eae7f9346f",
+   "title": "Вышел клип Трэвиса Скотта на трек из GTA VI",
+   "first_seen": "2026-12-24T05:31:30Z",
+   "updated": "2026-12-24T05:31:30Z",
+   "items": [
+    {
+     "id": "52eae7f9346f",
+     "src": "tg_gtavistar",
+     "src_name": "TG @GTAVIStar",
+     "outlet": "",
+     "group": "telegram_ru",
+     "weight": 45,
+     "alert": true,
+     "title": "Вышел клип Трэвиса Скотта на трек из GTA VI",
+     "url": "https://t.me/GTAVIStar/1219",
+     "ts": "2026-12-24T05:27:28Z",
+     "summary": "Вышел клип Трэвиса Скотта на трек из GTA VI • В съёмках приняла участие Манни Л. Перес, актриса, сыгравшая Люсию в игре. 6️⃣ GTA VI News 💝 💬 Наш чатик"
+    }
+   ],
+   "tags": [],
+   "score": 45,
+   "level": "PROBABLE",
+   "alerted": "",
+   "status": "new"
+  },
+  {
    "id": "34f39c7e02c5",
    "title": "Rockstar дала больному раком фанату сыграть в GTA 6 до релиза",
    "first_seen": "2026-12-24T05:20:59Z",
@@ -64610,51 +64662,25 @@
    "level": "PROBABLE",
    "alerted": "",
    "status": "new"
-  },
-  {
-   "id": "2dd7201c576d",
-   "title": "«Буря в стакане воды»: на Тайване ответили китайским игрокам, которые призывают бойкотировать GTA 6",
-   "first_seen": "2026-12-17T05:31:05Z",
-   "updated": "2026-12-17T05:31:05Z",
-   "items": [
-    {
-     "id": "2dd7201c576d",
-     "src": "gnews_ru",
-     "src_name": "Google News RU",
-     "outlet": "VGTimes",
-     "group": "media_ru",
-     "weight": 40,
-     "alert": true,
-     "title": "«Буря в стакане воды»: на Тайване ответили китайским игрокам, которые призывают бойкотировать GTA 6",
-     "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQV3RwTGNBdTFFaGdmX0lwV3lld0MyOWJrbF9paUJtdUJXcHM4Y2JYMWZ4Mm1SM1ZEdF9OdUs0VXlucHJjZmNhZlB6Y1FoNUp5RHctZUFDTHJZZlpOUjl4X1BwMm5uOTRWZzBZb2lXWU9UNWRTV184WkpUa0tMdWRQZU5UY1c0YWh3QlBNaUVXT2ROT2MxUGxmRWVlZ3pPUUJUM1I5U21haXFmeFBKSEJoa0lFeU0yd1l2aG5mSC1PTTh1WnN6RVlXenhSZw?oc=5",
-     "ts": "2026-12-17T05:25:12Z",
-     "summary": ""
-    }
-   ],
-   "tags": [],
-   "score": 40,
-   "level": "PROBABLE",
-   "alerted": "",
-   "status": "new"
   }
  ],
  "meta": {
   "started": "2026-10-14T06:27:48Z",
-  "last_run": "2026-12-24T05:20:59Z",
+  "last_run": "2026-12-24T05:31:30Z",
   "last_log": [
-   "rockstar_site: 0/3",
-   "gnews_en: 96/100",
-   "gnews_ru: 90/100",
+   "⚠️ rockstar_site: HTTP Error 429: Too Many Requests",
+   "gnews_en: 97/100",
+   "gnews_ru: 91/100",
    "gamesbeat: 1/10",
    "vgc: 1/10",
    "insider_gaming: 0/10",
    "ign: 2/20",
    "eurogamer: 1/100",
    "dexerto_gta: 2/50",
-   "rockstarintel: 3/10",
+   "⚠️ rockstarintel: <urlopen error [Errno 101] Network is unreachable>",
    "gtaboom: 15/30",
    "⚠️ reddit: HTTP Error 404: Not Found",
-   "tg_gtavistar: 5/19",
+   "tg_gtavistar: 6/19",
    "tg_gta6deluxe: 9/15",
    "tg_gta6_m: 0/3",
    "tg_gta6newsdaily: 0/17"
