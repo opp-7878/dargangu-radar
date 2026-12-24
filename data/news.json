@@ -1,6 +1,32 @@
 {
  "stories": [
   {
+   "id": "8408a349065b",
+   "title": "Суперкары, вертолёты и лодки — в GTA 6 обнаружили сотни отсутствующих моделей транспорта",
+   "first_seen": "2026-12-24T14:31:08Z",
+   "updated": "2026-12-24T14:31:08Z",
+   "items": [
+    {
+     "id": "8408a349065b",
+     "src": "gnews_ru",
+     "src_name": "Google News RU",
+     "outlet": "VGTimes",
+     "group": "media_ru",
+     "weight": 40,
+     "alert": true,
+     "title": "Суперкары, вертолёты и лодки — в GTA 6 обнаружили сотни отсутствующих моделей транспорта",
+     "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPRmxNVmxuLVEwN3I1NXBjRi16VmdBSDk0VDFpdVR3WFpGd2lMTFFHLVVjODVZMGdwUmRXZ3BlNURMcjdEeVRLd2x3R0xjVVJfYS0tLUkyN05YVm5aLWw2bE45cFdvTWhPRTdTZnhfckllOFphRzBhLW4wbXZPUDlNM2dhdmRfNnZoMTQ2TTVWYi1DQVRubnhkLUliVG1LemUzOWJFOXhoa2xBNlc1VUpqdE9Camxac3JqOVVsdWZ3THZFNWw3TXlyTlZRWGY?oc=5",
+     "ts": "2026-12-24T14:16:24Z",
+     "summary": ""
+    }
+   ],
+   "tags": [],
+   "score": 40,
+   "level": "PROBABLE",
+   "alerted": "",
+   "status": "new"
+  },
+  {
    "id": "0106a4f02cb0",
    "title": "Take-Two's Latest DMCA Notice Knocks GTA 6 PC Port \"Vodka\" Off GitHub",
    "first_seen": "2026-12-23T14:20:59Z",
@@ -64963,67 +64989,15 @@
    "level": "PROBABLE",
    "alerted": "",
    "status": "new"
-  },
-  {
-   "id": "d1636f852825",
-   "title": "GTA 6 Falling Through the Map When Using the Phone? Update Fix",
-   "first_seen": "2026-12-17T14:21:01Z",
-   "updated": "2026-12-17T14:21:01Z",
-   "items": [
-    {
-     "id": "d1636f852825",
-     "src": "gnews_en",
-     "src_name": "Google News EN",
-     "outlet": "Gizmo Times",
-     "group": "media",
-     "weight": 50,
-     "alert": true,
-     "title": "GTA 6 Falling Through the Map When Using the Phone? Update Fix",
-     "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPWFdWZkJBdi1Xa1plcUhRRHZ3Y0pVRGxiR2pRQnQ0cU16eExsdjZ6RHpUTHFSLTJRWEhCMTNKVWFfSFEybmd5UUJCTjNkNFJNVzBkemdvWHl3OW05R0JLaVRYYk9rVHdRSDNpLWhtYmNOQllfS3VUT0ZMQ2lBNHN5UmdETQ?oc=5",
-     "ts": "2026-12-17T12:30:02Z",
-     "summary": ""
-    }
-   ],
-   "tags": [],
-   "score": 50,
-   "level": "PROBABLE",
-   "alerted": "",
-   "status": "new"
-  },
-  {
-   "id": "b619d2e36cbb",
-   "title": "Теперь в GTA 6 можно покупать и кастомизировать дома — но есть один нюанс",
-   "first_seen": "2026-12-17T14:21:01Z",
-   "updated": "2026-12-17T14:21:01Z",
-   "items": [
-    {
-     "id": "b619d2e36cbb",
-     "src": "gnews_ru",
-     "src_name": "Google News RU",
-     "outlet": "EGW.News",
-     "group": "media_ru",
-     "weight": 40,
-     "alert": true,
-     "title": "Теперь в GTA 6 можно покупать и кастомизировать дома — но есть один нюанс",
-     "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQb2hhd2l0REhDU1hzRXVTdGZwcWNhRy03QXlGNEZhYjFpQms3cVhTN29CT0JwTXFYeThMOGx6QXhTQnVyaVdoLTBJUlFMb3RCcWRJRmhDOU9nZW52MGJHcXNnd2dIcjBVN0RZc0dXN2RyaHNYNUdRM0FpU2JNQjJ2YmJENzBaOXlFYW1tRmRQOWo0VjJqenRYR2xiQWxuT2lS?oc=5",
-     "ts": "2026-12-17T13:29:46Z",
-     "summary": ""
-    }
-   ],
-   "tags": [],
-   "score": 40,
-   "level": "PROBABLE",
-   "alerted": "",
-   "status": "new"
   }
  ],
  "meta": {
   "started": "2026-10-14T06:27:48Z",
-  "last_run": "2026-12-24T14:20:57Z",
+  "last_run": "2026-12-24T14:31:08Z",
   "last_log": [
-   "rockstar_site: 0/3",
-   "gnews_en: 100/100",
-   "gnews_ru: 91/100",
+   "rockstar_site: 0/6",
+   "⚠️ gnews_en: HTTP Error 429: Too Many Requests",
+   "gnews_ru: 89/100",
    "gamesbeat: 1/10",
    "vgc: 0/10",
    "insider_gaming: 0/10",
