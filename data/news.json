@@ -64467,78 +64467,13 @@
    "level": "PROBABLE",
    "alerted": "",
    "status": "new"
-  },
-  {
-   "id": "4b8930bb50bf",
-   "title": "GeForce RTX 3050 Laptop 6GB delivers 20 FPS in GTA 6 without upscaling or frame generation",
-   "first_seen": "2026-12-17T07:01:11Z",
-   "updated": "2026-12-17T07:01:11Z",
-   "items": [
-    {
-     "id": "4b8930bb50bf",
-     "src": "gnews_en",
-     "src_name": "Google News EN",
-     "outlet": "GameGPU",
-     "group": "media",
-     "weight": 50,
-     "alert": true,
-     "title": "GeForce RTX 3050 Laptop 6GB delivers 20 FPS in GTA 6 without upscaling or frame generation",
-     "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQYmdoVzlSOUlZOF8xTHdaM2VLcUdHQUNzOTU5M3VtNjREMHkwMEFuN2JpNHZxRHBEb3lIU25uS254NnVNTkF3M1ZpM1RHOVJnUmRiTGp0R3U0SFVkS2d0WFNnWG1DOUlzdkxQQXM1b0NaZVpaY2g1Vlo5bnY2Z2J1ZE4tS25RTktKYVBuaThlZWxmS3lqZ2F6d3AxY2d6SnFCZWYtNzFyTDBuVmJxOTBJUTBJSWw2SGZDZ0hCeQ?oc=5",
-     "ts": "2026-12-17T06:48:53Z",
-     "summary": ""
-    },
-    {
-     "id": "7f1c354760db",
-     "src": "gnews_ru",
-     "src_name": "Google News RU",
-     "outlet": "GameGPU",
-     "group": "media_ru",
-     "weight": 40,
-     "alert": true,
-     "title": "GeForce RTX 3050 Laptop 6 ГБ выдаёт 20 FPS в GTA 6 без апскейлинга и генерации кадров",
-     "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPbExyZHdoWmZPd1pHeFVodnlTa2piVjVtbkdDUG1Bc2kweFhENkM0Q3VLZTJVMFFQMm5uZ2U0RnE3WEF1ZUxuQTFPTEJ4MkhPOVFybWpaallaRzhsX0xha2NkZGZkamgxMWxrSDN2S21pUGRJNU5Ud0E3eF9BOTNEblRWNTl2U0hGY3RjQ0lTOFVDQU1fSVhyb1UyT1ZWS3FuWHZzNDhEWmRRQXBTT0lBZHVDYVJFSDR4?oc=5",
-     "ts": "2026-12-17T06:48:53Z",
-     "summary": ""
-    }
-   ],
-   "tags": [],
-   "score": 50,
-   "level": "PROBABLE",
-   "alerted": "",
-   "status": "new"
-  },
-  {
-   "id": "5969dc67ca9d",
-   "title": "«Не реалистично, но чертовски точно»: американцы ответили, правда ли персонажи GTA 6 похожи на живых людей",
-   "first_seen": "2026-12-17T07:01:11Z",
-   "updated": "2026-12-17T07:01:11Z",
-   "items": [
-    {
-     "id": "5969dc67ca9d",
-     "src": "gnews_ru",
-     "src_name": "Google News RU",
-     "outlet": "VGTimes",
-     "group": "media_ru",
-     "weight": 40,
-     "alert": true,
-     "title": "«Не реалистично, но чертовски точно»: американцы ответили, правда ли персонажи GTA 6 похожи на живых людей",
-     "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNUElQeHBtemNUdDJ6UmI5UzR1X1BRWDQ1MDY4N0hwWDQ4X2FvQXBWTTNDeTUyYTJPSzRVcVRtLVhhaXhVZmFmUVFMYW8zM3lZTHppMEFQWmd4S0N1NFF4QjU2bklrMkxaR1RWR0MzaDZfbDJONVRHaks5OGVqMVh6dm1iZ1NZemFSdzBDQTJRdnVZOEhYOGU1T2ZydGYxSDIzWk5ESjNwQXNiSlBQYVRTSmxxenRfRUhJODRNTE9n?oc=5",
-     "ts": "2026-12-17T06:50:35Z",
-     "summary": ""
-    }
-   ],
-   "tags": [],
-   "score": 40,
-   "level": "PROBABLE",
-   "alerted": "",
-   "status": "new"
   }
  ],
  "meta": {
   "started": "2026-10-14T06:27:48Z",
-  "last_run": "2026-12-24T06:50:55Z",
+  "last_run": "2026-12-24T07:01:20Z",
   "last_log": [
-   "rockstar_site: 0/5",
+   "⚠️ rockstar_site: HTTP Error 429: Too Many Requests",
    "gnews_en: 97/100",
    "gnews_ru: 93/100",
    "gamesbeat: 1/10",
