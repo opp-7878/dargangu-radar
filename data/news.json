@@ -4,7 +4,7 @@
    "id": "0106a4f02cb0",
    "title": "Take-Two's Latest DMCA Notice Knocks GTA 6 PC Port \"Vodka\" Off GitHub",
    "first_seen": "2026-12-23T14:20:59Z",
-   "updated": "2026-12-24T14:10:55Z",
+   "updated": "2026-12-24T14:20:57Z",
    "items": [
     {
      "id": "0106a4f02cb0",
@@ -447,6 +447,45 @@
      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPNHRyVmh0cVJPY3dOOEZrazBhMTFPTDRKZTBIUWdPUW5BZ3RZbDdwU1FRenJjUmV4OXRCLUx6REhSVmM4dnY5eXBINFdNYkR4Z0I2MGFOMjltazBQbnlYRmZtUXN3cnp2MUhUS1VQQVlNUVVKQ1d5SG0wc2t2LVJud2U4dVY3SVh3OFNnVVFhQ2tnUTVJcGI2ajk1LVYtalg4bXhxRXJCd0xtTEE5clJQZFhB?oc=5",
      "ts": "2026-12-24T14:06:28Z",
      "summary": ""
+    },
+    {
+     "id": "f13ddf40e46f",
+     "src": "gnews_ru",
+     "src_name": "Google News RU",
+     "outlet": "Techora.ru",
+     "group": "media_ru",
+     "weight": 40,
+     "alert": true,
+     "title": "Создатель ПК-порта GTA VI LARP закроет исходный код новой сборки и уйдет",
+     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE51clhnSHIzN3QzeVpsTFM2bDJRcEFfRml1azNYRm5wakNJV0JXeTJnTFU4MHgyU2JjVTAwSThodFJZWkMydmJfTFNZODc3Nm56bktvT3Y4cmN6ZG5VeXlIR0dpQ3B3SHA5WEctUl9WdUhtZw?oc=5",
+     "ts": "2026-12-24T09:03:39Z",
+     "summary": ""
+    },
+    {
+     "id": "f5d1147c6365",
+     "src": "gnews_ru",
+     "src_name": "Google News RU",
+     "outlet": "MobiDevices",
+     "group": "media_ru",
+     "weight": 40,
+     "alert": true,
+     "title": "Разработчик VODKA объявил о закрытии порта GTA 6 для ПК",
+     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9jYm5CT1E2UWdaNXVzcU5lM05XTmlkeENVUndGTWlHNHFwN1hKTFFER1YxOWJvMmNobEpzVzgyRU1NckM5OUlHS1lpcUpuZU5zSG1WS0ZkZkRCdw?oc=5",
+     "ts": "2026-12-24T13:10:32Z",
+     "summary": ""
+    },
+    {
+     "id": "2bbd3726cbf7",
+     "src": "gnews_en",
+     "src_name": "Google News EN",
+     "outlet": "OpenCritic",
+     "group": "media",
+     "weight": 50,
+     "alert": true,
+     "title": "GTA 6's Best Unofficial PC Port Quietly Ends Development",
+     "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOQkYwVS1yN3ZCbFVaUWxOMnpJZ3dFWkFqMHVqVjkyMjRkaVlOa09IT3U4cU5QUFFucGpBOVUwUHBBZjM4UGNXT1FVeGwwdm9QcjlTU3BGWFUtOWxnUVNBM2tJdlhaZnotQ1BoVFFORWdOUTd6QWZsbXYwRWVpeEU3Ml8zRjZSN2ZYT3EyNkxpemY4WjQ?oc=5",
+     "ts": "2026-12-24T14:09:34Z",
+     "summary": ""
     }
    ],
    "tags": [
@@ -456,6 +495,34 @@
     "дата/перенос"
    ],
    "score": 90,
+   "level": "PROBABLE",
+   "alerted": "dup",
+   "status": "new"
+  },
+  {
+   "id": "0b622dcec1c1",
+   "title": "Rockstar Games удаляет порты GTA 6 для ПК",
+   "first_seen": "2026-12-24T14:20:57Z",
+   "updated": "2026-12-24T14:20:57Z",
+   "items": [
+    {
+     "id": "0b622dcec1c1",
+     "src": "gnews_ru",
+     "src_name": "Google News RU",
+     "outlet": "MegaObzor",
+     "group": "media_ru",
+     "weight": 40,
+     "alert": true,
+     "title": "Rockstar Games удаляет порты GTA 6 для ПК",
+     "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE92T3M0UEhiVnJ6SXZXb0ZtSlE4ZjV0SGpQdGkwN0JZQ2R5YXJZOV9kOTU4Z1lOR0VRcGlNVkplcXl6ZEZnc3lCS190bzQxbTVVR2RvS2czYlhtYjNCN05mZy1iSG9TOWs2b2g3ZzNnQzJ4U2I0OTFVajJR?oc=5",
+     "ts": "2026-12-24T13:53:33Z",
+     "summary": ""
+    }
+   ],
+   "tags": [
+    "ПК"
+   ],
+   "score": 55,
    "level": "PROBABLE",
    "alerted": "dup",
    "status": "new"
@@ -64952,9 +65019,9 @@
  ],
  "meta": {
   "started": "2026-10-14T06:27:48Z",
-  "last_run": "2026-12-24T14:11:00Z",
+  "last_run": "2026-12-24T14:20:57Z",
   "last_log": [
-   "rockstar_site: 0/4",
+   "rockstar_site: 0/3",
    "gnews_en: 100/100",
    "gnews_ru: 91/100",
    "gamesbeat: 1/10",
