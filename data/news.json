@@ -64712,67 +64712,15 @@
    "level": "PROBABLE",
    "alerted": "late",
    "status": "new"
-  },
-  {
-   "id": "728f25e49aed",
-   "title": "Police Say a Drunk Florida Man Thought He Was Still Playing GTA 6 as Officers Chased Him",
-   "first_seen": "2026-12-16T15:20:51Z",
-   "updated": "2026-12-17T05:10:51Z",
-   "items": [
-    {
-     "id": "728f25e49aed",
-     "src": "gnews_en",
-     "src_name": "Google News EN",
-     "outlet": "MotorBiscuit",
-     "group": "media",
-     "weight": 50,
-     "alert": true,
-     "title": "Police Say a Drunk Florida Man Thought He Was Still Playing GTA 6 as Officers Chased Him",
-     "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQbU1fMUljc0t1bnU1bHhpazRPbU5aaHBSUGFQbVpxWFczb005a0FFaXJKa05XRUhKQWdxZzZXdmx2bUtwbl9JX0FOUEpWaUpXeGZLV185WGhtWEFFTHJqNWZyaFRVZmhSWS1sVW53ZUFJOGppZ2F3OHdkTExyOWFYYzc0Yjg2MXlhNkthZG9EdG5nLW4zekZlYXVsRzZ5VWVwTEhrX0liYkMwZmNIdHdrWXVkX3NwNW5ua3c?oc=5",
-     "ts": "2026-12-16T15:11:43Z",
-     "summary": ""
-    },
-    {
-     "id": "65e9bebfdb33",
-     "src": "gnews_en",
-     "src_name": "Google News EN",
-     "outlet": "NBC News",
-     "group": "media",
-     "weight": 50,
-     "alert": true,
-     "title": "Florida carjacker said he was so drunk he thought he was still playing ‘GTA VI,’ police say",
-     "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPZGZmVi1FbDBmWHdhVXZnd2ctZGJaVXdqUC1xUWtKSDhFMElGR1diVksyYzRyUXZBLUZ5RTVqTXM0RmgxV3dqUG1COGRGa040SXZBbFk0WnVwM3ZhN0FoMG1WZEtqX05VMF9pNm5lUWtGY0o3Vk5NWlBWQXRFMGRrMl9LTFZqSnJrZjBiZ0w3T2RmSDJ1cmlUVl9yakFEME8yUjduVGlhOU1pLUk1eE9rSU5SQjdPWm1idnc?oc=5",
-     "ts": "2026-12-16T20:18:44Z",
-     "summary": ""
-    },
-    {
-     "id": "1b6d0e31e772",
-     "src": "gnews_en",
-     "src_name": "Google News EN",
-     "outlet": "Hindustan Times",
-     "group": "media",
-     "weight": 50,
-     "alert": true,
-     "title": "Drunk Florida man tries to steal truck, tells police he thought he was playing GTA 6 | Hindustan Times",
-     "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOeG1waXZzYVVRbkNKRnNxckxkX2thLXV4dzllTmVQdGVWTEhSWGZSTHNuSWJhTjVsTWdPTnVYU256SEhBQVBvcGtHcnA0emIySkI0aU5JZlc4ZW9GN3JRdlN3dmNSc294aUxMeXU4TjhNV2VneW0tUVI1a2ZIN19fQk9vTkEzbm1vX1lMQ3M1NFR0MHVidDZIM0taV2xxRGhDLXNJdmlEQTVFUmF6NjdaZG4xZU1CaEVBdW9uYVVRTFFmYy13dU1xdWMyTzhDS1ZJenRiVFVONnRSVFd00gHiAUFVX3lxTE5BUTNGejlnaHR0eGJabGx2ZEJucDR5OWpJZE9oc2wwckphY0dXanR5X0UxM2NDdWVvZktNLUZoZHVyU0ZZUGx5bVIxOEwtcHpmeXdoZ3QybHFOUlpydWx0NXdpVzdFSXZhMkZ3X2FGbFdQQ2NROFRhSkQzT0k1MlNiTW5DQUVXZ2Fhd01kc2Jfb2UtT2FvODhLSTZpTlEybE1kbUpfVC1KeFZfMFJkNjQ0NG94VHVKS0t0d0R6MlJOaE5qV1EzME5qTDFNWmJjdGdSV2NoaS16MHZ2dWwzMzJCVEE?oc=5",
-     "ts": "2026-12-17T04:40:16Z",
-     "summary": ""
-    }
-   ],
-   "tags": [],
-   "score": 66,
-   "level": "PROBABLE",
-   "alerted": "late",
-   "status": "new"
   }
  ],
  "meta": {
   "started": "2026-10-14T06:27:48Z",
-  "last_run": "2026-12-24T05:01:22Z",
+  "last_run": "2026-12-24T05:10:53Z",
   "last_log": [
-   "⚠️ rockstar_site: HTTP Error 429: Too Many Requests",
+   "rockstar_site: 0/3",
    "gnews_en: 97/100",
-   "gnews_ru: 91/100",
+   "gnews_ru: 89/100",
    "gamesbeat: 1/10",
    "vgc: 1/10",
    "insider_gaming: 0/10",
