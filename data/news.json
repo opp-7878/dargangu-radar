@@ -1,6 +1,32 @@
 {
  "stories": [
   {
+   "id": "2c3b1b93f921",
+   "title": "GTA 6’s most unlikely rival didn’t even exist when it challenged Rockstar",
+   "first_seen": "2026-12-24T01:20:53Z",
+   "updated": "2026-12-24T01:20:53Z",
+   "items": [
+    {
+     "id": "2c3b1b93f921",
+     "src": "gnews_en",
+     "src_name": "Google News EN",
+     "outlet": "Polygon.com",
+     "group": "media",
+     "weight": 50,
+     "alert": true,
+     "title": "GTA 6’s most unlikely rival didn’t even exist when it challenged Rockstar",
+     "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQQ3FkUTJXTE9tRFotYVVKeUhkRHVneVNTVG9kVFIwcU5HbTlvMk5ySnlUcXhXQkMyMGdfYjM5MVplYXUydGY5dDZlWkRqUVlfWVFCQlBQbkNmczlORFZOMjNaaVk3RkZFVjJkSEFMUnFzbHZQZXczMjlUOVJPSXdwclBsOA?oc=5",
+     "ts": "2026-12-24T01:00:00Z",
+     "summary": ""
+    }
+   ],
+   "tags": [],
+   "score": 50,
+   "level": "PROBABLE",
+   "alerted": "",
+   "status": "new"
+  },
+  {
    "id": "4eb2ee1fa755",
    "title": "Travis Scott Brings GTA VI to Life in “Burn This Shit Down” Music Video",
    "first_seen": "2026-12-23T23:50:56Z",
@@ -64908,10 +64934,10 @@
  ],
  "meta": {
   "started": "2026-10-14T06:27:48Z",
-  "last_run": "2026-12-24T01:11:13Z",
+  "last_run": "2026-12-24T01:20:53Z",
   "last_log": [
-   "rockstar_site: 0/3",
-   "⚠️ gnews_en: HTTP Error 429: Too Many Requests",
+   "rockstar_site: 0/4",
+   "gnews_en: 94/100",
    "gnews_ru: 88/100",
    "gamesbeat: 1/10",
    "vgc: 1/10",
@@ -64920,7 +64946,7 @@
    "eurogamer: 1/100",
    "dexerto_gta: 2/50",
    "rockstarintel: 3/10",
-   "gtaboom: 19/30",
+   "gtaboom: 16/30",
    "⚠️ reddit: HTTP Error 404: Not Found",
    "tg_gtavistar: 5/19",
    "tg_gta6deluxe: 9/15",
