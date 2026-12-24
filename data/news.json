@@ -1,6 +1,58 @@
 {
  "stories": [
   {
+   "id": "2667d2bcbafc",
+   "title": "Геймеры сделали онлайн GTA 6 раньше Rockstar — на 512 игроков",
+   "first_seen": "2026-12-24T20:01:21Z",
+   "updated": "2026-12-24T20:01:21Z",
+   "items": [
+    {
+     "id": "2667d2bcbafc",
+     "src": "gnews_ru",
+     "src_name": "Google News RU",
+     "outlet": "VK Play",
+     "group": "media_ru",
+     "weight": 40,
+     "alert": true,
+     "title": "Геймеры сделали онлайн GTA 6 раньше Rockstar — на 512 игроков",
+     "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQd0RQWTBvWGpCdnQzam9HaG5ieUpmc0ZpNi0tbGtweW51YThGTXVOYWFnZTNXSXlKNHV5dnhCbjY4ZHhncTBianh2WTZRMFlhLUNrNTRCSFBlclBKS1I1M0xiRV93STdpSzRETUZad1hfS1dRNHFOWFdBQ05SYVZwanktWEVsdmJlNXZ4cXI2dG5kbGs?oc=5",
+     "ts": "2026-12-24T14:42:57Z",
+     "summary": ""
+    }
+   ],
+   "tags": [],
+   "score": 40,
+   "level": "PROBABLE",
+   "alerted": "",
+   "status": "new"
+  },
+  {
+   "id": "83f2841f6b30",
+   "title": "Из Xbox Series S сделали карманную консоль: можно час играть в GTA 6",
+   "first_seen": "2026-12-24T20:01:21Z",
+   "updated": "2026-12-24T20:01:21Z",
+   "items": [
+    {
+     "id": "83f2841f6b30",
+     "src": "gnews_ru",
+     "src_name": "Google News RU",
+     "outlet": "WTFTime.ru",
+     "group": "media_ru",
+     "weight": 40,
+     "alert": true,
+     "title": "Из Xbox Series S сделали карманную консоль: можно час играть в GTA 6",
+     "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOX1djaU44eUI5T1dkbWpUcmtaTWdjSWdZeVNVbi1VUmc3M2d6T25iaXhaSVd0ck5odlZ0LXlWWWt3dGJMUlJxZ2g0VXd0akpyNzBWbGFpQlJHcDFNUkhYQ3pjdzA5QXlYaEN1Zklkc09yZDFRTTctNXE5YmJIUDVGaEVkSXp0YnQtcDJHcm0xSWZvZU5hUFljMGx0V1pqem4ydG5BR2RGOA?oc=5",
+     "ts": "2026-12-24T19:58:47Z",
+     "summary": ""
+    }
+   ],
+   "tags": [],
+   "score": 40,
+   "level": "PROBABLE",
+   "alerted": "",
+   "status": "new"
+  },
+  {
    "id": "b95eeb904d6a",
    "title": "GTA 6 Fastest Cars: Top Speed and Street Rating Rankings",
    "first_seen": "2026-12-24T19:50:56Z",
@@ -63255,40 +63307,14 @@
    "level": "PROBABLE",
    "alerted": "dup",
    "status": "new"
-  },
-  {
-   "id": "ffd2e36960fd",
-   "title": "GTA 6 Is Actually a Renovation Simulator!",
-   "first_seen": "2026-12-17T20:01:18Z",
-   "updated": "2026-12-17T20:01:18Z",
-   "items": [
-    {
-     "id": "ffd2e36960fd",
-     "src": "gnews_en",
-     "src_name": "Google News EN",
-     "outlet": "Yahoo Tech",
-     "group": "media",
-     "weight": 50,
-     "alert": true,
-     "title": "GTA 6 Is Actually a Renovation Simulator!",
-     "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNRlktNGVNbWV2RGcwaDNMWnRuc3NtMVUxaU55YWF3NG9ZOHAzSkVrRWh6QVhDQk9XVjRCYnZQVWNYRlRaOHRoLWtNUTBoOU1leEZFUlMxclFibUxVdGJkSkkwM1dfT1BERlhWd1l4TlpuREYtV2pVVm4xWlJ4eTl2UUk1Zl9Jd0k?oc=5",
-     "ts": "2026-12-17T19:00:00Z",
-     "summary": ""
-    }
-   ],
-   "tags": [],
-   "score": 50,
-   "level": "PROBABLE",
-   "alerted": "",
-   "status": "new"
   }
  ],
  "meta": {
   "started": "2026-10-14T06:27:48Z",
-  "last_run": "2026-12-24T19:50:56Z",
+  "last_run": "2026-12-24T20:01:21Z",
   "last_log": [
    "rockstar_site: 0/7",
-   "gnews_en: 99/100",
+   "gnews_en: 100/100",
    "gnews_ru: 98/100",
    "gamesbeat: 1/10",
    "vgc: 0/10",
