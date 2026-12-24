@@ -63450,84 +63450,15 @@
    "level": "PROBABLE",
    "alerted": "",
    "status": "new"
-  },
-  {
-   "id": "369bd228b604",
-   "title": "All GTA 6 Cheats—Best Grand Theft Auto 6 Cheat Codes",
-   "first_seen": "2026-12-17T16:31:10Z",
-   "updated": "2026-12-17T19:21:02Z",
-   "items": [
-    {
-     "id": "369bd228b604",
-     "src": "insider_gaming",
-     "src_name": "Insider Gaming (Tom Henderson)",
-     "outlet": "",
-     "group": "insider",
-     "weight": 65,
-     "alert": true,
-     "title": "All GTA 6 Cheats—Best Grand Theft Auto 6 Cheat Codes",
-     "url": "https://insider-gaming.com/all-gta-6-cheats-best-grand-theft-auto-6-cheat-codes/",
-     "ts": "2026-12-17T16:25:14Z",
-     "summary": "Here's everything you need to know about cheats in Grand Theft Auto 6, including all of their inputs and what they do. The post All GTA 6 Cheats—Best Grand Theft Auto 6 Cheat Codes appeared first on Insider Gaming ."
-    },
-    {
-     "id": "3bcccb1919ad",
-     "src": "gnews_en",
-     "src_name": "Google News EN",
-     "outlet": "Insider Gaming",
-     "group": "media",
-     "weight": 65,
-     "alert": true,
-     "title": "All GTA 6 Cheats—Best Grand Theft Auto 6 Cheat Codes",
-     "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPaXRUaEVOazBDZ2J0ZlJqZkt4ZmtaelE2ZE43RlFmX1ZwYlVoNDNEejB3SUpoR2QyNjNwUEZKWk5JMzB2ZVk4LWR0X3V3dGNSUUtsbTRqV2VfVVBTd1czWWIzX3F3UmFOX0xNa1lQY0J6Z1lYYXlQMlE1dlBIVE5QUVl3SzdCNkU?oc=5",
-     "ts": "2026-12-17T16:25:14Z",
-     "summary": ""
-    }
-   ],
-   "tags": [],
-   "score": 73,
-   "level": "PROBABLE",
-   "alerted": "",
-   "status": "new",
-   "ai_fail": 2,
-   "ai_error": "JSONDecodeError: Expecting ':' delimiter: line 2 column 63 (char 64)"
-  },
-  {
-   "id": "2e9356be5766",
-   "title": "All fun and games? GTA VI sparks warning about what kids are saying online",
-   "first_seen": "2026-12-17T19:21:02Z",
-   "updated": "2026-12-17T19:21:02Z",
-   "items": [
-    {
-     "id": "2e9356be5766",
-     "src": "gnews_en",
-     "src_name": "Google News EN",
-     "outlet": "WZTV",
-     "group": "media",
-     "weight": 50,
-     "alert": true,
-     "title": "All fun and games? GTA VI sparks warning about what kids are saying online",
-     "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPZWh2MXlKOFJtLUJvQ1Nuc1FOYTVqWTB4S1VUTzlnZG1yLXpHb1A4MXM4eVlDT3A3R0wwOUZ0OWoyTTJkRWwtMzBEakh1blBQQkcyTUVTM1hQVkZGVTA0cFJlTGMwU0dzYjBEalphcmVkUUxSYUJYYmJzMWFYcTN5b3ViOXpxUDc0cC1ZM0Z0YjlkYlNFbll2LVZwTHRvRWIxMnFaVkZXMjRmTzM4LW1UcU41LUdydmdmVmc?oc=5",
-     "ts": "2026-12-17T18:40:28Z",
-     "summary": ""
-    }
-   ],
-   "tags": [
-    "Online"
-   ],
-   "score": 65,
-   "level": "PROBABLE",
-   "alerted": "dup",
-   "status": "new"
   }
  ],
  "meta": {
   "started": "2026-10-14T06:27:48Z",
-  "last_run": "2026-12-24T19:20:58Z",
+  "last_run": "2026-12-24T19:31:10Z",
   "last_log": [
-   "rockstar_site: 0/7",
-   "gnews_en: 98/100",
-   "gnews_ru: 99/100",
+   "rockstar_site: 0/6",
+   "⚠️ gnews_en: HTTP Error 429: Too Many Requests",
+   "⚠️ gnews_ru: HTTP Error 429: Too Many Requests",
    "gamesbeat: 1/10",
    "vgc: 0/10",
    "insider_gaming: 2/10",
@@ -63538,7 +63469,7 @@
    "gtaboom: 14/30",
    "⚠️ reddit: HTTP Error 404: Not Found",
    "tg_gtavistar: 3/18",
-   "tg_gta6deluxe: 12/15",
+   "tg_gta6deluxe: 11/15",
    "tg_gta6_m: 0/2",
    "tg_gta6newsdaily: 0/17"
   ],
