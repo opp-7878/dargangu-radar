@@ -1,6 +1,32 @@
 {
  "stories": [
   {
+   "id": "4af817ed1904",
+   "title": "Burn This Shit Down: звезда GTA VI Манни Л. Перес (Люсия) в клипе Трэвиса Скотта",
+   "first_seen": "2026-12-24T13:31:10Z",
+   "updated": "2026-12-24T13:31:10Z",
+   "items": [
+    {
+     "id": "4af817ed1904",
+     "src": "gnews_ru",
+     "src_name": "Google News RU",
+     "outlet": "MarieClaire.kz",
+     "group": "media_ru",
+     "weight": 40,
+     "alert": true,
+     "title": "Burn This Shit Down: звезда GTA VI Манни Л. Перес (Люсия) в клипе Трэвиса Скотта",
+     "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNWEhDb0V3NE4yMlJOdE5rTGNjMDBYTC03cDZxVFlzcXMzek9qejNQVVBjUjVMR3RfQmNicG96WHd1bzFCQ2xRQ1d5V0FodnpKYm9GTHM0dS1KWVE4UGJIc0s4UjlGQ1loc0cxdmV6czB4RWJjbmFpUVZXdlhMa1hraENJNzZGcC1TQ1NLN0dvWDlaSnpJc3VkWlZuSnpjbmFBRmk1VjFqdGlyMElZUEk4?oc=5",
+     "ts": "2026-12-24T13:22:46Z",
+     "summary": ""
+    }
+   ],
+   "tags": [],
+   "score": 40,
+   "level": "PROBABLE",
+   "alerted": "",
+   "status": "new"
+  },
+  {
    "id": "0106a4f02cb0",
    "title": "Take-Two's Latest DMCA Notice Knocks GTA 6 PC Port \"Vodka\" Off GitHub",
    "first_seen": "2026-12-23T14:20:59Z",
@@ -64811,11 +64837,11 @@
  ],
  "meta": {
   "started": "2026-10-14T06:27:48Z",
-  "last_run": "2026-12-24T13:21:01Z",
+  "last_run": "2026-12-24T13:31:10Z",
   "last_log": [
-   "rockstar_site: 0/3",
-   "gnews_en: 98/100",
-   "gnews_ru: 93/100",
+   "rockstar_site: 0/4",
+   "⚠️ gnews_en: HTTP Error 429: Too Many Requests",
+   "gnews_ru: 91/100",
    "gamesbeat: 1/10",
    "vgc: 0/10",
    "insider_gaming: 0/10",
