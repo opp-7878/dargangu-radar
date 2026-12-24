@@ -64597,54 +64597,15 @@
    "level": "PROBABLE",
    "alerted": "",
    "status": "new"
-  },
-  {
-   "id": "46d701a28a04",
-   "title": "GTA 6’s WAiNK App is Now a Real-Life Car-Scanning Game",
-   "first_seen": "2026-12-16T23:30:59Z",
-   "updated": "2026-12-17T06:01:15Z",
-   "items": [
-    {
-     "id": "46d701a28a04",
-     "src": "gnews_en",
-     "src_name": "Google News EN",
-     "outlet": "Man of Many",
-     "group": "media",
-     "weight": 50,
-     "alert": true,
-     "title": "GTA 6’s WAiNK App is Now a Real-Life Car-Scanning Game",
-     "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9qcS1aWGVuVTlLOFNZbWJHM1FuRHEwMU1FMUNaZmdqYUs2c1ZSVFZVWTZhMDZCOEZ6UVNCak9zZi1tRlFoNVNEYmxQUlRDVmg5dFJ3S2VoY3JFaHQ0bWRNeWhzTzlvMFkwSE5Fb0RhRGlnVGZBOGUw?oc=5",
-     "ts": "2026-12-16T23:20:29Z",
-     "summary": ""
-    },
-    {
-     "id": "93f38c8c1341",
-     "src": "gnews_en",
-     "src_name": "Google News EN",
-     "outlet": "autoevolution",
-     "group": "media",
-     "weight": 50,
-     "alert": true,
-     "title": "GTA 6's WAiNK App Is Now Real and You Can Actually Use It on Your Phone",
-     "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxONU5NZmZaRElFVE05U2NwNzBZNjlJcm0taVF2T2g5STdGamZ6MUlmWVBOWGxtTTBfYU9LcjZUNE8xRFh1S2xVUkx4RzV4VkZ6S2N2dVJiSXBnSUxOeWw0TFFta2lHVzRKelhaN2RvZnZJa2tSdk9sbFN6TktscENMMUVyRkNsNnh4SkZndVMzemFzZWZkQy15Y3dtOThfWjZEMnBrcnZ3enlhSmRBYzJWc0doTW1ZQmFZckE?oc=5",
-     "ts": "2026-12-17T05:55:37Z",
-     "summary": ""
-    }
-   ],
-   "tags": [],
-   "score": 58,
-   "level": "PROBABLE",
-   "alerted": "late",
-   "status": "new"
   }
  ],
  "meta": {
   "started": "2026-10-14T06:27:48Z",
-  "last_run": "2026-12-24T05:51:13Z",
+  "last_run": "2026-12-24T06:01:53Z",
   "last_log": [
    "rockstar_site: 0/3",
-   "gnews_en: 96/100",
-   "gnews_ru: 91/100",
+   "⚠️ gnews_en: HTTP Error 429: Too Many Requests",
+   "⚠️ gnews_ru: HTTP Error 429: Too Many Requests",
    "gamesbeat: 1/10",
    "vgc: 1/10",
    "insider_gaming: 0/10",
@@ -64659,7 +64620,7 @@
    "tg_gta6_m: 0/3",
    "tg_gta6newsdaily: 0/17"
   ],
-  "digest": "2026-12-23@21",
+  "digest": "2026-12-24@9",
   "tg_offset": 854319078
  }
 }
