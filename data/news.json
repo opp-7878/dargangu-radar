@@ -63249,80 +63249,15 @@
    "level": "PROBABLE",
    "alerted": "",
    "status": "new"
-  },
-  {
-   "id": "94936bd7779f",
-   "title": "CD Projekt Red попросила не ждать от The Witcher 4 уровня GTA 6",
-   "first_seen": "2026-12-17T17:51:02Z",
-   "updated": "2026-12-17T21:21:00Z",
-   "items": [
-    {
-     "id": "94936bd7779f",
-     "src": "gnews_ru",
-     "src_name": "Google News RU",
-     "outlet": "Techora.ru",
-     "group": "media_ru",
-     "weight": 40,
-     "alert": true,
-     "title": "CD Projekt Red попросила не ждать от The Witcher 4 уровня GTA 6",
-     "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE84SHFqNmJRTDluOWhaTXFheEhJYVNqaDc0NVA5Y05kTUlNS013VzBPa1czTHhpUDRCRXEyU1lGNEoyYjlGOGNYLWNRbUFzQ0dkaEFiNUhMa0ozUWcyWDlsdzJXQUJtWnBzeDYzdlNITk42cmlJTXRn?oc=5",
-     "ts": "2026-12-17T17:44:27Z",
-     "summary": ""
-    },
-    {
-     "id": "bbdd99c72b10",
-     "src": "gnews_ru",
-     "src_name": "Google News RU",
-     "outlet": "ВКонтакте",
-     "group": "media_ru",
-     "weight": 40,
-     "alert": true,
-     "title": "CD Projekt Red попросила не ждать от The Witcher 4 уровня GTA 6",
-     "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1zOWNhV3lfVFd5MWV6TzlDRE1OMzVUQlFSWjZ0a3J5VzVrWlpIX1JHRTZEMENaQUlXeVc4VnRlcFRlcEI0Ynh2S3Y2OA?oc=5",
-     "ts": "2026-12-17T17:55:31Z",
-     "summary": ""
-    }
-   ],
-   "tags": [],
-   "score": 48,
-   "level": "PROBABLE",
-   "alerted": "",
-   "status": "new"
-  },
-  {
-   "id": "aee8bd84a2a3",
-   "title": "DS graduate finds success in Grand Theft Auto VI",
-   "first_seen": "2026-12-17T21:21:00Z",
-   "updated": "2026-12-17T21:21:00Z",
-   "items": [
-    {
-     "id": "aee8bd84a2a3",
-     "src": "gnews_en",
-     "src_name": "Google News EN",
-     "outlet": "Hometown Weekly",
-     "group": "media",
-     "weight": 50,
-     "alert": true,
-     "title": "DS graduate finds success in Grand Theft Auto VI",
-     "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOdGVGdFdoaFllbEtKdmJJX3FKbWJudFR0ZlF1WHkyRDJOVnB6OWQ1ZzE4Ym5tNzhLWUthQ0E0djFESDZZVWtKeWNMWGZEXzM5c08tR19pTmljczBVNjBULXctVXM3RWtTb3JBSS1QVlU5emhBbnpYaEF6eFFYQzdGUjFTRXU5bk00Yy1FZVVSWm93cC05R0E?oc=5",
-     "ts": "2026-12-17T21:13:30Z",
-     "summary": ""
-    }
-   ],
-   "tags": [],
-   "score": 50,
-   "level": "PROBABLE",
-   "alerted": "",
-   "status": "new"
   }
  ],
  "meta": {
   "started": "2026-10-14T06:27:48Z",
-  "last_run": "2026-12-24T21:20:52Z",
+  "last_run": "2026-12-24T21:31:09Z",
   "last_log": [
-   "rockstar_site: 0/5",
-   "gnews_en: 99/100",
-   "gnews_ru: 98/100",
+   "⚠️ rockstar_site: HTTP Error 429: Too Many Requests",
+   "gnews_en: 98/100",
+   "⚠️ gnews_ru: HTTP Error 429: Too Many Requests",
    "gamesbeat: 1/10",
    "vgc: 0/10",
    "insider_gaming: 2/10",
