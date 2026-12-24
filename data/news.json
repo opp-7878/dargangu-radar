@@ -64693,91 +64693,13 @@
    "level": "PROBABLE",
    "alerted": "dup",
    "status": "new"
-  },
-  {
-   "id": "d07f36add99c",
-   "title": "Jason Kelce Can Forget About Getting ‘GTA 6’ for Christmas: ‘You’re Out of Your F*cking Mind’",
-   "first_seen": "2026-12-17T15:51:00Z",
-   "updated": "2026-12-17T15:51:00Z",
-   "items": [
-    {
-     "id": "d07f36add99c",
-     "src": "gnews_en",
-     "src_name": "Google News EN",
-     "outlet": "Complex",
-     "group": "media",
-     "weight": 50,
-     "alert": true,
-     "title": "Jason Kelce Can Forget About Getting ‘GTA 6’ for Christmas: ‘You’re Out of Your F*cking Mind’",
-     "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNVlNFZXRyVUx3RkE3TC1EVkxPa0RaUDhVbzJCaS0xWExTZ013N3Q1OEthOC1ZWC1WcnBjcEFlN3E3S0hJcUVlb0ljWm5pT3pfYmU2UXpqc3NkTnZWSS1DVGtZckNRSV9qd0NkSFcwUVEtWmVEV0VUbkRGYmtjMGhDMUVLZms4WkFiUnV2ZGdOVkM?oc=5",
-     "ts": "2026-12-17T15:44:35Z",
-     "summary": ""
-    }
-   ],
-   "tags": [],
-   "score": 50,
-   "level": "PROBABLE",
-   "alerted": "",
-   "status": "new"
-  },
-  {
-   "id": "3ca17b97efec",
-   "title": "\"We're still alive\": The Witcher 4 lead says GTA 6 proves \"there is still a desire for a really good story\" in single-player games",
-   "first_seen": "2026-12-17T15:51:00Z",
-   "updated": "2026-12-17T15:51:00Z",
-   "items": [
-    {
-     "id": "3ca17b97efec",
-     "src": "gnews_en",
-     "src_name": "Google News EN",
-     "outlet": "GamesRadar+",
-     "group": "media",
-     "weight": 50,
-     "alert": true,
-     "title": "\"We're still alive\": The Witcher 4 lead says GTA 6 proves \"there is still a desire for a really good story\" in single-player games",
-     "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxPNmVqQTRnUUFSTzJ6VVpXS0w2NWc5aUlmMVNLZU5zdnc4eC1xdGZ4MHNTVm0td1I4bV81U3Y2eWFTaHE3eHgxTl9CekZLMUR6N0VtNE1ZRHVya196YndhcGlnN2N6Qm9QemJoSEQtUUNoYnFLM1VQbVJULTlzWWd1VUYwUUVQVkFHZG5RdlRSVjd3ZEVSdkpkZUJfbVFpTlJXYzlKcHFSM0lOOGlIMzMyOWxnZEtFU3VMTzhpVzVwaXhhRGc2c1ZiZS1zTmxIb28xVi0yZEc5QXV1ZTZEZW1pZ3owaV9QdTJfX0Q3YTdDaHdXcWN4VjNKUEF4R0stUQ?oc=5",
-     "ts": "2026-12-17T15:45:59Z",
-     "summary": ""
-    }
-   ],
-   "tags": [],
-   "score": 50,
-   "level": "PROBABLE",
-   "alerted": "",
-   "status": "new"
-  },
-  {
-   "id": "5033f528c2ca",
-   "title": "GTA 6 Story DLC: Will There Be a Single-Player Expansion? Everything We Know So Far",
-   "first_seen": "2026-12-17T15:50:59Z",
-   "updated": "2026-12-17T15:50:59Z",
-   "items": [
-    {
-     "id": "5033f528c2ca",
-     "src": "gnews_en",
-     "src_name": "Google News EN",
-     "outlet": "PlayDayOne",
-     "group": "media",
-     "weight": 50,
-     "alert": true,
-     "title": "GTA 6 Story DLC: Will There Be a Single-Player Expansion? Everything We Know So Far",
-     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5hTi1rbmU1YUFfOXlhcUhOSktrU2Fnc0daUDBhYzhxanlNX0w5WTRPemZkT0NVNUZpaE1aeFl4VDB1VmJ0Q2ZERFlsbHo2UFlSTEVNS1VzS3dyN2c?oc=5",
-     "ts": "2026-12-17T12:52:23Z",
-     "summary": ""
-    }
-   ],
-   "tags": [],
-   "score": 50,
-   "level": "PROBABLE",
-   "alerted": "",
-   "status": "new"
   }
  ],
  "meta": {
   "started": "2026-10-14T06:27:48Z",
-  "last_run": "2026-12-24T15:50:56Z",
+  "last_run": "2026-12-24T16:01:23Z",
   "last_log": [
-   "rockstar_site: 0/6",
+   "⚠️ rockstar_site: HTTP Error 429: Too Many Requests",
    "gnews_en: 99/100",
    "gnews_ru: 97/100",
    "gamesbeat: 1/10",
