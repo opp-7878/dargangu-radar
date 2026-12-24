@@ -1,6 +1,45 @@
 {
  "stories": [
   {
+   "id": "babe7decb845",
+   "title": "Для GTA 6 на ПК делают мультиплеер на 512 игроков",
+   "first_seen": "2026-12-24T12:31:09Z",
+   "updated": "2026-12-24T12:31:09Z",
+   "items": [
+    {
+     "id": "babe7decb845",
+     "src": "gnews_ru",
+     "src_name": "Google News RU",
+     "outlet": "WTFTime.ru",
+     "group": "media_ru",
+     "weight": 40,
+     "alert": true,
+     "title": "Для GTA 6 на ПК делают мультиплеер на 512 игроков",
+     "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPUlZMc3p6UHFNbmJYWFZBZy1VelVUS0RYVzYyazdVeEFoTmJRVnlYckdUbFBLVUNYQTc3a2pWR0tfTlhha2tsUWVVUHFRM1RzemY0V3FhT2VNc0JkUHBRZnRvckVRZk14ZXhQeVhKbnRtOVBwellwSnR2S3FzUndTaUxjV1hULU8xMHJXbUh2NA?oc=5",
+     "ts": "2026-12-24T12:25:37Z",
+     "summary": ""
+    }
+   ],
+   "tags": [
+    "ПК"
+   ],
+   "score": 55,
+   "level": "PROBABLE",
+   "alerted": "yellow",
+   "status": "new",
+   "ai": {
+    "title_ru": "GTA 6 на ПК: мультиплеер на 512 игроков — что известно",
+    "summary": "По данным WTFTime.ru, для ПК-версии GTA 6 готовят мультиплеер на 512 игроков. Официально Rockstar это не подтверждала, ждём деталей.",
+    "idea": "Сравним обещанные 512 игроков с GTA Online и RDO — что это меняет для сессий, стримов и RP. Зрителю важно понять, станет ли онлайн по-настоящему массовым.",
+    "hook": "512 игроков в онлайне GTA 6 на ПК — реально или фейк?",
+    "stars": 4,
+    "scale": 5,
+    "model": "GigaChat-3-Ultra",
+    "at": "2026-12-24T12:31:12Z"
+   },
+   "msg_id": 4022
+  },
+  {
    "id": "3cb9e9d64f8e",
    "title": "Ютубер запустил GTA 6 на тесте на беременность — и в неё действительно можно играть",
    "first_seen": "2026-12-24T09:40:58Z",
@@ -64770,10 +64809,10 @@
  ],
  "meta": {
   "started": "2026-10-14T06:27:48Z",
-  "last_run": "2026-12-24T12:20:55Z",
+  "last_run": "2026-12-24T12:31:13Z",
   "last_log": [
-   "rockstar_site: 0/6",
-   "gnews_en: 97/100",
+   "rockstar_site: 0/5",
+   "gnews_en: 99/100",
    "gnews_ru: 91/100",
    "gamesbeat: 1/10",
    "vgc: 0/10",
