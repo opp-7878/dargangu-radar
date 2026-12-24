@@ -1,6 +1,32 @@
 {
  "stories": [
   {
+   "id": "f5162abaca3b",
+   "title": "Fix GTA 6 Installation Issues on PS5 and Xbox Series X",
+   "first_seen": "2026-12-24T02:14:47Z",
+   "updated": "2026-12-24T02:14:47Z",
+   "items": [
+    {
+     "id": "f5162abaca3b",
+     "src": "gnews_en",
+     "src_name": "Google News EN",
+     "outlet": "destroy all fanboys!",
+     "group": "media",
+     "weight": 50,
+     "alert": true,
+     "title": "Fix GTA 6 Installation Issues on PS5 and Xbox Series X",
+     "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPeDJPYWdPeTdxY21XLVdoQklpUU02UUJLemdpZDkyZHdCQ2YtaTZaaUxFVWdmSmJCdXc3MjFId1RBNk1nWlFpelI4bnhwR01tM2tReFZSMXdWYWhQY1VSRXpHa2tpanY5MHZMdjRyNFh5NFhYTEJKeHZIWjNzWS1Pb0FubEQzZ1ZXTnRPaGNMR1MxOGlWeVQ3QW5hR1A1VDBB?oc=5",
+     "ts": "2026-12-24T02:03:31Z",
+     "summary": ""
+    }
+   ],
+   "tags": [],
+   "score": 50,
+   "level": "PROBABLE",
+   "alerted": "",
+   "status": "new"
+  },
+  {
    "id": "fa02b9466c76",
    "title": "GTA 6 story completion sits at just 11% a month after launch, tracking data shows",
    "first_seen": "2026-12-24T02:01:18Z",
@@ -64923,10 +64949,10 @@
  ],
  "meta": {
   "started": "2026-10-14T06:27:48Z",
-  "last_run": "2026-12-24T02:10:59Z",
+  "last_run": "2026-12-24T02:14:47Z",
   "last_log": [
-   "rockstar_site: 0/3",
-   "gnews_en: 94/100",
+   "rockstar_site: 0/4",
+   "gnews_en: 95/100",
    "gnews_ru: 89/100",
    "gamesbeat: 1/10",
    "vgc: 1/10",
