@@ -1,127 +1,10 @@
 {
  "stories": [
   {
-   "id": "38bcb7547c12",
-   "title": "All GTA 6 Chapters Ranked From Worst To Best",
-   "first_seen": "2026-12-25T20:01:15Z",
-   "updated": "2026-12-25T20:10:53Z",
-   "items": [
-    {
-     "id": "38bcb7547c12",
-     "src": "insider_gaming",
-     "src_name": "Insider Gaming (Tom Henderson)",
-     "outlet": "",
-     "group": "insider",
-     "weight": 65,
-     "alert": true,
-     "title": "All GTA 6 Chapters Ranked From Worst To Best",
-     "url": "https://insider-gaming.com/gta-6-chapters-ranked/",
-     "ts": "2026-12-25T20:00:00Z",
-     "summary": "GTA 6 has five full, meaty chapters of incredible content, but in our ranking, only one can be the best of the best. The post All GTA 6 Chapters Ranked From Worst To Best appeared first on Insider Gaming ."
-    },
-    {
-     "id": "7cd1c1ffccaa",
-     "src": "gnews_en",
-     "src_name": "Google News EN",
-     "outlet": "Insider Gaming",
-     "group": "media",
-     "weight": 65,
-     "alert": true,
-     "title": "All GTA 6 Chapters Ranked From Worst To Best",
-     "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1XcWJBeWdGRm15eFZ3eGtYLUZndlpPVlRoNkFnT0g3X0VETVRrUFdZSkdrLUhsd2FrQ2VpVGVoa0luNzdWRHlwN2t0ekJxT1ZORXpLalpqdmc1NHNfNkE?oc=5",
-     "ts": "2026-12-25T20:00:00Z",
-     "summary": ""
-    }
-   ],
-   "tags": [],
-   "score": 73,
-   "level": "PROBABLE",
-   "alerted": "",
-   "status": "new",
-   "ai_fail": 2,
-   "ai_error": "ValueError: нет полей: title_ru"
-  },
-  {
-   "id": "6596f5c67c79",
-   "title": "Akamai Says It Served Nearly 2 Exabytes of GTA 6 and Blocked Dozens of Attacks",
-   "first_seen": "2026-12-25T20:10:53Z",
-   "updated": "2026-12-25T20:10:53Z",
-   "items": [
-    {
-     "id": "6596f5c67c79",
-     "src": "gtaboom",
-     "src_name": "GTA Boom",
-     "outlet": "",
-     "group": "fansite",
-     "weight": 45,
-     "alert": true,
-     "title": "Akamai Says It Delivered Nearly 2 Exabytes of GTA 6 While Blocking Dozens of DDoS Attacks at Launch",
-     "url": "https://www.gtaboom.com/akamai-says-it-delivered-nearly-2-exabytes-of-gta-6-while-blocking-dozens-of-ddos-attacks-at-launch-f5bc",
-     "ts": "2026-12-25T20:07:22Z",
-     "summary": "Akamai delivered more than 1,990 petabytes of GTA 6 to consoles and blocked dozens of DDoS attacks on Rockstar at launch, the largest at 471 Gbps."
-    },
-    {
-     "id": "e9eeb5d9ba89",
-     "src": "gnews_en",
-     "src_name": "Google News EN",
-     "outlet": "GTA BOOM",
-     "group": "media",
-     "weight": 50,
-     "alert": true,
-     "title": "Akamai Says It Served Nearly 2 Exabytes of GTA 6 and Blocked Dozens of Attacks",
-     "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNZTdsZXc0Y3hqeUwtZm1qTUozNjlpWDZsQzhnSk9iNkJWdWZORGJ5b0pZcDVmOXozNjR0YTlBQTdyZUpfOC1tNEYxcWpLalpQcjl2aXdHbFRCdGRHLXRfUGR2Tm9EVkNqQXNiT3RTLURvTzVqR1ItdlA0SmRWOUFIbDNraFh4eXh1TzhCVDF3Wl9VTjFKVEZqUnlYampCUkZDT0dOWDliMkxTSHMtSFd2SE5oM3ZXXzJfZjFmbFlDVXZFMjdybFhF?oc=5",
-     "ts": "2026-12-25T20:07:23Z",
-     "summary": ""
-    }
-   ],
-   "tags": [],
-   "score": 58,
-   "level": "PROBABLE",
-   "alerted": "yellow",
-   "status": "new",
-   "ai": {
-    "title_ru": "❗️ GTA 6: почти 2 эксабайта данных и защита от DDoS на старте",
-    "summary": "По данным Akamai, на запуске GTA 6 компания доставила почти 2 эксабайта данных на консоли и отразила десятки DDoS-атак на Rockstar. Самая крупная атака достигала 471 Гбит/с.",
-    "idea": "Короткий ролик с инфографикой: шкала «почти 2 эксабайта» и пики DDoS-атак. Зрителю интересно увидеть масштаб нагрузки на запуске и как это отразилось на игре.",
-    "hook": "Почти 2 эксабайта данных за запуск GTA 6 — и DDoS до 471 Гбит/с.",
-    "stars": 4,
-    "scale": 5,
-    "model": "GigaChat-3-Ultra",
-    "at": "2026-12-25T20:11:01Z"
-   },
-   "msg_id": 4057
-  },
-  {
-   "id": "aaa814ba83c0",
-   "title": "Radeon RX 7900 XTX delivered 53.6 FPS in hour-long GTA VI benchmarks at 1440p with ray tracing and FSR 4.1.2",
-   "first_seen": "2026-12-25T20:01:15Z",
-   "updated": "2026-12-25T20:01:15Z",
-   "items": [
-    {
-     "id": "aaa814ba83c0",
-     "src": "gnews_en",
-     "src_name": "Google News EN",
-     "outlet": "GameGPU",
-     "group": "media",
-     "weight": 50,
-     "alert": true,
-     "title": "Radeon RX 7900 XTX delivered 53.6 FPS in hour-long GTA VI benchmarks at 1440p with ray tracing and FSR 4.1.2",
-     "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOcS1IeG9Cb3RBdTNHTmwxeF9Jc0YzQlpWd29TVUVEYXRGN0xzOWFrWHVYQ1FOZEY3SktHa0k4bWt2cWdsa05DS1FkeEJJdHlNeWJEWFJPQUwyNTY0eVZyTFcydVRCTHdxdzc0Sjc3QzNzUUdTZUFoY1ZOcWJla0dHMVcyclhSVDJ4dFpBVENKTXk4OWVuNlBaNmF0M3BvdVpaUEN0UFlxcjVpRHQ2Zlc4UVBqd2lkT2xBWERodVRTMl9yNlNRYWtsNHY1VHJnUQ?oc=5",
-     "ts": "2026-12-25T19:52:40Z",
-     "summary": ""
-    }
-   ],
-   "tags": [],
-   "score": 50,
-   "level": "PROBABLE",
-   "alerted": "",
-   "status": "new"
-  },
-  {
    "id": "5408b3268b66",
    "title": "Vodka, the Leading Unofficial GTA 6 PC Port, Ends Development",
    "first_seen": "2026-12-25T08:20:50Z",
-   "updated": "2026-12-25T19:50:52Z",
+   "updated": "2026-12-25T20:20:53Z",
    "items": [
     {
      "id": "5408b3268b66",
@@ -265,6 +148,19 @@
      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNdUk4cURBVkU2aC01QlMzMmlfYkw5V0lmMnZEd1RCdnJta2tUYWFJNmdCbmY0NDd2VThScjVMejVUYTk5U2Z0cXdfZ0paSThOQnFWbnlUczlDUldnZXZzeXB0cHptU3RuT2ZvTzdoX1VzcVdBS2lZZzl3ZVh5WExUemktZWd2ZE1hMU5xUks5bFZHR2J0N0FYaXlNdHdZVEdBU2xzWHMtQ1h6XzljZDFTeWRJbUZsSUxJQWJXbUluSURzS3fSAcgBQVVfeXFMTjdwQ01VQ0J6S1lyMS1nVmF1MDdTUWVuX0pfWTctN1QzTUVDc3BuMmN5a2Roc1pPU0w1S094cU5FNV9Ba2pfVHNCb1NGNjlCUngzbVg2ZUZscGVMV0c2cHlTTGV1bmd6SEJQcWdwQkU4RTdPRlJSY2pYVXhXbDBKamIxd2VNRTNlOXFUMUxCOWI3SFhpVDBrQWc5RURuVDdRenBNSHlUaGsxaURxQmt0TlltZEtTNUdzM19Mc1cySXNTbEtfUVJHSDM?oc=5",
      "ts": "2026-12-25T06:51:56Z",
      "summary": ""
+    },
+    {
+     "id": "56e373060b1e",
+     "src": "gnews_ru",
+     "src_name": "Google News RU",
+     "outlet": "PlayGround.ru",
+     "group": "media_ru",
+     "weight": 40,
+     "alert": true,
+     "title": "Rockstar готовит официальный аналог FiveM для GTA 6? Take-Two подала заявку на регистрацию товарного знака SixM",
+     "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPVUZTVUpEUWxSVS1MNVdDSjhDMFdnZG5uQmRPZjhnSHk3c2VVX3gzR0ZvUmM4MWZ2VzRTblBiQzJ6MlBSOFk2TGdKZTVTdzRuVUw3QzVuUEVQekxhQXk4RjZNclN6bmduaHFFR2x1aV9USjRGSFFIeXUtNnlsRnVhUHgxRDRYV3l0U2ltQW5xTGNOaU1kMGpEcTZxbVQ3d1NFejk0OWlCbVIwb05oSVU5eDUySEs4YXgzbW90VzRjS3AtbTN2X0RzWHdrME43VG1JcDNFV2ZyTnpQS0Q5N1Q3WTFrNnctMDY5dmtpdDZzdmY?oc=5",
+     "ts": "2026-12-25T16:54:32Z",
+     "summary": ""
     }
    ],
    "tags": [
@@ -275,6 +171,123 @@
    "score": 90,
    "level": "PROBABLE",
    "alerted": "late",
+   "status": "new"
+  },
+  {
+   "id": "38bcb7547c12",
+   "title": "All GTA 6 Chapters Ranked From Worst To Best",
+   "first_seen": "2026-12-25T20:01:15Z",
+   "updated": "2026-12-25T20:10:53Z",
+   "items": [
+    {
+     "id": "38bcb7547c12",
+     "src": "insider_gaming",
+     "src_name": "Insider Gaming (Tom Henderson)",
+     "outlet": "",
+     "group": "insider",
+     "weight": 65,
+     "alert": true,
+     "title": "All GTA 6 Chapters Ranked From Worst To Best",
+     "url": "https://insider-gaming.com/gta-6-chapters-ranked/",
+     "ts": "2026-12-25T20:00:00Z",
+     "summary": "GTA 6 has five full, meaty chapters of incredible content, but in our ranking, only one can be the best of the best. The post All GTA 6 Chapters Ranked From Worst To Best appeared first on Insider Gaming ."
+    },
+    {
+     "id": "7cd1c1ffccaa",
+     "src": "gnews_en",
+     "src_name": "Google News EN",
+     "outlet": "Insider Gaming",
+     "group": "media",
+     "weight": 65,
+     "alert": true,
+     "title": "All GTA 6 Chapters Ranked From Worst To Best",
+     "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1XcWJBeWdGRm15eFZ3eGtYLUZndlpPVlRoNkFnT0g3X0VETVRrUFdZSkdrLUhsd2FrQ2VpVGVoa0luNzdWRHlwN2t0ekJxT1ZORXpLalpqdmc1NHNfNkE?oc=5",
+     "ts": "2026-12-25T20:00:00Z",
+     "summary": ""
+    }
+   ],
+   "tags": [],
+   "score": 73,
+   "level": "PROBABLE",
+   "alerted": "",
+   "status": "new",
+   "ai_fail": 2,
+   "ai_error": "ValueError: нет полей: title_ru"
+  },
+  {
+   "id": "6596f5c67c79",
+   "title": "Akamai Says It Served Nearly 2 Exabytes of GTA 6 and Blocked Dozens of Attacks",
+   "first_seen": "2026-12-25T20:10:53Z",
+   "updated": "2026-12-25T20:10:53Z",
+   "items": [
+    {
+     "id": "6596f5c67c79",
+     "src": "gtaboom",
+     "src_name": "GTA Boom",
+     "outlet": "",
+     "group": "fansite",
+     "weight": 45,
+     "alert": true,
+     "title": "Akamai Says It Delivered Nearly 2 Exabytes of GTA 6 While Blocking Dozens of DDoS Attacks at Launch",
+     "url": "https://www.gtaboom.com/akamai-says-it-delivered-nearly-2-exabytes-of-gta-6-while-blocking-dozens-of-ddos-attacks-at-launch-f5bc",
+     "ts": "2026-12-25T20:07:22Z",
+     "summary": "Akamai delivered more than 1,990 petabytes of GTA 6 to consoles and blocked dozens of DDoS attacks on Rockstar at launch, the largest at 471 Gbps."
+    },
+    {
+     "id": "e9eeb5d9ba89",
+     "src": "gnews_en",
+     "src_name": "Google News EN",
+     "outlet": "GTA BOOM",
+     "group": "media",
+     "weight": 50,
+     "alert": true,
+     "title": "Akamai Says It Served Nearly 2 Exabytes of GTA 6 and Blocked Dozens of Attacks",
+     "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNZTdsZXc0Y3hqeUwtZm1qTUozNjlpWDZsQzhnSk9iNkJWdWZORGJ5b0pZcDVmOXozNjR0YTlBQTdyZUpfOC1tNEYxcWpLalpQcjl2aXdHbFRCdGRHLXRfUGR2Tm9EVkNqQXNiT3RTLURvTzVqR1ItdlA0SmRWOUFIbDNraFh4eXh1TzhCVDF3Wl9VTjFKVEZqUnlYampCUkZDT0dOWDliMkxTSHMtSFd2SE5oM3ZXXzJfZjFmbFlDVXZFMjdybFhF?oc=5",
+     "ts": "2026-12-25T20:07:23Z",
+     "summary": ""
+    }
+   ],
+   "tags": [],
+   "score": 58,
+   "level": "PROBABLE",
+   "alerted": "yellow",
+   "status": "new",
+   "ai": {
+    "title_ru": "❗️ GTA 6: почти 2 эксабайта данных и защита от DDoS на старте",
+    "summary": "По данным Akamai, на запуске GTA 6 компания доставила почти 2 эксабайта данных на консоли и отразила десятки DDoS-атак на Rockstar. Самая крупная атака достигала 471 Гбит/с.",
+    "idea": "Короткий ролик с инфографикой: шкала «почти 2 эксабайта» и пики DDoS-атак. Зрителю интересно увидеть масштаб нагрузки на запуске и как это отразилось на игре.",
+    "hook": "Почти 2 эксабайта данных за запуск GTA 6 — и DDoS до 471 Гбит/с.",
+    "stars": 4,
+    "scale": 5,
+    "model": "GigaChat-3-Ultra",
+    "at": "2026-12-25T20:11:01Z"
+   },
+   "msg_id": 4057
+  },
+  {
+   "id": "aaa814ba83c0",
+   "title": "Radeon RX 7900 XTX delivered 53.6 FPS in hour-long GTA VI benchmarks at 1440p with ray tracing and FSR 4.1.2",
+   "first_seen": "2026-12-25T20:01:15Z",
+   "updated": "2026-12-25T20:01:15Z",
+   "items": [
+    {
+     "id": "aaa814ba83c0",
+     "src": "gnews_en",
+     "src_name": "Google News EN",
+     "outlet": "GameGPU",
+     "group": "media",
+     "weight": 50,
+     "alert": true,
+     "title": "Radeon RX 7900 XTX delivered 53.6 FPS in hour-long GTA VI benchmarks at 1440p with ray tracing and FSR 4.1.2",
+     "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOcS1IeG9Cb3RBdTNHTmwxeF9Jc0YzQlpWd29TVUVEYXRGN0xzOWFrWHVYQ1FOZEY3SktHa0k4bWt2cWdsa05DS1FkeEJJdHlNeWJEWFJPQUwyNTY0eVZyTFcydVRCTHdxdzc0Sjc3QzNzUUdTZUFoY1ZOcWJla0dHMVcyclhSVDJ4dFpBVENKTXk4OWVuNlBaNmF0M3BvdVpaUEN0UFlxcjVpRHQ2Zlc4UVBqd2lkT2xBWERodVRTMl9yNlNRYWtsNHY1VHJnUQ?oc=5",
+     "ts": "2026-12-25T19:52:40Z",
+     "summary": ""
+    }
+   ],
+   "tags": [],
+   "score": 50,
+   "level": "PROBABLE",
+   "alerted": "",
    "status": "new"
   },
   {
@@ -59044,151 +59057,15 @@
    "level": "PROBABLE",
    "alerted": "",
    "status": "new"
-  },
-  {
-   "id": "32c98f2f434d",
-   "title": "Your Spoiler-Free Guide to Uncovering All of GTA 6's Weirdest Mysteries",
-   "first_seen": "2026-12-18T18:40:53Z",
-   "updated": "2026-12-18T20:20:52Z",
-   "items": [
-    {
-     "id": "32c98f2f434d",
-     "src": "gnews_en",
-     "src_name": "Google News EN",
-     "outlet": "Lifehacker",
-     "group": "media",
-     "weight": 50,
-     "alert": true,
-     "title": "Your Spoiler-Free Guide to Uncovering All of GTA 6's Weirdest Mysteries",
-     "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPVmUxUXF0X0JTVlFrWS1LM2FSNW1KeElzeU4wb0VlWmlvWVUtbXBUckkwVV9PSjd3VVo1c0NlN1ppYldSOEtFZC1rSXVlSVltTHVDWUlmZEo4eTdaWk5BUWFONjNrcFdyMTgzRXowSi16S05CcThxc2cwcVNObEVMbTZpLUhuSGd3alh4bEk1ZVJmQQ?oc=5",
-     "ts": "2026-12-18T18:00:28Z",
-     "summary": ""
-    },
-    {
-     "id": "0301feab4d2e",
-     "src": "gnews_en",
-     "src_name": "Google News EN",
-     "outlet": "Lifehacker",
-     "group": "media",
-     "weight": 50,
-     "alert": true,
-     "title": "Your Spoiler-Free Guide to Uncovering All of GTA 6's Weirdest Mysteries",
-     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPbWU0eE9aa3dFSjhpdTE5NDE1QTJGM0dUeTJ4clZLeXZkQjk0Q1R1Y3o1Y1QyQUxPdjBOcGwtTEM0SUdDMjZBbHliRkFwZDhVc1ZqXzdIRzBMSUxzVVUzZDRiOXh6NW5CYkhPd3I0VUdmNWQ3NEtpd0FYeF90RFNOU2RmY3Vwa28zODNfYVRxNXp0VTdFa3NUMnMyNVByLUV1VjIyWkpn?oc=5",
-     "ts": "2026-12-18T18:00:28Z",
-     "summary": ""
-    }
-   ],
-   "tags": [],
-   "score": 50,
-   "level": "PROBABLE",
-   "alerted": "",
-   "status": "new"
-  },
-  {
-   "id": "eea73c4c65b6",
-   "title": "What's the GTA 6 bowling alley safe code?",
-   "first_seen": "2026-12-18T20:20:52Z",
-   "updated": "2026-12-18T20:20:52Z",
-   "items": [
-    {
-     "id": "eea73c4c65b6",
-     "src": "gnews_en",
-     "src_name": "Google News EN",
-     "outlet": "GamesRadar+",
-     "group": "media",
-     "weight": 50,
-     "alert": true,
-     "title": "What's the GTA 6 bowling alley safe code?",
-     "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPbTg2M3BqSDRaR3dPY1RZX1ZKakw5MFc5cTA0OFVzVkllNWE3TGh5dzNUM1hxTmVoaVhUb1FYNUdiZ2lsU3l5VXlLRGhXZmE4QUp1VkhtWDQ3SGhRTWwxTFRmS1pxRXViSnZtWXJLS2lPb1BDNWt3ak11YUNXdG16N1A2Qi1UTk0?oc=5",
-     "ts": "2026-12-18T15:45:59Z",
-     "summary": ""
-    }
-   ],
-   "tags": [],
-   "score": 50,
-   "level": "PROBABLE",
-   "alerted": "",
-   "status": "new"
-  },
-  {
-   "id": "a1fb48d276e6",
-   "title": "How to Farm Respawning Cocaine From the Swamp Car Near Cottonmouth in GTA 6",
-   "first_seen": "2026-12-18T20:20:52Z",
-   "updated": "2026-12-18T20:20:52Z",
-   "items": [
-    {
-     "id": "a1fb48d276e6",
-     "src": "gtaboom",
-     "src_name": "GTA Boom",
-     "outlet": "",
-     "group": "fansite",
-     "weight": 45,
-     "alert": true,
-     "title": "How to Farm Respawning Cocaine From the Swamp Car Near Cottonmouth in GTA 6",
-     "url": "https://www.gtaboom.com/how-to-farm-respawning-cocaine-from-the-swamp-car-near-cottonmouth-in-gta-6-4c22",
-     "ts": "2026-12-18T20:13:03Z",
-     "summary": "Grab three bags of cocaine from a rusty swamp car near Cottonmouth, run east into the trees and back. The bags respawn for $1,200 a run."
-    }
-   ],
-   "tags": [
-    "цена/издания"
-   ],
-   "score": 60,
-   "level": "PROBABLE",
-   "alerted": "",
-   "status": "new",
-   "ai_fail": 1,
-   "ai_error": "ValueError: нет полей: title_ru,summary,idea,hook,stars"
-  },
-  {
-   "id": "0f412187c825",
-   "title": "GTA VI: игра снова отложена... Смотрите новый трейлер!",
-   "first_seen": "2026-12-18T20:01:20Z",
-   "updated": "2026-12-18T20:11:36Z",
-   "items": [
-    {
-     "id": "0f412187c825",
-     "src": "gnews_ru",
-     "src_name": "Google News RU",
-     "outlet": "Sortir à Paris",
-     "group": "media_ru",
-     "weight": 40,
-     "alert": true,
-     "title": "GTA VI: игра снова отложена... Смотрите новый трейлер!",
-     "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPSXMyT1BMcTExQk9YWU0yYzFJY25pa1NySEpIM204RnZMSU80aGNjYy1feHp5cFQ3M0MzTFJFVGdhWTJ5TjRNbTBCUUZGWUx5MGxrR1VieFhFNkx3Q0VKbmM4VWtxNnhEMlZiZy16ZFpFcnpmcWtVSEFVcTFHT2p6cjk3TkZRMUJUWW5KNHlHNUVJLTM0U0MyODZrTUhFbnN0MlhvT3hLZUF6UWxWTWpSeXo5QzZDclZLRmo0VVFWZnRKcndBcWpzOVI5NC1rV3EzMlZCYXZVbnZacUplN0Z6REJubHk?oc=5",
-     "ts": "2026-12-18T13:36:00Z",
-     "summary": ""
-    },
-    {
-     "id": "52722a6d6de2",
-     "src": "gnews_ru",
-     "src_name": "Google News RU",
-     "outlet": "Sortir à Paris",
-     "group": "media_ru",
-     "weight": 40,
-     "alert": true,
-     "title": "GTA VI: игра снова отложена... Смотрите новый трейлер!",
-     "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxPcnlfQ1JHWFhPZnJEeS1acW1HRjNGZ09qa2FrTGNvOTIwUFlPcXk3c3lnQkdNX0k0dTZ4U2tqMjQ3NFFhNmxOdC13eGllb0lWZmhxa2pyMktwdnJTQi1RbUFTMVNLemNOWW40aURvNzR5V0VVMU9XNEJPNVRqYWxRT0ZUSU4yQlpTV215RDlaU3RJaUtKeEFuUXJ2dFY1c1Q2VlY2by1DaEFmOWZjMWFqMXcwQlRoZlBnZ1ZReU5rblRCUmJSUmgyek94cm5SYWJMT0Q2RkZMWjBVaTdUc2M0bXQ5X0hIa2RqcGVuOWlRdmVmYVA2?oc=5",
-     "ts": "2026-12-18T19:53:43Z",
-     "summary": ""
-    }
-   ],
-   "tags": [
-    "трейлер"
-   ],
-   "score": 55,
-   "level": "PROBABLE",
-   "alerted": "late",
-   "status": "new"
   }
  ],
  "meta": {
   "started": "2026-10-14T06:27:48Z",
-  "last_run": "2026-12-25T20:11:01Z",
+  "last_run": "2026-12-25T20:20:53Z",
   "last_log": [
-   "rockstar_site: 0/6",
+   "rockstar_site: 0/7",
    "gnews_en: 97/100",
-   "gnews_ru: 76/100",
+   "gnews_ru: 83/94",
    "gamesbeat: 0/10",
    "vgc: 0/10",
    "insider_gaming: 3/10",
