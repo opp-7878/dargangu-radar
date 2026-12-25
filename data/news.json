@@ -1,6 +1,32 @@
 {
  "stories": [
   {
+   "id": "a8146b38be65",
+   "title": "Typical GTA 6 clip drew nearly 5 times the views of other games’ clips in first 30 days, report finds",
+   "first_seen": "2026-12-25T02:40:52Z",
+   "updated": "2026-12-25T02:40:52Z",
+   "items": [
+    {
+     "id": "a8146b38be65",
+     "src": "gnews_en",
+     "src_name": "Google News EN",
+     "outlet": "Issuewire.com",
+     "group": "media",
+     "weight": 50,
+     "alert": true,
+     "title": "Typical GTA 6 clip drew nearly 5 times the views of other games’ clips in first 30 days, report finds",
+     "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNTXBvY083c01zYlRLb092YUQ1cHJ5UUYyc0JXLXd0UnFRM0UtR055OThvN1ZaTVU1Q0ExMXNhZXMtTng0T0ZwckxKTXpwRzJQTkJzUjdJbTdTUHlKcWFNaUN2bFdPRVN0YWFTbGJyejBVbHNFMG15UnFXNEdDSDltc0hhYVo1LUZILVpkclRwdG5mMXVVZjM3OXBrQWNDZ0FRbDNfN3JLT2V5QlRQVTJwcmtROWFudmZ1T1lQX0dRQS1SS0pQbk9McS1XeEVOZkFrckJ6eDJFUnVQZw?oc=5",
+     "ts": "2026-12-25T01:18:26Z",
+     "summary": ""
+    }
+   ],
+   "tags": [],
+   "score": 50,
+   "level": "PROBABLE",
+   "alerted": "",
+   "status": "new"
+  },
+  {
    "id": "31ddc35735d5",
    "title": "Unofficial GTA VI Windows Project VODKA Shuts Down After Take-Two GitHub Takedown",
    "first_seen": "2026-12-24T17:31:32Z",
@@ -62866,41 +62892,15 @@
     "at": "2026-12-18T03:10:53Z"
    },
    "msg_id": 3740
-  },
-  {
-   "id": "718323d4d5bf",
-   "title": "When did GTA VI come out?",
-   "first_seen": "2026-12-18T02:40:50Z",
-   "updated": "2026-12-18T02:40:50Z",
-   "items": [
-    {
-     "id": "718323d4d5bf",
-     "src": "gnews_en",
-     "src_name": "Google News EN",
-     "outlet": "The Mary Sue",
-     "group": "media",
-     "weight": 50,
-     "alert": true,
-     "title": "When did GTA VI come out?",
-     "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxPeUtDcUd5ZkJrZlUxT1V0RXJRaFJMTXpuM1BENkVCVXhZajBRYmRCbmNFNngySHhsX2JQR3MzU29aS3NNS2kyRl9SNldYTElnclRtdFFwUmtqZHBqbGdVcDBNbFRuSzZEMFlsend5aTZkd2RHbWd6NlNQNkZsdjVjM0tMYmZhdGpick5CTk0yZWpueEJRMnd3WVJXMWZtZ2VGWU5ha0NKTWZSR0pEZW1WTUd4N01rUkxoR0dINm9fNzc0OVVpSHZSSkxpajFhRm9aSnN1OW00cHltYVZvc214UW5mWkdFaXpqc3h2bkcwRGpuemN2MzdWWWxWTEE?oc=5",
-     "ts": "2026-12-18T02:15:00Z",
-     "summary": ""
-    }
-   ],
-   "tags": [],
-   "score": 50,
-   "level": "PROBABLE",
-   "alerted": "",
-   "status": "new"
   }
  ],
  "meta": {
   "started": "2026-10-14T06:27:48Z",
-  "last_run": "2026-12-25T02:31:11Z",
+  "last_run": "2026-12-25T02:40:52Z",
   "last_log": [
-   "rockstar_site: 0/7",
-   "gnews_en: 99/100",
-   "gnews_ru: 98/100",
+   "rockstar_site: 0/5",
+   "gnews_en: 98/100",
+   "gnews_ru: 95/100",
    "gamesbeat: 1/10",
    "vgc: 0/10",
    "insider_gaming: 2/10",
@@ -62908,7 +62908,7 @@
    "eurogamer: 0/100",
    "dexerto_gta: 5/50",
    "rockstarintel: 4/10",
-   "gtaboom: 13/30",
+   "gtaboom: 12/30",
    "⚠️ reddit: HTTP Error 404: Not Found",
    "tg_gtavistar: 3/18",
    "tg_gta6deluxe: 11/15",
