@@ -1,6 +1,32 @@
 {
  "stories": [
   {
+   "id": "72e064d87dd3",
+   "title": "Travis Scott Burn This Shit Down Video Stars GTA VI's Lucia",
+   "first_seen": "2026-12-25T06:40:51Z",
+   "updated": "2026-12-25T06:40:51Z",
+   "items": [
+    {
+     "id": "72e064d87dd3",
+     "src": "gnews_en",
+     "src_name": "Google News EN",
+     "outlet": "Kazi Magazine",
+     "group": "media",
+     "weight": 50,
+     "alert": true,
+     "title": "Travis Scott Burn This Shit Down Video Stars GTA VI's Lucia",
+     "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPTDM3bzZ1MDRzM1J3MzJzcTluaXRYVGNmYnRmRXdqZDJCdnRxdS1SQ1RRbkc2dHNycUpJYzd0NUlnMWVMbGZiT1o4WENEWi05R1FoQmZua1BpcE05eUhoNkN3eElFazIyNV8yb0FXZWptQ2tYWW1BNXZsQnEyR09TYjVUam9ySDVMZkE?oc=5",
+     "ts": "2026-12-25T04:51:42Z",
+     "summary": ""
+    }
+   ],
+   "tags": [],
+   "score": 50,
+   "level": "PROBABLE",
+   "alerted": "",
+   "status": "new"
+  },
+  {
    "id": "150cc72eb30f",
    "title": "GTA VI on Xbox Series X: rAge Nation Demo Feels Smooth Despite Reported 30 FPS Cap",
    "first_seen": "2026-12-25T06:31:10Z",
@@ -63019,11 +63045,11 @@
  ],
  "meta": {
   "started": "2026-10-14T06:27:48Z",
-  "last_run": "2026-12-25T06:31:10Z",
+  "last_run": "2026-12-25T06:40:51Z",
   "last_log": [
-   "⚠️ rockstar_site: HTTP Error 429: Too Many Requests",
+   "rockstar_site: 0/7",
    "gnews_en: 96/100",
-   "gnews_ru: 92/100",
+   "gnews_ru: 91/100",
    "gamesbeat: 1/10",
    "vgc: 0/10",
    "insider_gaming: 2/10",
