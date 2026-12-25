@@ -1,6 +1,60 @@
 {
  "stories": [
   {
+   "id": "aaa814ba83c0",
+   "title": "Radeon RX 7900 XTX delivered 53.6 FPS in hour-long GTA VI benchmarks at 1440p with ray tracing and FSR 4.1.2",
+   "first_seen": "2026-12-25T20:01:15Z",
+   "updated": "2026-12-25T20:01:15Z",
+   "items": [
+    {
+     "id": "aaa814ba83c0",
+     "src": "gnews_en",
+     "src_name": "Google News EN",
+     "outlet": "GameGPU",
+     "group": "media",
+     "weight": 50,
+     "alert": true,
+     "title": "Radeon RX 7900 XTX delivered 53.6 FPS in hour-long GTA VI benchmarks at 1440p with ray tracing and FSR 4.1.2",
+     "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOcS1IeG9Cb3RBdTNHTmwxeF9Jc0YzQlpWd29TVUVEYXRGN0xzOWFrWHVYQ1FOZEY3SktHa0k4bWt2cWdsa05DS1FkeEJJdHlNeWJEWFJPQUwyNTY0eVZyTFcydVRCTHdxdzc0Sjc3QzNzUUdTZUFoY1ZOcWJla0dHMVcyclhSVDJ4dFpBVENKTXk4OWVuNlBaNmF0M3BvdVpaUEN0UFlxcjVpRHQ2Zlc4UVBqd2lkT2xBWERodVRTMl9yNlNRYWtsNHY1VHJnUQ?oc=5",
+     "ts": "2026-12-25T19:52:40Z",
+     "summary": ""
+    }
+   ],
+   "tags": [],
+   "score": 50,
+   "level": "PROBABLE",
+   "alerted": "",
+   "status": "new"
+  },
+  {
+   "id": "38bcb7547c12",
+   "title": "All GTA 6 Chapters Ranked From Worst To Best",
+   "first_seen": "2026-12-25T20:01:15Z",
+   "updated": "2026-12-25T20:01:15Z",
+   "items": [
+    {
+     "id": "38bcb7547c12",
+     "src": "insider_gaming",
+     "src_name": "Insider Gaming (Tom Henderson)",
+     "outlet": "",
+     "group": "insider",
+     "weight": 65,
+     "alert": true,
+     "title": "All GTA 6 Chapters Ranked From Worst To Best",
+     "url": "https://insider-gaming.com/gta-6-chapters-ranked/",
+     "ts": "2026-12-25T20:00:00Z",
+     "summary": "GTA 6 has five full, meaty chapters of incredible content, but in our ranking, only one can be the best of the best. The post All GTA 6 Chapters Ranked From Worst To Best appeared first on Insider Gaming ."
+    }
+   ],
+   "tags": [],
+   "score": 65,
+   "level": "PROBABLE",
+   "alerted": "",
+   "status": "new",
+   "ai_fail": 1,
+   "ai_error": "ValueError: нет полей: title_ru"
+  },
+  {
    "id": "5408b3268b66",
    "title": "Vodka, the Leading Unofficial GTA 6 PC Port, Ends Development",
    "first_seen": "2026-12-25T08:20:50Z",
@@ -59291,14 +59345,14 @@
  ],
  "meta": {
   "started": "2026-10-14T06:27:48Z",
-  "last_run": "2026-12-25T19:50:52Z",
+  "last_run": "2026-12-25T20:01:18Z",
   "last_log": [
-   "rockstar_site: 0/6",
+   "rockstar_site: 0/7",
    "gnews_en: 97/100",
-   "gnews_ru: 74/100",
+   "⚠️ gnews_ru: HTTP Error 429: Too Many Requests",
    "gamesbeat: 0/10",
    "vgc: 0/10",
-   "insider_gaming: 2/10",
+   "insider_gaming: 3/10",
    "ign: 0/20",
    "eurogamer: 0/100",
    "dexerto_gta: 2/50",
