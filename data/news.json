@@ -1,6 +1,71 @@
 {
  "stories": [
   {
+   "id": "b1444d44e355",
+   "title": "Мэнни Л. Перес возвращается в роли Люсии в новом клипе с GTA 6 вместе с Трэвисом Скоттом",
+   "first_seen": "2026-12-25T12:50:54Z",
+   "updated": "2026-12-25T12:50:54Z",
+   "items": [
+    {
+     "id": "b1444d44e355",
+     "src": "gnews_ru",
+     "src_name": "Google News RU",
+     "outlet": "EGW.News",
+     "group": "media_ru",
+     "weight": 40,
+     "alert": true,
+     "title": "Мэнни Л. Перес возвращается в роли Люсии в новом клипе с GTA 6 вместе с Трэвисом Скоттом",
+     "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPV1hQMjgyRjEyMGM4RUt4MmFIMnhsUjRURk9NSXY1ZElCOFpWdEVQQk56SHdPaENYdFBxV3JZQy1BUklxUjdIQ3ZJTHRhYklqN2RYSXBTWDNZbmFPOVhaUlhMRDZHbDk3SlFnbzVNZ19FOXQtMnBNbUhQU0JfdVAwSEZLUkp0anVmSWo4c0lvRjFLMGFrd3NDSg?oc=5",
+     "ts": "2026-12-25T12:40:46Z",
+     "summary": ""
+    }
+   ],
+   "tags": [],
+   "score": 40,
+   "level": "PROBABLE",
+   "alerted": "",
+   "status": "new"
+  },
+  {
+   "id": "658834992cc4",
+   "title": "😳 ах#еть: Чел переносит в GTA VI весь Лос-Сантос из пятой части Он уже смог заменить Леониду на нужный город, но с траффиком и текстурами есть не мало проблем Д",
+   "first_seen": "2026-12-25T12:50:54Z",
+   "updated": "2026-12-25T12:50:54Z",
+   "items": [
+    {
+     "id": "658834992cc4",
+     "src": "tg_gta6deluxe",
+     "src_name": "TG @gta6deluxe",
+     "outlet": "",
+     "group": "telegram_ru",
+     "weight": 55,
+     "alert": true,
+     "title": "😳 ах#еть: Чел переносит в GTA VI весь Лос-Сантос из пятой части Он уже смог заменить Леониду на нужный город, но с траффиком и текстурами есть не мало проблем Д",
+     "url": "https://t.me/gta6deluxe/2851",
+     "ts": "2026-12-25T12:43:28Z",
+     "summary": "😳 ах#еть: Чел переносит в GTA VI весь Лос-Сантос из пятой части Он уже смог заменить Леониду на нужный город, но с траффиком и текстурами есть не мало проблем Дальше он хочет сделать Лос-Сантос полностью играбельной локацией 😀 Подписаться | Наш чат 😀"
+    }
+   ],
+   "tags": [
+    "дата/перенос"
+   ],
+   "score": 70,
+   "level": "PROBABLE",
+   "alerted": "yellow",
+   "status": "new",
+   "ai": {
+    "title_ru": "Фанат переносит Лос-Сантос из GTA 5 в GTA 6 — первые результаты",
+    "summary": "Игрок переносит Лос-Сантос из GTA 5 в GTA 6 и уже заменил Леониду на нужный город. По словам автора, с трафиком и текстурами пока много проблем, но он планирует сделать локацию полностью играбельной. Об этом сообщил канал TG @gta6deluxe.",
+    "idea": "Покажем сравнение локаций и проблемные места: трафик, текстуры, границы. Зрителю интересно увидеть, насколько уже играбельно и что ломается.",
+    "hook": "Лос-Сантос из GTA 5 прямо в GTA 6 — фанат уже заменил город.",
+    "stars": 3,
+    "scale": 5,
+    "model": "GigaChat-3-Ultra",
+    "at": "2026-12-25T12:50:56Z"
+   },
+   "msg_id": 4045
+  },
+  {
    "id": "31ddc35735d5",
    "title": "Unofficial GTA VI Windows Project VODKA Shuts Down After Take-Two GitHub Takedown",
    "first_seen": "2026-12-24T17:31:32Z",
@@ -61502,67 +61567,15 @@
    "status": "new",
    "ai_fail": 1,
    "ai_error": "ValueError: нет полей: title_ru,summary,idea,hook,stars"
-  },
-  {
-   "id": "f9a2c025ff3a",
-   "title": "We Tested the New GTA 6 Ladder Money Glitch That Multiplies Cash in Seconds",
-   "first_seen": "2026-12-18T12:50:55Z",
-   "updated": "2026-12-18T12:50:55Z",
-   "items": [
-    {
-     "id": "f9a2c025ff3a",
-     "src": "gnews_en",
-     "src_name": "Google News EN",
-     "outlet": "Beebom",
-     "group": "media",
-     "weight": 50,
-     "alert": true,
-     "title": "We Tested the New GTA 6 Ladder Money Glitch That Multiplies Cash in Seconds",
-     "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1iWHdLVnFVa2wwSHg3bFJ5UjdIc050M3hiZzBtYWtHNEhUMGRsSFB1dnFRUC1SdFFPbzJkYm5KazJHakJrMFhhWVR2Qk9iYnlSNTNxLVVJQUdwZ3lCV2xQN3lyUl94UdIBa0FVX3lxTE1QejBSYzRSMHhxMXhiZmlKcHJ2SlZ6MG41eDJHRGVsQVRhOGVlREI0ejlra0dJX1h3NkhxZlJvbEJLNVo0LU1pSlpDMVlEdkNmUjdvZ0l5YVNVSmFrMzVtYm02OUN5UG02MkZV?oc=5",
-     "ts": "2026-12-18T12:27:39Z",
-     "summary": ""
-    }
-   ],
-   "tags": [],
-   "score": 50,
-   "level": "PROBABLE",
-   "alerted": "",
-   "status": "new"
-  },
-  {
-   "id": "b24a18a85bda",
-   "title": "Месяц с релиза GTA 6: что произошло и как игра Rockstar изменила индустрию",
-   "first_seen": "2026-12-18T12:50:55Z",
-   "updated": "2026-12-18T12:50:55Z",
-   "items": [
-    {
-     "id": "b24a18a85bda",
-     "src": "gnews_ru",
-     "src_name": "Google News RU",
-     "outlet": "CyberMeta",
-     "group": "media_ru",
-     "weight": 40,
-     "alert": true,
-     "title": "Месяц с релиза GTA 6: что произошло и как игра Rockstar изменила индустрию",
-     "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE0yakJrbnR5eXFtR1JQV2dPdnJ6OEM0RFVfQllDYnBsRUxRV0NZaWZ6T0k1TmpkLXhHdFQ1aXlGQ3NzeW9FNUE5SXFNc3hyQmVwaTJrNTM2LVFhTDFyb29NckR6WU9jd3VxUzNzdHZMQkRHR0QyVE5hdmpIOA?oc=5",
-     "ts": "2026-12-18T12:46:52Z",
-     "summary": ""
-    }
-   ],
-   "tags": [],
-   "score": 40,
-   "level": "PROBABLE",
-   "alerted": "",
-   "status": "new"
   }
  ],
  "meta": {
   "started": "2026-10-14T06:27:48Z",
-  "last_run": "2026-12-25T12:40:55Z",
+  "last_run": "2026-12-25T12:50:57Z",
   "last_log": [
    "rockstar_site: 0/6",
    "gnews_en: 96/100",
-   "gnews_ru: 79/100",
+   "gnews_ru: 77/100",
    "gamesbeat: 1/10",
    "vgc: 0/10",
    "insider_gaming: 3/10",
@@ -61573,7 +61586,7 @@
    "gtaboom: 11/30",
    "⚠️ reddit: HTTP Error 404: Not Found",
    "tg_gtavistar: 5/18",
-   "tg_gta6deluxe: 12/17",
+   "tg_gta6deluxe: 13/17",
    "tg_gta6_m: 1/2",
    "tg_gta6newsdaily: 0/17"
   ],
