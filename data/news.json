@@ -1,6 +1,58 @@
 {
  "stories": [
   {
+   "id": "150cc72eb30f",
+   "title": "GTA VI on Xbox Series X: rAge Nation Demo Feels Smooth Despite Reported 30 FPS Cap",
+   "first_seen": "2026-12-25T06:31:10Z",
+   "updated": "2026-12-25T06:31:10Z",
+   "items": [
+    {
+     "id": "150cc72eb30f",
+     "src": "gnews_en",
+     "src_name": "Google News EN",
+     "outlet": "Windows Forum",
+     "group": "media",
+     "weight": 50,
+     "alert": true,
+     "title": "GTA VI on Xbox Series X: rAge Nation Demo Feels Smooth Despite Reported 30 FPS Cap",
+     "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQTG95dllYbXRySmpYZkpkMGtXSkdMODB1c052UmdtWEljTjduaHYtTkxUMFMtOWRId2ZSQi02d3dmWXBqb0FFUTItVnZkMkVJb0tZV0lfaVhnQ0FaLUlDaUpxRE1sT3J5RGRVNnlYS0pybWh2d0NTMEJuX0RzUjJxNXZvcFFpWEJhT0xMZk1ocXRFVm9OUHU3OFNZTlBtemNwc0k0YWpvOUE2RWdHSFIwbmRTZkZDWjJ2SmlpdkViTm11dm8?oc=5",
+     "ts": "2026-12-25T04:37:41Z",
+     "summary": ""
+    }
+   ],
+   "tags": [],
+   "score": 50,
+   "level": "PROBABLE",
+   "alerted": "",
+   "status": "new"
+  },
+  {
+   "id": "05c2b1cdd2ed",
+   "title": "200 часов и \"нечего делать\" – почему игроки начали ругать одиночные игры за то, что они заканчиваются и причем тут GTA 6",
+   "first_seen": "2026-12-25T06:31:10Z",
+   "updated": "2026-12-25T06:31:10Z",
+   "items": [
+    {
+     "id": "05c2b1cdd2ed",
+     "src": "gnews_ru",
+     "src_name": "Google News RU",
+     "outlet": "Shazoo",
+     "group": "media_ru",
+     "weight": 50,
+     "alert": true,
+     "title": "200 часов и \"нечего делать\" – почему игроки начали ругать одиночные игры за то, что они заканчиваются и причем тут GTA 6",
+     "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQMk0yaERQM1doVm43Z28wWW8waW1ZYXR0cWhnX1ZGa2xLRTZKNERFZGhPR2s1M1FyNHdFa21wWXJUcTR1UldEYlRIY05jakZXR2RrUEJtb29VSE5haUJ5aXJRVWFBZ0dXWFo1SEZiVjBTM0w3dWItU1VSdWZoaGltS0VnWTJxTC16bmNNc0hRN05IaGFHeHIxa1VoR2d3d0RtN2JId0JmdlBJVTNoeE9ZU0g5MF91NkFoRzR3VWpXcTNvdnFOTmFBWFV5NEt6U0w4UWtqalE0bTFaaDFHZnhBQmRSazFNQQ?oc=5",
+     "ts": "2026-12-25T06:20:00Z",
+     "summary": ""
+    }
+   ],
+   "tags": [],
+   "score": 50,
+   "level": "PROBABLE",
+   "alerted": "",
+   "status": "new"
+  },
+  {
    "id": "b16c2d2c9153",
    "title": "Rockstar приобрела студию Ruffian Games, авторов Crackdown 2",
    "first_seen": "2026-12-25T06:10:51Z",
@@ -62963,41 +63015,15 @@
    "level": "PROBABLE",
    "alerted": "",
    "status": "new"
-  },
-  {
-   "id": "e9485e3dd909",
-   "title": "В США потратили на игры рекордные 7,13 млрд евро из-за GTA 6 и Zelda",
-   "first_seen": "2026-12-18T06:31:04Z",
-   "updated": "2026-12-18T06:31:04Z",
-   "items": [
-    {
-     "id": "e9485e3dd909",
-     "src": "gnews_ru",
-     "src_name": "Google News RU",
-     "outlet": "Caliber.Az",
-     "group": "media_ru",
-     "weight": 40,
-     "alert": true,
-     "title": "В США потратили на игры рекордные 7,13 млрд евро из-за GTA 6 и Zelda",
-     "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPV1BPRENMaUppRkNFdm9vNWgxUEJ0RE01SFhYTjF0QmxUcVB0NWJlVUpqdTcwSHlHTk04U2RGOEpuQTNkYm1jUWtENlJBUm85Z3RXcFFOb3VZR1RNd1BrcmVwNE9zckd1TExmUkxlNDB4aXpvelJlbFFFalF3enpPS2RRcTN2V004dEI2U2RyeGtjV2hjY3lvUA?oc=5",
-     "ts": "2026-12-18T02:34:08Z",
-     "summary": ""
-    }
-   ],
-   "tags": [],
-   "score": 40,
-   "level": "PROBABLE",
-   "alerted": "",
-   "status": "new"
   }
  ],
  "meta": {
   "started": "2026-10-14T06:27:48Z",
-  "last_run": "2026-12-25T06:20:55Z",
+  "last_run": "2026-12-25T06:31:10Z",
   "last_log": [
-   "rockstar_site: 0/7",
+   "⚠️ rockstar_site: HTTP Error 429: Too Many Requests",
    "gnews_en: 96/100",
-   "gnews_ru: 91/100",
+   "gnews_ru: 92/100",
    "gamesbeat: 1/10",
    "vgc: 0/10",
    "insider_gaming: 2/10",
