@@ -1,6 +1,45 @@
 {
  "stories": [
   {
+   "id": "c57d052abf36",
+   "title": "Microsoft Gives 82 Year Old Jacqueline an Xbox With GTA 6 Already Installed",
+   "first_seen": "2026-12-25T08:10:53Z",
+   "updated": "2026-12-25T13:50:52Z",
+   "items": [
+    {
+     "id": "c57d052abf36",
+     "src": "gnews_en",
+     "src_name": "Google News EN",
+     "outlet": "GTA BOOM",
+     "group": "media",
+     "weight": 50,
+     "alert": true,
+     "title": "Microsoft Gives 82 Year Old Jacqueline an Xbox With GTA 6 Already Installed",
+     "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPb2puQkpDSXl5cm5UY21Pb1k4a2Nmak9XUVpyV21nLUlQQlFXZHBqQjAyaFdoZTBjWk8teS1mUmhGdVZxdzVCaFFjcHMydEFUbkM3UjFnR05UUzF1SzlpWG5neWE3a2x3ZnU5WGVVTmtzTEtZbEJWZHBOZ0Zpa2gwME9fSTJFSmlOQ0NoOTc2YUs2bnhBd3RaU0Q5SXVyNThHZ1hJYTVvT3FEOUo0eEtPNnlTRQ?oc=5",
+     "ts": "2026-12-25T07:58:56Z",
+     "summary": ""
+    },
+    {
+     "id": "8a813ec53b81",
+     "src": "gnews_en",
+     "src_name": "Google News EN",
+     "outlet": "destroy all fanboys!",
+     "group": "media",
+     "weight": 50,
+     "alert": true,
+     "title": "Jacqueline, 82, Gets an Xbox and GTA VI from Microsoft",
+     "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOTnExb0QtckVQRmRlWTFCa2lRMnhLZV9uYjJFSkZwa0pzTTEyVXFTWlpHMmVYTGV5X1ByRWZrRUtoVThPdEc4cE1ZNFRQTm5GSzBPVzRMT3FDczRiWXhRX2ZncFVpYmVwZE9WN2tOekgtLVg5Q19nY21MRzNMMURhQVhPd083c3F3VVpkWg?oc=5",
+     "ts": "2026-12-25T13:42:37Z",
+     "summary": ""
+    }
+   ],
+   "tags": [],
+   "score": 58,
+   "level": "PROBABLE",
+   "alerted": "late",
+   "status": "new"
+  },
+  {
    "id": "9e20fedaac9d",
    "title": "Для GTA VI вышел полноценный мультиплеер — энтузиасты дропнули бету SixM Это мультиплеер для ПК-порта GTA VI, сервера которого поддерживают до 512 человек и име",
    "first_seen": "2026-12-24T14:40:57Z",
@@ -2199,32 +2238,6 @@
      "title": "Want time off for 'GTA 6'? Here are tips on how to ask your boss.",
      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1ubkpWQ25HRFgxOTZTdFRhSnlXTFNQWnhHMk1ManhGNlkxdmxTVlczaEZYVHozM2o5N0F1bmN6MW9yc3dhWnhwejltcDl1dnFXQ2FsYW1FWGhiam5EUGNybGJxVm5ZalNxUmc?oc=5",
      "ts": "2026-12-25T06:33:12Z",
-     "summary": ""
-    }
-   ],
-   "tags": [],
-   "score": 50,
-   "level": "PROBABLE",
-   "alerted": "",
-   "status": "new"
-  },
-  {
-   "id": "c57d052abf36",
-   "title": "Microsoft Gives 82 Year Old Jacqueline an Xbox With GTA 6 Already Installed",
-   "first_seen": "2026-12-25T08:10:53Z",
-   "updated": "2026-12-25T08:10:53Z",
-   "items": [
-    {
-     "id": "c57d052abf36",
-     "src": "gnews_en",
-     "src_name": "Google News EN",
-     "outlet": "GTA BOOM",
-     "group": "media",
-     "weight": 50,
-     "alert": true,
-     "title": "Microsoft Gives 82 Year Old Jacqueline an Xbox With GTA 6 Already Installed",
-     "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPb2puQkpDSXl5cm5UY21Pb1k4a2Nmak9XUVpyV21nLUlQQlFXZHBqQjAyaFdoZTBjWk8teS1mUmhGdVZxdzVCaFFjcHMydEFUbkM3UjFnR05UUzF1SzlpWG5neWE3a2x3ZnU5WGVVTmtzTEtZbEJWZHBOZ0Zpa2gwME9fSTJFSmlOQ0NoOTc2YUs2bnhBd3RaU0Q5SXVyNThHZ1hJYTVvT3FEOUo0eEtPNnlTRQ?oc=5",
-     "ts": "2026-12-25T07:58:56Z",
      "summary": ""
     }
    ],
@@ -61065,11 +61078,11 @@
  ],
  "meta": {
   "started": "2026-10-14T06:27:48Z",
-  "last_run": "2026-12-25T13:40:57Z",
+  "last_run": "2026-12-25T13:50:52Z",
   "last_log": [
-   "rockstar_site: 0/7",
-   "gnews_en: 96/100",
-   "gnews_ru: 78/100",
+   "rockstar_site: 0/6",
+   "gnews_en: 95/100",
+   "gnews_ru: 75/100",
    "gamesbeat: 0/10",
    "vgc: 0/10",
    "insider_gaming: 3/10",
