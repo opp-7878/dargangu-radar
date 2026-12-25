@@ -1,6 +1,32 @@
 {
  "stories": [
   {
+   "id": "b072f7613cb6",
+   "title": "Дасити Коин в GTA 6: можно ли продать его за внутриигровые деньги?",
+   "first_seen": "2026-12-25T01:51:13Z",
+   "updated": "2026-12-25T01:51:13Z",
+   "items": [
+    {
+     "id": "b072f7613cb6",
+     "src": "gnews_ru",
+     "src_name": "Google News RU",
+     "outlet": "WEEX",
+     "group": "media_ru",
+     "weight": 40,
+     "alert": true,
+     "title": "Дасити Коин в GTA 6: можно ли продать его за внутриигровые деньги?",
+     "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNRksyOXZnZUktaGRmX2F6VE5oQXRfZ1BkR3pVN0F2eVI1Q3VVUU8teW9hZUhTaG9udmR1dXBsSVRBYjlXYmh3UVNMemE0UFA2ZDM1cmVrWDdheWdXYVNOamp5dk1LTjdzY0tnMnZlTldVWGFxeHpxSHlWdGVadEtRbDcxSmNaVG96SGJmQVVJQTVGOUtwTlpzZWl6b3V4ckF0ZW9fWVljeXcybGFxM0l5SkdfRUM?oc=5",
+     "ts": "2026-12-24T23:09:17Z",
+     "summary": ""
+    }
+   ],
+   "tags": [],
+   "score": 40,
+   "level": "PROBABLE",
+   "alerted": "",
+   "status": "new"
+  },
+  {
    "id": "b04e88a8a1ca",
    "title": "Хакер, ответственный за слив данных GTA 6, взломал серверы с помощью TV-приставки",
    "first_seen": "2026-12-25T01:31:44Z",
@@ -62831,11 +62857,11 @@
  ],
  "meta": {
   "started": "2026-10-14T06:27:48Z",
-  "last_run": "2026-12-25T01:40:49Z",
+  "last_run": "2026-12-25T01:51:13Z",
   "last_log": [
-   "rockstar_site: 0/7",
-   "gnews_en: 99/100",
-   "gnews_ru: 97/100",
+   "rockstar_site: 0/5",
+   "⚠️ gnews_en: HTTP Error 429: Too Many Requests",
+   "gnews_ru: 95/100",
    "gamesbeat: 1/10",
    "vgc: 0/10",
    "insider_gaming: 2/10",
