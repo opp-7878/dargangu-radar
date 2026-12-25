@@ -1,6 +1,58 @@
 {
  "stories": [
   {
+   "id": "4a9cc4c2d9df",
+   "title": "'GTA VI' hits take French duo Justice to summit of world electro",
+   "first_seen": "2026-12-25T03:20:51Z",
+   "updated": "2026-12-25T03:20:51Z",
+   "items": [
+    {
+     "id": "4a9cc4c2d9df",
+     "src": "gnews_en",
+     "src_name": "Google News EN",
+     "outlet": "Le Monde.fr",
+     "group": "media",
+     "weight": 50,
+     "alert": true,
+     "title": "'GTA VI' hits take French duo Justice to summit of world electro",
+     "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQRWkzLTZ2SFpVRi1CSDdILU16WjJQX2FBQV9WTVV1ZnREcmNSNmNfOEo5ckN4VDA3N3MwVmRZa2pBX2xJRkdzZzlnX3VYMmtXb3h4OUMxdmVuVDBOM2FrVlU2amJXcUVHR2JpUTZuLWhsY2M1YWViQjdMY3hxT0pLX1NmdEV1LVNpeUVBb3U3SFo3X1B2bTlJT1BocTF4QzlXLWR3YjRId0FKSUFjVXJJaDQtQnBvalN5OHNubFNleUo1OWlsWGNrQzVLUQ?oc=5",
+     "ts": "2026-12-25T03:00:02Z",
+     "summary": ""
+    }
+   ],
+   "tags": [],
+   "score": 50,
+   "level": "PROBABLE",
+   "alerted": "",
+   "status": "new"
+  },
+  {
+   "id": "feda0248d716",
+   "title": "GTA 6: where to hear Korn and Linkin Park",
+   "first_seen": "2026-12-25T03:20:51Z",
+   "updated": "2026-12-25T03:20:51Z",
+   "items": [
+    {
+     "id": "feda0248d716",
+     "src": "gnews_en",
+     "src_name": "Google News EN",
+     "outlet": "89 A Rádio Rock",
+     "group": "media",
+     "weight": 50,
+     "alert": true,
+     "title": "GTA 6: where to hear Korn and Linkin Park",
+     "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQT29Iajd2QWNzVFREbDh1c2IxZ3RTMlFxazFzSU1GSGVLSE0tUEVWbUEwb1ZhRjlNTGVSLXlVLWtnRzh2TXNuTzg0QUxpZzNhaUlLanZXcTZXc3B4UzFFeHExUlBwWlJYdVgybDZ6U3kxMmpXcVFES0VwUjlncEFaWS0zT0E3TWt6N2M2Zy1tbUd3QQ?oc=5",
+     "ts": "2026-12-25T03:12:10Z",
+     "summary": ""
+    }
+   ],
+   "tags": [],
+   "score": 50,
+   "level": "PROBABLE",
+   "alerted": "",
+   "status": "new"
+  },
+  {
    "id": "cbf8838a49fa",
    "title": "Энтузиаст добавил в GTA VI на ПК одну из самых востребованных функций, но она противоречит творческому замыслу Rockstar",
    "first_seen": "2026-12-24T15:40:53Z",
@@ -62952,11 +63004,11 @@
  ],
  "meta": {
   "started": "2026-10-14T06:27:48Z",
-  "last_run": "2026-12-25T03:10:55Z",
+  "last_run": "2026-12-25T03:20:51Z",
   "last_log": [
-   "rockstar_site: 0/5",
+   "rockstar_site: 0/8",
    "gnews_en: 98/100",
-   "gnews_ru: 93/100",
+   "gnews_ru: 97/100",
    "gamesbeat: 1/10",
    "vgc: 0/10",
    "insider_gaming: 2/10",
