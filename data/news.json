@@ -63015,41 +63015,15 @@
    "level": "PROBABLE",
    "alerted": "",
    "status": "new"
-  },
-  {
-   "id": "6583f1c4d0c0",
-   "title": "The Witcher 4 Devs Are “In Awe” of GTA 6 but Admit They Can’t Match Everything",
-   "first_seen": "2026-12-18T06:51:10Z",
-   "updated": "2026-12-18T06:51:10Z",
-   "items": [
-    {
-     "id": "6583f1c4d0c0",
-     "src": "gnews_en",
-     "src_name": "Google News EN",
-     "outlet": "Beebom",
-     "group": "media",
-     "weight": 50,
-     "alert": true,
-     "title": "The Witcher 4 Devs Are “In Awe” of GTA 6 but Admit They Can’t Match Everything",
-     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5oMVFEQnI5TUlYUkNQdDl4ZUVoWXRfWnVUckJGcXZhdkNTMzJ3Y19GbEJrNllxZ3U0UE1aTUo4Z1BWQlQ0RTRqV3duQl9JdHZQVGxlMnFPUVJkOV9mdU1KZkVrMlRGMGs3SmfSAW9BVV95cUxORm5oSEZZTHdwaFNrTlNLT29KYWNTLWtNNWQ1emZlVWxzS0MwLXFreGxYU1NXR2FXNDBTbVZfekdKYWxDQnM0eE9HS3ZBd3dqd18wdlVXR0dZYkJBLWdMTFhFbk9EU0NrN0pGeVl4eUU?oc=5",
-     "ts": "2026-12-18T06:15:41Z",
-     "summary": ""
-    }
-   ],
-   "tags": [],
-   "score": 50,
-   "level": "PROBABLE",
-   "alerted": "",
-   "status": "new"
   }
  ],
  "meta": {
   "started": "2026-10-14T06:27:48Z",
-  "last_run": "2026-12-25T06:40:51Z",
+  "last_run": "2026-12-25T06:51:12Z",
   "last_log": [
    "rockstar_site: 0/7",
-   "gnews_en: 96/100",
-   "gnews_ru: 91/100",
+   "⚠️ gnews_en: HTTP Error 429: Too Many Requests",
+   "⚠️ gnews_ru: HTTP Error 429: Too Many Requests",
    "gamesbeat: 1/10",
    "vgc: 0/10",
    "insider_gaming: 2/10",
@@ -63058,7 +63032,7 @@
    "dexerto_gta: 5/50",
    "rockstarintel: 4/10",
    "gtaboom: 11/30",
-   "⚠️ reddit: HTTP Error 404: Not Found",
+   "⚠️ reddit: HTTP Error 429: Too Many Requests",
    "tg_gtavistar: 2/18",
    "tg_gta6deluxe: 11/15",
    "tg_gta6_m: 0/2",
