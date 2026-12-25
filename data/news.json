@@ -4,7 +4,7 @@
    "id": "31ddc35735d5",
    "title": "Для GTA VI вышел полноценный мультиплеер — энтузиасты дропнули бету SixM Это мультиплеер для ПК-порта GTA VI, сервера которого поддерживают до 512 человек и име",
    "first_seen": "2026-12-24T17:31:32Z",
-   "updated": "2026-12-25T16:50:54Z",
+   "updated": "2026-12-25T17:01:19Z",
    "items": [
     {
      "id": "31ddc35735d5",
@@ -395,11 +395,38 @@
      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOODFUUXo3TzJDTWtlZXhNdGQxQmljeXlxbWwxSXFqTExKbUJpdmFvblZSSk1rZ2xQbExvZ0loR1JWQVpXT1NMMnVBcG56Qms1S3h5bzlHV0FUdld6YTEteUdaTzloUUJuU3VaRl9NYTBPWVV6UktJbnBWT1hVcGZJcURkYlFDQ1pL?oc=5",
      "ts": "2026-12-25T16:45:48Z",
      "summary": ""
+    },
+    {
+     "id": "4a3a4ec1ffe6",
+     "src": "gnews_en",
+     "src_name": "Google News EN",
+     "outlet": "24/7 Wall St.",
+     "group": "media",
+     "weight": 50,
+     "alert": true,
+     "title": "Take-Two Stock Is Lower Than the Day Before GTA 6 Launch Despite It Making $3.79 Billion on Day One",
+     "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNdjQ5XzVDWXlCTGNIUXJtMTlKeEtuTEprQ2tqa2pDdy1ZamdnUDN0QjVneE1EVjdyS3QyWUpDVHFTQjRDTXlHU2xRNTBtc0d4WGpLbHcxZkZfVExLWWlaOGlNbjQyMFRCTTg5MzBXXzFCQnowbUVSaUxIWW9NQmJYZXBtMEZsdUU5QUQ1QmpfM2ZwQXhyNi16dXMya08tcENmQXVhbUNuR2JBd21WcmN1Mml5N2U0OHRSLUQwVkVOSVA2T25TbXRLNjJaR21yclhMYzlHa3p6cl9qZw?oc=5",
+     "ts": "2026-12-25T16:57:00Z",
+     "summary": ""
+    },
+    {
+     "id": "d5e0fda40632",
+     "src": "tg_gtavistar",
+     "src_name": "TG @GTAVIStar",
+     "outlet": "",
+     "group": "telegram_ru",
+     "weight": 45,
+     "alert": true,
+     "title": "Take-Two может готовить официальный аналог FiveM для GTA 6",
+     "url": "https://t.me/GTAVIStar/1225",
+     "ts": "2026-12-25T16:57:06Z",
+     "summary": "Take-Two может готовить официальный аналог FiveM для GTA 6 • Take-Two подала заявки на регистрацию торговой марки SixM в США и Великобритании. Возможно, издатель готовит собственные RP серверы для GTA 6. • Судя по описанию, SixM может стать аналогом FiveM для GTA 5. Напомним, Rockstar приобрела команду разработчиков этого проекта ещё в 2023 году. • Впрочем, есть и другая версия. Название SixM уже используют 14 фанатских проектов, связанных с GTA 6. Поэтому Take-Two может просто готовиться бороться с неофициальными мультиплеерными модами для слитой ПК версии игры. 6️⃣ GTA VI News 💝 💬 Наш чатик"
     }
    ],
    "tags": [
     "Take-Two",
-    "ПК"
+    "ПК",
+    "цена/издания"
    ],
    "score": 95,
    "level": "PROBABLE",
@@ -59304,11 +59331,11 @@
  ],
  "meta": {
   "started": "2026-10-14T06:27:48Z",
-  "last_run": "2026-12-25T16:50:58Z",
+  "last_run": "2026-12-25T17:01:19Z",
   "last_log": [
-   "rockstar_site: 0/6",
-   "gnews_en: 98/100",
-   "gnews_ru: 73/100",
+   "rockstar_site: 0/8",
+   "gnews_en: 97/100",
+   "⚠️ gnews_ru: HTTP Error 429: Too Many Requests",
    "gamesbeat: 0/10",
    "vgc: 0/10",
    "insider_gaming: 3/10",
@@ -59316,9 +59343,9 @@
    "eurogamer: 0/100",
    "dexerto_gta: 2/50",
    "rockstarintel: 2/10",
-   "gtaboom: 9/30",
+   "gtaboom: 8/30",
    "⚠️ reddit: HTTP Error 404: Not Found",
-   "tg_gtavistar: 5/18",
+   "tg_gtavistar: 6/18",
    "tg_gta6deluxe: 14/17",
    "tg_gta6_m: 0/1",
    "tg_gta6newsdaily: 0/17"
