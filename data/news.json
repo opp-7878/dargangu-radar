@@ -1,6 +1,32 @@
 {
  "stories": [
   {
+   "id": "5616bcaa84ef",
+   "title": "Rockstar Head Rob Nelson Explains Why It Avoided COVID and 67 References for GTA VI",
+   "first_seen": "2026-12-25T03:01:24Z",
+   "updated": "2026-12-25T03:01:24Z",
+   "items": [
+    {
+     "id": "5616bcaa84ef",
+     "src": "gnews_en",
+     "src_name": "Google News EN",
+     "outlet": "GamerBraves",
+     "group": "media",
+     "weight": 50,
+     "alert": true,
+     "title": "Rockstar Head Rob Nelson Explains Why It Avoided COVID and 67 References for GTA VI",
+     "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQaEF4QnVnUnJVZFQ1aVBlbWRVUDhwdnhBSDIwYzkyOHdxUnFQcFdVVHo1eFVNREJfTmk4YmRCZTlJSUp1TV9IcmhmVmtlRmNlMldVVk55cUMydDg3TzhrUkhUWGdEQ0JSTjJ3M2JDc2tpTjM5VVZsSXVLWHRjN1pNai1FSE5Cc1JqYXlhNmxpdXI4ZDd6OUNhaEYyd1JFUlZIZE1wbEdDNEZ3RWF4SFhKZWZn?oc=5",
+     "ts": "2026-12-25T02:07:12Z",
+     "summary": ""
+    }
+   ],
+   "tags": [],
+   "score": 50,
+   "level": "PROBABLE",
+   "alerted": "",
+   "status": "new"
+  },
+  {
    "id": "a8146b38be65",
    "title": "Typical GTA 6 clip drew nearly 5 times the views of other games’ clips in first 30 days, report finds",
    "first_seen": "2026-12-25T02:40:52Z",
@@ -62896,11 +62922,11 @@
  ],
  "meta": {
   "started": "2026-10-14T06:27:48Z",
-  "last_run": "2026-12-25T02:50:51Z",
+  "last_run": "2026-12-25T03:01:24Z",
   "last_log": [
-   "rockstar_site: 0/8",
+   "rockstar_site: 0/5",
    "gnews_en: 98/100",
-   "gnews_ru: 94/100",
+   "⚠️ gnews_ru: HTTP Error 429: Too Many Requests",
    "gamesbeat: 1/10",
    "vgc: 0/10",
    "insider_gaming: 2/10",
