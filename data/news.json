@@ -1,6 +1,86 @@
 {
  "stories": [
   {
+   "id": "d565f7dbd61f",
+   "title": "'GTA 6' Guide: How to Find Cars That Look Like 'Fast & Furious' Favorites",
+   "first_seen": "2026-12-25T22:10:53Z",
+   "updated": "2026-12-25T22:10:53Z",
+   "items": [
+    {
+     "id": "d565f7dbd61f",
+     "src": "gnews_en",
+     "src_name": "Google News EN",
+     "outlet": "inkl",
+     "group": "media",
+     "weight": 50,
+     "alert": true,
+     "title": "'GTA 6' Guide: How to Find Cars That Look Like 'Fast & Furious' Favorites",
+     "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNYnRKTFJJbHVPSzM1eUZkZjBjT0d4eUFiTW5vS2x5NmlPZUUwZGZhaWZZZE0tSzZtUTJPNkNMYXZHMDk4UTFkck1CcWEwaHpRVDNRak1FcFA0em1ySGRzWmlsUWZ3ZmZkaWhYemxpNVlGMF9CQmdSRWRSTTRCVU8xa0twbTlUNHNMbW95bHlkNnJRUl9lNklZ?oc=5",
+     "ts": "2026-12-25T15:06:43Z",
+     "summary": ""
+    }
+   ],
+   "tags": [],
+   "score": 50,
+   "level": "PROBABLE",
+   "alerted": "",
+   "status": "new"
+  },
+  {
+   "id": "17b255d8fbf9",
+   "title": "The Xbox Series X community has compiled a list of the best games with GTA 6 and Forza Horizon 6 by the end of 2026",
+   "first_seen": "2026-12-25T22:10:53Z",
+   "updated": "2026-12-25T22:10:53Z",
+   "items": [
+    {
+     "id": "17b255d8fbf9",
+     "src": "gnews_en",
+     "src_name": "Google News EN",
+     "outlet": "GameGPU",
+     "group": "media",
+     "weight": 50,
+     "alert": true,
+     "title": "The Xbox Series X community has compiled a list of the best games with GTA 6 and Forza Horizon 6 by the end of 2026",
+     "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQQTBWODNXazVZSnFEVTFxT1c5UnllRTFYUk5KX2owZktmVVNrWTJRa0oyNnYxa3JwNVlsd21LZ2dWOW1kWERfMXVLaDVBZlItaXo2WG0zYmtERVlpYXJycmFwZmxyY2p3aHU4TG15ZHh4VXRTR0tNejU0b1ZNZXduQ3Z0V2hXWHVFdFFXZ3lpWlU4czFablB0ekZjUWNrWjhaY0FlRzR3TzJIQnhkUEk4cFhhSFRZaWljQVdyNG1ubk1lRzhFcEl1MndZRjZJNHdsXzh3?oc=5",
+     "ts": "2026-12-25T21:54:30Z",
+     "summary": ""
+    }
+   ],
+   "tags": [],
+   "score": 50,
+   "level": "PROBABLE",
+   "alerted": "",
+   "status": "new"
+  },
+  {
+   "id": "4d494fffd889",
+   "title": "В GTA 6 показали Лос-Сантос из GTA 5 — мод запустили на неофициальном ПК-порте",
+   "first_seen": "2026-12-25T22:10:53Z",
+   "updated": "2026-12-25T22:10:53Z",
+   "items": [
+    {
+     "id": "4d494fffd889",
+     "src": "gnews_ru",
+     "src_name": "Google News RU",
+     "outlet": "VGTimes",
+     "group": "media_ru",
+     "weight": 40,
+     "alert": true,
+     "title": "В GTA 6 показали Лос-Сантос из GTA 5 — мод запустили на неофициальном ПК-порте",
+     "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQZVhJSExlTnFWem5JaVg0TWlLZkNXZmF5ZS1iV1B0ZExGcUJjMnVOMk9qai1iWTdoaXhxWGRuR2dBTUJtMFh1V0ZNQUN5cTFTSnFac21GTkJWejdqanBUYXBadHAxNE1Vdmx1TDdDT29DZmdubkFudWxRenlIQWdidGJnUkcyLVRLMG1JSC1NaVBlNXFMaEZaWXVvVjkya3UtY0RXNUN6bmlHOV92VlNxVjhNU1NNcXZEZHdz?oc=5",
+     "ts": "2026-12-25T21:59:00Z",
+     "summary": ""
+    }
+   ],
+   "tags": [
+    "ПК"
+   ],
+   "score": 55,
+   "level": "PROBABLE",
+   "alerted": "dup",
+   "status": "new"
+  },
+  {
    "id": "b05385c9dba2",
    "title": "Сообщество Xbox Series X составило список лучших игр с GTA 6 и Forza Horizon 6 на конец 2026 года",
    "first_seen": "2026-12-25T22:01:20Z",
@@ -58945,11 +59025,11 @@
  ],
  "meta": {
   "started": "2026-10-14T06:27:48Z",
-  "last_run": "2026-12-25T22:01:20Z",
+  "last_run": "2026-12-25T22:10:53Z",
   "last_log": [
-   "⚠️ rockstar_site: HTTP Error 429: Too Many Requests",
-   "⚠️ gnews_en: HTTP Error 429: Too Many Requests",
-   "gnews_ru: 89/99",
+   "rockstar_site: 0/5",
+   "gnews_en: 97/100",
+   "gnews_ru: 90/100",
    "gamesbeat: 0/10",
    "vgc: 0/10",
    "insider_gaming: 3/10",
