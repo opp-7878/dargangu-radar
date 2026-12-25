@@ -1,6 +1,95 @@
 {
  "stories": [
   {
+   "id": "ac2e47bbedcd",
+   "title": "VODKA ЖИВА: появился проект Vodka Continued v1.0.2 — у оригинала появился наследник Vodka Continued опирается на ту же кодовую базу и пока сфокусирована на GPU ",
+   "first_seen": "2026-12-25T09:31:06Z",
+   "updated": "2026-12-25T09:31:06Z",
+   "items": [
+    {
+     "id": "ac2e47bbedcd",
+     "src": "tg_gta6deluxe",
+     "src_name": "TG @gta6deluxe",
+     "outlet": "",
+     "group": "telegram_ru",
+     "weight": 55,
+     "alert": true,
+     "title": "VODKA ЖИВА: появился проект Vodka Continued v1.0.2 — у оригинала появился наследник Vodka Continued опирается на ту же кодовую базу и пока сфокусирована на GPU ",
+     "url": "https://t.me/gta6deluxe/2849",
+     "ts": "2026-12-25T09:21:52Z",
+     "summary": "❗️ VODKA ЖИВА: появился проект Vodka Continued v1.0.2 — у оригинала появился наследник Vodka Continued опирается на ту же кодовую базу и пока сфокусирована на GPU с 12 ГБ памяти: 😀 Снижен расход VRAM 😀 Уменьшено число фризов и артефактов 😀 Лаунчер получил дизайн с шестью темами оформлений 😀 Следующий шаг – оптимизация под GPU с 8 ГБ памяти Сборку уже проверили на VirusTotal. Блогер H4NK не нашел в исходном коде никакой подозрительной активности новую версию можно скачать тут 😀 Подписаться | Наш чат 😀"
+    }
+   ],
+   "tags": [],
+   "score": 55,
+   "level": "PROBABLE",
+   "alerted": "yellow",
+   "status": "new",
+   "ai": {
+    "title_ru": "VODKA ЖИВА: вышел Vodka Continued v1.0.2",
+    "summary": "У проекта Vodka появился наследник — Vodka Continued v1.0.2 на той же кодовой базе. Сейчас оптимизируют под GPU с 12 ГБ: ниже расход VRAM, меньше фризов и артефактов, лаунчер с шестью темами. По данным TG @gta6deluxe, сборка проверена на VirusTotal, блогер H4NK не нашёл подозрительного кода.",
+    "idea": "Короткий показ запуска Vodka Continued v1.0.2 с акцентом на снижение VRAM и меньше фризов — зачем это нужно игроку. В конце — тизер оптимизации под 8 ГБ.",
+    "hook": "VODKA ЖИВА: вышел Vodka Continued v1.0.2 — меньше VRAM и фризов.",
+    "stars": 3,
+    "scale": 5,
+    "model": "GigaChat-3-Ultra",
+    "at": "2026-12-25T09:31:10Z"
+   },
+   "msg_id": 4042
+  },
+  {
+   "id": "8e2ba4f46c6f",
+   "title": "Grand Theft Auto VI's CNF port hit over 40 FPS in native 4K on a GeForce RTX 5090.",
+   "first_seen": "2026-12-25T09:31:06Z",
+   "updated": "2026-12-25T09:31:06Z",
+   "items": [
+    {
+     "id": "8e2ba4f46c6f",
+     "src": "gnews_en",
+     "src_name": "Google News EN",
+     "outlet": "GameGPU",
+     "group": "media",
+     "weight": 50,
+     "alert": true,
+     "title": "Grand Theft Auto VI's CNF port hit over 40 FPS in native 4K on a GeForce RTX 5090.",
+     "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQaE9CZzJiX1NzVmFoaDFNZ0w0X2hRME84blliTGREWXBIeWNVOWpBYmZrZGRZbm12dmd0aW0td0lmTFNtRGF6NU41ODNpUlNlc3hLLVRmVUxHMlBMNjlzV3llZWpsWWdhVmtQa09IUENnUWtmNEtMMy1COUl6cnBLdld3ckx0M3JLdjVsUGUwR2tCWGZqVm1NVWJ3WmNVYmJhQ2NHbldpTG1fcFFxUnZZZjk5c1lnQ0h0TGIxZA?oc=5",
+     "ts": "2026-12-25T09:23:17Z",
+     "summary": ""
+    }
+   ],
+   "tags": [],
+   "score": 50,
+   "level": "PROBABLE",
+   "alerted": "",
+   "status": "new"
+  },
+  {
+   "id": "2a3792bd6e0e",
+   "title": "Grand Theft Auto VI: a porno show for Generation Z?",
+   "first_seen": "2026-12-25T09:31:06Z",
+   "updated": "2026-12-25T09:31:06Z",
+   "items": [
+    {
+     "id": "2a3792bd6e0e",
+     "src": "gnews_en",
+     "src_name": "Google News EN",
+     "outlet": "www.lvivherald.com",
+     "group": "media",
+     "weight": 50,
+     "alert": true,
+     "title": "Grand Theft Auto VI: a porno show for Generation Z?",
+     "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNRXNsZWN6WVFCOERjTFV0WGEwNVRwcDBmMHpUR2swZktha1UxbFU3MUg3dWJzNEtNNkw2ZlZPMmV1QWhTQlQ3Q2VTWG5ERm9SZkVSVnBfMUZTTDdxbjdZRGRFQl95dHl5YlkzbnNDVlFTaVJ5UVV5WTUyUDNCbzBoX0ZQLVJ3Y2tz?oc=5",
+     "ts": "2026-12-25T09:26:59Z",
+     "summary": ""
+    }
+   ],
+   "tags": [],
+   "score": 50,
+   "level": "PROBABLE",
+   "alerted": "",
+   "status": "new"
+  },
+  {
    "id": "31ddc35735d5",
    "title": "Unofficial GTA VI Windows Project VODKA Shuts Down After Take-Two GitHub Takedown",
    "first_seen": "2026-12-24T17:31:32Z",
@@ -62602,93 +62691,15 @@
    "level": "PROBABLE",
    "alerted": "",
    "status": "new"
-  },
-  {
-   "id": "9cb44f40fc18",
-   "title": "How to Sell Cars, Collectibles, and Stolen Goods - Fence Contact Locations - GTA 6 Guide",
-   "first_seen": "2026-12-18T09:21:06Z",
-   "updated": "2026-12-18T09:21:06Z",
-   "items": [
-    {
-     "id": "9cb44f40fc18",
-     "src": "gnews_en",
-     "src_name": "Google News EN",
-     "outlet": "IGN",
-     "group": "media",
-     "weight": 70,
-     "alert": true,
-     "title": "How to Sell Cars, Collectibles, and Stolen Goods - Fence Contact Locations - GTA 6 Guide",
-     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOQjBtVW9jMk92TFJHZ0ZUa3doU09vVHdVczVYaFpxaFNkbDVjRlRYLXQ2cEx2U2M4ZmZRMk9aX2hpRGhRYV9PMkxkcGpZY3VYOUY4a2ZocGZPUGZPQWhTTWNob1hVcTNTa0RoZTZlbm04VlF2QlZpMXpRbGVpajhEd21kYUlSMzY0eTF4N2FQQjRwb2pZamRjR0dDMUtQTkJOMllDX21NZS1Idw?oc=5",
-     "ts": "2026-12-18T04:59:00Z",
-     "summary": ""
-    }
-   ],
-   "tags": [],
-   "score": 70,
-   "level": "PROBABLE",
-   "alerted": "late",
-   "status": "new"
-  },
-  {
-   "id": "c8052e5208a4",
-   "title": "Retail sales in Great Britain rise as Grand Theft Auto VI helps defy expected fall",
-   "first_seen": "2026-12-18T09:21:06Z",
-   "updated": "2026-12-18T09:21:06Z",
-   "items": [
-    {
-     "id": "c8052e5208a4",
-     "src": "gnews_en",
-     "src_name": "Google News EN",
-     "outlet": "The Guardian",
-     "group": "media",
-     "weight": 50,
-     "alert": true,
-     "title": "Retail sales in Great Britain rise as Grand Theft Auto VI helps defy expected fall",
-     "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQbTY0cHhQd3hYazZ4ekZpSGoyM1RXV19uTVZqYUF1SU9Ed2tQTE1wWVpDSUgwUXA2THZmbVBnRkJCZ0ptajEtRERBVnJYd0Fta0h0WjlhZVR4eTZuX1RoSTVEdTNWRXhSR19uT2NaV0pKcHBHb1otMnFjbXhIbkN1UDd4Z2pwSVVQa3A3N2NQN21xNjFWdWlvYTFONGdvOF9UOFBaSmdna2ZNWjBqcnZtbE1iOGZYaXB6dlE?oc=5",
-     "ts": "2026-12-18T09:10:00Z",
-     "summary": ""
-    }
-   ],
-   "tags": [],
-   "score": 50,
-   "level": "PROBABLE",
-   "alerted": "",
-   "status": "new"
-  },
-  {
-   "id": "018a578dd858",
-   "title": "Вайбкодим прямо в GTA VI, которую тоже навайбкодили",
-   "first_seen": "2026-12-18T09:21:06Z",
-   "updated": "2026-12-18T09:21:06Z",
-   "items": [
-    {
-     "id": "018a578dd858",
-     "src": "tg_gtavistar",
-     "src_name": "TG @GTAVIStar",
-     "outlet": "",
-     "group": "telegram_ru",
-     "weight": 45,
-     "alert": true,
-     "title": "Вайбкодим прямо в GTA VI, которую тоже навайбкодили",
-     "url": "https://t.me/GTAVIStar/1208",
-     "ts": "2026-12-18T09:10:49Z",
-     "summary": "Вайбкодим прямо в GTA VI, которую тоже навайбкодили • Энтузиаст подключил Claude и Codex через внутриигровой смартфон. Теперь он может писать код с помощью нейросетей, не выходя из самой игры. 6️⃣ GTA VI News 💝 💬 Наш чатик"
-    }
-   ],
-   "tags": [],
-   "score": 45,
-   "level": "PROBABLE",
-   "alerted": "",
-   "status": "new"
   }
  ],
  "meta": {
   "started": "2026-10-14T06:27:48Z",
-  "last_run": "2026-12-25T09:20:49Z",
+  "last_run": "2026-12-25T09:31:11Z",
   "last_log": [
-   "rockstar_site: 0/7",
-   "gnews_en: 94/100",
-   "gnews_ru: 82/100",
+   "rockstar_site: 0/8",
+   "gnews_en: 95/100",
+   "gnews_ru: 80/100",
    "gamesbeat: 1/10",
    "vgc: 0/10",
    "insider_gaming: 2/10",
@@ -62699,7 +62710,7 @@
    "gtaboom: 11/30",
    "⚠️ reddit: HTTP Error 404: Not Found",
    "tg_gtavistar: 4/18",
-   "tg_gta6deluxe: 11/16",
+   "tg_gta6deluxe: 12/17",
    "tg_gta6_m: 0/2",
    "tg_gta6newsdaily: 0/17"
   ],
