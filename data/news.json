@@ -1,6 +1,32 @@
 {
  "stories": [
   {
+   "id": "8d0b157bb98c",
+   "title": "В GTA 6 обнаружили постаревших клонов Джейсона и Лусии",
+   "first_seen": "2026-12-25T20:52:43Z",
+   "updated": "2026-12-25T20:52:43Z",
+   "items": [
+    {
+     "id": "8d0b157bb98c",
+     "src": "gnews_ru",
+     "src_name": "Google News RU",
+     "outlet": "VGTimes",
+     "group": "media_ru",
+     "weight": 40,
+     "alert": true,
+     "title": "В GTA 6 обнаружили постаревших клонов Джейсона и Лусии",
+     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNRk4zTkFRUUtFVXFVUGdKZmdJZUNxelQwNjNzcm0yR0YxZjZGNEFZelR0aUhiOElHWkw0d2dORE9RM2puRzRCNFVXaXY0Z1FHZEQ4LXBsS3FSWEl5akEydktYSzNXYjB1QmNQR0kzZ2w4dFgxVzFSMVk5SUMzU1dlVmN6Nm5ZNmJYN0xrNVhkTkJzYVB6Z1ZlWWhablhyblIwb3c?oc=5",
+     "ts": "2026-12-25T20:48:21Z",
+     "summary": ""
+    }
+   ],
+   "tags": [],
+   "score": 40,
+   "level": "PROBABLE",
+   "alerted": "",
+   "status": "new"
+  },
+  {
    "id": "0266f16f2c96",
    "title": "Erling Haaland goes to Vice City! Man City star shows off GTA VI-style Christmas portrait from girlfriend Isabel",
    "first_seen": "2026-12-25T20:40:51Z",
@@ -59126,11 +59152,11 @@
  ],
  "meta": {
   "started": "2026-10-14T06:27:48Z",
-  "last_run": "2026-12-25T20:50:52Z",
+  "last_run": "2026-12-25T20:52:43Z",
   "last_log": [
-   "rockstar_site: 0/5",
+   "rockstar_site: 0/6",
    "gnews_en: 97/100",
-   "gnews_ru: 87/100",
+   "gnews_ru: 85/100",
    "gamesbeat: 0/10",
    "vgc: 0/10",
    "insider_gaming: 3/10",
