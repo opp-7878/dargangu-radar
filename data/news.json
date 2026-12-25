@@ -1,6 +1,32 @@
 {
  "stories": [
   {
+   "id": "e73e6679e27d",
+   "title": "В GTA VI вернули вырезанную функцию повторного прохождения сюжетных миссий",
+   "first_seen": "2026-12-25T04:41:07Z",
+   "updated": "2026-12-25T04:41:07Z",
+   "items": [
+    {
+     "id": "e73e6679e27d",
+     "src": "gnews_ru",
+     "src_name": "Google News RU",
+     "outlet": "Клуб DNS",
+     "group": "media_ru",
+     "weight": 40,
+     "alert": true,
+     "title": "В GTA VI вернули вырезанную функцию повторного прохождения сюжетных миссий",
+     "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOZ0VHcGVfR2hHdDdtbXJ4VEw0eDhLOVlRTElYY254NUpyUlR3XzlRWFhYb29XX3FSQjVDSDdlV3V5bi1nYzJYdE1BeVotTDRlRzA5ZzdTS0NJcDdzUGV3RE1zS2lucHJCZEZwNWJTY2x6aEJhdE1sZldqUTZ6TE94aVIxQmtDX2VyS0ZEOU5ka0gxcnZGVGlpNkhYWDgyb1BXTTJCMC1DWDluTVF1UUNaQ1RzYUFfalJjUmdTYW01a1HSAcYBQVVfeXFMTW1vVE9qYjFLMkNWclJUSGZibzZJcU1vQVhSNU9EYlZBV0dkT1FnN3VZT3NUMnVZaUpYN1prSndqTWVONWhMMUQzQkFjRkFqTlY0SjZURFZUNDIySG1uQUk5NzZkRjIycWM2WkR2TF9SS0tqNW9xRnBpYWFrMy0tbVVjOUZFa0cyOEc2T09lbGh4a3Ria1VOaF9TNzBPUUxYaTNYc0VlblQ4RHFTVGRNTVM0Z3RzR1NNSzYwazhpUG9URGU1ck93?oc=5",
+     "ts": "2026-12-25T04:24:05Z",
+     "summary": ""
+    }
+   ],
+   "tags": [],
+   "score": 40,
+   "level": "PROBABLE",
+   "alerted": "",
+   "status": "new"
+  },
+  {
    "id": "9b6ebc148aec",
    "title": "Лусия из GTA VI появилась в новом клипе Трэвиса Скотта — рэпер представил видео на песню из игры",
    "first_seen": "2026-12-24T06:11:21Z",
@@ -62919,11 +62945,11 @@
  ],
  "meta": {
   "started": "2026-10-14T06:27:48Z",
-  "last_run": "2026-12-25T04:31:10Z",
+  "last_run": "2026-12-25T04:41:07Z",
   "last_log": [
-   "rockstar_site: 0/8",
-   "⚠️ gnews_en: HTTP Error 429: Too Many Requests",
-   "gnews_ru: 96/100",
+   "rockstar_site: 0/6",
+   "gnews_en: 98/100",
+   "gnews_ru: 93/100",
    "gamesbeat: 1/10",
    "vgc: 0/10",
    "insider_gaming: 2/10",
