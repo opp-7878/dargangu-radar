@@ -60803,86 +60803,21 @@
    "level": "PROBABLE",
    "alerted": "dup",
    "status": "new"
-  },
-  {
-   "id": "1e3feb71e147",
-   "title": "GTA VI Review: The Open World Steals The Show",
-   "first_seen": "2026-12-18T14:31:10Z",
-   "updated": "2026-12-18T14:31:10Z",
-   "items": [
-    {
-     "id": "1e3feb71e147",
-     "src": "gnews_en",
-     "src_name": "Google News EN",
-     "outlet": "Geek Vibes Nation",
-     "group": "media",
-     "weight": 50,
-     "alert": true,
-     "title": "GTA VI Review: The Open World Steals The Show",
-     "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5wNHEtaEJjUTk5OXRKSHFFMFMxeGg0WU8xZ0JiUUdjWUs5STJkVUpjWHB6aHlRRV9lMV91c0x3cVVIMUx1UFFzZnM5dWg2WnRteE1pMQ?oc=5",
-     "ts": "2026-12-18T14:24:52Z",
-     "summary": ""
-    }
-   ],
-   "tags": [],
-   "score": 50,
-   "level": "PROBABLE",
-   "alerted": "",
-   "status": "new"
-  },
-  {
-   "id": "b08bde15ee14",
-   "title": "GTA 6 ОФИЦИАЛЬНО ВЫШЛА!",
-   "first_seen": "2026-12-18T14:31:10Z",
-   "updated": "2026-12-18T14:31:10Z",
-   "items": [
-    {
-     "id": "b08bde15ee14",
-     "src": "tg_gta6deluxe",
-     "src_name": "TG @gta6deluxe",
-     "outlet": "",
-     "group": "telegram_ru",
-     "weight": 55,
-     "alert": true,
-     "title": "GTA 6 ОФИЦИАЛЬНО ВЫШЛА!",
-     "url": "https://t.me/gta6deluxe/2809",
-     "ts": "2026-12-18T14:30:04Z",
-     "summary": "❗️ ❗️ GTA 6 ОФИЦИАЛЬНО ВЫШЛА! Игра десятилетия уже доступна для региона Новая Зеландия Главное событие всей индустрии развлечений и, вероятно, самый продаваемый продукт в истории интернета. По оценкам, одни только предзаказы составили более 15 миллионов копий…"
-    }
-   ],
-   "tags": [
-    "цена/издания"
-   ],
-   "score": 70,
-   "level": "PROBABLE",
-   "alerted": "yellow",
-   "status": "new",
-   "ai": {
-    "title_ru": "GTA 6 ОФИЦИАЛЬНО ВЫШЛА! Доступна в Новой Зеландии",
-    "summary": "По данным канала @gta6deluxe, GTA 6 официально вышла и уже доступна для региона Новая Зеландия. По оценкам, предзаказы составили более 15 миллионов копий.",
-    "idea": "Сравниваем запуск GTA 6 с GTA 5: показываем часы, карту доступности и реакцию игроков. Зрителю важно понять, что релиз начался и где уже можно играть.",
-    "hook": "GTA 6 уже доступна — старт в Новой Зеландии, миллионы предзаказов.",
-    "stars": 5,
-    "scale": 5,
-    "model": "GigaChat-3-Ultra",
-    "at": "2026-12-18T14:31:16Z"
-   },
-   "msg_id": 3770
   }
  ],
  "meta": {
   "started": "2026-10-14T06:27:48Z",
-  "last_run": "2026-12-25T14:20:56Z",
+  "last_run": "2026-12-25T14:31:19Z",
   "last_log": [
-   "rockstar_site: 0/6",
-   "gnews_en: 97/100",
-   "gnews_ru: 74/100",
+   "rockstar_site: 0/8",
+   "⚠️ gnews_en: HTTP Error 429: Too Many Requests",
+   "gnews_ru: 75/100",
    "gamesbeat: 0/10",
    "vgc: 0/10",
    "insider_gaming: 3/10",
    "ign: 1/20",
    "eurogamer: 0/100",
-   "dexerto_gta: 4/50",
+   "dexerto_gta: 3/50",
    "rockstarintel: 2/10",
    "gtaboom: 10/30",
    "⚠️ reddit: HTTP Error 404: Not Found",
