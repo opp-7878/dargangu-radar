@@ -1,6 +1,58 @@
 {
  "stories": [
   {
+   "id": "3520aadeb370",
+   "title": "Моддер перенёс в GTA VI мир из GTA V и показал результат",
+   "first_seen": "2026-12-25T20:31:06Z",
+   "updated": "2026-12-25T20:31:06Z",
+   "items": [
+    {
+     "id": "3520aadeb370",
+     "src": "gnews_ru",
+     "src_name": "Google News RU",
+     "outlet": "iXBT.games",
+     "group": "media_ru",
+     "weight": 45,
+     "alert": true,
+     "title": "Моддер перенёс в GTA VI мир из GTA V и показал результат",
+     "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOQkJPazBmTWktOFdfcUJ2ZENwN2lLWmE2UnFzRlRCZFlSNW92WmFHVllKdWM1S0lsbUxUZXNaTTlkU3VEa0JjbnRORTlhZUN4QUM1clVWUks4WHZaWGxCQWk2SDJRbVNCT2NVWWpoQ2ZtbElLRUZPMjZfN0hXR3JQcHNLZndjNXpSaFlfNTVBaDZVSl81RGUtdmNJRdIBoAFBVV95cUxQREFFYVdxbm9Sei1FVTBjOE11UUp5MnlJck1HMnNkSHRqUlg4SUhFU0FIUzRjQ1dWUHFyVFNfbEV6MGxQOTU4ZS1yM1RSSzVPRVdWemttalpRMVlLbUtMdllENndEbWRSdkg3VmhlN1QzZVVlTFBESlJSemZLMmNyMzdYaHQ2MFg1X0FnV0hsRzdzMGVXUzZOVmMzMkxQN0V6?oc=5",
+     "ts": "2026-12-25T20:19:00Z",
+     "summary": ""
+    }
+   ],
+   "tags": [],
+   "score": 45,
+   "level": "PROBABLE",
+   "alerted": "",
+   "status": "new"
+  },
+  {
+   "id": "4bae6559a0f8",
+   "title": "Самый честный продавец GameStop: отговорил клиента от дорогой PS5 Pro и признался, что GTA 6 ему не нужна",
+   "first_seen": "2026-12-25T20:31:06Z",
+   "updated": "2026-12-25T20:31:06Z",
+   "items": [
+    {
+     "id": "4bae6559a0f8",
+     "src": "gnews_ru",
+     "src_name": "Google News RU",
+     "outlet": "VGTimes",
+     "group": "media_ru",
+     "weight": 40,
+     "alert": true,
+     "title": "Самый честный продавец GameStop: отговорил клиента от дорогой PS5 Pro и признался, что GTA 6 ему не нужна",
+     "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQN0xJUEJwSmhOSjY5eW5lZVJFeENlRUlERFc1N25XSXB2WjFFdk9xbDFYZnE4TDhTNmRid2E2YVdySU5yUVIxdW5YYjZGcFBVSUpxanlwX3BBWUFQODZyc3RmN0FQdncwdC03WjZCcVd4OEVKRG1URm1NVmJqUDJTeV9RNVZwQ3FTamt3MTMza0QwU1dIbHlRNVBqVUZBTzBlYUtMZ1AycURYd21wUlVvQ3pIUQ?oc=5",
+     "ts": "2026-12-25T20:25:06Z",
+     "summary": ""
+    }
+   ],
+   "tags": [],
+   "score": 40,
+   "level": "PROBABLE",
+   "alerted": "",
+   "status": "new"
+  },
+  {
    "id": "5408b3268b66",
    "title": "Vodka, the Leading Unofficial GTA 6 PC Port, Ends Development",
    "first_seen": "2026-12-25T08:20:50Z",
@@ -59061,11 +59113,11 @@
  ],
  "meta": {
   "started": "2026-10-14T06:27:48Z",
-  "last_run": "2026-12-25T20:20:53Z",
+  "last_run": "2026-12-25T20:31:06Z",
   "last_log": [
-   "rockstar_site: 0/7",
-   "gnews_en: 97/100",
-   "gnews_ru: 83/94",
+   "rockstar_site: 0/6",
+   "⚠️ gnews_en: HTTP Error 429: Too Many Requests",
+   "gnews_ru: 80/100",
    "gamesbeat: 0/10",
    "vgc: 0/10",
    "insider_gaming: 3/10",
@@ -59076,7 +59128,7 @@
    "gtaboom: 10/30",
    "⚠️ reddit: HTTP Error 404: Not Found",
    "tg_gtavistar: 6/18",
-   "tg_gta6deluxe: 15/17",
+   "tg_gta6deluxe: 14/17",
    "tg_gta6_m: 0/1",
    "tg_gta6newsdaily: 0/17"
   ],
