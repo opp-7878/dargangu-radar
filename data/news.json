@@ -58984,41 +58984,15 @@
     "at": "2026-12-18T23:10:52Z"
    },
    "msg_id": 3798
-  },
-  {
-   "id": "1e4f2eace6de",
-   "title": "Лусия из GTA 6 стала иконой стиля в Instagram — фанаты копируют её причёски, макияж и наряды",
-   "first_seen": "2026-12-18T23:01:16Z",
-   "updated": "2026-12-18T23:01:16Z",
-   "items": [
-    {
-     "id": "1e4f2eace6de",
-     "src": "gnews_ru",
-     "src_name": "Google News RU",
-     "outlet": "VGTimes",
-     "group": "media_ru",
-     "weight": 40,
-     "alert": true,
-     "title": "Лусия из GTA 6 стала иконой стиля в Instagram — фанаты копируют её причёски, макияж и наряды",
-     "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQd2ZqUDd5Q0dXTFZWbHUxOUpWQy01eG43aTliN1o2UHVpaGNXaHBWVndabXlpRzJqd2xSbFUxOUFSMURNQjNjTmZENWotOFJ3R2RTNUV2Vk9NYnNSaFFFSHJKMDdsS3N0TWFiTE5DLTVoY2xVTndZOTNURW9VRmIwTDlMWTJnaTM0Mm9SMmtvT3NSMHRjRHFJYVhTd3h4NHVNa1R6Z3VoaXRHTDJkTnJrdmVTa09DN0ZQTHFtVG1HNGdUMGJ6amtNWUFMcWFZcGMzOU8tVmpR?oc=5",
-     "ts": "2026-12-18T22:51:47Z",
-     "summary": ""
-    }
-   ],
-   "tags": [],
-   "score": 40,
-   "level": "PROBABLE",
-   "alerted": "",
-   "status": "new"
   }
  ],
  "meta": {
   "started": "2026-10-14T06:27:48Z",
-  "last_run": "2026-12-25T22:50:54Z",
+  "last_run": "2026-12-25T23:01:22Z",
   "last_log": [
    "rockstar_site: 0/6",
    "gnews_en: 97/100",
-   "gnews_ru: 88/98",
+   "⚠️ gnews_ru: HTTP Error 429: Too Many Requests",
    "gamesbeat: 0/10",
    "vgc: 0/10",
    "insider_gaming: 3/10",
