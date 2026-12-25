@@ -1,6 +1,34 @@
 {
  "stories": [
   {
+   "id": "b04e88a8a1ca",
+   "title": "Хакер, ответственный за слив данных GTA 6, взломал серверы с помощью TV-приставки",
+   "first_seen": "2026-12-25T01:31:44Z",
+   "updated": "2026-12-25T01:31:44Z",
+   "items": [
+    {
+     "id": "b04e88a8a1ca",
+     "src": "gnews_ru",
+     "src_name": "Google News RU",
+     "outlet": "Клуб DNS",
+     "group": "media_ru",
+     "weight": 40,
+     "alert": true,
+     "title": "Хакер, ответственный за слив данных GTA 6, взломал серверы с помощью TV-приставки",
+     "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOeEFvMnpyMzlmMjlubzNZU29lbi1BeFdHWmh2UkF0eVVQRGhSWndUaGozMDBSOE9mNFg1RWxkMUxmQWZyajBYT2d2NDhLSnE4b1huSno1OW52Mkl2ZWpISDk2djh1b25DUk9uS3dvTGY4TGQxbmVFYm91am5GU2tPbkhMSUpsbFQ1N201Q0hXN3lfX0Q4OHREaG5mSU9uZy1ZeHB0dGVudEIwMTdDTGtEd3AyWWhDcWYybWtNdUZR0gHDAUFVX3lxTE9jMTJrQlVkcGt2OVVGOHhTb1ZpQ2ZFTUJyVjdFbHh4X01VdHl0ODJfN0N3Q2paXzFMYzJuTzUwUzNNRjhmNTlHVV95ZnZIblM0VFdyX1lsWFZXWlQ5OVN6d1p6NnplY1RKM3J5dWFWRWowSTQ0SXB2Y3NYeWU2b3A0dnJMc2w4ODhDcE51b3ZpRHN3VkR2SmlBc0RZVjFKYjlzb0hONzQzRmRzdUhCWUxYdDVwT1EwRUp1TEk5amRIdEw0OA?oc=5",
+     "ts": "2026-12-24T22:20:37Z",
+     "summary": ""
+    }
+   ],
+   "tags": [
+    "слив"
+   ],
+   "score": 55,
+   "level": "SPECULATION",
+   "alerted": "late",
+   "status": "new"
+  },
+  {
    "id": "9e20fedaac9d",
    "title": "GTA 6 on PC: VODKA developer ends support for the project",
    "first_seen": "2026-12-24T14:40:57Z",
@@ -62803,11 +62831,11 @@
  ],
  "meta": {
   "started": "2026-10-14T06:27:48Z",
-  "last_run": "2026-12-25T01:31:06Z",
+  "last_run": "2026-12-25T01:31:44Z",
   "last_log": [
-   "rockstar_site: 0/1",
-   "gnews_en: 99/100",
-   "gnews_ru: 97/100",
+   "rockstar_site: 0/5",
+   "⚠️ gnews_en: HTTP Error 429: Too Many Requests",
+   "gnews_ru: 95/100",
    "gamesbeat: 1/10",
    "vgc: 0/10",
    "insider_gaming: 2/10",
