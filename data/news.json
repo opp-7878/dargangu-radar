@@ -1,99 +1,10 @@
 {
  "stories": [
   {
-   "id": "ac2e47bbedcd",
-   "title": "VODKA ЖИВА: появился проект Vodka Continued v1.0.2 — у оригинала появился наследник Vodka Continued опирается на ту же кодовую базу и пока сфокусирована на GPU ",
-   "first_seen": "2026-12-25T09:31:06Z",
-   "updated": "2026-12-25T09:31:06Z",
-   "items": [
-    {
-     "id": "ac2e47bbedcd",
-     "src": "tg_gta6deluxe",
-     "src_name": "TG @gta6deluxe",
-     "outlet": "",
-     "group": "telegram_ru",
-     "weight": 55,
-     "alert": true,
-     "title": "VODKA ЖИВА: появился проект Vodka Continued v1.0.2 — у оригинала появился наследник Vodka Continued опирается на ту же кодовую базу и пока сфокусирована на GPU ",
-     "url": "https://t.me/gta6deluxe/2849",
-     "ts": "2026-12-25T09:21:52Z",
-     "summary": "❗️ VODKA ЖИВА: появился проект Vodka Continued v1.0.2 — у оригинала появился наследник Vodka Continued опирается на ту же кодовую базу и пока сфокусирована на GPU с 12 ГБ памяти: 😀 Снижен расход VRAM 😀 Уменьшено число фризов и артефактов 😀 Лаунчер получил дизайн с шестью темами оформлений 😀 Следующий шаг – оптимизация под GPU с 8 ГБ памяти Сборку уже проверили на VirusTotal. Блогер H4NK не нашел в исходном коде никакой подозрительной активности новую версию можно скачать тут 😀 Подписаться | Наш чат 😀"
-    }
-   ],
-   "tags": [],
-   "score": 55,
-   "level": "PROBABLE",
-   "alerted": "yellow",
-   "status": "new",
-   "ai": {
-    "title_ru": "VODKA ЖИВА: вышел Vodka Continued v1.0.2",
-    "summary": "У проекта Vodka появился наследник — Vodka Continued v1.0.2 на той же кодовой базе. Сейчас оптимизируют под GPU с 12 ГБ: ниже расход VRAM, меньше фризов и артефактов, лаунчер с шестью темами. По данным TG @gta6deluxe, сборка проверена на VirusTotal, блогер H4NK не нашёл подозрительного кода.",
-    "idea": "Короткий показ запуска Vodka Continued v1.0.2 с акцентом на снижение VRAM и меньше фризов — зачем это нужно игроку. В конце — тизер оптимизации под 8 ГБ.",
-    "hook": "VODKA ЖИВА: вышел Vodka Continued v1.0.2 — меньше VRAM и фризов.",
-    "stars": 3,
-    "scale": 5,
-    "model": "GigaChat-3-Ultra",
-    "at": "2026-12-25T09:31:10Z"
-   },
-   "msg_id": 4042
-  },
-  {
-   "id": "8e2ba4f46c6f",
-   "title": "Grand Theft Auto VI's CNF port hit over 40 FPS in native 4K on a GeForce RTX 5090.",
-   "first_seen": "2026-12-25T09:31:06Z",
-   "updated": "2026-12-25T09:31:06Z",
-   "items": [
-    {
-     "id": "8e2ba4f46c6f",
-     "src": "gnews_en",
-     "src_name": "Google News EN",
-     "outlet": "GameGPU",
-     "group": "media",
-     "weight": 50,
-     "alert": true,
-     "title": "Grand Theft Auto VI's CNF port hit over 40 FPS in native 4K on a GeForce RTX 5090.",
-     "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQaE9CZzJiX1NzVmFoaDFNZ0w0X2hRME84blliTGREWXBIeWNVOWpBYmZrZGRZbm12dmd0aW0td0lmTFNtRGF6NU41ODNpUlNlc3hLLVRmVUxHMlBMNjlzV3llZWpsWWdhVmtQa09IUENnUWtmNEtMMy1COUl6cnBLdld3ckx0M3JLdjVsUGUwR2tCWGZqVm1NVWJ3WmNVYmJhQ2NHbldpTG1fcFFxUnZZZjk5c1lnQ0h0TGIxZA?oc=5",
-     "ts": "2026-12-25T09:23:17Z",
-     "summary": ""
-    }
-   ],
-   "tags": [],
-   "score": 50,
-   "level": "PROBABLE",
-   "alerted": "",
-   "status": "new"
-  },
-  {
-   "id": "2a3792bd6e0e",
-   "title": "Grand Theft Auto VI: a porno show for Generation Z?",
-   "first_seen": "2026-12-25T09:31:06Z",
-   "updated": "2026-12-25T09:31:06Z",
-   "items": [
-    {
-     "id": "2a3792bd6e0e",
-     "src": "gnews_en",
-     "src_name": "Google News EN",
-     "outlet": "www.lvivherald.com",
-     "group": "media",
-     "weight": 50,
-     "alert": true,
-     "title": "Grand Theft Auto VI: a porno show for Generation Z?",
-     "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNRXNsZWN6WVFCOERjTFV0WGEwNVRwcDBmMHpUR2swZktha1UxbFU3MUg3dWJzNEtNNkw2ZlZPMmV1QWhTQlQ3Q2VTWG5ERm9SZkVSVnBfMUZTTDdxbjdZRGRFQl95dHl5YlkzbnNDVlFTaVJ5UVV5WTUyUDNCbzBoX0ZQLVJ3Y2tz?oc=5",
-     "ts": "2026-12-25T09:26:59Z",
-     "summary": ""
-    }
-   ],
-   "tags": [],
-   "score": 50,
-   "level": "PROBABLE",
-   "alerted": "",
-   "status": "new"
-  },
-  {
    "id": "31ddc35735d5",
    "title": "Unofficial GTA VI Windows Project VODKA Shuts Down After Take-Two GitHub Takedown",
    "first_seen": "2026-12-24T17:31:32Z",
-   "updated": "2026-12-25T09:10:54Z",
+   "updated": "2026-12-25T09:50:53Z",
    "items": [
     {
      "id": "31ddc35735d5",
@@ -276,6 +187,19 @@
      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5HeFZmVnZDY0Y5LXJPbHcxdjJsUnhkaFFVMWFOVERDVlpBX2pFX0FtUHNZdmlxM1dpR1BwTGFzbGp5RnVaMHVmdTZmYjZNb0drbmhCM2VWMNIBXEFVX3lxTE05UWFuRmdJa3kxdGVJb2E3akUxSTRzcGhBeFo3WEJBSGpfci1idWJiYTlSTnZfVkpNOFlTMXpfQnlZZlA3NmozZUFWWkRpVTBPZzlXRmNBXzlBV1li?oc=5",
      "ts": "2026-12-25T09:00:00Z",
      "summary": ""
+    },
+    {
+     "id": "826c185752fe",
+     "src": "gnews_ru",
+     "src_name": "Google News RU",
+     "outlet": "CyberMeta",
+     "group": "media_ru",
+     "weight": 40,
+     "alert": true,
+     "title": "Неофициальный ПК-порт GTA 6 VODKA возродился под новым названием",
+     "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQUHBPUlktTlFWWDNTRWhwQ0hCNnNPVGZRSFZSNnFaV2xUTFgwOGNWVTgydTJKNXpyaGpwOVg5dVpxelhpbkpfM3R0VVJmMG1tS1BiakJuZW45dWRpY3JrWDcyekR3V2ZHVXlUODljVHItRGRmM09mVVYwMWNUUWhkaUxqc0t3d2E2S2dpSExVSVVYckRuQ1kyTjdiREgwYkZfLWpMVE5QZw?oc=5",
+     "ts": "2026-12-25T09:37:17Z",
+     "summary": ""
     }
    ],
    "tags": [
@@ -297,6 +221,173 @@
     "at": "2026-12-24T17:31:35Z"
    },
    "msg_id": 4034
+  },
+  {
+   "id": "81fdd25b2743",
+   "title": "«Нам не казалось, что мы лидеры»: один из создателей GTA 3 рассказал, как в Rockstar смотрели на собственный успех",
+   "first_seen": "2026-12-25T09:50:53Z",
+   "updated": "2026-12-25T09:50:53Z",
+   "items": [
+    {
+     "id": "81fdd25b2743",
+     "src": "gnews_ru",
+     "src_name": "Google News RU",
+     "outlet": "VGTimes",
+     "group": "media_ru",
+     "weight": 40,
+     "alert": true,
+     "title": "«Нам не казалось, что мы лидеры»: один из создателей GTA 3 рассказал, как в Rockstar смотрели на собственный успех",
+     "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQQ2tUaW1OSm1xeEl5MGhGc3dIVFZtUnRVUi1Jbk9zY0lsUEludDV3N0ZJNGJmWDZ6UG54b2h1dzNKSDloclFyZjVpajRBUEtTMFpTZG5qSDVfQTRBZ054SERfLUpRS0VHaHBOSEhvemNNcXB3eXRtcHA1NXpiamtNUEdkaTRmWW90UGN2b3NiYlF5eC1pQ0h2cjhrbjY3V1pfOVU2aG1qa0ZkU25kTVZFQTVTRF9XTlNkWDloNE1LbXhjVU5sZm1TSjZoWTA1dnR4QkZ2N2R2dVlfV3Z2aE5EUw?oc=5",
+     "ts": "2026-12-24T21:05:13Z",
+     "summary": ""
+    }
+   ],
+   "tags": [],
+   "score": 40,
+   "level": "PROBABLE",
+   "alerted": "",
+   "status": "new"
+  },
+  {
+   "id": "e7fe9e5df139",
+   "title": "Заброшенный дом в GTA 6 — где найти и какой код от сейфа",
+   "first_seen": "2026-12-25T09:50:53Z",
+   "updated": "2026-12-25T09:50:53Z",
+   "items": [
+    {
+     "id": "e7fe9e5df139",
+     "src": "gnews_ru",
+     "src_name": "Google News RU",
+     "outlet": "VK Play",
+     "group": "media_ru",
+     "weight": 40,
+     "alert": true,
+     "title": "Заброшенный дом в GTA 6 — где найти и какой код от сейфа",
+     "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOSWIydk1GeUJHaHM4OVpIaXhScC1QSWt6NlptY0Q0SG1tN0dnZnJYdXJ6ZnBLSVVmRVh3NGlDd09WZnBWczU2YV93N2syVXZrTW5QOTZlbEQ3SW9lNFNjWGZ5Yl9VU1Nza0o2a3FGZWxXejJiQmJ3TXFZdnoyZjl6Mk5PNk14TzRGc0ZEWDBrZUU?oc=5",
+     "ts": "2026-12-25T09:20:56Z",
+     "summary": ""
+    }
+   ],
+   "tags": [],
+   "score": 40,
+   "level": "PROBABLE",
+   "alerted": "",
+   "status": "new"
+  },
+  {
+   "id": "d1de226785c7",
+   "title": "Датамайнеры нашли 357 отсутствующих в GTA 6 транспортных средств",
+   "first_seen": "2026-12-25T09:50:53Z",
+   "updated": "2026-12-25T09:50:53Z",
+   "items": [
+    {
+     "id": "d1de226785c7",
+     "src": "gnews_ru",
+     "src_name": "Google News RU",
+     "outlet": "Techora.ru",
+     "group": "media_ru",
+     "weight": 40,
+     "alert": true,
+     "title": "Датамайнеры нашли 357 отсутствующих в GTA 6 транспортных средств",
+     "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOM1YyLWE1QjRZYklvcFJNVUVkNnRoc01BNmFOWEs5MlFOTGtqRTBNWm8tejk2SE5ITTI0cktMdkNsSldPbDdnX3pfOUY5MEhXNHNPbHpWdDg2SXVwTUFlU1Z5X0tKdE5qM2YxQzJYRGkxVnhsaHY1UW1kMG5udmJNM2x5Qy1uN3RELUE?oc=5",
+     "ts": "2026-12-25T09:35:34Z",
+     "summary": ""
+    }
+   ],
+   "tags": [],
+   "score": 40,
+   "level": "PROBABLE",
+   "alerted": "",
+   "status": "new"
+  },
+  {
+   "id": "ac2e47bbedcd",
+   "title": "VODKA ЖИВА: появился проект Vodka Continued v1.0.2 — у оригинала появился наследник Vodka Continued опирается на ту же кодовую базу и пока сфокусирована на GPU ",
+   "first_seen": "2026-12-25T09:31:06Z",
+   "updated": "2026-12-25T09:31:06Z",
+   "items": [
+    {
+     "id": "ac2e47bbedcd",
+     "src": "tg_gta6deluxe",
+     "src_name": "TG @gta6deluxe",
+     "outlet": "",
+     "group": "telegram_ru",
+     "weight": 55,
+     "alert": true,
+     "title": "VODKA ЖИВА: появился проект Vodka Continued v1.0.2 — у оригинала появился наследник Vodka Continued опирается на ту же кодовую базу и пока сфокусирована на GPU ",
+     "url": "https://t.me/gta6deluxe/2849",
+     "ts": "2026-12-25T09:21:52Z",
+     "summary": "❗️ VODKA ЖИВА: появился проект Vodka Continued v1.0.2 — у оригинала появился наследник Vodka Continued опирается на ту же кодовую базу и пока сфокусирована на GPU с 12 ГБ памяти: 😀 Снижен расход VRAM 😀 Уменьшено число фризов и артефактов 😀 Лаунчер получил дизайн с шестью темами оформлений 😀 Следующий шаг – оптимизация под GPU с 8 ГБ памяти Сборку уже проверили на VirusTotal. Блогер H4NK не нашел в исходном коде никакой подозрительной активности новую версию можно скачать тут 😀 Подписаться | Наш чат 😀"
+    }
+   ],
+   "tags": [],
+   "score": 55,
+   "level": "PROBABLE",
+   "alerted": "yellow",
+   "status": "new",
+   "ai": {
+    "title_ru": "VODKA ЖИВА: вышел Vodka Continued v1.0.2",
+    "summary": "У проекта Vodka появился наследник — Vodka Continued v1.0.2 на той же кодовой базе. Сейчас оптимизируют под GPU с 12 ГБ: ниже расход VRAM, меньше фризов и артефактов, лаунчер с шестью темами. По данным TG @gta6deluxe, сборка проверена на VirusTotal, блогер H4NK не нашёл подозрительного кода.",
+    "idea": "Короткий показ запуска Vodka Continued v1.0.2 с акцентом на снижение VRAM и меньше фризов — зачем это нужно игроку. В конце — тизер оптимизации под 8 ГБ.",
+    "hook": "VODKA ЖИВА: вышел Vodka Continued v1.0.2 — меньше VRAM и фризов.",
+    "stars": 3,
+    "scale": 5,
+    "model": "GigaChat-3-Ultra",
+    "at": "2026-12-25T09:31:10Z"
+   },
+   "msg_id": 4042
+  },
+  {
+   "id": "8e2ba4f46c6f",
+   "title": "Grand Theft Auto VI's CNF port hit over 40 FPS in native 4K on a GeForce RTX 5090.",
+   "first_seen": "2026-12-25T09:31:06Z",
+   "updated": "2026-12-25T09:31:06Z",
+   "items": [
+    {
+     "id": "8e2ba4f46c6f",
+     "src": "gnews_en",
+     "src_name": "Google News EN",
+     "outlet": "GameGPU",
+     "group": "media",
+     "weight": 50,
+     "alert": true,
+     "title": "Grand Theft Auto VI's CNF port hit over 40 FPS in native 4K on a GeForce RTX 5090.",
+     "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQaE9CZzJiX1NzVmFoaDFNZ0w0X2hRME84blliTGREWXBIeWNVOWpBYmZrZGRZbm12dmd0aW0td0lmTFNtRGF6NU41ODNpUlNlc3hLLVRmVUxHMlBMNjlzV3llZWpsWWdhVmtQa09IUENnUWtmNEtMMy1COUl6cnBLdld3ckx0M3JLdjVsUGUwR2tCWGZqVm1NVWJ3WmNVYmJhQ2NHbldpTG1fcFFxUnZZZjk5c1lnQ0h0TGIxZA?oc=5",
+     "ts": "2026-12-25T09:23:17Z",
+     "summary": ""
+    }
+   ],
+   "tags": [],
+   "score": 50,
+   "level": "PROBABLE",
+   "alerted": "",
+   "status": "new"
+  },
+  {
+   "id": "2a3792bd6e0e",
+   "title": "Grand Theft Auto VI: a porno show for Generation Z?",
+   "first_seen": "2026-12-25T09:31:06Z",
+   "updated": "2026-12-25T09:31:06Z",
+   "items": [
+    {
+     "id": "2a3792bd6e0e",
+     "src": "gnews_en",
+     "src_name": "Google News EN",
+     "outlet": "www.lvivherald.com",
+     "group": "media",
+     "weight": 50,
+     "alert": true,
+     "title": "Grand Theft Auto VI: a porno show for Generation Z?",
+     "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNRXNsZWN6WVFCOERjTFV0WGEwNVRwcDBmMHpUR2swZktha1UxbFU3MUg3dWJzNEtNNkw2ZlZPMmV1QWhTQlQ3Q2VTWG5ERm9SZkVSVnBfMUZTTDdxbjdZRGRFQl95dHl5YlkzbnNDVlFTaVJ5UVV5WTUyUDNCbzBoX0ZQLVJ3Y2tz?oc=5",
+     "ts": "2026-12-25T09:26:59Z",
+     "summary": ""
+    }
+   ],
+   "tags": [],
+   "score": 50,
+   "level": "PROBABLE",
+   "alerted": "",
+   "status": "new"
   },
   {
    "id": "cc6993c2149c",
@@ -62574,132 +62665,15 @@
    "level": "PROBABLE",
    "alerted": "",
    "status": "new"
-  },
-  {
-   "id": "4cf13829d84d",
-   "title": "Florida carjacker said he was so drunk he thought he was still playing ‘GTA VI,' police say",
-   "first_seen": "2026-12-17T15:50:59Z",
-   "updated": "2026-12-18T09:50:51Z",
-   "items": [
-    {
-     "id": "4cf13829d84d",
-     "src": "gnews_en",
-     "src_name": "Google News EN",
-     "outlet": "NBC 5 Dallas-Fort Worth",
-     "group": "media",
-     "weight": 50,
-     "alert": true,
-     "title": "Florida carjacker said he was so drunk he thought he was still playing ‘GTA VI,' police say",
-     "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQRzY0X1l1NTJwdlpkNUpyYUxkaE9oT3Y0aGRuYmlRQjQ2QngtSllLOXpaRzhmcFlHLVVVVlEwU3I3QmhvRk52N0FBMVB5d0hiWTZQR1RaUGZNbXpLem1Wb09uMGQ2Z2ttNFBtdEtabVVYZDBueHVRRmVETXphQmw1THhGMEQ0LUxKOUc0RzVNRGxSTHJvS09GRnR4djBrQ21vaWRSbGN1YjM4aXd4aDkxeTd1TdIBuwFBVV95cUxOZWVKOVVlRkk5djhaQ1ZOOG51MmZCMTVVbnpKNF96VTJOYkwzamlRQldQX1Q1VGZYT18yZG8wclRCSVB0cUNSOGp2WTU0TFpzdndpclJrWnNYOEhQdnJYYnBOTU5vd3otUExJZWJhdzV5ODJ6Vkp2eDlzSXhpTjk5TXB0YlR6R1hfek5tX1ByeWI4a0l0U042c28xRHMtSDNzRXA2Sl82SUJxMkpNci1VSVEtLVJoVzlNbmRJ?oc=5",
-     "ts": "2026-12-17T14:04:17Z",
-     "summary": ""
-    },
-    {
-     "id": "80dd4aac57c8",
-     "src": "gnews_en",
-     "src_name": "Google News EN",
-     "outlet": "NBC Connecticut",
-     "group": "media",
-     "weight": 50,
-     "alert": true,
-     "title": "Florida carjacker said he was so drunk he thought he was still playing ‘GTA VI,' police say",
-     "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNc2lVcmJ5MkZSaHZKZkhuR2VXRS10SS1VQlU5MThDdXhHWGcxeFZfeWF6aDdQOUFHLTk4Y2NtQ3BNRlplcUU4NUJ4aW5DWjFSVzM0NGlUekJvTXpTVG5DcXdOVXpWZjMxLUpvUDZXNjlBTUlpc2o5NjI1Xy16MFFsVFBTMDFPZUxQM0VmN21XM29SOF9Yd3d5em9rSUJtdnJVYWFnVzlKVlVxM0VWUG5ZeXViNjJrd2V5YzJwTER30gHGAUFVX3lxTE80V1k0N1RZT1YxODhmUWF6ZUw0SlE4Mi0xVFMzZjZ1TDFRU0VkcGFRdDFrenBob1RzZzY2Z05OZXd5UUwwbUI0Y3IwTG1IbTBGQTlEamprVUw5aXJkcFVjOW5aSThSQzlCSEdtMUs2TUZFdDdVWkFzSllOYWVIYnJ1MUdtVjFfTVF3Y0JvNnp4Skg0NlJzM05YYWUtcjlGbmI2VV9lYlV0V2RocDQ3N09qV1VRVHhtTmVxcmhsTHdyeVNQZDlQUQ?oc=5",
-     "ts": "2026-12-17T14:04:17Z",
-     "summary": ""
-    },
-    {
-     "id": "46bac0fe7d31",
-     "src": "gtaboom",
-     "src_name": "GTA Boom",
-     "outlet": "",
-     "group": "fansite",
-     "weight": 45,
-     "alert": true,
-     "title": "Florida Man Told Police He Was So Drunk He Thought He Was Still Playing GTA 6",
-     "url": "https://www.gtaboom.com/florida-man-told-police-he-was-so-drunk-he-thought-he-was-still-playing-gta-6-c374",
-     "ts": "2026-12-18T09:10:15Z",
-     "summary": "A Florida man accused of breaking into a pickup told police he played GTA 6, was \"tired of being poor\" and was too drunk to tell game from reality."
-    },
-    {
-     "id": "e163e161cc2f",
-     "src": "gnews_en",
-     "src_name": "Google News EN",
-     "outlet": "GTA BOOM",
-     "group": "media",
-     "weight": 50,
-     "alert": true,
-     "title": "Florida Man Told Police He Was So Drunk He Thought He Was Still Playing GTA 6",
-     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOMWN6c2lmOTJ6MWZjRWlvU0xhWVlzQm9JZWlkbTlEc0w2OFpUb2dPMWh1X2taZFFCM2hIMjhiSVFjOTJCYVpySVZDN2E0RGV1V1NnOExHNXF1ZGRnRzRLcnRNOFl0US1LVGM5dFJueW5jVEdELTBGcHZvczhmZmMyTlV3ZHpId1huMXNVckJCd0o0Q2NxUTk3ei1MVW5ITkQ1cVBRektGckN3UQ?oc=5",
-     "ts": "2026-12-18T09:10:17Z",
-     "summary": ""
-    }
-   ],
-   "tags": [],
-   "score": 74,
-   "level": "PROBABLE",
-   "alerted": "late",
-   "status": "new"
-  },
-  {
-   "id": "550bb20c0673",
-   "title": "GTA 6 beaten in 21 hours – world record holder delivers scathing verdict",
-   "first_seen": "2026-12-18T09:50:51Z",
-   "updated": "2026-12-18T09:50:51Z",
-   "items": [
-    {
-     "id": "550bb20c0673",
-     "src": "gnews_en",
-     "src_name": "Google News EN",
-     "outlet": "Notebookcheck",
-     "group": "media",
-     "weight": 50,
-     "alert": true,
-     "title": "GTA 6 beaten in 21 hours – world record holder delivers scathing verdict",
-     "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPNEpib1hLSjhjVW9TQWxFYjU4Y0tTNmZ4RXpVR3BjU25YVHpoRWI4RWd6STFCcXdhRWFQamVSWkhKTTM0OW9LTGpCNEZlbkg3VjJFcUxFdUZiT2VyRncwWkRnWmhHWENIMVJZd1JGN3RzLV9UMklqUTduM0ZVeUNYZnRiRHhSbUtKRGt2NUlaeHFIb0Qzb3FRMk85UnBPTW1WSW5IWURFOFlGc05NQjBRcnJXWEFyZw?oc=5",
-     "ts": "2026-12-18T09:38:00Z",
-     "summary": ""
-    }
-   ],
-   "tags": [],
-   "score": 50,
-   "level": "PROBABLE",
-   "alerted": "",
-   "status": "new"
-  },
-  {
-   "id": "9c67f98e1786",
-   "title": "GTA VI устанавливает очередной рекорд.",
-   "first_seen": "2026-12-18T09:50:51Z",
-   "updated": "2026-12-18T09:50:51Z",
-   "items": [
-    {
-     "id": "9c67f98e1786",
-     "src": "gnews_ru",
-     "src_name": "Google News RU",
-     "outlet": "Vietnam.vn",
-     "group": "media_ru",
-     "weight": 40,
-     "alert": true,
-     "title": "GTA VI устанавливает очередной рекорд.",
-     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE0zYXFnNDIxbGo1b05xakphNFQ1M3AzZ2pwakRrRmRxRVE1ZGMxX3o4bUktLWZNaHVYWUlpNHd1YlQxeF9NOS1fT05MMno5Q0JPcFhXMG1hUEhkXzQ?oc=5",
-     "ts": "2026-12-18T09:40:18Z",
-     "summary": ""
-    }
-   ],
-   "tags": [],
-   "score": 40,
-   "level": "PROBABLE",
-   "alerted": "",
-   "status": "new"
   }
  ],
  "meta": {
   "started": "2026-10-14T06:27:48Z",
-  "last_run": "2026-12-25T09:40:52Z",
+  "last_run": "2026-12-25T09:50:53Z",
   "last_log": [
-   "rockstar_site: 0/8",
+   "rockstar_site: 0/9",
    "gnews_en: 95/100",
-   "gnews_ru: 81/100",
+   "gnews_ru: 90/100",
    "gamesbeat: 1/10",
    "vgc: 0/10",
    "insider_gaming: 2/10",
