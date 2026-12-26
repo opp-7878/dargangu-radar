@@ -4,7 +4,7 @@
    "id": "5408b3268b66",
    "title": "Rockstar Trademarks GTA VI Online Launcher ‘SixM’",
    "first_seen": "2026-12-25T08:20:50Z",
-   "updated": "2026-12-26T03:31:08Z",
+   "updated": "2026-12-26T03:40:51Z",
    "items": [
     {
      "id": "5408b3268b66",
@@ -330,6 +330,19 @@
      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPTjlwV3hfTEg5VGFJRFNIS3BTR1NUOFY3VjJXT1RWSlNMTS1tMUlYN0tZZWg1LVdtUGp4QUJ3QUpNMi1uWDJyaG5tNGh2QTJmVjVsYnZVT3hNRGxFbHVYZndoMzRnVmRhMUlkdU5wZkJzWXZXNUNsOTFlVERxUmdZcG1hZEQxdk40ZlMtRHRBSEZfd2pGMmtSQjlObnZDY24tV1NZN0NYRGlzMDZOZEowc0s1NUE5WjNtM3ltWU83T2lmSTVUMWdvRzNDYUVZRG5IVzdyaXU1dw?oc=5",
      "ts": "2026-12-26T03:24:55Z",
      "summary": ""
+    },
+    {
+     "id": "78acaea0aa12",
+     "src": "gnews_ru",
+     "src_name": "Google News RU",
+     "outlet": "Techora.ru",
+     "group": "media_ru",
+     "weight": 40,
+     "alert": true,
+     "title": "Неофициальный ПК-порт GTA 6: лаунчер 2.7.0 объединил поддержку AMD и NVIDIA",
+     "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE11OVJNUF9PZW94UEVYUUtuQU1HbnhjaWRvRDg2ZDUxUTdQMXFaQjdHa2FDTFpzMGZnbDR2d0RqdGsxdEczODY2d19aRWtIY1N5YmJrNGtmNXN2eVlKVERBdDVhWFpZUW5uOTN5cDIxZkJmUFBVYXBhT0lxWQ?oc=5",
+     "ts": "2026-12-26T03:33:15Z",
+     "summary": ""
     }
    ],
    "tags": [
@@ -341,6 +354,32 @@
    "score": 95,
    "level": "PROBABLE",
    "alerted": "late",
+   "status": "new"
+  },
+  {
+   "id": "ded4f9a949b2",
+   "title": "Voice of GTA VI character Arlo talks to Local 10 News",
+   "first_seen": "2026-12-26T03:40:51Z",
+   "updated": "2026-12-26T03:40:51Z",
+   "items": [
+    {
+     "id": "ded4f9a949b2",
+     "src": "gnews_en",
+     "src_name": "Google News EN",
+     "outlet": "WPLG Local 10",
+     "group": "media",
+     "weight": 50,
+     "alert": true,
+     "title": "Voice of GTA VI character Arlo talks to Local 10 News",
+     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPVVFKUXEwbWNyNXRMY1BQVzZtV245aEc4R3JkR3JGbEstYVotTFhkWEJhaVNjSldQcE1KSklOU29KTEZfQW9JYWplRGthQ1luZ0hzTlZLNDRLTmNuaFJKcWxvbXV1SS12VVliT18tWEdHZFpqbF84ajFVQ3ptNmxaX0NaTDI3ZFBKa00tR2Y2Z1dOMU13LTlCcjJoMkxaRURIZ1E?oc=5",
+     "ts": "2026-12-26T03:29:54Z",
+     "summary": ""
+    }
+   ],
+   "tags": [],
+   "score": 50,
+   "level": "PROBABLE",
+   "alerted": "",
    "status": "new"
   },
   {
@@ -58217,11 +58256,11 @@
  ],
  "meta": {
   "started": "2026-10-14T06:27:48Z",
-  "last_run": "2026-12-26T03:31:08Z",
+  "last_run": "2026-12-26T03:40:51Z",
   "last_log": [
    "rockstar_site: 0/6",
    "gnews_en: 98/100",
-   "gnews_ru: 84/100",
+   "gnews_ru: 87/100",
    "gamesbeat: 0/10",
    "vgc: 0/10",
    "insider_gaming: 3/10",
