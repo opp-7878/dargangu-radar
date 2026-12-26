@@ -1,6 +1,32 @@
 {
  "stories": [
   {
+   "id": "248ccf325adf",
+   "title": "Rockstar Quietly Adds GTA 6 Vignette Option But There’s a Catch",
+   "first_seen": "2026-12-26T13:01:17Z",
+   "updated": "2026-12-26T13:01:17Z",
+   "items": [
+    {
+     "id": "248ccf325adf",
+     "src": "gnews_en",
+     "src_name": "Google News EN",
+     "outlet": "VICE",
+     "group": "media",
+     "weight": 50,
+     "alert": true,
+     "title": "Rockstar Quietly Adds GTA 6 Vignette Option But There’s a Catch",
+     "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNNFJDVWZWSEJyVFJiZGdya2FnRV9EQ3dUMEZjdERfRTluek5SWlpjbjIyZWhtRnQ5aWZiYjIwVml3WV9VeWExSjQyV0wwZ2Z5S2VpLTVIeFNLZ1FieGM1azVaR1VsWkEyb2tsZVl6dFRSQjZaNVZzWURfRDR2Z0JMNlZ5UkVBVC16WVBkOHJEbms4TnVjY0lMUzNtRQ?oc=5",
+     "ts": "2026-12-26T12:56:05Z",
+     "summary": ""
+    }
+   ],
+   "tags": [],
+   "score": 50,
+   "level": "PROBABLE",
+   "alerted": "",
+   "status": "new"
+  },
+  {
    "id": "375d5617f7a8",
    "title": "Hidden GTA VI Setting Revealed, Rockstar To Fix A Major Complaint",
    "first_seen": "2026-12-26T12:50:55Z",
@@ -58559,11 +58585,11 @@
  ],
  "meta": {
   "started": "2026-10-14T06:27:48Z",
-  "last_run": "2026-12-26T12:50:55Z",
+  "last_run": "2026-12-26T13:01:17Z",
   "last_log": [
-   "rockstar_site: 0/5",
+   "rockstar_site: 0/6",
    "gnews_en: 97/100",
-   "gnews_ru: 89/100",
+   "⚠️ gnews_ru: HTTP Error 429: Too Many Requests",
    "gamesbeat: 0/10",
    "vgc: 0/10",
    "insider_gaming: 3/10",
