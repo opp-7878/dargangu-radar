@@ -1,6 +1,60 @@
 {
  "stories": [
   {
+   "id": "9c49ac4ea693",
+   "title": "Can I Play GTA 6 On PC? You Can With This Port But There’s a Catch",
+   "first_seen": "2026-12-26T19:40:55Z",
+   "updated": "2026-12-26T19:40:55Z",
+   "items": [
+    {
+     "id": "9c49ac4ea693",
+     "src": "gnews_en",
+     "src_name": "Google News EN",
+     "outlet": "HotHardware",
+     "group": "media",
+     "weight": 50,
+     "alert": true,
+     "title": "Can I Play GTA 6 On PC? You Can With This Port But There’s a Catch",
+     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1iV2h0NlFjZnptOWZET3dyM2lCbTJEbDFKNnZsaXdkOEdhWW9MNlNFQ2FyNHI3UnhsbW9zWUk2Y2tQUUJCUDVMc3VMX3lUWV9veDlOVC01cG95MGxmNEJOQllLTmNHWGFlS1d3?oc=5",
+     "ts": "2026-12-26T18:30:00Z",
+     "summary": ""
+    }
+   ],
+   "tags": [
+    "ПК"
+   ],
+   "score": 65,
+   "level": "PROBABLE",
+   "alerted": "dup",
+   "status": "new"
+  },
+  {
+   "id": "58a3b78cf183",
+   "title": "\"Let's make gaming history\": Soulja Boy wants a game mixing 50 Cent: Bulletproof and GTA 6",
+   "first_seen": "2026-12-26T19:40:55Z",
+   "updated": "2026-12-26T19:40:55Z",
+   "items": [
+    {
+     "id": "58a3b78cf183",
+     "src": "gnews_en",
+     "src_name": "Google News EN",
+     "outlet": "Inven Global",
+     "group": "media",
+     "weight": 50,
+     "alert": true,
+     "title": "\"Let's make gaming history\": Soulja Boy wants a game mixing 50 Cent: Bulletproof and GTA 6",
+     "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOU0RvYkZDcV9SQlZ4WURzVWt1SDF5QmpfZXVpc2VTTU9hWjRWSkVVM3lYVmUwelhfdWdtbXg4SXRsWURmaVd0STQxVUI2UjNjbzRhQnpYdzhZZFBYbjloX1l3QlBDa1o3emlXN0poajVWRV9IbVNoOXN6cFdaRFpZYzlkeVpRNEdyTnN1ZEk2SjRfQl9LcG9UZHVMcGUwV0J1R1Y1TldEX2RJNGZ4ajQ1NVB6M1ViZDlJM3RQN05Dd2YzeGJlR2c0?oc=5",
+     "ts": "2026-12-26T19:27:44Z",
+     "summary": ""
+    }
+   ],
+   "tags": [],
+   "score": 50,
+   "level": "PROBABLE",
+   "alerted": "",
+   "status": "new"
+  },
+  {
    "id": "399da8d0b354",
    "title": "GTA 6 SixM Trademark: Filings, RP Mods & Details",
    "first_seen": "2026-12-26T19:31:13Z",
@@ -58174,11 +58228,11 @@
  ],
  "meta": {
   "started": "2026-10-14T06:27:48Z",
-  "last_run": "2026-12-26T19:31:13Z",
+  "last_run": "2026-12-26T19:40:55Z",
   "last_log": [
-   "⚠️ rockstar_site: HTTP Error 429: Too Many Requests",
-   "gnews_en: 99/100",
-   "⚠️ gnews_ru: HTTP Error 429: Too Many Requests",
+   "rockstar_site: 0/4",
+   "gnews_en: 98/100",
+   "gnews_ru: 88/100",
    "gamesbeat: 0/10",
    "vgc: 0/10",
    "insider_gaming: 2/10",
