@@ -1,6 +1,32 @@
 {
  "stories": [
   {
+   "id": "8b468765924a",
+   "title": "Unofficial version of GTA 6 PengVIn gives at least 40 FPS on Radeon RX 9070 XT with ray tracing at 1440p without upscaling",
+   "first_seen": "2026-12-26T00:01:32Z",
+   "updated": "2026-12-26T00:01:32Z",
+   "items": [
+    {
+     "id": "8b468765924a",
+     "src": "gnews_en",
+     "src_name": "Google News EN",
+     "outlet": "GameGPU",
+     "group": "media",
+     "weight": 50,
+     "alert": true,
+     "title": "Unofficial version of GTA 6 PengVIn gives at least 40 FPS on Radeon RX 9070 XT with ray tracing at 1440p without upscaling",
+     "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPOGxDQTNUWXZISWJrLWZWOXRqckY5c01uZWRMQktPMmp4RERrdDBnNkkyYk4xVFJueW5iWlZqVXllS3hKYURUcnNvQXB3amJId0NIYVNMckhLSFJZX0I1cWsxa19hTnVqNUJFd0labl9kUzQ1cjljbTNmekE2UHYtLVo2RFJxRHlSMVNiTHBNMEEyemtYTmpIcXlvdldkdnFLcW9lQUQtWTFvc2Z6alp0ajdmM3E5VkJrS3dqT202WWp6X3lNdVJsV1cwOGwzbHN1SExhVklfX2c5YVp3eDNlQ2drME5jTktfeXljRGpnQ3Y?oc=5",
+     "ts": "2026-12-25T23:48:30Z",
+     "summary": ""
+    }
+   ],
+   "tags": [],
+   "score": 50,
+   "level": "PROBABLE",
+   "alerted": "",
+   "status": "new"
+  },
+  {
    "id": "5408b3268b66",
    "title": "Rockstar Trademarks GTA VI Online Launcher ‘SixM’",
    "first_seen": "2026-12-25T08:20:50Z",
@@ -58990,11 +59016,11 @@
  ],
  "meta": {
   "started": "2026-10-14T06:27:48Z",
-  "last_run": "2026-12-25T23:50:56Z",
+  "last_run": "2026-12-26T00:01:32Z",
   "last_log": [
-   "rockstar_site: 0/6",
+   "⚠️ rockstar_site: HTTP Error 429: Too Many Requests",
    "gnews_en: 97/100",
-   "gnews_ru: 87/100",
+   "⚠️ gnews_ru: HTTP Error 429: Too Many Requests",
    "gamesbeat: 0/10",
    "vgc: 0/10",
    "insider_gaming: 3/10",
