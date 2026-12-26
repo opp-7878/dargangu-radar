@@ -1,6 +1,32 @@
 {
  "stories": [
   {
+   "id": "c8489e6beb0b",
+   "title": "Неофициальная версия GTA 6 PengVIn выдаёт минимум 40 FPS на Radeon RX 9070 XT с трассировкой лучей в 1440p без апскейлинга",
+   "first_seen": "2026-12-26T00:10:53Z",
+   "updated": "2026-12-26T00:10:53Z",
+   "items": [
+    {
+     "id": "c8489e6beb0b",
+     "src": "gnews_ru",
+     "src_name": "Google News RU",
+     "outlet": "GameGPU",
+     "group": "media_ru",
+     "weight": 40,
+     "alert": true,
+     "title": "Неофициальная версия GTA 6 PengVIn выдаёт минимум 40 FPS на Radeon RX 9070 XT с трассировкой лучей в 1440p без апскейлинга",
+     "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPUW13ZFJLZXVTZzQyVFhDS0RLZktwaEk3UnVLTnQ2VmVDdkxfN09sUzJXRko5WEp6MUlic0ZoNkJSNnF1UmwtS2tSeGwzMW5FQnNQRVlVRVBXNTluNGlwODRlWHRtYllDOXNkUUxDck1CU0s1VDhydmRPT1NKX3hnSGlteWxUYXYzUlF4dkRaVEtTYjhGMjlZR25ENFFrQk51elNyM0I1dzhDa282cGJOSy1BYlRnOE0yOWhhRVNHcDQtNF82cGk0U190aDh4R2NvYWpqWi13Ulkxa05XamFWOHdMUVJFTk84dHJQdg?oc=5",
+     "ts": "2026-12-25T23:48:30Z",
+     "summary": ""
+    }
+   ],
+   "tags": [],
+   "score": 40,
+   "level": "PROBABLE",
+   "alerted": "",
+   "status": "new"
+  },
+  {
    "id": "8b468765924a",
    "title": "Unofficial version of GTA 6 PengVIn gives at least 40 FPS on Radeon RX 9070 XT with ray tracing at 1440p without upscaling",
    "first_seen": "2026-12-26T00:01:32Z",
@@ -59016,11 +59042,11 @@
  ],
  "meta": {
   "started": "2026-10-14T06:27:48Z",
-  "last_run": "2026-12-26T00:01:32Z",
+  "last_run": "2026-12-26T00:10:53Z",
   "last_log": [
-   "⚠️ rockstar_site: HTTP Error 429: Too Many Requests",
+   "rockstar_site: 0/7",
    "gnews_en: 97/100",
-   "⚠️ gnews_ru: HTTP Error 429: Too Many Requests",
+   "gnews_ru: 87/100",
    "gamesbeat: 0/10",
    "vgc: 0/10",
    "insider_gaming: 3/10",
