@@ -1,47 +1,10 @@
 {
  "stories": [
   {
-   "id": "cc5982b7cfdb",
-   "title": "38,000 Doctors want Rockstar to ban violence in GTA 6 hospitals",
-   "first_seen": "2026-12-26T15:10:56Z",
-   "updated": "2026-12-26T15:10:56Z",
-   "items": [
-    {
-     "id": "cc5982b7cfdb",
-     "src": "dexerto_gta",
-     "src_name": "Dexerto GTA",
-     "outlet": "",
-     "group": "media",
-     "weight": 60,
-     "alert": true,
-     "title": "38,000 Doctors want Rockstar to ban violence in GTA 6 hospitals",
-     "url": "https://www.dexerto.com/gta/38000-doctors-want-rockstar-to-ban-violence-in-gta-6-hospitals-3439299/",
-     "ts": "2026-12-26T15:07:29Z",
-     "summary": "A group representing 38,000 ER doctors wants GTA 6’s hospitals turned into no-violence zones."
-    }
-   ],
-   "tags": [],
-   "score": 60,
-   "level": "PROBABLE",
-   "alerted": "yellow",
-   "status": "new",
-   "ai": {
-    "title_ru": "38 000 врачей просят Rockstar запретить насилие в больницах GTA 6",
-    "summary": "Ассоциация, представляющая 38 000 врачей скорой помощи, просит Rockstar сделать больницы GTA 6 зонами без насилия. Об этом сообщает Dexerto со ссылкой на обращение медиков.",
-    "idea": "Короткая нарезка: медики в халатах и игроки в GTA 6 спорят о «тихих» больницах. Зрителю интересно, реально ли Rockstar пойдёт на такой шаг.",
-    "hook": "38 тысяч врачей просят Rockstar: не стреляйте в больницах GTA 6.",
-    "stars": 3,
-    "scale": 5,
-    "model": "GigaChat-3-Ultra",
-    "at": "2026-12-26T15:11:00Z"
-   },
-   "msg_id": 4073
-  },
-  {
    "id": "0bf87a5d44f7",
    "title": "New Rockstar Trademark Hints at Major GTA 6 Online Features",
    "first_seen": "2026-12-25T19:20:54Z",
-   "updated": "2026-12-26T15:01:16Z",
+   "updated": "2026-12-26T15:20:53Z",
    "items": [
     {
      "id": "0bf87a5d44f7",
@@ -224,6 +187,19 @@
      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNbTZyUkVIS243RjVBUUFkclgzRDg2WXRQVlZXbHJqY0txYjlqbjZFdjk5S2xBd2djMGxDMzJDWnlra3lla3RTQy1mMnh5YlFhaFJMMUFEQ1piUWZ2WTJPbGZUcS1rQmVlZWFPZzBlUGRSV21VTGpsV0Exd2Uwdl90YUFkOV9GcTBoQ3c?oc=5",
      "ts": "2026-12-26T14:57:02Z",
      "summary": ""
+    },
+    {
+     "id": "d1b8e92cc700",
+     "src": "gnews_en",
+     "src_name": "Google News EN",
+     "outlet": "ScreenRant",
+     "group": "media",
+     "weight": 50,
+     "alert": true,
+     "title": "GTA 6 Online Features Potentially Uncovered In New Trademark Filing",
+     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5MWW1VZGRlb1ZzeG1zQU9PR3ZWYy1zMHQ3MFo4czV5T1FQRWg4OFhhby1wYTVra1E2OXB5aU1BeU52VFJTLWZJam9xbm92TXN1aTdvbTRDRER1dFFxTW54bmhqS2VUc3d0QVVoMXEtMFY3Zw?oc=5",
+     "ts": "2026-12-26T15:14:17Z",
+     "summary": ""
     }
    ],
    "tags": [
@@ -247,6 +223,69 @@
     "at": "2026-12-25T19:20:58Z"
    },
    "msg_id": 4056
+  },
+  {
+   "id": "858e1c27a2bd",
+   "title": "How to Get the Batmobile in GTA 6 – Bulletproof Car Build",
+   "first_seen": "2026-12-26T15:20:53Z",
+   "updated": "2026-12-26T15:20:53Z",
+   "items": [
+    {
+     "id": "858e1c27a2bd",
+     "src": "gnews_en",
+     "src_name": "Google News EN",
+     "outlet": "VICE",
+     "group": "media",
+     "weight": 50,
+     "alert": true,
+     "title": "How to Get the Batmobile in GTA 6 – Bulletproof Car Build",
+     "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBDbUNNM0pKalpFMUd3MEhlLXdBUDkyNWRoMTNyM2FGZ1NpdkpDOXBjSWY2bVUzVDd3SFlFTEt0YzJCdGZSbTAxbHRFa24tazRudkFRLXpJczdrODZOLTRhdkNMeDN6V3hCNkEyMFRfc0k2N0VHcUVaY2l3?oc=5",
+     "ts": "2026-12-26T15:11:23Z",
+     "summary": ""
+    }
+   ],
+   "tags": [],
+   "score": 50,
+   "level": "PROBABLE",
+   "alerted": "",
+   "status": "new"
+  },
+  {
+   "id": "cc5982b7cfdb",
+   "title": "38,000 Doctors want Rockstar to ban violence in GTA 6 hospitals",
+   "first_seen": "2026-12-26T15:10:56Z",
+   "updated": "2026-12-26T15:10:56Z",
+   "items": [
+    {
+     "id": "cc5982b7cfdb",
+     "src": "dexerto_gta",
+     "src_name": "Dexerto GTA",
+     "outlet": "",
+     "group": "media",
+     "weight": 60,
+     "alert": true,
+     "title": "38,000 Doctors want Rockstar to ban violence in GTA 6 hospitals",
+     "url": "https://www.dexerto.com/gta/38000-doctors-want-rockstar-to-ban-violence-in-gta-6-hospitals-3439299/",
+     "ts": "2026-12-26T15:07:29Z",
+     "summary": "A group representing 38,000 ER doctors wants GTA 6’s hospitals turned into no-violence zones."
+    }
+   ],
+   "tags": [],
+   "score": 60,
+   "level": "PROBABLE",
+   "alerted": "yellow",
+   "status": "new",
+   "ai": {
+    "title_ru": "38 000 врачей просят Rockstar запретить насилие в больницах GTA 6",
+    "summary": "Ассоциация, представляющая 38 000 врачей скорой помощи, просит Rockstar сделать больницы GTA 6 зонами без насилия. Об этом сообщает Dexerto со ссылкой на обращение медиков.",
+    "idea": "Короткая нарезка: медики в халатах и игроки в GTA 6 спорят о «тихих» больницах. Зрителю интересно, реально ли Rockstar пойдёт на такой шаг.",
+    "hook": "38 тысяч врачей просят Rockstar: не стреляйте в больницах GTA 6.",
+    "stars": 3,
+    "scale": 5,
+    "model": "GigaChat-3-Ultra",
+    "at": "2026-12-26T15:11:00Z"
+   },
+   "msg_id": 4073
   },
   {
    "id": "9201d2b052ec",
@@ -58319,11 +58358,11 @@
  ],
  "meta": {
   "started": "2026-10-14T06:27:48Z",
-  "last_run": "2026-12-26T15:11:00Z",
+  "last_run": "2026-12-26T15:20:53Z",
   "last_log": [
-   "rockstar_site: 0/6",
-   "gnews_en: 98/100",
-   "gnews_ru: 90/100",
+   "rockstar_site: 0/5",
+   "gnews_en: 97/100",
+   "gnews_ru: 87/100",
    "gamesbeat: 0/10",
    "vgc: 0/10",
    "insider_gaming: 2/10",
