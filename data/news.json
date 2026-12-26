@@ -1,6 +1,62 @@
 {
  "stories": [
   {
+   "id": "2ba27ce27f47",
+   "title": "[СМИ] GTA 6 выйдет на ПК в I квартале 2027 года, чтобы отбить огромный бюджет",
+   "first_seen": "2026-12-26T18:20:55Z",
+   "updated": "2026-12-26T18:20:55Z",
+   "items": [
+    {
+     "id": "2ba27ce27f47",
+     "src": "gnews_ru",
+     "src_name": "Google News RU",
+     "outlet": "GoHa.Ru",
+     "group": "media_ru",
+     "weight": 40,
+     "alert": true,
+     "title": "[СМИ] GTA 6 выйдет на ПК в I квартале 2027 года, чтобы отбить огромный бюджет",
+     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQbEtLZkU5eGxzRzdjdHkycl8yVWFvck1ncU1RVGhlRW91OXBFd3ZqOEtlX2U5Ql81WDZxMnQxS1FJcG55WjI0UWlKcDhMeXRNcWppY0RoVjdqOC1RcXJIZnlVVlNuUllnWG9CQzVCNmJUamtDY2duZG83YlhqX25MTFd4LVBpNW9hV0hHaE5saURTZTh4NVJZNm1GZ29FbVRiRFd0N19n?oc=5",
+     "ts": "2026-12-26T11:00:43Z",
+     "summary": ""
+    }
+   ],
+   "tags": [
+    "ПК"
+   ],
+   "score": 55,
+   "level": "PROBABLE",
+   "alerted": "late",
+   "status": "new"
+  },
+  {
+   "id": "a22be16d2269",
+   "title": "Electric Callboy's Nico Sallach Defends GTA 6 Against Online Hate",
+   "first_seen": "2026-12-26T18:20:55Z",
+   "updated": "2026-12-26T18:20:55Z",
+   "items": [
+    {
+     "id": "a22be16d2269",
+     "src": "gnews_en",
+     "src_name": "Google News EN",
+     "outlet": "destroy all fanboys!",
+     "group": "media",
+     "weight": 50,
+     "alert": true,
+     "title": "Electric Callboy's Nico Sallach Defends GTA 6 Against Online Hate",
+     "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNaFV4ek4xTlJSY2NnRUM0VzJqVDNWaFRXX3UtOUZTM1p6NDBDelRaeV9KaW05d0xuU01wZnA3bnpFTmZlaVZpVUh4ZzlwYUV1dGlLVG4xN3dRVEdET281V1BfdlNaZndpZ1g5MUlCMkFjREU2Z25sQUpYSWZxdERNX1NB?oc=5",
+     "ts": "2026-12-26T18:12:24Z",
+     "summary": ""
+    }
+   ],
+   "tags": [
+    "Online"
+   ],
+   "score": 65,
+   "level": "PROBABLE",
+   "alerted": "dup",
+   "status": "new"
+  },
+  {
    "id": "79a60f6a547d",
    "title": "Modder ports GTA V world into GTA VI and shows the result",
    "first_seen": "2026-12-25T20:40:51Z",
@@ -58062,128 +58118,11 @@
    "level": "PROBABLE",
    "alerted": "",
    "status": "new"
-  },
-  {
-   "id": "d55c805652c2",
-   "title": "A test of the unofficial GTA VI VODKA port v0.8.0 showed 89 FPS with DLSS 3x in 1440p.",
-   "first_seen": "2026-12-19T09:40:51Z",
-   "updated": "2026-12-19T18:10:57Z",
-   "items": [
-    {
-     "id": "d55c805652c2",
-     "src": "gnews_en",
-     "src_name": "Google News EN",
-     "outlet": "GameGPU",
-     "group": "media",
-     "weight": 50,
-     "alert": true,
-     "title": "A test of the unofficial GTA VI VODKA port v0.8.0 showed 89 FPS with DLSS 3x in 1440p.",
-     "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOUHpBVGpRUzEyT3RVSlRMbHRJZUszdkRIV0JybjN4alRFQWRQMTBNN1htbmRzWVhpR2hhS2RoWXUtY0dCTjZGT3I3S1FPNHJNTjdJRlVDVGV4WUNNNm5zVVBPdGpaQlE1eHFnaE1TWEx4N1NfMGxyZGZHQ2hrRVZDcWcxdnBqUkVjNGY4ak95aUZYMVFQaGx4TG11aWVxOTFuRGw4MzlZZUd6RHIzOVQ4Zw?oc=5",
-     "ts": "2026-12-19T09:31:18Z",
-     "summary": ""
-    },
-    {
-     "id": "07ca50b140c4",
-     "src": "gnews_ru",
-     "src_name": "Google News RU",
-     "outlet": "GameGPU",
-     "group": "media_ru",
-     "weight": 40,
-     "alert": true,
-     "title": "Тест неофициального порта GTA VI VODKA v0.8.0 показал 89 FPS с DLSS 3x в 1440p",
-     "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPYlBZU2htb2pTc0FPcndWeUlFNkMwcGk3X3lsVVpXY1JsT3JfektRdjMxMGg4UllRTnFxVGowalZPcTEyc3hQRXZEc1Q2WXJGRjdhUGhyRENGOGRKWGYyUmFvaUZ6ODFEeXpUY1hNNkd5N1RIUTNQUTBMOHFadzJZRDdtamUtLXpETHoxU0Y4VlNPOHllblBGQXBLU1VOT0tjRTFRZTg0NzRqVTVR?oc=5",
-     "ts": "2026-12-19T09:31:18Z",
-     "summary": ""
-    }
-   ],
-   "tags": [],
-   "score": 50,
-   "level": "PROBABLE",
-   "alerted": "",
-   "status": "new"
-  },
-  {
-   "id": "311ce76e97ab",
-   "title": "Dynamic Traffic Colours - Modding GTA 5 Into GTA 6",
-   "first_seen": "2026-12-19T18:10:57Z",
-   "updated": "2026-12-19T18:10:57Z",
-   "items": [
-    {
-     "id": "311ce76e97ab",
-     "src": "gnews_en",
-     "src_name": "Google News EN",
-     "outlet": "Yahoo Tech",
-     "group": "media",
-     "weight": 50,
-     "alert": true,
-     "title": "Dynamic Traffic Colours - Modding GTA 5 Into GTA 6",
-     "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQSGpnSUY4UVg3ZFg5YlIxZERSMHhzWnBRTXZRc2hPOVcxOW9oRFZoclp3TmxRTjkweDF5ZUUxQnhTcVVBYl9YZ2Y2MUJFU1hyQ0k2eEZLM1dmR2VUNElNeE9aTkZWOWFqSDdPakppNzFvRmMwbEZQOVYyMkVtejhfbk5jS1lpNDg?oc=5",
-     "ts": "2026-12-19T18:00:00Z",
-     "summary": ""
-    }
-   ],
-   "tags": [],
-   "score": 50,
-   "level": "PROBABLE",
-   "alerted": "",
-   "status": "new"
-  },
-  {
-   "id": "c80c69069839",
-   "title": "Rockstar Games designed the Leonida map in GTA 6 with future expansions in mind.",
-   "first_seen": "2026-12-19T18:10:57Z",
-   "updated": "2026-12-19T18:10:57Z",
-   "items": [
-    {
-     "id": "c80c69069839",
-     "src": "gnews_en",
-     "src_name": "Google News EN",
-     "outlet": "GameGPU",
-     "group": "media",
-     "weight": 50,
-     "alert": true,
-     "title": "Rockstar Games designed the Leonida map in GTA 6 with future expansions in mind.",
-     "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOWUF4V3hhamVkSV9TdTl3MXhnVVU4emM1a3lkcjhrQWlra01jMjVoTlRXNEp4cDM2ZXBpYjBWZ3ExOG1pakZ4RFN6ODJpTm9fTk15U0ZTREl6dkd6bG5aaGNQYmp0WWx0MVZ6WjQ3N0gtblhrOGZEeHk1NlI5ODJXMkVNNU5QeFY4UFFfd0o1UXJzd3VEQkZlMTBpVjVXQ1lSU050aTA0OWc3emE2OFBOVHczeDBvdzAtVnh5SUlTMXo?oc=5",
-     "ts": "2026-12-19T18:04:24Z",
-     "summary": ""
-    }
-   ],
-   "tags": [],
-   "score": 50,
-   "level": "PROBABLE",
-   "alerted": "",
-   "status": "new"
-  },
-  {
-   "id": "906afd27c53f",
-   "title": "Rockstar Games спроектировала карту Leonida в GTA 6 с расчетом на будущие расширения",
-   "first_seen": "2026-12-19T18:10:57Z",
-   "updated": "2026-12-19T18:10:57Z",
-   "items": [
-    {
-     "id": "906afd27c53f",
-     "src": "gnews_ru",
-     "src_name": "Google News RU",
-     "outlet": "GameGPU",
-     "group": "media_ru",
-     "weight": 40,
-     "alert": true,
-     "title": "Rockstar Games спроектировала карту Leonida в GTA 6 с расчетом на будущие расширения",
-     "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNcGEtU2YyZHQyaTV0ZHM2bXgwT2pMSHVOWC1VN3FHdk41bjRQbXhrak9JRU1oWGRmWG5leHctQXhRN3F4LWNkdmo4TkVrd3dleUdSLVFBdDN1RktmbHp2eXdaLW5raXlObFdfcWl6TDdaUXBCZnVkRHUtQVlCVzZJUElYRWNzZzFoWjZndzhkYUR0dVZUMGxUUExTR3RYR3JUZGFuZGdydm5MZ2lvMnRfM0ZEajA5cXJYTEtvbg?oc=5",
-     "ts": "2026-12-19T18:04:24Z",
-     "summary": ""
-    }
-   ],
-   "tags": [],
-   "score": 40,
-   "level": "PROBABLE",
-   "alerted": "",
-   "status": "new"
   }
  ],
  "meta": {
   "started": "2026-10-14T06:27:48Z",
-  "last_run": "2026-12-26T18:10:55Z",
+  "last_run": "2026-12-26T18:20:55Z",
   "last_log": [
    "rockstar_site: 0/4",
    "gnews_en: 99/100",
