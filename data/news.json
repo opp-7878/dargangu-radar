@@ -1,6 +1,47 @@
 {
  "stories": [
   {
+   "id": "375d5617f7a8",
+   "title": "Hidden GTA VI Setting Revealed, Rockstar To Fix A Major Complaint",
+   "first_seen": "2026-12-26T12:50:55Z",
+   "updated": "2026-12-26T12:50:55Z",
+   "items": [
+    {
+     "id": "375d5617f7a8",
+     "src": "gnews_en",
+     "src_name": "Google News EN",
+     "outlet": "RockstarINTEL",
+     "group": "media",
+     "weight": 55,
+     "alert": true,
+     "title": "Hidden GTA VI Setting Revealed, Rockstar To Fix A Major Complaint",
+     "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPR2t3eUR1WFozR1pCSlJGaE1ub1ZiQTJkN01RWGlxcy11NVBoaVNaMTU4V25VZDk5MFZsbF9CUlpTc3hURlUzTkp2VUNSbEJKVTNLZldqcjFkVmN6RFhTWjc4T2c4SjQxZDQwMTBvWTMtanJNUEoxU3JCMGp1d0xtdnJubUlJLWNsWEI1TlREWTZ3UV9SOHc?oc=5",
+     "ts": "2026-12-26T12:42:04Z",
+     "summary": ""
+    },
+    {
+     "id": "c45e0c5a1a62",
+     "src": "rockstarintel",
+     "src_name": "Rockstar INTEL",
+     "outlet": "",
+     "group": "fansite",
+     "weight": 55,
+     "alert": true,
+     "title": "Hidden GTA VI Setting Revealed, Rockstar To Fix A Major Complaint",
+     "url": "https://rockstarintel.com/hidden-gta-vi-setting-revealed-rockstar-to-fix-a-major-complaint/",
+     "ts": "2026-12-26T12:42:04Z",
+     "summary": "Rockstar Games are set to fix one of the biggest complaints about GTA VI. That’s according to a reputable dataminer who has discovered a new setting that’s currently hidden. Ever since the game released, players have been complaining about the camera vignette that darkens the edges of the screen. Rockstar opted to use this feature [...] The post Hidden GTA VI Setting Revealed, Rockstar To Fix A Major Complaint appeared first on RockstarINTEL ."
+    }
+   ],
+   "tags": [
+    "анонс"
+   ],
+   "score": 78,
+   "level": "PROBABLE",
+   "alerted": "dup",
+   "status": "new"
+  },
+  {
    "id": "0f44b89db72c",
    "title": "Unreleased GTA VI build nears 60 FPS at 4K DLSS Quality on an RTX 5090, but suffers from 9 FPS lows",
    "first_seen": "2026-12-26T12:31:08Z",
@@ -58514,51 +58555,25 @@
    "level": "PROBABLE",
    "alerted": "",
    "status": "new"
-  },
-  {
-   "id": "6d41afb9d9d6",
-   "title": "How to Get Gold Camo in GTA 6 (Shootist Trophy/Achievement Guide)",
-   "first_seen": "2026-12-19T12:50:50Z",
-   "updated": "2026-12-19T12:50:50Z",
-   "items": [
-    {
-     "id": "6d41afb9d9d6",
-     "src": "gnews_en",
-     "src_name": "Google News EN",
-     "outlet": "Beebom",
-     "group": "media",
-     "weight": 50,
-     "alert": true,
-     "title": "How to Get Gold Camo in GTA 6 (Shootist Trophy/Achievement Guide)",
-     "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBVTWhobDJMM0xEMVRoQm9kVlJDVEgxeExicFNZWDZ6V0trTjdlYVhma1J6YTQtMDVHSVFBNEFWVUpySEYzMGVOWXF3bGxZcGxYLWFXNmZqSjJQS28tcWc?oc=5",
-     "ts": "2026-12-19T07:40:00Z",
-     "summary": ""
-    }
-   ],
-   "tags": [],
-   "score": 50,
-   "level": "PROBABLE",
-   "alerted": "",
-   "status": "new"
   }
  ],
  "meta": {
   "started": "2026-10-14T06:27:48Z",
-  "last_run": "2026-12-26T12:40:53Z",
+  "last_run": "2026-12-26T12:50:55Z",
   "last_log": [
-   "rockstar_site: 0/6",
+   "rockstar_site: 0/5",
    "gnews_en: 97/100",
-   "gnews_ru: 90/100",
+   "gnews_ru: 89/100",
    "gamesbeat: 0/10",
    "vgc: 0/10",
    "insider_gaming: 3/10",
    "ign: 0/20",
    "eurogamer: 0/100",
    "dexerto_gta: 0/50",
-   "rockstarintel: 2/10",
+   "rockstarintel: 3/10",
    "gtaboom: 5/30",
    "⚠️ reddit: HTTP Error 404: Not Found",
-   "tg_gtavistar: 5/18",
+   "tg_gtavistar: 4/18",
    "tg_gta6deluxe: 12/18",
    "tg_gta6_m: 0/1",
    "tg_gta6newsdaily: 0/17"
