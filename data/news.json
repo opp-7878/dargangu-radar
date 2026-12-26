@@ -1,6 +1,86 @@
 {
  "stories": [
   {
+   "id": "71515de8e143",
+   "title": "GTA RUS | Новости GTA 6 и GTA Online",
+   "first_seen": "2026-12-26T18:40:53Z",
+   "updated": "2026-12-26T18:40:53Z",
+   "items": [
+    {
+     "id": "71515de8e143",
+     "src": "gnews_ru",
+     "src_name": "Google News RU",
+     "outlet": "ВКонтакте",
+     "group": "media_ru",
+     "weight": 40,
+     "alert": true,
+     "title": "GTA RUS | Новости GTA 6 и GTA Online",
+     "url": "https://news.google.com/rss/articles/CBMiOEFVX3lxTE10RS1FSk1ENm1raTdnVFpIYzZraElXb1NQcWF0NHZBQ19JYjZLeTVDT2J1NGlkZEo2?oc=5",
+     "ts": "2026-12-26T09:41:16Z",
+     "summary": ""
+    }
+   ],
+   "tags": [
+    "Online"
+   ],
+   "score": 55,
+   "level": "PROBABLE",
+   "alerted": "late",
+   "status": "new"
+  },
+  {
+   "id": "232fab140f99",
+   "title": "Энтузиасты-моддеры GTA VI обещают серверы на 512 игроков до выхода официального онлайн-режима",
+   "first_seen": "2026-12-26T18:40:53Z",
+   "updated": "2026-12-26T18:40:53Z",
+   "items": [
+    {
+     "id": "232fab140f99",
+     "src": "gnews_ru",
+     "src_name": "Google News RU",
+     "outlet": "Overclockers.ru",
+     "group": "media_ru",
+     "weight": 40,
+     "alert": true,
+     "title": "Энтузиасты-моддеры GTA VI обещают серверы на 512 игроков до выхода официального онлайн-режима",
+     "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPam1NeWxKcllDQWxqOEk2ZUhhcmQzZk5UMTJ6b3dJMF9kN1hON0U5d290OS1meElIQjZmNTFjQ2sxSDNLbmZuYzNDREE1akltdUw2d2JWSm1VdHdTdmhNNE9FSVlDRUNyNjBpZ3BVLXNHaVdXUEE2TTI1LTNRQXZzUjBfSDQwR1NmU3NYRDRUUEtPVUdZRXk2U0tFMmZzMC1GdHRSTmZHcmYwcV9uLWZpQUtjWUVDVV83YWxTbUxqdkJTaGo0eFpBajZBZ0Vtd1l2MFNXcG9obmNERlNNOXA00gHeAUFVX3lxTE1IcUR5ZnR5M29MeWxwTzhBblAxcm55REtVUUNSamVKMDNpR0NlWExCRExhVnMyUG1PV0huMHBGTU5OZmthVU1tWEJwUDZvSThxUnBOZTlXeWJmczFjZ2JROHJmWVlod19Ec3J4Rjl5Q3ZmQkVVcTQ1cXBHTEluNHlLT0tydWl0RFJGX0J4ZFVva2JQZTNmSHhCVk5NLTRpaGF1Ynh5cmZpN0FwRDVpX2VyTWlDWWJ6RGhwMnlLVzJKS3pVQzNxS0drclRKMHNsQUdEVWRnOEhHWE9wUktsUQ?oc=5",
+     "ts": "2026-12-26T18:03:00Z",
+     "summary": ""
+    }
+   ],
+   "tags": [],
+   "score": 40,
+   "level": "PROBABLE",
+   "alerted": "",
+   "status": "new"
+  },
+  {
+   "id": "8bbe7a77416c",
+   "title": "An RTX 5090 Nearly Hits 60 FPS in an Unofficial GTA VI Build",
+   "first_seen": "2026-12-26T18:40:53Z",
+   "updated": "2026-12-26T18:40:53Z",
+   "items": [
+    {
+     "id": "8bbe7a77416c",
+     "src": "gnews_en",
+     "src_name": "Google News EN",
+     "outlet": "Gadget Review",
+     "group": "media",
+     "weight": 50,
+     "alert": true,
+     "title": "An RTX 5090 Nearly Hits 60 FPS in an Unofficial GTA VI Build",
+     "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOYlF4a3poTmlaTF9maUlqZERBblVrY0U0b2RpRlVPRFBMbHBpRmpvV0h0ZkdPZ3NSZi1NcVhWR0xPN2IybnVuRXc0QXBtVF9qU3JKb0xXTVAzVlpGVUFsTTZKU1RsQUtiMU9obkdzd3ROeVBSSGdwZ256c1lRMXVxd3l0TFB4MXlrcFpFNU1fdV9VZ0U?oc=5",
+     "ts": "2026-12-26T18:26:42Z",
+     "summary": ""
+    }
+   ],
+   "tags": [],
+   "score": 50,
+   "level": "PROBABLE",
+   "alerted": "",
+   "status": "new"
+  },
+  {
    "id": "0bf87a5d44f7",
    "title": "New Rockstar Trademark Hints at Major GTA 6 Online Features",
    "first_seen": "2026-12-25T19:20:54Z",
@@ -58083,7 +58163,7 @@
  ],
  "meta": {
   "started": "2026-10-14T06:27:48Z",
-  "last_run": "2026-12-26T18:31:11Z",
+  "last_run": "2026-12-26T18:40:53Z",
   "last_log": [
    "rockstar_site: 0/4",
    "gnews_en: 99/100",
