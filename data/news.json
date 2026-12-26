@@ -1,6 +1,95 @@
 {
  "stories": [
   {
+   "id": "6596f5c67c79",
+   "title": "Akamai Says It Served Nearly 2 Exabytes of GTA 6 and Blocked Dozens of Attacks",
+   "first_seen": "2026-12-25T20:10:53Z",
+   "updated": "2026-12-26T03:11:28Z",
+   "items": [
+    {
+     "id": "6596f5c67c79",
+     "src": "gtaboom",
+     "src_name": "GTA Boom",
+     "outlet": "",
+     "group": "fansite",
+     "weight": 45,
+     "alert": true,
+     "title": "Akamai Says It Delivered Nearly 2 Exabytes of GTA 6 While Blocking Dozens of DDoS Attacks at Launch",
+     "url": "https://www.gtaboom.com/akamai-says-it-delivered-nearly-2-exabytes-of-gta-6-while-blocking-dozens-of-ddos-attacks-at-launch-f5bc",
+     "ts": "2026-12-25T20:07:22Z",
+     "summary": "Akamai delivered more than 1,990 petabytes of GTA 6 to consoles and blocked dozens of DDoS attacks on Rockstar at launch, the largest at 471 Gbps."
+    },
+    {
+     "id": "e9eeb5d9ba89",
+     "src": "gnews_en",
+     "src_name": "Google News EN",
+     "outlet": "GTA BOOM",
+     "group": "media",
+     "weight": 50,
+     "alert": true,
+     "title": "Akamai Says It Served Nearly 2 Exabytes of GTA 6 and Blocked Dozens of Attacks",
+     "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNZTdsZXc0Y3hqeUwtZm1qTUozNjlpWDZsQzhnSk9iNkJWdWZORGJ5b0pZcDVmOXozNjR0YTlBQTdyZUpfOC1tNEYxcWpLalpQcjl2aXdHbFRCdGRHLXRfUGR2Tm9EVkNqQXNiT3RTLURvTzVqR1ItdlA0SmRWOUFIbDNraFh4eXh1TzhCVDF3Wl9VTjFKVEZqUnlYampCUkZDT0dOWDliMkxTSHMtSFd2SE5oM3ZXXzJfZjFmbFlDVXZFMjdybFhF?oc=5",
+     "ts": "2026-12-25T20:07:23Z",
+     "summary": ""
+    },
+    {
+     "id": "339723af952d",
+     "src": "gnews_en",
+     "src_name": "Google News EN",
+     "outlet": "destroy all fanboys!",
+     "group": "media",
+     "weight": 50,
+     "alert": true,
+     "title": "Akamai Delivered Nearly 2 Exabytes of GTA 6 at Launch",
+     "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQWXZnN0oxODVYbF9HMUVmOGU2MUpXN1hvbGp3aERPVHMxdmNZRVV6X1hCZHRub3VQcEZzcWFDVkd4bzliRkdHUUo4SkRsUFJqQlNxT3ZNdWtoaG9BenkwbHJ3aC1pdXNfRXRObW1MRk1fMFktR3JOMEVzLVZIUS10RDNfa192NDMyRHQw?oc=5",
+     "ts": "2026-12-26T02:54:33Z",
+     "summary": ""
+    }
+   ],
+   "tags": [],
+   "score": 66,
+   "level": "PROBABLE",
+   "alerted": "yellow",
+   "status": "new",
+   "ai": {
+    "title_ru": "❗️ GTA 6: почти 2 эксабайта данных и защита от DDoS на старте",
+    "summary": "По данным Akamai, на запуске GTA 6 компания доставила почти 2 эксабайта данных на консоли и отразила десятки DDoS-атак на Rockstar. Самая крупная атака достигала 471 Гбит/с.",
+    "idea": "Короткий ролик с инфографикой: шкала «почти 2 эксабайта» и пики DDoS-атак. Зрителю интересно увидеть масштаб нагрузки на запуске и как это отразилось на игре.",
+    "hook": "Почти 2 эксабайта данных за запуск GTA 6 — и DDoS до 471 Гбит/с.",
+    "stars": 4,
+    "scale": 5,
+    "model": "GigaChat-3-Ultra",
+    "at": "2026-12-25T20:11:01Z"
+   },
+   "msg_id": 4057
+  },
+  {
+   "id": "754a510a2cc5",
+   "title": "Most Expensive Clothes in GTA 6 for Jason and Lucia",
+   "first_seen": "2026-12-26T03:11:28Z",
+   "updated": "2026-12-26T03:11:28Z",
+   "items": [
+    {
+     "id": "754a510a2cc5",
+     "src": "gnews_en",
+     "src_name": "Google News EN",
+     "outlet": "Yahoo Tech",
+     "group": "media",
+     "weight": 50,
+     "alert": true,
+     "title": "Most Expensive Clothes in GTA 6 for Jason and Lucia",
+     "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPV3ZzdlJ6dG5SUTBPdldsaGJuaXd6TVpELU9oam5lU193eV9HWjdmWmRTTGxHdXhoSm9EYmtISXp3d0RKVHZlZTRJU2VpeGM2cXZfb0ctNWxUZE5GVXNYT1lqREVGMjNxeGJTZUh5RHVQZUtUbXdOZ1psWGFhR1RGc3VTVzVablFPSHc?oc=5",
+     "ts": "2026-12-25T14:36:49Z",
+     "summary": ""
+    }
+   ],
+   "tags": [],
+   "score": 50,
+   "level": "PROBABLE",
+   "alerted": "",
+   "status": "new"
+  },
+  {
    "id": "f47bef206696",
    "title": "Издатель GTA VI пытается получить права на название, которое уже используют авторы фанатского мультиплеера",
    "first_seen": "2026-12-26T03:01:21Z",
@@ -1616,56 +1705,6 @@
    "status": "new",
    "ai_fail": 2,
    "ai_error": "ValueError: нет полей: title_ru"
-  },
-  {
-   "id": "6596f5c67c79",
-   "title": "Akamai Says It Served Nearly 2 Exabytes of GTA 6 and Blocked Dozens of Attacks",
-   "first_seen": "2026-12-25T20:10:53Z",
-   "updated": "2026-12-25T20:10:53Z",
-   "items": [
-    {
-     "id": "6596f5c67c79",
-     "src": "gtaboom",
-     "src_name": "GTA Boom",
-     "outlet": "",
-     "group": "fansite",
-     "weight": 45,
-     "alert": true,
-     "title": "Akamai Says It Delivered Nearly 2 Exabytes of GTA 6 While Blocking Dozens of DDoS Attacks at Launch",
-     "url": "https://www.gtaboom.com/akamai-says-it-delivered-nearly-2-exabytes-of-gta-6-while-blocking-dozens-of-ddos-attacks-at-launch-f5bc",
-     "ts": "2026-12-25T20:07:22Z",
-     "summary": "Akamai delivered more than 1,990 petabytes of GTA 6 to consoles and blocked dozens of DDoS attacks on Rockstar at launch, the largest at 471 Gbps."
-    },
-    {
-     "id": "e9eeb5d9ba89",
-     "src": "gnews_en",
-     "src_name": "Google News EN",
-     "outlet": "GTA BOOM",
-     "group": "media",
-     "weight": 50,
-     "alert": true,
-     "title": "Akamai Says It Served Nearly 2 Exabytes of GTA 6 and Blocked Dozens of Attacks",
-     "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNZTdsZXc0Y3hqeUwtZm1qTUozNjlpWDZsQzhnSk9iNkJWdWZORGJ5b0pZcDVmOXozNjR0YTlBQTdyZUpfOC1tNEYxcWpLalpQcjl2aXdHbFRCdGRHLXRfUGR2Tm9EVkNqQXNiT3RTLURvTzVqR1ItdlA0SmRWOUFIbDNraFh4eXh1TzhCVDF3Wl9VTjFKVEZqUnlYampCUkZDT0dOWDliMkxTSHMtSFd2SE5oM3ZXXzJfZjFmbFlDVXZFMjdybFhF?oc=5",
-     "ts": "2026-12-25T20:07:23Z",
-     "summary": ""
-    }
-   ],
-   "tags": [],
-   "score": 58,
-   "level": "PROBABLE",
-   "alerted": "yellow",
-   "status": "new",
-   "ai": {
-    "title_ru": "❗️ GTA 6: почти 2 эксабайта данных и защита от DDoS на старте",
-    "summary": "По данным Akamai, на запуске GTA 6 компания доставила почти 2 эксабайта данных на консоли и отразила десятки DDoS-атак на Rockstar. Самая крупная атака достигала 471 Гбит/с.",
-    "idea": "Короткий ролик с инфографикой: шкала «почти 2 эксабайта» и пики DDoS-атак. Зрителю интересно увидеть масштаб нагрузки на запуске и как это отразилось на игре.",
-    "hook": "Почти 2 эксабайта данных за запуск GTA 6 — и DDoS до 471 Гбит/с.",
-    "stars": 4,
-    "scale": 5,
-    "model": "GigaChat-3-Ultra",
-    "at": "2026-12-25T20:11:01Z"
-   },
-   "msg_id": 4057
   },
   {
    "id": "aaa814ba83c0",
@@ -58159,65 +58198,15 @@
    "level": "PROBABLE",
    "alerted": "",
    "status": "new"
-  },
-  {
-   "id": "525190ea5e33",
-   "title": "GTA 6 Turnt Nipper .38 Location: Free Pistol in Bobcat Bight",
-   "first_seen": "2026-12-19T01:20:48Z",
-   "updated": "2026-12-19T03:10:51Z",
-   "items": [
-    {
-     "id": "525190ea5e33",
-     "src": "gtaboom",
-     "src_name": "GTA Boom",
-     "outlet": "",
-     "group": "fansite",
-     "weight": 45,
-     "alert": true,
-     "title": "GTA 6 Turnt Nipper .38 Location: Free Pistol in Bobcat Bight",
-     "url": "https://www.gtaboom.com/gta-6-turnt-nipper-38-location-6105",
-     "ts": "2026-12-19T01:12:05Z",
-     "summary": "We shot the paraglider ropes at Bobcat Bight’s northwest tip and picked up the free Turnt Nipper.38 with a red dot sight from the fallen seat."
-    },
-    {
-     "id": "1c1b9417d6ab",
-     "src": "gnews_en",
-     "src_name": "Google News EN",
-     "outlet": "GTA BOOM",
-     "group": "media",
-     "weight": 50,
-     "alert": true,
-     "title": "GTA 6 Turnt Nipper .38 Location: Free Pistol in Bobcat Bight",
-     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE45RWdiNUoyejM1ZGxlMUNpcHdyY3c2TmhpMGp0R090djZUcVhVNjlLa3RYU3B6Nm5BNHI3bHBJckw5clAtbjFRYzcyLUlYaUpBa2tqankyRHlzUGREeFRMOWttTHhxb19oOHJj?oc=5",
-     "ts": "2026-12-19T01:21:36Z",
-     "summary": ""
-    }
-   ],
-   "tags": [],
-   "score": 58,
-   "level": "PROBABLE",
-   "alerted": "yellow",
-   "status": "new",
-   "ai": {
-    "title_ru": "Бесплатный пистолет Turnt Nipper .38 в GTA 6: где взять",
-    "summary": "В GTA 6 в локации Bobcat Bight можно бесплатно взять пистолет Turnt Nipper .38 с красной точкой. По данным GTA Boom, нужно подстрелить стропы параплана на северо-западе мыса и подобрать оружие с упавшего сиденья.",
-    "idea": "Короткий гайд-таймлайн: летим к северо-западу Bobcat Bight, стреляем по стропам параплана, подбираем Turnt Nipper .38 с красной точкой. Зрителю полезно — бесплатное оружие с точным прицелом без гринда.",
-    "hook": "Бесплатный пистолет с красной точкой в GTA 6 — за 10 секунд.",
-    "stars": 3,
-    "scale": 5,
-    "model": "GigaChat-3-Ultra",
-    "at": "2026-12-19T03:10:54Z"
-   },
-   "msg_id": 3808
   }
  ],
  "meta": {
   "started": "2026-10-14T06:27:48Z",
-  "last_run": "2026-12-26T03:01:21Z",
+  "last_run": "2026-12-26T03:11:28Z",
   "last_log": [
-   "rockstar_site: 0/5",
-   "⚠️ gnews_en: HTTP Error 429: Too Many Requests",
-   "gnews_ru: 88/100",
+   "rockstar_site: 0/4",
+   "gnews_en: 98/100",
+   "gnews_ru: 84/100",
    "gamesbeat: 0/10",
    "vgc: 0/10",
    "insider_gaming: 3/10",
