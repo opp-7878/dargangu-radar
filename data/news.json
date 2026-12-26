@@ -58328,41 +58328,15 @@
    "level": "PROBABLE",
    "alerted": "dup",
    "status": "new"
-  },
-  {
-   "id": "7cd7f3b1e8d7",
-   "title": "GTA 6: Best Car Customization and Upgrades Guide",
-   "first_seen": "2026-12-19T15:20:55Z",
-   "updated": "2026-12-19T15:20:55Z",
-   "items": [
-    {
-     "id": "7cd7f3b1e8d7",
-     "src": "gnews_en",
-     "src_name": "Google News EN",
-     "outlet": "KeenGamer",
-     "group": "media",
-     "weight": 50,
-     "alert": true,
-     "title": "GTA 6: Best Car Customization and Upgrades Guide",
-     "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPc1VlaXdwZGU3d3dkV1ZEdW1TaHdta081YXlrVXNvNTRXNlM4cnZscjUzQnpqZVlzYldTUnpQSzlJSHpGUUxkVndjODVNRHY3Qnl0TV9oM1Y4SGdLTUpzSzhEd18xdU5VSXAzVzdfMXFuR0ZLMWZPRUZyanR3SzlRUHJ1QllEOERweF9selljWHoxanpK?oc=5",
-     "ts": "2026-12-19T15:07:38Z",
-     "summary": ""
-    }
-   ],
-   "tags": [],
-   "score": 50,
-   "level": "PROBABLE",
-   "alerted": "",
-   "status": "new"
   }
  ],
  "meta": {
   "started": "2026-10-14T06:27:48Z",
-  "last_run": "2026-12-26T15:20:53Z",
+  "last_run": "2026-12-26T15:31:23Z",
   "last_log": [
-   "rockstar_site: 0/5",
-   "gnews_en: 97/100",
-   "gnews_ru: 87/100",
+   "⚠️ rockstar_site: HTTP Error 429: Too Many Requests",
+   "⚠️ gnews_en: HTTP Error 429: Too Many Requests",
+   "gnews_ru: 89/100",
    "gamesbeat: 0/10",
    "vgc: 0/10",
    "insider_gaming: 2/10",
