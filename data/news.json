@@ -1,6 +1,32 @@
 {
  "stories": [
   {
+   "id": "7ffd86bce5fe",
+   "title": "10 Best Hit Products of 2026: GTA 6's Record Launch, Apple's Foldable iPhone Duo and Gadgets Everyone Wanted",
+   "first_seen": "2026-12-26T02:01:15Z",
+   "updated": "2026-12-26T02:01:15Z",
+   "items": [
+    {
+     "id": "7ffd86bce5fe",
+     "src": "gnews_en",
+     "src_name": "Google News EN",
+     "outlet": "International Business Times Australia",
+     "group": "media",
+     "weight": 50,
+     "alert": true,
+     "title": "10 Best Hit Products of 2026: GTA 6's Record Launch, Apple's Foldable iPhone Duo and Gadgets Everyone Wanted",
+     "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOd1RmQmhQM3lsWUE5SHRCVUhlVDFGTjdxb2I2N0xpVFZWbUVLejFZcHh4TENuRWpTblRIWVhVMURiaU1xaXAxLXQwOERhMzJxa0UwZklPeU9TY3ZhN0hIcXJCTE5WVmlqUmxkZXJSMDBhWXJldWlwSW5McklLdjF2ekpVLS1wMFc0U2c?oc=5",
+     "ts": "2026-12-26T00:23:26Z",
+     "summary": ""
+    }
+   ],
+   "tags": [],
+   "score": 50,
+   "level": "PROBABLE",
+   "alerted": "",
+   "status": "new"
+  },
+  {
    "id": "d89a055bca5a",
    "title": "Micro Theft ESP32 is the perfect game for tinkerers who have GTA 6 FOMO",
    "first_seen": "2026-12-26T01:40:50Z",
@@ -58194,39 +58220,13 @@
     "at": "2026-12-18T15:11:16Z"
    },
    "msg_id": 3776
-  },
-  {
-   "id": "e241e7390437",
-   "title": "GTA 6 Players Find New Infinite Money Glitch That Uses Ladders",
-   "first_seen": "2026-12-19T02:01:13Z",
-   "updated": "2026-12-19T02:01:13Z",
-   "items": [
-    {
-     "id": "e241e7390437",
-     "src": "gnews_en",
-     "src_name": "Google News EN",
-     "outlet": "OpenCritic",
-     "group": "media",
-     "weight": 50,
-     "alert": true,
-     "title": "GTA 6 Players Find New Infinite Money Glitch That Uses Ladders",
-     "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPZVB6TjVqMUc0VzlpVDJDNmtFa043R1QzSVpKZnVFNXQxeEhpMmtYWU1PSDhRTXpqeVpOa0NpVzhZb0ZsQW1QN3I1aW9PanZyRlpBQ05FSDJNNHVrVFhLdi13akIwUjYwTGN2SW91OTBsUWZxUTk1MzJFY0Ytam8xTXlMSkRXU1ZqazBlWmliSjJWbGl3OVplU2xXekM?oc=5",
-     "ts": "2026-12-19T00:29:24Z",
-     "summary": ""
-    }
-   ],
-   "tags": [],
-   "score": 50,
-   "level": "PROBABLE",
-   "alerted": "",
-   "status": "new"
   }
  ],
  "meta": {
   "started": "2026-10-14T06:27:48Z",
-  "last_run": "2026-12-26T01:51:09Z",
+  "last_run": "2026-12-26T02:01:15Z",
   "last_log": [
-   "rockstar_site: 0/5",
+   "⚠️ rockstar_site: HTTP Error 429: Too Many Requests",
    "gnews_en: 97/100",
    "⚠️ gnews_ru: HTTP Error 429: Too Many Requests",
    "gamesbeat: 0/10",
