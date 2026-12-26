@@ -1,6 +1,32 @@
 {
  "stories": [
   {
+   "id": "10c650a483f3",
+   "title": "These Grocery Getters In GTA 6 Can Make The Cops Eat Dust In A Pursuit, And You Will Never See It Coming",
+   "first_seen": "2026-12-26T10:01:21Z",
+   "updated": "2026-12-26T10:01:21Z",
+   "items": [
+    {
+     "id": "10c650a483f3",
+     "src": "gnews_en",
+     "src_name": "Google News EN",
+     "outlet": "HotCars",
+     "group": "media",
+     "weight": 50,
+     "alert": true,
+     "title": "These Grocery Getters In GTA 6 Can Make The Cops Eat Dust In A Pursuit, And You Will Never See It Coming",
+     "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNYVpCWUdrUERrRE1LOFNjZExnS1pTNVZmM2ZZdHd5X3dLREd1RWhZa19NRzNpc1BndTkwSko0UzFWa0NkdkRhbU1xWjlQQ3VwSmtuSjFpREZOYnlDUmFiWVZEVmhXR2QxQ1c0VEtvc2o2Qm1qQ2JKSG11Rjl0RjFWUw?oc=5",
+     "ts": "2026-12-26T09:00:14Z",
+     "summary": ""
+    }
+   ],
+   "tags": [],
+   "score": 50,
+   "level": "PROBABLE",
+   "alerted": "",
+   "status": "new"
+  },
+  {
    "id": "7279629bc3b7",
    "title": "Слишком реалистично создана: женщины в США приревновали к Люсии и запрещают своим мужчинам играть в GTA 6",
    "first_seen": "2026-12-26T09:40:54Z",
@@ -58566,41 +58592,15 @@
    "level": "PROBABLE",
    "alerted": "",
    "status": "new"
-  },
-  {
-   "id": "b0df5aba10f8",
-   "title": "How a bootleg console-only version of GTA VI got running on PCs, thanks in part to AI",
-   "first_seen": "2026-12-19T10:01:18Z",
-   "updated": "2026-12-19T10:01:18Z",
-   "items": [
-    {
-     "id": "b0df5aba10f8",
-     "src": "gnews_en",
-     "src_name": "Google News EN",
-     "outlet": "CNBC",
-     "group": "media",
-     "weight": 50,
-     "alert": true,
-     "title": "How a bootleg console-only version of GTA VI got running on PCs, thanks in part to AI",
-     "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5mWm9Db1VrSVdIdVRubmxEbEg2SWR3WGVlMEZ1WXg3N3BWNTdsNWx4YnRTZlNWYzFJOVhMY3R3dWNneGM5RnRzMGdBSWpZV1hOTERVanRkNjdQMTM5OXhoRzh4akU1QdIBa0FVX3lxTFBacFpJdnlrSXZzM2hzZHlvdjdOdFFnQ1YwQTRTMm1pWVFJM2FEWjVsdjlLVjNWWU1uOFU5TWlWUWJmcGlwVDg5SUdPM0E1dEwweENVUFl5RDFsRWRXN0ktWGVZZ2NBYVlRVkNR?oc=5",
-     "ts": "2026-12-19T09:46:52Z",
-     "summary": ""
-    }
-   ],
-   "tags": [],
-   "score": 50,
-   "level": "PROBABLE",
-   "alerted": "",
-   "status": "new"
   }
  ],
  "meta": {
   "started": "2026-10-14T06:27:48Z",
-  "last_run": "2026-12-26T09:50:56Z",
+  "last_run": "2026-12-26T10:01:21Z",
   "last_log": [
-   "rockstar_site: 0/5",
+   "⚠️ rockstar_site: HTTP Error 429: Too Many Requests",
    "gnews_en: 99/100",
-   "gnews_ru: 84/98",
+   "gnews_ru: 83/96",
    "gamesbeat: 0/10",
    "vgc: 0/10",
    "insider_gaming: 3/10",
@@ -58611,7 +58611,7 @@
    "gtaboom: 10/30",
    "⚠️ reddit: HTTP Error 404: Not Found",
    "tg_gtavistar: 5/18",
-   "tg_gta6deluxe: 14/18",
+   "tg_gta6deluxe: 13/18",
    "tg_gta6_m: 0/1",
    "tg_gta6newsdaily: 0/17"
   ],
