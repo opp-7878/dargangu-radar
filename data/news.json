@@ -58362,11 +58362,11 @@
  ],
  "meta": {
   "started": "2026-10-14T06:27:48Z",
-  "last_run": "2026-12-26T05:50:55Z",
+  "last_run": "2026-12-26T06:01:19Z",
   "last_log": [
-   "rockstar_site: 0/4",
+   "⚠️ rockstar_site: HTTP Error 429: Too Many Requests",
    "gnews_en: 99/100",
-   "gnews_ru: 87/100",
+   "⚠️ gnews_ru: HTTP Error 429: Too Many Requests",
    "gamesbeat: 0/10",
    "vgc: 0/10",
    "insider_gaming: 3/10",
@@ -58381,7 +58381,7 @@
    "tg_gta6_m: 0/1",
    "tg_gta6newsdaily: 0/17"
   ],
-  "digest": "2026-12-25@21",
+  "digest": "2026-12-26@9",
   "tg_offset": 854319078
  }
 }
