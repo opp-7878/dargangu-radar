@@ -1,6 +1,43 @@
 {
  "stories": [
   {
+   "id": "cc5982b7cfdb",
+   "title": "38,000 Doctors want Rockstar to ban violence in GTA 6 hospitals",
+   "first_seen": "2026-12-26T15:10:56Z",
+   "updated": "2026-12-26T15:10:56Z",
+   "items": [
+    {
+     "id": "cc5982b7cfdb",
+     "src": "dexerto_gta",
+     "src_name": "Dexerto GTA",
+     "outlet": "",
+     "group": "media",
+     "weight": 60,
+     "alert": true,
+     "title": "38,000 Doctors want Rockstar to ban violence in GTA 6 hospitals",
+     "url": "https://www.dexerto.com/gta/38000-doctors-want-rockstar-to-ban-violence-in-gta-6-hospitals-3439299/",
+     "ts": "2026-12-26T15:07:29Z",
+     "summary": "A group representing 38,000 ER doctors wants GTA 6’s hospitals turned into no-violence zones."
+    }
+   ],
+   "tags": [],
+   "score": 60,
+   "level": "PROBABLE",
+   "alerted": "yellow",
+   "status": "new",
+   "ai": {
+    "title_ru": "38 000 врачей просят Rockstar запретить насилие в больницах GTA 6",
+    "summary": "Ассоциация, представляющая 38 000 врачей скорой помощи, просит Rockstar сделать больницы GTA 6 зонами без насилия. Об этом сообщает Dexerto со ссылкой на обращение медиков.",
+    "idea": "Короткая нарезка: медики в халатах и игроки в GTA 6 спорят о «тихих» больницах. Зрителю интересно, реально ли Rockstar пойдёт на такой шаг.",
+    "hook": "38 тысяч врачей просят Rockstar: не стреляйте в больницах GTA 6.",
+    "stars": 3,
+    "scale": 5,
+    "model": "GigaChat-3-Ultra",
+    "at": "2026-12-26T15:11:00Z"
+   },
+   "msg_id": 4073
+  },
+  {
    "id": "0bf87a5d44f7",
    "title": "New Rockstar Trademark Hints at Major GTA 6 Online Features",
    "first_seen": "2026-12-25T19:20:54Z",
@@ -58278,47 +58315,21 @@
    "level": "PROBABLE",
    "alerted": "",
    "status": "new"
-  },
-  {
-   "id": "9e758aaf45c0",
-   "title": "«Игра раз в поколение»: создатель Fable поиграл в GTA 6 и признался, что постоянно гадает, как Rockstar это сделала",
-   "first_seen": "2026-12-19T15:10:52Z",
-   "updated": "2026-12-19T15:10:52Z",
-   "items": [
-    {
-     "id": "9e758aaf45c0",
-     "src": "gnews_ru",
-     "src_name": "Google News RU",
-     "outlet": "VGTimes",
-     "group": "media_ru",
-     "weight": 40,
-     "alert": true,
-     "title": "«Игра раз в поколение»: создатель Fable поиграл в GTA 6 и признался, что постоянно гадает, как Rockstar это сделала",
-     "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOaVFUQjdxdEJBbnpBeFU3RXF0a1dBVTc4b3N4UnRjRVBlN253RmhrNWJTX1hUOVQ1dXFWTTY3R2FTTkpJMlhHMjJFelYyRUxkLUFzVm1xekVPWndqdzVoSXdaLWI0aFN1UWpaRE50LTlPMU5yenZxc25KTVBlN0c1eGhHSDdUYWlsOURoVGtCZWZ2cGZ3RDZqNG5RdlVzdG1kVTF0NnlOMF9naDd6TTJtOHhjZVNFY0NTUjlWNVpVQUlWN3JvMkVoeDJlMnRxVXJDS3hDOEFRQUpKNE0wSkcwbjczQkdTVm9vMkJr?oc=5",
-     "ts": "2026-12-19T15:01:19Z",
-     "summary": ""
-    }
-   ],
-   "tags": [],
-   "score": 40,
-   "level": "PROBABLE",
-   "alerted": "",
-   "status": "new"
   }
  ],
  "meta": {
   "started": "2026-10-14T06:27:48Z",
-  "last_run": "2026-12-26T15:01:16Z",
+  "last_run": "2026-12-26T15:11:00Z",
   "last_log": [
    "rockstar_site: 0/6",
    "gnews_en: 98/100",
-   "gnews_ru: 89/100",
+   "gnews_ru: 90/100",
    "gamesbeat: 0/10",
    "vgc: 0/10",
    "insider_gaming: 2/10",
    "ign: 0/20",
    "eurogamer: 0/100",
-   "dexerto_gta: 0/50",
+   "dexerto_gta: 1/50",
    "rockstarintel: 2/10",
    "gtaboom: 5/30",
    "⚠️ reddit: HTTP Error 404: Not Found",
