@@ -58540,67 +58540,15 @@
    "level": "PROBABLE",
    "alerted": "",
    "status": "new"
-  },
-  {
-   "id": "1ac7f61cfd64",
-   "title": "Eavesdrop: Kashef Chowdhury at MoMA, Bianca Censori’s robot, Guggenheim New York layoffs, Aranda\\Lasch in GTA VI",
-   "first_seen": "2026-12-19T09:31:07Z",
-   "updated": "2026-12-19T09:31:07Z",
-   "items": [
-    {
-     "id": "1ac7f61cfd64",
-     "src": "gnews_en",
-     "src_name": "Google News EN",
-     "outlet": "The Architect’s Newspaper",
-     "group": "media",
-     "weight": 50,
-     "alert": true,
-     "title": "Eavesdrop: Kashef Chowdhury at MoMA, Bianca Censori’s robot, Guggenheim New York layoffs, Aranda\\Lasch in GTA VI",
-     "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNR2hrN2dSaERQN3NWVzhNMmpsZHZPMXNkLVYzWWN4QllXWDRiS3ZHRGRHZFFMazdSbGdDdHU0SXc3SzE3bU9CYk9KSklWS3RRa205RTNhZk1Qb2VlclI2b1lTLUw5Qk13NFI0TWZXZjEyN3N5LXg0V2ZIZEk0Q1NDY2NR?oc=5",
-     "ts": "2026-12-18T22:14:05Z",
-     "summary": ""
-    }
-   ],
-   "tags": [],
-   "score": 50,
-   "level": "PROBABLE",
-   "alerted": "",
-   "status": "new"
-  },
-  {
-   "id": "fb38d9330924",
-   "title": "Playing GTA VI? You might hear this Montreal DJ’s work",
-   "first_seen": "2026-12-19T09:31:07Z",
-   "updated": "2026-12-19T09:31:07Z",
-   "items": [
-    {
-     "id": "fb38d9330924",
-     "src": "gnews_en",
-     "src_name": "Google News EN",
-     "outlet": "CBC",
-     "group": "media",
-     "weight": 50,
-     "alert": true,
-     "title": "Playing GTA VI? You might hear this Montreal DJ’s work",
-     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE4tNnFadk9vaERmZVpkNWZ4OUF6RXlXcGlnLXB0bDdjMnhYcDdOR0RVMzB4WkwxZXdCV05MRDVJQkh2b1NpR0VwUG91WEY3d0hLRlg3c1cwNkRMQQ?oc=5",
-     "ts": "2026-12-19T09:00:00Z",
-     "summary": ""
-    }
-   ],
-   "tags": [],
-   "score": 50,
-   "level": "PROBABLE",
-   "alerted": "",
-   "status": "new"
   }
  ],
  "meta": {
   "started": "2026-10-14T06:27:48Z",
-  "last_run": "2026-12-26T09:20:55Z",
+  "last_run": "2026-12-26T09:31:10Z",
   "last_log": [
-   "rockstar_site: 0/4",
-   "gnews_en: 99/100",
-   "gnews_ru: 89/100",
+   "rockstar_site: 0/5",
+   "⚠️ gnews_en: HTTP Error 429: Too Many Requests",
+   "⚠️ gnews_ru: HTTP Error 429: Too Many Requests",
    "gamesbeat: 0/10",
    "vgc: 0/10",
    "insider_gaming: 3/10",
