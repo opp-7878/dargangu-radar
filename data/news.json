@@ -1,6 +1,69 @@
 {
  "stories": [
   {
+   "id": "b12f11657690",
+   "title": "Love ‘Grand Theft Auto VI’? Apply to These Video Game Gigs",
+   "first_seen": "2026-12-26T12:01:18Z",
+   "updated": "2026-12-26T12:01:18Z",
+   "items": [
+    {
+     "id": "b12f11657690",
+     "src": "gnews_en",
+     "src_name": "Google News EN",
+     "outlet": "Backstage",
+     "group": "media",
+     "weight": 50,
+     "alert": true,
+     "title": "Love ‘Grand Theft Auto VI’? Apply to These Video Game Gigs",
+     "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPV1M1bUlLY085SVFVMFBadmVUSDJTVUhCa292aF9ob2dyVVJEN1pvYU9IM1gwQjUzZUtXSGlrZTRoNGh3SFJ1bFVsemVJQ1AwckxkbXRwclA4OXZfejNtWGl4SzF0SS1RbDlpcFo0ZUo2WGRSdnZZX3hXMHBrYklaa254eThfOUJnN1E?oc=5",
+     "ts": "2026-12-26T11:16:37Z",
+     "summary": ""
+    }
+   ],
+   "tags": [],
+   "score": 50,
+   "level": "PROBABLE",
+   "alerted": "",
+   "status": "new"
+  },
+  {
+   "id": "1a7f22bd5ad9",
+   "title": "Can You Make Vicki Naked in GTA 6? Strip Club Scene, Romance & Relationship Details",
+   "first_seen": "2026-12-26T12:01:18Z",
+   "updated": "2026-12-26T12:01:18Z",
+   "items": [
+    {
+     "id": "1a7f22bd5ad9",
+     "src": "insider_gaming",
+     "src_name": "Insider Gaming (Tom Henderson)",
+     "outlet": "",
+     "group": "insider",
+     "weight": 65,
+     "alert": true,
+     "title": "Can You Make Vicki Naked in GTA 6? Strip Club Scene, Romance & Relationship Details",
+     "url": "https://insider-gaming.com/vicki-gta-6/",
+     "ts": "2026-12-26T12:00:00Z",
+     "summary": "Vicki is one of the stars in GTA 6 Chapter 2, so find out if she can be romanced, naked, or anything else. The post Can You Make Vicki Naked in GTA 6? Strip Club Scene, Romance & Relationship Details appeared first on Insider Gaming ."
+    }
+   ],
+   "tags": [],
+   "score": 65,
+   "level": "PROBABLE",
+   "alerted": "yellow",
+   "status": "new",
+   "ai": {
+    "title_ru": "Вики в GTA 6: романтика, стрип-клуб и можно ли раздеть",
+    "summary": "Insider Gaming (Tom Henderson) пишет о Вики — одной из звёзд второй главы GTA 6. По его данным, обсуждаются сцены в стрип-клубе, романтика и отношения, а также вопрос, можно ли её раздеть.",
+    "idea": "Короткий разбор слухов о Вики: что известно про романтику и стрип-клуб, и почему это зацепит зрителей. В конце — вопрос аудитории, чтобы поднять комменты.",
+    "hook": "Вики в GTA 6: романтика, стрип-клуб и можно ли её раздеть — правда?",
+    "stars": 4,
+    "scale": 5,
+    "model": "GigaChat-3-Ultra",
+    "at": "2026-12-26T12:01:22Z"
+   },
+   "msg_id": 4065
+  },
+  {
    "id": "cd0331c099d3",
    "title": "Как получить трофей «Чудаки и прочие незнакомцы» в ГТА 6. Какие побочные миссии нужно выполнить для достижения в GTA 6",
    "first_seen": "2026-12-26T11:51:20Z",
@@ -58442,40 +58505,14 @@
    "level": "PROBABLE",
    "alerted": "late",
    "status": "new"
-  },
-  {
-   "id": "5dbdcc52121f",
-   "title": "Эксперт утверждает, что NPC в GTA 6 задают планку качества проработки на 10 лет вперед",
-   "first_seen": "2026-12-19T12:01:16Z",
-   "updated": "2026-12-19T12:01:16Z",
-   "items": [
-    {
-     "id": "5dbdcc52121f",
-     "src": "gnews_ru",
-     "src_name": "Google News RU",
-     "outlet": "GoHa.Ru",
-     "group": "media_ru",
-     "weight": 40,
-     "alert": true,
-     "title": "Эксперт утверждает, что NPC в GTA 6 задают планку качества проработки на 10 лет вперед",
-     "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQc1hEVTU3U3VQT0ZsZHpTUkU5SURhOTk4TGNCWUhRY3NGNEloaGtHQVQ1WGVVaEQxQkpjVFZmaDNuaDQ5YVJQV0RiR09oRVRqbzlocTZIS1hBMElYX0xCS3U5YlI0LXVRNkNvSmgxVXA3cWp3NUVEVFFMZWJVVzZQSms3T3ZyN2NNcENGc1ZBSmRnOHNMVmxPNlZrMFVBZUgtajdDNHhYeVM1bHdCMTAtZjJCSXZqOEE?oc=5",
-     "ts": "2026-12-19T08:13:17Z",
-     "summary": ""
-    }
-   ],
-   "tags": [],
-   "score": 40,
-   "level": "PROBABLE",
-   "alerted": "",
-   "status": "new"
   }
  ],
  "meta": {
   "started": "2026-10-14T06:27:48Z",
-  "last_run": "2026-12-26T11:51:20Z",
+  "last_run": "2026-12-26T12:01:22Z",
   "last_log": [
-   "rockstar_site: 0/5",
-   "gnews_en: 99/100",
+   "rockstar_site: 0/6",
+   "gnews_en: 98/100",
    "gnews_ru: 89/100",
    "gamesbeat: 0/10",
    "vgc: 0/10",
