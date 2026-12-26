@@ -1,6 +1,32 @@
 {
  "stories": [
   {
+   "id": "399da8d0b354",
+   "title": "GTA 6 SixM Trademark: Filings, RP Mods & Details",
+   "first_seen": "2026-12-26T19:31:13Z",
+   "updated": "2026-12-26T19:31:13Z",
+   "items": [
+    {
+     "id": "399da8d0b354",
+     "src": "gnews_en",
+     "src_name": "Google News EN",
+     "outlet": "theoptimist.news",
+     "group": "media",
+     "weight": 50,
+     "alert": true,
+     "title": "GTA 6 SixM Trademark: Filings, RP Mods & Details",
+     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5VaTd2bVhCTUMxMWVSc3c4emN3Z3JWbUtRM0xkSmNGUkZzSm5FU04xZWdaRkRqSFRBSlBvcGVVUUJfZmNLbFE0cjM4OWUtVnZ2SUNDN0NybUQzdw?oc=5",
+     "ts": "2026-12-26T19:21:00Z",
+     "summary": ""
+    }
+   ],
+   "tags": [],
+   "score": 50,
+   "level": "PROBABLE",
+   "alerted": "",
+   "status": "new"
+  },
+  {
    "id": "45e865dcded6",
    "title": "GTA 6 VIPT Mod Adds Path Tracing to Unofficial Windows Build, With Major RTX Performance Hit",
    "first_seen": "2026-12-26T19:20:52Z",
@@ -58144,54 +58170,15 @@
    "level": "PROBABLE",
    "alerted": "",
    "status": "new"
-  },
-  {
-   "id": "b260ff302f3c",
-   "title": "8 Insane Mods That Already Exist For GTA 6",
-   "first_seen": "2026-12-19T15:40:55Z",
-   "updated": "2026-12-19T19:31:05Z",
-   "items": [
-    {
-     "id": "b260ff302f3c",
-     "src": "gnews_en",
-     "src_name": "Google News EN",
-     "outlet": "DualShockers",
-     "group": "media",
-     "weight": 50,
-     "alert": true,
-     "title": "8 Insane Mods That Already Exist For GTA 6",
-     "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1sX0xWNVJZbEdURHNXZE9KaWkzRjVUcFdwTWtjVVM0S3oyWlBROUJMSlZ0Z0VhcXlKZGhFUDlEZVVsaHZLbHJDNzRoeFpocExYOFZRLWVFaUxTNGw1a2RpRW5lSDVyUWxLbzlpYU1STnRPd3NuRkMtWDJ3?oc=5",
-     "ts": "2026-12-19T15:30:00Z",
-     "summary": ""
-    },
-    {
-     "id": "d028f4a9d532",
-     "src": "gnews_en",
-     "src_name": "Google News EN",
-     "outlet": "IMDb",
-     "group": "media",
-     "weight": 50,
-     "alert": true,
-     "title": "8 Insane Mods That Already Exist For GTA 6",
-     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9INy1CeVNKRDZhaDVpbmpfOXg3NzFtdmFQWUIwYThlYlBCbFNESHYzN1JORTg1U0lQNHktZk0tS1VrZks5WWlMdndkNWNUc00ycVZ6alI2RlFLcFpvMmpDU0VER0lNSVU?oc=5",
-     "ts": "2026-12-19T18:02:51Z",
-     "summary": ""
-    }
-   ],
-   "tags": [],
-   "score": 58,
-   "level": "PROBABLE",
-   "alerted": "late",
-   "status": "new"
   }
  ],
  "meta": {
   "started": "2026-10-14T06:27:48Z",
-  "last_run": "2026-12-26T19:20:52Z",
+  "last_run": "2026-12-26T19:31:13Z",
   "last_log": [
-   "rockstar_site: 0/3",
-   "gnews_en: 98/100",
-   "gnews_ru: 88/100",
+   "⚠️ rockstar_site: HTTP Error 429: Too Many Requests",
+   "gnews_en: 99/100",
+   "⚠️ gnews_ru: HTTP Error 429: Too Many Requests",
    "gamesbeat: 0/10",
    "vgc: 0/10",
    "insider_gaming: 2/10",
