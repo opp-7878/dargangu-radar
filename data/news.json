@@ -57765,41 +57765,15 @@
    "level": "PROBABLE",
    "alerted": "",
    "status": "new"
-  },
-  {
-   "id": "7b5bef8aa2cb",
-   "title": "GTA 6's Lucia Actor Appeared in Marvel's Jessica Jones & Other Hit TV Shows",
-   "first_seen": "2026-12-20T02:20:56Z",
-   "updated": "2026-12-20T02:20:56Z",
-   "items": [
-    {
-     "id": "7b5bef8aa2cb",
-     "src": "gnews_en",
-     "src_name": "Google News EN",
-     "outlet": "IMDb",
-     "group": "media",
-     "weight": 50,
-     "alert": true,
-     "title": "GTA 6's Lucia Actor Appeared in Marvel's Jessica Jones & Other Hit TV Shows",
-     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBsakxPdUJxdHNFbFp5ZXMtN181QTRIdFdaWXZEMTRrd3p5WS1SZnVlY2x4UllqMmhKd01vclA2STg4MUF6RE9FdTM0OHR0bW94eW5nOUtCQ2xQME9pRS1RcHFWWVMzeDg?oc=5",
-     "ts": "2026-12-19T12:19:14Z",
-     "summary": ""
-    }
-   ],
-   "tags": [],
-   "score": 50,
-   "level": "PROBABLE",
-   "alerted": "",
-   "status": "new"
   }
  ],
  "meta": {
   "started": "2026-10-14T06:27:48Z",
-  "last_run": "2026-12-27T02:20:55Z",
+  "last_run": "2026-12-27T02:31:14Z",
   "last_log": [
-   "rockstar_site: 0/5",
-   "gnews_en: 98/100",
-   "gnews_ru: 74/89",
+   "rockstar_site: 0/4",
+   "⚠️ gnews_en: HTTP Error 429: Too Many Requests",
+   "gnews_ru: 73/88",
    "gamesbeat: 0/10",
    "vgc: 0/10",
    "insider_gaming: 10/10",
