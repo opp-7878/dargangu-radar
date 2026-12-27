@@ -1,6 +1,71 @@
 {
  "stories": [
   {
+   "id": "6027f2f7ad94",
+   "title": "GTA 6 Train Stations: What All 25 Reveal About Vice City",
+   "first_seen": "2026-12-27T21:31:10Z",
+   "updated": "2026-12-27T21:31:10Z",
+   "items": [
+    {
+     "id": "6027f2f7ad94",
+     "src": "gnews_en",
+     "src_name": "Google News EN",
+     "outlet": "jeu.video",
+     "group": "media",
+     "weight": 50,
+     "alert": true,
+     "title": "GTA 6 Train Stations: What All 25 Reveal About Vice City",
+     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE91Nmk2bmQzdmtra2ZqOVhYeXhDX2ZVWXJYNFlaaUxrVnNjb2tMNGZLeG1lNnplaEs5dERyQXdSSVFuQnlHdkJSVXJjVl9oVkJ0QzVUV2Y5c0NZUGltTWNDQ0RVN1pZMzdmQ1ppWE9oek12NGlwU3c?oc=5",
+     "ts": "2026-12-27T20:08:50Z",
+     "summary": ""
+    }
+   ],
+   "tags": [
+    "анонс"
+   ],
+   "score": 65,
+   "level": "PROBABLE",
+   "alerted": "yellow",
+   "status": "new",
+   "ai": {
+    "title_ru": "25 вокзалов Вайс-Сити в GTA 6: что это значит для игроков",
+    "summary": "По данным jeu.video, в GTA 6 будет 25 железнодорожных вокзалов, что раскрывает масштаб Вайс-Сити и окрестностей. Издание разбирает, как узлы могут работать для миссий и перемещений. Официально Rockstar это не комментировала.",
+    "idea": "Короткая экскурсия по 3–4 вокзалам с отметками на карте и примерами миссий: ограбления, погони, быстрые поездки. Зрителю важно понять, как это ускорит перемещение и разнообразит геймплей.",
+    "hook": "25 вокзалов в Вайс-Сити — вот что это меняет в твоём геймплее GTA 6.",
+    "stars": 3,
+    "scale": 5,
+    "model": "GigaChat-3-Ultra",
+    "at": "2026-12-27T21:31:13Z"
+   },
+   "msg_id": 4119
+  },
+  {
+   "id": "bd5933fa541e",
+   "title": "'This Is Not a Game': 38,000-Member Doctors' Group Urges Rockstar to Remove GTA 6 Hospital Violence",
+   "first_seen": "2026-12-27T21:31:10Z",
+   "updated": "2026-12-27T21:31:10Z",
+   "items": [
+    {
+     "id": "bd5933fa541e",
+     "src": "gnews_en",
+     "src_name": "Google News EN",
+     "outlet": "www.techtimes.co.uk",
+     "group": "media",
+     "weight": 50,
+     "alert": true,
+     "title": "'This Is Not a Game': 38,000-Member Doctors' Group Urges Rockstar to Remove GTA 6 Hospital Violence",
+     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPay16STlMT3cxLWVTcUN2VExSbHFlMFNJal9BUE5ELTFIclJmcjVBTEo3WTZ5ZThBaXFqNEMwOVl2cHROakQ0bWI4dnl0NlRpUUNKNFNtYzZvb0p3ZHRCckpVRW1VcTVSekY5eEJ2bTNfdVRoRE10ekY2N3k5QmZGamJOWEtzSjdleFoyazRWdXNwUjhjUk9fVGdZUUNSbTNyWHc?oc=5",
+     "ts": "2026-12-27T21:12:19Z",
+     "summary": ""
+    }
+   ],
+   "tags": [],
+   "score": 50,
+   "level": "PROBABLE",
+   "alerted": "",
+   "status": "new"
+  },
+  {
    "id": "56ebe2073fa3",
    "title": "[Guide] GTA 6 drone races: the times to beat across all 42 courses",
    "first_seen": "2026-12-27T21:20:54Z",
@@ -57371,11 +57436,11 @@
  ],
  "meta": {
   "started": "2026-10-14T06:27:48Z",
-  "last_run": "2026-12-27T21:20:59Z",
+  "last_run": "2026-12-27T21:31:13Z",
   "last_log": [
    "rockstar_site: 0/2",
    "gnews_en: 98/100",
-   "gnews_ru: 67/75",
+   "gnews_ru: 68/76",
    "gamesbeat: 0/10",
    "vgc: 0/10",
    "insider_gaming: 1/10",
