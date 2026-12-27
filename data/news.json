@@ -57481,80 +57481,15 @@
     "at": "2026-12-20T15:10:55Z"
    },
    "msg_id": 3854
-  },
-  {
-   "id": "ec5d7b494d3d",
-   "title": "GTA VI gets up to 120 FPS on PS5 Pro with open-source frame generation mod",
-   "first_seen": "2026-12-20T09:50:56Z",
-   "updated": "2026-12-20T15:01:24Z",
-   "items": [
-    {
-     "id": "ec5d7b494d3d",
-     "src": "gnews_en",
-     "src_name": "Google News EN",
-     "outlet": "VideoCardz.com",
-     "group": "media",
-     "weight": 50,
-     "alert": true,
-     "title": "GTA VI gets up to 120 FPS on PS5 Pro with open-source frame generation mod",
-     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOclgzQlZjN1BXOUlSZldOM2doeVkyUUpTOGZJRDZSYW85TzBvVmhERGo5LVVJV3h6ZHFMMW9IVFpnaE1ZYjZfTi1aY25QdmNrQk5TMExSbEdBemdnUjVaMjNqWlM5SkplV3J5bVU0RDVRUHdfN3B5dEdBNWZWZXg1Y3NPX2pZdzVRc1M3T0k1cXpEUmctZFdCNko2Q2UtUGdobUM1ZQ?oc=5",
-     "ts": "2026-12-20T09:39:06Z",
-     "summary": ""
-    },
-    {
-     "id": "ee7677f8f160",
-     "src": "gnews_en",
-     "src_name": "Google News EN",
-     "outlet": "space4games",
-     "group": "media",
-     "weight": 50,
-     "alert": true,
-     "title": "GTA 6 at 120 FPS on PS5 Pro? How a new mod aims to triple the frame rate",
-     "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNRW8wb3BDR05Fd2hscDZWTHg3eXprWlh4WVdNQll1SnA5aWEyX0ZKZERyRU1QUUhEa0k0ajdyYWVqSDFxOFU4Q0xyMDZZRWZHMGVwVEFiaHR6X1RqWVptUno1RzhRNHB2UzhGb2xUdzRDRzVNeS1CYnB5c190R3FjUkRldW5VQQ?oc=5",
-     "ts": "2026-12-20T14:53:45Z",
-     "summary": ""
-    }
-   ],
-   "tags": [],
-   "score": 58,
-   "level": "PROBABLE",
-   "alerted": "late",
-   "status": "new"
-  },
-  {
-   "id": "53e9e0e61300",
-   "title": "Неофициальный порт GTA VI для Linux преодолел отметку в 30 FPS и возглавил трекер совместимости с результатом 97,2% «играбельно",
-   "first_seen": "2026-12-20T15:01:24Z",
-   "updated": "2026-12-20T15:01:24Z",
-   "items": [
-    {
-     "id": "53e9e0e61300",
-     "src": "gnews_ru",
-     "src_name": "Google News RU",
-     "outlet": "news.lavx.hu",
-     "group": "media_ru",
-     "weight": 40,
-     "alert": true,
-     "title": "Неофициальный порт GTA VI для Linux преодолел отметку в 30 FPS и возглавил трекер совместимости с результатом 97,2% «играбельно",
-     "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxON21BbVFBa1N0bEhWSVAtS3g0Z0FpN0hNNDJvdXV3SDV3Y3VzTm96RjR2TkFtTW9HSzdGaDJkc0M1MlBEM0tacVlOM0FLUDgyaDN3NXNXUjNrMVJhZnJJc3RFTHMteXZHamwzMHM2SUsyd09wNzdMbGZabHlPRUtaQ2lBbzRkUEFoWHhTcE9VSUJJOWJOS0V3Z0l5SWYyRW9yc3BGekRNQ1d4UVAwRF9jdDllX2E0NFB5YmRzYV90VU0xRXpmaGc3Y1FGc3I5RHNrREV2aXo5UXYySThveVNUZDFKcjZzbmtUUkVIMg?oc=5",
-     "ts": "2026-12-20T14:45:36Z",
-     "summary": ""
-    }
-   ],
-   "tags": [],
-   "score": 40,
-   "level": "PROBABLE",
-   "alerted": "",
-   "status": "new"
   }
  ],
  "meta": {
   "started": "2026-10-14T06:27:48Z",
-  "last_run": "2026-12-27T14:50:53Z",
+  "last_run": "2026-12-27T15:01:26Z",
   "last_log": [
-   "rockstar_site: 0/4",
-   "gnews_en: 97/100",
-   "gnews_ru: 66/79",
+   "⚠️ rockstar_site: HTTP Error 429: Too Many Requests",
+   "⚠️ gnews_en: HTTP Error 429: Too Many Requests",
+   "gnews_ru: 65/79",
    "gamesbeat: 0/10",
    "vgc: 0/10",
    "insider_gaming: 1/10",
