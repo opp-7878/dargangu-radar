@@ -1,6 +1,48 @@
 {
  "stories": [
   {
+   "id": "0d3f62c91d47",
+   "title": "New GTA 6 Online Feature Would Be a Game-Changer",
+   "first_seen": "2026-12-27T13:20:58Z",
+   "updated": "2026-12-27T20:31:12Z",
+   "items": [
+    {
+     "id": "0d3f62c91d47",
+     "src": "gnews_en",
+     "src_name": "Google News EN",
+     "outlet": "OpenCritic",
+     "group": "media",
+     "weight": 50,
+     "alert": true,
+     "title": "New GTA 6 Online Feature Would Be a Game-Changer",
+     "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOQ2luS1RQLTg4WVROOU01ci04dlE4dHBvTm1zX3QwaVZ6V2pyM01lZXViRkctYUVxRDh5ZjJkODA2NHBVVEJRRGZLc3BOLU5VVmlJS3JsZTdFMGVIaHJyM2R0bFZnT21uX3UwN0FET0ItYnlWNUxZNkhpVTdiWjVnT1ZmRkFhWHc1OEE?oc=5",
+     "ts": "2026-12-27T13:11:15Z",
+     "summary": ""
+    },
+    {
+     "id": "32db4abcbe99",
+     "src": "gnews_en",
+     "src_name": "Google News EN",
+     "outlet": "FandomWire",
+     "group": "media",
+     "weight": 50,
+     "alert": true,
+     "title": "GTA 6: Latest Leak Suggests Marketplace Feature Reserved for Online",
+     "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFAxS0RLajNRVnlnLURsby1ESlFiN2pOaVFzSXNKVXNSZ2R4MWh3N2RGalNkeTNKYkVHLW1vSkd6VTg5X0g3NEhLMjlGbGVaTnZQV291VWJ4cGw2S1gtVDBZXy1RUThRcGdjM3lBQW1YUURyc3pCa0xLSGlLQWZlVTA?oc=5",
+     "ts": "2026-12-27T20:24:23Z",
+     "summary": ""
+    }
+   ],
+   "tags": [
+    "Online",
+    "слив"
+   ],
+   "score": 73,
+   "level": "SPECULATION",
+   "alerted": "dup",
+   "status": "new"
+  },
+  {
    "id": "ebfa28db1f57",
    "title": "[Guide] GTA 6: Find the Books Missing from Your Collection",
    "first_seen": "2026-12-26T23:50:58Z",
@@ -2806,34 +2848,6 @@
    "score": 40,
    "level": "PROBABLE",
    "alerted": "",
-   "status": "new"
-  },
-  {
-   "id": "0d3f62c91d47",
-   "title": "New GTA 6 Online Feature Would Be a Game-Changer",
-   "first_seen": "2026-12-27T13:20:58Z",
-   "updated": "2026-12-27T13:20:58Z",
-   "items": [
-    {
-     "id": "0d3f62c91d47",
-     "src": "gnews_en",
-     "src_name": "Google News EN",
-     "outlet": "OpenCritic",
-     "group": "media",
-     "weight": 50,
-     "alert": true,
-     "title": "New GTA 6 Online Feature Would Be a Game-Changer",
-     "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOQ2luS1RQLTg4WVROOU01ci04dlE4dHBvTm1zX3QwaVZ6V2pyM01lZXViRkctYUVxRDh5ZjJkODA2NHBVVEJRRGZLc3BOLU5VVmlJS3JsZTdFMGVIaHJyM2R0bFZnT21uX3UwN0FET0ItYnlWNUxZNkhpVTdiWjVnT1ZmRkFhWHc1OEE?oc=5",
-     "ts": "2026-12-27T13:11:15Z",
-     "summary": ""
-    }
-   ],
-   "tags": [
-    "Online"
-   ],
-   "score": 65,
-   "level": "PROBABLE",
-   "alerted": "dup",
    "status": "new"
   },
   {
@@ -57194,11 +57208,11 @@
  ],
  "meta": {
   "started": "2026-10-14T06:27:48Z",
-  "last_run": "2026-12-27T20:21:19Z",
+  "last_run": "2026-12-27T20:31:12Z",
   "last_log": [
-   "rockstar_site: 0/2",
-   "gnews_en: 98/100",
-   "gnews_ru: 71/80",
+   "rockstar_site: 0/3",
+   "gnews_en: 97/100",
+   "⚠️ gnews_ru: HTTP Error 429: Too Many Requests",
    "gamesbeat: 0/10",
    "vgc: 0/10",
    "insider_gaming: 1/10",
