@@ -1,6 +1,58 @@
 {
  "stories": [
   {
+   "id": "7de0f53d2b99",
+   "title": "I had my first experience with GTA VI at rAge Nation 2026, and it was good",
+   "first_seen": "2026-12-27T08:10:55Z",
+   "updated": "2026-12-27T08:10:55Z",
+   "items": [
+    {
+     "id": "7de0f53d2b99",
+     "src": "gnews_en",
+     "src_name": "Google News EN",
+     "outlet": "Cape Argus",
+     "group": "media",
+     "weight": 50,
+     "alert": true,
+     "title": "I had my first experience with GTA VI at rAge Nation 2026, and it was good",
+     "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPNjBTTThrQ21rYjFuT3NGM2NmV2doTWlVVnV5eS1vc21xeWlnN09GSlRYT3RDODJMb2ZsY04zLU9Db2J1LUs4dmg5ZmJzdHMyVENLMTJMcUllbXFPVzJWQ0FEYmcteHZvZmJuN19YMGc1NHdGTGZXUnZIM3JYNXAyZ1IyMnVrUHdjVjh2TkZqQVhKU0pLYU5fb21RdzlQakNlV2E4VE9CX0dLVjFRTi1ERDdHeWU5ek9INXB3cC0tZzhsTTdWQzMw?oc=5",
+     "ts": "2026-12-26T19:30:43Z",
+     "summary": ""
+    }
+   ],
+   "tags": [],
+   "score": 50,
+   "level": "PROBABLE",
+   "alerted": "",
+   "status": "new"
+  },
+  {
+   "id": "0956b7eefe49",
+   "title": "The absence of genuine sex workers in GTA 6: An explanation of Rockstar Games’ design approach",
+   "first_seen": "2026-12-27T08:10:55Z",
+   "updated": "2026-12-27T08:10:55Z",
+   "items": [
+    {
+     "id": "0956b7eefe49",
+     "src": "gnews_en",
+     "src_name": "Google News EN",
+     "outlet": "IOL",
+     "group": "media",
+     "weight": 50,
+     "alert": true,
+     "title": "The absence of genuine sex workers in GTA 6: An explanation of Rockstar Games’ design approach",
+     "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPelJhWWFkUzY0WjRqdVN0QUpwVDlOMlg2ckl3V3hOSzU4ZmF0SmJyTHhEVFltOU5RU1hKSFpuaWt0R1E1OTJXRTV3dzZqWHhOQkxmRGR5S3BoSE5VdVFmMzJNS2ttV1hwMk1DQzY5Q1BGNTFVejhjNThJYUVZYWtHazJCVEs4Z1NNSm5YdkNScnpsWlFSeUhpT29YMG1EYlQ0VjZpcnFnRjVfSi05X0o1QlM2T1pETzZfQXVqQUJIdV9ZNU03ZnZwYXg3bll5dw?oc=5",
+     "ts": "2026-12-27T08:00:00Z",
+     "summary": ""
+    }
+   ],
+   "tags": [],
+   "score": 50,
+   "level": "PROBABLE",
+   "alerted": "",
+   "status": "new"
+  },
+  {
    "id": "1ce12ffe2147",
    "title": "38 тысяч врачей неотложной помощи попросили Rockstar убрать из GTA 6 насилие в больницах",
    "first_seen": "2026-12-27T02:10:52Z",
@@ -57324,40 +57376,14 @@
    "level": "PROBABLE",
    "alerted": "",
    "status": "new"
-  },
-  {
-   "id": "7e99b20fb58b",
-   "title": "GTA 6 Gives GTA 4 A New Ending 18 Years Later",
-   "first_seen": "2026-12-20T08:10:53Z",
-   "updated": "2026-12-20T08:10:53Z",
-   "items": [
-    {
-     "id": "7e99b20fb58b",
-     "src": "gnews_en",
-     "src_name": "Google News EN",
-     "outlet": "ScreenRant",
-     "group": "media",
-     "weight": 50,
-     "alert": true,
-     "title": "GTA 6 Gives GTA 4 A New Ending 18 Years Later",
-     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5QTmRwUG5Ra21ZanNQLVV5bm1HQ3kzbFY4bFV0OUw0S3ZacDd5X2FKRHhSV0ZISjdObDRYSDU0dVd6UGhUVEZELUFyTTk4U3Fpbk5SYWR4ZFBXREVKcGhqLU9DNVctb1lGWkNteg?oc=5",
-     "ts": "2026-12-20T08:00:17Z",
-     "summary": ""
-    }
-   ],
-   "tags": [],
-   "score": 50,
-   "level": "PROBABLE",
-   "alerted": "",
-   "status": "new"
   }
  ],
  "meta": {
   "started": "2026-10-14T06:27:48Z",
-  "last_run": "2026-12-27T08:01:28Z",
+  "last_run": "2026-12-27T08:10:55Z",
   "last_log": [
    "rockstar_site: 0/3",
-   "⚠️ gnews_en: HTTP Error 429: Too Many Requests",
+   "gnews_en: 97/100",
    "⚠️ gnews_ru: HTTP Error 429: Too Many Requests",
    "gamesbeat: 0/10",
    "vgc: 0/10",
