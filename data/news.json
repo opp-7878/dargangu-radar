@@ -1,6 +1,32 @@
 {
  "stories": [
   {
+   "id": "c4b5e78e7990",
+   "title": "CNF's unofficial GTA VI port delivers 64 FPS in native 4K with DLAA on a GeForce RTX 5090.",
+   "first_seen": "2026-12-27T05:50:55Z",
+   "updated": "2026-12-27T05:50:55Z",
+   "items": [
+    {
+     "id": "c4b5e78e7990",
+     "src": "gnews_en",
+     "src_name": "Google News EN",
+     "outlet": "GameGPU",
+     "group": "media",
+     "weight": 50,
+     "alert": true,
+     "title": "CNF's unofficial GTA VI port delivers 64 FPS in native 4K with DLAA on a GeForce RTX 5090.",
+     "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPZEhsNHRfRWlGdTlQMDVQX2h6dWQxZ2hNdERHOVkwVTNPTUdFbWE2N2x6RTAwT2pQNkVuVGR1elZnUkhRYzBidUxRN3Z4bkFTNEFZNzJ4T1FGZDFxMTR1ZVNkeDNQMmQwWmxVeVJMcmlXVC1IdWlsZnY0dHZZbllybU5Bd2xFUmVtR1pWYVdtVG5iVHUzRmlubUF3S25CYzBqQU9xSlVrSWhMeHQ3VTBacGJtUTViS3AxWm04?oc=5",
+     "ts": "2026-12-27T05:46:25Z",
+     "summary": ""
+    }
+   ],
+   "tags": [],
+   "score": 50,
+   "level": "PROBABLE",
+   "alerted": "",
+   "status": "new"
+  },
+  {
    "id": "45e865dcded6",
    "title": "GTA 6 VIPT Mod Adds Path Tracing to Unofficial Windows Build, With Major RTX Performance Hit",
    "first_seen": "2026-12-26T19:20:52Z",
@@ -57538,11 +57564,11 @@
  ],
  "meta": {
   "started": "2026-10-14T06:27:48Z",
-  "last_run": "2026-12-27T05:40:52Z",
+  "last_run": "2026-12-27T05:50:55Z",
   "last_log": [
    "rockstar_site: 0/3",
-   "gnews_en: 99/100",
-   "gnews_ru: 69/83",
+   "gnews_en: 98/100",
+   "gnews_ru: 65/78",
    "gamesbeat: 0/10",
    "vgc: 0/10",
    "insider_gaming: 10/10",
