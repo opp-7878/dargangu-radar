@@ -1,6 +1,43 @@
 {
  "stories": [
   {
+   "id": "b19a6224d3be",
+   "title": "YouTuber Plays GTA 6 Off Of A Clearblue Pregnancy Test: ‘I Don’t Think My Dad Knows I Do This’",
+   "first_seen": "2026-12-27T23:20:53Z",
+   "updated": "2026-12-27T23:20:53Z",
+   "items": [
+    {
+     "id": "b19a6224d3be",
+     "src": "gnews_en",
+     "src_name": "Google News EN",
+     "outlet": "Kotaku",
+     "group": "media",
+     "weight": 65,
+     "alert": true,
+     "title": "YouTuber Plays GTA 6 Off Of A Clearblue Pregnancy Test: ‘I Don’t Think My Dad Knows I Do This’",
+     "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOdDNyTVNOVVNkZ0M1ZXFZZG9xS1YwV2tEZkoxemxHMTdELUd4ZG1MaG5wejFid0J4LUIteFZMVTZLaWppT3hEVzItZ0Z5aG1YRGtudVVvRHNVUGZFQzk4RDBBaF9WNTdOM2Z6RHFXd3FLZ2FDbnRfVDRxcFRnTnR0Z1VpWkhOWU8zRTluQmRHWG9aT2ttVkR4dEpJVThGajJJY3JTQWwyeUc2cm9RN2dUSEItaUYxNFZvY2twZA?oc=5",
+     "ts": "2026-12-27T23:16:29Z",
+     "summary": ""
+    }
+   ],
+   "tags": [],
+   "score": 65,
+   "level": "PROBABLE",
+   "alerted": "yellow",
+   "status": "new",
+   "ai": {
+    "title_ru": "GTA 6 запустили на тесте на беременность. Да, серьёзно.",
+    "summary": "YouTuber запустил GTA 6 на экране теста на беременность Clearblue и показал это в видео. Об этом написал Kotaku. Это технический трюк, а не способ поиграть.",
+    "idea": "Короткий эксперимент: как выглядит GTA 6 на экране теста на беременность и почему это вообще работает. Зрителю будет смешно и любопытно из-за абсурдности.",
+    "hook": "Глянь: GTA 6 запустили на тесте на беременность. Смотри.",
+    "stars": 3,
+    "scale": 5,
+    "model": "GigaChat-3-Ultra",
+    "at": "2026-12-27T23:20:56Z"
+   },
+   "msg_id": 4123
+  },
+  {
    "id": "58fcd8b62326",
    "title": "GTA 6 Runs on Xbox One Through Cloud Gaming",
    "first_seen": "2026-12-27T20:40:58Z",
@@ -57560,37 +57597,11 @@
    "level": "PROBABLE",
    "alerted": "",
    "status": "new"
-  },
-  {
-   "id": "c2c20df82474",
-   "title": "Иран запретил GTA 6. Чем это объяснили и кто еще против видеоигры",
-   "first_seen": "2026-12-20T23:20:50Z",
-   "updated": "2026-12-20T23:20:50Z",
-   "items": [
-    {
-     "id": "c2c20df82474",
-     "src": "gnews_ru",
-     "src_name": "Google News RU",
-     "outlet": "Гордон",
-     "group": "media_ru",
-     "weight": 40,
-     "alert": true,
-     "title": "Иран запретил GTA 6. Чем это объяснили и кто еще против видеоигры",
-     "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQWGJJNHV3dEk1cFAyMjN2Wk1NZmh2bjBicGhOMXN6TmUxTFlYb3BnazY5XzhQUkZDSXJNY2Y0V0xVSmJJYURiMTliSHhlZWZKUkRPS2YwMjBSdmNHVVY0Y2FEbTMxNllCTnpRaDlUUGpUQXZlb2Y2MzJBcWc0UE9VNF9lUklTLUhaOUNGU1BZT245YXJRa0NzYXJtaTVaQTZWNzB0TFdwemZxLU0xRnNQSnItRl9hdWg1RFd3Rlp3dXBzNW_SAccBQVVfeXFMTUVGS09CZ1FzSXc1RFpZZFRqM0V0QnFlNzlvbmF4NW5KR001eVpJbzVma1dUREZTV2dTMFBPbmdEdy1QYnI4b3RaeW9ubkpkeEMzOXNHTWZJQmMzV2lUa0tucG1sbUZLQ0RqeFlUMmZmSW84YWt0d1BwWjhtdXBvYXhsdWpXYUhRYjBkRHBhNnh2aUNnVmRoRGw5Y3NxWEd5M2NTNERBUVprUGdZeUJzNDRSYXdoWl9peV9qT2k3SnVPTUNSNHp4cw?oc=5",
-     "ts": "2026-12-20T22:19:11Z",
-     "summary": ""
-    }
-   ],
-   "tags": [],
-   "score": 40,
-   "level": "PROBABLE",
-   "alerted": "",
-   "status": "new"
   }
  ],
  "meta": {
   "started": "2026-10-14T06:27:48Z",
-  "last_run": "2026-12-27T23:10:52Z",
+  "last_run": "2026-12-27T23:20:57Z",
   "last_log": [
    "rockstar_site: 0/3",
    "gnews_en: 97/100",
