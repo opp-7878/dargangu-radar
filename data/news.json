@@ -1,6 +1,34 @@
 {
  "stories": [
   {
+   "id": "7251047614c1",
+   "title": "GTA 6 Online Crossplay Rumour for PS5 and Xbox Hits a Snag as All Four Clues Match Microsoft's Guides",
+   "first_seen": "2026-12-27T12:50:54Z",
+   "updated": "2026-12-27T12:50:54Z",
+   "items": [
+    {
+     "id": "7251047614c1",
+     "src": "gnews_en",
+     "src_name": "Google News EN",
+     "outlet": "International Business Times UK",
+     "group": "media",
+     "weight": 50,
+     "alert": true,
+     "title": "GTA 6 Online Crossplay Rumour for PS5 and Xbox Hits a Snag as All Four Clues Match Microsoft's Guides",
+     "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxObUhVUUxHUUpYeHlhOG1vRmdZNlBOWmpLZm9lb3NTQmtXV2ZVaTZSNUpNOWJ2REZDd1ExRDNtMTBJNUZtbGNwV2toRUxrcUpmc2ptZXhhbWpUR0tzTzFtVGJmU0FpU1p1LV96M0dESUZzUjJ0alY4Z0lzaXRGRldaVVlzZkYzQkk?oc=5",
+     "ts": "2026-12-27T12:43:40Z",
+     "summary": ""
+    }
+   ],
+   "tags": [
+    "Online"
+   ],
+   "score": 65,
+   "level": "PROBABLE",
+   "alerted": "dup",
+   "status": "new"
+  },
+  {
    "id": "b1e1ef818d5b",
    "title": "Разработчики Vodka Continued 1.1.2-beta.2 ускорили работу GTA VI на видеокартах с 8 ГБ видеопамяти",
    "first_seen": "2026-12-27T12:40:55Z",
@@ -57045,9 +57073,9 @@
  ],
  "meta": {
   "started": "2026-10-14T06:27:48Z",
-  "last_run": "2026-12-27T12:40:55Z",
+  "last_run": "2026-12-27T12:50:54Z",
   "last_log": [
-   "rockstar_site: 0/4",
+   "rockstar_site: 0/3",
    "gnews_en: 98/100",
    "gnews_ru: 58/77",
    "gamesbeat: 0/10",
@@ -57060,7 +57088,7 @@
    "gtaboom: 3/30",
    "⚠️ reddit: HTTP Error 404: Not Found",
    "tg_gtavistar: 1/18",
-   "tg_gta6deluxe: 8/18",
+   "tg_gta6deluxe: 7/18",
    "tg_gta6_m: 0/0",
    "tg_gta6newsdaily: 0/17"
   ],
