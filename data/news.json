@@ -1,6 +1,45 @@
 {
  "stories": [
   {
+   "id": "6d43915010a8",
+   "title": "Intel Arc Battlemage graphics cards receive a major optimization boost in GTA 6 thanks to Larc Linux v2.0.3 beta",
+   "first_seen": "2026-12-27T21:50:50Z",
+   "updated": "2026-12-27T21:50:50Z",
+   "items": [
+    {
+     "id": "6d43915010a8",
+     "src": "gnews_en",
+     "src_name": "Google News EN",
+     "outlet": "GameGPU",
+     "group": "media",
+     "weight": 50,
+     "alert": true,
+     "title": "Intel Arc Battlemage graphics cards receive a major optimization boost in GTA 6 thanks to Larc Linux v2.0.3 beta",
+     "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPVEZhcVNfZkUydlNZTG02LXNJbzlRN0I0blFZQkJTU3JSUkZvZmEwdy1fWWRYU2ZBZUMwMzB2cmg5alRkY0NPOEE2aWJfQ2pJWFlqbU9LN2ZHd0RnZkw3VTF4SG4wODhCTDNhdnMzRm5zUG8tdGg0X095Vkx3YkZLRmhGTW8wQm9NamRFLXMzbjRTcVdKU3kzdThaUjJJb0VTY2s2ZVFadU13dnppT2ZtZ00wclNWUUo1clJOWG9YcWNZb3lrajBtb1VDMlUzVnVIdEJ4azZ0U1Nnblo3OXI5blhB?oc=5",
+     "ts": "2026-12-27T21:45:53Z",
+     "summary": ""
+    },
+    {
+     "id": "56c7cb38bcd8",
+     "src": "gnews_ru",
+     "src_name": "Google News RU",
+     "outlet": "GameGPU",
+     "group": "media_ru",
+     "weight": 40,
+     "alert": true,
+     "title": "Видеокарты Intel Arc Battlemage получили крупный прирост оптимизации в GTA 6 благодаря Larc Linux v2.0.3 beta",
+     "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPekpaTjl5ajZYTi1wX0V4U3ZkUzFBZmF1U0NUeU9uSUlWeXZKaVNvQ1I5SFRkR2x5aHZJSW5HYTlJYVVjb2RaYnlZTWl6dmdhTVNMa2xCU0NSY2MzdG05NjNIbmVMY21oYmFLLWRXNWhaclF2V1h2N2NFN3QyZW0xWkxMaFlwaUUzSklBYXNpMlF0WGk2S21vSlpIUEc1VktTWDZSaUFXSGR3TE9XQmVDVEQwcUNsNWo3ZGVNbkRONmJXTkp0QlpWOEVCTUw1ZjdFVzdVZGJ2UXNTM1Zuc3c?oc=5",
+     "ts": "2026-12-27T21:45:53Z",
+     "summary": ""
+    }
+   ],
+   "tags": [],
+   "score": 50,
+   "level": "PROBABLE",
+   "alerted": "",
+   "status": "new"
+  },
+  {
    "id": "6027f2f7ad94",
    "title": "GTA 6 Train Stations: What All 25 Reveal About Vice City",
    "first_seen": "2026-12-27T21:31:10Z",
@@ -57406,41 +57445,15 @@
     "at": "2026-12-20T11:31:29Z"
    },
    "msg_id": 3845
-  },
-  {
-   "id": "2da7ed22bd8a",
-   "title": "Iran’s ban on GTA VI game over nudity, violence hard to enforce",
-   "first_seen": "2026-12-20T21:41:02Z",
-   "updated": "2026-12-20T21:41:02Z",
-   "items": [
-    {
-     "id": "2da7ed22bd8a",
-     "src": "gnews_en",
-     "src_name": "Google News EN",
-     "outlet": "Magzter",
-     "group": "media",
-     "weight": 50,
-     "alert": true,
-     "title": "Iran’s ban on GTA VI game over nudity, violence hard to enforce",
-     "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNTDdXclRSeWI2SFRsajdETl9VR1Q5eFBQcllkR1ZOamZ2YU1fMzQyRE9ac29RYVhIb3F4SkRnNjdEZ2FoUTBlWGoyTGF4S00taS0yaWpfYjFnQUs5WHJPRkc4RnVUcTMyUHRjNldOU1Vsai1DQ2xvalNFcVEzOEhBQ1l5YWI0LWx5V1VaQ3BhckdLSUhwdEZ4aVBoR0hyZVNfU1gzYW5vdXdzV3I0VUJuUHpFb2cxdTRveVhqX0NR?oc=5",
-     "ts": "2026-12-20T21:31:34Z",
-     "summary": ""
-    }
-   ],
-   "tags": [],
-   "score": 50,
-   "level": "PROBABLE",
-   "alerted": "",
-   "status": "new"
   }
  ],
  "meta": {
   "started": "2026-10-14T06:27:48Z",
-  "last_run": "2026-12-27T21:40:53Z",
+  "last_run": "2026-12-27T21:50:50Z",
   "last_log": [
    "rockstar_site: 0/3",
    "gnews_en: 98/100",
-   "gnews_ru: 66/74",
+   "gnews_ru: 65/73",
    "gamesbeat: 0/10",
    "vgc: 0/10",
    "insider_gaming: 1/10",
