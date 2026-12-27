@@ -57350,41 +57350,15 @@
    "level": "PROBABLE",
    "alerted": "",
    "status": "new"
-  },
-  {
-   "id": "52b21bf8e29c",
-   "title": "Иран запретил видеоигру GTA 6 за «насилие и обнаженность».",
-   "first_seen": "2026-12-20T07:50:51Z",
-   "updated": "2026-12-20T07:50:51Z",
-   "items": [
-    {
-     "id": "52b21bf8e29c",
-     "src": "gnews_ru",
-     "src_name": "Google News RU",
-     "outlet": "L'Unione Sarda",
-     "group": "media_ru",
-     "weight": 40,
-     "alert": true,
-     "title": "Иран запретил видеоигру GTA 6 за «насилие и обнаженность».",
-     "url": "https://news.google.com/rss/articles/CBMi0gNBVV95cUxQMGpIMWNJcVB4LXlsZDhYdUpSODJ6ZDItc3FPaE1mdktXYzJDS0lRdkhrUS16ZkdmMUppQTlOa0VjLUNVT1UxYm1jeFFIWGxYWmx5MzZMSnBhYWtCYk1vbnVlNnNJcG5DWkRVaWJPZmpxaXJ3WFlCNjZRYzRrWkRNanlTQ19HRnpHMGtkMmZYcWcxcUZ5REdBeTVUSUh5TzZOYTFsVlVMRzEtcXVsMjMxNDZoU3JJdy14dVlaTHRINDRfeEpXeGNmVk10SlliWG92SUtHMG1xRG5pZkxhaEt4NzEyeWowSDc0Q21hV2s2Nnh1czhKcmpJYzQwTU1KMlpGZHlpRTh3akY0OWc2LWx0a09jcWFBOVB1dERjckpqZmxVV1hXV013Vk1hNDlLOWM4YU1KVFNmZ25qSVBhNFFYTUJhUXAxQ1NQVE1MYmNkbW1uNnBtLWZiQUVZaFoyRkY2NEJaM3VsLWduSVpuTlpsblBPZWhvWkZuSnhPSjFsMTNGckN6OFZGa3F2WWc4RzVveXpUZ21ncVBtV1lrOEVhVFJuUmVJSlNMTldjdmc2Y2NvMmlFb0NYV2doRjdRZzBoUXJyXzQwU3pLLXhuREdMOHNB0gHaA0FVX3lxTE4tM1Q0bHVMcDJxWnJGa001bWJsQ0VVRW9MUXEyTEwwMW1OMlBfaHhKUzk1Q3h0a0JiMkFVZWZPWXl6SkVpR1F1RzlSSDNZeXh6REV0Rlp2LWpVaHZDT2tnS094UGpJTTJvODIyeTMwRFFjX3YwWmVlUDR4RkY1UERNekNyWU9GVW5VWGNEWnUzMlMxWmphUHNaaGJNLUx5UXBDdnR3SlpCNlZMQkloYXhWXzY1c21qZHZzb2NMMzFyOTItd3FqNFh4Vl8wM2pBcTVSNlA0YVYxempIaDk1Y2Izb1hmRW0zbFBkUlRMd0VCb0tuLWc1cVZqY0NKM20yUkxaTExZWTRpSEg3clp2Z3I5VzRBeXk0ZzBNRXhmTDJOdXE4dXNlSjdhX3BMME9yZkFkd3Z6dmw1RTR4SjZDelBZV2NaZFIwR3lzNjNObXFvN29FREptY3NST2FSSHRMMkNzelNvYkZiY3RmZlNuRDkwU2gyMXVUMHZVSGViVHAtRnVycVNEa25sb2dVQ3FPWUtiLVdvSGdqRFhhb2RKSElLNmYzOTBUUVdueDZ5UDNwV2k2VUp4NDNpT3FQZi0tOTNZSUFicE1HV3BTRnd1YUhMNjE4YmFhWmFEZw?oc=5",
-     "ts": "2026-12-20T06:47:38Z",
-     "summary": ""
-    }
-   ],
-   "tags": [],
-   "score": 40,
-   "level": "PROBABLE",
-   "alerted": "",
-   "status": "new"
   }
  ],
  "meta": {
   "started": "2026-10-14T06:27:48Z",
-  "last_run": "2026-12-27T07:50:50Z",
+  "last_run": "2026-12-27T08:01:28Z",
   "last_log": [
    "rockstar_site: 0/3",
-   "gnews_en: 98/100",
-   "gnews_ru: 63/81",
+   "⚠️ gnews_en: HTTP Error 429: Too Many Requests",
+   "⚠️ gnews_ru: HTTP Error 429: Too Many Requests",
    "gamesbeat: 0/10",
    "vgc: 0/10",
    "insider_gaming: 10/10",
@@ -57392,7 +57366,7 @@
    "eurogamer: 0/100",
    "dexerto_gta: 3/50",
    "rockstarintel: 2/10",
-   "gtaboom: 3/30",
+   "gtaboom: 2/30",
    "⚠️ reddit: HTTP Error 404: Not Found",
    "tg_gtavistar: 3/18",
    "tg_gta6deluxe: 9/18",
