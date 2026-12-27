@@ -1,6 +1,56 @@
 {
  "stories": [
   {
+   "id": "cc5982b7cfdb",
+   "title": "38,000 Doctors want Rockstar to ban violence in GTA 6 hospitals",
+   "first_seen": "2026-12-26T15:10:56Z",
+   "updated": "2026-12-27T10:31:17Z",
+   "items": [
+    {
+     "id": "cc5982b7cfdb",
+     "src": "dexerto_gta",
+     "src_name": "Dexerto GTA",
+     "outlet": "",
+     "group": "media",
+     "weight": 60,
+     "alert": true,
+     "title": "38,000 Doctors want Rockstar to ban violence in GTA 6 hospitals",
+     "url": "https://www.dexerto.com/gta/38000-doctors-want-rockstar-to-ban-violence-in-gta-6-hospitals-3439299/",
+     "ts": "2026-12-26T15:07:29Z",
+     "summary": "A group representing 38,000 ER doctors wants GTA 6’s hospitals turned into no-violence zones."
+    },
+    {
+     "id": "7c104f352c2b",
+     "src": "gnews_en",
+     "src_name": "Google News EN",
+     "outlet": "Yahoo Tech",
+     "group": "media",
+     "weight": 50,
+     "alert": true,
+     "title": "The Group Representing 38,000 ER Doctors Told Rockstar 'This Is Not A Game' And Wants Violence Out Of 'GTA 6' Hospitals",
+     "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOSGJ2UXhFVjZhc1g1VmFSWUhkRFVTMUxfZmVBdXFGOVlCLXZZaWd2RzFCd01EVExsclNMNXVmVnVzV0ZlM25LR2VMb0ZzRDBKLVVZWTFhN21OV1REY0R3NERSeTdTUWRGY1U3TFBpeHh6Um1KYkFMY0ZlaHpGSEV3OEVsYWdjdnBWZVE?oc=5",
+     "ts": "2026-12-27T02:58:00Z",
+     "summary": ""
+    }
+   ],
+   "tags": [],
+   "score": 68,
+   "level": "PROBABLE",
+   "alerted": "yellow",
+   "status": "new",
+   "ai": {
+    "title_ru": "38 000 врачей просят Rockstar запретить насилие в больницах GTA 6",
+    "summary": "Ассоциация, представляющая 38 000 врачей скорой помощи, просит Rockstar сделать больницы GTA 6 зонами без насилия. Об этом сообщает Dexerto со ссылкой на обращение медиков.",
+    "idea": "Короткая нарезка: медики в халатах и игроки в GTA 6 спорят о «тихих» больницах. Зрителю интересно, реально ли Rockstar пойдёт на такой шаг.",
+    "hook": "38 тысяч врачей просят Rockstar: не стреляйте в больницах GTA 6.",
+    "stars": 3,
+    "scale": 5,
+    "model": "GigaChat-3-Ultra",
+    "at": "2026-12-26T15:11:00Z"
+   },
+   "msg_id": 4073
+  },
+  {
    "id": "099666fc1d67",
    "title": "GTA VI проиграла. В Японии назвали лучшую игру года",
    "first_seen": "2026-12-27T06:31:08Z",
@@ -4605,43 +4655,6 @@
    "level": "PROBABLE",
    "alerted": "",
    "status": "new"
-  },
-  {
-   "id": "cc5982b7cfdb",
-   "title": "38,000 Doctors want Rockstar to ban violence in GTA 6 hospitals",
-   "first_seen": "2026-12-26T15:10:56Z",
-   "updated": "2026-12-26T15:10:56Z",
-   "items": [
-    {
-     "id": "cc5982b7cfdb",
-     "src": "dexerto_gta",
-     "src_name": "Dexerto GTA",
-     "outlet": "",
-     "group": "media",
-     "weight": 60,
-     "alert": true,
-     "title": "38,000 Doctors want Rockstar to ban violence in GTA 6 hospitals",
-     "url": "https://www.dexerto.com/gta/38000-doctors-want-rockstar-to-ban-violence-in-gta-6-hospitals-3439299/",
-     "ts": "2026-12-26T15:07:29Z",
-     "summary": "A group representing 38,000 ER doctors wants GTA 6’s hospitals turned into no-violence zones."
-    }
-   ],
-   "tags": [],
-   "score": 60,
-   "level": "PROBABLE",
-   "alerted": "yellow",
-   "status": "new",
-   "ai": {
-    "title_ru": "38 000 врачей просят Rockstar запретить насилие в больницах GTA 6",
-    "summary": "Ассоциация, представляющая 38 000 врачей скорой помощи, просит Rockstar сделать больницы GTA 6 зонами без насилия. Об этом сообщает Dexerto со ссылкой на обращение медиков.",
-    "idea": "Короткая нарезка: медики в халатах и игроки в GTA 6 спорят о «тихих» больницах. Зрителю интересно, реально ли Rockstar пойдёт на такой шаг.",
-    "hook": "38 тысяч врачей просят Rockstar: не стреляйте в больницах GTA 6.",
-    "stars": 3,
-    "scale": 5,
-    "model": "GigaChat-3-Ultra",
-    "at": "2026-12-26T15:11:00Z"
-   },
-   "msg_id": 4073
   },
   {
    "id": "9201d2b052ec",
@@ -57441,130 +57454,15 @@
    "level": "PROBABLE",
    "alerted": "dup",
    "status": "new"
-  },
-  {
-   "id": "5932fd881639",
-   "title": "Покупатель GTA 6 столкнулся с неожиданной проверкой лицензии на PS5",
-   "first_seen": "2026-12-20T10:31:06Z",
-   "updated": "2026-12-20T10:31:06Z",
-   "items": [
-    {
-     "id": "5932fd881639",
-     "src": "gnews_ru",
-     "src_name": "Google News RU",
-     "outlet": "El.kz",
-     "group": "media_ru",
-     "weight": 40,
-     "alert": true,
-     "title": "Покупатель GTA 6 столкнулся с неожиданной проверкой лицензии на PS5",
-     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNT2ZNSzdRSmFTU2dFRmpMb3RXcnE3emhDaHJycjhkQ085YndDemNSbUM0Y3otR1Fkai1iNmh5c05acjBTNThPN0VTSng4QW81Q1ZDTXF6YlU4bHVLRDlUd0ZaQmFnWXlPRlN3NE5PNjBRSnp6bzR2cjNyU1JkdE1iUWc3WDFTNHEzODJJaU1LVUNVTjZSQ2c4TTI4ZlAxd9IBowFBVV95cUxNTWVyejFGRURTZ1lTQTl5NW84NUVhbVBsTFphWmNseGpsbDdFZUZmVVZyc2xYZmJVTGVMandlbVliN09UQTBzNXp5Q2Fkb1pqaUk1dE00OFJGUk1vNTRwRkM4Q0wyRVRmdEVTdWJROUNlcmNHXzk4NTVmS0VsYkpvcklxVTVobl9xV2d2SWFBSW9PMzY2RjZ1a0o3OWctLXhOanFj?oc=5",
-     "ts": "2026-12-20T09:34:00Z",
-     "summary": ""
-    }
-   ],
-   "tags": [],
-   "score": 40,
-   "level": "PROBABLE",
-   "alerted": "",
-   "status": "new"
-  },
-  {
-   "id": "5f360e2d7b99",
-   "title": "How to rob the Industrial Weed Grow while remaining Undetected in GTA 6",
-   "first_seen": "2026-12-20T10:31:06Z",
-   "updated": "2026-12-20T10:31:06Z",
-   "items": [
-    {
-     "id": "5f360e2d7b99",
-     "src": "gnews_en",
-     "src_name": "Google News EN",
-     "outlet": "VULKK",
-     "group": "media",
-     "weight": 50,
-     "alert": true,
-     "title": "How to rob the Industrial Weed Grow while remaining Undetected in GTA 6",
-     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQX29uRFFmNE5pTzhjNkFTWTlkbmVtYTJjVWMzSU5lM0JWWjlTUWJkU2djcnFST29KSlVFRFduNVpTNWVEVDdNei1rYnI4VzRZXzdsTlZCbGpITzJxTDd3NjdjaEdYZDdBT25QVlZwX2VWa1dDUkFGbXlBbnJvOW9wVUs5UWhXOG1Qd2NQZFBLTF95UWF3ZUpacGRhTGZRcGZweE5Z?oc=5",
-     "ts": "2026-12-20T10:17:10Z",
-     "summary": ""
-    }
-   ],
-   "tags": [],
-   "score": 50,
-   "level": "PROBABLE",
-   "alerted": "",
-   "status": "new"
-  },
-  {
-   "id": "1b96cea8b51c",
-   "title": "🙂 В GTA VI можно самостоятельно управлять разводными мостами — рядом с некоторыми из них расположены специальные будки с пультом управления Достаточно зайти вну",
-   "first_seen": "2026-12-20T10:31:06Z",
-   "updated": "2026-12-20T10:31:06Z",
-   "items": [
-    {
-     "id": "1b96cea8b51c",
-     "src": "tg_gta6deluxe",
-     "src_name": "TG @gta6deluxe",
-     "outlet": "",
-     "group": "telegram_ru",
-     "weight": 55,
-     "alert": true,
-     "title": "🙂 В GTA VI можно самостоятельно управлять разводными мостами — рядом с некоторыми из них расположены специальные будки с пультом управления Достаточно зайти вну",
-     "url": "https://t.me/gta6deluxe/2816",
-     "ts": "2026-12-20T10:21:23Z",
-     "summary": "🙂 В GTA VI можно самостоятельно управлять разводными мостами — рядом с некоторыми из них расположены специальные будки с пультом управления Достаточно зайти внутрь и потянуть за рычаг, чтобы устроить хаос на дороге или перекрыть путь преследующим вас полицейским 😀 Подписаться | Наш чат 😀"
-    }
-   ],
-   "tags": [],
-   "score": 55,
-   "level": "PROBABLE",
-   "alerted": "yellow",
-   "status": "new",
-   "ai": {
-    "title_ru": "👀 В GTA 6 можно самому управлять разводными мостами",
-    "summary": "По информации канала @gta6deluxe, в GTA 6 можно управлять разводными мостами из будок с пультом: заходишь, тянешь рычаг и перекрываешь дорогу. Это поможет уйти от погони или устроить хаос на дороге. Официально Rockstar это не подтверждала.",
-    "idea": "Короткая демонстрация: как за 10 секунд перекрыть мост и уйти от полиции — зритель видит практичную фишку для геймплея.",
-    "hook": "Хочешь перекрыть мост и уйти от копов? В GTA 6 это можно сделать самому.",
-    "stars": 4,
-    "scale": 5,
-    "model": "GigaChat-3-Ultra",
-    "at": "2026-12-20T10:31:09Z"
-   },
-   "msg_id": 3842
-  },
-  {
-   "id": "a6e01534f606",
-   "title": "Иран запрещает GTA VI / Власти ссылаются на сцены насилия, наготы и употребления наркотиков",
-   "first_seen": "2026-12-20T10:20:53Z",
-   "updated": "2026-12-20T10:20:53Z",
-   "items": [
-    {
-     "id": "a6e01534f606",
-     "src": "gnews_ru",
-     "src_name": "Google News RU",
-     "outlet": "Informat.ro",
-     "group": "media_ru",
-     "weight": 40,
-     "alert": true,
-     "title": "Иран запрещает GTA VI / Власти ссылаются на сцены насилия, наготы и употребления наркотиков",
-     "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNMVhvVzROXzNkaDNGUlZvUTNvRDhPcW5oQ2tpbDNGSGI1RGhzeEtXSXkteWd0LWdsVXVydEZ4UV8xYTktLWppQ0RpcVJpbThjQk5PMHp0N1FmZG1rWHc1UnJUdGpUZklvNkh3WEFIV0l3UFZHNVJQTnFVTGxIaGxpX0F0RWozSnlSZi15b19jRFpLOFk1T2c?oc=5",
-     "ts": "2026-12-20T09:33:51Z",
-     "summary": ""
-    }
-   ],
-   "tags": [],
-   "score": 40,
-   "level": "PROBABLE",
-   "alerted": "",
-   "status": "new"
   }
  ],
  "meta": {
   "started": "2026-10-14T06:27:48Z",
-  "last_run": "2026-12-27T10:20:52Z",
+  "last_run": "2026-12-27T10:31:17Z",
   "last_log": [
-   "rockstar_site: 0/3",
+   "⚠️ rockstar_site: HTTP Error 429: Too Many Requests",
    "gnews_en: 97/100",
-   "gnews_ru: 55/76",
+   "⚠️ gnews_ru: HTTP Error 429: Too Many Requests",
    "gamesbeat: 0/10",
    "vgc: 0/10",
    "insider_gaming: 9/10",
