@@ -1,6 +1,43 @@
 {
  "stories": [
   {
+   "id": "3886ae2fa83f",
+   "title": "GTA 6 Update Has Secretly Fixed Vignette Effect, Dataminer Claims",
+   "first_seen": "2026-12-27T13:41:13Z",
+   "updated": "2026-12-27T13:41:13Z",
+   "items": [
+    {
+     "id": "3886ae2fa83f",
+     "src": "insider_gaming",
+     "src_name": "Insider Gaming (Tom Henderson)",
+     "outlet": "",
+     "group": "insider",
+     "weight": 65,
+     "alert": true,
+     "title": "GTA 6 Update Has Secretly Fixed Vignette Effect, Dataminer Claims",
+     "url": "https://insider-gaming.com/gta-6-vignette-effect-update-dataminer/",
+     "ts": "2026-12-27T13:39:28Z",
+     "summary": "Grand Theft Auto 6's next update might enable a hidden setting that players will be very grateful for, according to a dataminer. The post GTA 6 Update Has Secretly Fixed Vignette Effect, Dataminer Claims appeared first on Insider Gaming ."
+    }
+   ],
+   "tags": [],
+   "score": 65,
+   "level": "PROBABLE",
+   "alerted": "yellow",
+   "status": "new",
+   "ai": {
+    "title_ru": "GTA 6: скрытая правка виньетирования в следующем обновлении",
+    "summary": "По данным Insider Gaming, датамайнер утверждает, что следующее обновление GTA 6 тайно исправит эффект виньетирования. Rockstar это пока не подтверждала.",
+    "idea": "Короткий разбор: что такое виньетирование и как скрытое исправление улучшит картинку. Зрителю важно понять, заметит ли он разницу в кадре.",
+    "hook": "Говорят, следующее обновление GTA 6 тайно уберёт виньетирование.",
+    "stars": 3,
+    "scale": 5,
+    "model": "GigaChat-3-Ultra",
+    "at": "2026-12-27T13:41:16Z"
+   },
+   "msg_id": 4103
+  },
+  {
    "id": "d53a6d8977f8",
    "title": "В обновлении GTA 6 появилась скрытая функция, недоступная игрокам",
    "first_seen": "2026-12-27T13:20:58Z",
@@ -57144,14 +57181,14 @@
  ],
  "meta": {
   "started": "2026-10-14T06:27:48Z",
-  "last_run": "2026-12-27T13:31:39Z",
+  "last_run": "2026-12-27T13:41:17Z",
   "last_log": [
    "⚠️ rockstar_site: HTTP Error 429: Too Many Requests",
-   "⚠️ gnews_en: HTTP Error 503: Service Unavailable",
+   "⚠️ gnews_en: HTTP Error 429: Too Many Requests",
    "⚠️ gnews_ru: HTTP Error 503: Service Unavailable",
    "gamesbeat: 0/10",
    "vgc: 0/10",
-   "insider_gaming: 1/10",
+   "insider_gaming: 2/10",
    "ign: 0/20",
    "eurogamer: 0/100",
    "dexerto_gta: 3/50",
