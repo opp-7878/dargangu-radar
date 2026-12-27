@@ -1,6 +1,47 @@
 {
  "stories": [
   {
+   "id": "3c02bbb6c5ee",
+   "title": "GTA 6 Sex & Romance—How To Have Sex In GTA 6",
+   "first_seen": "2026-12-26T20:20:57Z",
+   "updated": "2026-12-27T15:25:35Z",
+   "items": [
+    {
+     "id": "3c02bbb6c5ee",
+     "src": "insider_gaming",
+     "src_name": "Insider Gaming (Tom Henderson)",
+     "outlet": "",
+     "group": "insider",
+     "weight": 65,
+     "alert": true,
+     "title": "GTA 6 Sex & Romance—How To Have Sex In GTA 6",
+     "url": "https://insider-gaming.com/gta-6-sex-romance/",
+     "ts": "2026-12-26T20:15:28Z",
+     "summary": "Here's everything you need to know if you're looking to get intimate with your partner in Grand Theft Auto 6. The post GTA 6 Sex & Romance—How To Have Sex In GTA 6 appeared first on Insider Gaming ."
+    },
+    {
+     "id": "08ec08f62c2e",
+     "src": "gnews_en",
+     "src_name": "Google News EN",
+     "outlet": "Insider Gaming",
+     "group": "media",
+     "weight": 65,
+     "alert": true,
+     "title": "GTA 6 Sex & Romance—How To Have Sex In GTA 6",
+     "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1oTk56Q1VVRmNXeHZpQTU2R2tXa3AtVWRqUFlDWHd4azVHTmdxN0pLa1BZbjg1RENkVWdPQ01uUUZHdjBzUlQ1eTJCTkJSNjJmSTZfQ3h6YzI?oc=5",
+     "ts": "2026-12-26T20:15:28Z",
+     "summary": ""
+    }
+   ],
+   "tags": [],
+   "score": 73,
+   "level": "PROBABLE",
+   "alerted": "late",
+   "status": "new",
+   "ai_fail": 1,
+   "ai_error": "ValueError: нет полей: title_ru,summary,idea,hook,stars"
+  },
+  {
    "id": "d79f4045682d",
    "title": "Моддеры добавили в неофициальный ПК-порт GTA 6 полноценную трассировку путей, но требования у неё запредельные",
    "first_seen": "2026-12-27T13:10:57Z",
@@ -4824,34 +4865,6 @@
    "level": "PROBABLE",
    "alerted": "",
    "status": "new"
-  },
-  {
-   "id": "3c02bbb6c5ee",
-   "title": "GTA 6 Sex & Romance—How To Have Sex In GTA 6",
-   "first_seen": "2026-12-26T20:20:57Z",
-   "updated": "2026-12-26T20:20:57Z",
-   "items": [
-    {
-     "id": "3c02bbb6c5ee",
-     "src": "insider_gaming",
-     "src_name": "Insider Gaming (Tom Henderson)",
-     "outlet": "",
-     "group": "insider",
-     "weight": 65,
-     "alert": true,
-     "title": "GTA 6 Sex & Romance—How To Have Sex In GTA 6",
-     "url": "https://insider-gaming.com/gta-6-sex-romance/",
-     "ts": "2026-12-26T20:15:28Z",
-     "summary": "Here's everything you need to know if you're looking to get intimate with your partner in Grand Theft Auto 6. The post GTA 6 Sex & Romance—How To Have Sex In GTA 6 appeared first on Insider Gaming ."
-    }
-   ],
-   "tags": [],
-   "score": 65,
-   "level": "PROBABLE",
-   "alerted": "",
-   "status": "new",
-   "ai_fail": 1,
-   "ai_error": "ValueError: нет полей: title_ru,summary,idea,hook,stars"
   },
   {
    "id": "1813b0a341b0",
@@ -57458,41 +57471,15 @@
    "level": "PROBABLE",
    "alerted": "late",
    "status": "new"
-  },
-  {
-   "id": "8277f53f901c",
-   "title": "Джейсон и Лусия вне закона. В Иране запретили GTA VI",
-   "first_seen": "2026-12-20T15:20:56Z",
-   "updated": "2026-12-20T15:20:56Z",
-   "items": [
-    {
-     "id": "8277f53f901c",
-     "src": "gnews_ru",
-     "src_name": "Google News RU",
-     "outlet": "ФОНТАНКА.ру",
-     "group": "media_ru",
-     "weight": 40,
-     "alert": true,
-     "title": "Джейсон и Лусия вне закона. В Иране запретили GTA VI",
-     "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5iU2I4SEcwZ2E0ZXBNSTJyVHhVdVBjeGp4Z0lQMlA2M2d4QUJIaWw4THdaVVYybVFPSk1hVzFmY196Q0JocXlhNDVlMXRObm92b1BXWjBHMA?oc=5",
-     "ts": "2026-12-20T15:14:15Z",
-     "summary": ""
-    }
-   ],
-   "tags": [],
-   "score": 40,
-   "level": "PROBABLE",
-   "alerted": "",
-   "status": "new"
   }
  ],
  "meta": {
   "started": "2026-10-14T06:27:48Z",
-  "last_run": "2026-12-27T15:20:53Z",
+  "last_run": "2026-12-27T15:25:35Z",
   "last_log": [
    "rockstar_site: 0/4",
    "gnews_en: 97/100",
-   "gnews_ru: 67/79",
+   "gnews_ru: 64/73",
    "gamesbeat: 0/10",
    "vgc: 0/10",
    "insider_gaming: 1/10",
