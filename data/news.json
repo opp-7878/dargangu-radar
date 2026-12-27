@@ -57017,67 +57017,15 @@
    "level": "PROBABLE",
    "alerted": "",
    "status": "new"
-  },
-  {
-   "id": "3041bd569562",
-   "title": "GTA VI wins Best PS5 Game in PlayStation.Blog’s 2026 awards",
-   "first_seen": "2026-12-20T12:51:06Z",
-   "updated": "2026-12-20T12:51:06Z",
-   "items": [
-    {
-     "id": "3041bd569562",
-     "src": "gnews_en",
-     "src_name": "Google News EN",
-     "outlet": "jeu.video",
-     "group": "media",
-     "weight": 50,
-     "alert": true,
-     "title": "GTA VI wins Best PS5 Game in PlayStation.Blog’s 2026 awards",
-     "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1oSkhCZzRQZU9RS1JuZVFmSXRfMThNWHd6Y0VFMnZVTDB6RUJiZ2xneDQ1bHpiaUM2c2hFakVZeWhDR2RHeDQyazlpcDRvOWlTX1Q3SG5lbnFDX1Q2SUVNRmJ0RVc?oc=5",
-     "ts": "2026-12-20T12:12:05Z",
-     "summary": ""
-    }
-   ],
-   "tags": [],
-   "score": 50,
-   "level": "PROBABLE",
-   "alerted": "",
-   "status": "new"
-  },
-  {
-   "id": "4394b5c7e7e2",
-   "title": "Can You Save Ricky in GTA 6? Hometown Heroes Explained",
-   "first_seen": "2026-12-20T12:51:06Z",
-   "updated": "2026-12-20T12:51:06Z",
-   "items": [
-    {
-     "id": "4394b5c7e7e2",
-     "src": "gnews_en",
-     "src_name": "Google News EN",
-     "outlet": "VICE",
-     "group": "media",
-     "weight": 50,
-     "alert": true,
-     "title": "Can You Save Ricky in GTA 6? Hometown Heroes Explained",
-     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1kMnc1VDczSnF2dmNyTUVTMi03UWhCUkxwQ3NlNXBFRzY1eGd1Smx6blZsV0xhOUFYZWpELTdDSVl3U2E1RGx3aDIxLXE4eEwxajBodUgxUDFkbHA4cUUwakJrcTdfai1Z?oc=5",
-     "ts": "2026-12-20T12:42:21Z",
-     "summary": ""
-    }
-   ],
-   "tags": [],
-   "score": 50,
-   "level": "PROBABLE",
-   "alerted": "",
-   "status": "new"
   }
  ],
  "meta": {
   "started": "2026-10-14T06:27:48Z",
-  "last_run": "2026-12-27T12:50:54Z",
+  "last_run": "2026-12-27T13:01:15Z",
   "last_log": [
-   "rockstar_site: 0/3",
+   "rockstar_site: 0/4",
    "gnews_en: 98/100",
-   "gnews_ru: 58/77",
+   "⚠️ gnews_ru: HTTP Error 429: Too Many Requests",
    "gamesbeat: 0/10",
    "vgc: 0/10",
    "insider_gaming: 1/10",
