@@ -57402,41 +57402,15 @@
    "level": "PROBABLE",
    "alerted": "",
    "status": "new"
-  },
-  {
-   "id": "0543ecf68187",
-   "title": "Game of the Year Predictions Got Their Answer: GTA VI Won The Game Awards 2026 — but One Trophy Still Escaped Rockstar on the Night",
-   "first_seen": "2026-12-20T07:31:05Z",
-   "updated": "2026-12-20T07:31:05Z",
-   "items": [
-    {
-     "id": "0543ecf68187",
-     "src": "gnews_en",
-     "src_name": "Google News EN",
-     "outlet": "www.mcgoo.com.au",
-     "group": "media",
-     "weight": 50,
-     "alert": true,
-     "title": "Game of the Year Predictions Got Their Answer: GTA VI Won The Game Awards 2026 — but One Trophy Still Escaped Rockstar on the Night",
-     "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNTjlPVWp3UFR3OUpkaXhrQ1ZZTEtBMXdCbmJpbkdqVkJqQWNsN2tyYjZ0aUtpR19hTko1ZVpFV3VkXzZ3VmN1RjJpZUV2UDRhbmQ5NmZPLU1CWm1WS09QVGpiRVhHWE1XajY4cTNtSVVBNE5fNEdfSEV2MU9zY2x1Q1Rtd3ZVTTFmR1dZWk5GTDgtM1haY0xac2hHTHZhazVOYy1LbktTM1BDdHhTdE9BU1R6TmZBQUhVM2ZTZWtiZ0xESnlMNzFyMVVoY0dqSVZkMzNJaHg2bVEwaWM3Nl9SVjJuVU5tNlBmMnc?oc=5",
-     "ts": "2026-12-20T07:16:45Z",
-     "summary": ""
-    }
-   ],
-   "tags": [],
-   "score": 50,
-   "level": "PROBABLE",
-   "alerted": "",
-   "status": "new"
   }
  ],
  "meta": {
   "started": "2026-10-14T06:27:48Z",
-  "last_run": "2026-12-27T07:20:52Z",
+  "last_run": "2026-12-27T07:31:07Z",
   "last_log": [
    "rockstar_site: 0/3",
-   "gnews_en: 98/100",
-   "gnews_ru: 64/81",
+   "⚠️ gnews_en: HTTP Error 429: Too Many Requests",
+   "gnews_ru: 62/79",
    "gamesbeat: 0/10",
    "vgc: 0/10",
    "insider_gaming: 10/10",
