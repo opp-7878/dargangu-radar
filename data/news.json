@@ -1,6 +1,45 @@
 {
  "stories": [
   {
+   "id": "8b5a1095e9cc",
+   "title": "Modder shrinks Xbox Series S into a coat-pocket handheld that runs GTA VI — packs a 7-inch 1080p AMOLED screen and dual NVMe SSDs",
+   "first_seen": "2026-12-27T16:10:53Z",
+   "updated": "2026-12-27T19:10:55Z",
+   "items": [
+    {
+     "id": "8b5a1095e9cc",
+     "src": "gnews_en",
+     "src_name": "Google News EN",
+     "outlet": "Tom's Hardware",
+     "group": "media",
+     "weight": 50,
+     "alert": true,
+     "title": "Modder shrinks Xbox Series S into a coat-pocket handheld that runs GTA VI — packs a 7-inch 1080p AMOLED screen and dual NVMe SSDs",
+     "url": "https://news.google.com/rss/articles/CBMikgJBVV95cUxPZmt4WHh1RHpHbFo5MS1saHgySnZSR1dTRFFWNGkzUDk3Yk1mRGZ6MjFGc2gwVGZLUlgwVzFWaVVRSFh2U3RDZ2JIdU9CNVd4MWVHTElmMmxySHJ4SWsxbDRGa25HMW9yR1BDRW45eFZIUzBGNGl3M3BNWFBIUHNDMUtUaEFnbDgtMEx1a2l1Nzc5ZjZpOXhrZTcwcHIzSHNzU2VWNnhvZGdpQ2ZTWDV1UW45NkRtM2puYldXZk8wWVFRRlFoOTJpVVgteXFaRXJpRjNOWWhNTExScm1RajhtS1FqWW53SGYzcmVKRHlUU0xwUFNuUWZwWmJjQTBMdlFER2pvcGQ4QVljZnNmVG9mekp3?oc=5",
+     "ts": "2026-12-27T15:00:00Z",
+     "summary": ""
+    },
+    {
+     "id": "46e7690faa7d",
+     "src": "gnews_en",
+     "src_name": "Google News EN",
+     "outlet": "TechEBlog -",
+     "group": "media",
+     "weight": 50,
+     "alert": true,
+     "title": "Modder Shrinks Xbox Series S Into Coat Pocket Handheld Running GTA VI",
+     "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9mQ0ZLelVHcHczLWpuYWtGeWdCR1h5RUR1V2lKNnhxbmJGZloxWHduWG5qMTNWMmt4WkpQUnRSNkowcURyR282MDl3dmZ2R1AwUGxXcWE1NXJoRlpYOHRtc2g3RzktV2JfX3BiZW5qM3p3MGZmUVRHLVlSX0t3YjA?oc=5",
+     "ts": "2026-12-27T18:56:16Z",
+     "summary": ""
+    }
+   ],
+   "tags": [],
+   "score": 58,
+   "level": "PROBABLE",
+   "alerted": "late",
+   "status": "new"
+  },
+  {
    "id": "f0e81249dd7b",
    "title": "Как GTA 6 привела орчан в СИЗО?",
    "first_seen": "2026-12-27T18:01:24Z",
@@ -1141,32 +1180,6 @@
    "score": 55,
    "level": "PROBABLE",
    "alerted": "dup",
-   "status": "new"
-  },
-  {
-   "id": "8b5a1095e9cc",
-   "title": "Modder shrinks Xbox Series S into a coat-pocket handheld that runs GTA VI — packs a 7-inch 1080p AMOLED screen and dual NVMe SSDs",
-   "first_seen": "2026-12-27T16:10:53Z",
-   "updated": "2026-12-27T16:10:53Z",
-   "items": [
-    {
-     "id": "8b5a1095e9cc",
-     "src": "gnews_en",
-     "src_name": "Google News EN",
-     "outlet": "Tom's Hardware",
-     "group": "media",
-     "weight": 50,
-     "alert": true,
-     "title": "Modder shrinks Xbox Series S into a coat-pocket handheld that runs GTA VI — packs a 7-inch 1080p AMOLED screen and dual NVMe SSDs",
-     "url": "https://news.google.com/rss/articles/CBMikgJBVV95cUxPZmt4WHh1RHpHbFo5MS1saHgySnZSR1dTRFFWNGkzUDk3Yk1mRGZ6MjFGc2gwVGZLUlgwVzFWaVVRSFh2U3RDZ2JIdU9CNVd4MWVHTElmMmxySHJ4SWsxbDRGa25HMW9yR1BDRW45eFZIUzBGNGl3M3BNWFBIUHNDMUtUaEFnbDgtMEx1a2l1Nzc5ZjZpOXhrZTcwcHIzSHNzU2VWNnhvZGdpQ2ZTWDV1UW45NkRtM2puYldXZk8wWVFRRlFoOTJpVVgteXFaRXJpRjNOWWhNTExScm1RajhtS1FqWW53SGYzcmVKRHlUU0xwUFNuUWZwWmJjQTBMdlFER2pvcGQ4QVljZnNmVG9mekp3?oc=5",
-     "ts": "2026-12-27T15:00:00Z",
-     "summary": ""
-    }
-   ],
-   "tags": [],
-   "score": 50,
-   "level": "PROBABLE",
-   "alerted": "",
    "status": "new"
   },
   {
@@ -57153,11 +57166,11 @@
  ],
  "meta": {
   "started": "2026-10-14T06:27:48Z",
-  "last_run": "2026-12-27T19:01:24Z",
+  "last_run": "2026-12-27T19:10:55Z",
   "last_log": [
-   "rockstar_site: 0/4",
+   "rockstar_site: 0/3",
    "gnews_en: 97/100",
-   "gnews_ru: 70/79",
+   "gnews_ru: 65/73",
    "gamesbeat: 0/10",
    "vgc: 0/10",
    "insider_gaming: 1/10",
@@ -57165,7 +57178,7 @@
    "eurogamer: 0/100",
    "dexerto_gta: 4/50",
    "rockstarintel: 2/10",
-   "gtaboom: 6/30",
+   "gtaboom: 5/30",
    "⚠️ reddit: HTTP Error 404: Not Found",
    "tg_gtavistar: 0/18",
    "tg_gta6deluxe: 6/18",
