@@ -1,6 +1,82 @@
 {
  "stories": [
   {
+   "id": "e206c6e28d52",
+   "title": "GTA 6 Leads the 2027 New York Game Awards With Eight Nominations",
+   "first_seen": "2026-12-27T23:50:52Z",
+   "updated": "2026-12-27T23:50:52Z",
+   "items": [
+    {
+     "id": "e206c6e28d52",
+     "src": "gnews_en",
+     "src_name": "Google News EN",
+     "outlet": "The Hype Magazine",
+     "group": "media",
+     "weight": 50,
+     "alert": true,
+     "title": "GTA 6 Leads the 2027 New York Game Awards With Eight Nominations",
+     "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQNG1BZ2p2eV9xRVgtNzI2ckkyZU4yejAteHZpQVdDcFhKWWdtLURsLW9vaExGWWR1RG0zWkY4Y0pOaW5lcmpGdEpJVU5oOWN3ZXY4MzFHa2ZEWTBzMGEwaW1ONWM0V25VdnJMVUxkVXhUeGpSUVh4YnduLS1XZGliZkJqOGF1dEFLYmc?oc=5",
+     "ts": "2026-12-27T21:19:53Z",
+     "summary": ""
+    }
+   ],
+   "tags": [],
+   "score": 50,
+   "level": "PROBABLE",
+   "alerted": "",
+   "status": "new"
+  },
+  {
+   "id": "9d0a78913ff2",
+   "title": "Emergency Doctors Say They Want Violent Hospital Missions Removed From GTA 6 in Letter to Rockstar",
+   "first_seen": "2026-12-27T23:50:52Z",
+   "updated": "2026-12-27T23:50:52Z",
+   "items": [
+    {
+     "id": "9d0a78913ff2",
+     "src": "ign",
+     "src_name": "IGN",
+     "outlet": "",
+     "group": "media",
+     "weight": 70,
+     "alert": true,
+     "title": "Emergency Doctors Say They Want Violent Hospital Missions Removed From GTA 6 in Letter to Rockstar",
+     "url": "https://www.ign.com/articles/emergency-doctors-say-they-want-violent-hospital-missions-removed-from-gta-6-in-letter-to-rockstar",
+     "ts": "2026-12-27T23:28:33Z",
+     "summary": "The American College of Emergency Physicians (ACEP) has called on Rockstar Games to remove violent missions featuring health care workers from GTA 6 and designate hospitals in Vice City as \"protected environments.\""
+    },
+    {
+     "id": "b58309d350a0",
+     "src": "gnews_en",
+     "src_name": "Google News EN",
+     "outlet": "IGN Pakistan",
+     "group": "media",
+     "weight": 50,
+     "alert": true,
+     "title": "Emergency Doctors Say They Want Violent Hospital Missions Removed From GTA 6 in Letter to Rockstar",
+     "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQMzA2QlZqMjBSdnlEVC1FZmtRWHpfdXFtMkZKNXNYUER6NzE1UFFnVC1pRnQ3TV91RGdfeVVDa3MxcXE1cDE5MTBITU8zbjhrYjNCMnV3RzEzcUVySmZRWElHcTBZQjdlam1KOGxfTXB2QmFFVXNDZmZWSDIyaFhwLWU5STRaem1hSVZ2NnByTDFDaWxGVFhUaUF0bFo5YlBSSEp6Q3pWempUWGxoNkRaVHA3alVjRVBkOHBySGhJVExZdC1TRW9hX3pQbDY5cFJFNjBCTFVUWDB6RnhlMG9CODljc3VpQWRSaG9zLUhnNA?oc=5",
+     "ts": "2026-12-27T23:44:26Z",
+     "summary": ""
+    }
+   ],
+   "tags": [],
+   "score": 78,
+   "level": "PROBABLE",
+   "alerted": "yellow",
+   "status": "new",
+   "ai": {
+    "title_ru": "Врачи требуют убрать насилие в больницах GTA 6",
+    "summary": "Американский колледж врачей скорой помощи (ACEP) призвал Rockstar убрать из GTA 6 миссии с насилием в больницах и сделать больницы Вайс-Сити «защищёнными зонами». Об этом сообщает IGN.",
+    "idea": "Короткая нарезка больничных сцен из GTA 6 с реакцией: врачи просят Rockstar убрать насилие в госпиталях. Зрителю интересно, изменят ли игру до релиза.",
+    "hook": "Врачи требуют от Rockstar убрать насилие в больницах GTA 6.",
+    "stars": 3,
+    "scale": 5,
+    "model": "GigaChat-3-Ultra",
+    "at": "2026-12-27T23:50:55Z"
+   },
+   "msg_id": 4125
+  },
+  {
    "id": "64b1f0c9aa56",
    "title": "'This Is Not a Game' — American College of Emergency Physicians Calls on Rockstar to Remove Violent Hospital Missions From GTA 6 in Public Letter",
    "first_seen": "2026-12-27T23:40:53Z",
@@ -57586,15 +57662,15 @@
  ],
  "meta": {
   "started": "2026-10-14T06:27:48Z",
-  "last_run": "2026-12-27T23:40:57Z",
+  "last_run": "2026-12-27T23:50:56Z",
   "last_log": [
    "rockstar_site: 0/3",
    "gnews_en: 97/100",
-   "gnews_ru: 66/81",
+   "gnews_ru: 65/80",
    "gamesbeat: 0/10",
    "vgc: 0/10",
    "insider_gaming: 1/10",
-   "ign: 0/20",
+   "ign: 1/20",
    "eurogamer: 0/100",
    "dexerto_gta: 4/50",
    "rockstarintel: 1/10",
