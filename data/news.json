@@ -1,6 +1,56 @@
 {
  "stories": [
   {
+   "id": "9e6f45755244",
+   "title": "All Illegal Operations Locations & Key Valuables In GTA 6",
+   "first_seen": "2026-12-26T20:31:14Z",
+   "updated": "2026-12-27T06:01:14Z",
+   "items": [
+    {
+     "id": "9e6f45755244",
+     "src": "insider_gaming",
+     "src_name": "Insider Gaming (Tom Henderson)",
+     "outlet": "",
+     "group": "insider",
+     "weight": 65,
+     "alert": true,
+     "title": "All Illegal Operations Locations & Key Valuables In GTA 6",
+     "url": "https://insider-gaming.com/all-illegal-operations-locations-key-valuables-in-gta-6/",
+     "ts": "2026-12-26T20:25:54Z",
+     "summary": "Here's where to find every Illegal Operation in Grand Theft Auto 6, including all necessary Key Valuables to 100% each one. The post All Illegal Operations Locations & Key Valuables In GTA 6 appeared first on Insider Gaming ."
+    },
+    {
+     "id": "ab4b5c07c591",
+     "src": "gnews_en",
+     "src_name": "Google News EN",
+     "outlet": "Insider Gaming",
+     "group": "media",
+     "weight": 65,
+     "alert": true,
+     "title": "All Illegal Operations Locations & Key Valuables In GTA 6",
+     "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQeG5EbWxNWmswZ1ZxalZDbzJ4b2NBRGZUNFVIbnZDOEhQbFQwV2ROcHlKc3YwT3ZvMmpVZXB2SGpfN0NvMVFKU1pYWndtQVN2bWdRbXpVUEJUR0tNbFZoUHVhXzZ6VjlLYnREcDEzTWJYa1Q3NGNZTFRjNkQzRzJBMU5hNlh4R2tPNmpv?oc=5",
+     "ts": "2026-12-26T20:25:54Z",
+     "summary": ""
+    }
+   ],
+   "tags": [],
+   "score": 73,
+   "level": "PROBABLE",
+   "alerted": "yellow",
+   "status": "new",
+   "ai": {
+    "title_ru": "🔥 Все нелегальные операции GTA 6: где искать и что собирать",
+    "summary": "Insider Gaming (Tom Henderson) опубликовал гайд по всем локациям нелегальных операций в GTA 6 и ключевым ценностям для 100% зачистки. Материал показывает, где искать каждую операцию и какие предметы нужны для полного завершения.",
+    "idea": "Карта с отметками и быстрый маршрут: за 30–40 секунд показываем 3–5 точек и нужные ценности. Зрителю важно быстро найти операции и закрыть 100% без блужданий.",
+    "hook": "Где все нелегальные операции в GTA 6 — показываю на карте за минуту.",
+    "stars": 4,
+    "scale": 5,
+    "model": "GigaChat-3-Ultra",
+    "at": "2026-12-26T20:31:22Z"
+   },
+   "msg_id": 4084
+  },
+  {
    "id": "c4b5e78e7990",
    "title": "CNF's unofficial GTA VI port delivers 64 FPS in native 4K with DLAA on a GeForce RTX 5090.",
    "first_seen": "2026-12-27T05:50:55Z",
@@ -2021,43 +2071,6 @@
     "at": "2026-12-26T20:31:19Z"
    },
    "msg_id": 4083
-  },
-  {
-   "id": "9e6f45755244",
-   "title": "All Illegal Operations Locations & Key Valuables In GTA 6",
-   "first_seen": "2026-12-26T20:31:14Z",
-   "updated": "2026-12-26T20:31:14Z",
-   "items": [
-    {
-     "id": "9e6f45755244",
-     "src": "insider_gaming",
-     "src_name": "Insider Gaming (Tom Henderson)",
-     "outlet": "",
-     "group": "insider",
-     "weight": 65,
-     "alert": true,
-     "title": "All Illegal Operations Locations & Key Valuables In GTA 6",
-     "url": "https://insider-gaming.com/all-illegal-operations-locations-key-valuables-in-gta-6/",
-     "ts": "2026-12-26T20:25:54Z",
-     "summary": "Here's where to find every Illegal Operation in Grand Theft Auto 6, including all necessary Key Valuables to 100% each one. The post All Illegal Operations Locations & Key Valuables In GTA 6 appeared first on Insider Gaming ."
-    }
-   ],
-   "tags": [],
-   "score": 65,
-   "level": "PROBABLE",
-   "alerted": "yellow",
-   "status": "new",
-   "ai": {
-    "title_ru": "🔥 Все нелегальные операции GTA 6: где искать и что собирать",
-    "summary": "Insider Gaming (Tom Henderson) опубликовал гайд по всем локациям нелегальных операций в GTA 6 и ключевым ценностям для 100% зачистки. Материал показывает, где искать каждую операцию и какие предметы нужны для полного завершения.",
-    "idea": "Карта с отметками и быстрый маршрут: за 30–40 секунд показываем 3–5 точек и нужные ценности. Зрителю важно быстро найти операции и закрыть 100% без блужданий.",
-    "hook": "Где все нелегальные операции в GTA 6 — показываю на карте за минуту.",
-    "stars": 4,
-    "scale": 5,
-    "model": "GigaChat-3-Ultra",
-    "at": "2026-12-26T20:31:22Z"
-   },
-   "msg_id": 4084
   },
   {
    "id": "a028e5ce8941",
@@ -57564,11 +57577,11 @@
  ],
  "meta": {
   "started": "2026-10-14T06:27:48Z",
-  "last_run": "2026-12-27T05:50:55Z",
+  "last_run": "2026-12-27T06:01:14Z",
   "last_log": [
    "rockstar_site: 0/3",
    "gnews_en: 98/100",
-   "gnews_ru: 65/78",
+   "gnews_ru: 66/80",
    "gamesbeat: 0/10",
    "vgc: 0/10",
    "insider_gaming: 10/10",
@@ -57583,7 +57596,7 @@
    "tg_gta6_m: 0/1",
    "tg_gta6newsdaily: 0/17"
   ],
-  "digest": "2026-12-26@21",
+  "digest": "2026-12-27@9",
   "tg_offset": 854319078
  }
 }
