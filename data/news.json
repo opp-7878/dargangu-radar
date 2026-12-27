@@ -57293,80 +57293,15 @@
    "level": "PROBABLE",
    "alerted": "",
    "status": "new"
-  },
-  {
-   "id": "ffc92348791a",
-   "title": "Актёр GTA 5 заявил, что сюжет в GTA 6 лучше, чем в пятой части",
-   "first_seen": "2026-12-19T12:31:10Z",
-   "updated": "2026-12-20T12:20:56Z",
-   "items": [
-    {
-     "id": "ffc92348791a",
-     "src": "gnews_ru",
-     "src_name": "Google News RU",
-     "outlet": "EGW.News",
-     "group": "media_ru",
-     "weight": 40,
-     "alert": true,
-     "title": "Актёр GTA 5 заявил, что сюжет в GTA 6 лучше, чем в пятой части",
-     "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOV3MzS281eTlOanNWNm9SZXhpd0xlQ3QzV1RZUmVaVFI4UmdNTmxCVzNoLUNTczBhUW5jVjZpdV9jbnd6TjdRbTNHdkg1S3k3NmNaNV9iLWxOODJvcU9tY2dISEZnUzA0MmJsMy1nT0VIbDVHSExud3JZSGF0NEQ2aTFKWGRjWjVaS016WTRRMGItZHFZd0lnY3I5RndmdzNG?oc=5",
-     "ts": "2026-12-19T11:49:02Z",
-     "summary": ""
-    },
-    {
-     "id": "d6b0990ed631",
-     "src": "gnews_ru",
-     "src_name": "Google News RU",
-     "outlet": "VK Play",
-     "group": "media_ru",
-     "weight": 40,
-     "alert": true,
-     "title": "Актер Майкла из GTA 5 заявил, что сюжет GTA 6 намного лучше",
-     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNOWFPQU9LaUxGcGE3bjRMR3diRWJaQVkxajIySEVFVEpqSWk3bmdRM0NTak4yaDFuUEN2Y05PcTJQRXl2VG5sWHNBUW5uVmZDOU8wdmU0Tnd5UkM0MVM4ZTRzdHAyZ2pleFBtMWlHME85eDVkLTRGYnFOS2w4N0dtMG1NMUVaSUdkOE5kb01mSXhTSW1sc3RXRWpB?oc=5",
-     "ts": "2026-12-20T08:50:09Z",
-     "summary": ""
-    }
-   ],
-   "tags": [],
-   "score": 48,
-   "level": "PROBABLE",
-   "alerted": "",
-   "status": "new"
-  },
-  {
-   "id": "193c6e0bcaf9",
-   "title": "Unofficial GTA 6 Linux port clears 30 FPS — could let gamers play the game on handhelds before the official Rockstar release, project marked 97.2% playable",
-   "first_seen": "2026-12-20T12:20:56Z",
-   "updated": "2026-12-20T12:20:56Z",
-   "items": [
-    {
-     "id": "193c6e0bcaf9",
-     "src": "gnews_en",
-     "src_name": "Google News EN",
-     "outlet": "Tom's Hardware",
-     "group": "media",
-     "weight": 50,
-     "alert": true,
-     "title": "Unofficial GTA 6 Linux port clears 30 FPS — could let gamers play the game on handhelds before the official Rockstar release, project marked 97.2% playable",
-     "url": "https://news.google.com/rss/articles/CBMitAJBVV95cUxQMmRJVDd5RzVmejhVWjYxaGx3ZWpfajBvdXNDbVB3TmNNVmRmWG9UV0VBUW9pSUp1V2FMNkNZejR1M0VuTW9LUC02czhONUlmdk5OUkhzc3BJVmRybUxkZHpGVS1ISDhhcG9aRm1PbUYxRllSVld0ZUpSZDVraWQtaVdiemFhZFVvQnozQUxfLUFiUmJLbXZiODZ4YUhFamI4aXpsR2xFVUxMc28tb3FGTjh4U1JhSEkwbjNWYmp4c1RKQlFuQk9TbEdVTnFxM3RCZWc2OHFaWnljUkxjUEQzNTJkbUl5alUtbXNKYzFRY2NJRkhyNjVudDFqczhUMTNrdnlkelNKRmEtT19QLTZiN3RjNUZ3b1huMDRWZDQwcy1yMFlVNkE4SFlqTlFxYWxRWEI3bA?oc=5",
-     "ts": "2026-12-20T12:10:00Z",
-     "summary": ""
-    }
-   ],
-   "tags": [],
-   "score": 50,
-   "level": "PROBABLE",
-   "alerted": "",
-   "status": "new"
   }
  ],
  "meta": {
   "started": "2026-10-14T06:27:48Z",
-  "last_run": "2026-12-27T12:10:55Z",
+  "last_run": "2026-12-27T12:20:56Z",
   "last_log": [
-   "rockstar_site: 0/0",
-   "gnews_en: 98/100",
-   "gnews_ru: 55/77",
+   "rockstar_site: 0/3",
+   "gnews_en: 99/100",
+   "gnews_ru: 54/76",
    "gamesbeat: 0/10",
    "vgc: 0/10",
    "insider_gaming: 1/10",
