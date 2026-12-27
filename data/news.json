@@ -1,36 +1,10 @@
 {
  "stories": [
   {
-   "id": "8ed706bc7e47",
-   "title": "GTA 6 Shipwrecks: What Leonida’s Dive Sites Still Hide",
-   "first_seen": "2026-12-27T01:40:53Z",
-   "updated": "2026-12-27T01:40:53Z",
-   "items": [
-    {
-     "id": "8ed706bc7e47",
-     "src": "gnews_en",
-     "src_name": "Google News EN",
-     "outlet": "jeu.video",
-     "group": "media",
-     "weight": 50,
-     "alert": true,
-     "title": "GTA 6 Shipwrecks: What Leonida’s Dive Sites Still Hide",
-     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBoUHBQV2JxaFhERk1oQnFyUkFrWFR0bTZRTUh2SVpVTUVYbGIwZ3EzYlBjQTdTeExsV1p0azRTLXRDUVU5T0VBVWl5WVM4Y0JGa1dfamNPaV9za3dvRTRLRWlRemVYdURjbmxDVDl5cm40QQ?oc=5",
-     "ts": "2026-12-27T00:58:25Z",
-     "summary": ""
-    }
-   ],
-   "tags": [],
-   "score": 50,
-   "level": "PROBABLE",
-   "alerted": "",
-   "status": "new"
-  },
-  {
    "id": "931c42b6f784",
    "title": "Iran bans GTA VI over drug use, sexual content and \"unconventional relationships\"",
    "first_seen": "2026-12-26T23:20:54Z",
-   "updated": "2026-12-27T01:10:55Z",
+   "updated": "2026-12-27T01:50:27Z",
    "items": [
     {
      "id": "931c42b6f784",
@@ -70,10 +44,23 @@
      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBRTHdILVVSR043XzVYMTJNdnFYU0lONFlIbUpMQ01qZ2h6NHpMM0lFd29SS0VkSEpTVS10UkU5SnI1QS1DMXdfVWpuVlVHU0pVd2c1VDBCTWhXNnZqMXRMOGVqUlg?oc=5",
      "ts": "2026-12-26T23:10:00Z",
      "summary": ""
+    },
+    {
+     "id": "845f9b58fe43",
+     "src": "gnews_en",
+     "src_name": "Google News EN",
+     "outlet": "WJCL",
+     "group": "media",
+     "weight": 50,
+     "alert": true,
+     "title": "Iran bans GTA VI over drug use, sexual content and \"unconventional relationships\"",
+     "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9BTTNuWTF0RXlqN29GWWZ0NzhRYXhhWVd6R1ZjOGtWWGVTTU1fUG1KVTR5OHVRNkhDSTNUdGVLT0Ixek54S1ZBZlU5dHhWQjR6SFc3ZGpURGYzcXNiRjk5Rkdhblo?oc=5",
+     "ts": "2026-12-26T23:10:00Z",
+     "summary": ""
     }
    ],
    "tags": [],
-   "score": 66,
+   "score": 74,
    "level": "PROBABLE",
    "alerted": "yellow",
    "status": "new",
@@ -88,6 +75,32 @@
     "at": "2026-12-26T23:31:15Z"
    },
    "msg_id": 4089
+  },
+  {
+   "id": "8ed706bc7e47",
+   "title": "GTA 6 Shipwrecks: What Leonida’s Dive Sites Still Hide",
+   "first_seen": "2026-12-27T01:40:53Z",
+   "updated": "2026-12-27T01:40:53Z",
+   "items": [
+    {
+     "id": "8ed706bc7e47",
+     "src": "gnews_en",
+     "src_name": "Google News EN",
+     "outlet": "jeu.video",
+     "group": "media",
+     "weight": 50,
+     "alert": true,
+     "title": "GTA 6 Shipwrecks: What Leonida’s Dive Sites Still Hide",
+     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBoUHBQV2JxaFhERk1oQnFyUkFrWFR0bTZRTUh2SVpVTUVYbGIwZ3EzYlBjQTdTeExsV1p0azRTLXRDUVU5T0VBVWl5WVM4Y0JGa1dfamNPaV9za3dvRTRLRWlRemVYdURjbmxDVDl5cm40QQ?oc=5",
+     "ts": "2026-12-27T00:58:25Z",
+     "summary": ""
+    }
+   ],
+   "tags": [],
+   "score": 50,
+   "level": "PROBABLE",
+   "alerted": "",
+   "status": "new"
   },
   {
    "id": "b0ea8f9b055b",
@@ -57665,10 +57678,10 @@
  ],
  "meta": {
   "started": "2026-10-14T06:27:48Z",
-  "last_run": "2026-12-27T01:40:53Z",
+  "last_run": "2026-12-27T01:50:27Z",
   "last_log": [
-   "rockstar_site: 0/4",
-   "gnews_en: 99/100",
+   "rockstar_site: 0/5",
+   "gnews_en: 98/100",
    "gnews_ru: 72/89",
    "gamesbeat: 0/10",
    "vgc: 0/10",
