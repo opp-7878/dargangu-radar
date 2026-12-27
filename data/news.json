@@ -1,6 +1,93 @@
 {
  "stories": [
   {
+   "id": "af2d674e23eb",
+   "title": "🤷‍♂️ 🤷‍♂️ 🤷‍♂️ GTA VI заколлабился с Fortnite, ну почти...",
+   "first_seen": "2026-12-27T16:31:10Z",
+   "updated": "2026-12-27T16:31:10Z",
+   "items": [
+    {
+     "id": "af2d674e23eb",
+     "src": "tg_gta6deluxe",
+     "src_name": "TG @gta6deluxe",
+     "outlet": "",
+     "group": "telegram_ru",
+     "weight": 55,
+     "alert": true,
+     "title": "🤷‍♂️ 🤷‍♂️ 🤷‍♂️ GTA VI заколлабился с Fortnite, ну почти...",
+     "url": "https://t.me/gta6deluxe/2861",
+     "ts": "2026-12-27T16:25:45Z",
+     "summary": "🤷‍♂️ 🤷‍♂️ 🤷‍♂️ GTA VI заколлабился с Fortnite, ну почти... Энтузиасты сделали мод, который добавляет стройку и систему разрушений этих построек 😀 Подписаться | Наш чат 😀"
+    }
+   ],
+   "tags": [],
+   "score": 55,
+   "level": "PROBABLE",
+   "alerted": "yellow",
+   "status": "new",
+   "ai": {
+    "title_ru": "Энтузиасты сделали мод GTA 6 с механикой Fortnite",
+    "summary": "Энтузиасты выпустили мод для GTA 6, который добавляет стройку и разрушение построек, как в Fortnite. Об этом сообщил Telegram-канал @gta6deluxe.",
+    "idea": "Показываем нарезку: в GTA 6 строят стены и пандусы на ходу, а затем их взрывают. Зрителю интересно увидеть, как знакомые механики шутера работают в открытом мире GTA.",
+    "hook": "GTA 6, но с постройками как в Fortnite — смотри, как это работает.",
+    "stars": 3,
+    "scale": 5,
+    "model": "GigaChat-3-Ultra",
+    "at": "2026-12-27T16:31:18Z"
+   },
+   "msg_id": 4113
+  },
+  {
+   "id": "b1092dd1718d",
+   "title": "Tex2 Spots a Hidden Reduce Vignetting Setting in GTA 6",
+   "first_seen": "2026-12-27T16:31:10Z",
+   "updated": "2026-12-27T16:31:10Z",
+   "items": [
+    {
+     "id": "b1092dd1718d",
+     "src": "gtaboom",
+     "src_name": "GTA Boom",
+     "outlet": "",
+     "group": "fansite",
+     "weight": 45,
+     "alert": true,
+     "title": "Dataminer Says GTA 6 Files Contain a Hidden \"Reduce Vignetting\" Setting",
+     "url": "https://www.gtaboom.com/dataminer-says-gta-6-files-contain-a-hidden-reduce-vignetting-setting-2bd5",
+     "ts": "2026-12-27T16:28:08Z",
+     "summary": "A hidden GTA 6 setting that \"softens camera vignetting effects\" sits in the game's files and Rockstar can switch it on server-side, Tex2 says."
+    },
+    {
+     "id": "88a7075cba87",
+     "src": "gnews_en",
+     "src_name": "Google News EN",
+     "outlet": "GTA BOOM",
+     "group": "media",
+     "weight": 50,
+     "alert": true,
+     "title": "Tex2 Spots a Hidden Reduce Vignetting Setting in GTA 6",
+     "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOOGpyVzRLWFNRT0txQTNqdDItWTlfYlBXVkwwaHgtTXMwU2EzdDY0YWtXUG9yZjlrUmNRTEFJVkhsRjFoUUZ1RmZqOGhPQUtyX1FJdXpwdUgyVm1EdEk2TnVWYlRod0V3TWNHUzI4Ykk5YU9UZlNZbWVoQjFoaTJFR1AzcEVKQjFldkljQ1J0THdaT3FRMm5oUDZQTFpxREk?oc=5",
+     "ts": "2026-12-27T16:28:10Z",
+     "summary": ""
+    }
+   ],
+   "tags": [],
+   "score": 58,
+   "level": "PROBABLE",
+   "alerted": "yellow",
+   "status": "new",
+   "ai": {
+    "title_ru": "👀 В файлах GTA 6 нашли скрытую настройку «смягчить виньетирование»",
+    "summary": "Датамайнер Tex2 обнаружил в файлах GTA 6 скрытую настройку «Reduce Vignetting», которая смягчает эффекты виньетирования камеры. По его словам, Rockstar может включить её сервер-сайд.",
+    "idea": "Кадр с интерфейсом и ползунком «Смягчить виньетирование» — покажем, как картинка меняется до/после. Зрителю важно: это может сделать картинку светлее и чище на любом железе.",
+    "hook": "В файлах GTA 6 нашли скрытую настройку — она меняет картинку.",
+    "stars": 3,
+    "scale": 5,
+    "model": "GigaChat-3-Ultra",
+    "at": "2026-12-27T16:31:13Z"
+   },
+   "msg_id": 4112
+  },
+  {
    "id": "47ef69166206",
    "title": "GTA 6: 25 More Secret Controls Rockstar Doesn't Tell You About",
    "first_seen": "2026-12-27T16:10:53Z",
@@ -57674,80 +57761,15 @@
    "level": "PROBABLE",
    "alerted": "",
    "status": "new"
-  },
-  {
-   "id": "9d2f5dab5b20",
-   "title": "GTA 6: All Bret's Hunting Target Deck Locations",
-   "first_seen": "2026-12-20T16:31:09Z",
-   "updated": "2026-12-20T16:31:09Z",
-   "items": [
-    {
-     "id": "9d2f5dab5b20",
-     "src": "gnews_en",
-     "src_name": "Google News EN",
-     "outlet": "Push Square",
-     "group": "media",
-     "weight": 50,
-     "alert": true,
-     "title": "GTA 6: All Bret's Hunting Target Deck Locations",
-     "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOZ0FtSFpSNjRIV2xucUlVTUJfS3hxQ3BxQk82UUlETWY3Q3VFMkxTUHIyYW5qU1Y0cl8xTzJkZGFpLWwxWlRtaG12Qks1d3FuaUtvZEM1S19JbHhMdkUyZ3lxckhoNHFFNjF1VC1pVUZvLWFJRmhBdnU4QkFqdWtxZA?oc=5",
-     "ts": "2026-12-20T14:51:00Z",
-     "summary": ""
-    }
-   ],
-   "tags": [],
-   "score": 50,
-   "level": "PROBABLE",
-   "alerted": "",
-   "status": "new"
-  },
-  {
-   "id": "34eae473b43b",
-   "title": "GTA VI попала под запрет в Иране: что не понравилось властям",
-   "first_seen": "2026-12-20T14:20:11Z",
-   "updated": "2026-12-20T16:21:02Z",
-   "items": [
-    {
-     "id": "34eae473b43b",
-     "src": "gnews_ru",
-     "src_name": "Google News RU",
-     "outlet": "TengriNews",
-     "group": "media_ru",
-     "weight": 40,
-     "alert": true,
-     "title": "GTA VI попала под запрет в Иране: что не понравилось властям",
-     "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPSFlNaXVQbmxfTXZMRHhlMm4xcUFyOFlBdHJ6QXUtU25YczJNRmhWYVFBUHhmMnZja1ptN0N1TF9oQndNMGVXUGx1d0RWU3owRWpJemZxQ2ZCYUhFcFdpLWdSTmhKM1hwMm94aVpIQm85MEhoWjhSRkhLa2J4VGU0Y2JBSWJYb2F2bDBTeXZjdGp6eGtrUnRRSDZTVWxYYm8?oc=5",
-     "ts": "2026-12-20T13:57:02Z",
-     "summary": ""
-    },
-    {
-     "id": "1e03416e7dac",
-     "src": "gnews_ru",
-     "src_name": "Google News RU",
-     "outlet": "IslamNews",
-     "group": "media_ru",
-     "weight": 40,
-     "alert": true,
-     "title": "GTA VI попала под запрет в Иране",
-     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9ETkRCWDBOYkUybnZ5WGtoOEZ1UUU4bzlYZ3NuaWxUbTlRanVFakJPU1FOZmh5ZWUwMWZGSm9KdFBZZWxyXzlqZlNRejlzSDI5cVR2alNCdnFfb0xlUV9RZ1NFR3h1LXpJSDAtWE1VZi1Hdw?oc=5",
-     "ts": "2026-12-20T15:31:07Z",
-     "summary": ""
-    }
-   ],
-   "tags": [],
-   "score": 48,
-   "level": "PROBABLE",
-   "alerted": "",
-   "status": "new"
   }
  ],
  "meta": {
   "started": "2026-10-14T06:27:48Z",
-  "last_run": "2026-12-27T16:20:59Z",
+  "last_run": "2026-12-27T16:31:19Z",
   "last_log": [
    "rockstar_site: 0/4",
    "gnews_en: 97/100",
-   "gnews_ru: 76/86",
+   "gnews_ru: 75/85",
    "gamesbeat: 0/10",
    "vgc: 0/10",
    "insider_gaming: 1/10",
@@ -57755,10 +57777,10 @@
    "eurogamer: 0/100",
    "dexerto_gta: 3/50",
    "rockstarintel: 2/10",
-   "gtaboom: 3/30",
+   "gtaboom: 4/30",
    "⚠️ reddit: HTTP Error 404: Not Found",
    "tg_gtavistar: 1/18",
-   "tg_gta6deluxe: 7/18",
+   "tg_gta6deluxe: 8/18",
    "tg_gta6_m: 0/0",
    "tg_gta6newsdaily: 0/17"
   ],
