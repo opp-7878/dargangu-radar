@@ -1,6 +1,32 @@
 {
  "stories": [
   {
+   "id": "8cca2baeda57",
+   "title": "A modder turned the Xbox Series S into a portable console with the launch of GTA VI.",
+   "first_seen": "2026-12-27T17:40:59Z",
+   "updated": "2026-12-27T17:40:59Z",
+   "items": [
+    {
+     "id": "8cca2baeda57",
+     "src": "gnews_en",
+     "src_name": "Google News EN",
+     "outlet": "GameGPU",
+     "group": "media",
+     "weight": 50,
+     "alert": true,
+     "title": "A modder turned the Xbox Series S into a portable console with the launch of GTA VI.",
+     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQUmN1M2JjSzI4Y0o5NUxzOVAyVEU0SEFOSVZkTVpqa1IxQl9WS0pqVGNFUEhZR2I4QzhqWE5tc3gxTjYySVYxMEQxZmZ6TEdtQ2E1cnkybHBpcTA0WnkyVTRINUFhd3kxSUVWRkhmR3ZYWGMySlZGMnhJdXJOLVgxLWwwMEF0LVdMTmUyMllOdWczUXptcXBiQ2xoVzVmaXZjek5BRm9FUWREZw?oc=5",
+     "ts": "2026-12-27T17:27:11Z",
+     "summary": ""
+    }
+   ],
+   "tags": [],
+   "score": 50,
+   "level": "PROBABLE",
+   "alerted": "",
+   "status": "new"
+  },
+  {
    "id": "6d13d7710fed",
    "title": "GTA 6 actor says playing video games is “the definition of wasted time”",
    "first_seen": "2026-12-27T02:20:55Z",
@@ -57764,67 +57790,15 @@
    "level": "PROBABLE",
    "alerted": "",
    "status": "new"
-  },
-  {
-   "id": "86d8fcdc96f4",
-   "title": "From Iran to Iraq: Why countries are banning GTA 6 despite its record-breaking launch",
-   "first_seen": "2026-12-20T17:40:58Z",
-   "updated": "2026-12-20T17:40:58Z",
-   "items": [
-    {
-     "id": "86d8fcdc96f4",
-     "src": "gnews_en",
-     "src_name": "Google News EN",
-     "outlet": "The Indian Express",
-     "group": "media",
-     "weight": 50,
-     "alert": true,
-     "title": "From Iran to Iraq: Why countries are banning GTA 6 despite its record-breaking launch",
-     "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxORm8zUldlT3VzcFhBVzZma0h6VDFNaS1uTm1LQzFZWmNhX215YjZfS1BlT3NQekNNMkhpZG9jTlJ3dnpfNFJQV3VpM1RaaFpHdm9qc1VVZ2FWSXduZGNJQ09jS2d0d29taHNuVDByM2tIV3NfeFd5czVwQjRxclI3bzhYSWFhZVcxOG1sZkU5b2dkLU5lazdGSlVuU3kyZkM1MUZrb2t1WFBSVnhBQkRYa3d1VFMzbDVMbjF6a3lVMW4xZ9IByAFBVV95cUxQOTlLVWdqSmk0X3lvNGpTcDk0aGxfY0pfNFpOcE1pR3NBQ0FFRVBQcktQR2lVOW1jZ01ORmFCR0t3UDFIeFRISDU2NGp5enMxMTBqQWVJbmlWekg3Qi1wLVhwY3FENGhVNDB5TWpqRkFCOTNIcFFfVE9BSnUxdUxPT0xnOUpzYnlPQXdUMDNPcnA0aHo2Z2lhUHhzTXF4bk5MX2VTR1FsaE1yLUhiV05xd2c4eWdqNFg0em1QUTdmRU0wTGlsZlVRMQ?oc=5",
-     "ts": "2026-12-20T17:29:37Z",
-     "summary": ""
-    }
-   ],
-   "tags": [],
-   "score": 50,
-   "level": "PROBABLE",
-   "alerted": "",
-   "status": "new"
-  },
-  {
-   "id": "adb21cc91922",
-   "title": "Every GTA 6 Safe House, Ranked",
-   "first_seen": "2026-12-20T17:40:58Z",
-   "updated": "2026-12-20T17:40:58Z",
-   "items": [
-    {
-     "id": "adb21cc91922",
-     "src": "gnews_en",
-     "src_name": "Google News EN",
-     "outlet": "ScreenRant",
-     "group": "media",
-     "weight": 50,
-     "alert": true,
-     "title": "Every GTA 6 Safe House, Ranked",
-     "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBnUnJ2YlZRT19jOFBzT09qa20zdEJlc2xncjRSYjVRU2FFOGl2NXlnVHVjLTg1N3M1NGlVSHpFRTBCb05ScFB6UFJnU21HdThhNmo2enlVUXNPUlJU?oc=5",
-     "ts": "2026-12-20T17:30:17Z",
-     "summary": ""
-    }
-   ],
-   "tags": [],
-   "score": 50,
-   "level": "PROBABLE",
-   "alerted": "",
-   "status": "new"
   }
  ],
  "meta": {
   "started": "2026-10-14T06:27:48Z",
-  "last_run": "2026-12-27T17:31:12Z",
+  "last_run": "2026-12-27T17:40:59Z",
   "last_log": [
-   "rockstar_site: 0/0",
-   "gnews_en: 97/100",
-   "gnews_ru: 73/82",
+   "rockstar_site: 0/3",
+   "gnews_en: 96/100",
+   "gnews_ru: 74/83",
    "gamesbeat: 0/10",
    "vgc: 0/10",
    "insider_gaming: 1/10",
