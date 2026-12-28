@@ -52851,13 +52851,13 @@
  ],
  "meta": {
   "started": "2026-10-14T06:27:48Z",
-  "last_run": "2026-12-28T21:21:00Z",
+  "last_run": "2026-12-28T21:31:19Z",
   "last_log": [
    "rockstar_site: 0/4",
-   "gnews_en: 98/100",
+   "⚠️ gnews_en: HTTP Error 429: Too Many Requests",
    "gnews_ru: 79/100",
    "gamesbeat: 0/10",
-   "vgc: 0/10",
+   "⚠️ vgc: HTTP Error 403: Forbidden",
    "insider_gaming: 2/10",
    "ign: 2/20",
    "eurogamer: 0/100",
