@@ -57662,11 +57662,11 @@
  ],
  "meta": {
   "started": "2026-10-14T06:27:48Z",
-  "last_run": "2026-12-27T23:50:56Z",
+  "last_run": "2026-12-28T00:01:23Z",
   "last_log": [
-   "rockstar_site: 0/3",
-   "gnews_en: 97/100",
-   "gnews_ru: 65/80",
+   "⚠️ rockstar_site: HTTP Error 429: Too Many Requests",
+   "⚠️ gnews_en: HTTP Error 429: Too Many Requests",
+   "gnews_ru: 67/85",
    "gamesbeat: 0/10",
    "vgc: 0/10",
    "insider_gaming: 1/10",
