@@ -1,6 +1,32 @@
 {
  "stories": [
   {
+   "id": "97a72a8da4fb",
+   "title": "GTA 6 Patch Adds Hidden 'Reduce Vignetting' Option, Datamine Finds",
+   "first_seen": "2026-12-28T00:11:05Z",
+   "updated": "2026-12-28T00:11:05Z",
+   "items": [
+    {
+     "id": "97a72a8da4fb",
+     "src": "gnews_en",
+     "src_name": "Google News EN",
+     "outlet": "dLcompare",
+     "group": "media",
+     "weight": 50,
+     "alert": true,
+     "title": "GTA 6 Patch Adds Hidden 'Reduce Vignetting' Option, Datamine Finds",
+     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOZEV0S1VMTC10VVd0NGdtTmRUdGZTZ3dvZnNHNHlWdTNUeDE2eEhwQ1ZWaU4zRld3RnJpSDNmbV9lbW14RTN2akZvdzlGRHg5MlFCTmZKNUJOQkZVdnA1QkM4VmFxTkxmSGRER1JUZ0IwaWNpakpmdS1yTDNCWWdYYjRVUUhpa0NvUzVPd2RyZnZIY0twVFVDZTdJWHEyeXdjRUdBNVUxbk1ubGs?oc=5",
+     "ts": "2026-12-27T23:53:37Z",
+     "summary": ""
+    }
+   ],
+   "tags": [],
+   "score": 50,
+   "level": "PROBABLE",
+   "alerted": "",
+   "status": "new"
+  },
+  {
    "id": "e206c6e28d52",
    "title": "GTA 6 Leads the 2027 New York Game Awards With Eight Nominations",
    "first_seen": "2026-12-27T23:50:52Z",
@@ -57632,41 +57658,15 @@
    "level": "PROBABLE",
    "alerted": "",
    "status": "new"
-  },
-  {
-   "id": "dc5eaa926961",
-   "title": "Iran Bans Grand Theft Auto VI, Citing Violence and Criminal Themes",
-   "first_seen": "2026-12-21T00:01:34Z",
-   "updated": "2026-12-21T00:01:34Z",
-   "items": [
-    {
-     "id": "dc5eaa926961",
-     "src": "gnews_en",
-     "src_name": "Google News EN",
-     "outlet": "The New York Times",
-     "group": "media",
-     "weight": 50,
-     "alert": true,
-     "title": "Iran Bans Grand Theft Auto VI, Citing Violence and Criminal Themes",
-     "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOWXo2TXJ3Zlp5aXMxTDMxb0N3WnM0ZDljbjRJUG9mS05YR1FJQUFoS2E4eGs4M2szTk9hVjI1bjQ5YzJ2TFRmeU5xWWc4VkRMWVdLMk5NQThPVzVXSC05emh6NkdDWGMtSmlQQmRvUDZXUktDRTQ1Qzdoa2VqeV9sMzRFNUo3QXRCMHc?oc=5",
-     "ts": "2026-12-20T23:39:24Z",
-     "summary": ""
-    }
-   ],
-   "tags": [],
-   "score": 50,
-   "level": "PROBABLE",
-   "alerted": "",
-   "status": "new"
   }
  ],
  "meta": {
   "started": "2026-10-14T06:27:48Z",
-  "last_run": "2026-12-28T00:01:23Z",
+  "last_run": "2026-12-28T00:11:05Z",
   "last_log": [
-   "⚠️ rockstar_site: HTTP Error 429: Too Many Requests",
-   "⚠️ gnews_en: HTTP Error 429: Too Many Requests",
-   "gnews_ru: 67/85",
+   "rockstar_site: 0/4",
+   "gnews_en: 97/100",
+   "gnews_ru: 66/84",
    "gamesbeat: 0/10",
    "vgc: 0/10",
    "insider_gaming: 1/10",
