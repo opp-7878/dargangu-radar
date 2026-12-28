@@ -53818,73 +53818,21 @@
    "level": "PROBABLE",
    "alerted": "",
    "status": "new"
-  },
-  {
-   "id": "5a9c05d9fc37",
-   "title": "South Floridians applaud 'Grand Theft Auto VI's depiction of Miami",
-   "first_seen": "2026-12-21T17:21:02Z",
-   "updated": "2026-12-21T17:21:02Z",
-   "items": [
-    {
-     "id": "5a9c05d9fc37",
-     "src": "gnews_en",
-     "src_name": "Google News EN",
-     "outlet": "WBUR",
-     "group": "media",
-     "weight": 50,
-     "alert": true,
-     "title": "South Floridians applaud 'Grand Theft Auto VI's depiction of Miami",
-     "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBiX0xBbW80eWZTU2ItWWRCMWU3SFpWNU1pMVI4UFpOUWZSUWNaVVBlNVJoQ3pQN0dSRE5kWlItaW1zUDhKM1E5dVBycEljUXFBbmVXSkVGTDdqNDVXc0s4MmJuVmgxdTBsRk9zMjlxdUhlSnRMSmxN?oc=5",
-     "ts": "2026-12-21T17:02:46Z",
-     "summary": ""
-    }
-   ],
-   "tags": [],
-   "score": 50,
-   "level": "PROBABLE",
-   "alerted": "",
-   "status": "new"
-  },
-  {
-   "id": "1310bd98cb37",
-   "title": "A Reminder to Enable Offline Play on Your PS5 Before Taking GTA 6 on a Trip",
-   "first_seen": "2026-12-21T17:21:02Z",
-   "updated": "2026-12-21T17:21:02Z",
-   "items": [
-    {
-     "id": "1310bd98cb37",
-     "src": "gnews_en",
-     "src_name": "Google News EN",
-     "outlet": "GTA BOOM",
-     "group": "media",
-     "weight": 50,
-     "alert": true,
-     "title": "A Reminder to Enable Offline Play on Your PS5 Before Taking GTA 6 on a Trip",
-     "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQX3dzb1JzQmpPektnbEphWUlxVE1qa2dQTzZ5MWdrVU9BcE55MTZhMDJHTXBjQ3dUTEpKYm0wMVQ1a2dtXzVtMzRXSk5lWUlqams4bWg1cUxNTF91QXZDM3ZQSmt6ajQ5N0lsai1xcWZNd0VQUEpqWl9UWHRuWThtMDdhUzhlN1ZfcDE1ajZn?oc=5",
-     "ts": "2026-12-21T17:07:16Z",
-     "summary": ""
-    }
-   ],
-   "tags": [],
-   "score": 50,
-   "level": "PROBABLE",
-   "alerted": "",
-   "status": "new"
   }
  ],
  "meta": {
   "started": "2026-10-14T06:27:48Z",
-  "last_run": "2026-12-28T17:20:54Z",
+  "last_run": "2026-12-28T17:31:13Z",
   "last_log": [
    "rockstar_site: 0/4",
-   "gnews_en: 96/100",
-   "gnews_ru: 72/100",
+   "⚠️ gnews_en: HTTP Error 429: Too Many Requests",
+   "⚠️ gnews_ru: HTTP Error 429: Too Many Requests",
    "gamesbeat: 0/10",
    "vgc: 0/10",
    "insider_gaming: 1/10",
    "ign: 1/20",
    "eurogamer: 0/100",
-   "dexerto_gta: 4/50",
+   "dexerto_gta: 3/50",
    "rockstarintel: 0/10",
    "gtaboom: 9/30",
    "⚠️ reddit: HTTP Error 404: Not Found",
