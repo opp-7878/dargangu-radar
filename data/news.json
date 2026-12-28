@@ -1,6 +1,58 @@
 {
  "stories": [
   {
+   "id": "1b0a3dbea93f",
+   "title": "GTA 6 Mission: Mami Knows Best",
+   "first_seen": "2026-12-28T05:01:16Z",
+   "updated": "2026-12-28T05:01:16Z",
+   "items": [
+    {
+     "id": "1b0a3dbea93f",
+     "src": "gnews_en",
+     "src_name": "Google News EN",
+     "outlet": "DualShockers",
+     "group": "media",
+     "weight": 50,
+     "alert": true,
+     "title": "GTA 6 Mission: Mami Knows Best",
+     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE90MEtid0YzN0VJeXluUzBsSTVVS0RtUUN3dWpxeHMwcElzT2NzOTltRmRFZmNVR1hRU3AySGFhbnpRMDBZS25LdzJpRXpWY1FaVDctSmg3Y0dFTGdiZDNHS1ZtbThkRlNESFA4?oc=5",
+     "ts": "2026-12-28T04:48:33Z",
+     "summary": ""
+    }
+   ],
+   "tags": [],
+   "score": 50,
+   "level": "PROBABLE",
+   "alerted": "",
+   "status": "new"
+  },
+  {
+   "id": "89b27e622f1f",
+   "title": "GTA 6 Mission: Climbing the Cellerichain",
+   "first_seen": "2026-12-28T05:01:16Z",
+   "updated": "2026-12-28T05:01:16Z",
+   "items": [
+    {
+     "id": "89b27e622f1f",
+     "src": "gnews_en",
+     "src_name": "Google News EN",
+     "outlet": "DualShockers",
+     "group": "media",
+     "weight": 50,
+     "alert": true,
+     "title": "GTA 6 Mission: Climbing the Cellerichain",
+     "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9iQlJhX3o5dmVKYkVfZ1JDUnZuQUNPM2xCX3BvNlplNHZGaHRONUd6UkVzQjl5dVU1Mml3d1NTNW1tZnFvMVN3ejFadmdrczBFU25jNWVXZ21JNGhlbVJRTHVQX3BqaWQyYXVzQzktNU03UVRVbUFUag?oc=5",
+     "ts": "2026-12-28T04:52:46Z",
+     "summary": ""
+    }
+   ],
+   "tags": [],
+   "score": 50,
+   "level": "PROBABLE",
+   "alerted": "",
+   "status": "new"
+  },
+  {
    "id": "75dbab9353ce",
    "title": "GTA 6: Dirty Work | Gameplay Walkthrough (4K)",
    "first_seen": "2026-12-27T13:51:01Z",
@@ -57088,11 +57140,11 @@
  ],
  "meta": {
   "started": "2026-10-14T06:27:48Z",
-  "last_run": "2026-12-28T04:50:58Z",
+  "last_run": "2026-12-28T05:01:16Z",
   "last_log": [
-   "rockstar_site: 0/4",
+   "rockstar_site: 0/2",
    "gnews_en: 98/100",
-   "gnews_ru: 60/83",
+   "⚠️ gnews_ru: HTTP Error 429: Too Many Requests",
    "gamesbeat: 0/10",
    "vgc: 0/10",
    "insider_gaming: 1/10",
