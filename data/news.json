@@ -1,6 +1,32 @@
 {
  "stories": [
   {
+   "id": "8650a599852b",
+   "title": "Iran bans GTA VI over violence, nudity: gaming regulator",
+   "first_seen": "2026-12-28T02:20:54Z",
+   "updated": "2026-12-28T02:20:54Z",
+   "items": [
+    {
+     "id": "8650a599852b",
+     "src": "gnews_en",
+     "src_name": "Google News EN",
+     "outlet": "IOL",
+     "group": "media",
+     "weight": 50,
+     "alert": true,
+     "title": "Iran bans GTA VI over violence, nudity: gaming regulator",
+     "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNb0htelJIOEVqVWxKUWsxOXBEU2RXWFIyWDRWZ3p4ckFLczFjX0N5dUlTSWZBaUhtVTN1WGFFRFdIRHkzMFlRRllVWW1ST0dXNXpidnpMakdGT1pMZGRQWVQ0YTVVZzY3UzVGMldWX0ZyMmI1NFhTclVaVWYtUTBicjFxRGxxcWVmQ3VCT0J6cGNOOTZncXVwZEx2Zw?oc=5",
+     "ts": "2026-12-28T00:56:26Z",
+     "summary": ""
+    }
+   ],
+   "tags": [],
+   "score": 50,
+   "level": "PROBABLE",
+   "alerted": "",
+   "status": "new"
+  },
+  {
    "id": "d79f4045682d",
    "title": "Моддеры добавили в неофициальный ПК-порт GTA 6 полноценную трассировку путей, но требования у неё запредельные",
    "first_seen": "2026-12-27T13:10:57Z",
@@ -57375,11 +57401,11 @@
  ],
  "meta": {
   "started": "2026-10-14T06:27:48Z",
-  "last_run": "2026-12-28T02:10:55Z",
+  "last_run": "2026-12-28T02:20:54Z",
   "last_log": [
    "rockstar_site: 0/2",
    "gnews_en: 98/100",
-   "gnews_ru: 66/88",
+   "gnews_ru: 64/89",
    "gamesbeat: 0/10",
    "vgc: 0/10",
    "insider_gaming: 1/10",
