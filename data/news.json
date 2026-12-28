@@ -1,6 +1,84 @@
 {
  "stories": [
   {
+   "id": "8aedc46890d6",
+   "title": "New GTA 6 Money Glitch Makes $200K Every 20 Seconds",
+   "first_seen": "2026-12-28T14:41:04Z",
+   "updated": "2026-12-28T15:10:59Z",
+   "items": [
+    {
+     "id": "8aedc46890d6",
+     "src": "gnews_en",
+     "src_name": "Google News EN",
+     "outlet": "VICE",
+     "group": "media",
+     "weight": 50,
+     "alert": true,
+     "title": "New GTA 6 Money Glitch Makes $200K Every 20 Seconds",
+     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBSSDNhSHRpWDdsNk9YWDB6bmozUWprOVpOeGo0TmhyZlNMbGJ4ZXphQl9SNnRPRkIxWnFRUzkxemNGRWhNaXFYQVFxYm1hXzU0YjhZcy1OWDJuekFSWXlyMy02clJzeW9fYXJjRWtFZjZKdw?oc=5",
+     "ts": "2026-12-28T14:31:22Z",
+     "summary": ""
+    },
+    {
+     "id": "9c74dada68dd",
+     "src": "gnews_en",
+     "src_name": "Google News EN",
+     "outlet": "ComicBook.com",
+     "group": "media",
+     "weight": 50,
+     "alert": true,
+     "title": "GTA 6 Money Glitch Is The Fastest Yet & Earns $10 Million in 5 Minutes With Yasmani",
+     "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQd0F1cXlwNi1YSEpkcmhlUFVndXlFVFRnU2JUa3M3TjZ5WEo5VnAwbGw1aGdVMEpYeDVNalFjSHRxT0psdm5ZcmRGWkY1aVh4YmE3RFdTQWtLdmx0R0pPQVJ0T19wNTNTSWF2cEk5SzdQMzFFRHdRTTZfdDhuYndzZHdqQ1p0UmxXMHBvOC1NOTNfYVQzaFhZRmlZVzdlMFJZLXZxVDFKanNLLVFBSjlxRlVHbTdaeGdxSXc?oc=5",
+     "ts": "2026-12-28T15:00:00Z",
+     "summary": ""
+    }
+   ],
+   "tags": [
+    "цена/издания"
+   ],
+   "score": 73,
+   "level": "PROBABLE",
+   "alerted": "yellow",
+   "status": "new",
+   "ai": {
+    "title_ru": "🔥 В GTA 6 нашли баг: 200 тысяч за 20 секунд",
+    "summary": "В GTA 6 обнаружили баг, позволяющий получать 200 тысяч внутриигровых долларов каждые 20 секунд. Об этом сообщил VICE.",
+    "idea": "Показываем быстрый тест бага и считаем, сколько можно нафармить за минуту — зрителям нравится видеть цифры и эксплойты.",
+    "hook": "200 тысяч за 20 секунд — смотри, как работает баг в GTA 6.",
+    "stars": 4,
+    "scale": 5,
+    "model": "GigaChat-3-Ultra",
+    "at": "2026-12-28T14:41:13Z"
+   },
+   "msg_id": 4137
+  },
+  {
+   "id": "d0166644d244",
+   "title": "GTA 6 получит сюжетные DLC, аналогичное Episodes from Liberty City для GTA 4",
+   "first_seen": "2026-12-28T15:10:59Z",
+   "updated": "2026-12-28T15:10:59Z",
+   "items": [
+    {
+     "id": "d0166644d244",
+     "src": "gnews_ru",
+     "src_name": "Google News RU",
+     "outlet": "EGW.News",
+     "group": "media_ru",
+     "weight": 40,
+     "alert": true,
+     "title": "GTA 6 получит сюжетные DLC, аналогичное Episodes from Liberty City для GTA 4",
+     "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxON01tZldPTzNubm9jVnpjczVxRV9TU2hCTURNNk1XYWk2WU5mVjZCdEN2LW5pMmVSMnNmMktIaldVZTJOb2tORFZUTlJ1UDVWZUN2VEo1cUtVRG1sTG05WDNoeVQtTU14djlCN3VyUUhwUXotRWVUMENHUmdvU3I0VVB4dWRBX05aenVpZEdrTmJmTkJEMVFSag?oc=5",
+     "ts": "2026-12-28T14:35:25Z",
+     "summary": ""
+    }
+   ],
+   "tags": [],
+   "score": 40,
+   "level": "PROBABLE",
+   "alerted": "",
+   "status": "new"
+  },
+  {
    "id": "92e9845c2e24",
    "title": "GTA 6 запустили на обычном MacBook Air без тормозов и глюков",
    "first_seen": "2026-12-28T14:51:13Z",
@@ -129,45 +207,6 @@
    "level": "PROBABLE",
    "alerted": "",
    "status": "new"
-  },
-  {
-   "id": "8aedc46890d6",
-   "title": "New GTA 6 Money Glitch Makes $200K Every 20 Seconds",
-   "first_seen": "2026-12-28T14:41:04Z",
-   "updated": "2026-12-28T14:41:04Z",
-   "items": [
-    {
-     "id": "8aedc46890d6",
-     "src": "gnews_en",
-     "src_name": "Google News EN",
-     "outlet": "VICE",
-     "group": "media",
-     "weight": 50,
-     "alert": true,
-     "title": "New GTA 6 Money Glitch Makes $200K Every 20 Seconds",
-     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBSSDNhSHRpWDdsNk9YWDB6bmozUWprOVpOeGo0TmhyZlNMbGJ4ZXphQl9SNnRPRkIxWnFRUzkxemNGRWhNaXFYQVFxYm1hXzU0YjhZcy1OWDJuekFSWXlyMy02clJzeW9fYXJjRWtFZjZKdw?oc=5",
-     "ts": "2026-12-28T14:31:22Z",
-     "summary": ""
-    }
-   ],
-   "tags": [
-    "цена/издания"
-   ],
-   "score": 65,
-   "level": "PROBABLE",
-   "alerted": "yellow",
-   "status": "new",
-   "ai": {
-    "title_ru": "🔥 В GTA 6 нашли баг: 200 тысяч за 20 секунд",
-    "summary": "В GTA 6 обнаружили баг, позволяющий получать 200 тысяч внутриигровых долларов каждые 20 секунд. Об этом сообщил VICE.",
-    "idea": "Показываем быстрый тест бага и считаем, сколько можно нафармить за минуту — зрителям нравится видеть цифры и эксплойты.",
-    "hook": "200 тысяч за 20 секунд — смотри, как работает баг в GTA 6.",
-    "stars": 4,
-    "scale": 5,
-    "model": "GigaChat-3-Ultra",
-    "at": "2026-12-28T14:41:13Z"
-   },
-   "msg_id": 4137
   },
   {
    "id": "01397e08dfc7",
@@ -54772,320 +54811,21 @@
    "level": "PROBABLE",
    "alerted": "",
    "status": "new"
-  },
-  {
-   "id": "ad9dccb3d0e4",
-   "title": "Grand Theft Auto VI Remains in 1st on the French Charts",
-   "first_seen": "2026-12-21T14:40:53Z",
-   "updated": "2026-12-21T15:10:59Z",
-   "items": [
-    {
-     "id": "ad9dccb3d0e4",
-     "src": "gnews_en",
-     "src_name": "Google News EN",
-     "outlet": "VGChartz",
-     "group": "media",
-     "weight": 50,
-     "alert": true,
-     "title": "Grand Theft Auto VI Remains in 1st on the French Charts",
-     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE82N3hOOHg4T18yZFVQNjhTQ01nRVpyYldOR2J5TVBkZ050STM3LTFlSE9HcURZMElSUDdJazVTVS04YmsxT21rUEhOYTE0Sk1PZlVyN0ZkeXdUSk5UQWkzd1UwdFd0ajRYS3dEb3hxcTJOd0RtREE?oc=5",
-     "ts": "2026-12-21T14:20:24Z",
-     "summary": ""
-    },
-    {
-     "id": "e766cea69b1d",
-     "src": "gnews_en",
-     "src_name": "Google News EN",
-     "outlet": "VGChartz",
-     "group": "media",
-     "weight": 50,
-     "alert": true,
-     "title": "Grand Theft Auto VI Remains in 1st on the French Charts",
-     "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPUXk2TjN3QkVXM2JORVM0V1FFY0k0MDh6dEhoRlRQdmZreFRwNmZicG1ZTHpPZm5rM2xhVldmeTlhVkR1UWJTaFdaczN2VV9tcEtiN1BFaVVkYzN4bnJrdU04U0stb1NWLTNITUpXcXYtcHVjYkxHMTZtMEdKRl9QaHNOdlFyTkRjWnFic3BkRGRmRUV2bUJjblpDc1g?oc=5",
-     "ts": "2026-12-21T14:20:14Z",
-     "summary": ""
-    }
-   ],
-   "tags": [],
-   "score": 50,
-   "level": "PROBABLE",
-   "alerted": "",
-   "status": "new"
-  },
-  {
-   "id": "ac18d91f75bf",
-   "title": "8 наград для GTA 6: объявлены победители премии PlayStation Blog Game of the Year 2026",
-   "first_seen": "2026-12-21T12:31:06Z",
-   "updated": "2026-12-21T15:10:59Z",
-   "items": [
-    {
-     "id": "ac18d91f75bf",
-     "src": "gnews_ru",
-     "src_name": "Google News RU",
-     "outlet": "ITC.ua",
-     "group": "media_ru",
-     "weight": 40,
-     "alert": true,
-     "title": "8 наград для GTA 6: объявлены победители премии PlayStation Blog Game of the Year 2026",
-     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPNXpzNmRHalF2MDdtc2E5QmtmTnR1ajMtX0JHamtuVGN1NEdDeDljbzBiUTN1VXhfUl95RlRUQ2JyV21LVjBmSG8tT2JVRmtTY0l4MEUyMndQV01SZ2J3ODE1Z3dPVVFUOWhNRmdrejBRQW5CY2IwbE9GVnN6WlMzemVKSWpDNmdSUF9xdFUyanBuMUxIeGVhcmthRmpUVWdNNWZNR2dzZ3J1QTjSAbABQVVfeXFMTlJySl8wd1BjVlhtRHAwcXc2UVpQRE03MDFSMllxMTlyXzBlSEg5aXJORmc3QnpWLWx3THhNNlNzblhGTGZQNVZtcEtqUlYya1BUWEptMFJKenRWSUYxZ21PT1U0UUFxN2dsUEFNczhERWtUTnlSakJ3Vng0aEx5NTBSOXExTFNXNnNoUGxsVHRfazk3OV9XMXU3VGRZeVlmbFRGWXFjbTQtRFJVMThHcjQ?oc=5",
-     "ts": "2026-12-21T11:15:13Z",
-     "summary": ""
-    },
-    {
-     "id": "9105dbeb2c29",
-     "src": "gnews_ru",
-     "src_name": "Google News RU",
-     "outlet": "Клуб DNS",
-     "group": "media_ru",
-     "weight": 40,
-     "alert": true,
-     "title": "Объявлены номинанты на премию The Game Awards 2026 — GTA VI претендует на восемь наград",
-     "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNQ1dwWVFpRWN4MkZ5c2gwY3l4Vll4VEdxdWFlVDZudWctTEpWWk80ZENPM0Uxb1pRNWhZUmhUM1kydE9EYzktTlRRdF9VN2NmSmU5NnZiRkg0NWlmVjJtY09jX0xwVnBhTXpFOGFnZEdOdVE3U1ZMVWwtVm1Memd1bDNPYkU5ZEdsNFByVjM4cUFnLUI4ZVdrdHdJbUJmOGhGU0ZhNWwwc2czNmtOelR0LUVIcl9JZFQxTUVmQUdEa0dTbGV5R3A0dGF30gHPAUFVX3lxTE04VVJWNWx5a3M4aFp5aE45MUR3MzlycTVNWWZJUE9WTHhZZDdhQTFNVmxIMi05Y1dtZGE4MjZIc3hBMk9TQ1l5UHljb1pMV00taEMxRDdlcEprT2FqcTQ5WEVJYzBWZUo3STBDMjgwY1JiSW5wb2ZfUFh5am45Y3ZkY0cybjc2WHRxUzE2UERxczVya2FkM1FqWnNVcG9jdTdnNkUzc3NYbERhYUpfYTc1SmhhT2pWQ1UyYlBuMmZPSkd1eVB5SzhKT3daTzN5aw?oc=5",
-     "ts": "2026-12-21T13:28:59Z",
-     "summary": ""
-    }
-   ],
-   "tags": [
-    "анонс"
-   ],
-   "score": 63,
-   "level": "PROBABLE",
-   "alerted": "dup",
-   "status": "new"
-  },
-  {
-   "id": "f7d8aa191ab9",
-   "title": "GTA VI появилась в гейминге Игромира",
-   "first_seen": "2026-12-21T15:10:59Z",
-   "updated": "2026-12-21T15:10:59Z",
-   "items": [
-    {
-     "id": "f7d8aa191ab9",
-     "src": "gnews_ru",
-     "src_name": "Google News RU",
-     "outlet": "Компьютерра",
-     "group": "media_ru",
-     "weight": 40,
-     "alert": true,
-     "title": "GTA VI появилась в гейминге Игромира",
-     "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5oZlFvdUE4d0JmSnR6TVVhX1BvX3BrTl9PRnkxdlFqblhZS2ZYcXMwNjRTYkFNNjBnNW14Q0U1djVodF9DOWc0NmIyVGw1bWptMjQtUXNOeGg5c204OXlva2hNQnotMGRxUktHaG55TkxWOGJ6RmtuRmRn?oc=5",
-     "ts": "2026-12-21T13:22:04Z",
-     "summary": ""
-    }
-   ],
-   "tags": [],
-   "score": 40,
-   "level": "PROBABLE",
-   "alerted": "",
-   "status": "new"
-  },
-  {
-   "id": "b5f547c07b5e",
-   "title": "GTA 6 попробовали запустить на Android",
-   "first_seen": "2026-12-21T15:10:59Z",
-   "updated": "2026-12-21T15:10:59Z",
-   "items": [
-    {
-     "id": "b5f547c07b5e",
-     "src": "gnews_ru",
-     "src_name": "Google News RU",
-     "outlet": "Клуб DNS",
-     "group": "media_ru",
-     "weight": 40,
-     "alert": true,
-     "title": "GTA 6 попробовали запустить на Android",
-     "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQaDVadjMyRzBDTk96WVdFOGlnMUQ2ZUVfWGFjbFJlOTVTN29leTZScGhjY1BoU2dRZG9qUWlnVk9CVUc2QWFVVVU2YjA0SG1XX3pLTnZqSjdHRVJ5ZURFWVk5STg4Q290X1VjR19KcVF6Z1lCYk9mcGVtU3RzcEFMd1RsY2dRdHpudGdBelNnX3pNQkRIeGNjaNIBngFBVV95cUxNYm5zQ1VmWUd5eU9iVFFudktBVzd1LXhxWUpzYWtNT25SRlpEVC1QSmVhNVVTOXczYm43YXVtMDEtM3VaSWhZZUU0aHE5VDFsV1hydG5oVS1rXzVHT1Vpbk1CWmR1NnJDcEVBM21zendEZFlNNUNsX1VwTmJrd29EZVBqSWhtZnZxMGJPOGJneTJTV21vYVloUjdPc3B2UQ?oc=5",
-     "ts": "2026-12-21T13:42:44Z",
-     "summary": ""
-    }
-   ],
-   "tags": [],
-   "score": 40,
-   "level": "PROBABLE",
-   "alerted": "",
-   "status": "new"
-  },
-  {
-   "id": "3acda4f00e6c",
-   "title": "Ключевые цифры игрового 2026 года: GTA 6, Forza Horizon 6 и неожиданный хит за 5 долларов",
-   "first_seen": "2026-12-21T15:10:59Z",
-   "updated": "2026-12-21T15:10:59Z",
-   "items": [
-    {
-     "id": "3acda4f00e6c",
-     "src": "gnews_ru",
-     "src_name": "Google News RU",
-     "outlet": "ITC.ua",
-     "group": "media_ru",
-     "weight": 40,
-     "alert": true,
-     "title": "Ключевые цифры игрового 2026 года: GTA 6, Forza Horizon 6 и неожиданный хит за 5 долларов",
-     "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPRXh4S3FmWDlqQkF5MnVxc1Q5RDRIdHl4Zmk4ZEpSSEJWbkh2WGlPTUhfN1hDOHhjdXlwQmdINmlPMHVkdFVjOThlSlFVNUNJbnlXbkZWTnVKSHJKM3VOX2I3cFN5R1lfblpXQjdXY1pnRm45RTBrRDF6SWZlQmlWX3hB0gGHAUFVX3lxTE8yOER0UUtyOFVNR29PenNIdHEtY1MwM0N2S1QxRmgzZ1hGLTNQbWVnNzRmejdXYUVOWldSQzNGVV85Nks5aGhTRXlLdTNla1E2N3hPT3pFYkxza1M2dGNEVC11allUbHdRRmV5ZDJ1VmktSTFNYzRCVFFHbDdSdmIzMlE0VDRhNA?oc=5",
-     "ts": "2026-12-21T14:42:23Z",
-     "summary": ""
-    }
-   ],
-   "tags": [],
-   "score": 40,
-   "level": "PROBABLE",
-   "alerted": "",
-   "status": "new"
-  },
-  {
-   "id": "7a4954a4189e",
-   "title": "7 Best GTA 6 Missions",
-   "first_seen": "2026-12-21T15:10:59Z",
-   "updated": "2026-12-21T15:10:59Z",
-   "items": [
-    {
-     "id": "7a4954a4189e",
-     "src": "gnews_en",
-     "src_name": "Google News EN",
-     "outlet": "Beebom",
-     "group": "media",
-     "weight": 50,
-     "alert": true,
-     "title": "7 Best GTA 6 Missions",
-     "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5tVnY5d1phMGp1YWRmY2RETlVLdGtzaUUxS2dlOUZpYVpBYVFkdGRzeDBNZVpFVkI4Z0NlUlJSYTY1d0oyaXB3S3k2UEo3Y2dS0gFWQVVfeXFMTUZJYlRsTDZHX0pNRjI0SDNxUlRaT1FCX3Q2cW51WDVtTF9yRlNvV1NJaVJKZUlIRmpFQkh2MVJ3d0ZGRnMxeTRINW9ESmMzYm1oOXpRWFE?oc=5",
-     "ts": "2026-12-21T14:43:59Z",
-     "summary": ""
-    }
-   ],
-   "tags": [],
-   "score": 50,
-   "level": "PROBABLE",
-   "alerted": "",
-   "status": "new"
-  },
-  {
-   "id": "20135c9744f8",
-   "title": "When Do You Get the Snap Gun in GTA 6? How to Unlock It",
-   "first_seen": "2026-12-21T15:10:59Z",
-   "updated": "2026-12-21T15:10:59Z",
-   "items": [
-    {
-     "id": "20135c9744f8",
-     "src": "gnews_en",
-     "src_name": "Google News EN",
-     "outlet": "VICE",
-     "group": "media",
-     "weight": 50,
-     "alert": true,
-     "title": "When Do You Get the Snap Gun in GTA 6? How to Unlock It",
-     "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5EZXdBWENLazMxRUtWNXd3T2h2WmVGVk42dkZaR0xpbHJGNWRnQjFCcGNSZzFHQnVRb0FDYkhmUmk5NWY3LXhrWHBLaEdBdlU0WGI3ZlhtQlkwY3BiLVcxYzBuVnEyVThFNzVuRFRmN2dkX3FFUTJkU0NR?oc=5",
-     "ts": "2026-12-21T14:53:39Z",
-     "summary": ""
-    }
-   ],
-   "tags": [],
-   "score": 50,
-   "level": "PROBABLE",
-   "alerted": "",
-   "status": "new"
-  },
-  {
-   "id": "595e4ea2bf91",
-   "title": "Forget Multiplayer – Single-Player Open Worlds Like GTA 6 and Elden Ring Are My ‘Forever’ Games",
-   "first_seen": "2026-12-21T15:10:59Z",
-   "updated": "2026-12-21T15:10:59Z",
-   "items": [
-    {
-     "id": "595e4ea2bf91",
-     "src": "gnews_en",
-     "src_name": "Google News EN",
-     "outlet": "IGN",
-     "group": "media",
-     "weight": 70,
-     "alert": true,
-     "title": "Forget Multiplayer – Single-Player Open Worlds Like GTA 6 and Elden Ring Are My ‘Forever’ Games",
-     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQbmhUR1doRllrSDV4RE9lUXhDeVUwSkY3TDREaGFXTjg5U0pwaGtZbEo5T3F5Qko0c1JjZmlUVXFXNTFOQllXUmlmNEYyOE9lbjVPUlZ4SXZwRUxWOTZ2eXNWN0dIV0ZQRW4yaHA0d2hPb3REYlNBdURJaTBDMDdTN2ctN3pVbkVEQ1pKSlhJREFXa25NQjZoc0ZpNmljaXRPUmhz?oc=5",
-     "ts": "2026-12-21T15:00:00Z",
-     "summary": ""
-    }
-   ],
-   "tags": [],
-   "score": 70,
-   "level": "PROBABLE",
-   "alerted": "yellow",
-   "status": "new",
-   "ai": {
-    "title_ru": "Почему GTA 6 и Elden Ring — игры навсегда",
-    "summary": "Автор IGN назвал GTA 6 и Elden Ring своими «вечными» играми и объяснил, почему возвращается к ним снова. По его словам, дело в открытом мире и реиграбельности. Это личное мнение автора IGN.",
-    "idea": "Короткий монолог: почему GTA 6 станет «игрой навсегда» — открытый мир, реиграбельность, свобода. Зрителю важно понять, за что зацепиться после сюжета.",
-    "hook": "Забудь про онлайн — вот почему GTA 6 останется с тобой надолго.",
-    "stars": 3,
-    "scale": 5,
-    "model": "GigaChat-3-Ultra",
-    "at": "2026-12-21T15:11:02Z"
-   },
-   "msg_id": 3885
-  },
-  {
-   "id": "50a4e78ea526",
-   "title": "I Have Placed An Unreasonable Burden On Leonida's Medical System, And The Health Insurance Of Its Residents",
-   "first_seen": "2026-12-21T15:10:59Z",
-   "updated": "2026-12-21T15:10:59Z",
-   "items": [
-    {
-     "id": "50a4e78ea526",
-     "src": "gnews_en",
-     "src_name": "Google News EN",
-     "outlet": "Aftermath",
-     "group": "media",
-     "weight": 50,
-     "alert": true,
-     "title": "I Have Placed An Unreasonable Burden On Leonida's Medical System, And The Health Insurance Of Its Residents",
-     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9tSGVNbnRrVVdVdHhUSEowbXRlbkVZczE5V0JBbjJHczQ5U2R4dlVJTkVOcDFZeTdxRWZ0S3lIT1NZYThiV2x1T21NQmpXNjFYMkVnRXlHcW91NFk?oc=5",
-     "ts": "2026-12-21T15:02:18Z",
-     "summary": ""
-    }
-   ],
-   "tags": [],
-   "score": 50,
-   "level": "PROBABLE",
-   "alerted": "",
-   "status": "new"
-  },
-  {
-   "id": "518c5e30c930",
-   "title": "Yacht rock king Michael McDonald talks his “validating” ‘GTA 6’ anthem",
-   "first_seen": "2026-12-21T15:10:59Z",
-   "updated": "2026-12-21T15:10:59Z",
-   "items": [
-    {
-     "id": "518c5e30c930",
-     "src": "gnews_en",
-     "src_name": "Google News EN",
-     "outlet": "NME",
-     "group": "media",
-     "weight": 50,
-     "alert": true,
-     "title": "Yacht rock king Michael McDonald talks his “validating” ‘GTA 6’ anthem",
-     "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQc0k5RGZmR0ZpUVVpbk5XMk9tYmI2ekpjbkMzcXR3QVU4ZDFIMUlyTHlDdjBUVHRDNWtvUTUyUzdiSU9zZEdYV1didXI0ZXc3VDhUM3NyQlBmb1F3QnRMVkxrYmc4Mmh3b2tCRjBWaElQeHY0VUFnZEstc09uQzVWanFSeEpGa19nZU1CUUtHMnVsNTUtdEotOWRRc3gzRzI0SzdGcWJZMTJhaTBnRGQ3a0R3aEdHM2wzRlE5elBqZmJkVkhXUW9OanhwMF90anBvZURSYlNR?oc=5",
-     "ts": "2026-12-21T15:06:39Z",
-     "summary": ""
-    }
-   ],
-   "tags": [],
-   "score": 50,
-   "level": "PROBABLE",
-   "alerted": "",
-   "status": "new"
   }
  ],
  "meta": {
   "started": "2026-10-14T06:27:48Z",
-  "last_run": "2026-12-28T15:01:22Z",
+  "last_run": "2026-12-28T15:10:59Z",
   "last_log": [
-   "⚠️ rockstar_site: HTTP Error 429: Too Many Requests",
+   "rockstar_site: 0/4",
    "gnews_en: 98/100",
-   "⚠️ gnews_ru: HTTP Error 429: Too Many Requests",
+   "gnews_ru: 71/100",
    "gamesbeat: 0/10",
    "vgc: 0/10",
    "insider_gaming: 2/10",
    "ign: 1/20",
    "eurogamer: 0/100",
-   "dexerto_gta: 4/50",
+   "dexerto_gta: 3/50",
    "rockstarintel: 0/10",
    "gtaboom: 9/30",
    "⚠️ reddit: HTTP Error 404: Not Found",
