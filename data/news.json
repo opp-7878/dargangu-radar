@@ -1,6 +1,48 @@
 {
  "stories": [
   {
+   "id": "2bbde01a7416",
+   "title": "This Alienware Aurora RTX 5070 gaming desktop deal is a great way to prepare for the GTA VI PC release",
+   "first_seen": "2026-12-28T01:10:52Z",
+   "updated": "2026-12-28T02:50:57Z",
+   "items": [
+    {
+     "id": "2bbde01a7416",
+     "src": "gnews_en",
+     "src_name": "Google News EN",
+     "outlet": "PC Guide",
+     "group": "media",
+     "weight": 50,
+     "alert": true,
+     "title": "This Alienware Aurora RTX 5070 gaming desktop deal is a great way to prepare for the GTA VI PC release",
+     "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPTXZzM1BWMy1TM2RqU1pZT0VWOWZtU294dGJxWG9XcHpBUmdGOFl4T1htUUNsOUIxWWszaS0tOXdiQTZsVjhGelBtWGtvb1QzME92TTJfbTRlb2E4U3NSazhMNGI4ZGVNVW9SbkE5dHVQUjRBN0M3ZlZuYnYzNXFlMjdrV3lsaVJSWGhRNGVHcG5hVkRwQXNyWW1aT2ZVcEtISktldWVMM3Z5RUstVG5NaWJqY0NKMVk1UGhyTzVqZ2FaV2JXQS1jSXl0Uzk2UQ?oc=5",
+     "ts": "2026-12-28T00:35:03Z",
+     "summary": ""
+    },
+    {
+     "id": "1c649c433cfc",
+     "src": "gnews_en",
+     "src_name": "Google News EN",
+     "outlet": "Notebookcheck",
+     "group": "media",
+     "weight": 50,
+     "alert": true,
+     "title": "Nexus Mods says GTA 6 PC release date is coming soon while promoting modathon",
+     "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQR1FVQTB6WmE3aVotWk5iNGVsNWF3RkpCMGFpLVZ4bTlCeVJ2Y3NYZFVYRmlPcFVKX3dDMGxDVE9xTnVzYURndjlNNF9VNEdOa2UtU1V0RjQxWkw3cUF1QUJIcldQT1Z3b01oVkhxaG5xY0EwY29hVk9IVThONVFlSXpQTHYtNFJLcDJpd1l0d1kyZmpydVJTcExsOXVCNVFFY1ZvdV9mQ2ZqUkhfdi04RVdLYVdGUV9EaGsxeXJxNA?oc=5",
+     "ts": "2026-12-28T02:40:00Z",
+     "summary": ""
+    }
+   ],
+   "tags": [
+    "ПК",
+    "дата/перенос"
+   ],
+   "score": 73,
+   "level": "PROBABLE",
+   "alerted": "dup",
+   "status": "new"
+  },
+  {
    "id": "d79f4045682d",
    "title": "Моддеры добавили в неофициальный ПК-порт GTA 6 полноценную трассировку путей, но требования у неё запредельные",
    "first_seen": "2026-12-27T13:10:57Z",
@@ -624,34 +666,6 @@
    "score": 40,
    "level": "PROBABLE",
    "alerted": "",
-   "status": "new"
-  },
-  {
-   "id": "2bbde01a7416",
-   "title": "This Alienware Aurora RTX 5070 gaming desktop deal is a great way to prepare for the GTA VI PC release",
-   "first_seen": "2026-12-28T01:10:52Z",
-   "updated": "2026-12-28T01:10:52Z",
-   "items": [
-    {
-     "id": "2bbde01a7416",
-     "src": "gnews_en",
-     "src_name": "Google News EN",
-     "outlet": "PC Guide",
-     "group": "media",
-     "weight": 50,
-     "alert": true,
-     "title": "This Alienware Aurora RTX 5070 gaming desktop deal is a great way to prepare for the GTA VI PC release",
-     "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPTXZzM1BWMy1TM2RqU1pZT0VWOWZtU294dGJxWG9XcHpBUmdGOFl4T1htUUNsOUIxWWszaS0tOXdiQTZsVjhGelBtWGtvb1QzME92TTJfbTRlb2E4U3NSazhMNGI4ZGVNVW9SbkE5dHVQUjRBN0M3ZlZuYnYzNXFlMjdrV3lsaVJSWGhRNGVHcG5hVkRwQXNyWW1aT2ZVcEtISktldWVMM3Z5RUstVG5NaWJqY0NKMVk1UGhyTzVqZ2FaV2JXQS1jSXl0Uzk2UQ?oc=5",
-     "ts": "2026-12-28T00:35:03Z",
-     "summary": ""
-    }
-   ],
-   "tags": [
-    "ПК"
-   ],
-   "score": 65,
-   "level": "PROBABLE",
-   "alerted": "dup",
    "status": "new"
   },
   {
@@ -57427,11 +57441,11 @@
  ],
  "meta": {
   "started": "2026-10-14T06:27:48Z",
-  "last_run": "2026-12-28T02:40:58Z",
+  "last_run": "2026-12-28T02:50:57Z",
   "last_log": [
    "rockstar_site: 0/3",
-   "gnews_en: 97/100",
-   "gnews_ru: 66/91",
+   "gnews_en: 96/100",
+   "gnews_ru: 64/89",
    "gamesbeat: 0/10",
    "vgc: 0/10",
    "insider_gaming: 1/10",
