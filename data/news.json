@@ -2,9 +2,9 @@
  "stories": [
   {
    "id": "167d5937c872",
-   "title": "Soulja Boy Asks Rockstar Games to Make a Soulja Boy Video Game After Pitching a GTA 6-Style Open World",
+   "title": "Soulja Boy Asks Rockstar to Make His GTA 6 Inspired Game",
    "first_seen": "2026-12-28T03:15:38Z",
-   "updated": "2026-12-28T03:15:38Z",
+   "updated": "2026-12-28T03:40:54Z",
    "items": [
     {
      "id": "167d5937c872",
@@ -18,13 +18,36 @@
      "url": "https://www.gtaboom.com/soulja-boy-asks-rockstar-games-to-make-a-soulja-boy-video-game-after-pitching-a-gta-6-style-open-world-46ff",
      "ts": "2026-12-28T03:12:37Z",
      "summary": "Soulja Boy asked Rockstar to make his video game after pitching a 50 Cent: Bulletproof and GTA 6 mashup and says he's considering his own studio."
+    },
+    {
+     "id": "03dea15656b0",
+     "src": "gnews_en",
+     "src_name": "Google News EN",
+     "outlet": "GTA BOOM",
+     "group": "media",
+     "weight": 50,
+     "alert": true,
+     "title": "Soulja Boy Asks Rockstar to Make His GTA 6 Inspired Game",
+     "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNMU12bzVJeml3aVk0bWFHOTZMcXB2SDlpeDEtQkpWSDJxVng5ZW1ZdGhtcnNlazVfdU1JeG5FMjAxOURvbHl5VUxiN2pIQWJOanlJNDlQcXRYWFE0ZU9nUFBXOU00dnRxSXh6cV9ZaEZBenpEcE9ubHVPcGVidjFZcGVCM2h2ZFFIN0UzR053QVpXSWNPOWF3cEh3TWVnR1NkQWhudERwTERCQ3FuaENBVTdsUlRCYkI0SHJEVHF5OFVsUTR2aWpfRG1Ebw?oc=5",
+     "ts": "2026-12-28T03:16:31Z",
+     "summary": ""
     }
    ],
    "tags": [],
-   "score": 45,
+   "score": 58,
    "level": "PROBABLE",
    "alerted": "",
-   "status": "new"
+   "status": "new",
+   "ai": {
+    "title_ru": "Soulja Boy просит Rockstar сделать игру про себя",
+    "summary": "Soulja Boy обратился к Rockstar с просьбой сделать игру про него после того, как предложил смесь 50 Cent: Bulletproof и GTA 6. По данным GTA Boom, он также думает о создании собственной студии.",
+    "idea": "Короткая нарезка с реакцией на просьбу Soulja Boy к Rockstar и шутки про «Soulja Boy: Open World». Зрителю будет весело из-за контраста между рэпером и масштабом GTA.",
+    "hook": "Soulja Boy хочет свою игру от Rockstar. Серьёзно?",
+    "stars": 3,
+    "scale": 5,
+    "model": "GigaChat-3-Ultra",
+    "at": "2026-12-28T03:40:59Z"
+   }
   },
   {
    "id": "562a60e21741",
@@ -57472,11 +57495,11 @@
  ],
  "meta": {
   "started": "2026-10-14T06:27:48Z",
-  "last_run": "2026-12-28T03:31:08Z",
+  "last_run": "2026-12-28T03:41:00Z",
   "last_log": [
    "rockstar_site: 0/2",
-   "⚠️ gnews_en: HTTP Error 429: Too Many Requests",
-   "gnews_ru: 64/89",
+   "gnews_en: 98/100",
+   "gnews_ru: 64/88",
    "gamesbeat: 0/10",
    "vgc: 0/10",
    "insider_gaming: 1/10",
