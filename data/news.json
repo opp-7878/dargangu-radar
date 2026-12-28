@@ -55830,91 +55830,15 @@
    "level": "PROBABLE",
    "alerted": "",
    "status": "new"
-  },
-  {
-   "id": "f9d879f28d2a",
-   "title": "GTA 6 Multiplayer Mode Release Window Rumor Leaves Gamers Disappointed",
-   "first_seen": "2026-12-20T19:11:22Z",
-   "updated": "2026-12-21T13:01:21Z",
-   "items": [
-    {
-     "id": "f9d879f28d2a",
-     "src": "gnews_en",
-     "src_name": "Google News EN",
-     "outlet": "ScreenRant",
-     "group": "media",
-     "weight": 50,
-     "alert": true,
-     "title": "GTA 6 Multiplayer Mode Release Window Rumor Leaves Gamers Disappointed",
-     "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOTVRTUjNra2xSVUhLLVZlVFBqR3BzRkZ6Z3EtSUl2YmJjdy14Y3JMU21sRnEwSUNPdkM2T0tYdUp3LXc4b3pkeGpIelFJUnFzRGMwX05NS09wZm0zT1FmTnJYaU94UkFxSFdsdUlzSno1bFkzdHRmcUJ2YlFGWHNrRA?oc=5",
-     "ts": "2026-12-20T19:00:18Z",
-     "summary": ""
-    },
-    {
-     "id": "45ea1e7c951c",
-     "src": "gnews_en",
-     "src_name": "Google News EN",
-     "outlet": "IMDb",
-     "group": "media",
-     "weight": 50,
-     "alert": true,
-     "title": "GTA 6 Multiplayer Mode Release Window Rumor Leaves Gamers Disappointed",
-     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1BekNMVENKWjJLcE4tWmMwQ2tyV2Z6bmozdmJJMVFwTTNkNjd1US1BZWRtX1FYT2Z0VndZUUNDU01ybFM2UVh1UHNMMzNWSzdIdmhqME9JNFp0Qk5tbDV3c0RRUmlOTnM?oc=5",
-     "ts": "2026-12-21T07:39:01Z",
-     "summary": ""
-    }
-   ],
-   "tags": [],
-   "score": 58,
-   "level": "PROBABLE",
-   "alerted": "late",
-   "status": "new"
-  },
-  {
-   "id": "0b1082c42cfe",
-   "title": "ограбление пошло не по плану...",
-   "first_seen": "2026-12-21T13:01:21Z",
-   "updated": "2026-12-21T13:01:21Z",
-   "items": [
-    {
-     "id": "0b1082c42cfe",
-     "src": "tg_gta6deluxe",
-     "src_name": "TG @gta6deluxe",
-     "outlet": "",
-     "group": "telegram_ru",
-     "weight": 55,
-     "alert": true,
-     "title": "ограбление пошло не по плану...",
-     "url": "https://t.me/gta6deluxe/2823",
-     "ts": "2026-12-21T12:56:45Z",
-     "summary": "ограбление пошло не по плану..."
-    }
-   ],
-   "tags": [],
-   "score": 55,
-   "level": "PROBABLE",
-   "alerted": "yellow",
-   "status": "new",
-   "ai": {
-    "title_ru": "Ограбление пошло не по плану...",
-    "summary": "По сообщению канала TG @gta6deluxe, в слитом фрагменте ограбление в GTA 6 пошло не по плану. Детали сцены и последствия не уточняются.",
-    "idea": "Короткая нарезка провального ограбления с неожиданным поворотом и реакцией героев — зрителям нравится хаос и «что если» в GTA.",
-    "hook": "Это должно было быть идеальное ограбление. Но что-то пошло не так.",
-    "stars": 3,
-    "scale": 5,
-    "model": "GigaChat-3-Ultra",
-    "at": "2026-12-21T13:01:24Z"
-   },
-   "msg_id": 3878
   }
  ],
  "meta": {
   "started": "2026-10-14T06:27:48Z",
-  "last_run": "2026-12-28T12:51:06Z",
+  "last_run": "2026-12-28T13:01:22Z",
   "last_log": [
-   "rockstar_site: 0/2",
-   "gnews_en: 98/100",
-   "gnews_ru: 71/100",
+   "rockstar_site: 0/3",
+   "⚠️ gnews_en: HTTP Error 429: Too Many Requests",
+   "gnews_ru: 67/96",
    "gamesbeat: 0/10",
    "vgc: 0/10",
    "insider_gaming: 2/10",
