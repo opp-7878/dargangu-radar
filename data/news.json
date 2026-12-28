@@ -1,6 +1,110 @@
 {
  "stories": [
   {
+   "id": "bfc66d19ec43",
+   "title": "GTA 6 Doctors Letter: ACEP Wants Hospital Violence Removed",
+   "first_seen": "2026-12-28T13:40:55Z",
+   "updated": "2026-12-28T16:01:23Z",
+   "items": [
+    {
+     "id": "bfc66d19ec43",
+     "src": "gnews_en",
+     "src_name": "Google News EN",
+     "outlet": "Everything Edinburgh",
+     "group": "media",
+     "weight": 50,
+     "alert": true,
+     "title": "GTA 6 Doctors Letter: ACEP Wants Hospital Violence Removed",
+     "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxORzBlN3VkU2NOdHliSThvZUNmQjhXeWVhOENkVThUOFNqRGVlNW5ZTlVsUXJvaGtGeGFKRkk5Q3ltVUMzaHpUeWZJTXduaHZiOTVFMFp2dlJSNzFPaEpuUHpOeWNqeHhvTUZQQW50OWZVSDBaMjdJYWg4d2FjbTAxa2VJeUJKNzhhREs5Zm8xYlQ?oc=5",
+     "ts": "2026-12-28T12:16:29Z",
+     "summary": ""
+    },
+    {
+     "id": "7484a64517aa",
+     "src": "gnews_en",
+     "src_name": "Google News EN",
+     "outlet": "Meteora Web",
+     "group": "media",
+     "weight": 50,
+     "alert": true,
+     "title": "GTA 6 hospital violence – doctors' open letter to Rockstar",
+     "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNcVhoUllFZHdONko4dlBjb3oyZUJJRWYzZl9mdlVlQUdPX0diVHNmLWo3Y0V3Q1ZNT2NTcVZ0Y0RCNHlpUzJvWkNBTGNLenctWTgzYU9UQ2NWR0hVOFRxTWVzeVZDVkpXZk1VQWhnR0M0M0JJRGl2aUVKeGJ3VUIzRjNvOVJTd3VyUkE?oc=5",
+     "ts": "2026-12-28T14:04:01Z",
+     "summary": ""
+    }
+   ],
+   "tags": [],
+   "score": 58,
+   "level": "PROBABLE",
+   "alerted": "late",
+   "status": "new"
+  },
+  {
+   "id": "7ba51b5ea86b",
+   "title": "GTA 6 mod replaces Vice City with GTA 5’s Los Santos and upgraded graphics",
+   "first_seen": "2026-12-28T16:01:23Z",
+   "updated": "2026-12-28T16:01:23Z",
+   "items": [
+    {
+     "id": "7ba51b5ea86b",
+     "src": "dexerto_gta",
+     "src_name": "Dexerto GTA",
+     "outlet": "",
+     "group": "media",
+     "weight": 60,
+     "alert": true,
+     "title": "GTA 6 mod replaces Vice City with GTA 5’s Los Santos and upgraded graphics",
+     "url": "https://www.dexerto.com/gta/gta-6-mod-replaces-vice-city-with-gta-5s-los-santos-and-upgraded-graphics-3439512/",
+     "ts": "2026-12-27T20:17:06Z",
+     "summary": "A GTA 6 mod has brought Los Santos and its surrounding countryside into Rockstar’s latest blockbuster before the game has even received an official PC release."
+    }
+   ],
+   "tags": [
+    "ПК"
+   ],
+   "score": 75,
+   "level": "PROBABLE",
+   "alerted": "late",
+   "status": "new"
+  },
+  {
+   "id": "632893a03390",
+   "title": "GTA 6 players think Airbnb feature was scrapped after finding clues",
+   "first_seen": "2026-12-28T16:01:23Z",
+   "updated": "2026-12-28T16:01:23Z",
+   "items": [
+    {
+     "id": "632893a03390",
+     "src": "dexerto_gta",
+     "src_name": "Dexerto GTA",
+     "outlet": "",
+     "group": "media",
+     "weight": 60,
+     "alert": true,
+     "title": "GTA 6 players think Airbnb feature was scrapped after finding clues",
+     "url": "https://www.dexerto.com/gta/gta-6-players-think-airbnb-feature-was-scrapped-after-finding-clues-3439606/",
+     "ts": "2026-12-28T15:14:50Z",
+     "summary": "GTA 6 players believe Rockstar may have scrapped a feature that allowed Jason and Lucia to rent somewhere to sleep, after discovering a parody of Airbnb."
+    }
+   ],
+   "tags": [],
+   "score": 60,
+   "level": "PROBABLE",
+   "alerted": "yellow",
+   "status": "new",
+   "ai": {
+    "title_ru": "❗️Фича Airbnb в GTA 6 вырезана? Игроки нашли подсказки",
+    "summary": "Игроки считают, что Rockstar вырезала функцию аренды жилья для Джейсона и Лусии. Они нашли в игре пародию на Airbnb, которая намекает на вырезанную механику.",
+    "idea": "Короткий разбор найденной пародии на Airbnb и что она могла бы делать в игре. Зрителю интересно, как это изменило бы геймплей.",
+    "hook": "Airbnb в Вайс-Сити? Игроки нашли подсказки, что Rockstar вырезала аренду жилья.",
+    "stars": 3,
+    "scale": 5,
+    "model": "GigaChat-3-Ultra",
+    "at": "2026-12-28T16:01:26Z"
+   },
+   "msg_id": 4139
+  },
+  {
    "id": "c8daeb68cc68",
    "title": "Take-Two зарегистрировала торговую марку SixM, и фанаты GTA 6 ждут ролевые серверы",
    "first_seen": "2026-12-28T12:01:26Z",
@@ -770,32 +874,6 @@
    "score": 73,
    "level": "PROBABLE",
    "alerted": "dup",
-   "status": "new"
-  },
-  {
-   "id": "bfc66d19ec43",
-   "title": "GTA 6 Doctors Letter: ACEP Wants Hospital Violence Removed",
-   "first_seen": "2026-12-28T13:40:55Z",
-   "updated": "2026-12-28T13:40:55Z",
-   "items": [
-    {
-     "id": "bfc66d19ec43",
-     "src": "gnews_en",
-     "src_name": "Google News EN",
-     "outlet": "Everything Edinburgh",
-     "group": "media",
-     "weight": 50,
-     "alert": true,
-     "title": "GTA 6 Doctors Letter: ACEP Wants Hospital Violence Removed",
-     "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxORzBlN3VkU2NOdHliSThvZUNmQjhXeWVhOENkVThUOFNqRGVlNW5ZTlVsUXJvaGtGeGFKRkk5Q3ltVUMzaHpUeWZJTXduaHZiOTVFMFp2dlJSNzFPaEpuUHpOeWNqeHhvTUZQQW50OWZVSDBaMjdJYWg4d2FjbTAxa2VJeUJKNzhhREs5Zm8xYlQ?oc=5",
-     "ts": "2026-12-28T12:16:29Z",
-     "summary": ""
-    }
-   ],
-   "tags": [],
-   "score": 50,
-   "level": "PROBABLE",
-   "alerted": "",
    "status": "new"
   },
   {
@@ -54158,73 +54236,21 @@
    "level": "PROBABLE",
    "alerted": "",
    "status": "new"
-  },
-  {
-   "id": "f886a1dd2222",
-   "title": "What Happens If You Steal a Plane From the Airport in GTA 6",
-   "first_seen": "2026-12-21T16:01:21Z",
-   "updated": "2026-12-21T16:01:21Z",
-   "items": [
-    {
-     "id": "f886a1dd2222",
-     "src": "gnews_en",
-     "src_name": "Google News EN",
-     "outlet": "YouTube",
-     "group": "media",
-     "weight": 50,
-     "alert": true,
-     "title": "What Happens If You Steal a Plane From the Airport in GTA 6",
-     "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE5KamF4NkNKR3k1bGhYYS04SG1wSWxSSGtWTDVqNmd3bTNXVkpoSV9Kai1rdDV2eml4a2NJVTJIajcxZw?oc=5",
-     "ts": "2026-12-21T13:02:46Z",
-     "summary": ""
-    }
-   ],
-   "tags": [],
-   "score": 50,
-   "level": "PROBABLE",
-   "alerted": "",
-   "status": "new"
-  },
-  {
-   "id": "3cc6fbdf80ec",
-   "title": "GTA 6 — что становится доступно после прохождения сюжета",
-   "first_seen": "2026-12-21T16:01:21Z",
-   "updated": "2026-12-21T16:01:21Z",
-   "items": [
-    {
-     "id": "3cc6fbdf80ec",
-     "src": "gnews_ru",
-     "src_name": "Google News RU",
-     "outlet": "Igromania.ru",
-     "group": "media_ru",
-     "weight": 40,
-     "alert": true,
-     "title": "GTA 6 — что становится доступно после прохождения сюжета",
-     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPV1pHWVZfbkh5NzNfM2o3NUJTckNiYmNFQkZodGNyZVRZdU5JVWR6RjhZbmFqUUtQRlE3eWRramItenczdk1ZUFJkaVhqTXhNbmh2RWhpS0xldk01bUpqOXF3cWZSN2FvVFJtWW9SSzhIWmJSbGFSX3U0TkVsclZyNnJibFhaT2pMNjJibVBIZ0U4SVI0UXNOWlA1VTdJVjd6UkE?oc=5",
-     "ts": "2026-12-21T15:51:45Z",
-     "summary": ""
-    }
-   ],
-   "tags": [],
-   "score": 40,
-   "level": "PROBABLE",
-   "alerted": "",
-   "status": "new"
   }
  ],
  "meta": {
   "started": "2026-10-14T06:27:48Z",
-  "last_run": "2026-12-28T15:50:56Z",
+  "last_run": "2026-12-28T16:01:26Z",
   "last_log": [
-   "rockstar_site: 0/2",
+   "rockstar_site: 0/4",
    "gnews_en: 97/100",
-   "gnews_ru: 70/100",
+   "⚠️ gnews_ru: HTTP Error 429: Too Many Requests",
    "gamesbeat: 0/10",
    "vgc: 0/10",
    "insider_gaming: 2/10",
    "ign: 1/20",
    "eurogamer: 0/100",
-   "dexerto_gta: 2/50",
+   "dexerto_gta: 4/50",
    "rockstarintel: 0/10",
    "gtaboom: 9/30",
    "⚠️ reddit: HTTP Error 404: Not Found",
