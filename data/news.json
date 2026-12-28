@@ -1,6 +1,32 @@
 {
  "stories": [
   {
+   "id": "bab679133724",
+   "title": "GTA VI запустили на тесте на беременность",
+   "first_seen": "2026-12-28T22:31:12Z",
+   "updated": "2026-12-28T22:31:12Z",
+   "items": [
+    {
+     "id": "bab679133724",
+     "src": "gnews_ru",
+     "src_name": "Google News RU",
+     "outlet": "iXBT.games",
+     "group": "media_ru",
+     "weight": 45,
+     "alert": true,
+     "title": "GTA VI запустили на тесте на беременность",
+     "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOdlp2N3c0WG8zazBKb0tyeDlJV1ZpenM0aG1jVVZUSkttZ3o4ejREOFNYbXdsQkRWQmxVQzFrLWJ6WExpaXI2T2txNVZrSms1UWVkRmpMX1JEamYxRXhSSW5JNnRDS1QtMkVUZl8ya1N2cENZMmI5a0ZWLVFFNHVNbGR2cHJ5ZnPSAYwBQVVfeXFMUDl2eWJwaWdBMVJmbzRzTHQzU3ZZRDEyLUtzY2lqaTNIWXZXdEJVZldTODUzOEVSa2Y3ZXhtQmtGWk5Dd1U4amxVSjU3S3Q2SVcyOVp0ckMxeEx5NE42NnNiejl1a1VZeFA4WXY0VnpMY1VPMzktdDhEbEU3S3lpQm13QnEtekl0Vzd0ai0?oc=5",
+     "ts": "2026-12-28T22:22:00Z",
+     "summary": ""
+    }
+   ],
+   "tags": [],
+   "score": 45,
+   "level": "PROBABLE",
+   "alerted": "",
+   "status": "new"
+  },
+  {
    "id": "8a093434129f",
    "title": "What Grand Theft Auto VI reveals about Nike's staying power",
    "first_seen": "2026-12-28T22:20:54Z",
@@ -52753,11 +52779,11 @@
  ],
  "meta": {
   "started": "2026-10-14T06:27:48Z",
-  "last_run": "2026-12-28T22:20:58Z",
+  "last_run": "2026-12-28T22:31:12Z",
   "last_log": [
-   "rockstar_site: 0/3",
-   "gnews_en: 98/100",
-   "gnews_ru: 80/100",
+   "⚠️ rockstar_site: HTTP Error 429: Too Many Requests",
+   "⚠️ gnews_en: HTTP Error 429: Too Many Requests",
+   "gnews_ru: 79/100",
    "gamesbeat: 0/10",
    "vgc: 0/10",
    "insider_gaming: 2/10",
