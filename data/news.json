@@ -1,6 +1,58 @@
 {
  "stories": [
   {
+   "id": "562a60e21741",
+   "title": "Michael Jai White's GTA 6 Comments Raise a Bigger Question About Time, Priorities and Entertainment",
+   "first_seen": "2026-12-28T03:10:58Z",
+   "updated": "2026-12-28T03:10:58Z",
+   "items": [
+    {
+     "id": "562a60e21741",
+     "src": "gnews_en",
+     "src_name": "Google News EN",
+     "outlet": "JubileeCast",
+     "group": "media",
+     "weight": 50,
+     "alert": true,
+     "title": "Michael Jai White's GTA 6 Comments Raise a Bigger Question About Time, Priorities and Entertainment",
+     "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPQ3NEejVvWm5fWm84MVBuNzZrdVFHaFpiY1ViVTg3ejh6YjA1VkcxLVRzaXNDaGhUeTNnOUlpUHpTMTlVY0hCTUV4SVpMUTBudk9MZUFDQ2tSNjNjMWRJaEJPMDQ0RGsxb3ZoaUU1NGNRM052dDBEc2dONllzc0tOSC1XWUdJTF8xelNfUlRYT2FrSjhxMlRqN0JwRjRXeTlOYjhJeHpfZTFMU1NTNkpVUkRKRQ?oc=5",
+     "ts": "2026-12-27T22:37:00Z",
+     "summary": ""
+    }
+   ],
+   "tags": [],
+   "score": 50,
+   "level": "PROBABLE",
+   "alerted": "",
+   "status": "new"
+  },
+  {
+   "id": "251217516621",
+   "title": "Цены на GTA 6 для PS5 в Японии резко выросли, хотя диска в коробке нет, а срок действия кода истечёт",
+   "first_seen": "2026-12-28T03:10:58Z",
+   "updated": "2026-12-28T03:10:58Z",
+   "items": [
+    {
+     "id": "251217516621",
+     "src": "gnews_ru",
+     "src_name": "Google News RU",
+     "outlet": "Notebookcheck-ru.com",
+     "group": "media_ru",
+     "weight": 40,
+     "alert": true,
+     "title": "Цены на GTA 6 для PS5 в Японии резко выросли, хотя диска в коробке нет, а срок действия кода истечёт",
+     "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQeUwybXowU09IVXhZMTg5RjF1VXN0TlVPVFN1bmV6WmhuS01SZXpzM2d2OWltSUd3MXNKN2x3b0RBcWoyU3Y0M3Y2Q3BiNVd2SS11ZzBaTktNVnVZVmJSZ0k0TWtpcW5DRjUxTm5FU3BvTjZEZ0dzeDh2THl1QVpEU2R3b3pHYk5VTFFWR0gwZ08xeUpnNU1RaFhMdW44NGQ4SHB5SlFLNWFzSWwtOG94Nm9IUFE5S0E4a1RjbjIwU1h6cHZtLXpCb1NFdUEtLXlIUnEzNFBHdTVPWWczeHlpN1JQQ2YzdVIx?oc=5",
+     "ts": "2026-12-28T02:50:37Z",
+     "summary": ""
+    }
+   ],
+   "tags": [],
+   "score": 40,
+   "level": "PROBABLE",
+   "alerted": "",
+   "status": "new"
+  },
+  {
    "id": "11c05ac27c39",
    "title": "GTA 6 door codes: All locked doors and lockers",
    "first_seen": "2026-12-28T03:01:21Z",
@@ -57472,11 +57524,11 @@
  ],
  "meta": {
   "started": "2026-10-14T06:27:48Z",
-  "last_run": "2026-12-28T03:01:31Z",
+  "last_run": "2026-12-28T03:10:58Z",
   "last_log": [
-   "⚠️ rockstar_site: HTTP Error 429: Too Many Requests",
+   "rockstar_site: 0/3",
    "gnews_en: 98/100",
-   "gnews_ru: 64/90",
+   "gnews_ru: 65/90",
    "gamesbeat: 0/10",
    "vgc: 0/10",
    "insider_gaming: 1/10",
