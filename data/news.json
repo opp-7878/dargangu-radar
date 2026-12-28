@@ -56954,67 +56954,15 @@
     "at": "2026-12-21T06:01:36Z"
    },
    "msg_id": 3867
-  },
-  {
-   "id": "8dab0196dab7",
-   "title": "RandomGaminginHD показал, как GTA 6 работает на Xbox One, который сейчас стоит дешевле самой игры",
-   "first_seen": "2026-12-21T05:50:51Z",
-   "updated": "2026-12-21T05:50:51Z",
-   "items": [
-    {
-     "id": "8dab0196dab7",
-     "src": "gnews_ru",
-     "src_name": "Google News RU",
-     "outlet": "Клуб DNS",
-     "group": "media_ru",
-     "weight": 40,
-     "alert": true,
-     "title": "RandomGaminginHD показал, как GTA 6 работает на Xbox One, который сейчас стоит дешевле самой игры",
-     "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNc3lHSXFRajh1cUZDVW1iTjNEZWFwYmhrU2xvZDh0X01HVzVrWUtyZzdSWG9FbHpDQURTRVJMOUk3dmk0X2hzc2h6TVBDa3VJSFdra3JKN2ptZmVGd0FDQV8zV2pQUGlqOHljc1NiUEQzUzc5TmFER0NTdWFDUDhYVVJsOVl1OW1sVXlqa1BKYUgtUWdnUjJqdm5ZU2pnZWxhSlpuY1VERU5odnhvdk9IYWktV1ZjUjF5cDI3eV96QzBzVFXSAcgBQVVfeXFMTmE4Zm13VFpSMFpjSkhVMFU4cklYd2lpSkVpbTdYTkttN0V3OUo1N0d1RDlnekcyanY2M1ZsUWxKYW1RSzhOWkRvWW5KNjFZbVAxRTFlcXZTVFZPV2VGclJXMC1yRXExRndDRlVhdmREU3RWbDBNMk5OQWQyT05mamJPamt2ZE9JRFdwTGVNYkZ5d1dkR0dXeDR6NUduV0xOT1JfMUNBSURpVnoxa19DT1hTM0ZGMUJnblNQTUcxNmcyMS0zR3FDUmU?oc=5",
-     "ts": "2026-12-21T04:38:26Z",
-     "summary": ""
-    }
-   ],
-   "tags": [],
-   "score": 40,
-   "level": "PROBABLE",
-   "alerted": "",
-   "status": "new"
-  },
-  {
-   "id": "07f7b7d39474",
-   "title": "Энтузиаст запустил GTA 6 на старой майнинговой системе AMD BC-250",
-   "first_seen": "2026-12-21T05:50:51Z",
-   "updated": "2026-12-21T05:50:51Z",
-   "items": [
-    {
-     "id": "07f7b7d39474",
-     "src": "gnews_ru",
-     "src_name": "Google News RU",
-     "outlet": "Клуб DNS",
-     "group": "media_ru",
-     "weight": 40,
-     "alert": true,
-     "title": "Энтузиаст запустил GTA 6 на старой майнинговой системе AMD BC-250",
-     "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQakVERUZpQ1h5SDV5UV91blp5ampwVDBZQkVvQXlBeWFvU2FzRHpKeGZMM045aURlb21HZkVNMnktcUVubzdqazlEZlBBZ21aaEVOU0drblhmRGtsY3o2TlVhbHN4TmxKTklEMXI0czlmWTVYcmR0T2xtalhaTlJPSVVoNlBwT29mZGg5aFFfODV1MWx6WFQ5TmExTWQ1VkRnNzJtNmdWNWpyRVdUaC1vVTUza19tWUx0ODFtSNIBwgFBVV95cUxQWkc3bGZ4Ujc3eHNQVWlNX3U5bEZpN3phN3IwQlEwQzZabVpjNTUyQlhKVFNycmgwREptbmE1YlExVk1PNmFjQXBQSm9jUU4xN09BeTFZT2lEbTBLS0NzdEtVc1R1YjRMdFNrZ0dBMEd0ajI3enNIVHBRemdWOTVCY3VTaU9JcXA3TXhYY2lETTlXZGJFdW1Jdk9XbFFha2gxejdtNDh6dVpoZlhnT0NOVnRrVUViUUtjU045cXNYUUs5dw?oc=5",
-     "ts": "2026-12-21T04:40:23Z",
-     "summary": ""
-    }
-   ],
-   "tags": [],
-   "score": 40,
-   "level": "PROBABLE",
-   "alerted": "",
-   "status": "new"
   }
  ],
  "meta": {
   "started": "2026-10-14T06:27:48Z",
-  "last_run": "2026-12-28T05:40:59Z",
+  "last_run": "2026-12-28T05:51:09Z",
   "last_log": [
-   "rockstar_site: 0/2",
+   "⚠️ rockstar_site: HTTP Error 429: Too Many Requests",
    "gnews_en: 98/100",
-   "gnews_ru: 61/85",
+   "gnews_ru: 60/84",
    "gamesbeat: 0/10",
    "vgc: 0/10",
    "insider_gaming: 1/10",
