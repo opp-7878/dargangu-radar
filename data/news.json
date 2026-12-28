@@ -1,6 +1,71 @@
 {
  "stories": [
   {
+   "id": "84376869503a",
+   "title": "All Airfield Locations in GTA 6",
+   "first_seen": "2026-12-28T09:01:23Z",
+   "updated": "2026-12-28T14:10:54Z",
+   "items": [
+    {
+     "id": "84376869503a",
+     "src": "gnews_en",
+     "src_name": "Google News EN",
+     "outlet": "GameRant",
+     "group": "media",
+     "weight": 50,
+     "alert": true,
+     "title": "All Airfield Locations in GTA 6",
+     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE84cEUtMEstTHNuTS0tN1F5N1Nxb0VtN3pzMGRobm5PMEQwQkpvNW5iOHFjN29kT0NrdVQtZDZXejcwS2thVnhXU1h1N01vOTFGOHkyVUx2ZTRlLU1hUUpXYmRlYnJlWTB5MkE?oc=5",
+     "ts": "2026-12-27T19:52:41Z",
+     "summary": ""
+    },
+    {
+     "id": "180aa7020dfe",
+     "src": "gnews_en",
+     "src_name": "Google News EN",
+     "outlet": "Yahoo Tech",
+     "group": "media",
+     "weight": 50,
+     "alert": true,
+     "title": "All Airfield Locations in GTA 6",
+     "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPQTNqQ1BXTnVmY1dXN0w4TFowRGdqWjR1aDVIWUVkVGZkdmpBblFnMEJmMERZUTNlRjBRLXFSRXRGdFNtQl9CVGdHZ2ZES1drZkE5QjllbExsd1FJSmh0TFpRUzRwMnZCNnBSangtYThJbjM2OFlLYVBBLU42VllES0owaXM?oc=5",
+     "ts": "2026-12-27T19:52:41Z",
+     "summary": ""
+    }
+   ],
+   "tags": [],
+   "score": 58,
+   "level": "PROBABLE",
+   "alerted": "late",
+   "status": "new"
+  },
+  {
+   "id": "5929ed95cd8e",
+   "title": "Как GTA 6 привела орчан в СИЗО? Поиграть в недавно вышедшую игру и провести время в компании знакомых — такими... 2026",
+   "first_seen": "2026-12-28T14:10:54Z",
+   "updated": "2026-12-28T14:10:54Z",
+   "items": [
+    {
+     "id": "5929ed95cd8e",
+     "src": "gnews_ru",
+     "src_name": "Google News RU",
+     "outlet": "ВКонтакте",
+     "group": "media_ru",
+     "weight": 40,
+     "alert": true,
+     "title": "Как GTA 6 привела орчан в СИЗО? Поиграть в недавно вышедшую игру и провести время в компании знакомых — такими... 2026",
+     "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1ieTctR1p2YUNQNGpxRE4xeVNJVXB4X3VBdFZnQ0hmTHpBR3c5SHJHVjdmZXdmY0JHeTNlMW0yMXFSNldzSU4xVw?oc=5",
+     "ts": "2026-12-28T05:05:01Z",
+     "summary": ""
+    }
+   ],
+   "tags": [],
+   "score": 40,
+   "level": "PROBABLE",
+   "alerted": "",
+   "status": "new"
+  },
+  {
    "id": "123d65a93c09",
    "title": "В GTA 6 нашли возможные остатки механики аренды жилья",
    "first_seen": "2026-12-28T13:50:52Z",
@@ -2494,32 +2559,6 @@
    "score": 58,
    "level": "PROBABLE",
    "alerted": "late",
-   "status": "new"
-  },
-  {
-   "id": "84376869503a",
-   "title": "All Airfield Locations in GTA 6",
-   "first_seen": "2026-12-28T09:01:23Z",
-   "updated": "2026-12-28T09:01:23Z",
-   "items": [
-    {
-     "id": "84376869503a",
-     "src": "gnews_en",
-     "src_name": "Google News EN",
-     "outlet": "GameRant",
-     "group": "media",
-     "weight": 50,
-     "alert": true,
-     "title": "All Airfield Locations in GTA 6",
-     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE84cEUtMEstTHNuTS0tN1F5N1Nxb0VtN3pzMGRobm5PMEQwQkpvNW5iOHFjN29kT0NrdVQtZDZXejcwS2thVnhXU1h1N01vOTFGOHkyVUx2ZTRlLU1hUUpXYmRlYnJlWTB5MkE?oc=5",
-     "ts": "2026-12-27T19:52:41Z",
-     "summary": ""
-    }
-   ],
-   "tags": [],
-   "score": 50,
-   "level": "PROBABLE",
-   "alerted": "",
    "status": "new"
   },
   {
@@ -55287,11 +55326,11 @@
  ],
  "meta": {
   "started": "2026-10-14T06:27:48Z",
-  "last_run": "2026-12-28T14:01:22Z",
+  "last_run": "2026-12-28T14:10:54Z",
   "last_log": [
    "rockstar_site: 0/4",
-   "⚠️ gnews_en: HTTP Error 429: Too Many Requests",
-   "⚠️ gnews_ru: HTTP Error 429: Too Many Requests",
+   "gnews_en: 98/100",
+   "gnews_ru: 68/100",
    "gamesbeat: 0/10",
    "vgc: 0/10",
    "insider_gaming: 2/10",
