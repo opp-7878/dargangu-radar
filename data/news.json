@@ -1,6 +1,58 @@
 {
  "stories": [
   {
+   "id": "8765441e0ff4",
+   "title": "Продажи GTA 6 превысили 65 миллионов копий",
+   "first_seen": "2026-12-29T22:01:21Z",
+   "updated": "2026-12-29T22:01:21Z",
+   "items": [
+    {
+     "id": "8765441e0ff4",
+     "src": "gnews_ru",
+     "src_name": "Google News RU",
+     "outlet": "EGW.News",
+     "group": "media_ru",
+     "weight": 40,
+     "alert": true,
+     "title": "Продажи GTA 6 превысили 65 миллионов копий",
+     "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPYkpmNWM0LWNJS0hjM3FaWkFxbi00WnVMZ0czeUNKNTNMdlBBV2dWWnV0WGdYRU1mZ2lDNEhOcmY5SXBhcmJzd1cwU1lWQzVDd29IazhiZHFPeDE0OXd0WkxTR3RqdWpWOVU0aC1wczRQRVlpMjAzcGd5NUppUlBNVGpZUEl2TFBSMUROWUFzc0Y?oc=5",
+     "ts": "2026-12-29T19:04:29Z",
+     "summary": ""
+    }
+   ],
+   "tags": [],
+   "score": 40,
+   "level": "PROBABLE",
+   "alerted": "",
+   "status": "new"
+  },
+  {
+   "id": "5bac3cbe663d",
+   "title": "GTA 6: How to Find the Scarface Easter Egg and Little Friend SMG",
+   "first_seen": "2026-12-29T22:01:21Z",
+   "updated": "2026-12-29T22:01:21Z",
+   "items": [
+    {
+     "id": "5bac3cbe663d",
+     "src": "gnews_en",
+     "src_name": "Google News EN",
+     "outlet": "KeenGamer",
+     "group": "media",
+     "weight": 50,
+     "alert": true,
+     "title": "GTA 6: How to Find the Scarface Easter Egg and Little Friend SMG",
+     "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOblZLUktVLV9VU2NBRENYREhHN1pKSVMtYmlhNHVkTEhqR0xlckx6aU5XS2JuUzhFRi12aU1zOG1EMGk0ZTdHUFZXVW9mS05ueXJUMGtuTUw3SEpldy0yN09aeFJPa3pGTnhwU21xelRlVmx5a2JNOFdUMmxCd1Bha1pHZmwyY0hlZTRtMENKaw?oc=5",
+     "ts": "2026-12-29T21:12:22Z",
+     "summary": ""
+    }
+   ],
+   "tags": [],
+   "score": 50,
+   "level": "PROBABLE",
+   "alerted": "",
+   "status": "new"
+  },
+  {
    "id": "8da52488ef03",
    "title": "GTA VI Had a Ridiculous Christmas And Here’s How Many Copies It Sold",
    "first_seen": "2026-12-29T17:40:55Z",
@@ -51736,11 +51788,11 @@
  ],
  "meta": {
   "started": "2026-10-14T06:27:48Z",
-  "last_run": "2026-12-29T21:50:57Z",
+  "last_run": "2026-12-29T22:01:21Z",
   "last_log": [
    "rockstar_site: 0/3",
    "gnews_en: 98/100",
-   "gnews_ru: 96/100",
+   "gnews_ru: 97/100",
    "gamesbeat: 0/10",
    "vgc: 0/10",
    "insider_gaming: 2/10",
