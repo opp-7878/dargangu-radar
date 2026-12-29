@@ -1,6 +1,84 @@
 {
  "stories": [
   {
+   "id": "1adcec04fb77",
+   "title": "Актриса GTA 6 рассказала о строгих NDA Rockstar",
+   "first_seen": "2026-12-29T20:10:55Z",
+   "updated": "2026-12-29T20:10:55Z",
+   "items": [
+    {
+     "id": "1adcec04fb77",
+     "src": "gnews_ru",
+     "src_name": "Google News RU",
+     "outlet": "SIMHOST",
+     "group": "media_ru",
+     "weight": 40,
+     "alert": true,
+     "title": "Актриса GTA 6 рассказала о строгих NDA Rockstar",
+     "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNXzRHZlNOWGpPLXVHbkJDQVpNRkRscnZfX1YtUXNWNUJkYW10TnJMczd3Q3lBMnM4aC1UbzFUb3ZseHBrX1lfLUV2Q080azNPMjZUWEktTDNHVF9sTkR0UzlyNTgtNFBBeFJpanR2OTBwd2ZmbjlkSEVKbHBLcU5rU0xSUEN1TjBWWHJB?oc=5",
+     "ts": "2026-12-29T16:45:09Z",
+     "summary": ""
+    }
+   ],
+   "tags": [],
+   "score": 40,
+   "level": "PROBABLE",
+   "alerted": "",
+   "status": "new"
+  },
+  {
+   "id": "11b920c00e0f",
+   "title": "5 GTA 6 Features Rockstar Still Needs to Fix After the Game’s Latest Update",
+   "first_seen": "2026-12-29T20:10:55Z",
+   "updated": "2026-12-29T20:10:55Z",
+   "items": [
+    {
+     "id": "11b920c00e0f",
+     "src": "gnews_en",
+     "src_name": "Google News EN",
+     "outlet": "ComicBook.com",
+     "group": "media",
+     "weight": 50,
+     "alert": true,
+     "title": "5 GTA 6 Features Rockstar Still Needs to Fix After the Game’s Latest Update",
+     "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFAxM3VIWWNNcEw1UnN2Yk5OWUtxOTV2dGtqbmRZLVFtUEJzd0k0VVhTVG9xRmlwaDlTYUN5SFhCQUtPWmg2cnRLdEVNTldBNEZ4Q3pzNFJUb1hESE80YkRhTk81TlFveW5ZQ2ZhZ0kzdkM4UURTci12V1VB?oc=5",
+     "ts": "2026-12-29T20:00:00Z",
+     "summary": ""
+    }
+   ],
+   "tags": [],
+   "score": 50,
+   "level": "PROBABLE",
+   "alerted": "",
+   "status": "new"
+  },
+  {
+   "id": "c2a5ffc2937c",
+   "title": "GTA 6 Chapter 4 hotel shortcut could save you endless amounts of time",
+   "first_seen": "2026-12-29T20:10:55Z",
+   "updated": "2026-12-29T20:10:55Z",
+   "items": [
+    {
+     "id": "c2a5ffc2937c",
+     "src": "gnews_en",
+     "src_name": "Google News EN",
+     "outlet": "GAMINGbible",
+     "group": "media",
+     "weight": 50,
+     "alert": true,
+     "title": "GTA 6 Chapter 4 hotel shortcut could save you endless amounts of time",
+     "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPbV9VS0dYNmlya1UwYUluUmtOWHRjdXdpZG4zNFdLcUNVNkJnOFhVMDFHcjFGMW83N1BMMTJWNzUyUXNqZHBXMVRYbld5TEQyejlWdm9pcFZrZGpNS281Rms2WFZTclFYM2ZsajVEc21WNWxjZjZ1dThuc3VGZnBzNHlWbHJGUQ?oc=5",
+     "ts": "2026-12-29T20:00:03Z",
+     "summary": ""
+    }
+   ],
+   "tags": [],
+   "score": 50,
+   "level": "PROBABLE",
+   "alerted": "",
+   "status": "new"
+  },
+  {
    "id": "b4026b14ba08",
    "title": "GTA VI Hype vs. Real Cash Flow: Own Take-Two Interactive or Hide in Visa’s Tollbooth?",
    "first_seen": "2026-12-29T13:50:55Z",
@@ -51840,11 +51918,11 @@
  ],
  "meta": {
   "started": "2026-10-14T06:27:48Z",
-  "last_run": "2026-12-29T20:01:33Z",
+  "last_run": "2026-12-29T20:10:55Z",
   "last_log": [
-   "⚠️ rockstar_site: HTTP Error 429: Too Many Requests",
+   "rockstar_site: 0/3",
    "gnews_en: 98/100",
-   "gnews_ru: 95/100",
+   "gnews_ru: 96/100",
    "gamesbeat: 0/10",
    "vgc: 0/10",
    "insider_gaming: 2/10",
