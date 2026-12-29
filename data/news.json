@@ -1,6 +1,82 @@
 {
  "stories": [
   {
+   "id": "e16786dbeab2",
+   "title": "Manni L. Perez brings Lucia from ‘GTA VI’ to life in Travis Scott’s video for “BTSD”",
+   "first_seen": "2026-12-29T11:11:00Z",
+   "updated": "2026-12-29T13:01:23Z",
+   "items": [
+    {
+     "id": "e16786dbeab2",
+     "src": "gnews_en",
+     "src_name": "Google News EN",
+     "outlet": "Big Country News |",
+     "group": "media",
+     "weight": 50,
+     "alert": true,
+     "title": "Manni L. Perez brings Lucia from ‘GTA VI’ to life in Travis Scott’s video for “BTSD”",
+     "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQRm54ZmRSb0EtSlBsa2g3Vkd6eGtsRFJvRkZGTUJYd3ViSEM5REh3OHJiLUZwRm5sWUNPTjdwN1BhZWxHTFhtUXd3dng4UFR0d2tzQk9IaVVxU0pnVWhBclVNLWdWc1d3RmRLUDNEZUFDd0dpUUt0MnY3OWlRbkhZa3ZmcHdDVkVXMDVDdlptbkZtQzI1ZGluWG5yNWVRVXE4QTBHN3ZZNkhsOGs1MFktOW9BSi1XRVU4WHhTQw?oc=5",
+     "ts": "2026-12-29T11:08:29Z",
+     "summary": ""
+    },
+    {
+     "id": "c92c20e8b568",
+     "src": "gnews_en",
+     "src_name": "Google News EN",
+     "outlet": "Dailyfly News",
+     "group": "media",
+     "weight": 50,
+     "alert": true,
+     "title": "Manni L. Perez brings Lucia from ‘GTA VI’ to life in Travis Scott’s video for “BTSD”",
+     "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQbmZ3dXFrQko1MU00NTV3UlE0WmJnM2lES1FmdnBPaXcwcE1qR18zN1pGNHJNY2xEN1BFak4zVURXeFdYUnZkX3dNWXBEa3pRYTNpMUJJcFpPWUQ3WngzbEVQczZBT0VxbWxZdDczNlYwNVJvdlhmemx2MlFQTzBqTHBjXzJDUXcxejN5QWhOaUlIVTJ0VE5nNnp6b3BrUUo5Skh2Y21QNnI2REFqaGVuX2NUYjVmZw?oc=5",
+     "ts": "2026-12-29T11:09:21Z",
+     "summary": ""
+    }
+   ],
+   "tags": [],
+   "score": 58,
+   "level": "PROBABLE",
+   "alerted": "yellow",
+   "status": "new",
+   "ai": {
+    "title_ru": "Лусия из GTA 6 в клипе Трэвиса Скотта — что это значит",
+    "summary": "По данным Big Country News и Dailyfly News, актриса Манни Л. Перес сыграла Лусию из GTA 6 в новом клипе Трэвиса Скотта на трек “BTSD”. Официально Rockstar это не подтверждала — ждём комментариев.",
+    "idea": "Разбираем, зачем Rockstar пустила Лусию в клип: тизер атмосферы Вайс-Сити или промо музыки. Зрителю интересно, ждать ли намёков на геймплей и дату.",
+    "hook": "Лусия из GTA 6 — в клипе Трэвиса Скотта. Что это нам даёт прямо сейчас?",
+    "stars": 4,
+    "scale": 5,
+    "model": "GigaChat-3-Ultra",
+    "at": "2026-12-29T13:01:28Z"
+   },
+   "msg_id": 4174
+  },
+  {
+   "id": "d7d6790b0b80",
+   "title": "GTA 6 Has Already Fallen Behind GTA 5 in a Big Way",
+   "first_seen": "2026-12-29T13:01:23Z",
+   "updated": "2026-12-29T13:01:23Z",
+   "items": [
+    {
+     "id": "d7d6790b0b80",
+     "src": "gnews_en",
+     "src_name": "Google News EN",
+     "outlet": "OpenCritic",
+     "group": "media",
+     "weight": 50,
+     "alert": true,
+     "title": "GTA 6 Has Already Fallen Behind GTA 5 in a Big Way",
+     "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQaGFoU3RmSWNZNXRBR2ZTU25tSF9YMlpJYWhDYkxxSDVtUVVLRTBXSVB6WlRkWHRyNzF6QThsbVI0TDNIN1F2a01BTUJ1NDJCLUljR1p5OFdINVRCTUMxa2gyMV9INnV6UEpXemh2Q2ViWVpyMkg0NjJXMm02MHAxQVpaS0dyVVBRa1o0cw?oc=5",
+     "ts": "2026-12-29T12:53:33Z",
+     "summary": ""
+    }
+   ],
+   "tags": [],
+   "score": 50,
+   "level": "PROBABLE",
+   "alerted": "",
+   "status": "new"
+  },
+  {
    "id": "22886b3795f0",
    "title": "Actor Sues Rockstar Games, Alleges Dev Used His Likeness for GTA 6 Character Boobie",
    "first_seen": "2026-12-29T00:11:14Z",
@@ -1691,32 +1767,6 @@
      "title": "Leonida Test Lab 4.0 compared 15 versions of the GTA VI port at 1440p with DLSS. Quality",
      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOWjdNSG4yWHdueEJ1WEhTV3ktMWFSa3F5NlowazdSTFh5Y3g2dmpqb3BEWkNNVTNCZVNsV2hfTnY2UnNSZng2dkdlREVHNjZCRDJORnZQUGNoWnQxQW5FSVRNQXI1SkVCelg1TnZfamtKbk8tQzdlZEZ3ejNVazlSRV93dnBPZDBrOFI5VWYzcUtXQXJhb2l5bWtvM0RrZEd0bFdrOHlTLWhKX3JQM3Y4RXhrbi1FMkdTZjZBMnFjbGlpUQ?oc=5",
      "ts": "2026-12-29T10:53:52Z",
-     "summary": ""
-    }
-   ],
-   "tags": [],
-   "score": 50,
-   "level": "PROBABLE",
-   "alerted": "",
-   "status": "new"
-  },
-  {
-   "id": "e16786dbeab2",
-   "title": "Manni L. Perez brings Lucia from ‘GTA VI’ to life in Travis Scott’s video for “BTSD”",
-   "first_seen": "2026-12-29T11:11:00Z",
-   "updated": "2026-12-29T11:11:00Z",
-   "items": [
-    {
-     "id": "e16786dbeab2",
-     "src": "gnews_en",
-     "src_name": "Google News EN",
-     "outlet": "Big Country News |",
-     "group": "media",
-     "weight": 50,
-     "alert": true,
-     "title": "Manni L. Perez brings Lucia from ‘GTA VI’ to life in Travis Scott’s video for “BTSD”",
-     "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQRm54ZmRSb0EtSlBsa2g3Vkd6eGtsRFJvRkZGTUJYd3ViSEM5REh3OHJiLUZwRm5sWUNPTjdwN1BhZWxHTFhtUXd3dng4UFR0d2tzQk9IaVVxU0pnVWhBclVNLWdWc1d3RmRLUDNEZUFDd0dpUUt0MnY3OWlRbkhZa3ZmcHdDVkVXMDVDdlptbkZtQzI1ZGluWG5yNWVRVXE4QTBHN3ZZNkhsOGs1MFktOW9BSi1XRVU4WHhTQw?oc=5",
-     "ts": "2026-12-29T11:08:29Z",
      "summary": ""
     }
    ],
@@ -51593,67 +51643,15 @@
    "level": "PROBABLE",
    "alerted": "",
    "status": "new"
-  },
-  {
-   "id": "99c4ba38067a",
-   "title": "13,000 hours in GTA 5: GTA expert explains what it does better than GTA 6",
-   "first_seen": "2026-12-22T13:01:24Z",
-   "updated": "2026-12-22T13:01:24Z",
-   "items": [
-    {
-     "id": "99c4ba38067a",
-     "src": "gnews_en",
-     "src_name": "Google News EN",
-     "outlet": "Notebookcheck",
-     "group": "media",
-     "weight": 50,
-     "alert": true,
-     "title": "13,000 hours in GTA 5: GTA expert explains what it does better than GTA 6",
-     "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPR0hJRktGYWVrUHZ0eDlWRWpKaWhpYlNWOFk4WEk3QW4xM243cGpWb19wcXg4MmhxMlJ5Vk92UVB1N0d4Y3VWTDFUcUNXTkVDLWxHTkxNdTlfUG03MTdfV1ZXZk15SWVKVnV5dkRDOW1rdVZxWFIxcHh0ZWlmcFFNNUhPQjZoTlI3TzBpUy0yTnhkMW5fbzFIWWM1VTI2SHJWb1ZkWXctUHNqWW5OTnYzUDQ4WVJ3MnVM?oc=5",
-     "ts": "2026-12-22T12:50:00Z",
-     "summary": ""
-    }
-   ],
-   "tags": [],
-   "score": 50,
-   "level": "PROBABLE",
-   "alerted": "",
-   "status": "new"
-  },
-  {
-   "id": "a31ec742d177",
-   "title": "GTA 6 Unplayable For Millions Following Major Outage",
-   "first_seen": "2026-12-22T13:01:24Z",
-   "updated": "2026-12-22T13:01:24Z",
-   "items": [
-    {
-     "id": "a31ec742d177",
-     "src": "gnews_en",
-     "src_name": "Google News EN",
-     "outlet": "ScreenRant",
-     "group": "media",
-     "weight": 50,
-     "alert": true,
-     "title": "GTA 6 Unplayable For Millions Following Major Outage",
-     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5CVTkxNWtVRTNDN1JsUmZsSkd5UzM4YmhSUjZnR3lJZW5mM3BBc0EwdnA5bXVyQ2dKc3VUZ0lIMk5QbWtHV2NQV01JXzBBeDZ6b1BsancyWEI2aWh0ZmJJbkk3MlM3ZlhwVFE?oc=5",
-     "ts": "2026-12-22T12:56:35Z",
-     "summary": ""
-    }
-   ],
-   "tags": [],
-   "score": 50,
-   "level": "PROBABLE",
-   "alerted": "",
-   "status": "new"
   }
  ],
  "meta": {
   "started": "2026-10-14T06:27:48Z",
-  "last_run": "2026-12-29T12:50:57Z",
+  "last_run": "2026-12-29T13:01:28Z",
   "last_log": [
    "rockstar_site: 0/2",
-   "gnews_en: 99/100",
-   "gnews_ru: 88/100",
+   "gnews_en: 100/100",
+   "⚠️ gnews_ru: HTTP Error 429: Too Many Requests",
    "gamesbeat: 0/10",
    "vgc: 0/10",
    "insider_gaming: 3/10",
