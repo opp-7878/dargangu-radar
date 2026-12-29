@@ -51875,93 +51875,15 @@
    "level": "PROBABLE",
    "alerted": "",
    "status": "new"
-  },
-  {
-   "id": "2e059c13d3f6",
-   "title": "Инженер связи выявил сходства и упрощения в вышках Вайс-Сити из GTA 6",
-   "first_seen": "2026-12-22T20:31:14Z",
-   "updated": "2026-12-22T20:31:14Z",
-   "items": [
-    {
-     "id": "2e059c13d3f6",
-     "src": "gnews_ru",
-     "src_name": "Google News RU",
-     "outlet": "Techora.ru",
-     "group": "media_ru",
-     "weight": 40,
-     "alert": true,
-     "title": "Инженер связи выявил сходства и упрощения в вышках Вайс-Сити из GTA 6",
-     "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQaHEwaDRsSTBiWXFHbHp1QXVIaE9TV1gtQkpiOWw4VHcwMi1EQTVWZjBSbHVmVnAtdzhmMUtjcnBpUG5LTUtNUEtTR2otZ3BGVHZNczFzRnRkX0NnNEZUNk5EbG1RcndtVk9MZlBiVFU5ZTlseG5yWklyMUJtcjBTNGdRd0hNdw?oc=5",
-     "ts": "2026-12-22T19:45:47Z",
-     "summary": ""
-    }
-   ],
-   "tags": [],
-   "score": 40,
-   "level": "PROBABLE",
-   "alerted": "",
-   "status": "new"
-  },
-  {
-   "id": "80c200c96e71",
-   "title": "Фанатская нейросетевая озвучка GTA 6 на русском вышла в версии 2.0 — переозвучили 700 тысяч реплик и все кат-сцены",
-   "first_seen": "2026-12-22T20:31:14Z",
-   "updated": "2026-12-22T20:31:14Z",
-   "items": [
-    {
-     "id": "80c200c96e71",
-     "src": "gnews_ru",
-     "src_name": "Google News RU",
-     "outlet": "VGTimes",
-     "group": "media_ru",
-     "weight": 40,
-     "alert": true,
-     "title": "Фанатская нейросетевая озвучка GTA 6 на русском вышла в версии 2.0 — переозвучили 700 тысяч реплик и все кат-сцены",
-     "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQeUhnSTdsMFZxaGE4SU1jVkRjVzg0Y1hCbzdwN0ZxZzlWT3ZzOWR4bVhsVy1aWVJCMWtGQVM3SGV5YXg0eW5SSWYwaGhMN0RxbnNwZFlmWUNqRVlPcEo5ektoTnJJRmhKZ3Q1RktKSDlnbHFJd3dFcFdtNFlFeW4tYVV0MVRhcFhBSDI2NFlpbUxYV1BYYWI0c09vcVJpQkFQTnc1d0NDSS1aX3Q3bDVjY2VOZzR1ejFtVmo0QVNIVTJBYllZSnJCT053a2d6TGlVT2RJ?oc=5",
-     "ts": "2026-12-22T20:21:10Z",
-     "summary": ""
-    }
-   ],
-   "tags": [],
-   "score": 40,
-   "level": "PROBABLE",
-   "alerted": "",
-   "status": "new"
-  },
-  {
-   "id": "ca2c5c4b9f40",
-   "title": "Моддер добавил сына Jason и Lucia в GTA 6 как третьего персонажа",
-   "first_seen": "2026-12-22T20:31:14Z",
-   "updated": "2026-12-22T20:31:14Z",
-   "items": [
-    {
-     "id": "ca2c5c4b9f40",
-     "src": "gnews_ru",
-     "src_name": "Google News RU",
-     "outlet": "GameGPU",
-     "group": "media_ru",
-     "weight": 40,
-     "alert": true,
-     "title": "Моддер добавил сына Jason и Lucia в GTA 6 как третьего персонажа",
-     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQZ1R3QlVCYmQ3R0x3VkZYZk5EYzB4OFhYTld0QUpBMkVWeHYtekduU3VLSGpKb3ZuTzdmUXp0Q3kwV1NhLS1GdHpTODl6RE5fSnMxYWlFYzNSb3Z2V2l6bGNzVnhGbGh2dnJSeWp3LWhVbkNtZmlBOWRyZWlnN0VYQ0o4eVg5N2RiVXZpaDhFNFFwRFVaanM0U2Rn?oc=5",
-     "ts": "2026-12-22T20:25:29Z",
-     "summary": ""
-    }
-   ],
-   "tags": [],
-   "score": 40,
-   "level": "PROBABLE",
-   "alerted": "",
-   "status": "new"
   }
  ],
  "meta": {
   "started": "2026-10-14T06:27:48Z",
-  "last_run": "2026-12-29T20:21:05Z",
+  "last_run": "2026-12-29T20:31:14Z",
   "last_log": [
-   "rockstar_site: 0/3",
+   "rockstar_site: 0/2",
    "gnews_en: 98/100",
-   "gnews_ru: 96/100",
+   "⚠️ gnews_ru: HTTP Error 429: Too Many Requests",
    "gamesbeat: 0/10",
    "vgc: 0/10",
    "insider_gaming: 2/10",
