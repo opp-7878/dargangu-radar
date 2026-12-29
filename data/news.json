@@ -1,6 +1,45 @@
 {
  "stories": [
   {
+   "id": "4a2c170b7ac6",
+   "title": "GTAmari Mod Brings Katamari-Style Chaos to Leaked GTA VI Windows Build",
+   "first_seen": "2026-12-29T08:51:12Z",
+   "updated": "2026-12-29T08:51:12Z",
+   "items": [
+    {
+     "id": "4a2c170b7ac6",
+     "src": "gnews_en",
+     "src_name": "Google News EN",
+     "outlet": "Windows Forum",
+     "group": "media",
+     "weight": 50,
+     "alert": true,
+     "title": "GTAmari Mod Brings Katamari-Style Chaos to Leaked GTA VI Windows Build",
+     "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxON21BdTdxRHRfTWtfMUxwMEZWOWlaeDVQczQ3MEo2T0w0c2pDRzZCYUdsamZjUUNZcXZRM054d0VnazZkdEZUdnVzT002SlFJdVBiMklLclhNTE9xQnlwVkJlaEdVZG1BX081Vmw3UXZPdkN1Q1B6WnotbjFiaEJ0anRkLTR4SVlzNUZFNEhtOXgwcENfLWJvV1dWamxpXzBucXdOa2ZPbWZleTlu?oc=5",
+     "ts": "2026-12-29T08:37:37Z",
+     "summary": ""
+    }
+   ],
+   "tags": [
+    "слив"
+   ],
+   "score": 65,
+   "level": "SPECULATION",
+   "alerted": "yellow",
+   "status": "new",
+   "ai": {
+    "title_ru": "Слив GTA 6 на ПК: мод Katamari устроил хаос в билде",
+    "summary": "По данным Windows Forum, в слитой сборке GTA 6 для Windows появился мод GTAmari, который добавляет хаос в стиле Katamari. Мод превращает предметы и машины в ком, катящийся по карте.",
+    "idea": "Покажем нарезку безумного мода в слитой ПК-сборке GTA 6: машины и мусор слипаются в ком. Это смешно, визуально цепляет и объясняет, что это неоф. билд.",
+    "hook": "Слитый билд GTA 6 на ПК — и кто-то включил Katamari. Смотри, что творится.",
+    "stars": 4,
+    "scale": 5,
+    "model": "GigaChat-3-Ultra",
+    "at": "2026-12-29T08:51:16Z"
+   },
+   "msg_id": 4164
+  },
+  {
    "id": "c9d939ce7476",
    "title": "Актёр из GTA 6 настойчиво просил Rockstar снять фильм",
    "first_seen": "2026-12-29T08:31:09Z",
@@ -52044,11 +52083,11 @@
  ],
  "meta": {
   "started": "2026-10-14T06:27:48Z",
-  "last_run": "2026-12-29T08:41:32Z",
+  "last_run": "2026-12-29T08:51:16Z",
   "last_log": [
-   "⚠️ rockstar_site: HTTP Error 503: Service Unavailable",
-   "⚠️ gnews_en: HTTP Error 503: Service Unavailable",
-   "⚠️ gnews_ru: HTTP Error 503: Service Unavailable",
+   "rockstar_site: 0/2",
+   "gnews_en: 96/100",
+   "gnews_ru: 84/100",
    "gamesbeat: 0/10",
    "vgc: 0/10",
    "insider_gaming: 2/10",
