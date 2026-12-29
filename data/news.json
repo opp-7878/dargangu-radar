@@ -1,6 +1,69 @@
 {
  "stories": [
   {
+   "id": "7741fd84670e",
+   "title": "Rockstar Games Sued By Actor Who Claims His Likeness Was Used in 'GTA 6'",
+   "first_seen": "2026-12-28T22:40:53Z",
+   "updated": "2026-12-29T01:50:57Z",
+   "items": [
+    {
+     "id": "7741fd84670e",
+     "src": "gnews_en",
+     "src_name": "Google News EN",
+     "outlet": "TMZ",
+     "group": "media",
+     "weight": 50,
+     "alert": true,
+     "title": "Rockstar Games Sued By Actor Who Claims His Likeness Was Used in 'GTA 6'",
+     "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9fV2ViYVN6NnpvdXJlSTFDVzJSb0lGVDBib1RIa1RQZHgwZkZ6VlREcmlSTmRUa1FmQURES3ZtVTNROWV4NmcwY3BpLVZfbzlHRUhtYUNwdFo5M3RiQmU4ajJOWkVhVHpZeHhjV2lZR0h0RUNBOWx6d3RFekE?oc=5",
+     "ts": "2026-12-28T22:18:53Z",
+     "summary": ""
+    },
+    {
+     "id": "815926df3ec8",
+     "src": "gnews_en",
+     "src_name": "Google News EN",
+     "outlet": "ComicBook.com",
+     "group": "media",
+     "weight": 50,
+     "alert": true,
+     "title": "Rockstar Games Sued By Actor Over Use of His Alleged Likeness in GTA 6",
+     "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNaFhkTkFicUE2VnZFeXpCYU1KTEJ1QnVwNkc5LXlmTkMwcXBxSXJnSnlvNkhhVktyZ2h2U3ZLNU9nNG5sbFZVUE9FMEFIdXJsQ3IyREJCY2lVbnRlRWpyOE5NaU9PSFIxRmdRb3dtYWRiOWFseC1MN2I3UTE0VUlhUXpRVzJHRUYxOUx4ekNKalg0T1NHMk9RN1NoT3ZqUzY3a01RRW1idWs?oc=5",
+     "ts": "2026-12-29T00:48:36Z",
+     "summary": ""
+    },
+    {
+     "id": "bbb428aeb721",
+     "src": "gnews_en",
+     "src_name": "Google News EN",
+     "outlet": "Parade Magazine",
+     "group": "media",
+     "weight": 50,
+     "alert": true,
+     "title": "Rockstar Games Sued by ‘GTA 6’ Actor Who Swears a Character Is Wearing His Face",
+     "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE44X1M5V0YwbXNOZ0cyNlFTdXJrYTlRN3NqZllPaFI1VXEzUnE2aEg3STBhbEp1R1FiUF9uX2VVTElCcFhJQlFEMGltdktHSmpLckRDZzllRnRvQldyamFMdEVINU5yNzdKQ2V4TERZbFhwY3RmVnd1clJsczFEeXM?oc=5",
+     "ts": "2026-12-29T01:45:00Z",
+     "summary": ""
+    }
+   ],
+   "tags": [],
+   "score": 66,
+   "level": "PROBABLE",
+   "alerted": "yellow",
+   "status": "new",
+   "ai": {
+    "title_ru": "Актер судится с Rockstar из-за сходства в GTA 6",
+    "summary": "Актер подал в суд на Rockstar Games, утверждая, что в GTA 6 использовали его внешность без согласия. Об этом сообщают TMZ и ComicBook.com; студия пока не комментировала иск.",
+    "idea": "Сравним фото актера и персонажа из GTA 6 и спросим зрителей, видят ли они сходство. Коротко разберем, чем это грозит игре и релизу.",
+    "hook": "Актер подал в суд на Rockstar: в GTA 6 якобы скопировали его лицо.",
+    "stars": 4,
+    "scale": 5,
+    "model": "GigaChat-3-Ultra",
+    "at": "2026-12-29T01:11:02Z"
+   },
+   "msg_id": 4158
+  },
+  {
    "id": "aa38ff52037c",
    "title": "Rockstar Games may release story add-ons for GTA 6 a year after its release.",
    "first_seen": "2026-12-28T17:51:03Z",
@@ -246,56 +309,6 @@
    "level": "PROBABLE",
    "alerted": "late",
    "status": "new"
-  },
-  {
-   "id": "7741fd84670e",
-   "title": "Rockstar Games Sued By Actor Who Claims His Likeness Was Used in 'GTA 6'",
-   "first_seen": "2026-12-28T22:40:53Z",
-   "updated": "2026-12-29T01:10:58Z",
-   "items": [
-    {
-     "id": "7741fd84670e",
-     "src": "gnews_en",
-     "src_name": "Google News EN",
-     "outlet": "TMZ",
-     "group": "media",
-     "weight": 50,
-     "alert": true,
-     "title": "Rockstar Games Sued By Actor Who Claims His Likeness Was Used in 'GTA 6'",
-     "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9fV2ViYVN6NnpvdXJlSTFDVzJSb0lGVDBib1RIa1RQZHgwZkZ6VlREcmlSTmRUa1FmQURES3ZtVTNROWV4NmcwY3BpLVZfbzlHRUhtYUNwdFo5M3RiQmU4ajJOWkVhVHpZeHhjV2lZR0h0RUNBOWx6d3RFekE?oc=5",
-     "ts": "2026-12-28T22:18:53Z",
-     "summary": ""
-    },
-    {
-     "id": "815926df3ec8",
-     "src": "gnews_en",
-     "src_name": "Google News EN",
-     "outlet": "ComicBook.com",
-     "group": "media",
-     "weight": 50,
-     "alert": true,
-     "title": "Rockstar Games Sued By Actor Over Use of His Alleged Likeness in GTA 6",
-     "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNaFhkTkFicUE2VnZFeXpCYU1KTEJ1QnVwNkc5LXlmTkMwcXBxSXJnSnlvNkhhVktyZ2h2U3ZLNU9nNG5sbFZVUE9FMEFIdXJsQ3IyREJCY2lVbnRlRWpyOE5NaU9PSFIxRmdRb3dtYWRiOWFseC1MN2I3UTE0VUlhUXpRVzJHRUYxOUx4ekNKalg0T1NHMk9RN1NoT3ZqUzY3a01RRW1idWs?oc=5",
-     "ts": "2026-12-29T00:48:36Z",
-     "summary": ""
-    }
-   ],
-   "tags": [],
-   "score": 58,
-   "level": "PROBABLE",
-   "alerted": "yellow",
-   "status": "new",
-   "ai": {
-    "title_ru": "Актер судится с Rockstar из-за сходства в GTA 6",
-    "summary": "Актер подал в суд на Rockstar Games, утверждая, что в GTA 6 использовали его внешность без согласия. Об этом сообщают TMZ и ComicBook.com; студия пока не комментировала иск.",
-    "idea": "Сравним фото актера и персонажа из GTA 6 и спросим зрителей, видят ли они сходство. Коротко разберем, чем это грозит игре и релизу.",
-    "hook": "Актер подал в суд на Rockstar: в GTA 6 якобы скопировали его лицо.",
-    "stars": 4,
-    "scale": 5,
-    "model": "GigaChat-3-Ultra",
-    "at": "2026-12-29T01:11:02Z"
-   },
-   "msg_id": 4158
   },
   {
    "id": "6c244acd86ac",
@@ -53010,9 +53023,9 @@
  ],
  "meta": {
   "started": "2026-10-14T06:27:48Z",
-  "last_run": "2026-12-29T01:40:58Z",
+  "last_run": "2026-12-29T01:50:57Z",
   "last_log": [
-   "rockstar_site: 0/3",
+   "rockstar_site: 0/4",
    "gnews_en: 97/100",
    "gnews_ru: 77/100",
    "gamesbeat: 0/10",
