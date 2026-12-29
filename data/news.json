@@ -1,6 +1,58 @@
 {
  "stories": [
   {
+   "id": "cb339c3e365a",
+   "title": "GTA 6 next patch: no date from Rockstar, but new setting spotted",
+   "first_seen": "2026-12-29T13:31:12Z",
+   "updated": "2026-12-29T13:31:12Z",
+   "items": [
+    {
+     "id": "cb339c3e365a",
+     "src": "gnews_en",
+     "src_name": "Google News EN",
+     "outlet": "Daily Voice Of Asia",
+     "group": "media",
+     "weight": 50,
+     "alert": true,
+     "title": "GTA 6 next patch: no date from Rockstar, but new setting spotted",
+     "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQM3hLWlRUOFZVQ2NYcUdITnhkTFBhWFhpV0dRTnhRUTZjeHB2bU5QRTRWUHg3LUVfM2FzckZQV3VXb2c4eWdUeTBrZXB3U1JDb09HMEVCX2RUaXFSZUN3OFhTVmtEbG54VVI0QVlkTVUtM2RMVFZCZ1pEVVVPeG5sSkJJY1BPSmk5ZURFcDNPRFdRLXR0LU9HRDlhbjZvb0E?oc=5",
+     "ts": "2026-12-29T13:22:16Z",
+     "summary": ""
+    }
+   ],
+   "tags": [],
+   "score": 50,
+   "level": "PROBABLE",
+   "alerted": "",
+   "status": "new"
+  },
+  {
+   "id": "afea91705970",
+   "title": "Best GTA 6 Controller Settings for Aiming on PS5 and Xbox",
+   "first_seen": "2026-12-29T13:31:12Z",
+   "updated": "2026-12-29T13:31:12Z",
+   "items": [
+    {
+     "id": "afea91705970",
+     "src": "gnews_en",
+     "src_name": "Google News EN",
+     "outlet": "adigitalboom.com",
+     "group": "media",
+     "weight": 50,
+     "alert": true,
+     "title": "Best GTA 6 Controller Settings for Aiming on PS5 and Xbox",
+     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1uREpTemdfUHFWRWdyRUpEMnlmcUxrQTNrNUZLVGwxSDVOSXhwV1dCdFFNQnJHZTM3S01DTXdodWw2LXJrM0RvQVFKYkhsemItMkNqaEJaR3VpTU9IUU14bnQwWThydTdEV0E?oc=5",
+     "ts": "2026-12-29T13:26:45Z",
+     "summary": ""
+    }
+   ],
+   "tags": [],
+   "score": 50,
+   "level": "PROBABLE",
+   "alerted": "",
+   "status": "new"
+  },
+  {
    "id": "50b85952cd24",
    "title": "GTA 6 Has Already Landed a Lawsuit Over Alleged Use of Likeness",
    "first_seen": "2026-12-29T13:10:54Z",
@@ -51803,11 +51855,11 @@
  ],
  "meta": {
   "started": "2026-10-14T06:27:48Z",
-  "last_run": "2026-12-29T13:20:58Z",
+  "last_run": "2026-12-29T13:31:12Z",
   "last_log": [
    "rockstar_site: 0/2",
    "gnews_en: 100/100",
-   "gnews_ru: 88/100",
+   "⚠️ gnews_ru: HTTP Error 429: Too Many Requests",
    "gamesbeat: 0/10",
    "vgc: 0/10",
    "insider_gaming: 3/10",
