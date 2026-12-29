@@ -1,6 +1,58 @@
 {
  "stories": [
   {
+   "id": "ee12b9b69fa8",
+   "title": "GTA 6 Mission: Crosstown Traffic",
+   "first_seen": "2026-12-29T03:50:53Z",
+   "updated": "2026-12-29T03:50:53Z",
+   "items": [
+    {
+     "id": "ee12b9b69fa8",
+     "src": "gnews_en",
+     "src_name": "Google News EN",
+     "outlet": "DualShockers",
+     "group": "media",
+     "weight": 50,
+     "alert": true,
+     "title": "GTA 6 Mission: Crosstown Traffic",
+     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE02dEU0RTVUdEY4RV9TdWR6SnNrYTFwdVpLVm8zVm9OdkZxTnBCQUg4RTBMTnBtai1PMWRxM0xUeVdPN0pWN21ad0tJTXQtU2d6MVVoOURKLXJsd0FwcVRVY19lVFhEN1pMTTBWRWxn?oc=5",
+     "ts": "2026-12-29T03:37:49Z",
+     "summary": ""
+    }
+   ],
+   "tags": [],
+   "score": 50,
+   "level": "PROBABLE",
+   "alerted": "",
+   "status": "new"
+  },
+  {
+   "id": "c3e5e761f8fd",
+   "title": "GTA 6 Mission: Credit Check",
+   "first_seen": "2026-12-29T03:50:53Z",
+   "updated": "2026-12-29T03:50:53Z",
+   "items": [
+    {
+     "id": "c3e5e761f8fd",
+     "src": "gnews_en",
+     "src_name": "Google News EN",
+     "outlet": "DualShockers",
+     "group": "media",
+     "weight": 50,
+     "alert": true,
+     "title": "GTA 6 Mission: Credit Check",
+     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5vRE9rVHNwTnR1OEFBNFB4emlFdFQ4a1R1RE9oVEstM3U1ajZCd0NncUJ4Uld5QXNNTFhRS0VudU1uQ012UG5NOXNTSWFPa1pDMzdGaVcyMy1JNjNCVXFvVGtEUl9PQzg?oc=5",
+     "ts": "2026-12-29T03:42:47Z",
+     "summary": ""
+    }
+   ],
+   "tags": [],
+   "score": 50,
+   "level": "PROBABLE",
+   "alerted": "",
+   "status": "new"
+  },
+  {
    "id": "7750d5ad96e1",
    "title": "Forget Crime, I Just Spent Hours Lost In The Swamp Pursuing GTA 6′s Wacky Conspiracy Theories",
    "first_seen": "2026-12-29T03:40:56Z",
@@ -52828,10 +52880,10 @@
  ],
  "meta": {
   "started": "2026-10-14T06:27:48Z",
-  "last_run": "2026-12-29T03:40:56Z",
+  "last_run": "2026-12-29T03:50:53Z",
   "last_log": [
-   "rockstar_site: 0/4",
-   "gnews_en: 95/100",
+   "rockstar_site: 0/3",
+   "gnews_en: 96/100",
    "gnews_ru: 75/100",
    "gamesbeat: 0/10",
    "vgc: 0/10",
