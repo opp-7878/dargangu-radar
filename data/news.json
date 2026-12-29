@@ -1,6 +1,84 @@
 {
  "stories": [
   {
+   "id": "83b966724d6e",
+   "title": "82-летняя жительница Франции получила от Microsoft консоль Xbox с GTA 6 на Рождество",
+   "first_seen": "2026-12-29T19:10:58Z",
+   "updated": "2026-12-29T19:10:58Z",
+   "items": [
+    {
+     "id": "83b966724d6e",
+     "src": "gnews_ru",
+     "src_name": "Google News RU",
+     "outlet": "VGTimes",
+     "group": "media_ru",
+     "weight": 40,
+     "alert": true,
+     "title": "82-летняя жительница Франции получила от Microsoft консоль Xbox с GTA 6 на Рождество",
+     "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPcXFFdjhTOUxKbGdVR01tZkNzNTdSMW9zX1pxRXdqbFl1ZXhncjlxSTNHR0JjdG5GaXpQTUNsaTRUakVxeDNlQzVJWUt6MzNFQ2l0WDNmdVFQR2RnZ2JrdWxINF9lSnN5cTEzTkIzc3ptdkktTjhZaUVFdlo0Yk1XLWQzUnptY3U4X20zOTBjSXhvLUlMaFg1RWtadlcxUnotOW5HLWxYRVZGMmNuSU5td1E3X3cxaVJ5dFZfcTZZbGJlMUZQTGtiQzRR?oc=5",
+     "ts": "2026-12-29T18:45:53Z",
+     "summary": ""
+    }
+   ],
+   "tags": [],
+   "score": 40,
+   "level": "PROBABLE",
+   "alerted": "",
+   "status": "new"
+  },
+  {
+   "id": "46b6cba2eee0",
+   "title": "Icardi More Better 1.0 Build Boosts Grand Theft Auto VI to 200 FPS and Adds Spotify to Car Radio",
+   "first_seen": "2026-12-29T19:10:58Z",
+   "updated": "2026-12-29T19:10:58Z",
+   "items": [
+    {
+     "id": "46b6cba2eee0",
+     "src": "gnews_en",
+     "src_name": "Google News EN",
+     "outlet": "GameGPU",
+     "group": "media",
+     "weight": 50,
+     "alert": true,
+     "title": "Icardi More Better 1.0 Build Boosts Grand Theft Auto VI to 200 FPS and Adds Spotify to Car Radio",
+     "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNeUEwQ0JUYkZ2bXY3dE5jSHdUcjY1TmdSRXRpcjVvV2pwUzR1d2xEVHNJQ010RnA4OWczOWlnS1ExN2hpcVlxME95c1pYRE84YmdaalJ3Y0NRc0JOMmJYdGRCemxteVBHX3AtOUlLTV9NMzdLeHluckNLRFhNOUJGNGZGSVM4emVaU0hNbjhNclIzWlBwUnZvZ290WXJadzlFTW4wd1ZidlBUaFFjaFc1U1VSV0RtZU5XZ1RkcFY1VWZ3NDkyN3RUVnZmNDRDQnFCd0cwOWhuejJjUFk?oc=5",
+     "ts": "2026-12-29T18:50:58Z",
+     "summary": ""
+    }
+   ],
+   "tags": [],
+   "score": 50,
+   "level": "PROBABLE",
+   "alerted": "",
+   "status": "new"
+  },
+  {
+   "id": "7541d326ee3b",
+   "title": "GTA 6 Update Made Secret Changes to Jason and Lucia Relationship",
+   "first_seen": "2026-12-29T19:10:58Z",
+   "updated": "2026-12-29T19:10:58Z",
+   "items": [
+    {
+     "id": "7541d326ee3b",
+     "src": "gnews_en",
+     "src_name": "Google News EN",
+     "outlet": "OpenCritic",
+     "group": "media",
+     "weight": 50,
+     "alert": true,
+     "title": "GTA 6 Update Made Secret Changes to Jason and Lucia Relationship",
+     "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOMF9RSUFrR2pOLU83ZVFzMnhxVnREWjBva2pMa1Eya0tSMkxHRngzV2pwNFNSVVVZUTN1Y01BSEFSbUxLM1hmYnJrUjBaQ3l4eXI4eXhEZ0UxdENaZHdrcWk3Mi1hMzVXVW82SGZCaG4zeG9GNG5HSzJQWFctWnJrSmtJM1k1dkY0cF9tVlhLYWV2c05LWUw3UldMM3pnZU0?oc=5",
+     "ts": "2026-12-29T19:08:33Z",
+     "summary": ""
+    }
+   ],
+   "tags": [],
+   "score": 50,
+   "level": "PROBABLE",
+   "alerted": "",
+   "status": "new"
+  },
+  {
    "id": "f8ddb7c8a28f",
    "title": "GTA 6 actor sues Rockstar for using his likeness",
    "first_seen": "2026-12-29T02:01:21Z",
@@ -51797,11 +51875,11 @@
  ],
  "meta": {
   "started": "2026-10-14T06:27:48Z",
-  "last_run": "2026-12-29T19:01:22Z",
+  "last_run": "2026-12-29T19:10:58Z",
   "last_log": [
-   "⚠️ rockstar_site: HTTP Error 429: Too Many Requests",
+   "rockstar_site: 0/2",
    "gnews_en: 98/100",
-   "gnews_ru: 92/100",
+   "gnews_ru: 95/100",
    "gamesbeat: 0/10",
    "vgc: 0/10",
    "insider_gaming: 2/10",
