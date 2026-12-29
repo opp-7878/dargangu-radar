@@ -1,6 +1,58 @@
 {
  "stories": [
   {
+   "id": "fa3f85782056",
+   "title": "GTA 6 All Lucia's Magazine Styles locations",
+   "first_seen": "2026-12-29T14:40:56Z",
+   "updated": "2026-12-29T14:40:56Z",
+   "items": [
+    {
+     "id": "fa3f85782056",
+     "src": "gnews_en",
+     "src_name": "Google News EN",
+     "outlet": "Eurogamer.net",
+     "group": "media",
+     "weight": 50,
+     "alert": true,
+     "title": "GTA 6 All Lucia's Magazine Styles locations",
+     "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNY1BaT0ZXOVRkWmozS1dWLUpDamlsNVYtR25jU3BMUHRwQk9TeEJZUU95Q3dqRThtZ3ZkNVg5anZsVWxxQ3loRFAwQjdNSWdTbFM0SW1IdElQazhGVlZMbmtvOXB4aVpjZVdWeFBpNzdqR0wwNWkzSUZZeTVtaUF6X2ZiU0M?oc=5",
+     "ts": "2026-12-29T12:45:20Z",
+     "summary": ""
+    }
+   ],
+   "tags": [],
+   "score": 50,
+   "level": "PROBABLE",
+   "alerted": "",
+   "status": "new"
+  },
+  {
+   "id": "2524cd32d706",
+   "title": "Американские врачи обратились к создателям GTA 6 из-за жестокости в игре в отношении медиков",
+   "first_seen": "2026-12-29T14:40:56Z",
+   "updated": "2026-12-29T14:40:56Z",
+   "items": [
+    {
+     "id": "2524cd32d706",
+     "src": "gnews_ru",
+     "src_name": "Google News RU",
+     "outlet": "Overclockers.ru",
+     "group": "media_ru",
+     "weight": 40,
+     "alert": true,
+     "title": "Американские врачи обратились к создателям GTA 6 из-за жестокости в игре в отношении медиков",
+     "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNcld1Zk5za19yVS1KTWFsQnd6VlcwMjgwSXdFV3hraENmV2JCQU16VXU5X1BrR3RlVHJvWk9uQzJnZi1EcTFDZEpEV3k1VHc3dW1uWDJucEV4NVVLR2gxSzUzUWpfczJXSG5CZWNld2tVMGw4MmNJckFZem8tQUl3U2ppU3Q1UUNsdXlPTHBTdjVaSEdKbzdxV2ZGTGtvaFlaZHBqZTJ1S0dBalIxYy1RTnRtcHdNeTlRS2ZmaW1KbEFMdmhYc2F1aGlYVzA1QzNiS1lGSzJWMUNSUWI1dEJlamt2R0F1M29mZ0HSAegBQVVfeXFMUEhLemJuSWN0cGpMX2xlYzBxYUdmeV9YcXBSdEtuV2V5S2lPR0pkYnFCc3NqMGRzTHJmZGJzT1JkNjFVMUVGblRTZUtWekVnSDFwenBMekhsX0dEcG92aTAxcUE2YUlmQ1ZlcE9vNC04R0Nwc0daM0ZOWmJSck5PU2FuQXFMTWhEQ2N0bUtyRDUxQm5EOUIwelRCMFl1LWFnMVJHT1VTZEI1b1dxcDA2TlpTcXNvX1JJUzVxWkZrdjZqZ3BQMU9xZzRjVTUwTXgtWTZ1cWVzTUpEXzJHUkJfRzZxel9VcVhUZg?oc=5",
+     "ts": "2026-12-29T14:08:00Z",
+     "summary": ""
+    }
+   ],
+   "tags": [],
+   "score": 40,
+   "level": "PROBABLE",
+   "alerted": "",
+   "status": "new"
+  },
+  {
    "id": "82fddcd83c38",
    "title": "Michael McDonald Reaches New Generation With ‘Starting From Zero’ on Grand Theft Auto VI Soundtrack",
    "first_seen": "2026-12-29T14:01:21Z",
@@ -51980,10 +52032,10 @@
  ],
  "meta": {
   "started": "2026-10-14T06:27:48Z",
-  "last_run": "2026-12-29T14:31:23Z",
+  "last_run": "2026-12-29T14:40:56Z",
   "last_log": [
-   "⚠️ rockstar_site: HTTP Error 429: Too Many Requests",
-   "gnews_en: 99/100",
+   "rockstar_site: 0/2",
+   "gnews_en: 98/100",
    "gnews_ru: 87/100",
    "gamesbeat: 0/10",
    "vgc: 0/10",
