@@ -51583,67 +51583,15 @@
    "level": "PROBABLE",
    "alerted": "",
    "status": "new"
-  },
-  {
-   "id": "2c26a2612819",
-   "title": "Replaying GTA 4 Made Rockstar's Boss Scrap GTA 6's Original Post-Game Plan",
-   "first_seen": "2026-12-22T22:31:12Z",
-   "updated": "2026-12-22T22:31:12Z",
-   "items": [
-    {
-     "id": "2c26a2612819",
-     "src": "gnews_en",
-     "src_name": "Google News EN",
-     "outlet": "Yahoo Tech",
-     "group": "media",
-     "weight": 50,
-     "alert": true,
-     "title": "Replaying GTA 4 Made Rockstar's Boss Scrap GTA 6's Original Post-Game Plan",
-     "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQZ2U0UVZHdHoxSGVJZWRNVnpnNjI0SXV1ME5qQWdmV0IwMnBHcTViQ244WmswNEt0b3hJYTZTbnE5YVE3ZllINkYtemYtdnE4cFh1Z0N1SE42Nk9CYkM5aVVtZTFrSVVyaXg3NWlvSk16MEIxdkNKM0Rzem5iYUlyMFdvZmlWTWVuZTlsSg?oc=5",
-     "ts": "2026-12-22T22:09:54Z",
-     "summary": ""
-    }
-   ],
-   "tags": [],
-   "score": 50,
-   "level": "PROBABLE",
-   "alerted": "",
-   "status": "new"
-  },
-  {
-   "id": "622f7cd10678",
-   "title": "Ranking the baseball players in Grand Theft Auto VI: From Terrence Jackson to Ulysses Whitlock, here are all the baseball cards you can collect in the game",
-   "first_seen": "2026-12-22T22:31:12Z",
-   "updated": "2026-12-22T22:31:12Z",
-   "items": [
-    {
-     "id": "622f7cd10678",
-     "src": "gnews_en",
-     "src_name": "Google News EN",
-     "outlet": "Yahoo Sports",
-     "group": "media",
-     "weight": 50,
-     "alert": true,
-     "title": "Ranking the baseball players in Grand Theft Auto VI: From Terrence Jackson to Ulysses Whitlock, here are all the baseball cards you can collect in the game",
-     "url": "https://news.google.com/rss/articles/CBMirgJBVV95cUxOUmkwdUNlb0ZZd3lmR0xHaG9faHdDNkU1Vm42Rl9DR3lZcDlXenJsRmUyS3ZlTGVHVFBXNjFBX0swVzlETmhNTk82aGFJbEpNMDlPR3U0bDhXdENFLXdzRENJX2VNZXRMMWRHcE1mTmdFTDMxX2tvTDBoRlJ1cDNXTmRuZE14emtGa00tTkw2TElHLTJaSUhnYXNfb0dzVGNpdnY5YWFLZ1VjemljcFIxdVVuNE9ocXB2WkdPcjFQa1dwRlBVVE1janVoejlFM0FnU0FuaHlaY1JWLWEwOW9NbHNnWjhsbUhRNGpYSXlQWUNZMDl6YzBra01Nem5reV93aG4wMFU1VmI5OEl2VEJKRTI3VjVoQ3ZOaW9qNmIyTzdyRzkta2x4Rk5uVlBrdw?oc=5",
-     "ts": "2026-12-22T22:11:49Z",
-     "summary": ""
-    }
-   ],
-   "tags": [],
-   "score": 50,
-   "level": "PROBABLE",
-   "alerted": "",
-   "status": "new"
   }
  ],
  "meta": {
   "started": "2026-10-14T06:27:48Z",
-  "last_run": "2026-12-29T22:21:02Z",
+  "last_run": "2026-12-29T22:31:14Z",
   "last_log": [
    "rockstar_site: 0/3",
    "gnews_en: 98/100",
-   "gnews_ru: 97/100",
+   "⚠️ gnews_ru: HTTP Error 429: Too Many Requests",
    "gamesbeat: 0/10",
    "vgc: 0/10",
    "insider_gaming: 2/10",
