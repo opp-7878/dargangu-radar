@@ -52082,108 +52082,15 @@
    "level": "PROBABLE",
    "alerted": "",
    "status": "new"
-  },
-  {
-   "id": "7c12cf3ed6fe",
-   "title": "Fans are convinced GTA 6 has a Christmas surprise planned",
-   "first_seen": "2026-12-22T15:10:58Z",
-   "updated": "2026-12-22T16:21:06Z",
-   "items": [
-    {
-     "id": "7c12cf3ed6fe",
-     "src": "gnews_en",
-     "src_name": "Google News EN",
-     "outlet": "Dot Esports",
-     "group": "media",
-     "weight": 50,
-     "alert": true,
-     "title": "Fans are convinced GTA 6 has a Christmas surprise planned",
-     "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPVDdtb0xoRExieGVpal9qVDU0RWxBM3AtR2poU1ZGalZmZC1SeVdYMTU0NTc2RGFBQVZZVG9XRzlFZTJ4MkpoNVVlV3NhWjlJSkcyM1R3U0FOR1AzYlFGMDQ0WXlXTl9nN3ZpNXAyZzY2eHRqc0RhUnhzOTdaNnNWWHBic3JRdw?oc=5",
-     "ts": "2026-12-22T15:00:00Z",
-     "summary": ""
-    },
-    {
-     "id": "ee87f863599b",
-     "src": "gnews_en",
-     "src_name": "Google News EN",
-     "outlet": "Geo News",
-     "group": "media",
-     "weight": 50,
-     "alert": true,
-     "title": "Does GTA 6 have Christmas surprise planned for fans? Everything we know",
-     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPUEJ1TGFrbE5QV2dYYUU0NEZDcTk2UGwxRzRJZnJXeUZ6Tk53TVo4Y3Jxell4ME1YSW5CSWF2cHVlRmNYM1pCNUg0N0VxM2VnUUtCRUI5MHQ0eEVaZmpJc2pnVkZBN25KN2kxMUNvbE9MWUpuYkFlNEhLazY2ZFk3RXBVTVBzcW5GNEdhS1Q4emZTMzZmTk5CaVNfWjVSOTJ6X09jdUdB?oc=5",
-     "ts": "2026-12-22T16:11:00Z",
-     "summary": ""
-    }
-   ],
-   "tags": [],
-   "score": 58,
-   "level": "PROBABLE",
-   "alerted": "",
-   "status": "new",
-   "ai_fail": 1,
-   "ai_error": "ValueError: нет полей: title_ru"
-  },
-  {
-   "id": "f117bd8f4ec7",
-   "title": "GTA 6 Mod Puts Players in Control of Toddler Tomas",
-   "first_seen": "2026-12-22T16:21:06Z",
-   "updated": "2026-12-22T16:21:06Z",
-   "items": [
-    {
-     "id": "f117bd8f4ec7",
-     "src": "gnews_en",
-     "src_name": "Google News EN",
-     "outlet": "destroy all fanboys!",
-     "group": "media",
-     "weight": 50,
-     "alert": true,
-     "title": "GTA 6 Mod Puts Players in Control of Toddler Tomas",
-     "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFB5V0twMGlvVWVkUG5EUXRGV2FiTXNHZ2txb2ZmVm9tamxFNjJ1QW81ajZ5WGs4WlJjdkVmMWtPUGZzeVRwVWtwcWF1UmdpazQwTVNGZnJ5X1V1RnlqOUlBdkpkUjdmb2hnWlEtcW82bHJGQVpwZHhRZjdMMzR2TTA?oc=5",
-     "ts": "2026-12-22T11:17:56Z",
-     "summary": ""
-    }
-   ],
-   "tags": [],
-   "score": 50,
-   "level": "PROBABLE",
-   "alerted": "",
-   "status": "new"
-  },
-  {
-   "id": "a3802dc1cc52",
-   "title": "All 1010 mural locations in GTA 6",
-   "first_seen": "2026-12-22T16:21:06Z",
-   "updated": "2026-12-22T16:21:06Z",
-   "items": [
-    {
-     "id": "a3802dc1cc52",
-     "src": "gnews_en",
-     "src_name": "Google News EN",
-     "outlet": "Polygon.com",
-     "group": "media",
-     "weight": 50,
-     "alert": true,
-     "title": "All 1010 mural locations in GTA 6",
-     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE40RzJKWm5kb2k0cjhZREp3NEtmUEpucFRETnJpMHFXTlBjOFVTQmpGeTJZdXpLTWwtbktIRkZ5TGtKTG5XVzVXbGVZVjdCN2xaZ2RHdndEQ0RxTUdIU19UZXRlMkRBdjVndjliRk1WLVA5SlFfekE?oc=5",
-     "ts": "2026-12-22T16:01:12Z",
-     "summary": ""
-    }
-   ],
-   "tags": [],
-   "score": 50,
-   "level": "PROBABLE",
-   "alerted": "",
-   "status": "new"
   }
  ],
  "meta": {
   "started": "2026-10-14T06:27:48Z",
-  "last_run": "2026-12-29T16:20:56Z",
+  "last_run": "2026-12-29T16:31:44Z",
   "last_log": [
-   "rockstar_site: 0/2",
-   "gnews_en: 98/100",
-   "gnews_ru: 90/100",
+   "⚠️ rockstar_site: HTTP Error 503: Service Unavailable",
+   "⚠️ gnews_en: HTTP Error 503: Service Unavailable",
+   "⚠️ gnews_ru: HTTP Error 503: Service Unavailable",
    "gamesbeat: 0/10",
    "vgc: 0/10",
    "insider_gaming: 2/10",
@@ -52191,10 +52098,10 @@
    "eurogamer: 2/100",
    "dexerto_gta: 5/50",
    "rockstarintel: 5/10",
-   "gtaboom: 10/30",
+   "gtaboom: 9/30",
    "⚠️ reddit: HTTP Error 404: Not Found",
    "tg_gtavistar: 2/18",
-   "tg_gta6deluxe: 9/13",
+   "tg_gta6deluxe: 8/13",
    "tg_gta6_m: 0/0",
    "tg_gta6newsdaily: 0/17"
   ],
