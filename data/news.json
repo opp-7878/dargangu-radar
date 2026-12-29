@@ -52040,67 +52040,15 @@
    "level": "PROBABLE",
    "alerted": "",
    "status": "new"
-  },
-  {
-   "id": "a5ca46a1e596",
-   "title": "GTA VI lifts a 2015 Carly Rae Jepsen song 1,438% in a week, Luminate finds",
-   "first_seen": "2026-12-22T08:40:58Z",
-   "updated": "2026-12-22T08:40:58Z",
-   "items": [
-    {
-     "id": "a5ca46a1e596",
-     "src": "gnews_en",
-     "src_name": "Google News EN",
-     "outlet": "PPC Land",
-     "group": "media",
-     "weight": 50,
-     "alert": true,
-     "title": "GTA VI lifts a 2015 Carly Rae Jepsen song 1,438% in a week, Luminate finds",
-     "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOOGY4bm5vY3pnYThod2oxN0NCa0ZJRk84eWN3RlZ5My1iQkZvLTRaeEk0NDV0WldHai0yOHJGZlhXT0w2cjFYRUNSOU5LVHBjZlJlZU1EczhpdkNVZm9Kd3lQbjIwZUtPVXB6YmsycDg3UEVDYzg4dTBzT0Zoa29HaE9uU2RvVE84N0ozZUlwck1KcGZp?oc=5",
-     "ts": "2026-12-22T08:31:25Z",
-     "summary": ""
-    }
-   ],
-   "tags": [],
-   "score": 50,
-   "level": "PROBABLE",
-   "alerted": "",
-   "status": "new"
-  },
-  {
-   "id": "af9ef0a58eac",
-   "title": "GTA 6 «запустили» на тесте на беременность: в корпус встроили крошечный экран, а игра идёт на компьютере",
-   "first_seen": "2026-12-22T08:40:58Z",
-   "updated": "2026-12-22T08:40:58Z",
-   "items": [
-    {
-     "id": "af9ef0a58eac",
-     "src": "gnews_ru",
-     "src_name": "Google News RU",
-     "outlet": "VGTimes",
-     "group": "media_ru",
-     "weight": 40,
-     "alert": true,
-     "title": "GTA 6 «запустили» на тесте на беременность: в корпус встроили крошечный экран, а игра идёт на компьютере",
-     "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOQ3VmOHlRNEVYSWd2OW5jcWtGRXBzWUNiUkEyQ3l6dm5MTEIxUG5rUDR0NzVXam5jS0ZJbm9mVEllTEhpYklOVm95X0l4U3ZpTVllZExlNENpQlVLaHo0eEY5R09tb2dvelA0ODhXdkRRRlpyNk1iWEZkVnNSSnJrb1h3cERTOHB3c0FiMnIzTTNYSnBTanluZFlGOXVqRkZuc19XTUI4NUhoVzlvaHdLV0pHNTZXeTNOWnRfN0prSV9TSkE?oc=5",
-     "ts": "2026-12-22T08:35:07Z",
-     "summary": ""
-    }
-   ],
-   "tags": [],
-   "score": 40,
-   "level": "PROBABLE",
-   "alerted": "",
-   "status": "new"
   }
  ],
  "meta": {
   "started": "2026-10-14T06:27:48Z",
-  "last_run": "2026-12-29T08:31:09Z",
+  "last_run": "2026-12-29T08:41:32Z",
   "last_log": [
-   "rockstar_site: 0/3",
-   "gnews_en: 95/100",
-   "gnews_ru: 83/100",
+   "⚠️ rockstar_site: HTTP Error 503: Service Unavailable",
+   "⚠️ gnews_en: HTTP Error 503: Service Unavailable",
+   "⚠️ gnews_ru: HTTP Error 503: Service Unavailable",
    "gamesbeat: 0/10",
    "vgc: 0/10",
    "insider_gaming: 2/10",
