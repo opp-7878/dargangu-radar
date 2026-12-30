@@ -1,6 +1,69 @@
 {
  "stories": [
   {
+   "id": "ab50efade461",
+   "title": "Что можно пропустить навсегда в GTA 6: все миссии, трофеи и точки невозврата",
+   "first_seen": "2026-12-30T09:40:56Z",
+   "updated": "2026-12-30T09:40:56Z",
+   "items": [
+    {
+     "id": "ab50efade461",
+     "src": "gnews_ru",
+     "src_name": "Google News RU",
+     "outlet": "PlayGround.ru",
+     "group": "media_ru",
+     "weight": 40,
+     "alert": true,
+     "title": "Что можно пропустить навсегда в GTA 6: все миссии, трофеи и точки невозврата",
+     "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQRUljZFZscUktRmVwQmpBT3JzaDFXdTBUMlZlV2ExaEFEU281U3VUaXpqQzNwVy16RDlBeGU2RURXOEtWNkpSazhrVFpaZnkwZm9yTXZUeU81NjlTLV9XTlRYSjlLZGZBR2poN1Ywb2pzbzFFR0xZN1hMOHFEellXVGxzY0dQS3ZJc05QRktLWnFZMFVtMEc1MnFfWmtobVB2RFFGLVZUS2w5MzFCcjJ4eHBLSzQwWDBERUZzY3o0cw?oc=5",
+     "ts": "2026-12-29T16:20:18Z",
+     "summary": ""
+    }
+   ],
+   "tags": [],
+   "score": 40,
+   "level": "PROBABLE",
+   "alerted": "",
+   "status": "new"
+  },
+  {
+   "id": "a137cfaf59e6",
+   "title": "GTA 6 Players Are Making Maps and Studying Cut Content to Predict Potential Single-Player DLC",
+   "first_seen": "2026-12-30T09:40:56Z",
+   "updated": "2026-12-30T09:40:56Z",
+   "items": [
+    {
+     "id": "a137cfaf59e6",
+     "src": "gnews_en",
+     "src_name": "Google News EN",
+     "outlet": "IGN",
+     "group": "media",
+     "weight": 70,
+     "alert": true,
+     "title": "GTA 6 Players Are Making Maps and Studying Cut Content to Predict Potential Single-Player DLC",
+     "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQNjVkRFFVLVJoWmNiRm1NdVdvWEtOS0xMdkpucGR2UEtSbl9kSnd0Wk9ZOWpRV29pZkN5WC05eXNXNjRUVjllLW9SX1JfSlJhTDY1eEhSM2laQkkzRGYyemZ2LWMyQk5XUW5ublhvRXpET0l6RFJrNGFuMTJ6RlBadS1JeG5KSjZJdGdVX1loUFdkZldVbE05dTZiN3ZQNjRMWEdlLXpEZkhOektZQ3B0RzVXTGtuMENBMjk3a2huQQ?oc=5",
+     "ts": "2026-12-30T09:36:33Z",
+     "summary": ""
+    }
+   ],
+   "tags": [],
+   "score": 70,
+   "level": "PROBABLE",
+   "alerted": "yellow",
+   "status": "new",
+   "ai": {
+    "title_ru": "Фанаты строят карты и ищут вырезанный контент ради DLC GTA 6",
+    "summary": "По данным IGN, игроки изучают трейлеры и утечки GTA 6, строят карты и ищут вырезанный контент, чтобы предсказать будущие сюжетные DLC. Они сопоставляют локации и детали, надеясь угадать, что Rockstar готовит для одиночной игры.",
+    "idea": "Покажем фанатские карты и «улики» из трейлеров, объясним, как это может намекать на DLC. Зрителю интересно, потому что это шанс угадать сюжет и локации до анонса.",
+    "hook": "Фанаты уже строят карты GTA 6 — и, кажется, угадали будущие DLC.",
+    "stars": 3,
+    "scale": 5,
+    "model": "GigaChat-3-Ultra",
+    "at": "2026-12-30T09:41:00Z"
+   },
+   "msg_id": 4205
+  },
+  {
    "id": "8765441e0ff4",
    "title": "Продажи GTA 6 превысили 65 миллионов копий",
    "first_seen": "2026-12-29T22:01:21Z",
@@ -50287,9 +50350,9 @@
  ],
  "meta": {
   "started": "2026-10-14T06:27:48Z",
-  "last_run": "2026-12-30T09:31:29Z",
+  "last_run": "2026-12-30T09:41:00Z",
   "last_log": [
-   "rockstar_site: 0/1",
+   "rockstar_site: 0/2",
    "gnews_en: 97/100",
    "gnews_ru: 85/100",
    "gamesbeat: 0/10",
