@@ -49984,67 +49984,15 @@
    "level": "PROBABLE",
    "alerted": "",
    "status": "new"
-  },
-  {
-   "id": "6325c8ce4128",
-   "title": "Как получить золотой «Гелик» в GTA 6",
-   "first_seen": "2026-12-23T10:31:12Z",
-   "updated": "2026-12-23T10:31:12Z",
-   "items": [
-    {
-     "id": "6325c8ce4128",
-     "src": "gnews_ru",
-     "src_name": "Google News RU",
-     "outlet": "VK Play",
-     "group": "media_ru",
-     "weight": 40,
-     "alert": true,
-     "title": "Как получить золотой «Гелик» в GTA 6",
-     "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5vdzFucHRQaGJKYjB0X1RTZ05Yb2dSNzFvbUwyN1RoOGQ5RGptY21pc2NpVzFjYUt0X1hoajlKMnFta3VFVmRwak11NVQwQlBnT3JqWXRwVm9EVEtMNzdzdEpjMVB1blROTDY5OEdfakNlTHdG?oc=5",
-     "ts": "2026-12-23T09:00:08Z",
-     "summary": ""
-    }
-   ],
-   "tags": [],
-   "score": 40,
-   "level": "PROBABLE",
-   "alerted": "",
-   "status": "new"
-  },
-  {
-   "id": "b135b34a48e0",
-   "title": "Где найти все 9 чучел Мангрового на деревьях для Кирка в GTA 6",
-   "first_seen": "2026-12-23T10:31:12Z",
-   "updated": "2026-12-23T10:31:12Z",
-   "items": [
-    {
-     "id": "b135b34a48e0",
-     "src": "gnews_ru",
-     "src_name": "Google News RU",
-     "outlet": "VK Play",
-     "group": "media_ru",
-     "weight": 40,
-     "alert": true,
-     "title": "Где найти все 9 чучел Мангрового на деревьях для Кирка в GTA 6",
-     "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOM21IMzF0RHE4ZTUyNGdlVzhvb0NlNUJrcDdUOU9NckdLM1Bzc3lUU05mWVY1Z0dZUklTRk8zVmtkU1ZEXzZGWDI5Y040bks4SV9NTVFIUzBfaUhqSEJZT3c2WWhQMnBpaEMwWXRmRzdqVnQ0V0x2VVo4UVlXLTJROUc1RVNNdlBJT0VMVDY0WGpxYzI2dWQyYmlkUTloXzg?oc=5",
-     "ts": "2026-12-23T09:07:23Z",
-     "summary": ""
-    }
-   ],
-   "tags": [],
-   "score": 40,
-   "level": "PROBABLE",
-   "alerted": "",
-   "status": "new"
   }
  ],
  "meta": {
   "started": "2026-10-14T06:27:48Z",
-  "last_run": "2026-12-30T10:21:09Z",
+  "last_run": "2026-12-30T10:31:12Z",
   "last_log": [
    "rockstar_site: 0/2",
-   "gnews_en: 96/100",
-   "gnews_ru: 85/100",
+   "gnews_en: 95/100",
+   "⚠️ gnews_ru: HTTP Error 429: Too Many Requests",
    "gamesbeat: 0/10",
    "vgc: 0/10",
    "insider_gaming: 2/10",
@@ -50054,7 +50002,7 @@
    "rockstarintel: 10/10",
    "gtaboom: 6/30",
    "⚠️ reddit: HTTP Error 404: Not Found",
-   "tg_gtavistar: 2/18",
+   "tg_gtavistar: 1/18",
    "tg_gta6deluxe: 4/13",
    "tg_gta6_m: 0/0",
    "tg_gta6newsdaily: 0/17"
