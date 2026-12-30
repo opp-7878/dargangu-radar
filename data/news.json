@@ -50099,41 +50099,15 @@
    "level": "PROBABLE",
    "alerted": "",
    "status": "new"
-  },
-  {
-   "id": "b89a02dd085c",
-   "title": "Издатель GTA 6 начал распускать команду ИИ — руководство меняет приоритеты",
-   "first_seen": "2026-12-23T08:01:25Z",
-   "updated": "2026-12-23T08:01:25Z",
-   "items": [
-    {
-     "id": "b89a02dd085c",
-     "src": "gnews_ru",
-     "src_name": "Google News RU",
-     "outlet": "Клуб DNS",
-     "group": "media_ru",
-     "weight": 40,
-     "alert": true,
-     "title": "Издатель GTA 6 начал распускать команду ИИ — руководство меняет приоритеты",
-     "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNal9vangtcUE5Tkxnb0duR2FKajlRUDlKeS1pMk5GQ05XdzRYTWVnTkgySDM4cEVFV2NPRWd4VHRNM2dOMlg0SXNEN01La3p6bzFrN0ZLSjRrYjg0aUdkRmswdnJiaFlKcUFtVW55YjRaMUNrNVJIcXI5ZmxObDBPbnFvOFhhM0lsbHptM2FIVWxCY1p0TXdGMXczeG1hUWFMSmFxNE1jVElacWt1SzBFdnpGTzRZNHpX0gG-AUFVX3lxTE83NDZIejlTVFFhWDJYSE1ua3lxY19VSTAyRDlUczJJb095SUcxT2Rkc2JTcDM0aVU0UDNEdkRQaktaaHpCUWl4LVJ3QjkzaEZTUklVZnVEd3hoYmJiM2IxdDRwakRBcGl6LS1JbDNBSi1DYVc1M25yMUVqUDF0UFVQVGNpSzJwZ0hoa0ZGRS1RVG1ybzRMVUZuSEpTeHIzX3N2QlV4SV9SUEJFMktxakwwMk9GSThDdUo1RUhxSkE?oc=5",
-     "ts": "2026-12-23T07:00:50Z",
-     "summary": ""
-    }
-   ],
-   "tags": [],
-   "score": 40,
-   "level": "PROBABLE",
-   "alerted": "",
-   "status": "new"
   }
  ],
  "meta": {
   "started": "2026-10-14T06:27:48Z",
-  "last_run": "2026-12-30T07:50:59Z",
+  "last_run": "2026-12-30T08:01:25Z",
   "last_log": [
-   "rockstar_site: 0/2",
-   "gnews_en: 98/100",
-   "gnews_ru: 86/100",
+   "⚠️ rockstar_site: HTTP Error 429: Too Many Requests",
+   "⚠️ gnews_en: HTTP Error 429: Too Many Requests",
+   "⚠️ gnews_ru: HTTP Error 429: Too Many Requests",
    "gamesbeat: 0/10",
    "vgc: 0/10",
    "insider_gaming: 2/10",
