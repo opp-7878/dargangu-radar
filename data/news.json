@@ -1,6 +1,32 @@
 {
  "stories": [
   {
+   "id": "4ac4460b5a21",
+   "title": "GTA 6's Key Lento Has a Real-Life Twin in Key Largo, Rusty Anchor Bar Included",
+   "first_seen": "2026-12-30T23:01:37Z",
+   "updated": "2026-12-30T23:01:37Z",
+   "items": [
+    {
+     "id": "4ac4460b5a21",
+     "src": "gnews_en",
+     "src_name": "Google News EN",
+     "outlet": "OpenCritic",
+     "group": "media",
+     "weight": 50,
+     "alert": true,
+     "title": "GTA 6's Key Lento Has a Real-Life Twin in Key Largo, Rusty Anchor Bar Included",
+     "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxObWNSNWRyS0ZNVndsSzd1MEQ2Z0lCbkhsRG95Q2NBd3Bmam03WFlFWlVmRVZBWE96YjA5Rm9VWEV3bnVJYzlJTTR3a3JnbWxEMHJDdGRZUWtDZEp4SS1KWXhaNUdBM0gwd3pEb1F6YmVMSUNLZW1vYjY0bVhqSl94UHEwaGdjcmpIdEZ1M01LWmRIOHItbnZsc1FwVzhwOFI0N18xYTMwZjE4NDZBOVBv?oc=5",
+     "ts": "2026-12-30T21:54:11Z",
+     "summary": ""
+    }
+   ],
+   "tags": [],
+   "score": 50,
+   "level": "PROBABLE",
+   "alerted": "",
+   "status": "new"
+  },
+  {
    "id": "9afcac26474e",
    "title": "Разработчик ПК-порта GTA VI LARP (CNF) сообщил о проблемах с оптимизацией - релиз к Новому году под вопросом",
    "first_seen": "2026-12-30T18:10:59Z",
@@ -49962,50 +49988,24 @@
    "level": "PROBABLE",
    "alerted": "",
    "status": "new"
-  },
-  {
-   "id": "006f4ea47f8b",
-   "title": "Играли в GTA 6, пока один не достал пистолет: американца обвиняют в ограблении напарника ради Xbox и кроссовок",
-   "first_seen": "2026-12-23T23:01:25Z",
-   "updated": "2026-12-23T23:01:25Z",
-   "items": [
-    {
-     "id": "006f4ea47f8b",
-     "src": "gnews_ru",
-     "src_name": "Google News RU",
-     "outlet": "VGTimes",
-     "group": "media_ru",
-     "weight": 40,
-     "alert": true,
-     "title": "Играли в GTA 6, пока один не достал пистолет: американца обвиняют в ограблении напарника ради Xbox и кроссовок",
-     "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPak5VRGlpdi05aW9RNktIWUpkSVJua1Y4T0RIbmpDc1pSRGRBSjJUUjBSdDhDV0lNNTFmaWhPVE5VZkFGbHBiMy1iTzlGU0hwN0FQUzZ3d1BQQnhQSTE5cEVhN2U1TzZIY29Gb1RjQTFlQ3RnaUZuVXRNMWZxWlJES0x2bEdPTGo4akFiMGdUX0ZNczZfR3dGRWtqNS1Ic1dqenNRWUh0X3I2eEVkRWl5NlNsdk56WWJubFVuZzJkWmF2TkRfOFl2MkdXYmFJcUN4a3d4d1NHM2o2SGk4b0lQMlQ5M2Z5dw?oc=5",
-     "ts": "2026-12-23T22:49:01Z",
-     "summary": ""
-    }
-   ],
-   "tags": [],
-   "score": 40,
-   "level": "PROBABLE",
-   "alerted": "",
-   "status": "new"
   }
  ],
  "meta": {
   "started": "2026-10-14T06:27:48Z",
-  "last_run": "2026-12-30T22:50:55Z",
+  "last_run": "2026-12-30T23:01:37Z",
   "last_log": [
    "rockstar_site: 0/2",
    "gnews_en: 99/100",
-   "gnews_ru: 93/100",
+   "⚠️ gnews_ru: HTTP Error 429: Too Many Requests",
    "gamesbeat: 0/10",
-   "vgc: 0/10",
+   "⚠️ vgc: HTTP Error 403: Forbidden",
    "insider_gaming: 1/10",
    "ign: 2/20",
    "eurogamer: 2/100",
    "dexerto_gta: 5/50",
    "rockstarintel: 10/10",
    "gtaboom: 9/30",
-   "⚠️ reddit: HTTP Error 404: Not Found",
+   "⚠️ reddit: HTTP Error 429: Too Many Requests",
    "tg_gtavistar: 1/9",
    "tg_gta6deluxe: 3/13",
    "tg_gta6_m: 0/0",
