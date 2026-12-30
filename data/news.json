@@ -1,6 +1,58 @@
 {
  "stories": [
   {
+   "id": "1f1fa853053d",
+   "title": "GTA 6 Dataminers Find Hidden Setting That Removes Vignette",
+   "first_seen": "2026-12-30T19:01:23Z",
+   "updated": "2026-12-30T19:01:23Z",
+   "items": [
+    {
+     "id": "1f1fa853053d",
+     "src": "gnews_en",
+     "src_name": "Google News EN",
+     "outlet": "Kotaku",
+     "group": "media",
+     "weight": 65,
+     "alert": true,
+     "title": "GTA 6 Dataminers Find Hidden Setting That Removes Vignette",
+     "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQM2U2UkRMRFc5RGhBYUUzN3pRVmlyVHlPcmhNaG5OLVpIUXZKRFRsNkszZjJnbWdXMDdiNm9IZm9PUkJjYW16aHRBbUtTWm9PV2FYckZIUDNYbW44c2dxcmptbXZ1dE5URE00TWNrZU53NUpSRmlreG52NUNrYTl6SnVLMUVNR1JfN0hwTFZrMmFFaDZUYkw0ME11cnEtdkhTN0syQklnMXRTcG52RGl3YmxuRkViUQ?oc=5",
+     "ts": "2026-12-30T15:31:07Z",
+     "summary": ""
+    }
+   ],
+   "tags": [],
+   "score": 65,
+   "level": "PROBABLE",
+   "alerted": "late",
+   "status": "new"
+  },
+  {
+   "id": "88e533fd69c3",
+   "title": "Did the GTA 6 update make the relationship system harder? A dataminer says the decay timer was halved",
+   "first_seen": "2026-12-30T19:01:23Z",
+   "updated": "2026-12-30T19:01:23Z",
+   "items": [
+    {
+     "id": "88e533fd69c3",
+     "src": "gnews_en",
+     "src_name": "Google News EN",
+     "outlet": "Nacionale",
+     "group": "media",
+     "weight": 50,
+     "alert": true,
+     "title": "Did the GTA 6 update make the relationship system harder? A dataminer says the decay timer was halved",
+     "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPZ3IxUjNza09wZ0hvZW1fSVM5Uno2Wm42b3MteWZLX3FWUmZKYnh3ZC1VQWgtb2otNmpLSHg5V3RMQWlsZUphZHpEY0VUZ1JPczBwY3I4TkZUOFZTM2JYSXRKdEt5YWNNVGZEVDd6R1V3eXpBTXd0RHFhNzlwZGkyelFSZW80U2Uzck1LWlRGLXNIWWdiZVZpM3VKZXZkdlE0RFg5cEVoc21XcGxza05r?oc=5",
+     "ts": "2026-12-30T18:53:48Z",
+     "summary": ""
+    }
+   ],
+   "tags": [],
+   "score": 50,
+   "level": "PROBABLE",
+   "alerted": "",
+   "status": "new"
+  },
+  {
    "id": "1e4528beadbf",
    "title": "A ‘GTA 6’ Patch Made Something Players Already Hate Even Worse",
    "first_seen": "2026-12-30T15:11:01Z",
@@ -50744,41 +50796,15 @@
    "level": "PROBABLE",
    "alerted": "",
    "status": "new"
-  },
-  {
-   "id": "78cdd64dfda8",
-   "title": "В GTA 6 обнаружили секретный бронированный спорткар на территории роскошного особняка",
-   "first_seen": "2026-12-23T18:51:03Z",
-   "updated": "2026-12-23T18:51:03Z",
-   "items": [
-    {
-     "id": "78cdd64dfda8",
-     "src": "gnews_ru",
-     "src_name": "Google News RU",
-     "outlet": "GameGPU",
-     "group": "media_ru",
-     "weight": 40,
-     "alert": true,
-     "title": "В GTA 6 обнаружили секретный бронированный спорткар на территории роскошного особняка",
-     "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOQXh0ekpqaF93dlhOMmJfMXkyZmdUTm84WDdYdUt4d2NKSFR2V2dKU1p1R3FuTVJTSmZCelZzZ3V0ZDdEMFRZUUtlZ1ZxRUZ5emhELUxMS0ZDNDh3ZmtUZHdnaXBmWmthWklDWC1NN1ItZEItbVBCdDJuNWhpVUo3RFJVeFZmdHdHcE1KTEpsYU5MaUhFRS14S1pwVk8tZHZkUlVZU0lwOHlvSzhsRUtheWJTNDU5eVVMa0E?oc=5",
-     "ts": "2026-12-23T18:47:28Z",
-     "summary": ""
-    }
-   ],
-   "tags": [],
-   "score": 40,
-   "level": "PROBABLE",
-   "alerted": "",
-   "status": "new"
   }
  ],
  "meta": {
   "started": "2026-10-14T06:27:48Z",
-  "last_run": "2026-12-30T18:50:54Z",
+  "last_run": "2026-12-30T19:01:23Z",
   "last_log": [
    "rockstar_site: 0/2",
    "gnews_en: 98/100",
-   "gnews_ru: 83/100",
+   "gnews_ru: 84/100",
    "gamesbeat: 0/10",
    "vgc: 0/10",
    "insider_gaming: 1/10",
