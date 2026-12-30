@@ -1,6 +1,32 @@
 {
  "stories": [
   {
+   "id": "e7dc7872362a",
+   "title": "GeForce RTX 5070 Ti delivers up to 30 native FPS in GTA VI LMB v0.9.1 with DLSS 5 and Path Tracing with first-person mode",
+   "first_seen": "2026-12-30T02:31:10Z",
+   "updated": "2026-12-30T02:31:10Z",
+   "items": [
+    {
+     "id": "e7dc7872362a",
+     "src": "gnews_en",
+     "src_name": "Google News EN",
+     "outlet": "GameGPU",
+     "group": "media",
+     "weight": 50,
+     "alert": true,
+     "title": "GeForce RTX 5070 Ti delivers up to 30 native FPS in GTA VI LMB v0.9.1 with DLSS 5 and Path Tracing with first-person mode",
+     "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPeDhvZWlXaTN4cGhyS0RVdm9ITXAzaHVRNmFONk1WSHJEZjdzaWFVaDZLTERLSWJhbnQzbFRYN2RBdUNJS3dYVXMyUGlKX3Q4SkhuYnd5aFczY0JfbXdKMEkyajZaZ24wdmtTSU9Pcng5OVRqbTAybUllUThaZTlOZHk1YWktUXVZWWJhOUpFU0pSY2Z5WkNaTnI3a0NSM2xrOVhTTDcxM2FheW1GRWFCaHBQdjA0LUZzSml0VVlPTzJDVC1IWlR3UF94Y1RzUzBLcTJKbjNvbmpIU0xVSjkyYWJyaGVTeFk?oc=5",
+     "ts": "2026-12-30T02:22:41Z",
+     "summary": ""
+    }
+   ],
+   "tags": [],
+   "score": 50,
+   "level": "PROBABLE",
+   "alerted": "",
+   "status": "new"
+  },
+  {
    "id": "34900fa47a7f",
    "title": "Who is George Anthony Richardson, the actor suing Rockstar Games over GTA 6?",
    "first_seen": "2026-12-30T02:10:56Z",
@@ -51031,11 +51057,11 @@
  ],
  "meta": {
   "started": "2026-10-14T06:27:48Z",
-  "last_run": "2026-12-30T02:21:12Z",
+  "last_run": "2026-12-30T02:31:10Z",
   "last_log": [
-   "rockstar_site: 0/1",
-   "⚠️ gnews_en: HTTP Error 429: Too Many Requests",
-   "gnews_ru: 92/100",
+   "rockstar_site: 0/2",
+   "gnews_en: 97/100",
+   "gnews_ru: 89/100",
    "gamesbeat: 0/10",
    "vgc: 0/10",
    "insider_gaming: 2/10",
