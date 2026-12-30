@@ -1,6 +1,32 @@
 {
  "stories": [
   {
+   "id": "954dd5a500d7",
+   "title": "В новом патче для GTA 6 скрытно усложнили систему отношений Джейсона и Лусии",
+   "first_seen": "2026-12-30T05:01:23Z",
+   "updated": "2026-12-30T05:01:23Z",
+   "items": [
+    {
+     "id": "954dd5a500d7",
+     "src": "gnews_ru",
+     "src_name": "Google News RU",
+     "outlet": "PlayGround.ru",
+     "group": "media_ru",
+     "weight": 40,
+     "alert": true,
+     "title": "В новом патче для GTA 6 скрытно усложнили систему отношений Джейсона и Лусии",
+     "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNQkJId1ltQVMzWlhhLUlnWDFMV2p0OUFtN2lfU1hVM1RiYUlJbzhOQk1GRExVR3R3WGlmY0dScnk2VUJpcFpWZ001QjNDdjQ5b09jNkV6YVFrd2pNdEM0dVBtWkxQODZfM0tIZ1hHUWVySThDZ054c05wZnlrSG1TTE10dlZBTHEtZmFBNklxMU93cUY0ellaR0RnbGJYYjRkTW56RUlQUkw4cEd1UTh6RktlYUhKcER4NFQ1QU1aWTdqc19B?oc=5",
+     "ts": "2026-12-29T22:10:03Z",
+     "summary": ""
+    }
+   ],
+   "tags": [],
+   "score": 40,
+   "level": "PROBABLE",
+   "alerted": "",
+   "status": "new"
+  },
+  {
    "id": "864ee8422eb2",
    "title": "One Of GTA 6's Actors Is Suing Rockstar Games",
    "first_seen": "2026-12-29T12:20:57Z",
@@ -50805,11 +50831,11 @@
  ],
  "meta": {
   "started": "2026-10-14T06:27:48Z",
-  "last_run": "2026-12-30T04:51:14Z",
+  "last_run": "2026-12-30T05:01:23Z",
   "last_log": [
    "⚠️ rockstar_site: HTTP Error 429: Too Many Requests",
    "gnews_en: 97/100",
-   "⚠️ gnews_ru: HTTP Error 429: Too Many Requests",
+   "gnews_ru: 88/100",
    "gamesbeat: 0/10",
    "vgc: 0/10",
    "insider_gaming: 2/10",
