@@ -1,6 +1,58 @@
 {
  "stories": [
   {
+   "id": "518a1e12241e",
+   "title": "How Long Is GTA 6? Story Hours, Chapters and 100 Percent",
+   "first_seen": "2026-12-30T13:31:20Z",
+   "updated": "2026-12-30T13:31:20Z",
+   "items": [
+    {
+     "id": "518a1e12241e",
+     "src": "gnews_en",
+     "src_name": "Google News EN",
+     "outlet": "Digital Boom",
+     "group": "media",
+     "weight": 50,
+     "alert": true,
+     "title": "How Long Is GTA 6? Story Hours, Chapters and 100 Percent",
+     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9uVDAySnlSOTRYdUUtSWpfZ1kwVnExWTN0VzZCdGVKdFYtdHAxNXY3cWZIYXh4bWRLbmdZbGVVVEdXWDY0ZmNvMlZBU0R4VHVrUExySWtVNDJiNnNYN080?oc=5",
+     "ts": "2026-12-30T12:14:15Z",
+     "summary": ""
+    }
+   ],
+   "tags": [],
+   "score": 50,
+   "level": "PROBABLE",
+   "alerted": "",
+   "status": "new"
+  },
+  {
+   "id": "80da22830873",
+   "title": "GTA 6 Safe Codes: 23 That Work for Everyone, by Area",
+   "first_seen": "2026-12-30T13:31:20Z",
+   "updated": "2026-12-30T13:31:20Z",
+   "items": [
+    {
+     "id": "80da22830873",
+     "src": "gnews_en",
+     "src_name": "Google News EN",
+     "outlet": "Digital Boom",
+     "group": "media",
+     "weight": 50,
+     "alert": true,
+     "title": "GTA 6 Safe Codes: 23 That Work for Everyone, by Area",
+     "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE42OHdRUXBkOWpZU3pWSmlDdTNVeWtMdHNKUDVnRWZxYXBvZnU3c3RtRHlwYmU5d1lXTGF5U3RSNGpuSlVMd3ZWTVgzakhTNHBlMVJKdkFVYUllNmN0bGc?oc=5",
+     "ts": "2026-12-30T13:22:09Z",
+     "summary": ""
+    }
+   ],
+   "tags": [],
+   "score": 50,
+   "level": "PROBABLE",
+   "alerted": "",
+   "status": "new"
+  },
+  {
    "id": "de582b36dc4e",
    "title": "GTA 6 made an estimated $61.7 million on Boxing Day alone",
    "first_seen": "2026-12-30T09:01:21Z",
@@ -50038,41 +50090,15 @@
    "level": "PROBABLE",
    "alerted": "",
    "status": "new"
-  },
-  {
-   "id": "6b324d8c4e30",
-   "title": "Ковбойские шляпы в GTA 6: где найти шляпу Артура Моргана и другие модели 2026",
-   "first_seen": "2026-12-23T13:21:19Z",
-   "updated": "2026-12-23T13:21:19Z",
-   "items": [
-    {
-     "id": "6b324d8c4e30",
-     "src": "gnews_ru",
-     "src_name": "Google News RU",
-     "outlet": "ВКонтакте",
-     "group": "media_ru",
-     "weight": 40,
-     "alert": true,
-     "title": "Ковбойские шляпы в GTA 6: где найти шляпу Артура Моргана и другие модели 2026",
-     "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPSlY1LVBSQ1hMb2VIZnVscjE3Vzk1aUpMTUtzdU9hbVVRZ1dFX1lKZU1WNFNkRkljaUZMMVJtTHExWEVvV2FaVjBuVlNJRDlTeE1WRUlmaS1iZjNBMGstRW5pWmp6dlFGQjJ6QjA1WWJveHVscVZkQTI0Zk00bnZBRERiYTNpWndra0E?oc=5",
-     "ts": "2026-12-23T11:26:47Z",
-     "summary": ""
-    }
-   ],
-   "tags": [],
-   "score": 40,
-   "level": "PROBABLE",
-   "alerted": "",
-   "status": "new"
   }
  ],
  "meta": {
   "started": "2026-10-14T06:27:48Z",
-  "last_run": "2026-12-30T13:20:59Z",
+  "last_run": "2026-12-30T13:31:20Z",
   "last_log": [
-   "rockstar_site: 0/2",
+   "⚠️ rockstar_site: HTTP Error 429: Too Many Requests",
    "gnews_en: 95/100",
-   "gnews_ru: 82/100",
+   "⚠️ gnews_ru: HTTP Error 429: Too Many Requests",
    "gamesbeat: 0/10",
    "vgc: 0/10",
    "insider_gaming: 3/10",
