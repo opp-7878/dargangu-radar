@@ -1,6 +1,34 @@
 {
  "stories": [
   {
+   "id": "4d99d3fa48c6",
+   "title": "Michael Jai White Reveals ‘GTA VI’ Was His Biggest Voiceover Payday",
+   "first_seen": "2026-12-30T00:40:54Z",
+   "updated": "2026-12-30T00:40:54Z",
+   "items": [
+    {
+     "id": "4d99d3fa48c6",
+     "src": "gnews_en",
+     "src_name": "Google News EN",
+     "outlet": "Complex",
+     "group": "media",
+     "weight": 50,
+     "alert": true,
+     "title": "Michael Jai White Reveals ‘GTA VI’ Was His Biggest Voiceover Payday",
+     "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNdTFRMVBIZFhBR0JZSHBnUFhvTU9NcGU3WXdlcVVNM0hCN21ETXUtMEdXeF8tbVNncVpDc0VKc0ZnTHAxcXRJSTZrR0RXV3VWWnM0WXhpSFIwWDhKQXNKWjE1OXB3cUlmRm5FRm1vbTViYUxPaVk5V3pZLWF2cWxXYkVFX3dtWENVX2dfRTdaWQ?oc=5",
+     "ts": "2026-12-29T23:58:32Z",
+     "summary": ""
+    }
+   ],
+   "tags": [
+    "анонс"
+   ],
+   "score": 65,
+   "level": "PROBABLE",
+   "alerted": "dup",
+   "status": "new"
+  },
+  {
    "id": "f2eafac1bf98",
    "title": "GTA 6 actor Michael Jai White says video games are ‘the definition of wasted time’",
    "first_seen": "2026-12-30T00:20:58Z",
@@ -51382,11 +51410,11 @@
  ],
  "meta": {
   "started": "2026-10-14T06:27:48Z",
-  "last_run": "2026-12-30T00:31:11Z",
+  "last_run": "2026-12-30T00:40:54Z",
   "last_log": [
-   "⚠️ rockstar_site: HTTP Error 429: Too Many Requests",
-   "⚠️ gnews_en: HTTP Error 429: Too Many Requests",
-   "gnews_ru: 92/100",
+   "rockstar_site: 0/1",
+   "gnews_en: 97/100",
+   "gnews_ru: 96/100",
    "gamesbeat: 0/10",
    "vgc: 0/10",
    "insider_gaming: 2/10",
@@ -51394,7 +51422,7 @@
    "eurogamer: 2/100",
    "dexerto_gta: 4/50",
    "rockstarintel: 9/10",
-   "gtaboom: 7/30",
+   "gtaboom: 6/30",
    "⚠️ reddit: HTTP Error 404: Not Found",
    "tg_gtavistar: 2/18",
    "tg_gta6deluxe: 8/13",
