@@ -1,6 +1,81 @@
 {
  "stories": [
   {
+   "id": "954dd5a500d7",
+   "title": "В новом патче для GTA 6 скрытно усложнили систему отношений Джейсона и Лусии",
+   "first_seen": "2026-12-30T05:01:23Z",
+   "updated": "2026-12-30T08:10:53Z",
+   "items": [
+    {
+     "id": "954dd5a500d7",
+     "src": "gnews_ru",
+     "src_name": "Google News RU",
+     "outlet": "PlayGround.ru",
+     "group": "media_ru",
+     "weight": 40,
+     "alert": true,
+     "title": "В новом патче для GTA 6 скрытно усложнили систему отношений Джейсона и Лусии",
+     "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNQkJId1ltQVMzWlhhLUlnWDFMV2p0OUFtN2lfU1hVM1RiYUlJbzhOQk1GRExVR3R3WGlmY0dScnk2VUJpcFpWZ001QjNDdjQ5b09jNkV6YVFrd2pNdEM0dVBtWkxQODZfM0tIZ1hHUWVySThDZ054c05wZnlrSG1TTE10dlZBTHEtZmFBNklxMU93cUY0ellaR0RnbGJYYjRkTW56RUlQUkw4cEd1UTh6RktlYUhKcER4NFQ1QU1aWTdqc19B?oc=5",
+     "ts": "2026-12-29T22:10:03Z",
+     "summary": ""
+    },
+    {
+     "id": "8764085cd544",
+     "src": "gnews_ru",
+     "src_name": "Google News RU",
+     "outlet": "Tribuna.com",
+     "group": "media_ru",
+     "weight": 40,
+     "alert": true,
+     "title": "Rockstar без предупреждения усложнила систему отношений Джейсона и Лусии в GTA 6",
+     "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPYllCUTd0TkpXS1RWQkgwczZzRTNsRzlUYmFNc3lYVTVEQ1JlU1NWd2ZYbHdwY0RybkxYRTliS2JEN2xjb1VTb0lLTDJ2elhoZUc3NUZmZlctaWRxNVU3ei0zYWg2Mjg3SjY1M1pQdVFUNXVMaXdhWEtWS3lZWXZ6ZXl1NGpFM2lWYVk3Y3pudU9KM0ljWlZkN0xBazVwR1I4TEhreDNLRVLSAa4BQVVfeXFMT0xaVDdUNkFzd1NQdkhFQXlqM2RiMHpUTkppbnJhUjRja3o4Sjl5amVHOFJWREFHRzNfcWRMTWJUS2M0S0x3QVhhQ3RVc21KNWtOWnJiSE16YXBYQ0lJMVJ3eVI1NTl6eFpwSS03V28zbjZpRlhoN2pMdFBRbUkwVU12S19ZR1hfeXJKM3VZZEFjNWN2NWlxTGdsZEpYR3lHY00zTEw4aHNKbklHWVB3?oc=5",
+     "ts": "2026-12-30T07:15:24Z",
+     "summary": ""
+    }
+   ],
+   "tags": [],
+   "score": 48,
+   "level": "PROBABLE",
+   "alerted": "",
+   "status": "new"
+  },
+  {
+   "id": "3189d3e6b5be",
+   "title": "Best Ways to Make Money - GTA 6 Guide",
+   "first_seen": "2026-12-30T08:10:53Z",
+   "updated": "2026-12-30T08:10:53Z",
+   "items": [
+    {
+     "id": "3189d3e6b5be",
+     "src": "gnews_en",
+     "src_name": "Google News EN",
+     "outlet": "IGN",
+     "group": "media",
+     "weight": 70,
+     "alert": true,
+     "title": "Best Ways to Make Money - GTA 6 Guide",
+     "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9nVDljUlAzNDBBM0cyZGNseVo1UE5qWVlOc25SeTJQOGhXcjF4U05FTS0tWVVWbFR0S3Vic1hKbzJMU3h3UHNDSnphdjVoTmJqY3BqbnRwV1ZFa3p2N0FtaFFSRXlmQQ?oc=5",
+     "ts": "2026-12-30T06:49:00Z",
+     "summary": ""
+    }
+   ],
+   "tags": [],
+   "score": 70,
+   "level": "PROBABLE",
+   "alerted": "",
+   "status": "new",
+   "ai": {
+    "title_ru": "💸 Лучшие способы заработка в GTA 6 — гайд от IGN",
+    "summary": "IGN выпустил гайд по лучшим способам заработка в GTA 6. В материале собраны советы и тактики для фарма денег в игре.",
+    "idea": "Короткий топ-3 способов заработка в GTA 6 с таймерами и суммами — зритель сразу видит, что выгоднее и быстрее.",
+    "hook": "Топ быстрых заработков в GTA 6 — что выгоднее всего прямо сейчас?",
+    "stars": 3,
+    "scale": 5,
+    "model": "GigaChat-3-Ultra",
+    "at": "2026-12-30T08:10:57Z"
+   }
+  },
+  {
    "id": "e7dc7872362a",
    "title": "GeForce RTX 5070 Ti delivers up to 30 native FPS in GTA VI LMB v0.9.1 with DLSS 5 and Path Tracing with first-person mode",
    "first_seen": "2026-12-30T02:31:10Z",
@@ -1099,32 +1174,6 @@
    ],
    "tags": [],
    "score": 50,
-   "level": "PROBABLE",
-   "alerted": "",
-   "status": "new"
-  },
-  {
-   "id": "954dd5a500d7",
-   "title": "В новом патче для GTA 6 скрытно усложнили систему отношений Джейсона и Лусии",
-   "first_seen": "2026-12-30T05:01:23Z",
-   "updated": "2026-12-30T05:01:23Z",
-   "items": [
-    {
-     "id": "954dd5a500d7",
-     "src": "gnews_ru",
-     "src_name": "Google News RU",
-     "outlet": "PlayGround.ru",
-     "group": "media_ru",
-     "weight": 40,
-     "alert": true,
-     "title": "В новом патче для GTA 6 скрытно усложнили систему отношений Джейсона и Лусии",
-     "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNQkJId1ltQVMzWlhhLUlnWDFMV2p0OUFtN2lfU1hVM1RiYUlJbzhOQk1GRExVR3R3WGlmY0dScnk2VUJpcFpWZ001QjNDdjQ5b09jNkV6YVFrd2pNdEM0dVBtWkxQODZfM0tIZ1hHUWVySThDZ054c05wZnlrSG1TTE10dlZBTHEtZmFBNklxMU93cUY0ellaR0RnbGJYYjRkTW56RUlQUkw4cEd1UTh6RktlYUhKcER4NFQ1QU1aWTdqc19B?oc=5",
-     "ts": "2026-12-29T22:10:03Z",
-     "summary": ""
-    }
-   ],
-   "tags": [],
-   "score": 40,
    "level": "PROBABLE",
    "alerted": "",
    "status": "new"
@@ -50073,41 +50122,15 @@
    "level": "PROBABLE",
    "alerted": "",
    "status": "new"
-  },
-  {
-   "id": "db0b3501e516",
-   "title": "Из GTA 6 могли вырезать более 500 песен",
-   "first_seen": "2026-12-23T08:10:58Z",
-   "updated": "2026-12-23T08:10:58Z",
-   "items": [
-    {
-     "id": "db0b3501e516",
-     "src": "gnews_ru",
-     "src_name": "Google News RU",
-     "outlet": "Plugged In Ru",
-     "group": "media_ru",
-     "weight": 40,
-     "alert": true,
-     "title": "Из GTA 6 могли вырезать более 500 песен",
-     "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE15SEhvWWxITm9yNzl4VUZuczhBWHYtTGVUc1NLQ2VxelJVbHh0enB0azlQMjY1eTBNQXdrVkUxS3h3VEV5elZqaW5qYXpoUTAtbVh1aXIzTVAzbTBha24zOFdCRU90OVB6TE5ENVdFa1p6S09Kcm1DR2I0bw?oc=5",
-     "ts": "2026-12-23T07:58:00Z",
-     "summary": ""
-    }
-   ],
-   "tags": [],
-   "score": 40,
-   "level": "PROBABLE",
-   "alerted": "",
-   "status": "new"
   }
  ],
  "meta": {
   "started": "2026-10-14T06:27:48Z",
-  "last_run": "2026-12-30T08:01:25Z",
+  "last_run": "2026-12-30T08:11:17Z",
   "last_log": [
-   "⚠️ rockstar_site: HTTP Error 429: Too Many Requests",
-   "⚠️ gnews_en: HTTP Error 429: Too Many Requests",
-   "⚠️ gnews_ru: HTTP Error 429: Too Many Requests",
+   "rockstar_site: 0/2",
+   "gnews_en: 97/100",
+   "gnews_ru: 85/100",
    "gamesbeat: 0/10",
    "vgc: 0/10",
    "insider_gaming: 2/10",
