@@ -1,6 +1,32 @@
 {
  "stories": [
   {
+   "id": "e100322e7fbb",
+   "title": "В GTA 6 тихо вдвое сократили таймер распада отношений Джейсона и Лусии",
+   "first_seen": "2026-12-30T01:40:58Z",
+   "updated": "2026-12-30T01:40:58Z",
+   "items": [
+    {
+     "id": "e100322e7fbb",
+     "src": "gnews_ru",
+     "src_name": "Google News RU",
+     "outlet": "Techora.ru",
+     "group": "media_ru",
+     "weight": 40,
+     "alert": true,
+     "title": "В GTA 6 тихо вдвое сократили таймер распада отношений Джейсона и Лусии",
+     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9jTFRKNTljeTVnVUhPaEI5TTlkWkpjeDBONUpmVFVFalVxT01mQVo0STRCWHM0dUZrQXpWbFI0emsySmExRmZfdllzd1NYbTd6XzV3RGlsbThuUVhZQ09RREJHdjlHUXlvX3JqVDNETWlGUQ?oc=5",
+     "ts": "2026-12-30T01:36:09Z",
+     "summary": ""
+    }
+   ],
+   "tags": [],
+   "score": 40,
+   "level": "PROBABLE",
+   "alerted": "",
+   "status": "new"
+  },
+  {
    "id": "35b468020090",
    "title": "GTA 6 Garage prices and locations",
    "first_seen": "2026-12-30T00:50:57Z",
@@ -51223,56 +51249,15 @@
    "level": "PROBABLE",
    "alerted": "late",
    "status": "new"
-  },
-  {
-   "id": "070d5241de54",
-   "title": "‘GTA 6' Rumors Claim Five New Chapters Are Coming - But Rockstar Hasn't Confirmed Them",
-   "first_seen": "2026-12-22T23:10:56Z",
-   "updated": "2026-12-23T01:31:11Z",
-   "items": [
-    {
-     "id": "070d5241de54",
-     "src": "gnews_en",
-     "src_name": "Google News EN",
-     "outlet": "NewsBreak: Local News & Alerts",
-     "group": "media",
-     "weight": 50,
-     "alert": true,
-     "title": "‘GTA 6' Rumors Claim Five New Chapters Are Coming - But Rockstar Hasn't Confirmed Them",
-     "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPSG40NWxzVDZubkVWY3hnTk92QW9rMngtb1FvR2h6SDhuUm9TV3J1elBiblZTVVZQc3R5dmhKNk5MUEV0Y3ZzdjRDQ0lNaXBXRWdNdTlWQ1lRTjVUbzNDSGs5eGhvRWF1VGVYUXpBU0dnaDFJVG1lTmlrWkhtZDlZUlNocmJyZERWbWEyUDhJZUN4ODYxYXJZU3BNZmlDYjdJZ3htb0RFcEZUdmVmNzNuaVF3SlY1bHNzUzRkSm9vTHBNRFRVaEM3amtZVUJXSUMySUVuOS10cw?oc=5",
-     "ts": "2026-12-22T20:04:25Z",
-     "summary": ""
-    },
-    {
-     "id": "5b42671f0118",
-     "src": "gnews_en",
-     "src_name": "Google News EN",
-     "outlet": "Nacionale",
-     "group": "media",
-     "weight": 50,
-     "alert": true,
-     "title": "Is GTA 6 getting five new story chapters in January? Rockstar hasn't announced any expansion",
-     "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNRk9nOXAtbU13d3poa0hKWW9iRUdQZTNLY3RpZkRmYTM5SzgtdDZUM2o0Qk9TaTRsd1g3ZDJUdkFrZUJqM1FiNWNNOWJRb1gyejRvODA0SjhXTlJlMUQwaEMtM2s5dk0zb24taks3ZGFtYlZEVVphRUVhMUFFVmFHY3FVdU94V253WVNDdVFCMEJBNHNQVjJ3TEVTODBvc3pOelZQRy1xTjluMXlKSnJSY0VFTG9kbk9GVEE?oc=5",
-     "ts": "2026-12-23T01:06:58Z",
-     "summary": ""
-    }
-   ],
-   "tags": [
-    "анонс"
-   ],
-   "score": 73,
-   "level": "PROBABLE",
-   "alerted": "late",
-   "status": "new"
   }
  ],
  "meta": {
   "started": "2026-10-14T06:27:48Z",
-  "last_run": "2026-12-30T01:31:09Z",
+  "last_run": "2026-12-30T01:40:58Z",
   "last_log": [
    "rockstar_site: 0/1",
    "gnews_en: 97/100",
-   "gnews_ru: 93/100",
+   "gnews_ru: 91/100",
    "gamesbeat: 0/10",
    "vgc: 0/10",
    "insider_gaming: 2/10",
