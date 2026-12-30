@@ -50635,40 +50635,14 @@
    "level": "PROBABLE",
    "alerted": "",
    "status": "new"
-  },
-  {
-   "id": "a27c7ae77f52",
-   "title": "How to get bulletproof cars in GTA 6 and stay protected from gunfire",
-   "first_seen": "2026-12-23T19:51:04Z",
-   "updated": "2026-12-23T19:51:04Z",
-   "items": [
-    {
-     "id": "a27c7ae77f52",
-     "src": "gnews_en",
-     "src_name": "Google News EN",
-     "outlet": "GamesRadar+",
-     "group": "media",
-     "weight": 50,
-     "alert": true,
-     "title": "How to get bulletproof cars in GTA 6 and stay protected from gunfire",
-     "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBHdzVOckF4d1NKUEQ0eVdoSXk2NXZLWl9RVTJDMGN0Q3QzQUdxa3oyZUZraVpBRkxycVVEa1R6a1NZZEYtSk4tWlNHMzZjeUJEWDluNXdQOFY0aklXRXdsNGhNbS1yOFJKRTF3TXQxakJnR3h0Vm1LQWxZbmdvQQ?oc=5",
-     "ts": "2026-12-23T16:24:07Z",
-     "summary": ""
-    }
-   ],
-   "tags": [],
-   "score": 50,
-   "level": "PROBABLE",
-   "alerted": "",
-   "status": "new"
   }
  ],
  "meta": {
   "started": "2026-10-14T06:27:48Z",
-  "last_run": "2026-12-30T19:51:01Z",
+  "last_run": "2026-12-30T20:01:39Z",
   "last_log": [
-   "rockstar_site: 0/2",
-   "gnews_en: 99/100",
+   "⚠️ rockstar_site: HTTP Error 429: Too Many Requests",
+   "⚠️ gnews_en: HTTP Error 429: Too Many Requests",
    "gnews_ru: 86/100",
    "gamesbeat: 0/10",
    "vgc: 0/10",
