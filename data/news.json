@@ -50035,82 +50035,17 @@
    "level": "PROBABLE",
    "alerted": "",
    "status": "new"
-  },
-  {
-   "id": "a63af97a18c0",
-   "title": "Анонс Grand Theft Auto VI в Twitter cтал самым популярным постом о видеоиграх в истории",
-   "first_seen": "2026-12-23T08:40:57Z",
-   "updated": "2026-12-23T08:40:57Z",
-   "items": [
-    {
-     "id": "a63af97a18c0",
-     "src": "gnews_ru",
-     "src_name": "Google News RU",
-     "outlet": "Клуб DNS",
-     "group": "media_ru",
-     "weight": 40,
-     "alert": true,
-     "title": "Анонс Grand Theft Auto VI в Twitter cтал самым популярным постом о видеоиграх в истории",
-     "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOSndGMGZVay1PQnNvcnBvcWJadG1JQkdmZk4xQzYzVWRYQVdzNUtrYjFnX1V4WG1KYkxHTDFIcWt6b3ZFOXBDWjE1NFJ2Wnc5THNEZlRGcUU4OGxsOGxzVElBS2d6WWlHR3QzdU8zRHp4OXpxajhQbGlXaHBEczBkanJsVTFBS1NsYnhVc3lCbnYtZnlvV0d6QzZkNHI4TlF3YTBidC1mdWhvWUs5VWlWQ0R1QmVaOFhvMURGazBlWdIBxAFBVV95cUxPNUp2TWg2OGJBZkJyS3RVT0h2N29KdlA3aEd0RW9VYWI5OU85Vk10c0s1NllBU0tWV2xvSlRaTHlTbkh5Q0hFeUl1MnA2YkU3M1h6Sm9CejItM3FvdWUtU2tuZVdkRjI4YkNHaVRicE1rVFQ3bWxySUI3dHNhNEZNT05nUjFFSTJreGlCbFdETzMzQWRINnZROE10YVhlQW1rWmdnYTMxTzZOUi1zV2hlU0FfRkJTbE9vQXU2MXJXamhGM2ZO?oc=5",
-     "ts": "2026-12-23T07:44:45Z",
-     "summary": ""
-    }
-   ],
-   "tags": [
-    "анонс"
-   ],
-   "score": 55,
-   "level": "PROBABLE",
-   "alerted": "yellow",
-   "status": "new",
-   "ai": {
-    "title_ru": "Твит GTA 6 — самый популярный игровой пост в истории",
-    "summary": "По данным Клуб DNS, твит с анонсом Grand Theft Auto VI стал самым популярным постом о видеоиграх в истории Twitter. Это зафиксированный рекорд по вовлечению для игрового анонса.",
-    "idea": "Считаем реакции на твит GTA 6 в реальном времени и сравниваем с другими рекордами — зрителям нравится видеть цифры и «корону» поста.",
-    "hook": "Твит GTA 6 официально стал самым популярным игровым постом в истории Twitter.",
-    "stars": 4,
-    "scale": 5,
-    "model": "GigaChat-3-Ultra",
-    "at": "2026-12-23T08:41:02Z"
-   },
-   "msg_id": 3981
-  },
-  {
-   "id": "ed25eb054eb8",
-   "title": "Актёр в роли Джейсона в Grand Theft Auto 6 был шокирован, когда фанаты GTA вышли на его след",
-   "first_seen": "2026-12-23T08:31:13Z",
-   "updated": "2026-12-23T08:31:13Z",
-   "items": [
-    {
-     "id": "ed25eb054eb8",
-     "src": "gnews_ru",
-     "src_name": "Google News RU",
-     "outlet": "Igromania.ru",
-     "group": "media_ru",
-     "weight": 40,
-     "alert": true,
-     "title": "Актёр в роли Джейсона в Grand Theft Auto 6 был шокирован, когда фанаты GTA вышли на его след",
-     "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOS3Z1NWpfY0d1Q2U3TXNXdHB0TjdXbDNYcmI2ZHBtM3hUMUR5UEcydXBkRDNISm9FWWxJX0xDVEd6Zk05VGs2SW4tUkxHZmRpWHA2VWVZNmd0eUhSTmE0amJXQVV1QkFrM0RrTzZHTUliLUtJWlRUcGR4V08xUzNIa3RuWUpKRmlnWVZacHlBcEZsMVpMMUZFT1FsQWFFakJ2eEY1S2EtcG5lMjVnRjE0UmdwdkktZzNXSk1ZdllmRzNUWTF1NTNiWTFpQTdfbzh6WFE?oc=5",
-     "ts": "2026-12-23T08:22:05Z",
-     "summary": ""
-    }
-   ],
-   "tags": [],
-   "score": 40,
-   "level": "PROBABLE",
-   "alerted": "",
-   "status": "new"
   }
  ],
  "meta": {
   "started": "2026-10-14T06:27:48Z",
-  "last_run": "2026-12-30T08:31:11Z",
+  "last_run": "2026-12-30T08:41:31Z",
   "last_log": [
-   "⚠️ rockstar_site: HTTP Error 429: Too Many Requests",
-   "gnews_en: 97/100",
-   "gnews_ru: 85/100",
+   "⚠️ rockstar_site: HTTP Error 503: Service Unavailable",
+   "⚠️ gnews_en: HTTP Error 503: Service Unavailable",
+   "⚠️ gnews_ru: HTTP Error 503: Service Unavailable",
    "gamesbeat: 0/10",
-   "vgc: 0/10",
+   "⚠️ vgc: HTTP Error 403: Forbidden",
    "insider_gaming: 2/10",
    "ign: 2/20",
    "eurogamer: 2/100",
@@ -50119,7 +50054,7 @@
    "gtaboom: 6/30",
    "⚠️ reddit: HTTP Error 404: Not Found",
    "tg_gtavistar: 2/18",
-   "tg_gta6deluxe: 6/13",
+   "tg_gta6deluxe: 5/13",
    "tg_gta6_m: 0/0",
    "tg_gta6newsdaily: 0/17"
   ],
