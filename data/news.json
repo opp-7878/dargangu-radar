@@ -1,6 +1,98 @@
 {
  "stories": [
   {
+   "id": "f58e88be77b3",
+   "title": "Incoming GTA 6 PS5 Update Leak Reveals Major Change",
+   "first_seen": "2026-12-30T14:31:15Z",
+   "updated": "2026-12-30T14:31:15Z",
+   "items": [
+    {
+     "id": "f58e88be77b3",
+     "src": "gnews_en",
+     "src_name": "Google News EN",
+     "outlet": "Yahoo Tech",
+     "group": "media",
+     "weight": 50,
+     "alert": true,
+     "title": "Incoming GTA 6 PS5 Update Leak Reveals Major Change",
+     "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOVUVYaXRXTFFFR093ZlJ5cEZGMEc2REFNOWJvWXMxNVlWSWdrSE1WVDdaY0p6MWZDR1RRVDdLMFZaVzNwZUI0OHJYLUQ4NzIybFlXa29Tdm1reThMV1drNkY1ZFVtdkFRY3B5cm5YTjNONTBMV0pIMkFFR0Q5Y0Fic1VaTQ?oc=5",
+     "ts": "2026-12-30T13:30:00Z",
+     "summary": ""
+    }
+   ],
+   "tags": [
+    "анонс",
+    "слив"
+   ],
+   "score": 65,
+   "level": "SPECULATION",
+   "alerted": "yellow",
+   "status": "new",
+   "ai": {
+    "title_ru": "Слив обновления GTA 6 на PS5: что изменилось",
+    "summary": "По информации Yahoo Tech, в сеть слили детали грядущего обновления GTA 6 на PS5. В утечке говорят о крупном изменении, но Rockstar официально это не подтверждала.",
+    "idea": "Коротко разбираем, что именно поменяют на PS5 по сливу, и проверяем, насколько это реально. Зрителю важно понять, ждать ли патч и что он даст.",
+    "hook": "Слили обновление GTA 6 на PS5 — вот что реально изменится.",
+    "stars": 4,
+    "scale": 5,
+    "model": "GigaChat-3-Ultra",
+    "at": "2026-12-30T14:31:19Z"
+   },
+   "msg_id": 4214
+  },
+  {
+   "id": "13fdd25626fd",
+   "title": "We Traced GTA 6’s Viral Bigfoot Statue Clip to a Billboard Facing the Other Way",
+   "first_seen": "2026-12-30T14:31:15Z",
+   "updated": "2026-12-30T14:31:15Z",
+   "items": [
+    {
+     "id": "13fdd25626fd",
+     "src": "gnews_en",
+     "src_name": "Google News EN",
+     "outlet": "GTA BOOM",
+     "group": "media",
+     "weight": 50,
+     "alert": true,
+     "title": "We Traced GTA 6’s Viral Bigfoot Statue Clip to a Billboard Facing the Other Way",
+     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNRmI4RUR1SVI0WWVJTzdITmNub0xhcFVVNDc2RHVjUTkySFlldjQtR05SMzQwVVFaLVlkeEduUDJKWnpqNEsxbmJFeXRfVDl2NWt5ekJIQlh4Q001TXhWc040d2N1ZzZJRDY4WWI1YVpibG1oU1FYWklQWVpjNy04SWtqOXVIbXlCbUNuRWlZa3pUbmNiRktEUXBlYTFvQ3Y0V0E?oc=5",
+     "ts": "2026-12-30T14:18:58Z",
+     "summary": ""
+    }
+   ],
+   "tags": [],
+   "score": 50,
+   "level": "PROBABLE",
+   "alerted": "",
+   "status": "new"
+  },
+  {
+   "id": "5f8c4019dd68",
+   "title": "How to Fast Travel in GTA 6: Taxi, RydeMe, Train and Ferry",
+   "first_seen": "2026-12-30T14:31:15Z",
+   "updated": "2026-12-30T14:31:15Z",
+   "items": [
+    {
+     "id": "5f8c4019dd68",
+     "src": "gnews_en",
+     "src_name": "Google News EN",
+     "outlet": "adigitalboom.com",
+     "group": "media",
+     "weight": 50,
+     "alert": true,
+     "title": "How to Fast Travel in GTA 6: Taxi, RydeMe, Train and Ferry",
+     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBQVV9fbG04WmI4T2puOGtPNFo4LU1uYXNIQ1FTMUhrdVVVanR1OFMxdHZHR3U3akl2MmJ5VmFQYVE0Snp1UjRRbXFLWFhUT25GOXB2WWZfMy1mc0hqZUNXT19UNDhEQkpQbGNDSg?oc=5",
+     "ts": "2026-12-30T14:22:20Z",
+     "summary": ""
+    }
+   ],
+   "tags": [],
+   "score": 50,
+   "level": "PROBABLE",
+   "alerted": "",
+   "status": "new"
+  },
+  {
    "id": "0b79cfe43ef6",
    "title": "Michael Jai White on GTA VI Pay and Royalties",
    "first_seen": "2026-12-30T14:21:10Z",
@@ -50014,10 +50106,10 @@
  ],
  "meta": {
   "started": "2026-10-14T06:27:48Z",
-  "last_run": "2026-12-30T14:21:10Z",
+  "last_run": "2026-12-30T14:31:19Z",
   "last_log": [
    "rockstar_site: 0/2",
-   "gnews_en: 96/100",
+   "gnews_en: 97/100",
    "gnews_ru: 79/100",
    "gamesbeat: 0/10",
    "vgc: 0/10",
