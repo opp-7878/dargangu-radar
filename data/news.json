@@ -51382,11 +51382,11 @@
  ],
  "meta": {
   "started": "2026-10-14T06:27:48Z",
-  "last_run": "2026-12-30T00:20:58Z",
+  "last_run": "2026-12-30T00:31:11Z",
   "last_log": [
-   "rockstar_site: 0/1",
-   "gnews_en: 97/100",
-   "gnews_ru: 96/100",
+   "⚠️ rockstar_site: HTTP Error 429: Too Many Requests",
+   "⚠️ gnews_en: HTTP Error 429: Too Many Requests",
+   "gnews_ru: 92/100",
    "gamesbeat: 0/10",
    "vgc: 0/10",
    "insider_gaming: 2/10",
