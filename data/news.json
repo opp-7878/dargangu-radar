@@ -1,6 +1,32 @@
 {
  "stories": [
   {
+   "id": "1d1bed9bbf2d",
+   "title": "В GTA 6 нашли ещё одно скрытое изменение",
+   "first_seen": "2026-12-30T06:40:56Z",
+   "updated": "2026-12-30T06:40:56Z",
+   "items": [
+    {
+     "id": "1d1bed9bbf2d",
+     "src": "gnews_ru",
+     "src_name": "Google News RU",
+     "outlet": "Igromania.ru",
+     "group": "media_ru",
+     "weight": 40,
+     "alert": true,
+     "title": "В GTA 6 нашли ещё одно скрытое изменение",
+     "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQbVNOZkdJOXNfSGN6RmNYQjd1ZzVBUjQ1cGF0OG1penpIU24wWnQxbTVmOXMzOHdNS1o1RnpEYkMtSk5MVXREdmFtRnhYWkgyZGw3UG1jZTA3eTQ3RUVEeGU5aFZWcWY1RjFITkh2S3NDQXloYmFuMkZIUTN0WGdXSklLMGQ0QXUzajZIT1ZNekQ0VUI3d2VLb1BOYw?oc=5",
+     "ts": "2026-12-30T06:28:20Z",
+     "summary": ""
+    }
+   ],
+   "tags": [],
+   "score": 40,
+   "level": "PROBABLE",
+   "alerted": "",
+   "status": "new"
+  },
+  {
    "id": "b4026b14ba08",
    "title": "GTA VI Hype vs. Real Cash Flow: Own Take-Two Interactive or Hide in Visa’s Tollbooth?",
    "first_seen": "2026-12-29T13:50:55Z",
@@ -50476,11 +50502,11 @@
  ],
  "meta": {
   "started": "2026-10-14T06:27:48Z",
-  "last_run": "2026-12-30T06:31:12Z",
+  "last_run": "2026-12-30T06:40:56Z",
   "last_log": [
-   "⚠️ rockstar_site: HTTP Error 429: Too Many Requests",
+   "rockstar_site: 0/2",
    "gnews_en: 97/100",
-   "gnews_ru: 86/100",
+   "gnews_ru: 85/100",
    "gamesbeat: 0/10",
    "vgc: 0/10",
    "insider_gaming: 2/10",
