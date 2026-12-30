@@ -1,6 +1,43 @@
 {
  "stories": [
   {
+   "id": "77045f341ee5",
+   "title": "'GTA 6' Brings Back Niko Bellic As A Hitman, And Jimmy De Santa Shows Up Grown Up At A Nightclub",
+   "first_seen": "2026-12-30T03:20:56Z",
+   "updated": "2026-12-30T03:20:56Z",
+   "items": [
+    {
+     "id": "77045f341ee5",
+     "src": "gnews_en",
+     "src_name": "Google News EN",
+     "outlet": "Forbes",
+     "group": "media",
+     "weight": 60,
+     "alert": true,
+     "title": "'GTA 6' Brings Back Niko Bellic As A Hitman, And Jimmy De Santa Shows Up Grown Up At A Nightclub",
+     "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOa3dDbHdqRTh1Tzg0aHpYN1RaNEl3THhOOWFHaGtRdGY5V095Y3ZCTC1nU0xDRmllRWNfN0Zwa2c4RGJoRXYxRHB4N0RVdVdocjB0OThRU3AxVWc0OG04azJlVGtPMFNudTNsbDBpOExJemNLNEN1U3k0RWxxZUlFNkM2bm5Oay1aV3I2cFp6Q2RLNmYxa2RkXzVnQWRCVWJQOHJLbDJrcGV0dGx1Z1JNR1pza0VLcE5vOENHTXVUV0ZOb1pYeHR0X0dibF9FVG42ZWIzWmNKTlFRdEJtdlhRbQ?oc=5",
+     "ts": "2026-12-30T03:06:24Z",
+     "summary": ""
+    }
+   ],
+   "tags": [],
+   "score": 60,
+   "level": "PROBABLE",
+   "alerted": "yellow",
+   "status": "new",
+   "ai": {
+    "title_ru": "Нико Беллик и Джимми вернулись? Слив по GTA 6",
+    "summary": "По данным Forbes, в GTA 6 вернутся Нико Беллик в роли наёмного убийцы и повзрослевший Джимми Де Санта в ночном клубе. Официально Rockstar это не подтверждала.",
+    "idea": "Короткий разбор: кого из старых героев якобы заметили и почему это может быть фейк. Зрителю интересно — любимые персонажи снова в деле.",
+    "hook": "Нико Беллик и повзрослевший Джимми в GTA 6? Вот что пишет Forbes.",
+    "stars": 4,
+    "scale": 5,
+    "model": "GigaChat-3-Ultra",
+    "at": "2026-12-30T03:21:00Z"
+   },
+   "msg_id": 4201
+  },
+  {
    "id": "623ecabb0de4",
    "title": "GTA 6 DualSense Edge settings for driving and aiming on PS5",
    "first_seen": "2026-12-30T03:10:56Z",
@@ -50805,41 +50842,15 @@
    "level": "PROBABLE",
    "alerted": "",
    "status": "new"
-  },
-  {
-   "id": "95f5c879eb97",
-   "title": "EA опасается конкуренции с GTA 6 и готова перенести релиз новой Battlefield",
-   "first_seen": "2026-12-23T03:20:56Z",
-   "updated": "2026-12-23T03:20:56Z",
-   "items": [
-    {
-     "id": "95f5c879eb97",
-     "src": "gnews_ru",
-     "src_name": "Google News RU",
-     "outlet": "Клуб DNS",
-     "group": "media_ru",
-     "weight": 40,
-     "alert": true,
-     "title": "EA опасается конкуренции с GTA 6 и готова перенести релиз новой Battlefield",
-     "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOLXFwYkRVTERPNzM1cVBxZHluelZCdDVveE1rbmM3MVZIRW92N3g1X0E0OVlJVWNtaVM3Tmh6X1F2cklRRnB5ZUdhRnVwaFJGeUt4VUVQR19vckt5TzkwUC0yTlJqLVAyOG5xYjl3TE1nM0g4RjJWYlJ4MDhPcGJoWTZoUzlmb281SXI2RnowWWtwRkVRSTFweTh0OV83bDc3ZUFFdVluX1UwSzNDOG9uWUJrQ3Q2MkttZmdnaTl30gHDAUFVX3lxTE5XT2NpRjNGY2VycTdJOEZYUzRLcVNPSkNDQ0ZYU2ZVNE9LUk5BNFBBWTV3ZUJoTXM1T0lZVVEwT1Z6YzA2UUFmTWh0OGdUU3hYWXpRRVRKcTdPeEpXSVhZd3F1NldtY2wtOEVoZjlTSmNseVZWS0w1Z0ZNdU50enVJNURGRW4xVjhGUmlwa0Rqb1owczREVDM1M2NiZ3pVS3JGTXF3SzBaT3B0NXQyaHVxeDBuU05fUTROenpHZjRXV2NvOA?oc=5",
-     "ts": "2026-12-22T20:08:03Z",
-     "summary": ""
-    }
-   ],
-   "tags": [],
-   "score": 40,
-   "level": "PROBABLE",
-   "alerted": "",
-   "status": "new"
   }
  ],
  "meta": {
   "started": "2026-10-14T06:27:48Z",
-  "last_run": "2026-12-30T03:10:56Z",
+  "last_run": "2026-12-30T03:21:01Z",
   "last_log": [
    "rockstar_site: 0/1",
    "gnews_en: 97/100",
-   "gnews_ru: 89/100",
+   "gnews_ru: 91/100",
    "gamesbeat: 0/10",
    "vgc: 0/10",
    "insider_gaming: 2/10",
@@ -50847,7 +50858,7 @@
    "eurogamer: 2/100",
    "dexerto_gta: 4/50",
    "rockstarintel: 9/10",
-   "gtaboom: 6/30",
+   "gtaboom: 5/30",
    "⚠️ reddit: HTTP Error 404: Not Found",
    "tg_gtavistar: 2/18",
    "tg_gta6deluxe: 7/13",
