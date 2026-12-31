@@ -1,6 +1,58 @@
 {
  "stories": [
   {
+   "id": "42f9a5f72a3c",
+   "title": "Блогер нашёл реальные прототипы локаций GTA 6 в Ки-Ларго",
+   "first_seen": "2026-12-31T17:10:56Z",
+   "updated": "2026-12-31T17:10:56Z",
+   "items": [
+    {
+     "id": "42f9a5f72a3c",
+     "src": "gnews_ru",
+     "src_name": "Google News RU",
+     "outlet": "SIMHOST",
+     "group": "media_ru",
+     "weight": 40,
+     "alert": true,
+     "title": "Блогер нашёл реальные прототипы локаций GTA 6 в Ки-Ларго",
+     "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQd0c4UDFUMG5MVjRWNlFuN051M1VBb3IwUzlJVS1zSVVGSkk3V3pxOGlYOWl5MEZvbWctTzVJZC1Xd2dNSmN4bnE2RXliWVV3LTJMd1VjS0tHRmxhemxQYU5ZOEd0bEdYSC1oUXJ0UWtfbC1UaWhxLU9uU3ljWjR5NHRQWXNvVzE2WFhyUHVoMVlzaVI0TlVr?oc=5",
+     "ts": "2026-12-31T10:52:20Z",
+     "summary": ""
+    }
+   ],
+   "tags": [],
+   "score": 40,
+   "level": "PROBABLE",
+   "alerted": "",
+   "status": "new"
+  },
+  {
+   "id": "e3a8c84986f5",
+   "title": "GTA 6 Karim Actor Explains Chapter 4's “Intimate” Scene",
+   "first_seen": "2026-12-31T17:10:56Z",
+   "updated": "2026-12-31T17:10:56Z",
+   "items": [
+    {
+     "id": "e3a8c84986f5",
+     "src": "gnews_en",
+     "src_name": "Google News EN",
+     "outlet": "TheGamer",
+     "group": "media",
+     "weight": 50,
+     "alert": true,
+     "title": "GTA 6 Karim Actor Explains Chapter 4's “Intimate” Scene",
+     "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOQjVqaDZxaXNJdVFtbThzLThhQm5QR1RnS1Q1d2d1c3F3ZFJEN3BzX0I5a1F4ZEtRX2dzMXVZWnczdzNUcl91bnFvSWgwbU5FZXFnbHgtWmt6dDI5d0JCcXAyMG9GOTNrc1pWU2QybUd6b0NOTlhlRXVWQ1hYZ0lwVXJIVTd4OFFBNXZ5OHhsekN5Qm80eFM0?oc=5",
+     "ts": "2026-12-31T17:00:21Z",
+     "summary": ""
+    }
+   ],
+   "tags": [],
+   "score": 50,
+   "level": "PROBABLE",
+   "alerted": "",
+   "status": "new"
+  },
+  {
    "id": "e4fe1d985d6b",
    "title": "YouTuber Travels to Real Key Lento and Meets GTA 6 NPCs While Touring Iconic Locations",
    "first_seen": "2026-12-30T17:01:25Z",
@@ -49738,11 +49790,11 @@
  ],
  "meta": {
   "started": "2026-10-14T06:27:48Z",
-  "last_run": "2026-12-31T17:01:23Z",
+  "last_run": "2026-12-31T17:10:56Z",
   "last_log": [
-   "⚠️ rockstar_site: HTTP Error 429: Too Many Requests",
-   "gnews_en: 95/100",
-   "gnews_ru: 90/100",
+   "rockstar_site: 0/2",
+   "gnews_en: 96/100",
+   "gnews_ru: 90/99",
    "gamesbeat: 2/10",
    "vgc: 0/10",
    "insider_gaming: 2/10",
