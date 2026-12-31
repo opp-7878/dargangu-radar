@@ -1,6 +1,32 @@
 {
  "stories": [
   {
+   "id": "9c627a629124",
+   "title": "QSSR upscaling added to GTA 6 PS5 on jailbroken consoles, boosting performance",
+   "first_seen": "2026-12-31T04:10:59Z",
+   "updated": "2026-12-31T04:10:59Z",
+   "items": [
+    {
+     "id": "9c627a629124",
+     "src": "gnews_en",
+     "src_name": "Google News EN",
+     "outlet": "Notebookcheck",
+     "group": "media",
+     "weight": 50,
+     "alert": true,
+     "title": "QSSR upscaling added to GTA 6 PS5 on jailbroken consoles, boosting performance",
+     "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOeEZUaG1NUWJBZ2JRdFJ1Q1Q1VEh4NnlpMGl1UTNnMjhEbnNPQlA4bGdJclVwYVNsSVdwdDNJbVNrTGhEUVBISlZhQXlwMnNQZEF4TWRHMVI1LVU4TFEzMHpPdGJCRUlfbDhIdTM1LVNHOVZnUm9sS0RjaGlmMzhJdkU0YlVjWWdBRFVtd3FYVmNQbkdDNmtNNXd1YktlUWZEMGNlOXhrMFowQXJqcGlLakZvR2FNSzF4bEZSR2ZRNA?oc=5",
+     "ts": "2026-12-31T03:59:00Z",
+     "summary": ""
+    }
+   ],
+   "tags": [],
+   "score": 50,
+   "level": "PROBABLE",
+   "alerted": "",
+   "status": "new"
+  },
+  {
    "id": "b18c6ec81361",
    "title": "[OPINION] Rockstar Is Missing Out on Huge GTA 6 PC Demand, and Fan Ports Prove It",
    "first_seen": "2026-12-30T18:31:29Z",
@@ -50627,11 +50653,11 @@
  ],
  "meta": {
   "started": "2026-10-14T06:27:48Z",
-  "last_run": "2026-12-31T04:01:28Z",
+  "last_run": "2026-12-31T04:10:59Z",
   "last_log": [
    "rockstar_site: 0/2",
-   "gnews_en: 98/100",
-   "⚠️ gnews_ru: HTTP Error 429: Too Many Requests",
+   "gnews_en: 97/100",
+   "gnews_ru: 85/100",
    "gamesbeat: 0/10",
    "vgc: 0/10",
    "insider_gaming: 1/10",
