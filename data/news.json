@@ -1,6 +1,34 @@
 {
  "stories": [
   {
+   "id": "1187eaad2b5d",
+   "title": "Некоторые геймеры уже смогли полностью пройти GTA VI на ПК при помощи неофициальных портов — VC",
+   "first_seen": "2026-12-31T00:41:12Z",
+   "updated": "2026-12-31T00:41:12Z",
+   "items": [
+    {
+     "id": "1187eaad2b5d",
+     "src": "gnews_ru",
+     "src_name": "Google News RU",
+     "outlet": "Клуб DNS",
+     "group": "media_ru",
+     "weight": 40,
+     "alert": true,
+     "title": "Некоторые геймеры уже смогли полностью пройти GTA VI на ПК при помощи неофициальных портов — VC",
+     "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNUk9RTzVXV09VWi1jZkZwU19ldldaSFVCcWdzRC1zTWdCV0YwT2ZiaUV0ZEVhVmJ3VG4zWDBQejBfZ0NhRHVvcXdITi1ONEFMc2M0bzlzUWRpdEtRLVV3NE1WMGc2Z0lnT0NuV05vd0dIbXJmaUlvUGx2aXMyVnBGM0ZBaXRLMUxRMzVYT2lsTEswZ29GaXJGU0I2QmdIdE9oSW1DS2FFc3NpMTd6aHFlQTE4dHp5ZW9WbGJaX2VR0gHDAUFVX3lxTE1iNk5wRXpjWFI3SVl0dVJjOFlMZ2ZyV0RiZE9ERWllS2JjSFVEQTE5NTVUZ3JfN1lIeEF6Ny1kc1YyUnRONW1FR1lMcHpzc0tDVDdCOW9pdVQzLUJsVmlrSnN1NHBXLWRXc1ZWbWROOFBYelBZME05TS1BY1BRUXZLbFBfcnY1cUExVVZmb1BBU0ZqRmVrWXFyMVBsRUpZVDN0V1RhZU1iTzhzREFER0VHVGl3dHptN0xaTVd6eEhUaFNnbw?oc=5",
+     "ts": "2026-12-30T19:35:22Z",
+     "summary": ""
+    }
+   ],
+   "tags": [
+    "ПК"
+   ],
+   "score": 55,
+   "level": "PROBABLE",
+   "alerted": "late",
+   "status": "new"
+  },
+  {
    "id": "dc14398728bd",
    "title": "GTA 6 - Best Quick Cash Spots for Easy Money",
    "first_seen": "2026-12-31T00:31:11Z",
@@ -50163,48 +50191,11 @@
    "level": "PROBABLE",
    "alerted": "",
    "status": "new"
-  },
-  {
-   "id": "72b5512f9859",
-   "title": "All GTA 6 Pistols - GTA 6 Guide",
-   "first_seen": "2026-12-24T00:31:12Z",
-   "updated": "2026-12-24T00:31:12Z",
-   "items": [
-    {
-     "id": "72b5512f9859",
-     "src": "gnews_en",
-     "src_name": "Google News EN",
-     "outlet": "IGN",
-     "group": "media",
-     "weight": 70,
-     "alert": true,
-     "title": "All GTA 6 Pistols - GTA 6 Guide",
-     "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE10bkhyUmRrRjk3Yi1jbm9LbUZqRGZmZ0ZUSS16UkxIa2d6LUVUZWJtZW9FTHNiNDZBY0VZb0xZRTNwQ0JodnBCOUJVZS1VTUx6?oc=5",
-     "ts": "2026-12-23T22:27:51Z",
-     "summary": ""
-    }
-   ],
-   "tags": [],
-   "score": 70,
-   "level": "PROBABLE",
-   "alerted": "yellow",
-   "status": "new",
-   "ai": {
-    "title_ru": "Все пистолеты GTA 6: полный разбор IGN",
-    "summary": "IGN опубликовал гайд по всем пистолетам в GTA 6. В материале собраны модели и особенности оружия, которые показали в игре.",
-    "idea": "Короткий топ-5 пистолетов GTA 6 по мнению IGN с быстрыми вставками из игры. Зрителю важно знать, какое оружие самое удобное и мощное.",
-    "hook": "Топ пистолетов GTA 6 по версии IGN — что реально стоит брать?",
-    "stars": 3,
-    "scale": 5,
-    "model": "GigaChat-3-Ultra",
-    "at": "2026-12-24T00:31:15Z"
-   },
-   "msg_id": 4010
   }
  ],
  "meta": {
   "started": "2026-10-14T06:27:48Z",
-  "last_run": "2026-12-31T00:31:11Z",
+  "last_run": "2026-12-31T00:41:12Z",
   "last_log": [
    "rockstar_site: 0/2",
    "gnews_en: 99/100",
