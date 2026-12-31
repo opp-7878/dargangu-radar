@@ -1,6 +1,73 @@
 {
  "stories": [
   {
+   "id": "497495253cd6",
+   "title": "Для GTA 6 на взломанной PS5 вышел мод с поддержкой QSSR - прирост производительности достигает 8,4%",
+   "first_seen": "2026-12-31T03:31:09Z",
+   "updated": "2026-12-31T03:31:09Z",
+   "items": [
+    {
+     "id": "497495253cd6",
+     "src": "gnews_ru",
+     "src_name": "Google News RU",
+     "outlet": "PlayGround.ru",
+     "group": "media_ru",
+     "weight": 40,
+     "alert": true,
+     "title": "Для GTA 6 на взломанной PS5 вышел мод с поддержкой QSSR - прирост производительности достигает 8,4%",
+     "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxONzBaS1Zma01wVmR2TW9mdXlJNnp0VW44VFFuX1FMMmY0ZUEtOFFkcWhJbzRTYU01MzBTaXRXMFdPTzViT0FUQnJIcTRUWjdxZVVMTDJTUERCOE5KSEpZTjFzMUxLRW1YUENyVTBBVUhSUDM0ZzFLb01SdGZKNGpfbURXRDFyVGhxeGpTNV9ncy16R0x3eklVV2UyMVQ3WmdoME10NkktSzF4cjl1WDdUWjdCMzBiaGI3dmNGalRRZVpzdFFLc2RvNVNIS1FqZUlCaEFXX1ZrMEFxYjA?oc=5",
+     "ts": "2026-12-31T03:13:32Z",
+     "summary": ""
+    }
+   ],
+   "tags": [],
+   "score": 40,
+   "level": "PROBABLE",
+   "alerted": "",
+   "status": "new"
+  },
+  {
+   "id": "6f5be2048f7e",
+   "title": "GTA 6 Steal the Cocaine: Tyrone’s Southside Robbery Tip at Aralia Court",
+   "first_seen": "2026-12-31T03:31:09Z",
+   "updated": "2026-12-31T03:31:09Z",
+   "items": [
+    {
+     "id": "6f5be2048f7e",
+     "src": "gtaboom",
+     "src_name": "GTA Boom",
+     "outlet": "",
+     "group": "fansite",
+     "weight": 45,
+     "alert": true,
+     "title": "GTA 6 Steal the Cocaine: Tyrone’s Southside Robbery Tip at Aralia Court",
+     "url": "https://www.gtaboom.com/gta-6-tyrone-southside-steal-the-cocaine-robbery-tip-b0e7",
+     "ts": "2026-12-31T03:21:35Z",
+     "summary": "Where to find Aralia Court in Southside, where to grab the stash in 206, what’s in optional apartment 006 and what Dook offers when he calls after..."
+    },
+    {
+     "id": "a32f7506cd61",
+     "src": "gnews_en",
+     "src_name": "Google News EN",
+     "outlet": "GTA BOOM",
+     "group": "media",
+     "weight": 50,
+     "alert": true,
+     "title": "GTA 6 Steal the Cocaine: Tyrone’s Southside Robbery Tip at Aralia Court",
+     "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNTVdQckZKWGlpMzZDSWFTUTJMbEFEelEtZ1RTWVdzVnRNUFBncy03anlnWW5xR29WbmxBN0dTV0VVRXRzdDY0SDJHeGJlanZmUW9qVzJIZDgtenRmRFBudmNaQi1pYzIzT19oR0FqYmVCVi10S1IzNWp6cTl4MV9fS1Bid0w4NUVD?oc=5",
+     "ts": "2026-12-31T03:24:13Z",
+     "summary": ""
+    }
+   ],
+   "tags": [],
+   "score": 58,
+   "level": "PROBABLE",
+   "alerted": "",
+   "status": "new",
+   "ai_fail": 1,
+   "ai_error": "ValueError: нет полей: title_ru,summary,idea,hook,stars"
+  },
+  {
    "id": "ebf982444aaf",
    "title": "GTA 6: Bird in the Hand Walkthrough",
    "first_seen": "2026-12-31T03:20:54Z",
@@ -50573,9 +50640,9 @@
  ],
  "meta": {
   "started": "2026-10-14T06:27:48Z",
-  "last_run": "2026-12-31T03:20:54Z",
+  "last_run": "2026-12-31T03:31:12Z",
   "last_log": [
-   "rockstar_site: 0/3",
+   "rockstar_site: 0/2",
    "gnews_en: 98/100",
    "gnews_ru: 85/100",
    "gamesbeat: 0/10",
@@ -50585,7 +50652,7 @@
    "eurogamer: 2/100",
    "dexerto_gta: 5/50",
    "rockstarintel: 10/10",
-   "gtaboom: 11/30",
+   "gtaboom: 12/30",
    "⚠️ reddit: HTTP Error 404: Not Found",
    "tg_gtavistar: 1/9",
    "tg_gta6deluxe: 3/13",
