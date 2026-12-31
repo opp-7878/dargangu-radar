@@ -50508,10 +50508,10 @@
  ],
  "meta": {
   "started": "2026-10-14T06:27:48Z",
-  "last_run": "2026-12-31T02:50:55Z",
+  "last_run": "2026-12-31T03:01:21Z",
   "last_log": [
-   "rockstar_site: 0/2",
-   "gnews_en: 98/100",
+   "⚠️ rockstar_site: HTTP Error 429: Too Many Requests",
+   "⚠️ gnews_en: HTTP Error 429: Too Many Requests",
    "gnews_ru: 85/100",
    "gamesbeat: 0/10",
    "vgc: 0/10",
