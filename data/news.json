@@ -1,6 +1,32 @@
 {
  "stories": [
   {
+   "id": "c3a17ecd8eb5",
+   "title": "GTA 6 Missions List: Every Story Mission by Chapter, and What You Can Miss",
+   "first_seen": "2026-12-31T06:31:09Z",
+   "updated": "2026-12-31T06:31:09Z",
+   "items": [
+    {
+     "id": "c3a17ecd8eb5",
+     "src": "gnews_en",
+     "src_name": "Google News EN",
+     "outlet": "Digital Boom",
+     "group": "media",
+     "weight": 50,
+     "alert": true,
+     "title": "GTA 6 Missions List: Every Story Mission by Chapter, and What You Can Miss",
+     "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE44TUpoOWRKamZzU2MxMTJ3Q240czZOOUM5NmxETnBOVVp4cmdSc3lQQjJtUk1mdWVvWEFGRFQ0Q2dBdmw5UWo0NUVHelNDNG93eXBEdUdrSnRHWlJhU1YtTC1n?oc=5",
+     "ts": "2026-12-31T01:18:12Z",
+     "summary": ""
+    }
+   ],
+   "tags": [],
+   "score": 50,
+   "level": "PROBABLE",
+   "alerted": "",
+   "status": "new"
+  },
+  {
    "id": "a3b343c82814",
    "title": "Actor Sues Rockstar Games Over GTA 6 Character Boobie",
    "first_seen": "2026-12-30T11:10:53Z",
@@ -50595,41 +50621,15 @@
    "level": "PROBABLE",
    "alerted": "",
    "status": "new"
-  },
-  {
-   "id": "be3bc307a5c9",
-   "title": "Гайд Grand Theft Auto 6 (ГТА 6) — как грабить банки, где найти все 22 банка и сколько можно заработать",
-   "first_seen": "2026-12-24T06:21:14Z",
-   "updated": "2026-12-24T06:21:14Z",
-   "items": [
-    {
-     "id": "be3bc307a5c9",
-     "src": "gnews_ru",
-     "src_name": "Google News RU",
-     "outlet": "Cubiq.ru",
-     "group": "media_ru",
-     "weight": 40,
-     "alert": true,
-     "title": "Гайд Grand Theft Auto 6 (ГТА 6) — как грабить банки, где найти все 22 банка и сколько можно заработать",
-     "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQZWZkcGYtWkZJSkRCcnBjYmVJbGxfNmFpa3hNdE5WS04wRkRldFowRXRkTDJzRnJsWnMxcEpqYi11YndIX0RBeUtsVzZheG9GRXprUTJYR0ZHd0dXVGV3dVk2cXdHaE92aWt0M0VSNkhrX1A3YlZQa3N0UU9PckJJTUpNRnZyVW91STQ4YUlGX01SdkJEYW5oU3lnSGJJOUk0SHVGbFZ5T0ZJRlhYUTA0Ni16dw?oc=5",
-     "ts": "2026-12-24T06:16:11Z",
-     "summary": ""
-    }
-   ],
-   "tags": [],
-   "score": 40,
-   "level": "PROBABLE",
-   "alerted": "",
-   "status": "new"
   }
  ],
  "meta": {
   "started": "2026-10-14T06:27:48Z",
-  "last_run": "2026-12-31T06:21:03Z",
+  "last_run": "2026-12-31T06:31:09Z",
   "last_log": [
    "rockstar_site: 0/3",
    "gnews_en: 97/100",
-   "gnews_ru: 84/100",
+   "⚠️ gnews_ru: HTTP Error 429: Too Many Requests",
    "gamesbeat: 0/10",
    "vgc: 0/10",
    "insider_gaming: 1/10",
