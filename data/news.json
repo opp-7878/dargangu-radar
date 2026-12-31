@@ -50126,13 +50126,13 @@
  ],
  "meta": {
   "started": "2026-10-14T06:27:48Z",
-  "last_run": "2026-12-31T00:10:55Z",
+  "last_run": "2026-12-31T00:21:29Z",
   "last_log": [
-   "rockstar_site: 0/3",
-   "gnews_en: 99/100",
-   "gnews_ru: 91/100",
+   "⚠️ rockstar_site: HTTP Error 503: Service Unavailable",
+   "⚠️ gnews_en: HTTP Error 503: Service Unavailable",
+   "⚠️ gnews_ru: HTTP Error 503: Service Unavailable",
    "gamesbeat: 0/10",
-   "vgc: 0/10",
+   "⚠️ vgc: HTTP Error 403: Forbidden",
    "insider_gaming: 1/10",
    "ign: 1/20",
    "eurogamer: 2/100",
