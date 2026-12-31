@@ -1,6 +1,32 @@
 {
  "stories": [
   {
+   "id": "01012baad51a",
+   "title": "Актёр GTA 6 Майкл Джай Уайт объяснил слова об играх",
+   "first_seen": "2026-12-31T23:11:13Z",
+   "updated": "2026-12-31T23:11:13Z",
+   "items": [
+    {
+     "id": "01012baad51a",
+     "src": "gnews_ru",
+     "src_name": "Google News RU",
+     "outlet": "SIMHOST",
+     "group": "media_ru",
+     "weight": 40,
+     "alert": true,
+     "title": "Актёр GTA 6 Майкл Джай Уайт объяснил слова об играх",
+     "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPOUVVMGNoWlgtQUI1YkZMSHNuVHNRN3RHWnNyckt1Z2s1NzM0a3NjajMzVWJCYTJvZ2hVYmw1SVlQbVR1VWN4Zkd5Tm1JLU5VcnlGaXZCR2FYb2xxa3htWmV2S0VzdTIxZ1NpaXdudElvbEttdXRyVUFNMW9GYVRHWkY2R1RkQnB3VE81NkdybmNxZw?oc=5",
+     "ts": "2026-12-31T16:53:12Z",
+     "summary": ""
+    }
+   ],
+   "tags": [],
+   "score": 40,
+   "level": "PROBABLE",
+   "alerted": "",
+   "status": "new"
+  },
+  {
    "id": "485f31b9c671",
    "title": "GTA 6: где найти тайную русалку и открыть тату",
    "first_seen": "2026-12-31T22:50:55Z",
@@ -49035,41 +49061,15 @@
    "level": "PROBABLE",
    "alerted": "",
    "status": "new"
-  },
-  {
-   "id": "9a39b73ab852",
-   "title": "All 4 Playable Video Games In GTA 6, Ranked",
-   "first_seen": "2026-12-24T23:10:51Z",
-   "updated": "2026-12-24T23:10:51Z",
-   "items": [
-    {
-     "id": "9a39b73ab852",
-     "src": "gnews_en",
-     "src_name": "Google News EN",
-     "outlet": "SVG",
-     "group": "media",
-     "weight": 50,
-     "alert": true,
-     "title": "All 4 Playable Video Games In GTA 6, Ranked",
-     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9fZHphOGkxdmRFV2tXZGpFMm1VN0JDRTljRGpCNldxbmd1OTN6bEdMSXdCT01mU21pQVlTNEpmVEYyXzFFUnRNRnBSNVM2dVMwZWFOUHRTR0xfNlFnZ19iUjdBd1dVU3V1VXhUcGh2cw?oc=5",
-     "ts": "2026-12-24T23:00:00Z",
-     "summary": ""
-    }
-   ],
-   "tags": [],
-   "score": 50,
-   "level": "PROBABLE",
-   "alerted": "",
-   "status": "new"
   }
  ],
  "meta": {
   "started": "2026-10-14T06:27:48Z",
-  "last_run": "2026-12-31T23:01:26Z",
+  "last_run": "2026-12-31T23:11:13Z",
   "last_log": [
-   "rockstar_site: 0/3",
-   "gnews_en: 94/100",
-   "gnews_ru: 80/86",
+   "⚠️ rockstar_site: HTTP Error 429: Too Many Requests",
+   "⚠️ gnews_en: HTTP Error 429: Too Many Requests",
+   "gnews_ru: 80/87",
    "gamesbeat: 2/10",
    "vgc: 0/10",
    "insider_gaming: 2/10",
