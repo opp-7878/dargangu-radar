@@ -1,6 +1,108 @@
 {
  "stories": [
   {
+   "id": "ad50d7ac3498",
+   "title": "GTA 6 has sold over 65 million copies, according to new analyst estimates",
+   "first_seen": "2026-12-31T16:40:53Z",
+   "updated": "2026-12-31T17:31:14Z",
+   "items": [
+    {
+     "id": "ad50d7ac3498",
+     "src": "gnews_en",
+     "src_name": "Google News EN",
+     "outlet": "TweakTown",
+     "group": "media",
+     "weight": 50,
+     "alert": true,
+     "title": "GTA 6 is the ninth best-selling game of all time with 65 million copies sold, analyst firm estimates",
+     "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOQUVFa0NoQm1ET3U5NnVvTV94RkdiMFJfTXlRaTZIdVFpOGo0NFpRdmcxcFp2MHhMREtHZ0FRbFZNNjV0OEpZYWFWc0VhX3BSRVVrZGxlVU5DQ2k3TG5uNS0zY3dRTUpSM2ZmaThGN3Y2bEpFY2hoMmNEbWNUNkw2dDAzVVVwaGR2a1FuZ0pSVXluTEt3QUs0ZlFSQUM1MGtSQzhHXzNpY093VXlXbEpEalFWVkFvdS1IbFpjWnRMMjVobm1KQS1YaTR2U1VwMEpWNUlMY0RFcE5Bd1ZIeUVYWEJR?oc=5",
+     "ts": "2026-12-31T16:20:04Z",
+     "summary": ""
+    },
+    {
+     "id": "95855709b699",
+     "src": "eurogamer",
+     "src_name": "Eurogamer",
+     "outlet": "",
+     "group": "media",
+     "weight": 70,
+     "alert": true,
+     "title": "GTA 6 has sold over 65 million copies, according to new analyst estimates",
+     "url": "https://www.eurogamer.net/gta-6-sales-estimate-65-million-alinea",
+     "ts": "2026-12-31T17:24:40Z",
+     "summary": "GTA 6 has reportedly sold more than 65 million copies since launch. Read more"
+    }
+   ],
+   "tags": [],
+   "score": 78,
+   "level": "PROBABLE",
+   "alerted": "yellow",
+   "status": "new",
+   "ai": {
+    "title_ru": "GTA 6 продана тиражом 65 млн копий — оценки аналитиков",
+    "summary": "По оценкам аналитиков, GTA 6 продана тиражом более 65 миллионов копий с момента релиза. Об этом пишут Eurogamer и TweakTown со ссылкой на данные аналитических фирм.",
+    "idea": "Сравним 65 млн GTA 6 с GTA 5 и покажем, как быстро Rockstar взяла планку — зрителям нравится видеть рекорды в цифрах.",
+    "hook": "65 миллионов копий GTA 6 — сколько это и как быстро взяли планку?",
+    "stars": 4,
+    "scale": 5,
+    "model": "GigaChat-3-Ultra",
+    "at": "2026-12-31T17:31:18Z"
+   },
+   "msg_id": 4258
+  },
+  {
+   "id": "86f9d818b0fe",
+   "title": "YouTuber Travels to Real Key Lento and Meets GTA 6 NPCs While Touring Iconic Locations",
+   "first_seen": "2026-12-31T17:31:14Z",
+   "updated": "2026-12-31T17:31:14Z",
+   "items": [
+    {
+     "id": "86f9d818b0fe",
+     "src": "gnews_en",
+     "src_name": "Google News EN",
+     "outlet": "IGN",
+     "group": "media",
+     "weight": 70,
+     "alert": true,
+     "title": "YouTuber Travels to Real Key Lento and Meets GTA 6 NPCs While Touring Iconic Locations",
+     "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNb3dLdE56Um5PMXJWdERVUUtRVXFhcXFXRU0xcGVua1Q3aXNxYVlFVWo4aVdaZzN5alg2VUhRb3g1ekFOTVRZSE9LSGhteFJNTEMwZWZjYjFRYU4xcG5XLXppenJtQWlkTDVlYXNOdTZTTUpRcml1QmNSUC1UUlNXbDRFeG1GUUFUTV9MWks2RU1KM0lSZm1LREFhYnlqYmRoYnlqUDQ4UkN1Zm5Da0F6aDFhVzZUQW1FbEhDSUh1WkRxWkE5anYwdDVHdGFPdmRk?oc=5",
+     "ts": "2026-12-31T07:08:05Z",
+     "summary": ""
+    }
+   ],
+   "tags": [],
+   "score": 70,
+   "level": "PROBABLE",
+   "alerted": "late",
+   "status": "new"
+  },
+  {
+   "id": "8b995387ed15",
+   "title": "GTA 6 may have sold over 65 million copies, analysts estimate",
+   "first_seen": "2026-12-31T17:31:14Z",
+   "updated": "2026-12-31T17:31:14Z",
+   "items": [
+    {
+     "id": "8b995387ed15",
+     "src": "gnews_en",
+     "src_name": "Google News EN",
+     "outlet": "Eurogamer.net",
+     "group": "media",
+     "weight": 50,
+     "alert": true,
+     "title": "GTA 6 may have sold over 65 million copies, analysts estimate",
+     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBFTE0tSEVXRXBiMTA2MndLdHVoMGw0cmF2RlBaM29MOVQtcG1DVzNvM2xOTHk3SlF6RUJ1VXFkcUZFV0tDYmFKTEU1UW9Ub05Wa01OaEduUTZYc1NGRnpRMmxSUXMyQV9nWE5EZEN0c2pJdw?oc=5",
+     "ts": "2026-12-31T17:24:40Z",
+     "summary": ""
+    }
+   ],
+   "tags": [],
+   "score": 50,
+   "level": "PROBABLE",
+   "alerted": "",
+   "status": "new"
+  },
+  {
    "id": "e314a726b5af",
    "title": "Actor sues Grand Theft Auto VI makers over Boobie Ike resemblance",
    "first_seen": "2026-12-31T17:20:51Z",
@@ -416,32 +518,6 @@
      "title": "Rockstar North Head Rob Nelson Shares Insights Into GTA VI's Massive Development Process",
      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOTjg4OVJGLW85MjJxb09VRWJReDktMzZKZlUyak1menFIWHBBQ19RMUtPVFBNaEoxclNFYWdISHBsUndQZzFGOEVTUDVDUVhnbGg2QTF4Zlp5cDJjOGc1NXZIMXVlQjd6d3R5eUwwTTNqSFljbWpHLWRuS2c1VHZfVHp2MFlRd1MxUkZCa3BjblFqT1hIWDR0WmNQNC16MlEtNF9neFFIaGRrQ3hjaF9LTXJNU3p0aTg?oc=5",
      "ts": "2026-12-31T11:33:38Z",
-     "summary": ""
-    }
-   ],
-   "tags": [],
-   "score": 50,
-   "level": "PROBABLE",
-   "alerted": "",
-   "status": "new"
-  },
-  {
-   "id": "ad50d7ac3498",
-   "title": "GTA 6 is the ninth best-selling game of all time with 65 million copies sold, analyst firm estimates",
-   "first_seen": "2026-12-31T16:40:53Z",
-   "updated": "2026-12-31T16:40:53Z",
-   "items": [
-    {
-     "id": "ad50d7ac3498",
-     "src": "gnews_en",
-     "src_name": "Google News EN",
-     "outlet": "TweakTown",
-     "group": "media",
-     "weight": 50,
-     "alert": true,
-     "title": "GTA 6 is the ninth best-selling game of all time with 65 million copies sold, analyst firm estimates",
-     "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOQUVFa0NoQm1ET3U5NnVvTV94RkdiMFJfTXlRaTZIdVFpOGo0NFpRdmcxcFp2MHhMREtHZ0FRbFZNNjV0OEpZYWFWc0VhX3BSRVVrZGxlVU5DQ2k3TG5uNS0zY3dRTUpSM2ZmaThGN3Y2bEpFY2hoMmNEbWNUNkw2dDAzVVVwaGR2a1FuZ0pSVXluTEt3QUs0ZlFSQUM1MGtSQzhHXzNpY093VXlXbEpEalFWVkFvdS1IbFpjWnRMMjVobm1KQS1YaTR2U1VwMEpWNUlMY0RFcE5Bd1ZIeUVYWEJR?oc=5",
-     "ts": "2026-12-31T16:20:04Z",
      "summary": ""
     }
    ],
@@ -49656,124 +49732,20 @@
     "at": "2026-12-24T17:31:40Z"
    },
    "msg_id": 4035
-  },
-  {
-   "id": "4ca3d4ae3581",
-   "title": "Трэвис Скотт выпустил клип на песню из GTA 6 с актрисой, сыгравшей Лусию",
-   "first_seen": "2026-12-23T20:41:11Z",
-   "updated": "2026-12-24T17:20:56Z",
-   "items": [
-    {
-     "id": "4ca3d4ae3581",
-     "src": "gnews_ru",
-     "src_name": "Google News RU",
-     "outlet": "www.championat.ru",
-     "group": "media_ru",
-     "weight": 40,
-     "alert": true,
-     "title": "Трэвис Скотт выпустил клип на свою песню из GTA 6",
-     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNaU1GR25XeUNQZGZiRkJLbzM0aXZIblFlUVI3blNZd3VzaXhuaG5mQlhOU2xEeWJ4eEdyNVU3ekNacUtxaVFIN3hkT01lSXhEdE9OeFRweldKeVJ1d2EtZTRJNzRNZEFBZjV3bE9kQmcxTEg1cHVmMUozamZIaVJkcThlbWNnWjlteGU1b2lWYWNYMXF3ejdVMHZNRXhySmRNRm5nRk9YWmlRUQ?oc=5",
-     "ts": "2026-12-23T20:32:35Z",
-     "summary": ""
-    },
-    {
-     "id": "c799dc67fce5",
-     "src": "gnews_ru",
-     "src_name": "Google News RU",
-     "outlet": "Т—Ж",
-     "group": "media_ru",
-     "weight": 40,
-     "alert": true,
-     "title": "Трэвис Скотт выпустил клип на песню Burn This Shit Down из GTA 6 — к роли Лусии вернулась Манни Л. Перес",
-     "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE4xNGJaRzdrTmhnYUJBcTRxTjBsRVFYSF9rZEpRb2NhYjctNkpMWTFVbG5EUC10MFcxcGVhREd1OHNsMmJQTzZMUHhlQWhFZEF5RkE?oc=5",
-     "ts": "2026-12-23T20:46:24Z",
-     "summary": ""
-    },
-    {
-     "id": "0bc76f12c7f4",
-     "src": "gnews_ru",
-     "src_name": "Google News RU",
-     "outlet": "airpress.kz",
-     "group": "media_ru",
-     "weight": 40,
-     "alert": true,
-     "title": "GTA 6: Трэвис Скотт выпустил клип с актрисой, сыгравшей Люсию",
-     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1WX1M3ckdhbS1ZS1R2d0I1bGxZUjJtcldUUUVDNE1QX3R1c1V6ZHVDVDRKZG0zYWR3UWlUbjRzWVU0WXVjSHBYWURLYkhJVkJaemotY1h0eHNFbEZta285YTNZdjdKdllqMzhXM3lDamk?oc=5",
-     "ts": "2026-12-24T03:52:12Z",
-     "summary": ""
-    },
-    {
-     "id": "dbef0b002c6e",
-     "src": "gnews_ru",
-     "src_name": "Google News RU",
-     "outlet": "Канобу",
-     "group": "media_ru",
-     "weight": 45,
-     "alert": true,
-     "title": "Трэвис Скотт выпустил клип на песню из GTA 6 с актрисой, сыгравшей Лусию",
-     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPLTdrWTZud3lZTG1vS3kzQ2pOdGdYLWhYOUdsUnU1SUVpdmlTV2UwZERJNnI1bFhMZ3J5dWRFbEFXMFFLbHNBQXFuVUJSaW1mVkVhb09pZmRrV1pxbGRBR1BWMTJnREF3c0tfcE1UNjBBcUZyZ05oalF5eVIyX0QxS09ZaVJCcTVoWWhNYzFBU3JLMlVJZzhEWmNURi1BQmlZSTIycjVfQ1dxTlE?oc=5",
-     "ts": "2026-12-24T07:54:07Z",
-     "summary": ""
-    },
-    {
-     "id": "9559e969bd36",
-     "src": "gnews_ru",
-     "src_name": "Google News RU",
-     "outlet": "Esports.ru",
-     "group": "media_ru",
-     "weight": 40,
-     "alert": true,
-     "title": "Трэвис Скотт выпустил клип с Лусией из ГТА 6",
-     "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQZUFhSHVNUm5tVWN2bnAzV3o1djVzREdRSlJDdy1oWHRQWm1BT0h1aUx0S1pncUpCcTVIWkZqY3VDU0hlblJtU0JiZUJiLWRmU2lOR2o5RV9MbUZ5cDI3MFV6cmlaZ2JTb29Obm52WlZOMnV0RFdCRERzRUVjLVJjWjdwNA?oc=5",
-     "ts": "2026-12-24T07:55:17Z",
-     "summary": ""
-    },
-    {
-     "id": "58809ce16650",
-     "src": "gnews_ru",
-     "src_name": "Google News RU",
-     "outlet": "GameMAG",
-     "group": "media_ru",
-     "weight": 40,
-     "alert": true,
-     "title": "Лусия против всех: Трэвис Скотт выпустил клип на песню из GTA VI",
-     "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNX0w5cWhjc0U2X0swWWI1YW1oa3BLNUwya2VCVmtCcy1Sb2cyVm9BUGcwbDlyVF9sX2o3eHE3OV9vcUE5TFJzNG1qTWxzaUtKcmVERHdJU25VbFF3VVFhUzNtU3NrcWkxZUJUai0yMnFDaVU2N3R2dHcwRjRVTk9JaXNaY2N2dGhTT0lvVEs5cXNycGxMa0V4dTZIcEw?oc=5",
-     "ts": "2026-12-24T14:04:59Z",
-     "summary": ""
-    },
-    {
-     "id": "96c062a23dd5",
-     "src": "gnews_ru",
-     "src_name": "Google News RU",
-     "outlet": "Winline",
-     "group": "media_ru",
-     "weight": 40,
-     "alert": true,
-     "title": "Лусия из GTA 6: Трэвис Скотт выпустил клип с Манни Л. Перес",
-     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBrYmRyazQwZEV0WXl2TW1DblJGMHc5NHVEbG9faTFHNWF5MnZzOF96UTVwNWdqSkIzR0h2dk1Va2ZiS01aRG16dk8xRWt5eFJpZjZjQy1YZTIxWTFGMjNKaURLb0hQWmQzZEE?oc=5",
-     "ts": "2026-12-24T16:27:58Z",
-     "summary": ""
-    }
-   ],
-   "tags": [],
-   "score": 70,
-   "level": "PROBABLE",
-   "alerted": "late",
-   "status": "new"
   }
  ],
  "meta": {
   "started": "2026-10-14T06:27:48Z",
-  "last_run": "2026-12-31T17:20:51Z",
+  "last_run": "2026-12-31T17:31:18Z",
   "last_log": [
-   "rockstar_site: 0/2",
-   "gnews_en: 95/100",
-   "gnews_ru: 90/99",
+   "rockstar_site: 0/1",
+   "gnews_en: 96/100",
+   "gnews_ru: 89/98",
    "gamesbeat: 2/10",
    "vgc: 0/10",
    "insider_gaming: 2/10",
    "ign: 3/20",
-   "eurogamer: 2/100",
+   "eurogamer: 3/100",
    "dexerto_gta: 6/50",
    "rockstarintel: 5/10",
    "gtaboom: 13/30",
