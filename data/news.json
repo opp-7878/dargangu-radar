@@ -4,7 +4,7 @@
    "id": "6610d1b7cb65",
    "title": "My Friend Died Two Months Before GTA 6 Launched. Now I’m Playing for Both of Us",
    "first_seen": "2026-12-31T15:11:14Z",
-   "updated": "2026-12-31T15:40:56Z",
+   "updated": "2026-12-31T15:50:53Z",
    "items": [
     {
      "id": "6610d1b7cb65",
@@ -31,10 +31,23 @@
      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQbkVxQVNpSHJ4NXU2bFFuMEhwdFZ3ZUJtOFhIM3U2NzRrWTNEcTdpUm5xNFhVWVVzOWF1SjR0ZzljTEVjNElicmNJamJNTkJFQkNncGZ3dmpWWGxhQzhlMHVhVXJNU3BzdVRTalRDaWY4R1p6YVFzREVLeGRZdzFMVVY2QUFMNG1nVXcyRi0zc3l6VC1HUmUtR0Q3ZzA2eWJwX3o2OTNwYm1LQUFDQnNRSzlpVmFmdng0?oc=5",
      "ts": "2026-12-31T15:16:11Z",
      "summary": ""
+    },
+    {
+     "id": "03fc973eb3b5",
+     "src": "ign",
+     "src_name": "IGN",
+     "outlet": "",
+     "group": "media",
+     "weight": 70,
+     "alert": true,
+     "title": "My Friend Died Before GTA 6. Now I’m Playing for Both of Us",
+     "url": "https://www.ign.com/articles/my-friend-died-before-gta-6-now-im-playing-for-both-of-us",
+     "ts": "2026-12-31T15:00:00Z",
+     "summary": "The wait for GTA 6 was too long for some. Three months after my friend died, I'm playing Rockstar's much-anticipated game for the both of us."
     }
    ],
    "tags": [],
-   "score": 78,
+   "score": 86,
    "level": "PROBABLE",
    "alerted": "yellow",
    "status": "new",
@@ -49,6 +62,95 @@
     "at": "2026-12-31T15:11:18Z"
    },
    "msg_id": 4254
+  },
+  {
+   "id": "2c8e4d2570b9",
+   "title": "Баскетбольный мод для GTA 6 добавляет в Вайс-Сити геймплей в стиле NBA 2K",
+   "first_seen": "2026-12-31T15:50:53Z",
+   "updated": "2026-12-31T15:50:53Z",
+   "items": [
+    {
+     "id": "2c8e4d2570b9",
+     "src": "gnews_ru",
+     "src_name": "Google News RU",
+     "outlet": "Notebookcheck-ru.com",
+     "group": "media_ru",
+     "weight": 40,
+     "alert": true,
+     "title": "Баскетбольный мод для GTA 6 добавляет в Вайс-Сити геймплей в стиле NBA 2K",
+     "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNSWZhYlZzQ1prOVdBSWJEcUJ5NW56NWNtUHZXQWtubmxnLUlsMkpJVldFSkppalZGVERPSEdsTE8tVXRwbEZmdXdmYXA3Q0ZueVRuc1VrOHczeWFiTlpNLU94TFI0NF96Y204SWt1dzA1R0dXUjlMc3RjblRuV1Y1bmtpVFdWSDdKSzJMZEV1S01idktrSXdmVC1iS1djc2VNSGJnVGhCV0EwSTloMDNMZVVUeVBLSHhDc0RCREoyaw?oc=5",
+     "ts": "2026-12-31T14:45:00Z",
+     "summary": ""
+    }
+   ],
+   "tags": [
+    "геймплей"
+   ],
+   "score": 55,
+   "level": "PROBABLE",
+   "alerted": "yellow",
+   "status": "new",
+   "ai": {
+    "title_ru": "Баскетбольный мод для GTA 6: Вайс-Сити в стиле NBA 2K",
+    "summary": "По данным Notebookcheck-ru.com, фанатский мод добавляет в Вайс-Сити геймплей в стиле NBA 2K. Игроки смогут играть в баскетбол на улицах города с механиками из NBA 2K.",
+    "idea": "Покажи нарезку баскетбольных бросков и данков в Вайс-Сити с интерфейсом NBA 2K. Зрителю интересно увидеть любимый спорт в открытом мире GTA 6.",
+    "hook": "Баскетбол как в NBA 2K прямо в Вайс-Сити — смотри, как это выглядит.",
+    "stars": 3,
+    "scale": 5,
+    "model": "GigaChat-3-Ultra",
+    "at": "2026-12-31T15:51:04Z"
+   },
+   "msg_id": 4256
+  },
+  {
+   "id": "b4908cd3b5b7",
+   "title": "Why GTA 6 Players Believe Rockstar Will Soon Add an Options Toggle to Reduce the Vignette Effect",
+   "first_seen": "2026-12-31T15:50:53Z",
+   "updated": "2026-12-31T15:50:53Z",
+   "items": [
+    {
+     "id": "b4908cd3b5b7",
+     "src": "ign",
+     "src_name": "IGN",
+     "outlet": "",
+     "group": "media",
+     "weight": 70,
+     "alert": true,
+     "title": "Why GTA 6 Players Believe Rockstar Will Soon Add an Options Toggle to Reduce the Vignette Effect",
+     "url": "https://www.ign.com/articles/toggle-reduce-gta-6-vignette-effect",
+     "ts": "2026-12-31T15:39:26Z",
+     "summary": "The vignette effect in GTA 6 has been one of the most controversial design decisions Rockstar made with its open-world crime sequel. Thankfully, according to dataminers, we could soon be able to reduce its potency."
+    },
+    {
+     "id": "aa842631dc73",
+     "src": "gnews_en",
+     "src_name": "Google News EN",
+     "outlet": "IGN",
+     "group": "media",
+     "weight": 70,
+     "alert": true,
+     "title": "Why GTA 6 Players Believe Rockstar Will Soon Add an Options Toggle to Reduce the Vignette Effect",
+     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1ZRUdaZTc1Uzc1MC1fNE1lc2Jjam1JbXdFU0VLYkl5VW8tN1Ixa2hNdzEwNFVEcjJFalNtUXFVWTktUjFZcXotYng4LU9vZHZJaGxObk1US1hpMlVHb3NSVjhnSzZZMVM3czJYbEQ1dGdidw?oc=5",
+     "ts": "2026-12-31T15:39:27Z",
+     "summary": ""
+    }
+   ],
+   "tags": [],
+   "score": 78,
+   "level": "PROBABLE",
+   "alerted": "yellow",
+   "status": "new",
+   "ai": {
+    "title_ru": "В GTA 6 могут добавить выключение виньетирования",
+    "summary": "Игроки GTA 6 недовольны эффектом виньетирования в игре. По данным датамайнеров, Rockstar может скоро добавить переключатель для его отключения.",
+    "idea": "Покажем сравнение экрана с виньетированием и без, объясним, почему это важно для игроков.",
+    "hook": "Надоел тёмный экран по краям в GTA 6? Скоро это можно будет отключить.",
+    "stars": 3,
+    "scale": 5,
+    "model": "GigaChat-3-Ultra",
+    "at": "2026-12-31T15:51:00Z"
+   },
+   "msg_id": 4255
   },
   {
    "id": "16300366d3c8",
@@ -49355,78 +49457,26 @@
    "level": "PROBABLE",
    "alerted": "",
    "status": "new"
-  },
-  {
-   "id": "ae8589ee6b0d",
-   "title": "GTA 6: стоит ли принимать стероиды за Лусию",
-   "first_seen": "2026-12-24T15:50:56Z",
-   "updated": "2026-12-24T15:50:56Z",
-   "items": [
-    {
-     "id": "ae8589ee6b0d",
-     "src": "gnews_ru",
-     "src_name": "Google News RU",
-     "outlet": "Igromania.ru",
-     "group": "media_ru",
-     "weight": 40,
-     "alert": true,
-     "title": "GTA 6: стоит ли принимать стероиды за Лусию",
-     "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9oYncxZjJOcHdOX1dLRHc0NExHN0x2VWUwS0tvR2ZCR1haX1NVUHM0R01xeHU2RGc2Q2hZay1QREtGdFNHc3NJYXFDRmwxRm9GdmJ5WC0tREpCWHM4NjZvcjdDZlFSdmNyUVRvTHVRMWJEOTJuMGREbjRwM3YyQQ?oc=5",
-     "ts": "2026-12-24T15:37:09Z",
-     "summary": ""
-    }
-   ],
-   "tags": [],
-   "score": 40,
-   "level": "PROBABLE",
-   "alerted": "",
-   "status": "new"
-  },
-  {
-   "id": "9d0d7d5b9a4e",
-   "title": "‘Grand Theft Auto VI’ Loves Sports",
-   "first_seen": "2026-12-24T15:50:56Z",
-   "updated": "2026-12-24T15:50:56Z",
-   "items": [
-    {
-     "id": "9d0d7d5b9a4e",
-     "src": "gnews_en",
-     "src_name": "Google News EN",
-     "outlet": "Defector",
-     "group": "media",
-     "weight": 50,
-     "alert": true,
-     "title": "‘Grand Theft Auto VI’ Loves Sports",
-     "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9RbmNQQm8ycHRPOUhXS1dkNGo4NXNLTDk3UkJZd050b0xfY0NtTU5WWHZVM1N6dGNnUElBaWNJSy0zakZMQ19qYTg4cDJXQnlOM2NpYlBfaEsyZHA5dEI4bDNWZw?oc=5",
-     "ts": "2026-12-24T15:46:00Z",
-     "summary": ""
-    }
-   ],
-   "tags": [],
-   "score": 50,
-   "level": "PROBABLE",
-   "alerted": "",
-   "status": "new"
   }
  ],
  "meta": {
   "started": "2026-10-14T06:27:48Z",
-  "last_run": "2026-12-31T15:40:56Z",
+  "last_run": "2026-12-31T15:51:04Z",
   "last_log": [
-   "rockstar_site: 0/1",
+   "rockstar_site: 0/2",
    "gnews_en: 96/100",
    "gnews_ru: 90/100",
    "gamesbeat: 1/10",
    "vgc: 0/10",
    "insider_gaming: 3/10",
-   "ign: 1/20",
+   "ign: 3/20",
    "eurogamer: 2/100",
    "dexerto_gta: 6/50",
    "rockstarintel: 6/10",
    "gtaboom: 13/30",
    "⚠️ reddit: HTTP Error 404: Not Found",
    "tg_gtavistar: 3/10",
-   "tg_gta6deluxe: 4/8",
+   "tg_gta6deluxe: 3/8",
    "tg_gta6_m: 1/1",
    "tg_gta6newsdaily: 0/17"
   ],
