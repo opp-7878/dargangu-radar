@@ -1,6 +1,32 @@
 {
  "stories": [
   {
+   "id": "75c6d7b50418",
+   "title": "Актёр GTA 6 не играл в игру ни минуты, но отстоял своё мнение и предложил критикам от него отписаться",
+   "first_seen": "2026-12-31T05:31:23Z",
+   "updated": "2026-12-31T05:31:23Z",
+   "items": [
+    {
+     "id": "75c6d7b50418",
+     "src": "gnews_ru",
+     "src_name": "Google News RU",
+     "outlet": "VGTimes",
+     "group": "media_ru",
+     "weight": 40,
+     "alert": true,
+     "title": "Актёр GTA 6 не играл в игру ни минуты, но отстоял своё мнение и предложил критикам от него отписаться",
+     "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOeUVqNWdSdE1SdjF6ajhXT01ZUnh0aExQU1FPWEpuUVVlZGdrMl9PZ1NacGZBMm5zZXVOUW1YTkRWdWJnV2d0UGNGUV8xVDUyV1dhWml5ZHVpUFBGWG02aGg4cU9qaDYteW1ZTEVIWHdacFd2dXJWWFl1RDdiSkVITE1wd2hYSU1ZUzJvM0ZpZE9aWUpwekl3T2NuaXQ1bXN6WTduc2hiMzhESXFQMjNrUHpVbzNlR1NLS2M1dVBhOTFTX3AyQkxpSkh3Y0Z5RmlsTjNocUVkV2Q4UWRSUFE?oc=5",
+     "ts": "2026-12-31T05:28:40Z",
+     "summary": ""
+    }
+   ],
+   "tags": [],
+   "score": 40,
+   "level": "PROBABLE",
+   "alerted": "",
+   "status": "new"
+  },
+  {
    "id": "2a162adcf585",
    "title": "How To Get The Ascot Queen Bee Paragon in GTA 6",
    "first_seen": "2026-12-31T05:20:52Z",
@@ -50504,39 +50530,13 @@
    "level": "PROBABLE",
    "alerted": "",
    "status": "new"
-  },
-  {
-   "id": "34f39c7e02c5",
-   "title": "Rockstar дала больному раком фанату сыграть в GTA 6 до релиза",
-   "first_seen": "2026-12-24T05:20:59Z",
-   "updated": "2026-12-24T05:20:59Z",
-   "items": [
-    {
-     "id": "34f39c7e02c5",
-     "src": "gnews_ru",
-     "src_name": "Google News RU",
-     "outlet": "Techora.ru",
-     "group": "media_ru",
-     "weight": 40,
-     "alert": true,
-     "title": "Rockstar дала больному раком фанату сыграть в GTA 6 до релиза",
-     "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQNVBOZFZ1SFA2MTZxc0QwMjhrNXVURmdUWUplQVdsall1OFAwMUhSV0VFcmFuenlGUmpCdVVfUExYM0dyblF5WTZEUWVTendJRl9BSE9IOXAwdnU1OFcwWERYTkpSRFk1Wlp0YkFUTlRkYTEwZzNwZmlBZ3lyZkNubjZn?oc=5",
-     "ts": "2026-12-24T04:04:15Z",
-     "summary": ""
-    }
-   ],
-   "tags": [],
-   "score": 40,
-   "level": "PROBABLE",
-   "alerted": "",
-   "status": "new"
   }
  ],
  "meta": {
   "started": "2026-10-14T06:27:48Z",
-  "last_run": "2026-12-31T05:20:52Z",
+  "last_run": "2026-12-31T05:31:23Z",
   "last_log": [
-   "rockstar_site: 0/2",
+   "⚠️ rockstar_site: HTTP Error 429: Too Many Requests",
    "gnews_en: 97/100",
    "gnews_ru: 83/100",
    "gamesbeat: 0/10",
