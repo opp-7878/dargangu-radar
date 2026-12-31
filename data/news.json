@@ -1,6 +1,69 @@
 {
  "stories": [
   {
+   "id": "bb7bf293d588",
+   "title": "Illegal Operations - GTA 6 Guide",
+   "first_seen": "2026-12-31T02:40:52Z",
+   "updated": "2026-12-31T02:40:52Z",
+   "items": [
+    {
+     "id": "bb7bf293d588",
+     "src": "gnews_en",
+     "src_name": "Google News EN",
+     "outlet": "IGN",
+     "group": "media",
+     "weight": 70,
+     "alert": true,
+     "title": "Illegal Operations - GTA 6 Guide",
+     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE43TGltWGduQ1FPMkhCR0w2T1NLaklNZDloMldGdXlBMV9EbXVNbWRVYXhfNGxfQzVVSjhYMGJYY3F4TC1pXzdzMVRVYjU5VWoxOUZLZEN2SzJBeU1fUXA4?oc=5",
+     "ts": "2026-12-31T01:21:00Z",
+     "summary": ""
+    }
+   ],
+   "tags": [],
+   "score": 70,
+   "level": "PROBABLE",
+   "alerted": "yellow",
+   "status": "new",
+   "ai": {
+    "title_ru": "В GTA 6 нашли нелегальные операции: что это значит",
+    "summary": "IGN опубликовали руководство по нелегальным операциям в GTA 6. В нём описаны доступные активности и их особенности. Официально Rockstar детали не комментировала.",
+    "idea": "Короткий разбор: какие нелегальные операции есть в GTA 6 и как они работают. Зрителю интересно, что можно делать в открытом мире и как на этом зарабатывать.",
+    "hook": "В GTA 6 появились нелегальные операции — вот что реально можно делать.",
+    "stars": 3,
+    "scale": 5,
+    "model": "GigaChat-3-Ultra",
+    "at": "2026-12-31T02:40:56Z"
+   },
+   "msg_id": 4232
+  },
+  {
+   "id": "21167bb362a4",
+   "title": "Неофициальные порты GTA 6 до сих пор не избавились от просадок на RTX 5060 Ti: FPS опускается до 2,1",
+   "first_seen": "2026-12-31T02:40:52Z",
+   "updated": "2026-12-31T02:40:52Z",
+   "items": [
+    {
+     "id": "21167bb362a4",
+     "src": "gnews_ru",
+     "src_name": "Google News RU",
+     "outlet": "PlayGround.ru",
+     "group": "media_ru",
+     "weight": 40,
+     "alert": true,
+     "title": "Неофициальные порты GTA 6 до сих пор не избавились от просадок на RTX 5060 Ti: FPS опускается до 2,1",
+     "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNT19QYzRxeFl6RllDdnBMSWhxNlVlV1g2R25aM240NkwtUm1ONTBjdnMzN2NlY1ZUcGZYQkJSZnI0THNjMzhiQmhxZGZBT1ZOdENDZ0hES0NRN2xENk50MVlBUHdfMnpaRUZxWDRRc0daWG9jU2tMalVfdmJ3TDJ6dlg1MnVsSmc0OXozVGNYY2U0RjVfRUEtMm1ONGtaOGM2RnNIOFBYcHp6cl9fSlFUR3pnVGVRYzZac0xUeFVwYkhoYS1MRXdpX1VkdDEwbEE4elJIYTFjekN5elM5?oc=5",
+     "ts": "2026-12-31T02:27:53Z",
+     "summary": ""
+    }
+   ],
+   "tags": [],
+   "score": 40,
+   "level": "PROBABLE",
+   "alerted": "",
+   "status": "new"
+  },
+  {
    "id": "235fc42591aa",
    "title": "GTA 6's Kordell actor stands by \"wasted time\" remark, tells critics to unfollow him",
    "first_seen": "2026-12-31T02:31:17Z",
@@ -50497,11 +50560,11 @@
  ],
  "meta": {
   "started": "2026-10-14T06:27:48Z",
-  "last_run": "2026-12-31T02:31:17Z",
+  "last_run": "2026-12-31T02:40:56Z",
   "last_log": [
    "rockstar_site: 0/2",
    "gnews_en: 98/100",
-   "⚠️ gnews_ru: HTTP Error 429: Too Many Requests",
+   "gnews_ru: 85/100",
    "gamesbeat: 0/10",
    "vgc: 0/10",
    "insider_gaming: 1/10",
