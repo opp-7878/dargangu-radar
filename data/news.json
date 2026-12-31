@@ -1,6 +1,32 @@
 {
  "stories": [
   {
+   "id": "04759a0f7dc6",
+   "title": "Leonida Outfitters Update 2.4 transforms Grand Theft Auto VI's stores into a full-fledged catalog of 24,000 items.",
+   "first_seen": "2026-12-31T21:31:08Z",
+   "updated": "2026-12-31T21:31:08Z",
+   "items": [
+    {
+     "id": "04759a0f7dc6",
+     "src": "gnews_en",
+     "src_name": "Google News EN",
+     "outlet": "GameGPU",
+     "group": "media",
+     "weight": 50,
+     "alert": true,
+     "title": "Leonida Outfitters Update 2.4 transforms Grand Theft Auto VI's stores into a full-fledged catalog of 24,000 items.",
+     "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNejlnMVNDMVpJZ25XZ0x0SkJrcDdwUGNfMUlpdU5RQjd0ZXFtNThfQlJrU0h5cXoyMWVuUks5blhaeEhFTGtETnhIZGMwS2hBSmJWNml1VnViUnZoZHJxRU9seWpZam8xdWRUT0lDakwxS3lDTEduSmJ1aDBIeE54aURNdjRfbzR1ak1sQXBwZnhDdzdTTUpEMTJGckRtLVlCZkgxc0I4VldUQkJsemV6aVZtbFdxNmttSFA4Z0lNUTVrcEJsZUJFOHAxeVJRM0FnYjExd0JOcjkwMkdCbm9PR0pRU1lIQQ?oc=5",
+     "ts": "2026-12-31T21:23:30Z",
+     "summary": ""
+    }
+   ],
+   "tags": [],
+   "score": 50,
+   "level": "PROBABLE",
+   "alerted": "",
+   "status": "new"
+  },
+  {
    "id": "bddc38699f5e",
    "title": "GTA 6 actor responds to backlash for calling gaming a “waste of time”",
    "first_seen": "2026-12-31T11:10:54Z",
@@ -49312,11 +49338,11 @@
  ],
  "meta": {
   "started": "2026-10-14T06:27:48Z",
-  "last_run": "2026-12-31T21:20:53Z",
+  "last_run": "2026-12-31T21:31:08Z",
   "last_log": [
-   "rockstar_site: 0/6",
+   "⚠️ rockstar_site: HTTP Error 429: Too Many Requests",
    "gnews_en: 95/100",
-   "gnews_ru: 84/90",
+   "gnews_ru: 82/89",
    "gamesbeat: 2/10",
    "vgc: 0/10",
    "insider_gaming: 2/10",
