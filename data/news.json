@@ -1,6 +1,84 @@
 {
  "stories": [
   {
+   "id": "b504b8954de5",
+   "title": "GTA VI reaches 65.4 million sales, with estimated revenue approaching $6 billion",
+   "first_seen": "2026-12-31T14:20:54Z",
+   "updated": "2026-12-31T14:31:11Z",
+   "items": [
+    {
+     "id": "b504b8954de5",
+     "src": "gnews_en",
+     "src_name": "Google News EN",
+     "outlet": "IGN India",
+     "group": "media",
+     "weight": 50,
+     "alert": true,
+     "title": "GTA 6 Reportedly Generates $5.7 Billion in Total Revenue",
+     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNR080ZDFUOEpiTlc5NVJUUlExXzFpODd1ZFNGbjV3cFJoYW1YQ3pnMmJnSkhqV05zNXB2ZEVVQ3pTSnp3UDVYckxOcjAtaWtiYUZtZVpBM3MwXy14dTlwRHE0Z0h1eHNGOG92SGJ2VDZaNVhneWhOd0JUVjBlR3d4cGI1Y0ZtLUpCSVljTWYyWFR1eHloUkd0aDJrMnBEZDctSVE?oc=5",
+     "ts": "2026-12-31T14:16:09Z",
+     "summary": ""
+    },
+    {
+     "id": "b7436f4521cb",
+     "src": "gnews_en",
+     "src_name": "Google News EN",
+     "outlet": "GamesBeat",
+     "group": "media",
+     "weight": 75,
+     "alert": true,
+     "title": "GTA VI reaches 65.4 million sales, with estimated revenue approaching $6 billion",
+     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNVnB6NEprN243cTNjMnBkQTE4a29uSjdjUk9sZDN3Q295dldwRFF5dEI5dFlIWVF2bkliNG5OTXRwUlZ0cGYyTFM5UXBVM25lUExJZTdmSldJYVFLUGF3UDQwblNKNlpjNG1PcmNqbXhFVEowTlVVLUZlOU8wS2xPQVZWNlpFaGlJXzZnc0kwZzlhOVpZWXowbHlUbXAyQ256aTQ4?oc=5",
+     "ts": "2026-12-31T14:22:53Z",
+     "summary": ""
+    }
+   ],
+   "tags": [
+    "цена/издания"
+   ],
+   "score": 98,
+   "level": "PROBABLE",
+   "alerted": "yellow",
+   "status": "new",
+   "ai": {
+    "title_ru": "GTA 6 заработала $5,7 млрд: что это значит для игроков",
+    "summary": "По данным IGN India, GTA 6 принесла $5,7 млрд общей выручки. Это оценка доходов, а не чистая прибыль издателя. Официально Rockstar и Take-Two эти цифры не подтверждали.",
+    "idea": "Сравним $5,7 млрд с бюджетами игр и покажем, как это может повлиять на поддержку GTA 6 и будущие проекты. Зрителю важно понять, что это значит для контента и сервиса.",
+    "hook": "GTA 6 уже принесла $5,7 млрд — что это меняет для тебя в игре?",
+    "stars": 4,
+    "scale": 5,
+    "model": "GigaChat-3-Ultra",
+    "at": "2026-12-31T14:20:58Z"
+   },
+   "msg_id": 4248
+  },
+  {
+   "id": "f601cea18e71",
+   "title": "Благодаря моду в GTA 6 теперь можно ездить на лошади.",
+   "first_seen": "2026-12-31T14:31:11Z",
+   "updated": "2026-12-31T14:31:11Z",
+   "items": [
+    {
+     "id": "f601cea18e71",
+     "src": "gnews_ru",
+     "src_name": "Google News RU",
+     "outlet": "EGW.News",
+     "group": "media_ru",
+     "weight": 40,
+     "alert": true,
+     "title": "Благодаря моду в GTA 6 теперь можно ездить на лошади.",
+     "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNdHBWajVwNzh5Z2JMNTFyVEFoR2gtbEZFci1WOTZ4aDBuTWs1bDRNY1Q1aWxkLUhBUlJSMEZsbVBnb3BmNDBnNE9fZ1VMNDd2cjRuRHlfU1FQSnlaRklXdnJKV1dsZURuN2k3a0QyUFZ5UEt5MHV2SzN0dzZYdWJ1MlhGRXFJOVI2bmNEMGV0QmpjRUJ2QXJj?oc=5",
+     "ts": "2026-12-31T13:09:42Z",
+     "summary": ""
+    }
+   ],
+   "tags": [],
+   "score": 40,
+   "level": "PROBABLE",
+   "alerted": "",
+   "status": "new"
+  },
+  {
    "id": "ead591df02e8",
    "title": "Where to Find a Plane in GTA 6, and How to Land It",
    "first_seen": "2026-12-31T14:20:54Z",
@@ -25,45 +103,6 @@
    "level": "PROBABLE",
    "alerted": "",
    "status": "new"
-  },
-  {
-   "id": "b504b8954de5",
-   "title": "GTA 6 Reportedly Generates $5.7 Billion in Total Revenue",
-   "first_seen": "2026-12-31T14:20:54Z",
-   "updated": "2026-12-31T14:20:54Z",
-   "items": [
-    {
-     "id": "b504b8954de5",
-     "src": "gnews_en",
-     "src_name": "Google News EN",
-     "outlet": "IGN India",
-     "group": "media",
-     "weight": 50,
-     "alert": true,
-     "title": "GTA 6 Reportedly Generates $5.7 Billion in Total Revenue",
-     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNR080ZDFUOEpiTlc5NVJUUlExXzFpODd1ZFNGbjV3cFJoYW1YQ3pnMmJnSkhqV05zNXB2ZEVVQ3pTSnp3UDVYckxOcjAtaWtiYUZtZVpBM3MwXy14dTlwRHE0Z0h1eHNGOG92SGJ2VDZaNVhneWhOd0JUVjBlR3d4cGI1Y0ZtLUpCSVljTWYyWFR1eHloUkd0aDJrMnBEZDctSVE?oc=5",
-     "ts": "2026-12-31T14:16:09Z",
-     "summary": ""
-    }
-   ],
-   "tags": [
-    "цена/издания"
-   ],
-   "score": 65,
-   "level": "PROBABLE",
-   "alerted": "yellow",
-   "status": "new",
-   "ai": {
-    "title_ru": "GTA 6 заработала $5,7 млрд: что это значит для игроков",
-    "summary": "По данным IGN India, GTA 6 принесла $5,7 млрд общей выручки. Это оценка доходов, а не чистая прибыль издателя. Официально Rockstar и Take-Two эти цифры не подтверждали.",
-    "idea": "Сравним $5,7 млрд с бюджетами игр и покажем, как это может повлиять на поддержку GTA 6 и будущие проекты. Зрителю важно понять, что это значит для контента и сервиса.",
-    "hook": "GTA 6 уже принесла $5,7 млрд — что это меняет для тебя в игре?",
-    "stars": 4,
-    "scale": 5,
-    "model": "GigaChat-3-Ultra",
-    "at": "2026-12-31T14:20:58Z"
-   },
-   "msg_id": 4248
   },
   {
    "id": "fdfb49b61940",
@@ -49409,39 +49448,13 @@
    "level": "PROBABLE",
    "alerted": "",
    "status": "new"
-  },
-  {
-   "id": "8408a349065b",
-   "title": "Суперкары, вертолёты и лодки — в GTA 6 обнаружили сотни отсутствующих моделей транспорта",
-   "first_seen": "2026-12-24T14:31:08Z",
-   "updated": "2026-12-24T14:31:08Z",
-   "items": [
-    {
-     "id": "8408a349065b",
-     "src": "gnews_ru",
-     "src_name": "Google News RU",
-     "outlet": "VGTimes",
-     "group": "media_ru",
-     "weight": 40,
-     "alert": true,
-     "title": "Суперкары, вертолёты и лодки — в GTA 6 обнаружили сотни отсутствующих моделей транспорта",
-     "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPRmxNVmxuLVEwN3I1NXBjRi16VmdBSDk0VDFpdVR3WFpGd2lMTFFHLVVjODVZMGdwUmRXZ3BlNURMcjdEeVRLd2x3R0xjVVJfYS0tLUkyN05YVm5aLWw2bE45cFdvTWhPRTdTZnhfckllOFphRzBhLW4wbXZPUDlNM2dhdmRfNnZoMTQ2TTVWYi1DQVRubnhkLUliVG1LemUzOWJFOXhoa2xBNlc1VUpqdE9Camxac3JqOVVsdWZ3THZFNWw3TXlyTlZRWGY?oc=5",
-     "ts": "2026-12-24T14:16:24Z",
-     "summary": ""
-    }
-   ],
-   "tags": [],
-   "score": 40,
-   "level": "PROBABLE",
-   "alerted": "",
-   "status": "new"
   }
  ],
  "meta": {
   "started": "2026-10-14T06:27:48Z",
-  "last_run": "2026-12-31T14:20:59Z",
+  "last_run": "2026-12-31T14:31:11Z",
   "last_log": [
-   "rockstar_site: 0/2",
+   "rockstar_site: 0/1",
    "gnews_en: 96/100",
    "gnews_ru: 90/100",
    "gamesbeat: 1/10",
@@ -49450,7 +49463,7 @@
    "ign: 1/20",
    "eurogamer: 3/100",
    "dexerto_gta: 6/50",
-   "rockstarintel: 9/10",
+   "rockstarintel: 8/10",
    "gtaboom: 13/30",
    "⚠️ reddit: HTTP Error 404: Not Found",
    "tg_gtavistar: 3/10",
