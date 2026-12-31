@@ -1,6 +1,84 @@
 {
  "stories": [
   {
+   "id": "d3a4692b6b41",
+   "title": "This Vault Glitch is Still Working in GTA 6",
+   "first_seen": "2026-12-31T19:10:53Z",
+   "updated": "2026-12-31T19:10:53Z",
+   "items": [
+    {
+     "id": "d3a4692b6b41",
+     "src": "gnews_en",
+     "src_name": "Google News EN",
+     "outlet": "YouTube",
+     "group": "media",
+     "weight": 50,
+     "alert": true,
+     "title": "This Vault Glitch is Still Working in GTA 6",
+     "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE15dXZXVjJoY0cyTXNGWENZbG9SV2l2NWt2eS1ma0h6aGljemgzWHcyUmdQRGFxdUdEUnBkYm1vbGg5Zw?oc=5",
+     "ts": "2026-12-31T16:16:40Z",
+     "summary": ""
+    }
+   ],
+   "tags": [],
+   "score": 50,
+   "level": "PROBABLE",
+   "alerted": "",
+   "status": "new"
+  },
+  {
+   "id": "147928256230",
+   "title": "Безумный портрет современной медиакультуры: почему журналист Kotaku влюбился в абсурдные подкасты из GTA 6",
+   "first_seen": "2026-12-31T19:10:53Z",
+   "updated": "2026-12-31T19:10:53Z",
+   "items": [
+    {
+     "id": "147928256230",
+     "src": "gnews_ru",
+     "src_name": "Google News RU",
+     "outlet": "PlayGround.ru",
+     "group": "media_ru",
+     "weight": 40,
+     "alert": true,
+     "title": "Безумный портрет современной медиакультуры: почему журналист Kotaku влюбился в абсурдные подкасты из GTA 6",
+     "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNeFNfdEpvQnNTNjZzNlFEdndBNzd3Y3E2SDVYdERxV0JrNVBHcjFQdllGVWZvS3Y0alhJVVNVMzBnMWR1S2NHdXdkaDYyQl82bVlrWlhxME92NWVEMXBtbUVLYkVKMGtMNE9GSVlGUENNQWVCeDlHVjd5WXk5ME1RSThRTlkzN3BOYUxMLVVrN0V3Wm9LZ0lKbXQ0cnowOUhoZ0x2ZHR4VmpwZ2U2RFVETWtGWlZKeUlNbFNxX1N5VUxGdC0yazM4S18xTkVrM1NZQ2RxUkwwRVJXQ05QVVpUQ3BSOHpjcEgxaVlRdA?oc=5",
+     "ts": "2026-12-31T18:49:55Z",
+     "summary": ""
+    }
+   ],
+   "tags": [],
+   "score": 40,
+   "level": "PROBABLE",
+   "alerted": "",
+   "status": "new"
+  },
+  {
+   "id": "867857dff248",
+   "title": "GTA 6 Star Says He’ll Never Play the Game For Himself Because Gaming Is a Waste of Time",
+   "first_seen": "2026-12-31T19:10:53Z",
+   "updated": "2026-12-31T19:10:53Z",
+   "items": [
+    {
+     "id": "867857dff248",
+     "src": "gnews_en",
+     "src_name": "Google News EN",
+     "outlet": "ComicBook.com",
+     "group": "media",
+     "weight": 50,
+     "alert": true,
+     "title": "GTA 6 Star Says He’ll Never Play the Game For Himself Because Gaming Is a Waste of Time",
+     "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxONFFDQVBmdTk0b2dCRGxISnZIVkJtS1I4ZHdDUm9oS3Z2Nk5VcU1ORmoyU1RUSTAtN1pfbF9ITnA2VGVuMWRzckI3OTM1NGh1dWcyYVgtZFJFR250a2pyazhpQzVVaW14TlEyR0tuclNiSTBEb0tleXE3cFFmT2NOSnNFVXhaTHZKT0hDNV93anIxaGVYVnlXeDdRYVZoSUZlNlNSSzFOMlVsU2I1S3A1NDU0Q09wVmFvdFdWVnJR?oc=5",
+     "ts": "2026-12-31T18:57:42Z",
+     "summary": ""
+    }
+   ],
+   "tags": [],
+   "score": 50,
+   "level": "PROBABLE",
+   "alerted": "",
+   "status": "new"
+  },
+  {
    "id": "e314a726b5af",
    "title": "Actor sues Grand Theft Auto VI makers over Boobie Ike resemblance",
    "first_seen": "2026-12-31T17:20:51Z",
@@ -49473,11 +49551,11 @@
  ],
  "meta": {
   "started": "2026-10-14T06:27:48Z",
-  "last_run": "2026-12-31T19:01:23Z",
+  "last_run": "2026-12-31T19:10:53Z",
   "last_log": [
-   "rockstar_site: 0/3",
-   "⚠️ gnews_en: HTTP Error 429: Too Many Requests",
-   "⚠️ gnews_ru: HTTP Error 429: Too Many Requests",
+   "rockstar_site: 0/5",
+   "gnews_en: 97/100",
+   "gnews_ru: 85/94",
    "gamesbeat: 2/10",
    "vgc: 0/10",
    "insider_gaming: 2/10",
