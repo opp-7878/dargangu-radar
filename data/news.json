@@ -49373,47 +49373,21 @@
    "level": "PROBABLE",
    "alerted": "",
    "status": "new"
-  },
-  {
-   "id": "442f872782bf",
-   "title": "What are meteorites in GTA 6 and where did they come from?",
-   "first_seen": "2026-12-24T21:01:16Z",
-   "updated": "2026-12-24T21:01:16Z",
-   "items": [
-    {
-     "id": "442f872782bf",
-     "src": "gnews_en",
-     "src_name": "Google News EN",
-     "outlet": "GamesRadar+",
-     "group": "media",
-     "weight": 50,
-     "alert": true,
-     "title": "What are meteorites in GTA 6 and where did they come from?",
-     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE91YjlKNVY1Z3ZEWldHTGZ2RVFlbjhKc0Jqb29NZXF1UXJ4c2Y0d0ZTanJGQVhMS2FnNWsyRThudlZfeVdWTnVRMFBmdlFzbUxmMHQ1VzE3WnBUV0JZbnZjaUR1ZUZXVVhDd0Y3ckxad05TQ19PVFE?oc=5",
-     "ts": "2026-12-24T13:00:54Z",
-     "summary": ""
-    }
-   ],
-   "tags": [],
-   "score": 50,
-   "level": "PROBABLE",
-   "alerted": "",
-   "status": "new"
   }
  ],
  "meta": {
   "started": "2026-10-14T06:27:48Z",
-  "last_run": "2026-12-31T20:50:51Z",
+  "last_run": "2026-12-31T21:01:48Z",
   "last_log": [
-   "rockstar_site: 0/2",
-   "gnews_en: 95/100",
-   "gnews_ru: 83/90",
+   "⚠️ rockstar_site: HTTP Error 503: Service Unavailable",
+   "⚠️ gnews_en: HTTP Error 503: Service Unavailable",
+   "⚠️ gnews_ru: HTTP Error 503: Service Unavailable",
    "gamesbeat: 2/10",
    "vgc: 0/10",
    "insider_gaming: 2/10",
    "ign: 3/20",
    "eurogamer: 3/100",
-   "dexerto_gta: 6/50",
+   "dexerto_gta: 5/50",
    "rockstarintel: 4/10",
    "gtaboom: 13/30",
    "⚠️ reddit: HTTP Error 404: Not Found",
