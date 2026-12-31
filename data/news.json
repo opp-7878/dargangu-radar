@@ -1,6 +1,32 @@
 {
  "stories": [
   {
+   "id": "ff72b0bb8f6e",
+   "title": "GTA VI получила поддержку ИИ масштабирования QSSR на взломанной базовой PlayStation 5",
+   "first_seen": "2026-12-31T06:40:52Z",
+   "updated": "2026-12-31T06:40:52Z",
+   "items": [
+    {
+     "id": "ff72b0bb8f6e",
+     "src": "gnews_ru",
+     "src_name": "Google News RU",
+     "outlet": "GameGPU",
+     "group": "media_ru",
+     "weight": 40,
+     "alert": true,
+     "title": "GTA VI получила поддержку ИИ масштабирования QSSR на взломанной базовой PlayStation 5",
+     "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQOXJXVTRuV3NIYUh2ekVBcG9wdW5FS2h1T0NFN3MxZEZIaVhNZGJfNHdKcE1iTjA0b1BHRGZVcWJaaFpEWnNmQ3p6Uy0tWWZiNTRoNkVrM2xsSWM0Y0dySXpicWtEN3NMaEJYeDNaU1NIc0JEOWNvZ0h2eEF3TVZrQkxKbnR6dkdtWGZKVjdYTEtGNXYzZ3BsRGFqRWluM25RdVZRRWNGOWdMZzljaV9BNkR0VWgzaWFaampR?oc=5",
+     "ts": "2026-12-31T02:28:02Z",
+     "summary": ""
+    }
+   ],
+   "tags": [],
+   "score": 40,
+   "level": "PROBABLE",
+   "alerted": "",
+   "status": "new"
+  },
+  {
    "id": "c3a17ecd8eb5",
    "title": "GTA 6 Missions List: Every Story Mission by Chapter, and What You Can Miss",
    "first_seen": "2026-12-31T06:31:09Z",
@@ -50625,11 +50651,11 @@
  ],
  "meta": {
   "started": "2026-10-14T06:27:48Z",
-  "last_run": "2026-12-31T06:31:09Z",
+  "last_run": "2026-12-31T06:40:52Z",
   "last_log": [
-   "rockstar_site: 0/3",
+   "rockstar_site: 0/2",
    "gnews_en: 97/100",
-   "⚠️ gnews_ru: HTTP Error 429: Too Many Requests",
+   "gnews_ru: 83/100",
    "gamesbeat: 0/10",
    "vgc: 0/10",
    "insider_gaming: 1/10",
