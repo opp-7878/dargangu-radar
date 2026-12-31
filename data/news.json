@@ -50450,80 +50450,15 @@
     "at": "2026-12-24T09:01:35Z"
    },
    "msg_id": 4016
-  },
-  {
-   "id": "9bc88959a7f7",
-   "title": "Бывший разработчик Rockstar считает, что Red Dead Redemption 3 уже в разработке, а ИИ ускорит её выход",
-   "first_seen": "2026-12-23T17:10:57Z",
-   "updated": "2026-12-24T08:58:23Z",
-   "items": [
-    {
-     "id": "9bc88959a7f7",
-     "src": "gnews_ru",
-     "src_name": "Google News RU",
-     "outlet": "Notebookcheck-ru.com",
-     "group": "media_ru",
-     "weight": 40,
-     "alert": true,
-     "title": "Бывший разработчик Rockstar считает, что Red Dead Redemption 3 уже в разработке, а ИИ ускорит её выход",
-     "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPa0dEZlJIYnlNRkxVbnRyNDlUV1lOVFJGek03d1FXN2NPdjFTZVRqeWJlRHFha29jcDFPZWJYQjRoVHQ1YzhpUzdKaUZGOWdWdFJjYmswZFhPbDEyY0VFT2x2MlUtSmoxaEI3ZWNWczVBSTJUcEFzZ3RpZVNwQ2dEVnpCWThWWjZCWUpTRUcxT2pVZnUyUGpWQjJ2U2tXQkRNR2tDZzVXY1Fib1kxamhvNTJwUTBhenQtQzNrc0xjcjI1N3VCSDJpWm9Xc1VwbWFkSUQzTHNJWTJ2OGtIZ0stV0dvV001NE56cm9R?oc=5",
-     "ts": "2026-12-23T16:45:00Z",
-     "summary": ""
-    },
-    {
-     "id": "155c64bf2b17",
-     "src": "gnews_ru",
-     "src_name": "Google News RU",
-     "outlet": "Land of Games",
-     "group": "media_ru",
-     "weight": 40,
-     "alert": true,
-     "title": "Экс-сотрудник Rockstar считает, что ИИ поможет Red Dead Redemption 3 превзойти GTA 6",
-     "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPSVBhUkh0TzQteEUtNnBCQ3luZUF5dnFZOGVTNWhVREtBVVh6M01QR0pLRGZFeVAxT1U5UUpPUWdlN3NLcVY1c01yeS1fMlR0SHRnb3B4TWM5ckwzSXdBU1JRZUZrTXpHZFp3YjNKU2FRRE1sSUdBZFRwMGdZWDJJQTlJUWNITXp2OFhLVkQ4aGd3eFhlQ3BKTjlmOE8wZnJ1RkNHSjJTWFh5Y3NzNWl2NDB2QkdRVk1MNW95eUh3VGs1SjlaNUhXcnNoTENmenUzOE5z?oc=5",
-     "ts": "2026-12-24T08:53:35Z",
-     "summary": ""
-    }
-   ],
-   "tags": [],
-   "score": 48,
-   "level": "PROBABLE",
-   "alerted": "",
-   "status": "new"
-  },
-  {
-   "id": "b45d274ab0e2",
-   "title": "Ветераны игровой индустрии рассказали о любимых элементах GTA 6",
-   "first_seen": "2026-12-24T08:58:23Z",
-   "updated": "2026-12-24T08:58:23Z",
-   "items": [
-    {
-     "id": "b45d274ab0e2",
-     "src": "gnews_ru",
-     "src_name": "Google News RU",
-     "outlet": "Igromania.ru",
-     "group": "media_ru",
-     "weight": 40,
-     "alert": true,
-     "title": "Ветераны игровой индустрии рассказали о любимых элементах GTA 6",
-     "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPS0JtTTk4WWpfVVdmbGdzc0J2WnE2VFByVlNkdkVpTWlhNnZYZ2k1eVAwRXFKeXU0R1RwaGdsWFVFaUtuU2NyWmFLY3ZhYkQyRFU4dGN2YXlobG4zMzgyX1lZZkVkYXlMbVBnUkVlM083MS1HQ21zSXRxaWN5TTV4NF9NdlJDRlJyakFiblN0UWcxODZBcUNvZnJ6d3dPQTZ2?oc=5",
-     "ts": "2026-12-24T08:50:00Z",
-     "summary": ""
-    }
-   ],
-   "tags": [],
-   "score": 40,
-   "level": "PROBABLE",
-   "alerted": "",
-   "status": "new"
   }
  ],
  "meta": {
   "started": "2026-10-14T06:27:48Z",
-  "last_run": "2026-12-31T08:51:02Z",
+  "last_run": "2026-12-31T09:01:23Z",
   "last_log": [
    "rockstar_site: 0/1",
    "gnews_en: 97/100",
-   "gnews_ru: 84/100",
+   "⚠️ gnews_ru: HTTP Error 429: Too Many Requests",
    "gamesbeat: 0/10",
    "vgc: 0/10",
    "insider_gaming: 1/10",
