@@ -1,6 +1,32 @@
 {
  "stories": [
   {
+   "id": "44619a72b701",
+   "title": "6 Weeks Later, GTA 6's Looney Tunes Wall Claims Another Victim",
+   "first_seen": "2026-12-31T05:41:10Z",
+   "updated": "2026-12-31T05:41:10Z",
+   "items": [
+    {
+     "id": "44619a72b701",
+     "src": "gnews_en",
+     "src_name": "Google News EN",
+     "outlet": "ScreenRant",
+     "group": "media",
+     "weight": 50,
+     "alert": true,
+     "title": "6 Weeks Later, GTA 6's Looney Tunes Wall Claims Another Victim",
+     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFA0Mng3LU1rbE9Nb001cV80UzNKbkhrN2NJRVdVeklKa0owRHp1bTNzVVlZOFJwR3RWSlZiNnlpRklNNFlKMHF1WWYwMlBvbjNfVDFseHNnQ1VyQ3lac0M4aUktZUt2T0Nsc3pRNHRsaw?oc=5",
+     "ts": "2026-12-31T05:30:20Z",
+     "summary": ""
+    }
+   ],
+   "tags": [],
+   "score": 50,
+   "level": "PROBABLE",
+   "alerted": "",
+   "status": "new"
+  },
+  {
    "id": "75c6d7b50418",
    "title": "Актёр GTA 6 не играл в игру ни минуты, но отстоял своё мнение и предложил критикам от него отписаться",
    "first_seen": "2026-12-31T05:31:23Z",
@@ -50478,67 +50504,15 @@
    "level": "PROBABLE",
    "alerted": "late",
    "status": "new"
-  },
-  {
-   "id": "3c14eda14522",
-   "title": "Миссия невыполнима? Пробуем тренировку из GTA VI в реальной жизни",
-   "first_seen": "2026-12-24T05:31:30Z",
-   "updated": "2026-12-24T05:31:30Z",
-   "items": [
-    {
-     "id": "3c14eda14522",
-     "src": "gnews_ru",
-     "src_name": "Google News RU",
-     "outlet": "Onlíner",
-     "group": "media_ru",
-     "weight": 40,
-     "alert": true,
-     "title": "Миссия невыполнима? Пробуем тренировку из GTA VI в реальной жизни",
-     "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5WcXl2b2xzOHgyelJWNDNBQ3Bld2pFODFJY3psdjkxc3k3Q1NUcVphSXdvT1ZMejlPSm5TcXJxejRpdkZUU1NCYUs0UnM4ZEpyWGw4Z2tYYUhaZW00YzFLN2gxbw?oc=5",
-     "ts": "2026-12-24T05:00:03Z",
-     "summary": ""
-    }
-   ],
-   "tags": [],
-   "score": 40,
-   "level": "PROBABLE",
-   "alerted": "",
-   "status": "new"
-  },
-  {
-   "id": "52eae7f9346f",
-   "title": "Вышел клип Трэвиса Скотта на трек из GTA VI",
-   "first_seen": "2026-12-24T05:31:30Z",
-   "updated": "2026-12-24T05:31:30Z",
-   "items": [
-    {
-     "id": "52eae7f9346f",
-     "src": "tg_gtavistar",
-     "src_name": "TG @GTAVIStar",
-     "outlet": "",
-     "group": "telegram_ru",
-     "weight": 45,
-     "alert": true,
-     "title": "Вышел клип Трэвиса Скотта на трек из GTA VI",
-     "url": "https://t.me/GTAVIStar/1219",
-     "ts": "2026-12-24T05:27:28Z",
-     "summary": "Вышел клип Трэвиса Скотта на трек из GTA VI • В съёмках приняла участие Манни Л. Перес, актриса, сыгравшая Люсию в игре. 6️⃣ GTA VI News 💝 💬 Наш чатик"
-    }
-   ],
-   "tags": [],
-   "score": 45,
-   "level": "PROBABLE",
-   "alerted": "",
-   "status": "new"
   }
  ],
  "meta": {
   "started": "2026-10-14T06:27:48Z",
-  "last_run": "2026-12-31T05:31:23Z",
+  "last_run": "2026-12-31T05:41:10Z",
   "last_log": [
-   "⚠️ rockstar_site: HTTP Error 429: Too Many Requests",
+   "rockstar_site: 0/2",
    "gnews_en: 97/100",
-   "gnews_ru: 83/100",
+   "gnews_ru: 84/100",
    "gamesbeat: 0/10",
    "vgc: 0/10",
    "insider_gaming: 1/10",
