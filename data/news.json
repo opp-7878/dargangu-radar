@@ -1,6 +1,98 @@
 {
  "stories": [
   {
+   "id": "6a5699bea898",
+   "title": "GTA 6 Beginner Tips: What to Do First, and What You Can Lose for Good",
+   "first_seen": "2026-12-31T02:10:59Z",
+   "updated": "2026-12-31T02:10:59Z",
+   "items": [
+    {
+     "id": "6a5699bea898",
+     "src": "gnews_en",
+     "src_name": "Google News EN",
+     "outlet": "Digital Boom",
+     "group": "media",
+     "weight": 50,
+     "alert": true,
+     "title": "GTA 6 Beginner Tips: What to Do First, and What You Can Lose for Good",
+     "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE8xb3Y2YkVybVJxQ2dhZHA0NnZsOFY0R2E3N2lqc1NWUl94MThmQldiUDczX2hMSU1nNUFqRUNMOWtlbG80QzBWZ0NKdXVETThZVk5ZMExremZkWkRLVnljbmx3?oc=5",
+     "ts": "2026-12-31T01:22:10Z",
+     "summary": ""
+    }
+   ],
+   "tags": [],
+   "score": 50,
+   "level": "PROBABLE",
+   "alerted": "",
+   "status": "new"
+  },
+  {
+   "id": "135fe1a59a13",
+   "title": "GTA 6 Relationship Change: What Players Can Expect and What to Adjust Now",
+   "first_seen": "2026-12-31T02:10:59Z",
+   "updated": "2026-12-31T02:10:59Z",
+   "items": [
+    {
+     "id": "135fe1a59a13",
+     "src": "gnews_en",
+     "src_name": "Google News EN",
+     "outlet": "Around Prague",
+     "group": "media",
+     "weight": 50,
+     "alert": true,
+     "title": "GTA 6 Relationship Change: What Players Can Expect and What to Adjust Now",
+     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOZ2FPS1c3cWxRTE5Rc2g3dTBFQk11WVJrUklPaHV6bXYxZkVTanZNZ05aRERGYXRha3VsVWptbmpUSlpBek1Oc3c5WnNDdUk0MlpUcVNrMk9KcUlPRF9uVEZqbDN2aWo2YjF0dTR6TWtKdG5uemxsbV9ub2FiV1NPMkR0ZFVueElIbmM0UTc5Q0F6bFRqZmNsMnVocGhFVkM3aHBvNEpBcVFPeDQ?oc=5",
+     "ts": "2026-12-31T01:58:51Z",
+     "summary": ""
+    }
+   ],
+   "tags": [],
+   "score": 50,
+   "level": "PROBABLE",
+   "alerted": "",
+   "status": "new"
+  },
+  {
+   "id": "e2829625f424",
+   "title": "GTA 6 Steal the Anabolics: Tyrone’s Chemtrail Pharmaceutical Distribution Robbery Tip",
+   "first_seen": "2026-12-31T02:10:59Z",
+   "updated": "2026-12-31T02:10:59Z",
+   "items": [
+    {
+     "id": "e2829625f424",
+     "src": "gtaboom",
+     "src_name": "GTA Boom",
+     "outlet": "",
+     "group": "fansite",
+     "weight": 45,
+     "alert": true,
+     "title": "GTA 6 Steal the Anabolics: Tyrone’s Chemtrail Pharmaceutical Distribution Robbery Tip",
+     "url": "https://www.gtaboom.com/gta-6-tyrone-chemtrail-steal-the-anabolics-robbery-tip-bf9e",
+     "ts": "2026-12-31T02:10:13Z",
+     "summary": "In Steal the Anabolics, ground Scoops fill your bag to $6,300, and the last of three trailer pickups brings it to $9,000 and completes Tyrone’s tip."
+    }
+   ],
+   "tags": [
+    "трейлер",
+    "цена/издания"
+   ],
+   "score": 60,
+   "level": "PROBABLE",
+   "alerted": "yellow",
+   "status": "new",
+   "ai": {
+    "title_ru": "GTA 6: ограбление фармацевтики Тайрона — как набить сумку",
+    "summary": "По данным GTA Boom, в миссии «Укради анаболики» Тайрона нужно наполнять сумку с помощью наземных Scoops. Завершают ограбление три забора с прицепов, после которых миссия засчитывается.",
+    "idea": "Короткий туториал-таймлайн: как быстро набить сумку Scoops и забрать три прицепа. Зрителю важно увидеть оптимальный маршрут и не застрять.",
+    "hook": "Как за пару минут закрыть ограбление Тайрона в GTA 6 — смотри.",
+    "stars": 3,
+    "scale": 5,
+    "model": "GigaChat-3-Ultra",
+    "at": "2026-12-31T02:11:05Z"
+   },
+   "msg_id": 4230
+  },
+  {
    "id": "e161b5d38f33",
    "title": "GTA 6: This Forgotten Movie Car Hides An Epic Surprise In The Trunk",
    "first_seen": "2026-12-31T01:50:54Z",
@@ -50327,10 +50419,10 @@
  ],
  "meta": {
   "started": "2026-10-14T06:27:48Z",
-  "last_run": "2026-12-31T02:01:20Z",
+  "last_run": "2026-12-31T02:11:06Z",
   "last_log": [
    "rockstar_site: 0/2",
-   "⚠️ gnews_en: HTTP Error 429: Too Many Requests",
+   "gnews_en: 98/100",
    "gnews_ru: 86/100",
    "gamesbeat: 0/10",
    "vgc: 0/10",
@@ -50339,7 +50431,7 @@
    "eurogamer: 2/100",
    "dexerto_gta: 5/50",
    "rockstarintel: 10/10",
-   "gtaboom: 9/30",
+   "gtaboom: 10/30",
    "⚠️ reddit: HTTP Error 404: Not Found",
    "tg_gtavistar: 1/9",
    "tg_gta6deluxe: 3/13",
