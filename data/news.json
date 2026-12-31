@@ -1,6 +1,55 @@
 {
  "stories": [
   {
+   "id": "3189d3e6b5be",
+   "title": "Best Ways to Make Money - GTA 6 Guide",
+   "first_seen": "2026-12-30T08:10:53Z",
+   "updated": "2026-12-31T00:10:55Z",
+   "items": [
+    {
+     "id": "3189d3e6b5be",
+     "src": "gnews_en",
+     "src_name": "Google News EN",
+     "outlet": "IGN",
+     "group": "media",
+     "weight": 70,
+     "alert": true,
+     "title": "Best Ways to Make Money - GTA 6 Guide",
+     "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9nVDljUlAzNDBBM0cyZGNseVo1UE5qWVlOc25SeTJQOGhXcjF4U05FTS0tWVVWbFR0S3Vic1hKbzJMU3h3UHNDSnphdjVoTmJqY3BqbnRwV1ZFa3p2N0FtaFFSRXlmQQ?oc=5",
+     "ts": "2026-12-30T06:49:00Z",
+     "summary": ""
+    },
+    {
+     "id": "1767e19599e1",
+     "src": "gnews_en",
+     "src_name": "Google News EN",
+     "outlet": "INFLUX Magazine",
+     "group": "media",
+     "weight": 50,
+     "alert": true,
+     "title": "GTA 6 Money-Making Guide: The Best Ways to Earn Cash in Story Mode",
+     "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQbWdxV2N3OElNNDNoeEZDb0dmbWpNMlRzc1NfaENGZm5qbDIzUWRSdlNUMDluM3JBWTlIWjZJTU1XbUF6RXlJVHZXQzRtOHBPOU1aUEdKczExS0NwM21yb0N0UTFib3dtRTk1bGkwQ3ZrZEdZdkNfaUVSS2dKNjBxSFc1Mks3TktPZVZFRW9wOHRWam5xZG5lNQ?oc=5",
+     "ts": "2026-12-30T17:07:12Z",
+     "summary": ""
+    }
+   ],
+   "tags": [],
+   "score": 78,
+   "level": "PROBABLE",
+   "alerted": "late",
+   "status": "new",
+   "ai": {
+    "title_ru": "💸 Лучшие способы заработка в GTA 6 — гайд от IGN",
+    "summary": "IGN выпустил гайд по лучшим способам заработка в GTA 6. В материале собраны советы и тактики для фарма денег в игре.",
+    "idea": "Короткий топ-3 способов заработка в GTA 6 с таймерами и суммами — зритель сразу видит, что выгоднее и быстрее.",
+    "hook": "Топ быстрых заработков в GTA 6 — что выгоднее всего прямо сейчас?",
+    "stars": 3,
+    "scale": 5,
+    "model": "GigaChat-3-Ultra",
+    "at": "2026-12-30T08:10:57Z"
+   }
+  },
+  {
    "id": "4d99d3fa48c6",
    "title": "Michael Jai White Reveals ‘GTA VI’ Was His Biggest Voiceover Payday",
    "first_seen": "2026-12-30T00:40:54Z",
@@ -7737,42 +7786,6 @@
    "level": "PROBABLE",
    "alerted": "dup",
    "status": "new"
-  },
-  {
-   "id": "3189d3e6b5be",
-   "title": "Best Ways to Make Money - GTA 6 Guide",
-   "first_seen": "2026-12-30T08:10:53Z",
-   "updated": "2026-12-30T08:10:53Z",
-   "items": [
-    {
-     "id": "3189d3e6b5be",
-     "src": "gnews_en",
-     "src_name": "Google News EN",
-     "outlet": "IGN",
-     "group": "media",
-     "weight": 70,
-     "alert": true,
-     "title": "Best Ways to Make Money - GTA 6 Guide",
-     "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9nVDljUlAzNDBBM0cyZGNseVo1UE5qWVlOc25SeTJQOGhXcjF4U05FTS0tWVVWbFR0S3Vic1hKbzJMU3h3UHNDSnphdjVoTmJqY3BqbnRwV1ZFa3p2N0FtaFFSRXlmQQ?oc=5",
-     "ts": "2026-12-30T06:49:00Z",
-     "summary": ""
-    }
-   ],
-   "tags": [],
-   "score": 70,
-   "level": "PROBABLE",
-   "alerted": "",
-   "status": "new",
-   "ai": {
-    "title_ru": "💸 Лучшие способы заработка в GTA 6 — гайд от IGN",
-    "summary": "IGN выпустил гайд по лучшим способам заработка в GTA 6. В материале собраны советы и тактики для фарма денег в игре.",
-    "idea": "Короткий топ-3 способов заработка в GTA 6 с таймерами и суммами — зритель сразу видит, что выгоднее и быстрее.",
-    "hook": "Топ быстрых заработков в GTA 6 — что выгоднее всего прямо сейчас?",
-    "stars": 3,
-    "scale": 5,
-    "model": "GigaChat-3-Ultra",
-    "at": "2026-12-30T08:10:57Z"
-   }
   },
   {
    "id": "e7dc7872362a",
@@ -50113,11 +50126,11 @@
  ],
  "meta": {
   "started": "2026-10-14T06:27:48Z",
-  "last_run": "2026-12-31T00:01:29Z",
+  "last_run": "2026-12-31T00:10:55Z",
   "last_log": [
-   "rockstar_site: 0/2",
+   "rockstar_site: 0/3",
    "gnews_en: 99/100",
-   "gnews_ru: 90/100",
+   "gnews_ru: 91/100",
    "gamesbeat: 0/10",
    "vgc: 0/10",
    "insider_gaming: 1/10",
