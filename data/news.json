@@ -1,6 +1,32 @@
 {
  "stories": [
   {
+   "id": "5840bf438693",
+   "title": "GTA 6 Basketball Mod Adds NBA 2K-Style Features and Fans Are Excited",
+   "first_seen": "2027-01-01T20:01:34Z",
+   "updated": "2027-01-01T20:01:34Z",
+   "items": [
+    {
+     "id": "5840bf438693",
+     "src": "gnews_en",
+     "src_name": "Google News EN",
+     "outlet": "Athlon Sports",
+     "group": "media",
+     "weight": 50,
+     "alert": true,
+     "title": "GTA 6 Basketball Mod Adds NBA 2K-Style Features and Fans Are Excited",
+     "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1ZUW5TNDRScnN2NG4waHk3YURBWWU3aHFnVUpfNEs4UmlPaVdNYUJKNkhzTWZiT09QTWpXUlcyT1U3VUV1bHVnUEZzeXhYWlZvN2EwR3ktTFdrT1d1czJsUEJjSnRoRl8xMlBHMng3TlgwYTg0RmJR?oc=5",
+     "ts": "2027-01-01T19:53:11Z",
+     "summary": ""
+    }
+   ],
+   "tags": [],
+   "score": 50,
+   "level": "PROBABLE",
+   "alerted": "",
+   "status": "new"
+  },
+  {
    "id": "ca2d5c6a6fcb",
    "title": "The budget Ryzen 5 5600G and RTX 5060 8GB combo delivers over 90 FPS in GTA VI at 1440p.",
    "first_seen": "2027-01-01T15:20:52Z",
@@ -48200,69 +48226,17 @@
    "status": "new",
    "ai_fail": 2,
    "ai_error": "ValueError: нет полей: title_ru"
-  },
-  {
-   "id": "aaa814ba83c0",
-   "title": "Radeon RX 7900 XTX delivered 53.6 FPS in hour-long GTA VI benchmarks at 1440p with ray tracing and FSR 4.1.2",
-   "first_seen": "2026-12-25T20:01:15Z",
-   "updated": "2026-12-25T20:01:15Z",
-   "items": [
-    {
-     "id": "aaa814ba83c0",
-     "src": "gnews_en",
-     "src_name": "Google News EN",
-     "outlet": "GameGPU",
-     "group": "media",
-     "weight": 50,
-     "alert": true,
-     "title": "Radeon RX 7900 XTX delivered 53.6 FPS in hour-long GTA VI benchmarks at 1440p with ray tracing and FSR 4.1.2",
-     "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOcS1IeG9Cb3RBdTNHTmwxeF9Jc0YzQlpWd29TVUVEYXRGN0xzOWFrWHVYQ1FOZEY3SktHa0k4bWt2cWdsa05DS1FkeEJJdHlNeWJEWFJPQUwyNTY0eVZyTFcydVRCTHdxdzc0Sjc3QzNzUUdTZUFoY1ZOcWJla0dHMVcyclhSVDJ4dFpBVENKTXk4OWVuNlBaNmF0M3BvdVpaUEN0UFlxcjVpRHQ2Zlc4UVBqd2lkT2xBWERodVRTMl9yNlNRYWtsNHY1VHJnUQ?oc=5",
-     "ts": "2026-12-25T19:52:40Z",
-     "summary": ""
-    }
-   ],
-   "tags": [],
-   "score": 50,
-   "level": "PROBABLE",
-   "alerted": "",
-   "status": "new"
-  },
-  {
-   "id": "9e381e51f4cb",
-   "title": "Rockstar Boss Says \"We'll See What People Say\" About GTA 6's Controversial Refueling System",
-   "first_seen": "2026-12-25T19:50:52Z",
-   "updated": "2026-12-25T19:50:52Z",
-   "items": [
-    {
-     "id": "9e381e51f4cb",
-     "src": "gnews_en",
-     "src_name": "Google News EN",
-     "outlet": "Yahoo Tech",
-     "group": "media",
-     "weight": 50,
-     "alert": true,
-     "title": "Rockstar Boss Says \"We'll See What People Say\" About GTA 6's Controversial Refueling System",
-     "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE50dlZhdERiX0U3b2szZDJJM29EMW4yazdZdFI0MTRmTEphWHBaOWlLY1htQTR3V3ZnaVpxakMwR2JKY3hWLTh4UGFyUldocklmUnpndGpiS2J1X3FseDNtemFVUzNaV1lHcld1aXEtZU5WVEhMOEdkUnppUlU?oc=5",
-     "ts": "2026-12-25T19:10:00Z",
-     "summary": ""
-    }
-   ],
-   "tags": [],
-   "score": 50,
-   "level": "PROBABLE",
-   "alerted": "",
-   "status": "new"
   }
  ],
  "meta": {
   "started": "2026-10-14T06:27:48Z",
-  "last_run": "2027-01-01T19:50:50Z",
+  "last_run": "2027-01-01T20:01:34Z",
   "last_log": [
    "rockstar_site: 0/10",
    "gnews_en: 95/100",
-   "gnews_ru: 50/55",
+   "gnews_ru: 49/55",
    "gamesbeat: 3/10",
-   "vgc: 0/10",
+   "⚠️ vgc: HTTP Error 403: Forbidden",
    "insider_gaming: 1/10",
    "ign: 2/20",
    "eurogamer: 3/100",
