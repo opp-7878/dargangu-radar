@@ -48431,41 +48431,15 @@
    "level": "PROBABLE",
    "alerted": "",
    "status": "new"
-  },
-  {
-   "id": "cf54c23c2995",
-   "title": "Developer Suspect has ported an unofficial GTA VI port to a dedicated graphics card engine. Radeon and is waiting for feedback from AMD owners",
-   "first_seen": "2026-12-25T18:01:20Z",
-   "updated": "2026-12-25T18:01:20Z",
-   "items": [
-    {
-     "id": "cf54c23c2995",
-     "src": "gnews_en",
-     "src_name": "Google News EN",
-     "outlet": "GameGPU",
-     "group": "media",
-     "weight": 50,
-     "alert": true,
-     "title": "Developer Suspect has ported an unofficial GTA VI port to a dedicated graphics card engine. Radeon and is waiting for feedback from AMD owners",
-     "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxPVVpPOEFLcEctUFREVUFBNXZncnlBanZlSy0zeV91ZVk4Vng4dmRac3pKdTgtMGstLXM0X0pEcjZZdldtX2JBS3dfb05adUJvWl9RUzhuNnNsNlp6anFPVHZJVnBNUnRfMm9hZkNIZ28xNFo2TDlQWUtWVzNhSzY0ajZGWVZKNkZXcHhoOW5ndVVMNHg2NjRqOUd2dXRtZXZ5ckFjTWJENFZtZnlRc0JmS3g4eXV5dmxNZ1RBNU1mdGFCQ3NRS1ZLNFlXYnN5UWNEYXN4UVV0SVNJeFQzRzhCSy1TaVJRb1FhVnRlR3VLTXB6Qm8?oc=5",
-     "ts": "2026-12-25T17:50:43Z",
-     "summary": ""
-    }
-   ],
-   "tags": [],
-   "score": 50,
-   "level": "PROBABLE",
-   "alerted": "",
-   "status": "new"
   }
  ],
  "meta": {
   "started": "2026-10-14T06:27:48Z",
-  "last_run": "2027-01-01T18:01:18Z",
+  "last_run": "2027-01-01T18:10:55Z",
   "last_log": [
-   "rockstar_site: 0/12",
-   "⚠️ gnews_en: HTTP Error 429: Too Many Requests",
-   "gnews_ru: 51/55",
+   "rockstar_site: 0/10",
+   "gnews_en: 93/100",
+   "gnews_ru: 52/56",
    "gamesbeat: 3/10",
    "vgc: 0/10",
    "insider_gaming: 1/10",
