@@ -1,6 +1,32 @@
 {
  "stories": [
   {
+   "id": "ec221090a406",
+   "title": "GTA 6 может получить настройку для уменьшения виньетирования",
+   "first_seen": "2027-01-01T06:01:15Z",
+   "updated": "2027-01-01T06:01:15Z",
+   "items": [
+    {
+     "id": "ec221090a406",
+     "src": "gnews_ru",
+     "src_name": "Google News RU",
+     "outlet": "SIMHOST",
+     "group": "media_ru",
+     "weight": 40,
+     "alert": true,
+     "title": "GTA 6 может получить настройку для уменьшения виньетирования",
+     "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNZWc3bkFyYzU3X01GMkRENmpIR2R1TG5ma1FQMWJZc3VVc21vYy1lclBPWDVGUVFFTWdBT0dFNXN4RVh1czRheEk3ZlJXUk12UzY2SHpTSTBaUTZpTlVkUFNpcktrMWJXUUhQZ0txaV9sYUozeFFPZXJCT0J3QVhGRV9wM3MzaW83S1R2blR3RjRwR0xYNWVQM0RUaFF5VGtX?oc=5",
+     "ts": "2026-12-31T23:50:00Z",
+     "summary": ""
+    }
+   ],
+   "tags": [],
+   "score": 40,
+   "level": "PROBABLE",
+   "alerted": "",
+   "status": "new"
+  },
+  {
    "id": "f634707095d5",
    "title": "Lucia Actress Says She Spent Almost a Decade on the Role in GTA VI",
    "first_seen": "2027-01-01T05:50:48Z",
@@ -48777,53 +48803,14 @@
    "level": "PROBABLE",
    "alerted": "",
    "status": "new"
-  },
-  {
-   "id": "01d62b4ef83c",
-   "title": "GTA 6 Cut Mission Feature Restored by Modder, But Fans Aren't Happy",
-   "first_seen": "2026-12-24T13:20:56Z",
-   "updated": "2026-12-25T05:50:50Z",
-   "items": [
-    {
-     "id": "01d62b4ef83c",
-     "src": "gnews_en",
-     "src_name": "Google News EN",
-     "outlet": "OpenCritic",
-     "group": "media",
-     "weight": 50,
-     "alert": true,
-     "title": "GTA 6 Cut Mission Feature Restored by Modder, But Fans Aren't Happy",
-     "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPRWswQ1phbzhDMWhnbU5GWmNsc2Zoa3M0SVhtbXRWcV9rbG0ybUNyWVNHV0l1RlVNYVRrYUFXX2M1YnRGOEhNWjBnYjE2a1FqM3pQSUhQRlJ3NER1b2FFeG40Mkt3Nll3bkpySnFncHJCcG53SFhaTll3Y05Ib3ZFWUY2VVEwVWlrNUhOcURUc1ZWbUdLdHktZ2JIdDhMMERi?oc=5",
-     "ts": "2026-12-24T13:09:34Z",
-     "summary": ""
-    },
-    {
-     "id": "6f16a78bc701",
-     "src": "gnews_en",
-     "src_name": "Google News EN",
-     "outlet": "Yahoo Tech",
-     "group": "media",
-     "weight": 50,
-     "alert": true,
-     "title": "GTA 6 Cut Mission Feature Restored by Modder, But Fans Aren't Happy",
-     "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNYUdWM1BhdlVxeXJQT0lFWTVVQjB5V1JJN2J6ZUlZRWY1bzdRU3NMUDhlSnVQNVBvNHNJam9TMkRUcm9uaTY0ZDZpTk1PQ09SZmc1X0dXOGZoUWxscDJqOXdYeGwzMEg1MTRiUWhhS2tIeURuX1FRbVlvaUlVbzlGUVoyMF9lZw?oc=5",
-     "ts": "2026-12-24T13:00:15Z",
-     "summary": ""
-    }
-   ],
-   "tags": [],
-   "score": 58,
-   "level": "PROBABLE",
-   "alerted": "late",
-   "status": "new"
   }
  ],
  "meta": {
   "started": "2026-10-14T06:27:48Z",
-  "last_run": "2027-01-01T05:50:48Z",
+  "last_run": "2027-01-01T06:01:16Z",
   "last_log": [
-   "rockstar_site: 0/6",
-   "gnews_en: 95/100",
+   "⚠️ rockstar_site: HTTP Error 429: Too Many Requests",
+   "⚠️ gnews_en: HTTP Error 429: Too Many Requests",
    "gnews_ru: 67/75",
    "gamesbeat: 2/10",
    "vgc: 0/10",
@@ -48839,7 +48826,7 @@
    "tg_gta6_m: 1/1",
    "tg_gta6newsdaily: 0/17"
   ],
-  "digest": "2026-12-31@21",
+  "digest": "2027-01-01@9",
   "tg_offset": 854319078
  }
 }
