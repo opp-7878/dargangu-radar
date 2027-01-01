@@ -48457,49 +48457,21 @@
    "level": "PROBABLE",
    "alerted": "",
    "status": "new"
-  },
-  {
-   "id": "25ec91715605",
-   "title": "Как концовка GTA 6 связана с GTA Online — главные теории и скрытые детали",
-   "first_seen": "2026-12-25T17:51:09Z",
-   "updated": "2026-12-25T17:51:09Z",
-   "items": [
-    {
-     "id": "25ec91715605",
-     "src": "gnews_ru",
-     "src_name": "Google News RU",
-     "outlet": "VK Play",
-     "group": "media_ru",
-     "weight": 40,
-     "alert": true,
-     "title": "Как концовка GTA 6 связана с GTA Online — главные теории и скрытые детали",
-     "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQVTdYMHpDT0xVeHA3YXpURkJDbW5XQm80S2gxb0pObGF4aWhsa2JuT1pBMGh1UUZMcDNhNkIxZ281VVRlNVBMRFNTcldXSEpvbVJITHFOZWZ5Sl9lOFY3bnVBWGI2SklIM3U4TmxFNHlkMDRwaHRTV2k1NERkX1h5V2ppb0pzckdLWTA0WG9wQVh6UkxJNGZISmRjbldpc3VoLUhSSk00TU0?oc=5",
-     "ts": "2026-12-25T07:57:51Z",
-     "summary": ""
-    }
-   ],
-   "tags": [
-    "Online"
-   ],
-   "score": 55,
-   "level": "PROBABLE",
-   "alerted": "late",
-   "status": "new"
   }
  ],
  "meta": {
   "started": "2026-10-14T06:27:48Z",
-  "last_run": "2027-01-01T17:50:53Z",
+  "last_run": "2027-01-01T18:01:18Z",
   "last_log": [
-   "rockstar_site: 0/11",
-   "gnews_en: 94/100",
-   "gnews_ru: 52/56",
+   "rockstar_site: 0/12",
+   "⚠️ gnews_en: HTTP Error 429: Too Many Requests",
+   "gnews_ru: 51/55",
    "gamesbeat: 3/10",
    "vgc: 0/10",
    "insider_gaming: 1/10",
    "ign: 2/20",
    "eurogamer: 3/100",
-   "dexerto_gta: 3/50",
+   "dexerto_gta: 2/50",
    "rockstarintel: 0/10",
    "gtaboom: 7/30",
    "⚠️ reddit: HTTP Error 404: Not Found",
@@ -48508,7 +48480,7 @@
    "tg_gta6_m: 1/1",
    "tg_gta6newsdaily: 0/17"
   ],
-  "digest": "2027-01-01@9",
+  "digest": "2027-01-01@21",
   "tg_offset": 854319078
  }
 }
