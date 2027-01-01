@@ -1,6 +1,36 @@
 {
  "stories": [
   {
+   "id": "eacb7478b632",
+   "title": "GTA VI Launch Case Study: $3.79B Day One, 32.5M Pre-Sold",
+   "first_seen": "2027-01-01T04:31:08Z",
+   "updated": "2027-01-01T04:31:08Z",
+   "items": [
+    {
+     "id": "eacb7478b632",
+     "src": "gnews_en",
+     "src_name": "Google News EN",
+     "outlet": "Everything-PR",
+     "group": "media",
+     "weight": 50,
+     "alert": true,
+     "title": "GTA VI Launch Case Study: $3.79B Day One, 32.5M Pre-Sold",
+     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1fcmxKZTZ3UkptM184YnZXcnlHQ1IxYzlTbklNV0t3R0VpT09EdkRMeTZIQ1dqMUcxZUxGVndxUkFTdVZ3dU80TlVHVllSQVVDNm80ODRfZDM2bWxpN0R3?oc=5",
+     "ts": "2027-01-01T04:00:00Z",
+     "summary": ""
+    }
+   ],
+   "tags": [
+    "цена/издания"
+   ],
+   "score": 65,
+   "level": "PROBABLE",
+   "alerted": "",
+   "status": "new",
+   "ai_fail": 1,
+   "ai_error": "ValueError: нет полей: title_ru"
+  },
+  {
    "id": "314026dbe25e",
    "title": "Slideshow: GTA 6 Standout Vehicles",
    "first_seen": "2026-12-31T22:40:58Z",
@@ -48972,11 +49002,11 @@
  ],
  "meta": {
   "started": "2026-10-14T06:27:48Z",
-  "last_run": "2027-01-01T04:21:01Z",
+  "last_run": "2027-01-01T04:31:12Z",
   "last_log": [
    "rockstar_site: 0/7",
    "gnews_en: 94/100",
-   "gnews_ru: 71/79",
+   "gnews_ru: 72/80",
    "gamesbeat: 2/10",
    "vgc: 0/10",
    "insider_gaming: 2/10",
