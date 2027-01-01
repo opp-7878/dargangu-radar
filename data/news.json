@@ -1,6 +1,97 @@
 {
  "stories": [
   {
+   "id": "53e0173b2525",
+   "title": "Warning issued over malware distributed impersonating unofficial GTA 6 PC version",
+   "first_seen": "2027-01-01T12:51:12Z",
+   "updated": "2027-01-01T12:51:12Z",
+   "items": [
+    {
+     "id": "53e0173b2525",
+     "src": "gnews_en",
+     "src_name": "Google News EN",
+     "outlet": "게임메카",
+     "group": "media",
+     "weight": 50,
+     "alert": true,
+     "title": "Warning issued over malware distributed impersonating unofficial GTA 6 PC version",
+     "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE05cGJaWTRzcG5FMC1KUFlKXzl5SzZHMHNVX2x5aDVwdlhOR0dHTlFES2FiU1MyeXBIc21RbmhCaVMtd1BlYzFhUkdJMlBYNk45ekFaQ3RPek9XWjk0?oc=5",
+     "ts": "2027-01-01T12:10:28Z",
+     "summary": ""
+    }
+   ],
+   "tags": [
+    "ПК"
+   ],
+   "score": 65,
+   "level": "PROBABLE",
+   "alerted": "dup",
+   "status": "new"
+  },
+  {
+   "id": "ed286e63a44f",
+   "title": "An enthusiast overclocked Grand Theft Auto VI on a laptop GeForce RTX 4060 to 75 FPS with ray tracing.",
+   "first_seen": "2027-01-01T12:51:12Z",
+   "updated": "2027-01-01T12:51:12Z",
+   "items": [
+    {
+     "id": "ed286e63a44f",
+     "src": "gnews_en",
+     "src_name": "Google News EN",
+     "outlet": "GameGPU",
+     "group": "media",
+     "weight": 50,
+     "alert": true,
+     "title": "An enthusiast overclocked Grand Theft Auto VI on a laptop GeForce RTX 4060 to 75 FPS with ray tracing.",
+     "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPUldBejNrWTR1OUpTT2NyeXplYkZvbnJTNUNsd0Z6U213UllQZHpTRHZXa1R4T05fUGRDd25BX0xsbldLMmxHckJvWEs5QjNpRFZwemVJdmVHZS01UFRhNnAtamhKdU5rekwxZVo0MExGMktmUFhvYWVCSnlvc3pJV1ZuSmsxelFpTi1LdENweTZRLUdCVkd3NnpIWnk3WHhCb2dKZk9GNG5tdlpFaU5WbjBxS0xGcEQ4RHVmdWxJUFliNm9yLTc2NnJqcTZyVF9Z?oc=5",
+     "ts": "2027-01-01T12:40:50Z",
+     "summary": ""
+    }
+   ],
+   "tags": [],
+   "score": 50,
+   "level": "PROBABLE",
+   "alerted": "",
+   "status": "new"
+  },
+  {
+   "id": "a241f6ef2321",
+   "title": "Games that could potentially dethrone GTA VI | commentary",
+   "first_seen": "2027-01-01T12:51:12Z",
+   "updated": "2027-01-01T12:51:12Z",
+   "items": [
+    {
+     "id": "a241f6ef2321",
+     "src": "gnews_en",
+     "src_name": "Google News EN",
+     "outlet": "GamesBeat",
+     "group": "media",
+     "weight": 75,
+     "alert": true,
+     "title": "Games that could potentially dethrone GTA VI | commentary",
+     "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQLWxycVBad0dQSGp2ZEZIWXhpN3FYMnQ0dHNlQnhabjVOcnh1ckZpVGJaOXFMdHJmX2ZzVk9mal9QRFpTdGNoMmJSVEdSRW1sNUxEZlZWd0ZSc3d6cTFHT2ctRHRBT2drcmJFaWtUS2tJTHJLLU1IWTNLVE5VWDlCdzJUZnU?oc=5",
+     "ts": "2027-01-01T12:45:29Z",
+     "summary": ""
+    }
+   ],
+   "tags": [],
+   "score": 75,
+   "level": "PROBABLE",
+   "alerted": "yellow",
+   "status": "new",
+   "ai": {
+    "title_ru": "Кто может потеснить GTA 6? GamesBeat назвал игры",
+    "summary": "GamesBeat выпустил материал о проектах, которые могут потеснить GTA 6. Это аналитика издания, а не заявление Rockstar. Официальных дат и цен конкурентов нет.",
+    "idea": "Короткий разбор: какие игры GamesBeat считает конкурентами GTA 6 и почему это важно игрокам. Зрителю — быстрый ориентир по главным тайтлам.",
+    "hook": "GamesBeat назвал игры, которые могут потеснить GTA 6. Вот главное.",
+    "stars": 3,
+    "scale": 5,
+    "model": "GigaChat-3-Ultra",
+    "at": "2027-01-01T12:51:16Z"
+   },
+   "msg_id": 4272
+  },
+  {
    "id": "06a17dbd699a",
    "title": "Лучшие игры 2026 года: от рекордного релиза GTA 6 до успеха инди-игры Big Walk",
    "first_seen": "2027-01-01T12:40:49Z",
@@ -48830,106 +48921,15 @@
    "level": "PROBABLE",
    "alerted": "",
    "status": "new"
-  },
-  {
-   "id": "b1444d44e355",
-   "title": "Мэнни Л. Перес возвращается в роли Люсии в новом клипе с GTA 6 вместе с Трэвисом Скоттом",
-   "first_seen": "2026-12-25T12:50:54Z",
-   "updated": "2026-12-25T12:50:54Z",
-   "items": [
-    {
-     "id": "b1444d44e355",
-     "src": "gnews_ru",
-     "src_name": "Google News RU",
-     "outlet": "EGW.News",
-     "group": "media_ru",
-     "weight": 40,
-     "alert": true,
-     "title": "Мэнни Л. Перес возвращается в роли Люсии в новом клипе с GTA 6 вместе с Трэвисом Скоттом",
-     "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPV1hQMjgyRjEyMGM4RUt4MmFIMnhsUjRURk9NSXY1ZElCOFpWdEVQQk56SHdPaENYdFBxV3JZQy1BUklxUjdIQ3ZJTHRhYklqN2RYSXBTWDNZbmFPOVhaUlhMRDZHbDk3SlFnbzVNZ19FOXQtMnBNbUhQU0JfdVAwSEZLUkp0anVmSWo4c0lvRjFLMGFrd3NDSg?oc=5",
-     "ts": "2026-12-25T12:40:46Z",
-     "summary": ""
-    }
-   ],
-   "tags": [],
-   "score": 40,
-   "level": "PROBABLE",
-   "alerted": "",
-   "status": "new"
-  },
-  {
-   "id": "658834992cc4",
-   "title": "😳 ах#еть: Чел переносит в GTA VI весь Лос-Сантос из пятой части Он уже смог заменить Леониду на нужный город, но с траффиком и текстурами есть не мало проблем Д",
-   "first_seen": "2026-12-25T12:50:54Z",
-   "updated": "2026-12-25T12:50:54Z",
-   "items": [
-    {
-     "id": "658834992cc4",
-     "src": "tg_gta6deluxe",
-     "src_name": "TG @gta6deluxe",
-     "outlet": "",
-     "group": "telegram_ru",
-     "weight": 55,
-     "alert": true,
-     "title": "😳 ах#еть: Чел переносит в GTA VI весь Лос-Сантос из пятой части Он уже смог заменить Леониду на нужный город, но с траффиком и текстурами есть не мало проблем Д",
-     "url": "https://t.me/gta6deluxe/2851",
-     "ts": "2026-12-25T12:43:28Z",
-     "summary": "😳 ах#еть: Чел переносит в GTA VI весь Лос-Сантос из пятой части Он уже смог заменить Леониду на нужный город, но с траффиком и текстурами есть не мало проблем Дальше он хочет сделать Лос-Сантос полностью играбельной локацией 😀 Подписаться | Наш чат 😀"
-    }
-   ],
-   "tags": [
-    "дата/перенос"
-   ],
-   "score": 70,
-   "level": "PROBABLE",
-   "alerted": "yellow",
-   "status": "new",
-   "ai": {
-    "title_ru": "Фанат переносит Лос-Сантос из GTA 5 в GTA 6 — первые результаты",
-    "summary": "Игрок переносит Лос-Сантос из GTA 5 в GTA 6 и уже заменил Леониду на нужный город. По словам автора, с трафиком и текстурами пока много проблем, но он планирует сделать локацию полностью играбельной. Об этом сообщил канал TG @gta6deluxe.",
-    "idea": "Покажем сравнение локаций и проблемные места: трафик, текстуры, границы. Зрителю интересно увидеть, насколько уже играбельно и что ломается.",
-    "hook": "Лос-Сантос из GTA 5 прямо в GTA 6 — фанат уже заменил город.",
-    "stars": 3,
-    "scale": 5,
-    "model": "GigaChat-3-Ultra",
-    "at": "2026-12-25T12:50:56Z"
-   },
-   "msg_id": 4045
-  },
-  {
-   "id": "ed77f24166af",
-   "title": "GTA 6: The Beebom Review — A Vice Worth Every Second of My Life",
-   "first_seen": "2026-12-25T12:40:55Z",
-   "updated": "2026-12-25T12:40:55Z",
-   "items": [
-    {
-     "id": "ed77f24166af",
-     "src": "gnews_en",
-     "src_name": "Google News EN",
-     "outlet": "Beebom",
-     "group": "media",
-     "weight": 50,
-     "alert": true,
-     "title": "GTA 6: The Beebom Review — A Vice Worth Every Second of My Life",
-     "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE9WOFZHX2ZGaVU0MnQwMlF4bWZLM0MyNWpzcmtYTDZQZmNQUFRKYzhLM3IwM2pNZnJnM2VBa3YyVGxraVdESTVj?oc=5",
-     "ts": "2026-12-25T12:30:00Z",
-     "summary": ""
-    }
-   ],
-   "tags": [],
-   "score": 50,
-   "level": "PROBABLE",
-   "alerted": "",
-   "status": "new"
   }
  ],
  "meta": {
   "started": "2026-10-14T06:27:48Z",
-  "last_run": "2027-01-01T12:40:49Z",
+  "last_run": "2027-01-01T12:51:17Z",
   "last_log": [
-   "rockstar_site: 0/10",
+   "⚠️ rockstar_site: HTTP Error 429: Too Many Requests",
    "gnews_en: 95/100",
-   "gnews_ru: 49/59",
+   "gnews_ru: 48/60",
    "gamesbeat: 2/10",
    "vgc: 0/10",
    "insider_gaming: 2/10",
