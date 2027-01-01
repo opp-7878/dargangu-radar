@@ -1,36 +1,10 @@
 {
  "stories": [
   {
-   "id": "fb9e4f908d6d",
-   "title": "GTA 6 Whitetail Buck and Doe Locations: Bret's First Hunting Deck",
-   "first_seen": "2027-01-01T22:40:49Z",
-   "updated": "2027-01-01T22:40:49Z",
-   "items": [
-    {
-     "id": "fb9e4f908d6d",
-     "src": "gtaboom",
-     "src_name": "GTA Boom",
-     "outlet": "",
-     "group": "fansite",
-     "weight": 45,
-     "alert": true,
-     "title": "GTA 6 Whitetail Buck and Doe Locations: Bret's First Hunting Deck",
-     "url": "https://www.gtaboom.com/gta-6-whitetail-buck-and-doe-brets-first-hunting-deck-be77",
-     "ts": "2027-01-01T22:34:25Z",
-     "summary": "Jason can find both deer for Bret’s first deck at any one of three sites: Mount Kalaga National Park, Kalaga River or the Abandoned Concrete Plant."
-    }
-   ],
-   "tags": [],
-   "score": 45,
-   "level": "PROBABLE",
-   "alerted": "",
-   "status": "new"
-  },
-  {
    "id": "14640a0570fc",
    "title": "GTA 6 Eastern Spotted Skunk Location and Hunting Hours at Mount Kalaga",
    "first_seen": "2027-01-01T22:40:49Z",
-   "updated": "2027-01-01T22:40:49Z",
+   "updated": "2027-01-01T22:50:49Z",
    "items": [
     {
      "id": "14640a0570fc",
@@ -44,19 +18,43 @@
      "url": "https://www.gtaboom.com/gta-6-eastern-spotted-skunk-location-brets-hunting-deck-0179",
      "ts": "2027-01-01T22:35:03Z",
      "summary": "Lucia can hunt the Eastern Spotted Skunk in Grand Theft Auto VI despite the Jason only label on Bret’s deck, as long as Jason is with her."
+    },
+    {
+     "id": "7db15b5ee8a9",
+     "src": "gnews_en",
+     "src_name": "Google News EN",
+     "outlet": "GTA BOOM",
+     "group": "media",
+     "weight": 50,
+     "alert": true,
+     "title": "GTA 6 Eastern Spotted Skunk Location and Hunting Hours at Mount Kalaga",
+     "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNdTJwMlRXSEtPWkZ0X2Y4S1F1VkZnQmV1dFFCaDd4bnc2WDREaTRoVFdPZmEtVDZXV1o5ZThqSUxFWHNaZ2wxc3BLcUwwUEI2RTl1TDFaY2pZaWM5Q0RiQ0pqZmtJQjhFc2RJQUVmT2t1ZUI5NmtkTGx2LWJLalBpbExJS21yNUVPT0V2YQ?oc=5",
+     "ts": "2027-01-01T22:35:05Z",
+     "summary": ""
     }
    ],
    "tags": [],
-   "score": 45,
+   "score": 58,
    "level": "PROBABLE",
-   "alerted": "",
-   "status": "new"
+   "alerted": "yellow",
+   "status": "new",
+   "ai": {
+    "title_ru": "Лусия может охотиться на скунса, хотя написано «только для Джейсона»",
+    "summary": "По данным GTA Boom, Лусия может охотиться на восточного пятнистого скунса на горе Калега в GTA 6. На столе Брета есть пометка «только для Джейсона», но охота доступна, если Джейсон рядом.",
+    "idea": "Короткий тест: Лусия подходит к скунсам на горе Калега — сработает ли ограничение «только для Джейсона». Зрителю интересно, баг это или фича.",
+    "hook": "Лусии нельзя охотиться на скунса? Проверяем на горе Калега.",
+    "stars": 3,
+    "scale": 5,
+    "model": "GigaChat-3-Ultra",
+    "at": "2027-01-01T22:50:52Z"
+   },
+   "msg_id": 4294
   },
   {
    "id": "a587c5037fda",
    "title": "GTA 6 Wild Boar Location: Bret's Hog Endocrine Glands Hunting Deck at Mount Kalaga",
    "first_seen": "2027-01-01T22:40:49Z",
-   "updated": "2027-01-01T22:40:49Z",
+   "updated": "2027-01-01T22:50:49Z",
    "items": [
     {
      "id": "a587c5037fda",
@@ -70,19 +68,43 @@
      "url": "https://www.gtaboom.com/gta-6-wild-boar-location-brets-hunting-deck-d263",
      "ts": "2027-01-01T22:35:34Z",
      "summary": "For Bret’s wild boar in GTA 6, climb the bank beside the Trail sign at the hunting zone’s right edge, then head northwest to the lily pad pond."
+    },
+    {
+     "id": "62f084c39b67",
+     "src": "gnews_en",
+     "src_name": "Google News EN",
+     "outlet": "GTA BOOM",
+     "group": "media",
+     "weight": 50,
+     "alert": true,
+     "title": "GTA 6 Wild Boar Location: Bret's Hog Endocrine Glands Hunting Deck at Mount Kalaga",
+     "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE44Y0ZJMjQ4M1hFTzZkQVA4aXlzWW5sTmI4TU0zWUVBWFlMOXB6WTRya0daQ1JOX19odlRhZjhWWDFwTzhCS18tNTc5UWkyYXc3VlJkS09TY1htQXJjMTVoVzNkdTVHZWdCcEVqdWoxSkQ4NV9xVlJIRDVseVg?oc=5",
+     "ts": "2027-01-01T22:35:35Z",
+     "summary": ""
     }
    ],
    "tags": [],
-   "score": 45,
+   "score": 58,
    "level": "PROBABLE",
-   "alerted": "",
-   "status": "new"
+   "alerted": "yellow",
+   "status": "new",
+   "ai": {
+    "title_ru": "🐗 Где охотиться на кабана в GTA 6: место и подсказка",
+    "summary": "По данным GTA Boom, кабана для Брета в GTA 6 можно найти у охотничьей зоны у горы Калага. Поднимитесь по склону у знака тропы справа от зоны и идите на северо-запад к пруду с кувшинками.",
+    "idea": "Короткий маршрут на карте с отметкой и видом на пруд с кувшинками — зрителю важно быстро найти кабана без блужданий.",
+    "hook": "Кабан для Брета в GTA 6? Вот точная точка и быстрый маршрут.",
+    "stars": 3,
+    "scale": 5,
+    "model": "GigaChat-3-Ultra",
+    "at": "2027-01-01T22:50:55Z"
+   },
+   "msg_id": 4295
   },
   {
    "id": "0dfe3b65cac5",
    "title": "GTA 6 Leonida Wild White Tom Location: Adler Creek Turkey for Bret's Hunting Deck",
    "first_seen": "2027-01-01T22:40:49Z",
-   "updated": "2027-01-01T22:40:49Z",
+   "updated": "2027-01-01T22:50:49Z",
    "items": [
     {
      "id": "0dfe3b65cac5",
@@ -96,12 +118,25 @@
      "url": "https://www.gtaboom.com/gta-6-leonida-wild-white-tom-location-brets-hunting-deck-c91e",
      "ts": "2027-01-01T22:36:06Z",
      "summary": "Find the white tom by Adler Creek’s steel bridge in GTA 6 and haul it to Bret in a pickup bed, where it’ll fetch $910 if it’s in Good condition."
+    },
+    {
+     "id": "50d2b6a51c25",
+     "src": "gnews_en",
+     "src_name": "Google News EN",
+     "outlet": "GTA BOOM",
+     "group": "media",
+     "weight": 50,
+     "alert": true,
+     "title": "GTA 6 Leonida Wild White Tom Location: Adler Creek Turkey for Bret's Hunting Deck",
+     "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxONzY4cmJDaENCMjhNRE40bEd2R24xY0J1MzZCSDc4ek1xNFJZamtOcFJvbV8xS3ZFc3hxOHo3cjd4b3p5UUVHVGtDenVMRllVcmQ1cDJrVFR3WHhxWllhX2k0eENTS0NYX3gyNGstcHlHS3paS3JBS2dIUy1iblhlWHVTeUFiSHhFQ09MTEpn?oc=5",
+     "ts": "2027-01-01T22:36:07Z",
+     "summary": ""
     }
    ],
    "tags": [
     "цена/издания"
    ],
-   "score": 60,
+   "score": 73,
    "level": "PROBABLE",
    "alerted": "yellow",
    "status": "new",
@@ -121,7 +156,7 @@
    "id": "ea82f2771470",
    "title": "GTA 6 Cane Toad Location: Where to Hunt It for Bret's Third Target Deck",
    "first_seen": "2027-01-01T22:40:49Z",
-   "updated": "2027-01-01T22:40:49Z",
+   "updated": "2027-01-01T22:50:49Z",
    "items": [
     {
      "id": "ea82f2771470",
@@ -135,19 +170,43 @@
      "url": "https://www.gtaboom.com/gta-6-cane-toad-location-bret-hunting-deck-db13",
      "ts": "2027-01-01T22:36:33Z",
      "summary": "For a Pristine Cane Toad, search the muddy shore behind the East Buckskin Swamp gas station and use one shot from the rifle listed on its card."
+    },
+    {
+     "id": "4dc11f86d633",
+     "src": "gnews_en",
+     "src_name": "Google News EN",
+     "outlet": "GTA BOOM",
+     "group": "media",
+     "weight": 50,
+     "alert": true,
+     "title": "GTA 6 Cane Toad Location: Where to Hunt It for Bret's Third Target Deck",
+     "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBienlEb0RNLUgwcTdjN25HaGhGRHZmRkZrcklVY0RQREIwMEFJc2tSTjZQWjNqemE3NTZ3SHVUcS1CR2p2U2l1MUVKZ2NLSkFLZzJrRTdvWmp0amQyS2pLcmU1blVicHMtR2VaR25Ea1BYc29VeUJCOGFYdw?oc=5",
+     "ts": "2027-01-01T22:36:34Z",
+     "summary": ""
     }
    ],
    "tags": [],
-   "score": 45,
+   "score": 58,
    "level": "PROBABLE",
-   "alerted": "",
-   "status": "new"
+   "alerted": "yellow",
+   "status": "new",
+   "ai": {
+    "title_ru": "🐸 Жаба-ага для Брета: где искать в GTA 6",
+    "summary": "По данным GTA Boom, для третьей цели Брета нужна жаба-ага. Для идеальной жабы ищите её на грязном берегу за заправкой East Buckskin Swamp и стреляйте из винтовки с карты цели — один выстрел.",
+    "idea": "Короткий гайд с картой и точкой: где стоит игрок, куда смотреть и как одним выстрелом взять идеальную жабу. Зрителю важно быстро закрыть задание без траты времени.",
+    "hook": "Нужна идеальная жаба-ага для Брета? Вот точка и один выстрел.",
+    "stars": 3,
+    "scale": 5,
+    "model": "GigaChat-3-Ultra",
+    "at": "2027-01-01T22:50:58Z"
+   },
+   "msg_id": 4296
   },
   {
    "id": "5ec1bceac5a2",
    "title": "GTA 6 Nutria and Nile Monitor Locations: How to Finish Bret's Third Hunting Deck",
    "first_seen": "2027-01-01T22:40:49Z",
-   "updated": "2027-01-01T22:40:49Z",
+   "updated": "2027-01-01T22:50:49Z",
    "items": [
     {
      "id": "5ec1bceac5a2",
@@ -161,12 +220,25 @@
      "url": "https://www.gtaboom.com/gta-6-nutria-nile-monitor-locations-bret-hunting-deck-fc74",
      "ts": "2027-01-01T22:37:57Z",
      "summary": "Bret paid us $735 for a Cane Toad, a Nutria and a Nile Monitor. We show where the Nutria and the Nile Monitor are..."
+    },
+    {
+     "id": "e621ff67ecaf",
+     "src": "gnews_en",
+     "src_name": "Google News EN",
+     "outlet": "GTA BOOM",
+     "group": "media",
+     "weight": 50,
+     "alert": true,
+     "title": "GTA 6 Nutria and Nile Monitor Locations: How to Finish Bret's Third Hunting Deck",
+     "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOaHZBZDU1akFPbERQNHlXeHBUenNHamJvenRnUVkxWFJESkt0eU03ZWJqWE96bFN4RS1GNm5PeC1xcEQzS2g4UlNRdlVsQ0JmTXNiZE1TYl9ZQmxSUi1LUGRERjRYUnlSeWFiNWM0ZmVXVGZrdm9LZHV4cHFPMXlRdU5oTWVnT2o0elE?oc=5",
+     "ts": "2027-01-01T22:37:59Z",
+     "summary": ""
     }
    ],
    "tags": [
     "цена/издания"
    ],
-   "score": 60,
+   "score": 73,
    "level": "PROBABLE",
    "alerted": "dup",
    "status": "new"
@@ -175,7 +247,7 @@
    "id": "b99aa17a9fa3",
    "title": "GTA 6 Eastern Diamondback Rattlesnake Location: Finish Bret's Hunting Deck for the Hunting Outfits",
    "first_seen": "2027-01-01T22:40:49Z",
-   "updated": "2027-01-01T22:40:49Z",
+   "updated": "2027-01-01T22:50:49Z",
    "items": [
     {
      "id": "b99aa17a9fa3",
@@ -189,6 +261,82 @@
      "url": "https://www.gtaboom.com/gta-6-eastern-diamondback-rattlesnake-location-brets-hunting-deck-aa4d",
      "ts": "2027-01-01T22:38:25Z",
      "summary": "Track the Eastern Diamondback Rattlesnake in East Kelly County, sell Bret's three-animal deck and collect the hunting outfits."
+    },
+    {
+     "id": "61f6fd4f6476",
+     "src": "gnews_en",
+     "src_name": "Google News EN",
+     "outlet": "GTA BOOM",
+     "group": "media",
+     "weight": 50,
+     "alert": true,
+     "title": "GTA 6 Eastern Diamondback Rattlesnake Location: Finish Bret's Hunting Deck for the Hunting Outfits",
+     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNUXl4dXZpNEhOQXBDUUxfWG1rZjctZjdqVDJka2JzdU5Ic19BazJSM3JTb2RNeldlYmFPajNLX1lpcERVRlB1REt4dDY4YnpxVW9tNTFrdDJZbW1OTWl4U2R1NzUzblRGdm44eVZMd1RkTXROLWJ2Ny1mbzNiUm43dWlEeUZ1dDdQRmRUZExGWE1rSmtGdU55QVdR?oc=5",
+     "ts": "2027-01-01T22:38:26Z",
+     "summary": ""
+    }
+   ],
+   "tags": [],
+   "score": 58,
+   "level": "PROBABLE",
+   "alerted": "yellow",
+   "status": "new",
+   "ai": {
+    "title_ru": "Где найти гремучника в GTA 6 и получить охотничьи костюмы",
+    "summary": "По данным GTA Boom, в GTA 6 можно выследить восточного гремучника в восточном округе Келли. Нужно завершить охотничью колоду Брета из трёх животных и сдать её, чтобы получить охотничьи костюмы.",
+    "idea": "Карта и маршрут до норы гремучника с отметками — быстрый фулфилл колоды и показ костюмов в инвентаре. Зрителю важно: где искать змею и как за 5 минут забрать награды.",
+    "hook": "Гремучник в GTA 6: где найти и как за 5 минут забрать костюмы.",
+    "stars": 3,
+    "scale": 5,
+    "model": "GigaChat-3-Ultra",
+    "at": "2027-01-01T22:51:01Z"
+   },
+   "msg_id": 4297
+  },
+  {
+   "id": "52574270cade",
+   "title": "Flower In A Hurricane из GTA 6 в ночь на Новый год",
+   "first_seen": "2027-01-01T22:50:49Z",
+   "updated": "2027-01-01T22:50:49Z",
+   "items": [
+    {
+     "id": "52574270cade",
+     "src": "gnews_ru",
+     "src_name": "Google News RU",
+     "outlet": "se7en.ws",
+     "group": "media_ru",
+     "weight": 40,
+     "alert": true,
+     "title": "Flower In A Hurricane из GTA 6 в ночь на Новый год",
+     "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE12UFp1VlRnUHhCYTFJV2J6LUJiejVxN0g0WVJMMXBBUDloZ0hMS2sxVWZ5NnhzOEYyTVduT05OdDNNcFZON193UHJYVFpBMGpHS3E0Tm8yNE1KYnlHX3cwQ21oWHIzeVo2c0UzV2lsbXBiRlhmWGJ3?oc=5",
+     "ts": "2027-01-01T11:37:45Z",
+     "summary": ""
+    }
+   ],
+   "tags": [],
+   "score": 40,
+   "level": "PROBABLE",
+   "alerted": "",
+   "status": "new"
+  },
+  {
+   "id": "fb9e4f908d6d",
+   "title": "GTA 6 Whitetail Buck and Doe Locations: Bret's First Hunting Deck",
+   "first_seen": "2027-01-01T22:40:49Z",
+   "updated": "2027-01-01T22:40:49Z",
+   "items": [
+    {
+     "id": "fb9e4f908d6d",
+     "src": "gtaboom",
+     "src_name": "GTA Boom",
+     "outlet": "",
+     "group": "fansite",
+     "weight": 45,
+     "alert": true,
+     "title": "GTA 6 Whitetail Buck and Doe Locations: Bret's First Hunting Deck",
+     "url": "https://www.gtaboom.com/gta-6-whitetail-buck-and-doe-brets-first-hunting-deck-be77",
+     "ts": "2027-01-01T22:34:25Z",
+     "summary": "Jason can find both deer for Bret’s first deck at any one of three sites: Mount Kalaga National Park, Kalaga River or the Abandoned Concrete Plant."
     }
    ],
    "tags": [],
@@ -48313,41 +48461,15 @@
    "level": "PROBABLE",
    "alerted": "",
    "status": "new"
-  },
-  {
-   "id": "5e31e46559ad",
-   "title": "Подтверждена регистрация SixM для GTA 6 RP",
-   "first_seen": "2026-12-25T22:50:54Z",
-   "updated": "2026-12-25T22:50:54Z",
-   "items": [
-    {
-     "id": "5e31e46559ad",
-     "src": "gnews_ru",
-     "src_name": "Google News RU",
-     "outlet": "se7en.ws",
-     "group": "media_ru",
-     "weight": 40,
-     "alert": true,
-     "title": "Подтверждена регистрация SixM для GTA 6 RP",
-     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9Bb0RpdW4yZGlNZDlHZTlwQTJZdGtHTkk5Umc1d2pCZVZBOVVEOTUxWG1adkdRcmFUQ1JOR1JaeHEtTmNxWXd3QkpCLUtGZjV5cmRISnhQaXdhdzZtLTRfZ3hiRkFuS2drTVFJdHY1Y2I4dw?oc=5",
-     "ts": "2026-12-25T21:45:56Z",
-     "summary": ""
-    }
-   ],
-   "tags": [],
-   "score": 40,
-   "level": "PROBABLE",
-   "alerted": "",
-   "status": "new"
   }
  ],
  "meta": {
   "started": "2026-10-14T06:27:48Z",
-  "last_run": "2027-01-01T22:40:53Z",
+  "last_run": "2027-01-01T22:51:01Z",
   "last_log": [
    "rockstar_site: 0/10",
    "gnews_en: 96/100",
-   "gnews_ru: 48/55",
+   "gnews_ru: 48/54",
    "gamesbeat: 3/10",
    "vgc: 0/10",
    "insider_gaming: 1/10",
