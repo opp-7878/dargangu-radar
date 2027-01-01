@@ -48252,41 +48252,15 @@
    "level": "PROBABLE",
    "alerted": "",
    "status": "new"
-  },
-  {
-   "id": "7aaaabad3559",
-   "title": "SpeedForce: мод для GTA 6 позволяет бегать по воде со скоростью 500 км/ч",
-   "first_seen": "2026-12-25T19:40:53Z",
-   "updated": "2026-12-25T19:40:53Z",
-   "items": [
-    {
-     "id": "7aaaabad3559",
-     "src": "gnews_ru",
-     "src_name": "Google News RU",
-     "outlet": "Techora.ru",
-     "group": "media_ru",
-     "weight": 40,
-     "alert": true,
-     "title": "SpeedForce: мод для GTA 6 позволяет бегать по воде со скоростью 500 км/ч",
-     "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5ia1E0Sjg3UmNPMHVDYnBPWmZsallOYzVFZHB5SjNUZ29PelBLYWg4R2hCRlhlZENMbGNodFNFdkZEOWNraVV2VS1DWF9aRTFKVWtxRHlDX2lEd2p4QzdLNHFoemJJeDJWaUFwSlNjaURzQjhIT0lpZ2tyZw?oc=5",
-     "ts": "2026-12-25T18:19:15Z",
-     "summary": ""
-    }
-   ],
-   "tags": [],
-   "score": 40,
-   "level": "PROBABLE",
-   "alerted": "",
-   "status": "new"
   }
  ],
  "meta": {
   "started": "2026-10-14T06:27:48Z",
-  "last_run": "2027-01-01T19:31:06Z",
+  "last_run": "2027-01-01T19:40:53Z",
   "last_log": [
-   "⚠️ rockstar_site: HTTP Error 429: Too Many Requests",
+   "rockstar_site: 0/10",
    "gnews_en: 95/100",
-   "gnews_ru: 50/57",
+   "gnews_ru: 50/55",
    "gamesbeat: 3/10",
    "vgc: 0/10",
    "insider_gaming: 1/10",
