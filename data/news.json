@@ -1,6 +1,71 @@
 {
  "stories": [
   {
+   "id": "fe3c335c49c2",
+   "title": "Slideshow: GTA 6 Grassrivers Screenshots",
+   "first_seen": "2027-01-01T02:50:56Z",
+   "updated": "2027-01-01T02:50:56Z",
+   "items": [
+    {
+     "id": "fe3c335c49c2",
+     "src": "gnews_en",
+     "src_name": "Google News EN",
+     "outlet": "IGN Africa",
+     "group": "media",
+     "weight": 50,
+     "alert": true,
+     "title": "Slideshow: GTA 6 Grassrivers Screenshots",
+     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9nczdtUmtRRUhaYVoxYjdRVHRCSzdNcXF3MzY4a1ZfcGFVNDEwSGFYQWZQZ0tyVjhEMGdqZ1ZGdVlnVHY3VDZDLXFCV2swM3pkNzc2UHl5bFVSVndjS0I1S3F5OHJUeFFMd0U0?oc=5",
+     "ts": "2027-01-01T01:30:15Z",
+     "summary": ""
+    }
+   ],
+   "tags": [],
+   "score": 50,
+   "level": "PROBABLE",
+   "alerted": "",
+   "status": "new"
+  },
+  {
+   "id": "04ba0f7d6a5f",
+   "title": "Rockstar Reveals How It Made GTA VI’s NPCs Feel More Realistic",
+   "first_seen": "2027-01-01T02:50:56Z",
+   "updated": "2027-01-01T02:50:56Z",
+   "items": [
+    {
+     "id": "04ba0f7d6a5f",
+     "src": "gnews_en",
+     "src_name": "Google News EN",
+     "outlet": "GamerBraves",
+     "group": "media",
+     "weight": 50,
+     "alert": true,
+     "title": "Rockstar Reveals How It Made GTA VI’s NPCs Feel More Realistic",
+     "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQRUUyTjM5VEVuanYzbXY3dm9naEJIcEI4SzNtQ2w4cnBCaXlZdl9Sb2djS0d2OFpqQnM1cm9Ma3p3UkpxeGQtT1BoLUtMRVZKdjVXZE90VG56cUNfNFN3X1A4bk0tQ0RwMWRtX1drTy16NDZrSk03VDZXVVhwdWhHd1FTYnZzaVpuWTNwbUlzYkoyWjA0?oc=5",
+     "ts": "2027-01-01T01:46:52Z",
+     "summary": ""
+    }
+   ],
+   "tags": [
+    "анонс"
+   ],
+   "score": 65,
+   "level": "PROBABLE",
+   "alerted": "yellow",
+   "status": "new",
+   "ai": {
+    "title_ru": "Rockstar раскрыла, как оживила NPC в GTA 6",
+    "summary": "По данным GamerBraves, Rockstar рассказала, как сделала NPC в GTA 6 более реалистичными. Разработчики применили новые системы поведения и реакций, чтобы персонажи ощущались живее в открытом мире.",
+    "idea": "Короткая нарезка «живых» NPC с пояснением, что изменилось. Зрителю интересно, как это скажется на геймплее и погружении.",
+    "hook": "NPC в GTA 6 наконец-то перестанут быть картонными. Вот как это сделали.",
+    "stars": 3,
+    "scale": 5,
+    "model": "GigaChat-3-Ultra",
+    "at": "2027-01-01T02:51:00Z"
+   },
+   "msg_id": 4265
+  },
+  {
    "id": "296c5e7cd8e4",
    "title": "All Dancers at Jack of Hearts in GTA 6",
    "first_seen": "2027-01-01T02:31:12Z",
@@ -49054,11 +49119,11 @@
  ],
  "meta": {
   "started": "2026-10-14T06:27:48Z",
-  "last_run": "2027-01-01T02:40:54Z",
+  "last_run": "2027-01-01T02:51:00Z",
   "last_log": [
-   "rockstar_site: 0/5",
+   "rockstar_site: 0/4",
    "gnews_en: 94/100",
-   "gnews_ru: 75/83",
+   "gnews_ru: 74/82",
    "gamesbeat: 2/10",
    "vgc: 0/10",
    "insider_gaming: 2/10",
@@ -49066,7 +49131,7 @@
    "eurogamer: 3/100",
    "dexerto_gta: 5/50",
    "rockstarintel: 2/10",
-   "gtaboom: 13/30",
+   "gtaboom: 12/30",
    "⚠️ reddit: HTTP Error 404: Not Found",
    "tg_gtavistar: 3/10",
    "tg_gta6deluxe: 4/9",
