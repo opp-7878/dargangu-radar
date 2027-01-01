@@ -1,6 +1,32 @@
 {
  "stories": [
   {
+   "id": "9c4392d07fa6",
+   "title": "GTA 6 Secret Base: The Complete Guide to Freeing the Alien",
+   "first_seen": "2027-01-01T20:10:54Z",
+   "updated": "2027-01-01T20:10:54Z",
+   "items": [
+    {
+     "id": "9c4392d07fa6",
+     "src": "gnews_en",
+     "src_name": "Google News EN",
+     "outlet": "Sortir à Paris",
+     "group": "media",
+     "weight": 50,
+     "alert": true,
+     "title": "GTA 6 Secret Base: The Complete Guide to Freeing the Alien",
+     "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPbTFScjJQUFBFeUJSekxQcW9YMFk3Y2oyZE1xcV9nT0k4NzVjRkgzZFk0eFpmUnh2cFBRU2hZRkxpajJsLW5XUzJSX1FtUzNLYjVtN0ZYRjFTd3Z3cmRiUV8yMXkzeG92ZHJQME0zTVpzWGx0U2tJUjZOMUlKMmVaam8wZzE1R2ZDMDF3cmZtTXp3bDN4N2tsTmNtWmRpLWNDYXdmZ0d4TjhjQTV1THh5ZEtnajVZX0RwU28xbjU2RFNJLVRnMl8xQmRfc3o?oc=5",
+     "ts": "2027-01-01T20:02:57Z",
+     "summary": ""
+    }
+   ],
+   "tags": [],
+   "score": 50,
+   "level": "PROBABLE",
+   "alerted": "",
+   "status": "new"
+  },
+  {
    "id": "5840bf438693",
    "title": "GTA 6 Basketball Mod Adds NBA 2K-Style Features and Fans Are Excited",
    "first_seen": "2027-01-01T20:01:34Z",
@@ -48185,58 +48211,17 @@
    "level": "PROBABLE",
    "alerted": "",
    "status": "new"
-  },
-  {
-   "id": "38bcb7547c12",
-   "title": "All GTA 6 Chapters Ranked From Worst To Best",
-   "first_seen": "2026-12-25T20:01:15Z",
-   "updated": "2026-12-25T20:10:53Z",
-   "items": [
-    {
-     "id": "38bcb7547c12",
-     "src": "insider_gaming",
-     "src_name": "Insider Gaming (Tom Henderson)",
-     "outlet": "",
-     "group": "insider",
-     "weight": 65,
-     "alert": true,
-     "title": "All GTA 6 Chapters Ranked From Worst To Best",
-     "url": "https://insider-gaming.com/gta-6-chapters-ranked/",
-     "ts": "2026-12-25T20:00:00Z",
-     "summary": "GTA 6 has five full, meaty chapters of incredible content, but in our ranking, only one can be the best of the best. The post All GTA 6 Chapters Ranked From Worst To Best appeared first on Insider Gaming ."
-    },
-    {
-     "id": "7cd1c1ffccaa",
-     "src": "gnews_en",
-     "src_name": "Google News EN",
-     "outlet": "Insider Gaming",
-     "group": "media",
-     "weight": 65,
-     "alert": true,
-     "title": "All GTA 6 Chapters Ranked From Worst To Best",
-     "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1XcWJBeWdGRm15eFZ3eGtYLUZndlpPVlRoNkFnT0g3X0VETVRrUFdZSkdrLUhsd2FrQ2VpVGVoa0luNzdWRHlwN2t0ekJxT1ZORXpLalpqdmc1NHNfNkE?oc=5",
-     "ts": "2026-12-25T20:00:00Z",
-     "summary": ""
-    }
-   ],
-   "tags": [],
-   "score": 73,
-   "level": "PROBABLE",
-   "alerted": "",
-   "status": "new",
-   "ai_fail": 2,
-   "ai_error": "ValueError: нет полей: title_ru"
   }
  ],
  "meta": {
   "started": "2026-10-14T06:27:48Z",
-  "last_run": "2027-01-01T20:01:34Z",
+  "last_run": "2027-01-01T20:10:54Z",
   "last_log": [
    "rockstar_site: 0/10",
    "gnews_en: 95/100",
    "gnews_ru: 49/55",
    "gamesbeat: 3/10",
-   "⚠️ vgc: HTTP Error 403: Forbidden",
+   "vgc: 0/10",
    "insider_gaming: 1/10",
    "ign: 2/20",
    "eurogamer: 3/100",
