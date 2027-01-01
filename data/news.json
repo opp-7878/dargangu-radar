@@ -1,6 +1,58 @@
 {
  "stories": [
   {
+   "id": "138f2fc3b1aa",
+   "title": "All Places You Can Rob in Belville in GTA 6",
+   "first_seen": "2027-01-01T01:01:22Z",
+   "updated": "2027-01-01T01:01:22Z",
+   "items": [
+    {
+     "id": "138f2fc3b1aa",
+     "src": "gnews_en",
+     "src_name": "Google News EN",
+     "outlet": "IMDb",
+     "group": "media",
+     "weight": 50,
+     "alert": true,
+     "title": "All Places You Can Rob in Belville in GTA 6",
+     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9pNlZRN0h6TFlmTkdNY2ZHbGJQYThLTW15TGZQMnJqenVwbkZacFBvRnNyQzRpRnRwU3VRNkVtWGc3dG5ISHBCeV9ncmNucmRwcnBES00xNEk5c21IZE5DZw?oc=5",
+     "ts": "2026-12-31T23:26:59Z",
+     "summary": ""
+    }
+   ],
+   "tags": [],
+   "score": 50,
+   "level": "PROBABLE",
+   "alerted": "",
+   "status": "new"
+  },
+  {
+   "id": "bf4740585200",
+   "title": "Rafi Silver Ad-Libbed GTA 6's Most Important Karim Scene",
+   "first_seen": "2027-01-01T01:01:22Z",
+   "updated": "2027-01-01T01:01:22Z",
+   "items": [
+    {
+     "id": "bf4740585200",
+     "src": "gnews_en",
+     "src_name": "Google News EN",
+     "outlet": "OpenCritic",
+     "group": "media",
+     "weight": 50,
+     "alert": true,
+     "title": "Rafi Silver Ad-Libbed GTA 6's Most Important Karim Scene",
+     "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQMlNSVmRBVndOd3ZQbjJHclRrOXpETkJYZHVoalhSMTV0UnJtV2t3QVlXc3pSUVJnTnFSN3RvdmFPaWtwYnNQSV9UeGFra2RxWFNSVVJ2SENzR1Jvd1Brek1NSGVaRnBCdUVaYWtfb05ZWm9fWGlOMHBkR1Ytbkk3Qm5jUTVmbnBzQlhweXBqOTRKZGc?oc=5",
+     "ts": "2027-01-01T00:48:33Z",
+     "summary": ""
+    }
+   ],
+   "tags": [],
+   "score": 50,
+   "level": "PROBABLE",
+   "alerted": "",
+   "status": "new"
+  },
+  {
    "id": "d5a87c5544eb",
    "title": "How To Destroy All Synthetic Drug Labs In GTA 6",
    "first_seen": "2027-01-01T00:40:51Z",
@@ -48965,11 +49017,11 @@
  ],
  "meta": {
   "started": "2026-10-14T06:27:48Z",
-  "last_run": "2027-01-01T00:51:10Z",
+  "last_run": "2027-01-01T01:01:22Z",
   "last_log": [
-   "rockstar_site: 0/3",
-   "⚠️ gnews_en: HTTP Error 429: Too Many Requests",
-   "gnews_ru: 80/88",
+   "rockstar_site: 0/5",
+   "gnews_en: 94/100",
+   "gnews_ru: 79/87",
    "gamesbeat: 2/10",
    "vgc: 0/10",
    "insider_gaming: 2/10",
