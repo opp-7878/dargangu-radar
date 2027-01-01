@@ -1,6 +1,95 @@
 {
  "stories": [
   {
+   "id": "22a9a32f2315",
+   "title": "GTA 6: Why 60 FPS is IMPOSSIBLE on Consoles (The CPU Bottleneck Explained)",
+   "first_seen": "2027-01-01T16:50:51Z",
+   "updated": "2027-01-01T16:50:51Z",
+   "items": [
+    {
+     "id": "22a9a32f2315",
+     "src": "gnews_en",
+     "src_name": "Google News EN",
+     "outlet": "Yahoo Tech",
+     "group": "media",
+     "weight": 50,
+     "alert": true,
+     "title": "GTA 6: Why 60 FPS is IMPOSSIBLE on Consoles (The CPU Bottleneck Explained)",
+     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9RTnQtTlJwY0p2NkVKRDMzbGNfSUdMOVhYNmJlM09mSG9TMlpBNktNbjlXVlpBNGVMQWZ2cVlRd3dlMDlOb3ZoTFBZSmJ0Q3RIS19ENUtOWVZtTEg0MEU3WS1CYW1fYXJNV01uWVBB?oc=5",
+     "ts": "2027-01-01T16:30:00Z",
+     "summary": ""
+    }
+   ],
+   "tags": [],
+   "score": 50,
+   "level": "PROBABLE",
+   "alerted": "",
+   "status": "new"
+  },
+  {
+   "id": "e851380494f7",
+   "title": "Missing Persons in GTA 6: The Complete Walkthrough for the Secret Port Gellhorn Investigation",
+   "first_seen": "2027-01-01T16:50:51Z",
+   "updated": "2027-01-01T16:50:51Z",
+   "items": [
+    {
+     "id": "e851380494f7",
+     "src": "gnews_en",
+     "src_name": "Google News EN",
+     "outlet": "Sortir à Paris",
+     "group": "media",
+     "weight": 50,
+     "alert": true,
+     "title": "Missing Persons in GTA 6: The Complete Walkthrough for the Secret Port Gellhorn Investigation",
+     "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxNS1Z4Z1h2VjZVSGdSVEhEX2FQVWVGQ1NhRE1YYlh5bFRmYlpDQldLa3JZVWtIQVh0RDNHZnlCcnFrZC1Db3hoV3d1WE85bV94UHdJNzd0V051S3Zqb3RHS3RxeWhEUTFtWEhVTU9tUmpRdjFWMElodWkxelQyYkpUSzdoeFlUY01BOG02ODFfWVhub1Y0OHU2Vl93SW8wNTV1a0dZcTM4VkItMHJmZld5OTRyb05uSmdtZzVOWm0zNE5RZE5sTlNkbTUtdUR5UkwxZEt2anlUdURoZzhwUjZwSEhPd0VDZ0NrVjNUUVFkOGxkUHQ3WGNLVmJvVQ?oc=5",
+     "ts": "2027-01-01T16:40:43Z",
+     "summary": ""
+    }
+   ],
+   "tags": [],
+   "score": 50,
+   "level": "PROBABLE",
+   "alerted": "",
+   "status": "new"
+  },
+  {
+   "id": "4f3ed5d35312",
+   "title": "Энтузиасты сумели запустить GTA VI на складном iPhone DUO, портировав игру непосредственно на смартфон Самое интересное, что игра работает локально на устройств",
+   "first_seen": "2027-01-01T16:50:51Z",
+   "updated": "2027-01-01T16:50:51Z",
+   "items": [
+    {
+     "id": "4f3ed5d35312",
+     "src": "tg_gta6deluxe",
+     "src_name": "TG @gta6deluxe",
+     "outlet": "",
+     "group": "telegram_ru",
+     "weight": 55,
+     "alert": true,
+     "title": "Энтузиасты сумели запустить GTA VI на складном iPhone DUO, портировав игру непосредственно на смартфон Самое интересное, что игра работает локально на устройств",
+     "url": "https://t.me/gta6deluxe/2890",
+     "ts": "2027-01-01T16:43:02Z",
+     "summary": "⚡️ Энтузиасты сумели запустить GTA VI на складном iPhone DUO, портировав игру непосредственно на смартфон Самое интересное, что игра работает локально на устройстве — без облачного гейминга, стриминга с консоли или удалённого подключения 😀 Подписаться | Наш чат 😀"
+    }
+   ],
+   "tags": [],
+   "score": 55,
+   "level": "PROBABLE",
+   "alerted": "yellow",
+   "status": "new",
+   "ai": {
+    "title_ru": "GTA 6 запустили на складном iPhone DUO — без облака и стриминга",
+    "summary": "Энтузиасты сумели запустить GTA VI на складном iPhone DUO, портировав игру прямо на смартфон. Игра работает локально на устройстве — без облачного гейминга, стриминга с консоли или удалённого подключения. Об этом сообщил Telegram-канал @gta6deluxe.",
+    "idea": "Покажем, как GTA 6 работает на складном iPhone DUO без облака: запуск, фреймрейт, управление. Зрителю интересно увидеть «невозможное» на карманном устройстве.",
+    "hook": "GTA 6 на складном iPhone DUO — и без облака. Смотри сам.",
+    "stars": 4,
+    "scale": 5,
+    "model": "GigaChat-3-Ultra",
+    "at": "2027-01-01T16:50:55Z"
+   },
+   "msg_id": 4287
+  },
+  {
    "id": "78739ec52659",
    "title": "GTA 6: Take Teddy or Cash in Safe Word? (Choice Guide)",
    "first_seen": "2027-01-01T16:40:55Z",
@@ -49035,52 +49124,26 @@
    "level": "PROBABLE",
    "alerted": "",
    "status": "new"
-  },
-  {
-   "id": "93236dec6f14",
-   "title": "The inflatable races and playing GTA 6 at work | Good Day Holiday Show",
-   "first_seen": "2026-12-25T16:50:54Z",
-   "updated": "2026-12-25T16:50:54Z",
-   "items": [
-    {
-     "id": "93236dec6f14",
-     "src": "gnews_en",
-     "src_name": "Google News EN",
-     "outlet": "CBS News",
-     "group": "media",
-     "weight": 50,
-     "alert": true,
-     "title": "The inflatable races and playing GTA 6 at work | Good Day Holiday Show",
-     "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNcXNaVzBfczdwWEpmeE0xNS1ZUVJPaTlkalZNNlJkR2thTy02R0dZaVh5cTB6NWZxNTdUNE9ERmUxRTlaOHhBb1k4OUphWUxOdkNoak9nRGcxWmkzczZXbEIwMUZWclJwdXRRQkNCOGtESXd2ZWpoU2FPQzhzY1pVMGVwQkdUY1RBS0ZITzBJOURQUldTejBZaTAyVWNXa3VveUFTa3BXRXZVVFVLUW1YVGw1Q3VYT3hu?oc=5",
-     "ts": "2026-12-25T16:12:00Z",
-     "summary": ""
-    }
-   ],
-   "tags": [],
-   "score": 50,
-   "level": "PROBABLE",
-   "alerted": "",
-   "status": "new"
   }
  ],
  "meta": {
   "started": "2026-10-14T06:27:48Z",
-  "last_run": "2027-01-01T16:41:02Z",
+  "last_run": "2027-01-01T16:50:55Z",
   "last_log": [
    "rockstar_site: 0/11",
-   "gnews_en: 93/100",
+   "gnews_en: 94/100",
    "gnews_ru: 53/56",
    "gamesbeat: 3/10",
    "vgc: 0/10",
    "insider_gaming: 1/10",
-   "ign: 3/20",
+   "ign: 2/20",
    "eurogamer: 3/100",
    "dexerto_gta: 3/50",
    "rockstarintel: 0/10",
    "gtaboom: 8/30",
    "⚠️ reddit: HTTP Error 404: Not Found",
    "tg_gtavistar: 2/10",
-   "tg_gta6deluxe: 3/9",
+   "tg_gta6deluxe: 4/10",
    "tg_gta6_m: 1/1",
    "tg_gta6newsdaily: 0/17"
   ],
