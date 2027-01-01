@@ -1,6 +1,97 @@
 {
  "stories": [
   {
+   "id": "3caad2525cf6",
+   "title": "A Floating Rifle Labeled \"Gun-Pistols\" Is Sitting on a GTA 6 Gas Station Roof",
+   "first_seen": "2027-01-01T20:41:06Z",
+   "updated": "2027-01-01T20:50:51Z",
+   "items": [
+    {
+     "id": "3caad2525cf6",
+     "src": "gtaboom",
+     "src_name": "GTA Boom",
+     "outlet": "",
+     "group": "fansite",
+     "weight": 45,
+     "alert": true,
+     "title": "GTA 6 Player Finds a Floating Untextured Rifle on a Rockridge Gas Station Roof",
+     "url": "https://www.gtaboom.com/gta-6-player-finds-a-floating-untextured-rifle-on-a-rockridge-gas-station-roof-b67a",
+     "ts": "2027-01-01T20:38:27Z",
+     "summary": "A GTA 6 player found an untextured rifle and a blue \"Gun-Pistols\" label floating on a Rockridge gas station roof."
+    },
+    {
+     "id": "6970fd87f062",
+     "src": "gnews_en",
+     "src_name": "Google News EN",
+     "outlet": "GTA BOOM",
+     "group": "media",
+     "weight": 50,
+     "alert": true,
+     "title": "A Floating Rifle Labeled \"Gun-Pistols\" Is Sitting on a GTA 6 Gas Station Roof",
+     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPRW1ob3lRRmFuSmFTdnktSlRzMUpwU2NLaUhzRDk4aGdmb2w0UGJjUEh0WkY3OC14WTB1RzlXLWV3eTdNRDFWVGF6WE1hdnNZUGJJMExIZDRGZ1dXTFpCQUdmYzRaalFkXzBIMEVVZmtwMEhvanByUkJWTllhUlRQTnE3cy1Cd3V0bnEzMUdaT0VmRHpJRmN4MUFYNlJfbGRsTEROU0M2dzBJTm8?oc=5",
+     "ts": "2027-01-01T20:35:51Z",
+     "summary": ""
+    }
+   ],
+   "tags": [],
+   "score": 58,
+   "level": "PROBABLE",
+   "alerted": "yellow",
+   "status": "new",
+   "ai": {
+    "title_ru": "Плавающая винтовка «Gun-Pistols» на крыше заправки в GTA 6",
+    "summary": "Игрок нашёл в GTA 6 на крыше заправки Rockridge плавающую винтовку без текстур и синюю надпись «Gun-Pistols». Об этом сообщил GTA Boom.",
+    "idea": "Крупный план странной винтовки и надписи на крыше, затем быстрый отъезд — зрителям интересно, баг это или пасхалка.",
+    "hook": "Смотри, винтовка просто висит в воздухе на крыше заправки в GTA 6.",
+    "stars": 3,
+    "scale": 5,
+    "model": "GigaChat-3-Ultra",
+    "at": "2027-01-01T20:50:56Z"
+   },
+   "msg_id": 4290
+  },
+  {
+   "id": "9e3f01be19b4",
+   "title": "MxBenchmarkPC сравнил неофициальные ПК-порты GTA 6 LarpCity и VODKA на ПК с GeForce RTX 5080",
+   "first_seen": "2027-01-01T18:31:11Z",
+   "updated": "2027-01-01T20:50:51Z",
+   "items": [
+    {
+     "id": "9e3f01be19b4",
+     "src": "gnews_ru",
+     "src_name": "Google News RU",
+     "outlet": "Клуб DNS",
+     "group": "media_ru",
+     "weight": 40,
+     "alert": true,
+     "title": "MxBenchmarkPC сравнил неофициальные ПК-порты GTA 6 LarpCity и VODKA на ПК с GeForce RTX 5080",
+     "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNTzF5QnI0Z290Sldtdk1YU3k3OU5ZZ1BRc090dFFMRDR5c2lsT0VPMjN4Nm9GMXpjWUZhdFFrcVlmdm1SdlJvSUFRLVc2VFJ0azM5Q213c1RWcXY5dDRJVmhtMXZiU1NMTDlua2tQTzNFUTJWU21fV3g5SzF2REtLbUsyYVZJWEJlZ2ltQjUzcDJpOEVvaG9NdlVhZHlJQ0liSHFOTEwzV0RTWGZWOUw0MVp4X0p2RFM4M0dnSFIyc9IBxAFBVV95cUxPZXhUQ0dHUzdYV0c0bHlRNHktLThWaFJBOXF5NVFLcE9xeDRVQ19GdzlkQ0N5alhLUHhZWkYxelFFQm1aTUVJNmVFZG5iZzhfLWRnM3haSmZnRUgzZGNSbjl4OXRoZkRFY1VuYWZOMEY4ZDVna2xlTE5vS0tIaXItYXVpYWJldHhKNEp0RmJZWkp4c0VlSTkycGwxT1RRVmlnMnI3c1FxQnRhZzlBako4LTRISm1wZFpaSDZJVXB6b1ZHNV9y?oc=5",
+     "ts": "2027-01-01T11:54:50Z",
+     "summary": ""
+    },
+    {
+     "id": "99cb10652c59",
+     "src": "gnews_ru",
+     "src_name": "Google News RU",
+     "outlet": "Клуб DNS",
+     "group": "media_ru",
+     "weight": 40,
+     "alert": true,
+     "title": "MxBenchmarkPC сравнил неофициальные ПК-порты GTA 6 LarpCity и VODKA на ПК с GeForce RTX 5080",
+     "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNWW5lbE1ZdUFna1daTFBvZFZHVmE2djdiUUZ2aTJ3NkJfTzFQOWk5T0NINmVMakNvRGpsZmZReWN4cHV6TU0wWXJpVTVkVHdUZV9jNHF2LS1WVTg3X1h2T2sxTVRNQzRBejdhZU5fMmNROXRUbXk2NXlmZnRhd3puOEdiQWhYOU1aN0NLZkNhdU84dk1XUENWTVZZWHpzX0NoUGdpTElCcW1zQThja1dlYlFsSEhLYWVxTGlwY2F2QdIBxAFBVV95cUxPZXhUQ0dHUzdYV0c0bHlRNHktLThWaFJBOXF5NVFLcE9xeDRVQ19GdzlkQ0N5alhLUHhZWkYxelFFQm1aTUVJNmVFZG5iZzhfLWRnM3haSmZnRUgzZGNSbjl4OXRoZkRFY1VuYWZOMEY4ZDVna2xlTE5vS0tIaXItYXVpYWJldHhKNEp0RmJZWkp4c0VlSTkycGwxT1RRVmlnMnI3c1FxQnRhZzlBako4LTRISm1wZFpaSDZJVXB6b1ZHNV9y?oc=5",
+     "ts": "2027-01-01T12:55:45Z",
+     "summary": ""
+    }
+   ],
+   "tags": [
+    "ПК"
+   ],
+   "score": 55,
+   "level": "PROBABLE",
+   "alerted": "late",
+   "status": "new"
+  },
+  {
    "id": "5840bf438693",
    "title": "GTA 6 Basketball Mod Adds NBA 2K-Style Features and Fans Are Excited",
    "first_seen": "2027-01-01T20:01:34Z",
@@ -114,32 +205,6 @@
     "at": "2027-01-01T14:21:13Z"
    },
    "msg_id": 4274
-  },
-  {
-   "id": "3caad2525cf6",
-   "title": "GTA 6 Player Finds a Floating Untextured Rifle on a Rockridge Gas Station Roof",
-   "first_seen": "2027-01-01T20:41:06Z",
-   "updated": "2027-01-01T20:41:06Z",
-   "items": [
-    {
-     "id": "3caad2525cf6",
-     "src": "gtaboom",
-     "src_name": "GTA Boom",
-     "outlet": "",
-     "group": "fansite",
-     "weight": 45,
-     "alert": true,
-     "title": "GTA 6 Player Finds a Floating Untextured Rifle on a Rockridge Gas Station Roof",
-     "url": "https://www.gtaboom.com/gta-6-player-finds-a-floating-untextured-rifle-on-a-rockridge-gas-station-roof-b67a",
-     "ts": "2027-01-01T20:38:27Z",
-     "summary": "A GTA 6 player found an untextured rifle and a blue \"Gun-Pistols\" label floating on a Rockridge gas station roof."
-    }
-   ],
-   "tags": [],
-   "score": 45,
-   "level": "PROBABLE",
-   "alerted": "",
-   "status": "new"
   },
   {
    "id": "9ef9714428d1",
@@ -505,34 +570,6 @@
    "score": 40,
    "level": "PROBABLE",
    "alerted": "",
-   "status": "new"
-  },
-  {
-   "id": "9e3f01be19b4",
-   "title": "MxBenchmarkPC сравнил неофициальные ПК-порты GTA 6 LarpCity и VODKA на ПК с GeForce RTX 5080",
-   "first_seen": "2027-01-01T18:31:11Z",
-   "updated": "2027-01-01T18:31:11Z",
-   "items": [
-    {
-     "id": "9e3f01be19b4",
-     "src": "gnews_ru",
-     "src_name": "Google News RU",
-     "outlet": "Клуб DNS",
-     "group": "media_ru",
-     "weight": 40,
-     "alert": true,
-     "title": "MxBenchmarkPC сравнил неофициальные ПК-порты GTA 6 LarpCity и VODKA на ПК с GeForce RTX 5080",
-     "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNTzF5QnI0Z290Sldtdk1YU3k3OU5ZZ1BRc090dFFMRDR5c2lsT0VPMjN4Nm9GMXpjWUZhdFFrcVlmdm1SdlJvSUFRLVc2VFJ0azM5Q213c1RWcXY5dDRJVmhtMXZiU1NMTDlua2tQTzNFUTJWU21fV3g5SzF2REtLbUsyYVZJWEJlZ2ltQjUzcDJpOEVvaG9NdlVhZHlJQ0liSHFOTEwzV0RTWGZWOUw0MVp4X0p2RFM4M0dnSFIyc9IBxAFBVV95cUxPZXhUQ0dHUzdYV0c0bHlRNHktLThWaFJBOXF5NVFLcE9xeDRVQ19GdzlkQ0N5alhLUHhZWkYxelFFQm1aTUVJNmVFZG5iZzhfLWRnM3haSmZnRUgzZGNSbjl4OXRoZkRFY1VuYWZOMEY4ZDVna2xlTE5vS0tIaXItYXVpYWJldHhKNEp0RmJZWkp4c0VlSTkycGwxT1RRVmlnMnI3c1FxQnRhZzlBako4LTRISm1wZFpaSDZJVXB6b1ZHNV9y?oc=5",
-     "ts": "2027-01-01T11:54:50Z",
-     "summary": ""
-    }
-   ],
-   "tags": [
-    "ПК"
-   ],
-   "score": 55,
-   "level": "PROBABLE",
-   "alerted": "late",
    "status": "new"
   },
   {
@@ -48144,41 +48181,15 @@
    "level": "PROBABLE",
    "alerted": "",
    "status": "new"
-  },
-  {
-   "id": "6b5caa22eb7b",
-   "title": "GTA 6’s Manni L. Perez takes Best Performance at The Game Awards",
-   "first_seen": "2026-12-25T20:50:51Z",
-   "updated": "2026-12-25T20:50:51Z",
-   "items": [
-    {
-     "id": "6b5caa22eb7b",
-     "src": "gnews_en",
-     "src_name": "Google News EN",
-     "outlet": "Digg",
-     "group": "media",
-     "weight": 50,
-     "alert": true,
-     "title": "GTA 6’s Manni L. Perez takes Best Performance at The Game Awards",
-     "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE0tdTZobTJBaU9BVGQ5ODQwSC14VjZscmhfRVY1N05id29Ha3VPeEREZjRWMDJSSjRZME9PSmhSczcxVXFXMklJ?oc=5",
-     "ts": "2026-12-25T19:41:27Z",
-     "summary": ""
-    }
-   ],
-   "tags": [],
-   "score": 50,
-   "level": "PROBABLE",
-   "alerted": "",
-   "status": "new"
   }
  ],
  "meta": {
   "started": "2026-10-14T06:27:48Z",
-  "last_run": "2027-01-01T20:41:06Z",
+  "last_run": "2027-01-01T20:50:56Z",
   "last_log": [
-   "rockstar_site: 0/11",
+   "rockstar_site: 0/9",
    "gnews_en: 95/100",
-   "gnews_ru: 49/55",
+   "gnews_ru: 49/53",
    "gamesbeat: 3/10",
    "vgc: 0/10",
    "insider_gaming: 1/10",
