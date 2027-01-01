@@ -1,6 +1,73 @@
 {
  "stories": [
   {
+   "id": "9e3f01be19b4",
+   "title": "MxBenchmarkPC сравнил неофициальные ПК-порты GTA 6 LarpCity и VODKA на ПК с GeForce RTX 5080",
+   "first_seen": "2027-01-01T18:31:11Z",
+   "updated": "2027-01-01T18:31:11Z",
+   "items": [
+    {
+     "id": "9e3f01be19b4",
+     "src": "gnews_ru",
+     "src_name": "Google News RU",
+     "outlet": "Клуб DNS",
+     "group": "media_ru",
+     "weight": 40,
+     "alert": true,
+     "title": "MxBenchmarkPC сравнил неофициальные ПК-порты GTA 6 LarpCity и VODKA на ПК с GeForce RTX 5080",
+     "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNTzF5QnI0Z290Sldtdk1YU3k3OU5ZZ1BRc090dFFMRDR5c2lsT0VPMjN4Nm9GMXpjWUZhdFFrcVlmdm1SdlJvSUFRLVc2VFJ0azM5Q213c1RWcXY5dDRJVmhtMXZiU1NMTDlua2tQTzNFUTJWU21fV3g5SzF2REtLbUsyYVZJWEJlZ2ltQjUzcDJpOEVvaG9NdlVhZHlJQ0liSHFOTEwzV0RTWGZWOUw0MVp4X0p2RFM4M0dnSFIyc9IBxAFBVV95cUxPZXhUQ0dHUzdYV0c0bHlRNHktLThWaFJBOXF5NVFLcE9xeDRVQ19GdzlkQ0N5alhLUHhZWkYxelFFQm1aTUVJNmVFZG5iZzhfLWRnM3haSmZnRUgzZGNSbjl4OXRoZkRFY1VuYWZOMEY4ZDVna2xlTE5vS0tIaXItYXVpYWJldHhKNEp0RmJZWkp4c0VlSTkycGwxT1RRVmlnMnI3c1FxQnRhZzlBako4LTRISm1wZFpaSDZJVXB6b1ZHNV9y?oc=5",
+     "ts": "2027-01-01T11:54:50Z",
+     "summary": ""
+    }
+   ],
+   "tags": [
+    "ПК"
+   ],
+   "score": 55,
+   "level": "PROBABLE",
+   "alerted": "late",
+   "status": "new"
+  },
+  {
+   "id": "cca9af43cde1",
+   "title": "PC modders make GTA VI playable inside GTA VI",
+   "first_seen": "2027-01-01T18:31:11Z",
+   "updated": "2027-01-01T18:31:11Z",
+   "items": [
+    {
+     "id": "cca9af43cde1",
+     "src": "gnews_en",
+     "src_name": "Google News EN",
+     "outlet": "VideoCardz.com",
+     "group": "media",
+     "weight": 50,
+     "alert": true,
+     "title": "PC modders make GTA VI playable inside GTA VI",
+     "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9JWm55UXhXdDMyTjJJSUh4aDhZRjZDc0Nfdk9VaFI5Y0ZjcVNpRHFmWEpzYVBlSmtOWUpKNEdjVzQ5QndtU0xkR19BTDNBdkloaGZLRXA0TWJrcG5JUTJhRHVqUmYxaDBUajVaeG9kU2RRUzRXZlk0TWJ5QUtLdw?oc=5",
+     "ts": "2027-01-01T18:19:33Z",
+     "summary": ""
+    }
+   ],
+   "tags": [
+    "ПК"
+   ],
+   "score": 65,
+   "level": "PROBABLE",
+   "alerted": "yellow",
+   "status": "new",
+   "ai": {
+    "title_ru": "GTA 6 запустили ВНУТРИ GTA 6 на ПК. Как это вообще?",
+    "summary": "Моддеры запустили GTA 6 внутри GTA 5 на ПК, показав ранний билд в открытом мире. Об этом сообщил VideoCardz. Официально Rockstar это не подтверждала.",
+    "idea": "Короткий шок-ролик: как выглядит GTA 6 внутри GTA 5 и что уже бегает на ПК. Зрителю интересно увидеть «матрицу» и понять, насколько это играбельно.",
+    "hook": "GTA 6 внутри GTA 6 на ПК. Да, ты не ослышался — смотри.",
+    "stars": 4,
+    "scale": 5,
+    "model": "GigaChat-3-Ultra",
+    "at": "2027-01-01T18:31:26Z"
+   },
+   "msg_id": 4289
+  },
+  {
    "id": "da89a1e43a84",
    "title": "Grand Theft Auto VI Sales Won’t Decide Take-Two Stock",
    "first_seen": "2026-12-31T21:20:53Z",
@@ -48340,41 +48407,15 @@
    "level": "PROBABLE",
    "alerted": "",
    "status": "new"
-  },
-  {
-   "id": "7caaa61cf3e3",
-   "title": "Как бесплатно получить розовый Porsche и гараж в GTA 6",
-   "first_seen": "2026-12-25T18:31:05Z",
-   "updated": "2026-12-25T18:31:05Z",
-   "items": [
-    {
-     "id": "7caaa61cf3e3",
-     "src": "gnews_ru",
-     "src_name": "Google News RU",
-     "outlet": "VK Play",
-     "group": "media_ru",
-     "weight": 40,
-     "alert": true,
-     "title": "Как бесплатно получить розовый Porsche и гараж в GTA 6",
-     "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOSkxlRGJrRko4T3JpQ05kdkpZY3czYlU5akdtOGlyMERNRkQ5clRKYUtxNTBPUUdxUXNkdVdoSzdhc2x1WGtQcTNyTU5IdnhiN3ZIVENsYzRuTUU2UDFTdnQ1UkdFeWlocFBvd2d5dmlRMmtlX1BBWDEtQUlMQ0RUR242OHhlQzFaYVNiTUNOcDA?oc=5",
-     "ts": "2026-12-25T09:15:06Z",
-     "summary": ""
-    }
-   ],
-   "tags": [],
-   "score": 40,
-   "level": "PROBABLE",
-   "alerted": "",
-   "status": "new"
   }
  ],
  "meta": {
   "started": "2026-10-14T06:27:48Z",
-  "last_run": "2027-01-01T18:20:55Z",
+  "last_run": "2027-01-01T18:31:27Z",
   "last_log": [
-   "rockstar_site: 0/10",
+   "rockstar_site: 0/9",
    "gnews_en: 94/100",
-   "gnews_ru: 51/55",
+   "gnews_ru: 52/56",
    "gamesbeat: 3/10",
    "vgc: 0/10",
    "insider_gaming: 1/10",
