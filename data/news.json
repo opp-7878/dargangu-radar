@@ -48751,67 +48751,15 @@
    "level": "PROBABLE",
    "alerted": "",
    "status": "new"
-  },
-  {
-   "id": "b16c2d2c9153",
-   "title": "Rockstar приобрела студию Ruffian Games, авторов Crackdown 2",
-   "first_seen": "2026-12-25T06:10:51Z",
-   "updated": "2026-12-25T06:10:51Z",
-   "items": [
-    {
-     "id": "b16c2d2c9153",
-     "src": "gnews_ru",
-     "src_name": "Google News RU",
-     "outlet": "Клуб DNS",
-     "group": "media_ru",
-     "weight": 40,
-     "alert": true,
-     "title": "Rockstar приобрела студию Ruffian Games, авторов Crackdown 2",
-     "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNX1JrMEltQ2JnaG93UjJ0d1VUX29qaGJoQ3NWUGNuTG1qbm1aWFc4U2duWUptU3pKZTMxM3BUMVdKSnpMMmZUa0l2dE1tZHYzcDVVdVQ2V1hmNHJLODBoUWU3SXNsaVFRSVJBNGREanp5UVBRSG02SVNBZ2xVajhOWE5DY1BvVHhqdHF5RDVFSy1Ba2QxM3hpODh4THd2YjdRdmFDZDNvS3hyZ0ZQbWZuTU9RUXjSAboBQVVfeXFMTno0TURsY01KMmRXYnVXeFN1WkN2blVDSXJ6Z08yYm9FQmRiRGVIYjRoVlZuNlJnQ3JqeF96dkZFMmw1YjM4ZlF6dF9nOGhlcHV0bkpQQVRtXzVwOHZLRWxJdFpacEEwbTFSR2Y3LVRiSWpIcmJiQy1paHM0aXdNY1ppWHFDQy1ZZjQwZGd2Ql9QUnlNeU9sNlR6bHpzRHYwdm5IUzJpdnJaZjQ1TEdNRm42Y21kbmlLYk5B?oc=5",
-     "ts": "2026-12-24T19:16:11Z",
-     "summary": ""
-    }
-   ],
-   "tags": [],
-   "score": 40,
-   "level": "PROBABLE",
-   "alerted": "",
-   "status": "new"
-  },
-  {
-   "id": "939e084b41d7",
-   "title": "This Man Believes His Adventure-Loving Dog Inspired One Of Gta Vi’s Most Wholesome Easter Eggs",
-   "first_seen": "2026-12-25T06:10:51Z",
-   "updated": "2026-12-25T06:10:51Z",
-   "items": [
-    {
-     "id": "939e084b41d7",
-     "src": "gnews_en",
-     "src_name": "Google News EN",
-     "outlet": "Bored Panda",
-     "group": "media",
-     "weight": 50,
-     "alert": true,
-     "title": "This Man Believes His Adventure-Loving Dog Inspired One Of Gta Vi’s Most Wholesome Easter Eggs",
-     "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOZVB2TTV5Qk1rYXNQNUwtZEVzOTFndjgyS19DUW9jc0lydVZ5OFI1U3dfRm1QQmxtWDlJOFRxZzdzdmNiUXJtUjFZMVd5M2F3cTh5S2YzNWJsRjctUFVYZFctZXBPb0dyd0NpbE1ZWFY4N1pEd25jN1BqbEpPZ3IxeW1SVEM?oc=5",
-     "ts": "2026-12-25T06:04:31Z",
-     "summary": ""
-    }
-   ],
-   "tags": [],
-   "score": 50,
-   "level": "PROBABLE",
-   "alerted": "",
-   "status": "new"
   }
  ],
  "meta": {
   "started": "2026-10-14T06:27:48Z",
-  "last_run": "2027-01-01T06:01:16Z",
+  "last_run": "2027-01-01T06:10:52Z",
   "last_log": [
-   "⚠️ rockstar_site: HTTP Error 429: Too Many Requests",
-   "⚠️ gnews_en: HTTP Error 429: Too Many Requests",
-   "gnews_ru: 67/75",
+   "rockstar_site: 0/7",
+   "gnews_en: 95/100",
+   "gnews_ru: 66/74",
    "gamesbeat: 2/10",
    "vgc: 0/10",
    "insider_gaming: 2/10",
