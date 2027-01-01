@@ -1,6 +1,32 @@
 {
  "stories": [
   {
+   "id": "e12f12be443b",
+   "title": "A Reddit user compared the image without and with NVIDIA DLSS 5 in a fan port of Grand Theft Auto VI.",
+   "first_seen": "2027-01-01T01:20:52Z",
+   "updated": "2027-01-01T01:20:52Z",
+   "items": [
+    {
+     "id": "e12f12be443b",
+     "src": "gnews_en",
+     "src_name": "Google News EN",
+     "outlet": "GameGPU",
+     "group": "media",
+     "weight": 50,
+     "alert": true,
+     "title": "A Reddit user compared the image without and with NVIDIA DLSS 5 in a fan port of Grand Theft Auto VI.",
+     "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPV0lxbWlxNEVsdUJNTmJXR0laX0xkdXVwOEp1bk1TRnltXy1SdDhadUxHVGtDeWJianNWSUlfM3p4LWVpeHQwanVueExQeFoyQWVKTWY1VkU3LWYxZnBxR0kyaEdvX0xkRXJUWWJTdGYwNFJtWDBxeGFrTlpwZEYxa2Q4SWhNU0U4WmhNSTRmVl9SclRUNjcybW1oSmFRNHctTkpQRE1pQjdwUlhkRGNZR1Q3RVlXQldLOGo2dnZKSlBXaU1oS3c?oc=5",
+     "ts": "2027-01-01T00:50:26Z",
+     "summary": ""
+    }
+   ],
+   "tags": [],
+   "score": 50,
+   "level": "PROBABLE",
+   "alerted": "",
+   "status": "new"
+  },
+  {
    "id": "77751702eb56",
    "title": "Final Weapon’s Game of the Year 2026 – Grand Theft Auto VI",
    "first_seen": "2027-01-01T01:10:55Z",
@@ -49043,11 +49069,11 @@
  ],
  "meta": {
   "started": "2026-10-14T06:27:48Z",
-  "last_run": "2027-01-01T01:10:55Z",
+  "last_run": "2027-01-01T01:20:52Z",
   "last_log": [
    "rockstar_site: 0/4",
    "gnews_en: 94/100",
-   "gnews_ru: 77/85",
+   "gnews_ru: 78/86",
    "gamesbeat: 2/10",
    "vgc: 0/10",
    "insider_gaming: 2/10",
