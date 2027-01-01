@@ -1,6 +1,32 @@
 {
  "stories": [
   {
+   "id": "22a3813504b9",
+   "title": "Во что поиграть после GTA 6: 9 похожих игр",
+   "first_seen": "2027-01-01T21:11:06Z",
+   "updated": "2027-01-01T21:11:06Z",
+   "items": [
+    {
+     "id": "22a3813504b9",
+     "src": "gnews_ru",
+     "src_name": "Google News RU",
+     "outlet": "ITC.ua",
+     "group": "media_ru",
+     "weight": 40,
+     "alert": true,
+     "title": "Во что поиграть после GTA 6: 9 похожих игр",
+     "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOMUZib2RoU1NaYjA2MTB1N0h4SEdYb3hKOUFRajJjal9HQ25sOVJvMkthd0h4bkpqc21CSHo2VkEtb2VWbWxyTFUwcy1zeDJXUmhaOXJ2eDhfVURXZGYxQkJteUQ3RjFDQzJRdnN4LU1LZXd3UmdwTVpZZmVfZFk3WmhmblVMUdIBiwFBVV95cUxOLVI4OFVCZmsxWkMzVjc5WlZCZllOMml6YVA0VUxDRGtMSEJVX0taQWJUNW52NENnMjV6U1gwWEhiTGxrRGNsRHpjdGVaN09tYzhzYkFPNEU2aUlicEFick1jLW5WbXExUGtWOEVWU3hwSko3b1FOTFNncnFqWm1ZXzJxc2ZiNV9jYWJ3?oc=5",
+     "ts": "2027-01-01T14:18:00Z",
+     "summary": ""
+    }
+   ],
+   "tags": [],
+   "score": 40,
+   "level": "PROBABLE",
+   "alerted": "",
+   "status": "new"
+  },
+  {
    "id": "3caad2525cf6",
    "title": "A Floating Rifle Labeled \"Gun-Pistols\" Is Sitting on a GTA 6 Gas Station Roof",
    "first_seen": "2027-01-01T20:41:06Z",
@@ -48101,69 +48127,15 @@
    "level": "PROBABLE",
    "alerted": "",
    "status": "new"
-  },
-  {
-   "id": "ce4bdf9d5bee",
-   "title": "GTA VI Is Exactly One Month Away. The Final Trailer Looks Awesome",
-   "first_seen": "2026-12-25T21:01:17Z",
-   "updated": "2026-12-25T21:01:17Z",
-   "items": [
-    {
-     "id": "ce4bdf9d5bee",
-     "src": "gnews_en",
-     "src_name": "Google News EN",
-     "outlet": "Motor1.com",
-     "group": "media",
-     "weight": 50,
-     "alert": true,
-     "title": "GTA VI Is Exactly One Month Away. The Final Trailer Looks Awesome",
-     "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5uQldTX3N3ZkxGN3J0cTBxbkZkc2cxT3dXY2gxdWhqRGdZeVBSZlZpb2tLZlpOTVMwYnFIQTJvOXZaV1pXdC1lNTA3YU9TeExJMGw0SllqR0l5M3RURnNCQmN6bFhnNjFRVDZlNERndEhuRk5Va3Nn?oc=5",
-     "ts": "2026-12-25T11:18:42Z",
-     "summary": ""
-    }
-   ],
-   "tags": [
-    "трейлер"
-   ],
-   "score": 65,
-   "level": "PROBABLE",
-   "alerted": "late",
-   "status": "new"
-  },
-  {
-   "id": "d12d0dbac889",
-   "title": "GTA 6 содержит трогательную отсылку к The Walking Dead: The Game",
-   "first_seen": "2026-12-25T21:01:17Z",
-   "updated": "2026-12-25T21:01:17Z",
-   "items": [
-    {
-     "id": "d12d0dbac889",
-     "src": "gnews_ru",
-     "src_name": "Google News RU",
-     "outlet": "EGW.News",
-     "group": "media_ru",
-     "weight": 40,
-     "alert": true,
-     "title": "GTA 6 содержит трогательную отсылку к The Walking Dead: The Game",
-     "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOejNyUnJTc1dGU1NWUVVYbEZ2ZmJnb1AzNXhLbVJhaTlLbHAxa2QxMVduYk5zRmEwSXdKTnE4VkdzYl9BeDEtR1g4dXppSEoycEhhNFNXclhkOEJlRkN3OXFtdHNxWVl0QnNCWkloLVhZcVdTY3BlYU5sbXZmSER1emNtVG9La2UxVE9wcFVTMTBfcVhDeEpZLQ?oc=5",
-     "ts": "2026-12-25T20:51:32Z",
-     "summary": ""
-    }
-   ],
-   "tags": [],
-   "score": 40,
-   "level": "PROBABLE",
-   "alerted": "",
-   "status": "new"
   }
  ],
  "meta": {
   "started": "2026-10-14T06:27:48Z",
-  "last_run": "2027-01-01T21:01:16Z",
+  "last_run": "2027-01-01T21:11:06Z",
   "last_log": [
-   "⚠️ rockstar_site: HTTP Error 429: Too Many Requests",
-   "⚠️ gnews_en: HTTP Error 429: Too Many Requests",
-   "⚠️ gnews_ru: HTTP Error 429: Too Many Requests",
+   "rockstar_site: 0/11",
+   "gnews_en: 95/100",
+   "gnews_ru: 48/54",
    "gamesbeat: 3/10",
    "vgc: 0/10",
    "insider_gaming: 1/10",
