@@ -1,6 +1,60 @@
 {
  "stories": [
   {
+   "id": "4de2ffee6d02",
+   "title": "Некоторые геймеры уже смогли полностью пройти GTA VI на ПК при помощи неофициальных портов — VC",
+   "first_seen": "2027-01-01T07:31:04Z",
+   "updated": "2027-01-01T07:31:04Z",
+   "items": [
+    {
+     "id": "4de2ffee6d02",
+     "src": "gnews_ru",
+     "src_name": "Google News RU",
+     "outlet": "Клуб DNS",
+     "group": "media_ru",
+     "weight": 40,
+     "alert": true,
+     "title": "Некоторые геймеры уже смогли полностью пройти GTA VI на ПК при помощи неофициальных портов — VC",
+     "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOX0NjOXJkYWhnblZsckk4bk1JamhIeFBETW9tOEZOMHNGV2M4OFZsXzJjZzN2LXpkUldfWUxQWjFRb1NSMkQ1X213RWgyS2NVME5lV0pjUHR6dW5sUFhtNHhfbE1sV3djZEhFZjdUdGtiQ1ZqdkFwemdrTGdNVDh3VmdhaENKSHpUeEI2Nl9nVERza2V1WVptZEIta1JBVTRBQ3J1cURsbTBtb0MzZzEtR1lfNXBGUUZobGJKUWtB0gHDAUFVX3lxTE1iNk5wRXpjWFI3SVl0dVJjOFlMZ2ZyV0RiZE9ERWllS2JjSFVEQTE5NTVUZ3JfN1lIeEF6Ny1kc1YyUnRONW1FR1lMcHpzc0tDVDdCOW9pdVQzLUJsVmlrSnN1NHBXLWRXc1ZWbWROOFBYelBZME05TS1BY1BRUXZLbFBfcnY1cUExVVZmb1BBU0ZqRmVrWXFyMVBsRUpZVDN0V1RhZU1iTzhzREFER0VHVGl3dHptN0xaTVd6eEhUaFNnbw?oc=5",
+     "ts": "2027-01-01T01:27:11Z",
+     "summary": ""
+    }
+   ],
+   "tags": [
+    "ПК"
+   ],
+   "score": 55,
+   "level": "PROBABLE",
+   "alerted": "late",
+   "status": "new"
+  },
+  {
+   "id": "8d274b19e2c8",
+   "title": "GTA 6 crosses 70 fps on Asus ROG Xbox Ally X with frame generation but struggles during police chases",
+   "first_seen": "2027-01-01T07:31:04Z",
+   "updated": "2027-01-01T07:31:04Z",
+   "items": [
+    {
+     "id": "8d274b19e2c8",
+     "src": "gnews_en",
+     "src_name": "Google News EN",
+     "outlet": "Notebookcheck",
+     "group": "media",
+     "weight": 50,
+     "alert": true,
+     "title": "GTA 6 crosses 70 fps on Asus ROG Xbox Ally X with frame generation but struggles during police chases",
+     "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQMklyOXRhaEJhaDQyYmE0c004cXNYdzgtdloxTnJZUkRmNWltOWFtTWlOenE1cmNKMlBySXJXMTYzbGpNaGFid3BlQ1JlRzNxZFQ0c2RVLTQzZFpHZWp3TV9tS25HTHFkVWUxV3JLdmpHUlJDWXRFMmR1eXJyU3dmT0xJZUZLVF9oUjlNaTFUR2Y4UDlCV2xGUFlRbVpWOUdhaGhkZy0wT0RPMmwtLWtxRlE4YnR4bHFxZXJzcFFKRkQwS190QXM4dEFlVHJmWHV2ZEo5VzA5dU9FYzl0VGJN?oc=5",
+     "ts": "2027-01-01T07:24:00Z",
+     "summary": ""
+    }
+   ],
+   "tags": [],
+   "score": 50,
+   "level": "PROBABLE",
+   "alerted": "",
+   "status": "new"
+  },
+  {
    "id": "42c5b448a9b2",
    "title": "GTA 6: Best Ending | Gameplay Walkthrough (4K)",
    "first_seen": "2027-01-01T07:10:51Z",
@@ -48887,11 +48941,11 @@
  ],
  "meta": {
   "started": "2026-10-14T06:27:48Z",
-  "last_run": "2027-01-01T07:20:51Z",
+  "last_run": "2027-01-01T07:31:04Z",
   "last_log": [
-   "rockstar_site: 0/8",
+   "rockstar_site: 0/6",
    "gnews_en: 95/100",
-   "gnews_ru: 67/74",
+   "gnews_ru: 66/73",
    "gamesbeat: 2/10",
    "vgc: 0/10",
    "insider_gaming: 2/10",
