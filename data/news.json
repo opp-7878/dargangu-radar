@@ -1,6 +1,214 @@
 {
  "stories": [
   {
+   "id": "9ef9714428d1",
+   "title": "The authors of Tequila 1.2 have reduced the EngineHook texture cache for GTA 6 from 190 GB to 32 GB and replaced Path Tracing",
+   "first_seen": "2027-01-01T10:40:51Z",
+   "updated": "2027-01-01T10:50:49Z",
+   "items": [
+    {
+     "id": "9ef9714428d1",
+     "src": "gnews_ru",
+     "src_name": "Google News RU",
+     "outlet": "GameGPU",
+     "group": "media_ru",
+     "weight": 40,
+     "alert": true,
+     "title": "Авторы Tequila 1.2 сократили кэш текстур EngineHook для GTA 6 со 190 ГБ до 32 ГБ и заменили Path Tracing",
+     "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPclZyMURnYkNyWHpEM1VYM2pZaW1DeW1tUzdodTc2Znd0SUxHU0M4LWpWc2dPb2dhaWo1TTdTLUxHRFRhNnh3dnFUeWFvVTRrczN0akNOSFp6aGx2bVZqQmdTb0xNVlEwRzROTU9qTTZOSDlNb3ljdEszUFEySGFUc1htaEViRkhfbVdTSlU0SEk1R1dmLXVhUGZ5RUhXNzZDRktfRjhwZWhVdmZ1MEJ2OXFBMURpVnQ1OVJhX3RnM2pKQVdsYUJYVGNNVGFtUjMyV1E?oc=5",
+     "ts": "2027-01-01T10:33:52Z",
+     "summary": ""
+    },
+    {
+     "id": "43b054609d22",
+     "src": "gnews_en",
+     "src_name": "Google News EN",
+     "outlet": "GameGPU",
+     "group": "media",
+     "weight": 50,
+     "alert": true,
+     "title": "The authors of Tequila 1.2 have reduced the EngineHook texture cache for GTA 6 from 190 GB to 32 GB and replaced Path Tracing",
+     "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPUktLYmdhZDNRSXBCRU5qTWhlSEdzdUp3LXFrMGhMWnJRSERXclQxY1czZW1LODFsRFdsbFVFNmxIOGJUNHllSXFVd3RpcjkwZW5fXzVzQno5TWxKekJtUHY0Y1NpOEhtdDczM3ctSVVkaTJpa29BR1ZHZGYwSUluekRMRU9PR3JJUGU2Wm8tWnlCT2gzLVp2bGIwcjFxSTBvQ0ZrWjkzUkM3R0YzUmJOSnJ2SU1VNkwxUHdkZDRvSko1SDg0elEwT2lDV2JPVVdBRGEtc3V3?oc=5",
+     "ts": "2027-01-01T10:33:52Z",
+     "summary": ""
+    }
+   ],
+   "tags": [
+    "размер/preload"
+   ],
+   "score": 65,
+   "level": "PROBABLE",
+   "alerted": "yellow",
+   "status": "new",
+   "ai": {
+    "title_ru": "Кэш текстур GTA 6: со 190 ГБ до 32 ГБ благодаря Tequila 1.2",
+    "summary": "По данным GameGPU, авторы Tequila 1.2 сократили кэш текстур EngineHook для GTA 6 со 190 ГБ до 32 ГБ и заменили Path Tracing. Это может заметно уменьшить размер и ускорить предзагрузку.",
+    "idea": "Сравнение «было/стало»: 190 ГБ против 32 ГБ. Показываем шкалу размера и объясняем, зачем это игрокам.",
+    "hook": "190 гигабайт кэша текстур GTA 6 превратились в 32. Как так вышло?",
+    "stars": 4,
+    "scale": 5,
+    "model": "GigaChat-3-Ultra",
+    "at": "2027-01-01T10:50:52Z"
+   },
+   "msg_id": 4270
+  },
+  {
+   "id": "76bed75bfdf0",
+   "title": "Actor sues GTA VI makers after claiming character resembles him",
+   "first_seen": "2027-01-01T07:40:51Z",
+   "updated": "2027-01-01T10:50:49Z",
+   "items": [
+    {
+     "id": "76bed75bfdf0",
+     "src": "gnews_en",
+     "src_name": "Google News EN",
+     "outlet": "Daily Mail",
+     "group": "media",
+     "weight": 50,
+     "alert": true,
+     "title": "Actor sues GTA VI makers after claiming character resembles him",
+     "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQTGc1STlKNzdnSnVuSFBDM3dzWklVWDk1cmtnSzNlbkwtMmZSS1RQUjNyTkxzZnJZenVydXpTamh0d1Y2YnRISE9jVlREYzJiT2YydmN6T0RLdHJ0eGNKcVREaWxJcHdQRzl2YmlweThlQjNyVlpFcEJJWnFVN2tka0hqTTlzMkdQRHFvNVdxQzFocUJqLWw2YkNpeEo?oc=5",
+     "ts": "2026-12-31T19:54:23Z",
+     "summary": ""
+    },
+    {
+     "id": "ba609ef6444c",
+     "src": "gnews_en",
+     "src_name": "Google News EN",
+     "outlet": "NewsBreak: Local News & Alerts",
+     "group": "media",
+     "weight": 50,
+     "alert": true,
+     "title": "Actor sues Grand Theft Auto VI makers after claiming a character resembles him",
+     "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNNDFWQVJjRi12MU54aEFZZlFaa2VfczMzbGJreVpzbWpCYXV2RTJlNlJVUEN4cE56N0RLYXdLWnNnN3o1eGhpVjg0MDJRSkJ4bUM5VUhvMlBkSEgtc2VxNE55RlIyelA2MGZydUpuS3llSVR5MmZEaGpLWENZdTBsbmdyT3RreFk5RHl6d1prTTBVNzl0TzdVa3ZmbUh3ZVR3LWVDS1RjbE1BN0xRclZnV2RWT05aM0syVzlYWXdZRUFVOFdFUlRWaVdXX3piOGh1Z0E?oc=5",
+     "ts": "2026-12-31T20:27:51Z",
+     "summary": ""
+    }
+   ],
+   "tags": [],
+   "score": 58,
+   "level": "PROBABLE",
+   "alerted": "late",
+   "status": "new"
+  },
+  {
+   "id": "ea4f3664d03e",
+   "title": "Не только насилие: в GTA VI нашли неожиданные уроки для молодежи",
+   "first_seen": "2027-01-01T06:50:49Z",
+   "updated": "2027-01-01T10:50:49Z",
+   "items": [
+    {
+     "id": "ea4f3664d03e",
+     "src": "gnews_ru",
+     "src_name": "Google News RU",
+     "outlet": "Cursorinfo",
+     "group": "media_ru",
+     "weight": 40,
+     "alert": true,
+     "title": "Не только насилие: в GTA VI нашли неожиданные уроки для молодежи",
+     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQTC1mYWVEQmgtb1JseFZNRUtkVTFGYy1ZUThFT0RXMjJRU2N0QUhtRTBEOUJUT0h2LWctY0ZXNDhGZzdUVlU2QmZCY015TFQ4QTJvRmVETUhSV2pQQU1OTUdzbWJvMWd5TG8tRU16X25IRjE4emdfeV9NbWhJUXFvREY4a3h2UmNIMnNOVFAyVE83aUkwaEtYaU1HcWZMYTRuOVHSAacBQVVfeXFMUHEtYkUya29NUGdub09jcFNrSWg4Y0MtcXNTbk9oNnJEZDlzWjV3akxFR2VQZUtFY3NSZ3J0bG1QOE1neVpCR1d6TlZnVmNKWV9UZ1ljdk1LTWNhNVBUaWxISTgwNUhndVFoQ2t6eXFaNlVHeFhHMkg0UHVhYUpRN05pUE94MHJaOWVPSVhTbmRhUVp1Mi1JbUtoS1o1Vm9rd2w5SWlCTEk?oc=5",
+     "ts": "2027-01-01T06:00:48Z",
+     "summary": ""
+    },
+    {
+     "id": "fa0a5b7f646d",
+     "src": "gnews_ru",
+     "src_name": "Google News RU",
+     "outlet": "Cursorinfo",
+     "group": "media_ru",
+     "weight": 40,
+     "alert": true,
+     "title": "Не только насилие: в GTA VI нашли неожиданные уроки для молодежи",
+     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQTC1mYWVEQmgtb1JseFZNRUtkVTFGYy1ZUThFT0RXMjJRU2N0QUhtRTBEOUJUT0h2LWctY0ZXNDhGZzdUVlU2QmZCY015TFQ4QTJvRmVETUhSV2pQQU1OTUdzbWJvMWd5TG8tRU16X25IRjE4emdfeV9NbWhJUXFvREY4a3h2UmNIMnNOVFAyVE83aUkwaEtYaU1HcWZMYTRuOVHSAfYCQVVfeXFMTl9lb0NUZzdEaEMwXzE5TWdrTUZUUTBTODNqYVc5UElyZ0Y3SUJnZ2dEZVY2YmVLNjZkay1wMjdmTUIwdWpHbGhaYVVWS3dWTmVVUlNxSG5qMUhJd3R2UWFlYWl0THdQOG5aVnNrLUJ4MTlfQW5INkZJNVhaQ3pBeFZOUWxEaXlaWndHUXBTeHBvTzd2WTk0T0NGeDhzVkxacU5WRnRRTGthNWxGYXRROG5ldHBfUnZqV0xROUtBSnVfNV9JRHBpazJYYTByU3RNNHN2Q0Z0RTZmWnJrZWlYbDBSb1JFSFUzdzVqeTVfeFd2M0ZMNlZrSGh2WXNiUlkyZXJGT2RHcjNtVnJzelRXVl9KSUVoX3lRcW1HaThaOWVGUGdMX0Jwd2xoUkNtSEppX1hiWEFnTmQ1cmF0WWl2RFlmQ1RnbzhlejhQaTc3Sy03X1VsUmRIUl9WSHViUWZMdFJqUEk2cFlIRnR2dEhYVUE4cFVGd1E?oc=5",
+     "ts": "2027-01-01T06:00:48Z",
+     "summary": ""
+    }
+   ],
+   "tags": [],
+   "score": 40,
+   "level": "PROBABLE",
+   "alerted": "",
+   "status": "new"
+  },
+  {
+   "id": "314026dbe25e",
+   "title": "Slideshow: GTA 6 Standout Vehicles",
+   "first_seen": "2026-12-31T22:40:58Z",
+   "updated": "2027-01-01T10:50:49Z",
+   "items": [
+    {
+     "id": "314026dbe25e",
+     "src": "gnews_en",
+     "src_name": "Google News EN",
+     "outlet": "IGN Pakistan",
+     "group": "media",
+     "weight": 50,
+     "alert": true,
+     "title": "Slideshow: GTA 6 Standout Vehicles",
+     "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPNGt3eGZOR3REYlR1Q2c3YUdSWmY5QzNkelZGeUFmbXBTaDBRa2FUZTJ6SVllcE5nT01uOGpzYzZVV3hQcWthc2liYm5pdURfR25ScTI2VG5MMEFGREktLU92SW9UV2VZb2ZUTHRoZEpYdFpTak9RR0tndFBWUmVLOEdheThLc0ZvNXl3?oc=5",
+     "ts": "2026-12-31T16:21:53Z",
+     "summary": ""
+    },
+    {
+     "id": "f82ee1991f44",
+     "src": "gnews_en",
+     "src_name": "Google News EN",
+     "outlet": "IGN Southeast Asia",
+     "group": "media",
+     "weight": 50,
+     "alert": true,
+     "title": "Slideshow: GTA 6 Standout Vehicles",
+     "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNbmZDc3NEbE43MGg3aFdscGJhNktBMDJYbUVleDhjZWtwbEVjT2Y1dlNjalFURnNxTEJ5NjhNWS1rRHMwNk4yZksxODVwdDNienYzcThzYWw3Z1ROLWxLd213MlNOYmlCMUdSZlVHYWRVaGNXVlJ4UDdqamVaMjJyZS15SERvQWFwUkVzOXA2TXRXdw?oc=5",
+     "ts": "2026-12-31T16:55:20Z",
+     "summary": ""
+    },
+    {
+     "id": "8266b1b7854a",
+     "src": "gnews_en",
+     "src_name": "Google News EN",
+     "outlet": "IGN Africa",
+     "group": "media",
+     "weight": 50,
+     "alert": true,
+     "title": "Slideshow: GTA 6 Standout Vehicles",
+     "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE8xcGc1VnZoZC1ZXzhTMkdfTF9PS0MyUmtKS09qZVNsZkhremZZX29ZMnpkTXFMdlB3QU44UjZocllIWmdidEZwZlpubHV0Wk9lZmwtRkE4YWdVeXp6bDAySHQwaEVEdk9hUS1vQkJ6T3prbEhPZk1xRg?oc=5",
+     "ts": "2027-01-01T09:58:44Z",
+     "summary": ""
+    }
+   ],
+   "tags": [],
+   "score": 66,
+   "level": "PROBABLE",
+   "alerted": "late",
+   "status": "new"
+  },
+  {
+   "id": "9bbffcf3b733",
+   "title": "GTA 5 Mods - Insane Ultra Photorealistic Graphics Mod And Enhanced GTA 6 Traffic Lights On RTX2060",
+   "first_seen": "2027-01-01T10:50:49Z",
+   "updated": "2027-01-01T10:50:49Z",
+   "items": [
+    {
+     "id": "9bbffcf3b733",
+     "src": "gnews_en",
+     "src_name": "Google News EN",
+     "outlet": "YouTube",
+     "group": "media",
+     "weight": 50,
+     "alert": true,
+     "title": "GTA 5 Mods - Insane Ultra Photorealistic Graphics Mod And Enhanced GTA 6 Traffic Lights On RTX2060",
+     "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE9CSG9pSnFrR0s3TmoxVG9HWnJVWk5FblBWVWt0bVRKZmdrWXFZMVBVUmVaang2TmhQMW1kYWdmWTdFQQ?oc=5",
+     "ts": "2027-01-01T10:30:27Z",
+     "summary": ""
+    }
+   ],
+   "tags": [],
+   "score": 50,
+   "level": "PROBABLE",
+   "alerted": "",
+   "status": "new"
+  },
+  {
    "id": "69885333a451",
    "title": "GTA 6's Latest Update Has Made The Game Even Harder, Players Report",
    "first_seen": "2026-12-31T10:40:56Z",
@@ -95,32 +303,6 @@
      "title": "Искусственный интеллект или живой человек – косплей девушки на Вики из GTA 6 запутал всех",
      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPQUpVZmJkeFo0RmNlV0dCNURaMEZxMTJ1amMwZDBFb1ZfeGExSkdzbkFGUFR1WWxPSjhReFVyalNKZlRiY1JmY3lFOU03OUxVdkRKLVQ1b1Q0eHFDMEJRWDM4YlZBbzQzR05NTlNCNGFrbXFRZWNMc2NVbVVJMXFONEZic2tIazNWNkN2Q1RxdXhHSmZnQV9v0gGcAUFVX3lxTE95ZnAydVhVUncyNkpoU0ViU3ZPQlZQdEtIeDRZODFWR1RWVE1aWXA2RHdHdDZXSjZpb1I4T29mc2NvNFNDTV9DN3paRTdxZVF0S3NPZTZnMXBMajZxb0JpcUl6X0tza0cxVll0OUpFYTJZNWNQQU9faVZoRlgtR2hONGdOdkd5UjhITkV2YW9oMUUtWkpNSE1wOElYdA?oc=5",
      "ts": "2027-01-01T10:15:00Z",
-     "summary": ""
-    }
-   ],
-   "tags": [],
-   "score": 40,
-   "level": "PROBABLE",
-   "alerted": "",
-   "status": "new"
-  },
-  {
-   "id": "9ef9714428d1",
-   "title": "Авторы Tequila 1.2 сократили кэш текстур EngineHook для GTA 6 со 190 ГБ до 32 ГБ и заменили Path Tracing",
-   "first_seen": "2027-01-01T10:40:51Z",
-   "updated": "2027-01-01T10:40:51Z",
-   "items": [
-    {
-     "id": "9ef9714428d1",
-     "src": "gnews_ru",
-     "src_name": "Google News RU",
-     "outlet": "GameGPU",
-     "group": "media_ru",
-     "weight": 40,
-     "alert": true,
-     "title": "Авторы Tequila 1.2 сократили кэш текстур EngineHook для GTA 6 со 190 ГБ до 32 ГБ и заменили Path Tracing",
-     "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPclZyMURnYkNyWHpEM1VYM2pZaW1DeW1tUzdodTc2Znd0SUxHU0M4LWpWc2dPb2dhaWo1TTdTLUxHRFRhNnh3dnFUeWFvVTRrczN0akNOSFp6aGx2bVZqQmdTb0xNVlEwRzROTU9qTTZOSDlNb3ljdEszUFEySGFUc1htaEViRkhfbVdTSlU0SEk1R1dmLXVhUGZ5RUhXNzZDRktfRjhwZWhVdmZ1MEJ2OXFBMURpVnQ1OVJhX3RnM2pKQVdsYUJYVGNNVGFtUjMyV1E?oc=5",
-     "ts": "2027-01-01T10:33:52Z",
      "summary": ""
     }
    ],
@@ -1043,32 +1225,6 @@
    "msg_id": 4262
   },
   {
-   "id": "76bed75bfdf0",
-   "title": "Actor sues GTA VI makers after claiming character resembles him",
-   "first_seen": "2027-01-01T07:40:51Z",
-   "updated": "2027-01-01T07:40:51Z",
-   "items": [
-    {
-     "id": "76bed75bfdf0",
-     "src": "gnews_en",
-     "src_name": "Google News EN",
-     "outlet": "Daily Mail",
-     "group": "media",
-     "weight": 50,
-     "alert": true,
-     "title": "Actor sues GTA VI makers after claiming character resembles him",
-     "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQTGc1STlKNzdnSnVuSFBDM3dzWklVWDk1cmtnSzNlbkwtMmZSS1RQUjNyTkxzZnJZenVydXpTamh0d1Y2YnRISE9jVlREYzJiT2YydmN6T0RLdHJ0eGNKcVREaWxJcHdQRzl2YmlweThlQjNyVlpFcEJJWnFVN2tka0hqTTlzMkdQRHFvNVdxQzFocUJqLWw2YkNpeEo?oc=5",
-     "ts": "2026-12-31T19:54:23Z",
-     "summary": ""
-    }
-   ],
-   "tags": [],
-   "score": 50,
-   "level": "PROBABLE",
-   "alerted": "",
-   "status": "new"
-  },
-  {
    "id": "8d3687715706",
    "title": "It's Official: Grand Theft Auto 6 Has Beaten Skyrim",
    "first_seen": "2027-01-01T07:40:51Z",
@@ -1235,32 +1391,6 @@
    ],
    "tags": [],
    "score": 50,
-   "level": "PROBABLE",
-   "alerted": "",
-   "status": "new"
-  },
-  {
-   "id": "ea4f3664d03e",
-   "title": "Не только насилие: в GTA VI нашли неожиданные уроки для молодежи",
-   "first_seen": "2027-01-01T06:50:49Z",
-   "updated": "2027-01-01T06:50:49Z",
-   "items": [
-    {
-     "id": "ea4f3664d03e",
-     "src": "gnews_ru",
-     "src_name": "Google News RU",
-     "outlet": "Cursorinfo",
-     "group": "media_ru",
-     "weight": 40,
-     "alert": true,
-     "title": "Не только насилие: в GTA VI нашли неожиданные уроки для молодежи",
-     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQTC1mYWVEQmgtb1JseFZNRUtkVTFGYy1ZUThFT0RXMjJRU2N0QUhtRTBEOUJUT0h2LWctY0ZXNDhGZzdUVlU2QmZCY015TFQ4QTJvRmVETUhSV2pQQU1OTUdzbWJvMWd5TG8tRU16X25IRjE4emdfeV9NbWhJUXFvREY4a3h2UmNIMnNOVFAyVE83aUkwaEtYaU1HcWZMYTRuOVHSAacBQVVfeXFMUHEtYkUya29NUGdub09jcFNrSWg4Y0MtcXNTbk9oNnJEZDlzWjV3akxFR2VQZUtFY3NSZ3J0bG1QOE1neVpCR1d6TlZnVmNKWV9UZ1ljdk1LTWNhNVBUaWxISTgwNUhndVFoQ2t6eXFaNlVHeFhHMkg0UHVhYUpRN05pUE94MHJaOWVPSVhTbmRhUVp1Mi1JbUtoS1o1Vm9rd2w5SWlCTEk?oc=5",
-     "ts": "2027-01-01T06:00:48Z",
-     "summary": ""
-    }
-   ],
-   "tags": [],
-   "score": 40,
    "level": "PROBABLE",
    "alerted": "",
    "status": "new"
@@ -1463,45 +1593,6 @@
    "status": "new",
    "ai_fail": 1,
    "ai_error": "ValueError: нет полей: title_ru"
-  },
-  {
-   "id": "314026dbe25e",
-   "title": "Slideshow: GTA 6 Standout Vehicles",
-   "first_seen": "2026-12-31T22:40:58Z",
-   "updated": "2027-01-01T04:21:01Z",
-   "items": [
-    {
-     "id": "314026dbe25e",
-     "src": "gnews_en",
-     "src_name": "Google News EN",
-     "outlet": "IGN Pakistan",
-     "group": "media",
-     "weight": 50,
-     "alert": true,
-     "title": "Slideshow: GTA 6 Standout Vehicles",
-     "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPNGt3eGZOR3REYlR1Q2c3YUdSWmY5QzNkelZGeUFmbXBTaDBRa2FUZTJ6SVllcE5nT01uOGpzYzZVV3hQcWthc2liYm5pdURfR25ScTI2VG5MMEFGREktLU92SW9UV2VZb2ZUTHRoZEpYdFpTak9RR0tndFBWUmVLOEdheThLc0ZvNXl3?oc=5",
-     "ts": "2026-12-31T16:21:53Z",
-     "summary": ""
-    },
-    {
-     "id": "f82ee1991f44",
-     "src": "gnews_en",
-     "src_name": "Google News EN",
-     "outlet": "IGN Southeast Asia",
-     "group": "media",
-     "weight": 50,
-     "alert": true,
-     "title": "Slideshow: GTA 6 Standout Vehicles",
-     "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNbmZDc3NEbE43MGg3aFdscGJhNktBMDJYbUVleDhjZWtwbEVjT2Y1dlNjalFURnNxTEJ5NjhNWS1rRHMwNk4yZksxODVwdDNienYzcThzYWw3Z1ROLWxLd213MlNOYmlCMUdSZlVHYWRVaGNXVlJ4UDdqamVaMjJyZS15SERvQWFwUkVzOXA2TXRXdw?oc=5",
-     "ts": "2026-12-31T16:55:20Z",
-     "summary": ""
-    }
-   ],
-   "tags": [],
-   "score": 58,
-   "level": "PROBABLE",
-   "alerted": "late",
-   "status": "new"
   },
   {
    "id": "b2662b7a425b",
@@ -48796,63 +48887,11 @@
    "level": "PROBABLE",
    "alerted": "",
    "status": "new"
-  },
-  {
-   "id": "2c79ee5ff33c",
-   "title": "Best-Selling Video Games of 2026: GTA 6 Tops the Chart Ahead of NBA 2K27, Resident Evil Requiem and Zelda",
-   "first_seen": "2026-12-25T10:50:49Z",
-   "updated": "2026-12-25T10:50:49Z",
-   "items": [
-    {
-     "id": "2c79ee5ff33c",
-     "src": "gnews_en",
-     "src_name": "Google News EN",
-     "outlet": "International Business Times Australia",
-     "group": "media",
-     "weight": 50,
-     "alert": true,
-     "title": "Best-Selling Video Games of 2026: GTA 6 Tops the Chart Ahead of NBA 2K27, Resident Evil Requiem and Zelda",
-     "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1KeTFnb2JnSkhJN3l4YTlmLXk5aUhpQzZnVFBUbG5UZFgzRFlYMThMalZsY0ZDSk1PRFFyM1A3VEFNS3A4TDJOcTJUczZWLTlHZmg3NFp2SkE4Q0FiWWFIeFNoX3ZKSFRQQ2lUd0pLWURxSVRoZWFqR3VkNA?oc=5",
-     "ts": "2026-12-25T09:55:25Z",
-     "summary": ""
-    }
-   ],
-   "tags": [],
-   "score": 50,
-   "level": "PROBABLE",
-   "alerted": "",
-   "status": "new"
-  },
-  {
-   "id": "ba64002b18d6",
-   "title": "AMER Launcher v6.0.1 now runs Grand Theft Auto VI on your graphics card. GeForce RTX 3050 4GB",
-   "first_seen": "2026-12-25T10:50:49Z",
-   "updated": "2026-12-25T10:50:49Z",
-   "items": [
-    {
-     "id": "ba64002b18d6",
-     "src": "gnews_en",
-     "src_name": "Google News EN",
-     "outlet": "GameGPU",
-     "group": "media",
-     "weight": 50,
-     "alert": true,
-     "title": "AMER Launcher v6.0.1 now runs Grand Theft Auto VI on your graphics card. GeForce RTX 3050 4GB",
-     "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNT20wVVgzZUFmUngtMTN1ei1SQnN6TFlWZEpoc2NiZmNqWDFzd2NZV2FTa3g1SVJ2WkVaSjBULUpoQmtKc1hHY3BSV25uMEZ5UnNaT21tUmtheFduZ0w1V2pwdENpaEFSRk9uNHpySzRoaGpKN1ptanFnNFhFWFBzMndSN2hqYkFzQjVoeURkd2NEbXJGRmp4SDh0VFN0T0FObHBzTmNWSFZxTGJfYl9VU3FDYnJ6Y2Qtb1RvZkJBOHQ1Unpz?oc=5",
-     "ts": "2026-12-25T10:40:05Z",
-     "summary": ""
-    }
-   ],
-   "tags": [],
-   "score": 50,
-   "level": "PROBABLE",
-   "alerted": "",
-   "status": "new"
   }
  ],
  "meta": {
   "started": "2026-10-14T06:27:48Z",
-  "last_run": "2027-01-01T10:40:55Z",
+  "last_run": "2027-01-01T10:50:53Z",
   "last_log": [
    "rockstar_site: 0/8",
    "gnews_en: 96/100",
