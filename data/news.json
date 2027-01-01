@@ -1,6 +1,32 @@
 {
  "stories": [
   {
+   "id": "46a952c4fdc7",
+   "title": "GTA 6 Fans Discover Hidden Clues That Could Hint at Major Single-Player DLC",
+   "first_seen": "2027-01-01T19:05:33Z",
+   "updated": "2027-01-01T19:05:33Z",
+   "items": [
+    {
+     "id": "46a952c4fdc7",
+     "src": "gnews_en",
+     "src_name": "Google News EN",
+     "outlet": "www.techtimes.co.uk",
+     "group": "media",
+     "weight": 50,
+     "alert": true,
+     "title": "GTA 6 Fans Discover Hidden Clues That Could Hint at Major Single-Player DLC",
+     "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOMlQtbGJvamJyRTBwNUJyY2pERzg3OXhtQk5NUHZqVXVxMUIyR0swRTNvSThUSVZKMTl6eXRDbGRkWk9sWGIxQjB2U3F6NmZRcG0za3ZsOTBqeW41RHJCeW5SajIzcWhSeTNia3BRNVg4U1lOWU5vVHZmM0ZwVTNoLWRBVXdMZw?oc=5",
+     "ts": "2027-01-01T18:43:09Z",
+     "summary": ""
+    }
+   ],
+   "tags": [],
+   "score": 50,
+   "level": "PROBABLE",
+   "alerted": "",
+   "status": "new"
+  },
+  {
    "id": "d8c01f2e5480",
    "title": "Моддеры запустили GTA VI внутри самой GTA VI с помощью телевизора главного героя",
    "first_seen": "2027-01-01T19:01:19Z",
@@ -48398,52 +48424,15 @@
    "level": "PROBABLE",
    "alerted": "",
    "status": "new"
-  },
-  {
-   "id": "43fcc05f2d06",
-   "title": "СПОЙЛЕРЫ: В GTA VI, в будущем, могут появиться постаревшие Джейсон и Люсия — в файлах нашли модельки состаренных лиц На данный момент они нигде не используются ",
-   "first_seen": "2026-12-25T19:01:25Z",
-   "updated": "2026-12-25T19:01:25Z",
-   "items": [
-    {
-     "id": "43fcc05f2d06",
-     "src": "tg_gta6deluxe",
-     "src_name": "TG @gta6deluxe",
-     "outlet": "",
-     "group": "telegram_ru",
-     "weight": 55,
-     "alert": true,
-     "title": "СПОЙЛЕРЫ: В GTA VI, в будущем, могут появиться постаревшие Джейсон и Люсия — в файлах нашли модельки состаренных лиц На данный момент они нигде не используются ",
-     "url": "https://t.me/gta6deluxe/2853",
-     "ts": "2026-12-25T18:51:00Z",
-     "summary": "⚡️ СПОЙЛЕРЫ: В GTA VI, в будущем, могут появиться постаревшие Джейсон и Люсия — в файлах нашли модельки состаренных лиц На данный момент они нигде не используются и имеют приписку cs, которая означает, что они предназначены для катсцен Вполне возможно,…"
-    }
-   ],
-   "tags": [],
-   "score": 55,
-   "level": "PROBABLE",
-   "alerted": "yellow",
-   "status": "new",
-   "ai": {
-    "title_ru": "Постаревшие Джейсон и Люсия? В файлах GTA 6 нашли модельки",
-    "summary": "По данным TG @gta6deluxe, в файлах GTA 6 нашли модельки состаренных лиц Джейсона и Люсии с пометкой cs для катсцен. Сейчас они нигде не используются.",
-    "idea": "Короткий разбор находки: показываем сравнение лиц и объясняем, что это катсцен-модели. Зрителю интересно, намекает ли это на таймскип.",
-    "hook": "В файлах GTA 6 нашли постаревших Джейсона и Люсию — вот что это значит.",
-    "stars": 3,
-    "scale": 5,
-    "model": "GigaChat-3-Ultra",
-    "at": "2026-12-25T19:01:28Z"
-   },
-   "msg_id": 4055
   }
  ],
  "meta": {
   "started": "2026-10-14T06:27:48Z",
-  "last_run": "2027-01-01T19:01:19Z",
+  "last_run": "2027-01-01T19:05:33Z",
   "last_log": [
-   "⚠️ rockstar_site: HTTP Error 429: Too Many Requests",
+   "rockstar_site: 0/10",
    "gnews_en: 94/100",
-   "gnews_ru: 50/55",
+   "gnews_ru: 50/56",
    "gamesbeat: 3/10",
    "vgc: 0/10",
    "insider_gaming: 1/10",
