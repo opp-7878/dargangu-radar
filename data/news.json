@@ -1,6 +1,45 @@
 {
  "stories": [
   {
+   "id": "8f3602932bf7",
+   "title": "Многочисленные интерьеры могут сыграть важную роль в GTA 6 Online",
+   "first_seen": "2027-01-01T11:48:21Z",
+   "updated": "2027-01-01T11:48:21Z",
+   "items": [
+    {
+     "id": "8f3602932bf7",
+     "src": "gnews_ru",
+     "src_name": "Google News RU",
+     "outlet": "EGW.News",
+     "group": "media_ru",
+     "weight": 40,
+     "alert": true,
+     "title": "Многочисленные интерьеры могут сыграть важную роль в GTA 6 Online",
+     "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOM3BVbjU0cVNMYmFxdlVnSWR6c3lqMDR3a3lqR0NETGFMQ1BRekd1UE9GMXZ0QVhTY3ZnTzdfbDdVS3hyblpSSl8yeV9NU05EeUEwUmM5WURTMzNrN1Nkdy1hU3VGN3diQ29FTEEyR1NndlVlck1uSjlWd0ZiZ19YbENFTmFhb19hRXdVYjNibjJNQ0F5TUNJcA?oc=5",
+     "ts": "2027-01-01T10:39:58Z",
+     "summary": ""
+    }
+   ],
+   "tags": [
+    "Online"
+   ],
+   "score": 55,
+   "level": "PROBABLE",
+   "alerted": "yellow",
+   "status": "new",
+   "ai": {
+    "title_ru": "Интерьеры в GTA 6 Online: что они дадут игрокам",
+    "summary": "По данным EGW.News, многочисленные интерьеры могут сыграть важную роль в GTA 6 Online. Издание предполагает, что локации станут основой для режимов и активностей. Официально Rockstar это пока не подтверждала.",
+    "idea": "Покажем нарезку интерьеров из утечек и трейлера и объясним, как они дадут больше дел в онлайне. Зрителю важно понять, где именно он будет проводить время после релиза.",
+    "hook": "Сотни интерьеров в GTA 6 Online — зачем они и что дадут игрокам?",
+    "stars": 4,
+    "scale": 5,
+    "model": "GigaChat-3-Ultra",
+    "at": "2027-01-01T11:48:25Z"
+   },
+   "msg_id": 4271
+  },
+  {
    "id": "00df0802bcfa",
    "title": "Rockstar незаметно усложнила отношения Джейсона и Люсии в GTA 6, утверждает датамайнер",
    "first_seen": "2027-01-01T11:40:53Z",
@@ -48859,44 +48898,15 @@
    "level": "PROBABLE",
    "alerted": "",
    "status": "new"
-  },
-  {
-   "id": "6de3bc4e1a99",
-   "title": "Глава VK Play подтвердил возможность играть в GTA VI на ПК в день релиза консолей",
-   "first_seen": "2026-12-25T11:40:59Z",
-   "updated": "2026-12-25T11:40:59Z",
-   "items": [
-    {
-     "id": "6de3bc4e1a99",
-     "src": "gnews_ru",
-     "src_name": "Google News RU",
-     "outlet": "Techora.ru",
-     "group": "media_ru",
-     "weight": 40,
-     "alert": true,
-     "title": "Глава VK Play подтвердил возможность играть в GTA VI на ПК в день релиза консолей",
-     "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQSm5KZ1lFYzg4NFBuaHFOcWxsVjNyOGFrNmxVa3E5RFRueVp1RWtfdmlhX2pSd0thMWtjZzlVaWtBTHpnV2FCUmNMYzZfOXJqdVRqUlRONkJEMjlNMzNjQUJsSmpQS2YzeXc3eUpGZUJjTmYtOFZHdUlqOWVvM1k3R2t5QQ?oc=5",
-     "ts": "2026-12-25T11:25:40Z",
-     "summary": ""
-    }
-   ],
-   "tags": [
-    "ПК",
-    "анонс"
-   ],
-   "score": 55,
-   "level": "PROBABLE",
-   "alerted": "dup",
-   "status": "new"
   }
  ],
  "meta": {
   "started": "2026-10-14T06:27:48Z",
-  "last_run": "2027-01-01T11:40:53Z",
+  "last_run": "2027-01-01T11:48:25Z",
   "last_log": [
-   "rockstar_site: 0/9",
+   "rockstar_site: 0/10",
    "gnews_en: 96/100",
-   "gnews_ru: 53/62",
+   "gnews_ru: 51/60",
    "gamesbeat: 2/10",
    "vgc: 0/10",
    "insider_gaming: 2/10",
