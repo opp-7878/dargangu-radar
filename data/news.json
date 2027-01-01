@@ -1,6 +1,32 @@
 {
  "stories": [
   {
+   "id": "0db6b9a83a60",
+   "title": "The Best Games of 2026: From the Record-Breaking Launch of GTA 6 to the Success of the Indie Game *Big Walk",
+   "first_seen": "2027-01-01T13:01:17Z",
+   "updated": "2027-01-01T13:01:17Z",
+   "items": [
+    {
+     "id": "0db6b9a83a60",
+     "src": "gnews_en",
+     "src_name": "Google News EN",
+     "outlet": "UA.NEWS",
+     "group": "media",
+     "weight": 50,
+     "alert": true,
+     "title": "The Best Games of 2026: From the Record-Breaking Launch of GTA 6 to the Success of the Indie Game *Big Walk",
+     "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQMFBHbk1LVFlvcWE5WkZrYkNqT1JpanRYX1JQUVVPTUtTcWZqcGprS0xsTTJwV2tIOTI0d0JKWXRaZVVNZnRXbTBLdU5IanlCQ3NPVm1TbnBTQ25EV3l2WW5fUEJHVU9xZXdiMlpSS3lGaHZWNk5MV0hnaUxpdUlIbld5LXc5Yk1kSW5qTUpIRnJOZTFud3VlNDhyeWtEclRwTWdKd0trZU13Q3ZoMnNnNGdJTlpFSUFvSU1vZDRDMm8zVFU?oc=5",
+     "ts": "2027-01-01T12:54:28Z",
+     "summary": ""
+    }
+   ],
+   "tags": [],
+   "score": 50,
+   "level": "PROBABLE",
+   "alerted": "",
+   "status": "new"
+  },
+  {
    "id": "53e0173b2525",
    "title": "Warning issued over malware distributed impersonating unofficial GTA 6 PC version",
    "first_seen": "2027-01-01T12:51:12Z",
@@ -48925,11 +48951,11 @@
  ],
  "meta": {
   "started": "2026-10-14T06:27:48Z",
-  "last_run": "2027-01-01T12:51:17Z",
+  "last_run": "2027-01-01T13:01:17Z",
   "last_log": [
-   "⚠️ rockstar_site: HTTP Error 429: Too Many Requests",
+   "rockstar_site: 0/9",
    "gnews_en: 95/100",
-   "gnews_ru: 48/60",
+   "gnews_ru: 51/59",
    "gamesbeat: 2/10",
    "vgc: 0/10",
    "insider_gaming: 2/10",
