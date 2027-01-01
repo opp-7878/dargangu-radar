@@ -1,6 +1,32 @@
 {
  "stories": [
   {
+   "id": "d8c01f2e5480",
+   "title": "Моддеры запустили GTA VI внутри самой GTA VI с помощью телевизора главного героя",
+   "first_seen": "2027-01-01T19:01:19Z",
+   "updated": "2027-01-01T19:01:19Z",
+   "items": [
+    {
+     "id": "d8c01f2e5480",
+     "src": "gnews_ru",
+     "src_name": "Google News RU",
+     "outlet": "PlayGround.ru",
+     "group": "media_ru",
+     "weight": 40,
+     "alert": true,
+     "title": "Моддеры запустили GTA VI внутри самой GTA VI с помощью телевизора главного героя",
+     "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQa19sTVV5bWFxWUk5ZkZwVmQ5cDZEZnJrRWh4VjhGRTNQd0d3YWRWWkRQYllvaHlQNlRFZnlHRkgtTWlUeVgxSHF5Y2ROR3Z0YTdiMmItM3dyT2FKMkNYb0RGS0JoUFVFa1YwbFdzc1czeXBPWDczNDYzOWFGa0FpRlJHUmJOS1hTUGRnUWNtSWFROXNhak51eVdzYjVhZGVQbEhGRFE2OENTZm1rb0Zna2o1Tm9GbWhUNmhqNEhfbEk4V085SG5B?oc=5",
+     "ts": "2027-01-01T18:28:09Z",
+     "summary": ""
+    }
+   ],
+   "tags": [],
+   "score": 40,
+   "level": "PROBABLE",
+   "alerted": "",
+   "status": "new"
+  },
+  {
    "id": "716570be682b",
    "title": "The Unkillable Jason: GTA 6 Gameplay Clip",
    "first_seen": "2027-01-01T18:50:53Z",
@@ -48413,11 +48439,11 @@
  ],
  "meta": {
   "started": "2026-10-14T06:27:48Z",
-  "last_run": "2027-01-01T18:50:53Z",
+  "last_run": "2027-01-01T19:01:19Z",
   "last_log": [
-   "rockstar_site: 0/9",
-   "gnews_en: 93/100",
-   "gnews_ru: 51/57",
+   "⚠️ rockstar_site: HTTP Error 429: Too Many Requests",
+   "gnews_en: 94/100",
+   "gnews_ru: 50/55",
    "gamesbeat: 3/10",
    "vgc: 0/10",
    "insider_gaming: 1/10",
