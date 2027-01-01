@@ -1,6 +1,61 @@
 {
  "stories": [
   {
+   "id": "5684c9aefe5b",
+   "title": "Who Plays Dunk In GTA 6?",
+   "first_seen": "2027-01-01T23:10:47Z",
+   "updated": "2027-01-01T23:10:47Z",
+   "items": [
+    {
+     "id": "5684c9aefe5b",
+     "src": "gnews_en",
+     "src_name": "Google News EN",
+     "outlet": "SVG",
+     "group": "media",
+     "weight": 50,
+     "alert": true,
+     "title": "Who Plays Dunk In GTA 6?",
+     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5sZWRuOG1Qb3lBYUJCeU9pTUFObW4wTnhVOURTNTFCR01fRHB0ZHkyT1pPaXlEV0FzVDZLVDRWaGtxc2llZDZPY2tCNGRQVzBXMzVJMGRnV0lGUkdremxOZl95d1VGSksxdTF5NQ?oc=5",
+     "ts": "2027-01-01T23:00:00Z",
+     "summary": ""
+    }
+   ],
+   "tags": [],
+   "score": 50,
+   "level": "PROBABLE",
+   "alerted": "",
+   "status": "new"
+  },
+  {
+   "id": "e8d4358a5546",
+   "title": "GTA 6 Online: Take-Two CEO to speak at CES 2027",
+   "first_seen": "2027-01-01T23:10:47Z",
+   "updated": "2027-01-01T23:10:47Z",
+   "items": [
+    {
+     "id": "e8d4358a5546",
+     "src": "gnews_en",
+     "src_name": "Google News EN",
+     "outlet": "Xboxygen",
+     "group": "media",
+     "weight": 50,
+     "alert": true,
+     "title": "GTA 6 Online: Take-Two CEO to speak at CES 2027",
+     "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPZ19BLUZibnQ5am9tX0hEWnlCbkpqQVNNLTJ2bDlaSG93WndQN3oyZGZITmc5QmY4dWRGZjRSLWFRNkF4U3JrWTZMYU5tNkdSMElMNnAxOTBIRktrYWFVZG9ETnlvRlBHc2FkQkRLbll4ZVktY2FVUUhmUjJaY3J4cjJ2TQ?oc=5",
+     "ts": "2027-01-01T23:02:20Z",
+     "summary": ""
+    }
+   ],
+   "tags": [
+    "Online",
+    "Take-Two"
+   ],
+   "score": 65,
+   "level": "PROBABLE",
+   "alerted": "dup",
+   "status": "new"
+  },
+  {
    "id": "fb9e4f908d6d",
    "title": "GTA 6 Whitetail Buck and Doe Locations: Bret's First Hunting Deck",
    "first_seen": "2027-01-01T22:40:49Z",
@@ -48504,18 +48559,18 @@
  ],
  "meta": {
   "started": "2026-10-14T06:27:48Z",
-  "last_run": "2027-01-01T23:01:28Z",
+  "last_run": "2027-01-01T23:10:47Z",
   "last_log": [
-   "rockstar_site: 0/12",
-   "gnews_en: 97/100",
-   "gnews_ru: 48/54",
+   "rockstar_site: 0/10",
+   "gnews_en: 98/100",
+   "gnews_ru: 50/56",
    "gamesbeat: 3/10",
    "vgc: 0/10",
    "insider_gaming: 1/10",
    "ign: 2/20",
    "eurogamer: 3/100",
    "dexerto_gta: 2/50",
-   "rockstarintel: 0/10",
+   "⚠️ rockstarintel: HTTP Error 502: Bad Gateway",
    "gtaboom: 15/30",
    "⚠️ reddit: HTTP Error 404: Not Found",
    "tg_gtavistar: 2/10",
