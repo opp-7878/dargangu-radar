@@ -1,6 +1,32 @@
 {
  "stories": [
   {
+   "id": "296c5e7cd8e4",
+   "title": "All Dancers at Jack of Hearts in GTA 6",
+   "first_seen": "2027-01-01T02:31:12Z",
+   "updated": "2027-01-01T02:31:12Z",
+   "items": [
+    {
+     "id": "296c5e7cd8e4",
+     "src": "gnews_en",
+     "src_name": "Google News EN",
+     "outlet": "IMDb",
+     "group": "media",
+     "weight": 50,
+     "alert": true,
+     "title": "All Dancers at Jack of Hearts in GTA 6",
+     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFA4M0pFVk5raVp0U2JldV9IRFVfN0FsWVp6Mm4tbG1QRnRGakZYVXB1S2REdnVkZHdVZUxBQ1hMaWxFNzNQMF9FMDVsV2NPd1dlZGp1NklXc1AyU00yZzEwbQ?oc=5",
+     "ts": "2026-12-31T21:34:40Z",
+     "summary": ""
+    }
+   ],
+   "tags": [],
+   "score": 50,
+   "level": "PROBABLE",
+   "alerted": "",
+   "status": "new"
+  },
+  {
    "id": "d635e126dd34",
    "title": "Buzz Around Vice City In This Bee-Inspired Progen Emerus Variant",
    "first_seen": "2027-01-01T02:01:30Z",
@@ -49054,11 +49080,11 @@
  ],
  "meta": {
   "started": "2026-10-14T06:27:48Z",
-  "last_run": "2027-01-01T02:20:52Z",
+  "last_run": "2027-01-01T02:31:12Z",
   "last_log": [
-   "rockstar_site: 0/7",
+   "rockstar_site: 0/4",
    "gnews_en: 95/100",
-   "gnews_ru: 79/87",
+   "gnews_ru: 77/85",
    "gamesbeat: 2/10",
    "vgc: 0/10",
    "insider_gaming: 2/10",
