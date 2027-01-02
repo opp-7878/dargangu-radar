@@ -1,6 +1,32 @@
 {
  "stories": [
   {
+   "id": "3d12337138d2",
+   "title": "GeForce RTX 3080 10GB delivered 83 FPS in the new CNF version for GTA VI with XeSS 2x",
+   "first_seen": "2027-01-02T02:01:19Z",
+   "updated": "2027-01-02T02:01:19Z",
+   "items": [
+    {
+     "id": "3d12337138d2",
+     "src": "gnews_en",
+     "src_name": "Google News EN",
+     "outlet": "GameGPU",
+     "group": "media",
+     "weight": 50,
+     "alert": true,
+     "title": "GeForce RTX 3080 10GB delivered 83 FPS in the new CNF version for GTA VI with XeSS 2x",
+     "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPWlREb0xYc2dMMWNMMHJGUVI0Z0p4TlRYcC0tYkVwd2FzTnFZaUdBWTJIaHJfYjFfcGtBTEZpaHEwMnp6TlpCQ3RLdGphaTRhaHNfQ0FfLWxWNlJxcEo3aVU0UVU1eHc0d3E4bGtGcTFNVVNlOHE4WXBTQW1lRU1PY2tIb2hiTWhvWEhMcDc5ZXNjREdmOWRFVDdKTW5uYlZ1YVhSVVFULTl5VjBXQXg4?oc=5",
+     "ts": "2027-01-02T01:55:23Z",
+     "summary": ""
+    }
+   ],
+   "tags": [],
+   "score": 50,
+   "level": "PROBABLE",
+   "alerted": "",
+   "status": "new"
+  },
+  {
    "id": "a8ec4c7cbec6",
    "title": "ER doctors want GTA 6's mayhem to stop at the hospital doors",
    "first_seen": "2027-01-02T01:51:03Z",
@@ -48402,41 +48428,15 @@
    "level": "PROBABLE",
    "alerted": "",
    "status": "new"
-  },
-  {
-   "id": "7ffd86bce5fe",
-   "title": "10 Best Hit Products of 2026: GTA 6's Record Launch, Apple's Foldable iPhone Duo and Gadgets Everyone Wanted",
-   "first_seen": "2026-12-26T02:01:15Z",
-   "updated": "2026-12-26T02:01:15Z",
-   "items": [
-    {
-     "id": "7ffd86bce5fe",
-     "src": "gnews_en",
-     "src_name": "Google News EN",
-     "outlet": "International Business Times Australia",
-     "group": "media",
-     "weight": 50,
-     "alert": true,
-     "title": "10 Best Hit Products of 2026: GTA 6's Record Launch, Apple's Foldable iPhone Duo and Gadgets Everyone Wanted",
-     "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOd1RmQmhQM3lsWUE5SHRCVUhlVDFGTjdxb2I2N0xpVFZWbUVLejFZcHh4TENuRWpTblRIWVhVMURiaU1xaXAxLXQwOERhMzJxa0UwZklPeU9TY3ZhN0hIcXJCTE5WVmlqUmxkZXJSMDBhWXJldWlwSW5McklLdjF2ekpVLS1wMFc0U2c?oc=5",
-     "ts": "2026-12-26T00:23:26Z",
-     "summary": ""
-    }
-   ],
-   "tags": [],
-   "score": 50,
-   "level": "PROBABLE",
-   "alerted": "",
-   "status": "new"
   }
  ],
  "meta": {
   "started": "2026-10-14T06:27:48Z",
-  "last_run": "2027-01-02T01:51:03Z",
+  "last_run": "2027-01-02T02:01:19Z",
   "last_log": [
-   "rockstar_site: 0/10",
+   "rockstar_site: 0/12",
    "gnews_en: 98/100",
-   "gnews_ru: 51/58",
+   "gnews_ru: 48/54",
    "gamesbeat: 3/10",
    "vgc: 0/10",
    "insider_gaming: 1/10",
