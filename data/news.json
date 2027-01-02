@@ -1,6 +1,32 @@
 {
  "stories": [
   {
+   "id": "a8ec4c7cbec6",
+   "title": "ER doctors want GTA 6's mayhem to stop at the hospital doors",
+   "first_seen": "2027-01-02T01:51:03Z",
+   "updated": "2027-01-02T01:51:03Z",
+   "items": [
+    {
+     "id": "a8ec4c7cbec6",
+     "src": "gnews_en",
+     "src_name": "Google News EN",
+     "outlet": "Digg",
+     "group": "media",
+     "weight": 50,
+     "alert": true,
+     "title": "ER doctors want GTA 6's mayhem to stop at the hospital doors",
+     "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE1UeXd2cUxWaVpRNm0xMG5TN090V2lkb1kyTFlVelhWeEU2bHRkYVJjWUR6N0RVdlg5VGVDZzRtZ21mYUk1eFhF?oc=5",
+     "ts": "2027-01-02T01:46:10Z",
+     "summary": ""
+    }
+   ],
+   "tags": [],
+   "score": 50,
+   "level": "PROBABLE",
+   "alerted": "",
+   "status": "new"
+  },
+  {
    "id": "a8670e754dde",
    "title": "В одном тесте LARP 2.0 для GTA VI дал прирост FPS на 60%",
    "first_seen": "2027-01-02T00:50:54Z",
@@ -48406,9 +48432,9 @@
  ],
  "meta": {
   "started": "2026-10-14T06:27:48Z",
-  "last_run": "2027-01-02T01:40:50Z",
+  "last_run": "2027-01-02T01:51:03Z",
   "last_log": [
-   "rockstar_site: 0/11",
+   "rockstar_site: 0/10",
    "gnews_en: 98/100",
    "gnews_ru: 51/58",
    "gamesbeat: 3/10",
