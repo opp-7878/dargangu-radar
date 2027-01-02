@@ -1,6 +1,58 @@
 {
  "stories": [
   {
+   "id": "a8670e754dde",
+   "title": "В одном тесте LARP 2.0 для GTA VI дал прирост FPS на 60%",
+   "first_seen": "2027-01-02T00:50:54Z",
+   "updated": "2027-01-02T00:50:54Z",
+   "items": [
+    {
+     "id": "a8670e754dde",
+     "src": "gnews_ru",
+     "src_name": "Google News RU",
+     "outlet": "itzine.ru",
+     "group": "media_ru",
+     "weight": 40,
+     "alert": true,
+     "title": "В одном тесте LARP 2.0 для GTA VI дал прирост FPS на 60%",
+     "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPRVdUalNoQnJVbVRGYXgwRlB2bVNpejdjQTYtTGdNN0FwejVpdndiM3lBdU50WGl4ZC16QV9POTNBaGpoWFBJb1BNQVo2dGpNQ2g3WHpXR0lqV09hdk85bjZ3NnpKOVNKUUdEZ29fMnJvSHFVNnJfWmlzdlk4MnoycHJWdEFlcXpIbXdLNmFzM01sOW5zcEdQcWxwWdIBowFBVV95cUxNcHVHZ0F0dS1wbE9MdzJYUkpwamlWYXJmYlA3VDRqQ2NMWDJ3d1kwT1FsSi1xTVhhV2ZvTW54cFB3c0tsdHpaT3BaZnVlOW5yMU51RWZsc3lVZVJ4R1ZTcldQTkh6ZlZEREJZcElrUDA0S2NhSjdMN2xwZVZjSUtXRHQxNUhqU1ZxaW5sVHJCR0RkVE5iT2FmRjc4MnpLbWFDWHJR?oc=5",
+     "ts": "2027-01-02T00:41:44Z",
+     "summary": ""
+    }
+   ],
+   "tags": [],
+   "score": 40,
+   "level": "PROBABLE",
+   "alerted": "",
+   "status": "new"
+  },
+  {
+   "id": "6f53c5cfe9cb",
+   "title": "GeForce RTX 5070 Ti showed up to 60 FPS in Grand Theft Auto VI on PS5 Pro preset in 4K",
+   "first_seen": "2027-01-02T00:50:54Z",
+   "updated": "2027-01-02T00:50:54Z",
+   "items": [
+    {
+     "id": "6f53c5cfe9cb",
+     "src": "gnews_en",
+     "src_name": "Google News EN",
+     "outlet": "GameGPU",
+     "group": "media",
+     "weight": 50,
+     "alert": true,
+     "title": "GeForce RTX 5070 Ti showed up to 60 FPS in Grand Theft Auto VI on PS5 Pro preset in 4K",
+     "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQZndYbUpaVW91dEg4TmFJQTRzZGo0d2lPc2tHbjV6VjMzY2oybDhvS0NZNFRIQkVBc3dBSmxvNW1oS0FjenZhbWYxQmdNcFJESWJJaVdHT2FXUnVxdzBacjAyY1Bzd29lTTMzY1dzNjFyTDAtb0JoYlJVXzc0dmNwV1VRWi1Nd0tpMU44N19fQ19VcFdGbWg0QUhrM0phSEVfV18tdUtrMDB1dlE4Zmh1ck03eEVyOEZr?oc=5",
+     "ts": "2027-01-02T00:42:23Z",
+     "summary": ""
+    }
+   ],
+   "tags": [],
+   "score": 50,
+   "level": "PROBABLE",
+   "alerted": "",
+   "status": "new"
+  },
+  {
    "id": "15198da404fd",
    "title": "TTWO Stock Climbs After GTA 6 Preorders Go Live – Retail Fans Debate Discless Physical Edition",
    "first_seen": "2027-01-02T00:40:47Z",
@@ -48327,11 +48379,11 @@
  ],
  "meta": {
   "started": "2026-10-14T06:27:48Z",
-  "last_run": "2027-01-02T00:40:47Z",
+  "last_run": "2027-01-02T00:50:54Z",
   "last_log": [
-   "rockstar_site: 0/10",
+   "rockstar_site: 0/11",
    "gnews_en: 98/100",
-   "gnews_ru: 48/55",
+   "gnews_ru: 50/57",
    "gamesbeat: 3/10",
    "vgc: 0/10",
    "insider_gaming: 1/10",
