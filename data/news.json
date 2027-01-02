@@ -1,6 +1,45 @@
 {
  "stories": [
   {
+   "id": "db0c5c868bb1",
+   "title": "GTA 6 Players Reveal the Hardest Place to Rob",
+   "first_seen": "2027-01-02T02:20:49Z",
+   "updated": "2027-01-02T02:20:49Z",
+   "items": [
+    {
+     "id": "db0c5c868bb1",
+     "src": "gnews_en",
+     "src_name": "Google News EN",
+     "outlet": "ComicBook.com",
+     "group": "media",
+     "weight": 50,
+     "alert": true,
+     "title": "GTA 6 Players Reveal the Hardest Place to Rob",
+     "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQV2hQZXlUaXUzYjFlYllmOUx6Y3FwdWkzeml0VjJESjNxNHdjbTdadGFINXVMemR6OWl1MVR0Y21FekkyaU54T2liWjBQcER5aVdvaHkxdk5qRnVJMmtrdm4xQm9XN2s4WmYxVmgwN3lCM3JJM0tzYkR3OHBLTjdJeFp4RmVUVHc?oc=5",
+     "ts": "2027-01-02T02:16:55Z",
+     "summary": ""
+    }
+   ],
+   "tags": [
+    "анонс"
+   ],
+   "score": 65,
+   "level": "PROBABLE",
+   "alerted": "yellow",
+   "status": "new",
+   "ai": {
+    "title_ru": "Игроки GTA 6 назвали самое сложное место для ограбления",
+    "summary": "По данным ComicBook.com, игроки обсуждают, какое место в GTA 6 сложнее всего ограбить. Они делятся примерами миссий и локаций, где охрана и планировка мешают делу.",
+    "idea": "Короткий челлендж: попытка ограбить «самое сложное место» с таймером и комментариями. Зрителю интересно, получится ли у нас и как обойти охрану.",
+    "hook": "Это место в GTA 6 называют самым сложным для ограбления. Проверим?",
+    "stars": 3,
+    "scale": 5,
+    "model": "GigaChat-3-Ultra",
+    "at": "2027-01-02T02:20:55Z"
+   },
+   "msg_id": 4299
+  },
+  {
    "id": "3d12337138d2",
    "title": "GeForce RTX 3080 10GB delivered 83 FPS in the new CNF version for GTA VI with XeSS 2x",
    "first_seen": "2027-01-02T02:01:19Z",
@@ -48402,41 +48441,15 @@
    "level": "PROBABLE",
    "alerted": "",
    "status": "new"
-  },
-  {
-   "id": "397a8ee0c3e5",
-   "title": "Как включить автопилот в GTA 6 на PS5 и Xbox",
-   "first_seen": "2026-12-26T02:10:55Z",
-   "updated": "2026-12-26T02:10:55Z",
-   "items": [
-    {
-     "id": "397a8ee0c3e5",
-     "src": "gnews_ru",
-     "src_name": "Google News RU",
-     "outlet": "VK Play",
-     "group": "media_ru",
-     "weight": 40,
-     "alert": true,
-     "title": "Как включить автопилот в GTA 6 на PS5 и Xbox",
-     "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPTnM4akZwSTlrWDVRQ2dCV2YzbGlDRnRBNVhkNllycE00WmI1Z1lSZkRXV29oV1dSbEtfLUJ4SnVSNnlSZGkxTFFIdXJUS29XVnBXd2RCM0tobEpUU0cyNF9hZnBCMkJwR2o1Qy1kcVVPbnhRTVhCNkhhdElmWldodnNZYw?oc=5",
-     "ts": "2026-12-25T09:39:43Z",
-     "summary": ""
-    }
-   ],
-   "tags": [],
-   "score": 40,
-   "level": "PROBABLE",
-   "alerted": "",
-   "status": "new"
   }
  ],
  "meta": {
   "started": "2026-10-14T06:27:48Z",
-  "last_run": "2027-01-02T02:10:52Z",
+  "last_run": "2027-01-02T02:20:56Z",
   "last_log": [
    "rockstar_site: 0/11",
    "gnews_en: 98/100",
-   "gnews_ru: 49/56",
+   "gnews_ru: 50/57",
    "gamesbeat: 3/10",
    "vgc: 0/10",
    "insider_gaming: 1/10",
