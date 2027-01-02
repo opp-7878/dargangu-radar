@@ -1,6 +1,32 @@
 {
  "stories": [
   {
+   "id": "fa415a7b13b0",
+   "title": "Matt Mercer on Critical Role, GTA 6, Warframe and the Reality of Voice Acting",
+   "first_seen": "2027-01-02T04:31:09Z",
+   "updated": "2027-01-02T04:31:09Z",
+   "items": [
+    {
+     "id": "fa415a7b13b0",
+     "src": "gnews_en",
+     "src_name": "Google News EN",
+     "outlet": "Yahoo",
+     "group": "media",
+     "weight": 50,
+     "alert": true,
+     "title": "Matt Mercer on Critical Role, GTA 6, Warframe and the Reality of Voice Acting",
+     "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPaDlXZ2xsYnJCQlNzcFJ1YVR0V2E5NURiaVFhNXVFTUozdGhfaVdSZkJyQ1QzZ1B3dTJsQm1fdmF1eWJmclhORjVBS1JBRDJwS1YyNlVpWWd6T25SMXNNeWVKMUZ1b0o2ZGNteGRDTS04YlZSR0c3eE9SempzRGRCNWJ6cDc1eXZCV1FuSVFxTWVJbldNQkRnelU5VURnTVp3TmxMYURsbGN5LXM0MW5F?oc=5",
+     "ts": "2027-01-01T16:00:20Z",
+     "summary": ""
+    }
+   ],
+   "tags": [],
+   "score": 50,
+   "level": "PROBABLE",
+   "alerted": "",
+   "status": "new"
+  },
+  {
    "id": "3af123a4074e",
    "title": "Tequila 1.1.0 beats six other PC ports of GTA VI in graphics quality.",
    "first_seen": "2027-01-01T12:10:52Z",
@@ -48650,41 +48676,15 @@
    "level": "PROBABLE",
    "alerted": "",
    "status": "new"
-  },
-  {
-   "id": "ca5a3c56db10",
-   "title": "GTA 6 стала лучшей игрой 2026 года по версии Game Informer",
-   "first_seen": "2026-12-26T04:31:07Z",
-   "updated": "2026-12-26T04:31:07Z",
-   "items": [
-    {
-     "id": "ca5a3c56db10",
-     "src": "gnews_ru",
-     "src_name": "Google News RU",
-     "outlet": "prospect.com.ru",
-     "group": "media_ru",
-     "weight": 40,
-     "alert": true,
-     "title": "GTA 6 стала лучшей игрой 2026 года по версии Game Informer",
-     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPeF9vb3JYczlGcGJnQWRnWGl1a1dZLUdGSWtELWdnZU1FTmFuWk41RU9uZmRuOFNmYnBZUnFUVWZFWXpMTFlCYlkxaHJMS2J1SWQxRDFSdG9oQXRXbXlianM5amNjemZMNEVhT0RmVl9lM0RnV01NWEtiLVUtWThnZE9VeFBDcllfSnN3ajc2TkpOZWRUT2pYeE5fWUpHYUFXTkZfbw?oc=5",
-     "ts": "2026-12-25T16:00:14Z",
-     "summary": ""
-    }
-   ],
-   "tags": [],
-   "score": 40,
-   "level": "PROBABLE",
-   "alerted": "",
-   "status": "new"
   }
  ],
  "meta": {
   "started": "2026-10-14T06:27:48Z",
-  "last_run": "2027-01-02T04:20:51Z",
+  "last_run": "2027-01-02T04:31:09Z",
   "last_log": [
-   "rockstar_site: 0/11",
+   "⚠️ rockstar_site: HTTP Error 429: Too Many Requests",
    "gnews_en: 98/100",
-   "gnews_ru: 55/63",
+   "gnews_ru: 52/61",
    "gamesbeat: 3/10",
    "vgc: 0/10",
    "insider_gaming: 1/10",
