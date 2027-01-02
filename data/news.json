@@ -1,6 +1,56 @@
 {
  "stories": [
   {
+   "id": "bff77294938f",
+   "title": "Where to Buy the Gorse 425 and Girardi AZ1200 in GTA 6 Story Mode",
+   "first_seen": "2027-01-02T06:20:51Z",
+   "updated": "2027-01-02T06:31:13Z",
+   "items": [
+    {
+     "id": "bff77294938f",
+     "src": "gtaboom",
+     "src_name": "GTA Boom",
+     "outlet": "",
+     "group": "fansite",
+     "weight": 45,
+     "alert": true,
+     "title": "Where to Buy the Gorse 425 and Girardi AZ1200 in GTA 6 Story Mode",
+     "url": "https://www.gtaboom.com/gta-6-where-to-find-the-gorse-425-and-girardi-az1200-a5d2",
+     "ts": "2027-01-02T06:17:31Z",
+     "summary": "Both shotguns hold five shells. The Gorse 425 is a pump-action, while the semi-automatic AZ1200 turns up in a different shop menu."
+    },
+    {
+     "id": "b1d434f4f563",
+     "src": "gnews_en",
+     "src_name": "Google News EN",
+     "outlet": "GTA BOOM",
+     "group": "media",
+     "weight": 50,
+     "alert": true,
+     "title": "Where to Buy the Gorse 425 and Girardi AZ1200 in GTA 6 Story Mode",
+     "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOampENHFCYTRwclYwMi1tOGF4bUgyUVl5b0JhOVJJdExPXzdYQWJwZW14U3NfT1c3MnlyZHIyOFd3OFlzVy1iSU1LV29zXzhHQkxidEpmcE5ZZEVEY1pYazFCbDhpaXUyelpxbWdjVzg5cnNIcW1XSmtMNGRFd0dyX0NzTThVdTJ0?oc=5",
+     "ts": "2027-01-02T06:17:33Z",
+     "summary": ""
+    }
+   ],
+   "tags": [],
+   "score": 58,
+   "level": "PROBABLE",
+   "alerted": "yellow",
+   "status": "new",
+   "ai": {
+    "title_ru": "Где купить дробовики Gorse 425 и Girardi AZ1200 в GTA 6",
+    "summary": "По данным GTA Boom, в сюжетном режиме GTA 6 можно купить дробовики Gorse 425 и Girardi AZ1200. Gorse 425 — помповый, AZ1200 — полуавтоматический; оба на 5 патронов и продаются в разных меню магазинов.",
+    "idea": "Быстрый гайд: где в сюжетке купить Gorse 425 и AZ1200 и чем они отличаются. Зрителю важно знать, какой дробовик мощнее и где его взять.",
+    "hook": "Ищешь топовый дробовик в GTA 6? Вот где взять два лучших.",
+    "stars": 3,
+    "scale": 5,
+    "model": "GigaChat-3-Ultra",
+    "at": "2027-01-02T06:31:16Z"
+   },
+   "msg_id": 4301
+  },
+  {
    "id": "3af123a4074e",
    "title": "Tequila 1.1.0 beats six other PC ports of GTA VI in graphics quality.",
    "first_seen": "2027-01-01T12:10:52Z",
@@ -196,32 +246,6 @@
    "score": 90,
    "level": "PROBABLE",
    "alerted": "late",
-   "status": "new"
-  },
-  {
-   "id": "bff77294938f",
-   "title": "Where to Buy the Gorse 425 and Girardi AZ1200 in GTA 6 Story Mode",
-   "first_seen": "2027-01-02T06:20:51Z",
-   "updated": "2027-01-02T06:20:51Z",
-   "items": [
-    {
-     "id": "bff77294938f",
-     "src": "gtaboom",
-     "src_name": "GTA Boom",
-     "outlet": "",
-     "group": "fansite",
-     "weight": 45,
-     "alert": true,
-     "title": "Where to Buy the Gorse 425 and Girardi AZ1200 in GTA 6 Story Mode",
-     "url": "https://www.gtaboom.com/gta-6-where-to-find-the-gorse-425-and-girardi-az1200-a5d2",
-     "ts": "2027-01-02T06:17:31Z",
-     "summary": "Both shotguns hold five shells. The Gorse 425 is a pump-action, while the semi-automatic AZ1200 turns up in a different shop menu."
-    }
-   ],
-   "tags": [],
-   "score": 45,
-   "level": "PROBABLE",
-   "alerted": "",
    "status": "new"
   },
   {
@@ -48722,11 +48746,11 @@
  ],
  "meta": {
   "started": "2026-10-14T06:27:48Z",
-  "last_run": "2027-01-02T06:20:51Z",
+  "last_run": "2027-01-02T06:31:16Z",
   "last_log": [
-   "rockstar_site: 0/12",
+   "rockstar_site: 0/9",
    "gnews_en: 98/100",
-   "gnews_ru: 55/62",
+   "gnews_ru: 55/63",
    "gamesbeat: 3/10",
    "vgc: 0/10",
    "insider_gaming: 1/10",
