@@ -1,6 +1,32 @@
 {
  "stories": [
   {
+   "id": "2ab9950c2b95",
+   "title": "Игроки GTA 6 ищут намёки на сюжетные DLC",
+   "first_seen": "2027-01-02T09:31:05Z",
+   "updated": "2027-01-02T09:31:05Z",
+   "items": [
+    {
+     "id": "2ab9950c2b95",
+     "src": "gnews_ru",
+     "src_name": "Google News RU",
+     "outlet": "SIMHOST",
+     "group": "media_ru",
+     "weight": 40,
+     "alert": true,
+     "title": "Игроки GTA 6 ищут намёки на сюжетные DLC",
+     "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPQzQtUl8xS2doajcxZ2gzbFBhTktzMHg3WGFwTWJBSHRLeHV4VEloYmFBeUZ3amppUDVPZjJEU2JGYnZLWEdzaUU0RG52OHBUTVIwQkw0TjFYTlNWRHFqYU92bWVUUjJfQ3h5N2tWamxleC1HYXVhelQ5bFBxMWNlQUpYendzSkE?oc=5",
+     "ts": "2027-01-02T05:48:58Z",
+     "summary": ""
+    }
+   ],
+   "tags": [],
+   "score": 40,
+   "level": "PROBABLE",
+   "alerted": "",
+   "status": "new"
+  },
+  {
    "id": "3af123a4074e",
    "title": "Tequila 1.1.0 beats six other PC ports of GTA VI in graphics quality.",
    "first_seen": "2027-01-01T12:10:52Z",
@@ -48073,11 +48099,11 @@
  ],
  "meta": {
   "started": "2026-10-14T06:27:48Z",
-  "last_run": "2027-01-02T09:21:03Z",
+  "last_run": "2027-01-02T09:31:05Z",
   "last_log": [
-   "rockstar_site: 0/10",
-   "gnews_en: 97/100",
-   "gnews_ru: 59/67",
+   "rockstar_site: 0/9",
+   "⚠️ gnews_en: HTTP Error 429: Too Many Requests",
+   "gnews_ru: 61/70",
    "gamesbeat: 3/10",
    "vgc: 0/10",
    "insider_gaming: 1/10",
