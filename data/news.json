@@ -1,6 +1,73 @@
 {
  "stories": [
   {
+   "id": "8cd890914e2b",
+   "title": "Рекурсия в Вайс-Сити: моддеры вывели живой геймплей GTA 6 на экран внутри GTA 6",
+   "first_seen": "2027-01-02T10:11:03Z",
+   "updated": "2027-01-02T10:11:03Z",
+   "items": [
+    {
+     "id": "8cd890914e2b",
+     "src": "gnews_ru",
+     "src_name": "Google News RU",
+     "outlet": "GoHa.Ru",
+     "group": "media_ru",
+     "weight": 40,
+     "alert": true,
+     "title": "Рекурсия в Вайс-Сити: моддеры вывели живой геймплей GTA 6 на экран внутри GTA 6",
+     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQT3M5bTFGUml0cnh6bHJPT0lSUUlNQlNZX2k1U01BMHV5S09laE5uc1g5bzVaMmhzb0N0OTdPelJFLVlFTk5ZaWwtcF91WG43UGxqMlpZRVZ5eGxJR19lem1aTE9QZVY5bTR6VEJUX1JnQVVfdVN2RFVzNmVXcUF0Q0tBcUo5ckRmbVJQeU5NcElNOXhSNlNNeHNqRng1UlVrTjR3LURPQ19uVWc?oc=5",
+     "ts": "2027-01-02T10:01:23Z",
+     "summary": ""
+    }
+   ],
+   "tags": [
+    "геймплей"
+   ],
+   "score": 55,
+   "level": "PROBABLE",
+   "alerted": "yellow",
+   "status": "new",
+   "ai": {
+    "title_ru": "Живой геймплей GTA 6 внутри GTA 6: моддеры вывели на экран",
+    "summary": "Моддеры вывели живой геймплей GTA 6 на экран внутри самой GTA 6, показав рекурсию в Вайс-Сити. Об этом сообщил портал GoHa.Ru.",
+    "idea": "Снимем POV: герой смотрит ТВ в игре, а там — тот же ракурс. Вау-эффект бесконечной петли, идеально для Shorts.",
+    "hook": "Смотришь GTA 6… внутри GTA 6. Рекурсия в Вайс-Сити — смотри сам.",
+    "stars": 4,
+    "scale": 5,
+    "model": "GigaChat-3-Ultra",
+    "at": "2027-01-02T10:11:07Z"
+   },
+   "msg_id": 4303
+  },
+  {
+   "id": "bf4f7e97c676",
+   "title": "Grand Theft Auto VI creator Oxygen launched co-op in Grand Theft Auto VI without GTA Online servers.",
+   "first_seen": "2027-01-02T10:11:03Z",
+   "updated": "2027-01-02T10:11:03Z",
+   "items": [
+    {
+     "id": "bf4f7e97c676",
+     "src": "gnews_en",
+     "src_name": "Google News EN",
+     "outlet": "GameGPU",
+     "group": "media",
+     "weight": 50,
+     "alert": true,
+     "title": "Grand Theft Auto VI creator Oxygen launched co-op in Grand Theft Auto VI without GTA Online servers.",
+     "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQSllkS1JwZHd4NVNrZEEzY25ZSGVBbFFVT2d2VXMyVHRmRzl4TFQtLTloUVZkWE9LUzRXck9KTmgwdVRPQ1I2bDBqc3dtU3ljZnZfcUVwRlFxTDdQZXQzOFFJRGpKMjFlS3V2NnpvLWRwR1FqREJDNVU0Z2Jta0F2RGZaUlZtVzdOY3h5R2pDdzBWa0RINU55ZGNjdWo5UHhhZWFvdGRQVUJ3Z2RkTlRaX0RwQkdzUUhvSmxaNFRQNXQ?oc=5",
+     "ts": "2027-01-02T10:04:19Z",
+     "summary": ""
+    }
+   ],
+   "tags": [
+    "Online"
+   ],
+   "score": 65,
+   "level": "PROBABLE",
+   "alerted": "dup",
+   "status": "new"
+  },
+  {
    "id": "3af123a4074e",
    "title": "Tequila 1.1.0 beats six other PC ports of GTA VI in graphics quality.",
    "first_seen": "2027-01-01T12:10:52Z",
@@ -47979,132 +48046,15 @@
    "level": "PROBABLE",
    "alerted": "dup",
    "status": "new"
-  },
-  {
-   "id": "f73e5a14c200",
-   "title": "Моддеры разблокировали до 60 FPS в GTA 6 на взломанных PS5 и PS5 Pro без генерации кадров — если консоли \"умирали\" при 30 кадрах, то так будут вообще плавиться?",
-   "first_seen": "2026-12-26T10:10:58Z",
-   "updated": "2026-12-26T10:10:58Z",
-   "items": [
-    {
-     "id": "f73e5a14c200",
-     "src": "gnews_ru",
-     "src_name": "Google News RU",
-     "outlet": "GoHa.Ru",
-     "group": "media_ru",
-     "weight": 40,
-     "alert": true,
-     "title": "Моддеры разблокировали до 60 FPS в GTA 6 на взломанных PS5 и PS5 Pro без генерации кадров — если консоли \"умирали\" при 30 кадрах, то так будут вообще плавиться?",
-     "url": "https://news.google.com/rss/articles/CBMikAJBVV95cUxOSEVwTGI1bmFRM1l5RzB2RWxBeGJlUnBCaDFPSXAtaURoMkg5U3VjSHJaMjFtc3RMcW5JT291QURjZW0xWnpJMHZhRzI5MkZfT2tOQjFnOWoteUxMSGV4dUQzYVNNVUNBS1BIX1FoWXRPOGVHNVlCRUtpV0hJemNWLXY4MHd2aERoYm5KVnhWQ1NCQ1J0LWpqdG1PSWIwRzFVM2t3SjNMbE5UQlZLSFpoVF9CLUh1akRRSlQwenN4TFN4WGoyVXM1ZURJbmFUbU9yM0xGWkpBX3VWNndhazZjTE9FaUhjdUZ2WEozVnpIdk94MFJ2NEZHSkxncnFpWVdhSDZuXzc5Ym04Smk1ai1Weg?oc=5",
-     "ts": "2026-12-26T09:15:32Z",
-     "summary": ""
-    }
-   ],
-   "tags": [],
-   "score": 40,
-   "level": "PROBABLE",
-   "alerted": "",
-   "status": "new"
-  },
-  {
-   "id": "fdb36f67ff29",
-   "title": "A comparison of GTA 6 2021 and 2026 reveals a major overhaul of Lucia's lighting and appearance.",
-   "first_seen": "2026-12-26T10:10:58Z",
-   "updated": "2026-12-26T10:10:58Z",
-   "items": [
-    {
-     "id": "fdb36f67ff29",
-     "src": "gnews_en",
-     "src_name": "Google News EN",
-     "outlet": "GameGPU",
-     "group": "media",
-     "weight": 50,
-     "alert": true,
-     "title": "A comparison of GTA 6 2021 and 2026 reveals a major overhaul of Lucia's lighting and appearance.",
-     "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPQnJuOEI4UmMxb3hxM0F5cE16cWRCVkwyWjc5c0xHSVR4d2VkalpGYWlWUTlKRHpuelF4VE4yN05QVkZHUkF2Q2otOUVIT3ZEc09QOU83UmMwOVZ0d3dROGhpc0dpZE8zektTOWVqU2xTWmtqaTMwd3hzaEhtSWg2cUpUamhhNU5kbnhBVkd3aFFZZlpSc0FIMEM3TklpSWFJNjFGTDhhSTZCSjNndWNfVmdZZWFsYUtBUTVOeVBaRDF4Ukc3VUpSemYyT2lrMUE?oc=5",
-     "ts": "2026-12-26T10:04:50Z",
-     "summary": ""
-    }
-   ],
-   "tags": [
-    "анонс"
-   ],
-   "score": 65,
-   "level": "PROBABLE",
-   "alerted": "yellow",
-   "status": "new",
-   "ai": {
-    "title_ru": "Лусия в GTA 6: как изменили свет и внешность с 2021 по 2026",
-    "summary": "По данным GameGPU, сравнение версий GTA 6 2021 и 2026 годов показывает масштабную переработку освещения и внешности Лусии. Издание отмечает заметные изменения в рендеринге и деталях персонажа.",
-    "idea": "Сравнение кадров Лусии 2021 и 2026 с акцентом на свет, кожу и материалы — зритель сразу видит «до/после» и понимает, насколько подтянули графику.",
-    "hook": "Смотри, как изменилась Лусия в GTA 6 за пять лет разработки.",
-    "stars": 4,
-    "scale": 5,
-    "model": "GigaChat-3-Ultra",
-    "at": "2026-12-26T10:11:03Z"
-   },
-   "msg_id": 4063
-  },
-  {
-   "id": "75e59fd868b3",
-   "title": "Сравнение GTA 6 2021 и 2026 годов показало масштабную переработку освещения и внешности Люсии",
-   "first_seen": "2026-12-26T10:10:58Z",
-   "updated": "2026-12-26T10:10:58Z",
-   "items": [
-    {
-     "id": "75e59fd868b3",
-     "src": "gnews_ru",
-     "src_name": "Google News RU",
-     "outlet": "GameGPU",
-     "group": "media_ru",
-     "weight": 40,
-     "alert": true,
-     "title": "Сравнение GTA 6 2021 и 2026 годов показало масштабную переработку освещения и внешности Люсии",
-     "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNeVhVTzdxaXFRUUs2UGxRTHhtazlENklZajZnblY5QkpwbzIzRHJ0MXpwQjQ2SVFEVmYxdnEyeXFsemRfc1hTd2p5TUxVNVJWaGtiNU1HREEwMWFUdUl4aVpfTWNyV2FXTGc4Y3hickhreEJpTkd3RVBIQmlSckNsVkxmTml4UzA3cTRpN3l2ZEtFYzZYRkUtcVI2R0RfVktSZFdoN1lCTWhLcXJGMjc4LWdKNF85Z0x5ZWlVMEwxNVZFc2tiLW8zMU5Kcw?oc=5",
-     "ts": "2026-12-26T10:04:50Z",
-     "summary": ""
-    }
-   ],
-   "tags": [],
-   "score": 40,
-   "level": "PROBABLE",
-   "alerted": "",
-   "status": "new"
-  },
-  {
-   "id": "10c650a483f3",
-   "title": "These Grocery Getters In GTA 6 Can Make The Cops Eat Dust In A Pursuit, And You Will Never See It Coming",
-   "first_seen": "2026-12-26T10:01:21Z",
-   "updated": "2026-12-26T10:01:21Z",
-   "items": [
-    {
-     "id": "10c650a483f3",
-     "src": "gnews_en",
-     "src_name": "Google News EN",
-     "outlet": "HotCars",
-     "group": "media",
-     "weight": 50,
-     "alert": true,
-     "title": "These Grocery Getters In GTA 6 Can Make The Cops Eat Dust In A Pursuit, And You Will Never See It Coming",
-     "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNYVpCWUdrUERrRE1LOFNjZExnS1pTNVZmM2ZZdHd5X3dLREd1RWhZa19NRzNpc1BndTkwSko0UzFWa0NkdkRhbU1xWjlQQ3VwSmtuSjFpREZOYnlDUmFiWVZEVmhXR2QxQ1c0VEtvc2o2Qm1qQ2JKSG11Rjl0RjFWUw?oc=5",
-     "ts": "2026-12-26T09:00:14Z",
-     "summary": ""
-    }
-   ],
-   "tags": [],
-   "score": 50,
-   "level": "PROBABLE",
-   "alerted": "",
-   "status": "new"
   }
  ],
  "meta": {
   "started": "2026-10-14T06:27:48Z",
-  "last_run": "2027-01-02T10:01:12Z",
+  "last_run": "2027-01-02T10:11:07Z",
   "last_log": [
-   "rockstar_site: 0/8",
-   "⚠️ gnews_en: HTTP Error 429: Too Many Requests",
-   "⚠️ gnews_ru: HTTP Error 429: Too Many Requests",
+   "rockstar_site: 0/10",
+   "gnews_en: 97/100",
+   "gnews_ru: 63/71",
    "gamesbeat: 3/10",
    "vgc: 0/10",
    "insider_gaming: 1/10",
