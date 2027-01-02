@@ -1,6 +1,45 @@
 {
  "stories": [
   {
+   "id": "43ccda4cfe10",
+   "title": "GTA 6 Best Ending Requirements: $2M Savings and No Spoilers Guide",
+   "first_seen": "2027-01-02T06:40:48Z",
+   "updated": "2027-01-02T06:40:48Z",
+   "items": [
+    {
+     "id": "43ccda4cfe10",
+     "src": "gnews_en",
+     "src_name": "Google News EN",
+     "outlet": "www.mcgoo.com.au",
+     "group": "media",
+     "weight": 50,
+     "alert": true,
+     "title": "GTA 6 Best Ending Requirements: $2M Savings and No Spoilers Guide",
+     "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPU1BEZDg5bmd6WkNUU0VnNFpGUV9DLTFPbFhMb0k2Snhmc2NPUWRHZHc5ZE8weUFUQVFUek5KN3AtUi0yQVBoUUxUUkRKLW5rTFJQNE5PR2thdE1rQ1ViVS1wanJWQXhKN2ZsTjZQVHZST29vRzVjajVzTkRWWVVxY0wyczh4ekNPb0RfeUd6Zi1xc2M?oc=5",
+     "ts": "2027-01-02T06:38:28Z",
+     "summary": ""
+    }
+   ],
+   "tags": [
+    "цена/издания"
+   ],
+   "score": 65,
+   "level": "PROBABLE",
+   "alerted": "yellow",
+   "status": "new",
+   "ai": {
+    "title_ru": "Финал GTA 6: как получить лучшую концовку и не словить спойлеры",
+    "summary": "По данным сайта mcgoo.com.au, для лучшей концовки в GTA 6 нужно накопить 2 миллиона и избегать спойлеров. Это руководство по финалу, а не новость о цене или изданиях.",
+    "idea": "Короткий гайд: что сделать до финала GTA 6, чтобы увидеть лучшую концовку и не поймать спойлеры. Зрителю важно не испортить себе финал.",
+    "hook": "Хочешь лучшую концовку GTA 6 и без спойлеров? Вот что нужно сделать.",
+    "stars": 3,
+    "scale": 5,
+    "model": "GigaChat-3-Ultra",
+    "at": "2027-01-02T06:40:52Z"
+   },
+   "msg_id": 4302
+  },
+  {
    "id": "bff77294938f",
    "title": "Where to Buy the Gorse 425 and Girardi AZ1200 in GTA 6 Story Mode",
    "first_seen": "2027-01-02T06:20:51Z",
@@ -48716,41 +48755,15 @@
    "level": "PROBABLE",
    "alerted": "",
    "status": "new"
-  },
-  {
-   "id": "97953eabdece",
-   "title": "GTA VI Hype More Than Doubled Sony’s US PS5 And Microsoft’s Xbox Weekly Sales, Circana Says",
-   "first_seen": "2026-12-26T06:40:52Z",
-   "updated": "2026-12-26T06:40:52Z",
-   "items": [
-    {
-     "id": "97953eabdece",
-     "src": "gnews_en",
-     "src_name": "Google News EN",
-     "outlet": "Stocktwits",
-     "group": "media",
-     "weight": 50,
-     "alert": true,
-     "title": "GTA VI Hype More Than Doubled Sony’s US PS5 And Microsoft’s Xbox Weekly Sales, Circana Says",
-     "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQS1U4OHk1SVA2d0paWWxVcjVKN3UtRU9BcHZNUUd6YUkzRVdmWU9kejdGRHdQRGc1cXg0SjNXTjY3anNiNDFwd2ZBQ3RUbHA4MWNfX3VQeUxWeV9zMmR0Qzg1SnZ1Y1dZYm9icTBmLTdrMkZSSjJ3NVFuMlU4clYtcDNqNUE1OGxnTWVJYUx3MDFFWUQtMjJ4eUd6dkdfT1F1c2RUTl9LMjJKNW5nT05BdXV4bXFYNXJudTBJX1lqU3NvaW55Y3djb1JEdjBRV1ZrZENVMVJralBsaGpfZUUycEd4WGVHdmNRTGhz?oc=5",
-     "ts": "2026-12-25T14:19:21Z",
-     "summary": ""
-    }
-   ],
-   "tags": [],
-   "score": 50,
-   "level": "PROBABLE",
-   "alerted": "",
-   "status": "new"
   }
  ],
  "meta": {
   "started": "2026-10-14T06:27:48Z",
-  "last_run": "2027-01-02T06:31:16Z",
+  "last_run": "2027-01-02T06:40:53Z",
   "last_log": [
-   "rockstar_site: 0/9",
+   "rockstar_site: 0/10",
    "gnews_en: 98/100",
-   "gnews_ru: 55/63",
+   "gnews_ru: 53/62",
    "gamesbeat: 3/10",
    "vgc: 0/10",
    "insider_gaming: 1/10",
