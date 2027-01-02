@@ -1,6 +1,32 @@
 {
  "stories": [
   {
+   "id": "1ddd353fdfe2",
+   "title": "С разработкой GTA 6 могли возникнуть проблемы",
+   "first_seen": "2027-01-02T05:51:02Z",
+   "updated": "2027-01-02T05:51:02Z",
+   "items": [
+    {
+     "id": "1ddd353fdfe2",
+     "src": "gnews_ru",
+     "src_name": "Google News RU",
+     "outlet": "Клуб DNS",
+     "group": "media_ru",
+     "weight": 40,
+     "alert": true,
+     "title": "С разработкой GTA 6 могли возникнуть проблемы",
+     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPOGRnSzg5Y2ZMTFlSa2RTV0Zjc0dfcXk4LXZxQW5PdFFWQ2NXYkxjUUZPemNJMnJOMXhPYkR2ZnRsVUNJNy1IMU9pQ2RWYjhOVkg0V045UGdRSmRqUE1BVzluRnZVaEV3bF9hMHBZTEsxa0RtY2VHMC1EU0VWcmNHYnc3R0hBaTI2YmJRdVVUa0NNUkVZSjZ4SUpZT2NpQnZJa3fSAacBQVVfeXFMUHF3SFRuSm5GMnpZUUpvRVFlRHRxQWE2VnJmdmQtd2dseUxyUFZiTU5VUU1uYmluSzNaSjRuWTA1bVhPRDR0NmpCZlhTUjNERFZWWnR2TTNvX3NNVjNpejlzNktKTURvaHluZGQwZ1NVdXdvSlgzSTdEdGhjeDNhODFXQk5nUE4wcHdfRWFyQ0RiNVFfTkpQV1VxaXlsZnNESG90RTZPNjA?oc=5",
+     "ts": "2027-01-02T01:28:38Z",
+     "summary": ""
+    }
+   ],
+   "tags": [],
+   "score": 40,
+   "level": "PROBABLE",
+   "alerted": "",
+   "status": "new"
+  },
+  {
    "id": "747b3fa4d35b",
    "title": "Москвичи начали называть детей именами героев GTA VI: Джейсонами и Люсиями",
    "first_seen": "2027-01-02T05:10:51Z",
@@ -48722,11 +48748,11 @@
  ],
  "meta": {
   "started": "2026-10-14T06:27:48Z",
-  "last_run": "2027-01-02T05:41:05Z",
+  "last_run": "2027-01-02T05:51:02Z",
   "last_log": [
-   "rockstar_site: 0/12",
+   "rockstar_site: 0/9",
    "gnews_en: 98/100",
-   "gnews_ru: 57/65",
+   "gnews_ru: 56/64",
    "gamesbeat: 3/10",
    "vgc: 0/10",
    "insider_gaming: 1/10",
